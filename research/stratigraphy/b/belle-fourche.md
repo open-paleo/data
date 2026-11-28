@@ -1,5 +1,18 @@
 # Belle Fourche
 
+## Is the Early Cretaceous Frontier base ruled out on 2026-09-30 a Utah reading?
+
+*2026-11-28*
+
+**Conclusion.** No; it is a reading from southwestern Wyoming, and the 2026-09-30 entry's label for it is corrected here. Merewether and colleagues (1984), whose "could be Early Cretaceous" for the basal Chalk Creek the entry rules out, describe the [Frontier](../../../stratigraphy/f/frontier.yml) near the Moxa Arch and in the overthrust belt of southwestern Wyoming; the Chalk Creek is a member name carried there from Coalville, Utah. The ruling itself stands. Governs nothing on [Frontier](../../../stratigraphy/f/frontier.yml) or [Belle Fourche](../../../stratigraphy/b/belle-fourche.yml).
+
+**Evidence.**
+- merewether1984a, title: "The Mid-Cretaceous Frontier Formation Near the Moxa Arch, Southwestern Wyoming".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Does the Canadian Belle Fourche Formation belong in this entry and its dispute?
 
 *2026-11-27*
@@ -84,6 +97,7 @@
 
 ## References
 
+- `merewether1984a`: Merewether, E. A.; Blackmon, P. D.; Webb, J. C. (1984). The mid-Cretaceous Frontier Formation near the Moxa Arch, southwestern Wyoming. *United States Geological Survey Professional Paper* 1290. doi:10.3133/pp1290
 - `pittman2020c`: Pittman, M.; O'Connor, J.; Tse, E.; Makovicky, P.; Field, D. J.; Ma, W.; Turner, A. H.; Norell, M. A.; Pei, R.; Xu, X. (2020). The fossil record of Mesozoic and Paleocene pennaraptorans. In *Pennaraptoran Theropod Dinosaurs: Past Progress and New Frontiers (Pittman, M.; Xu, X., eds.)*, pp. 37-95. American Museum of Natural History, New York.
 - `merewether1996a`: Merewether, E. A. (1996). Stratigraphy and tectonic implications of Upper Cretaceous rocks in the Powder River Basin, northeastern Wyoming and southeastern Montana. *U.S. Geological Survey Bulletin* 1917-T. doi:10.3133/b1917t
 - `merewether2010a`: Merewether, E. A.; Cobban, W. A.; Tillman, R. W. (2010). Outcrops, fossils, geophysical logs, and tectonic interpretations of the Upper Cretaceous Frontier Formation and contiguous strata in the Bighorn Basin, Wyoming and Montana. *U.S. Geological Survey Scientific Investigations Report* 2009-5256. doi:10.3133/sir20095256
@@ -91,7 +105,6 @@
 - `carpenter1998c`: Carpenter, K.; Kirkland, J. I. (1998). Review of Lower and Middle Cretaceous ankylosaurs from North America. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 249-270.
 - `singer2020a`: Singer, B. S.; Jicha, B. R.; Sawyer, D. A.; Walaszczyk, I.; Buchwaldt, R.; Mutterlose, J. (2020). Geochronology of late Albian–Cenomanian strata in the U.S. Western Interior. *Geological Society of America Bulletin* 133(7-8): 1665-1678. doi:10.1130/B35794.1
 - `cobban1990a`: Cobban, W. A. (1990). Ammonites and some characteristic bivalves from the Upper Cretaceous Frontier Formation, Natrona County, Wyoming. *U.S. Geological Survey Bulletin* 1917-B. doi:10.3133/b1917b
-- `merewether1984a`: Merewether, E. A.; Blackmon, P. D.; Webb, J. C. (1984). The mid-Cretaceous Frontier Formation near the Moxa Arch, southwestern Wyoming. *United States Geological Survey Professional Paper* 1290. doi:10.3133/pp1290
 
 ## Other references
 

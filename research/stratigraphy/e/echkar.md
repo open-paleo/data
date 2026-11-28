@@ -1,5 +1,17 @@
 # Echkar
 
+## Which stages does the Echkar carry after the GAD 5 entry?
+
+*2026-11-28*
+
+**Conclusion.** Albian and Cenomanian, as the first 2026-10-23 entry sets them. The second entry of that date, on the GAD 5 level, names `stages: [Cenomanian]` as unchanged for its question; the record had already moved to Albian–Cenomanian on the first entry, and the GAD 5 question changes neither stage. Governs `stages: [Albian, Cenomanian]` on [Echkar](../../../stratigraphy/e/echkar.yml), unchanged.
+
+**Evidence.** None.
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Are the Iguidi beds Echkar or Farak, and what age does the Echkar keep?
 
 *2026-10-23*

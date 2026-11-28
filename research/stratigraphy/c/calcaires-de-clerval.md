@@ -1,5 +1,18 @@
 # Calcaires de Clerval
 
+## Which record does the Calcaires de Clerval hold?
+
+*2026-11-28*
+
+**Conclusion.** [*Vouivria damparisensis*](../../../genera/V/Vouivria.yml), placed in the formation by the 2026-09-14 entry on that genus, after Mannion and colleagues (2017), who assign the Damparis fossil bed to the Calcaires de Clerval. That entry links only the genus record, so a lookup from the unit misses it; this entry links the two. Governs `location.formation: Calcaires de Clerval` on *Vouivria*, unchanged, and nothing on [Calcaires de Clerval](../../../stratigraphy/c/calcaires-de-clerval.yml).
+
+**Evidence.**
+- mannion2017a, p. 9, Stratigraphic position and age: "The Damparis fossils thus belong to the *Calcaires de Clerval* Formation."
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## What do the cited works say about the age of the Calcaires de Clerval at Damparis?
 
 *2026-11-23*

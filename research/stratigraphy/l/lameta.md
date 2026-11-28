@@ -1,5 +1,17 @@
 # Lameta
 
+## Do the Carnosaur and Sauropod beds take the Maastrichtian?
+
+*2026-11-28*
+
+**Conclusion.** Yes. Supersedes the two 2026-10-06 entries on the absence of stages. Under the [methods](../../methods.md) rule of 2026-10-13, a member or bed whose parent is dated to a single stage takes that stage, and the Lameta is Maastrichtian only. The records in both beds already carry the Maastrichtian. Governs `stages: [Maastrichtian]` on the Carnosaur Bed and the Sauropod Bed of [Lameta](../../../stratigraphy/l/lameta.yml).
+
+**Evidence.** None.
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Is Sahni and Bajpai (1991) the microfossil source for the Lameta's Maastrichtian?
 
 *2026-11-28*

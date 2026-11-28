@@ -1,5 +1,18 @@
 # Clarens
 
+## Does Jourdan and colleagues' (2008) "81.6 Ma" exist?
+
+*2026-11-28*
+
+**Conclusion.** No; the ground of the 2026-09-30 Ruled out item is restated. Jourdan and colleagues print the Lesotho lava pile as 181.6 ± 0.7 Ma on every page that gives it, p. 16 included, so there is no 81.6 Ma reading to rule out or to call a slip. The lavas' age stands as the [Clarens](../../../stratigraphy/c/clarens.yml) entries use it. Governs nothing on Clarens.
+
+**Evidence.**
+- jourdan2008a, p. 16: "before the Lesotho lava-pile emplacement (181.6 ± 0.7 Ma [Jourdan et al., 2007b])".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Do Jourdan and colleagues' lava ages restore the Clarens's Toarcian, and does Knoll give a Sinemurian?
 
 *2026-11-28*
@@ -127,6 +140,7 @@
 
 ## References
 
+- `jourdan2008a`: Jourdan, F.; Féraud, G.; Bertrand, H.; Watkeys, M. K.; Renne, P. R. (2008). The 40Ar/39Ar ages of the sill complex of the Karoo large igneous province: implications for the Pliensbachian-Toarcian climate change. *Geochemistry, Geophysics, Geosystems* 9(6): 1-20. doi:10.1029/2008GC001994
 - `sciscio2017a`: Sciscio, L.; de Kock, M.; Bordy, E. M.; Knoll, F. (2017). Magnetostratigraphy across the Triassic-Jurassic boundary in the main Karoo Basin. *Gondwana Research* 51: 177-192. doi:10.1016/j.gr.2017.07.009
 - `jourdan2007b`: Jourdan, F.; Féraud, G.; Bertrand, H.; Watkeys, M. K.; Renne, P. R. (2007). Distinct brief major events in the Karoo large igneous province clarified by new 40Ar/39Ar ages on the Lesotho basalts. *Lithos* 98(1): 195-209.
 - `knoll2005a`: Knoll, F. (2005). The tetrapod fauna of the Upper Elliot and Clarens formations in the main Karoo Basin (South Africa and Lesotho). *Bulletin de la Société géologique de France* 176: 81-91. doi:10.2113/176.1.81
@@ -135,7 +149,6 @@
 - `olsen1984a`: Olsen, P. E.; Galton, P. M. (1984). A review of the reptile and amphibian assemblages from the Stormberg of southern Africa, with special emphasis on the footprints and the age of the Stormberg. *Palaeontologia Africana* 25: 87-110.
 - `norman2011a`: Norman, D. B.; Crompton, A. W.; Butler, R. J.; Porro, L. B.; Charig, A. J. (2011). The Lower Jurassic ornithischian dinosaur Heterodontosaurus tucki Crompton & Charig, 1962: cranial anatomy, functional morphology, taxonomy, and relationships. *Zoological Journal of the Linnean Society*: 182-276. doi:10.1111/j.1096-3642.2011.00697.x
 - `hesselbo2020a`: Hesselbo, S. P.; Ogg, J. G.; Ruhl, M.; Hinnov, L. A.; Huang, C. J. (2020). The Jurassic Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 955-1021. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00026-7
-- `jourdan2008a`: Jourdan, F.; Féraud, G.; Bertrand, H.; Watkeys, M. K.; Renne, P. R. (2008). The 40Ar/39Ar ages of the sill complex of the Karoo large igneous province: implications for the Pliensbachian-Toarcian climate change. *Geochemistry, Geophysics, Geosystems* 9(6): 1-20. doi:10.1029/2008GC001994
 - `bordy2018a`: Bordy, E. M.; Head, H. V. (2018). Lithostratigraphy of the Clarens Formation (Stormberg Group, Karoo Supergroup), South Africa. *South African Journal of Geology* 121(1): 119-130. doi:10.25131/sajg.121.0009
 - `smith1993a`: Smith, R. M. H.; Eriksson, P. G.; Botha, W. J. (1993). A review of the stratigraphy and sedimentary environments of the Karoo-aged basins of Southern Africa. *Journal of African Earth Sciences* 16: 143-169.
 - `vanheerden1979a`: Van Heerden, J. (1979). The morphology and taxonomy of Euskelosaurus (Reptilia: Saurischia; Late Triassic) from South Africa. *Navorsinge van die Nasionale Museum* 4: 21-84.

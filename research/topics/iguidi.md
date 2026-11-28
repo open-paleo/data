@@ -1,5 +1,18 @@
 # Iguidi
 
+## Do the Iguidi records now sit in the Farak?
+
+*2026-11-28*
+
+**Conclusion.** Yes. Supersedes the 2026-10-12 entry. The first 2026-10-23 [Echkar](../stratigraphy/e/echkar.md) entry moved [*Rugops primus*](../../genera/R/Rugops.yml) and [*Carcharodontosaurus iguidensis*](../../genera/C/Carcharodontosaurus.yml) to the [Farak](../../stratigraphy/f/farak.yml) after reading Sereno and colleagues' (2026) supplementary materials: they identify the Iguidi strata from Faure's type sections of both formations, and the earlier Echkar assignments, from the same group's papers, gave no reason. The reassignment is the only argued placement, not a reading set against another, so the 2026-10-12 ground for waiting no longer holds. Governs `location.formation: Farak` on *Rugops primus* and *Carcharodontosaurus iguidensis*.
+
+**Evidence.**
+- sereno2026a, supplementary materials §2.1: "Based on our field work, we identify the strata in these two fossil areas as the Farak Formation (previously identified as the Echkar Formation)".
+
+**Ruled out.** - *Waiting for later work to follow.* The earlier Echkar placement carries no argument to weigh against this one.
+
+**Open.** Nothing.
+
 ## Do the Iguidi records move from the Echkar to the Farak Formation?
 
 *2026-10-12*

@@ -1,5 +1,18 @@
 # Grès à Reptiles
 
+## Do Cojan and Moreau (2006) print "Lower Argiles Rutilantes"?
+
+*2026-11-28*
+
+**Conclusion.** Yes, in their Fig. 2; the 2026-09-30 entry's Open line holds only for their text. The figure's lithostratigraphic column for the Aix-en-Provence Basin names, from the bottom, the Lower Argiles Rutilantes Formation, the Calcaire de Rognac and the Upper Argiles Rutilantes Formation, with the lower unit in the Campanian. Tortosa and colleagues' (2014) citation of Cojan and Moreau for the name therefore stands on the figure. Whether the Lower Argiles Rutilantes and the Lower Argiles et Grès à Reptiles are one unit remains open. Governs nothing on [Argiles et Grès à Reptiles](../../stratigraphy/a/argiles-et-grès-à-reptiles.yml).
+
+**Evidence.**
+- cojan2006a, p. 590, Fig. 2, lithostratigraphy column: "Upper Argiles Rutilantes Fm"; "C. Rognac Fm"; "Lower Argiles Rutilantes Fm".
+
+**Ruled out.** Nothing.
+
+**Open.** Whether the Aix Basin's Lower Argiles et Grès à Reptiles and Lower Argiles Rutilantes are one unit, as before.
+
 ## Is the bare Grès à Reptiles a Var-only unit, and does Roques-Hautes lie in the Arc Basin?
 
 *2026-11-27*
@@ -35,6 +48,7 @@
 
 ## References
 
+- `cojan2006a`: Cojan, I.; Moreau, M. G. (2006). Correlation of terrestrial climatic fluctuations with global signals during the Upper Cretaceous-Danian in a compressive setting (Provence, France). *Journal of Sedimentary Research* 76(3): 589-604. doi:10.2110/jsr.2006.045
 - `buffetaut1991d`: Buffetaut, E.; Le Loeuff, J. (1991). Late Cretaceous dinosaur faunas of Europe: some correlation problems. *Cretaceous Research* 12(2): 159-176. doi:10.1016/S0195-6671(05)80022-9
 - `catzigras1969a`: Catzigras, F.; Colomb, E.; Durand, J. P.; et al. (1969). Carte géologique de la France à 1/50 000, feuille Aix-en-Provence (XXXII-44, n° 1021), notice explicative [Geological map of France at 1:50,000, Aix-en-Provence sheet, explanatory notice]. Bureau de Recherches Géologiques et Minières (BRGM).
 - `tabuce2013a`: Tabuce, R.; Tortosa, T.; Vianey-Liaud, M.; Garcia, G.; Lebrun, R.; Godefroit, P.; Dutour, Y.; Berton, S.; Valentin, X.; Cheylan, G. (2013). New eutherian mammals from the Late Cretaceous of Aix-en-Provence Basin, south-eastern France. *Zoological Journal of the Linnean Society* 169(3): 653-672. doi:10.1111/zoj.12074
@@ -44,7 +58,6 @@
 - `csiki-sava2015a`: Csiki-Sava, Z.; Buffetaut, E.; Ősi, A.; Pereda-Suberbiola, X.; Brusatte, S. L. (2015). Island life in the Cretaceous — faunal composition, biogeography, evolution, and extinction of land-living vertebrates on the Late Cretaceous European archipelago. *ZooKeys* 469: 1-161. doi:10.3897/zookeys.469.8439
 - `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
 - `godefroit2017a`: Godefroit, P.; Garcia, G.; Gomez, B.; Stein, K.; Cincotta, A.; Lefèvre, U.; Valentin, X. (2017). Extreme tooth enlargement in a new Late Cretaceous rhabdodontid dinosaur from Southern France. *Scientific Reports* 7(1). doi:10.1038/s41598-017-13160-2
-- `cojan2006a`: Cojan, I.; Moreau, M. G. (2006). Correlation of terrestrial climatic fluctuations with global signals during the Upper Cretaceous-Danian in a compressive setting (Provence, France). *Journal of Sedimentary Research* 76(3): 589-604. doi:10.2110/jsr.2006.045
 - `díezdíaz2018a`: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X. (2018). The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France. New material, phylogenetic affinities, and palaeobiogeographical implications. *Cretaceous Research* 91: 429-456. doi:10.1016/j.cretres.2018.06.015
 
 ## Other references

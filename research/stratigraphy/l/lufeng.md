@@ -1,5 +1,17 @@
 # Lufeng
 
+## Does the Pliensbachian of some Fengjiahe taxa have a source?
+
+*2026-11-28*
+
+**Conclusion.** No. Answers the 2026-10-01 entry's Open line. The [Fengjiahe](../f/fengjiahe.md) entry of 2026-11-27 finds that no work read dates the Fengjiahe below the epoch: Chen and colleagues' (1982) stages for it are rows of a correlation table, and Fonseca and colleagues' (2024) "Sinemurian–Pliensbachian" is an unsourced table entry. The Fengjiahe keeps the Early Jurassic only. Governs nothing on [Lufeng](../../../stratigraphy/l/lufeng.yml).
+
+**Evidence.** None.
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Which contact does Chen and colleagues' 15.23 m mark in core WK23-1?
 
 *2026-11-26*

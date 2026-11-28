@@ -1,5 +1,18 @@
 # Yixian
 
+## Does the Lujiatun lie below the Jianshangou?
+
+*2026-11-28*
+
+**Conclusion.** Yes. Answers the 2026-10-04 entry's Open line. Zhong and colleagues (2021) give the [Lujiatun](../../../stratigraphy/l/lujiatun.yml) Unit the lowermost position in the Yixian, separate it from the Jianshangou on petrography, mineralogy and geochemistry, and date the Jianshangou younger, "sequentially deposited later", in agreement with the order seen in the field and in cores. The members' order is settled; their rank is unaffected. Governs nothing on [Yixian](../../../stratigraphy/y/yixian.yml).
+
+**Evidence.**
+- zhong2021a, p. 1: "The ages of the LJT and JSG Units are resolvable given the extraordinary precision achieved in this study, with the JSG Unit being sequentially deposited later than the LJT Unit, in agreement with their stratigraphic relationship observed in the field and cores".
+
+**Ruled out.** - *The Lujiatun as the Jianshangou's lateral equivalent.* Zhong and colleagues report the view and reject it on facies and dates.
+
+**Open.** Nothing.
+
 ## Does the uncertainty of Zhong and colleagues' onset age add the Hauterivian?
 
 *2026-11-27*

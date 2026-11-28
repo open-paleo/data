@@ -1,5 +1,17 @@
 # Qinlingosaurus and Shanyangosaurus ages
 
+## Which units do the *Qinlingosaurus* and *Shanyangosaurus* ages bear on?
+
+*2026-11-28*
+
+**Conclusion.** The [Hongtuling](../../stratigraphy/h/hongtuling.yml), which holds *Qinlingosaurus*, and the [Shanyang](../../stratigraphy/s/shanyang.yml), which holds *Shanyangosaurus*. The 2026-10-01 entry links only the two genus records, so a lookup from either unit misses it; this entry links the units. Neither unit takes a stage from it. Governs nothing on the Hongtuling or the Shanyang.
+
+**Evidence.** None.
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Do Qinlingosaurus and Shanyangosaurus have a stage?
 
 *2026-10-01*

@@ -1,5 +1,17 @@
 # Tiantai
 
+## Does the Tiantai's Albian–Turonian govern the Liangtoutang?
+
+*2026-11-28*
+
+**Conclusion.** No; it governs the group alone. The 2026-10-01 entry's Governs clause reaches the [Liangtoutang](../../../stratigraphy/l/liangtoutang.yml), but that formation carries Albian–Cenomanian on its own dates and readings (see [Liangtoutang](../l/liangtoutang.md), 2026-11-23); the Turonian is the group's, from its other formations. Governs `stages: [Albian, Cenomanian, Turonian]` on [Tiantai](../../../stratigraphy/t/tiantai.yml), unchanged, and nothing on the Liangtoutang.
+
+**Evidence.** None.
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## What dates does Yu and colleagues (2010) give the Tiantai?
 
 *2026-11-26*

@@ -1,5 +1,17 @@
 # Talarn
 
+## Is the Talarn's absence from the western Tremp Syncline checked?
+
+*2026-11-28*
+
+**Conclusion.** No; it is inferred. Corrects the 2026-11-23 entry, which calls it settled. The [Tremp](tremp.md) entries find that in the western syncline only the group is named and that Fondevilla and colleagues (2019) name no formation for the western sector; that the Talarn does not reach there rests on that silence, not on a work that says so. Governs nothing on [Talarn](../../../stratigraphy/t/talarn.yml).
+
+**Evidence.** None.
+
+**Ruled out.** Nothing.
+
+**Open.** Whether the Talarn, or any formation of the group, is mapped in the western Tremp Syncline.
+
 ## How is the Talarn Formation defined, and how close to the Cretaceous–Paleogene boundary does it reach?
 
 *2026-11-23*

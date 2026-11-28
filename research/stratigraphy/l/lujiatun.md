@@ -44,7 +44,7 @@
 **Conclusion.** Barremian, by a narrow margin at the base: 125.755 Ma is 0.015 Myr above the base of the Barremian on the ICS chart (125.77 Ma) and 0.75 Myr above it in GTS 2020 (126.5 ± 0.7 Ma). It is clear of the Aptian by more than 4 Myr. Governs `stages: [Barremian]` on Lujiatun and the Barremian on the Lujiatun-horizon species, such as [*Psittacosaurus lujiatunensis*](../../../genera/P/Psittacosaurus.yml) and [*Jeholosaurus shangyuanensis*](../../../genera/J/Jeholosaurus.yml).
 
 **Evidence.**
-- zhong2021a, p. 1: the Lujiatun Unit's "onset at 125.755 ± 0.061 Ma (CY17–9)" by CA-ID-TIMS U-Pb on zircon (±0.27 Ma with systematic uncertainty; sample CY17-18 gives 125.684 Ma), an "extraordinarily short duration of the LJT Unit (<71 ± 86 Kyr)", and the Yixian's "termination at 124.122 ± 0.048 Ma".
+- zhong2021a, p. 1: the Lujiatun Unit's "onset at 125.755 ± 0.061 Ma (CY17–9)" by CA-ID-IRMS U-Pb on zircon (±0.27 Ma with systematic uncertainty; sample CY17-18 gives 125.684 Ma), an "extraordinarily short duration of the LJT Unit (<71 ± 86 Kyr)", and the Yixian's "termination at 124.122 ± 0.048 Ma".
 - gale2020a, p. 1067: "The Barremian Stage lasted 5.1 Myr from 126.5 ± 0.7 to 121.4 ± 0.6 Ma". GTS 2020 gives no numerical age for the early/late Barremian boundary in its text (p. 1031); its Fig. 27.9 (p. 1047) plots 125.755 Ma in the lower Barremian.
 - chang2017a, p. 403: "weighted mean age of 125.92 ± 0.62 Ma" on basalts "from the lowest part of the Lower Lava Unit, immediately above its contact with the Lujiatun Unit" (p. 401), a minimum age for the beds.
 
