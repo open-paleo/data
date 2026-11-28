@@ -1,5 +1,19 @@
 # La Quinta
 
+## Is any of Maze's Perijá dates tied to a horizon?
+
+*2026-11-28*
+
+**Conclusion.** Not firmly; the stages stand. Answers the 2026-11-23 entry's Open line. Maze (1984) gives whole-rock Rb-Sr isochrons of 174 and 156 Ma for La Quinta volcanic rocks from several localities, one including a granite, tied to no level; his U–Pb and fission-track dates are relayed, one from a flow only "inferred" to lie at the transition-zone level. His conchostracans give Late Triassic–Early Jurassic low in the Perijá section and Late Jurassic–Early Cretaceous in the transition zone. The 229 ± 15 Ma dacitic tuff of the type section near La Grita he places "at the base of the section" on one page and as "the underlying volcanic tuff" on another. None of these dates a horizon of the formation as the records' do. Governs `stages` on [La Quinta](../../../stratigraphy/l/la-quinta.yml), unchanged.
+
+**Evidence.**
+- maze1984a, p. 271: "A least-squares fit to the data for the 13 volcanic rocks plus the Caño Tacón granite gives an isochron (R = 0.967) of 174 m.y. The isochron (R = 0.97) determined for the 6 felsic volcanic rocks alone (first 6 samples in Table 2) is 156 m.y."
+- maze1984a, p. 264: "the purple, dacitic tuff unit at the base of the section, dated at 229 ± 15 m.y.".
+
+**Ruled out.** - *Middle or Late Jurassic stages from the isochrons.* Whole-rock isochrons across localities, tied to no level.
+
+**Open.** The original of the 229 ± 15 Ma date, as before.
+
 ## Does the La Quinta entry need to list both Venezuela and Colombia?
 
 *2026-11-27*
@@ -49,6 +63,7 @@
 
 ## References
 
+- `maze1984a`: Maze, W. B. (1984). Jurassic La Quinta Formation in the Sierra de Perijá, northwestern Venezuela: geology and tectonic environment of red beds and volcanic rocks. In *The Caribbean-South American Plate Boundary and Regional Tectonics*, pp. 263-282. doi:10.1130/MEM162-p263
 - `langer2014a`: Langer, M. C.; Rincón, A. D.; Ramezani, J.; Solórzano, A.; Rauhut, O. W. M. (2014). New dinosaur (Theropoda, stem-Averostra) from the earliest Jurassic of the La Quinta formation, Venezuelan Andes. *Royal Society Open Science* 1(2). doi:10.1098/rsos.140184
 - `barrett2014a`: Barrett, P. M.; Butler, R. J.; Mundil, R.; Scheyer, T. M.; Irmis, R. B.; Sánchez-Villagra, M. R. (2014). A palaeoequatorial ornithischian and new constraints on early dinosaur diversification. *Proceedings of the Royal Society B: Biological Sciences* 281(1791): 20141147. doi:10.1098/rspb.2014.1147
 - `rincón2022a`: Rincón, A. F.; Raad Pájaro, D. A.; Jiménez Velandia, H. F.; Ezcurra, M. D.; Wilson Mantilla, J. A. (2022). A sauropod from the Lower Jurassic La Quinta Formation (Dept. Cesar, Colombia) and the initial diversification of eusauropods at low latitudes. *Journal of Vertebrate Paleontology* 42(1). doi:10.1080/02724634.2021.2077112

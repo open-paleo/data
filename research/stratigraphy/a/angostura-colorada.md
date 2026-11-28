@@ -1,5 +1,19 @@
 # Angostura Colorada
 
+## What does Volkheimer (1973), the defining paper, give the Angostura Colorada?
+
+*2026-11-28*
+
+**Conclusion.** The name and an Upper Cretaceous age; the stages stand. Volkheimer gives the formation its type locality and type section and calls it "Cretácico superior". His "probably … pre-Maastrichtian" is a bracket between the Triassic–Jurassic volcanics below and the Maastrichtian Coli Toro, whose contact with it he observed away from the type locality, not an age. His own stratigraphic chart draws the formation in the Maastrichtian row, against his text; as the defining author's own table it is a reading ([methods](../../methods.md)), and it agrees with the Maastrichtian the entry holds. Governs the naming pointer and `stages` on [Angostura Colorada](../../../stratigraphy/a/angostura-colorada.yml), unchanged.
+
+**Evidence.**
+- volkheimer1973a, p. 13: "de la Formación Angostura Colorada (Cretácico superior)" ["of the Angostura Colorada Formation (Upper Cretaceous)", translated].
+- volkheimer1973a, p. 21: "es probable que la Formación Angostura Colorada pertenece al Cretácico superior pre-maastrichtiano" ["it is probable that the Angostura Colorada Formation belongs to the pre-Maastrichtian Upper Cretaceous", translated].
+
+**Ruled out.** - *Pre-Maastrichtian.* A bracket between the units below and above.
+
+**Open.** Nothing.
+
 ## Does the Allenian age of Leanza and colleagues (2004) date the Angostura Colorada Formation?
 
 *2026-11-23*
@@ -20,6 +34,7 @@
 
 ## References
 
+- `volkheimer1973a`: Volkheimer, W. (1973). Observaciones geológicas en el área de Ingeniero Jacobacci y adyacencias (Provincia de Río Negro) [Geological observations in the area of Ingeniero Jacobacci and surroundings (Río Negro Province)]. *Revista de la Asociación Geológica Argentina* 28(1): 13-36.
 - `leanza2004a`: Leanza, H. A.; Apesteguía, S.; Novas, F. E.; de la Fuente, M. S. (2004). Cretaceous terrestrial beds from the Neuquén Basin (Argentina) and their tetrapod assemblages. *Cretaceous Research* 25(1): 61-87.
 
 ## Other references

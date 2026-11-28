@@ -1,5 +1,18 @@
 # Tidwell
 
+## Do Litwin and colleagues (1998) and Schudack and colleagues (1998) date the Tidwell?
+
+*2026-11-28*
+
+**Conclusion.** Litwin and colleagues do, as Kimmeridgian; Schudack and colleagues never name the member. Litwin and colleagues find first appearances of Kimmeridgian palynomorphs in their Tidwell sample from Dinosaur National Monument and document "palynomorph species no older than Kimmeridgian in the Tidwell Member". The Oxfordian stays on Kowallis and colleagues' (1998) own "latest Oxfordian(?)" for the dated beds near the base (see the earlier entry), and [*Dystrophaeus*](../../../genera/D/Dystrophaeus.yml) keeps its stage. Governs `stages: [Oxfordian, Kimmeridgian]` on [Tidwell](../../../stratigraphy/t/tidwell.yml), unchanged.
+
+**Evidence.**
+- litwin1998a, p. 309: "During this study we have documented palynomorph species no older than Kimmeridgian in the Tidwell Member in Utah".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Does the Tidwell Member reach the Kimmeridgian?
 
 *2026-10-21*
@@ -19,10 +32,10 @@
 
 ## References
 
+- `litwin1998a`: Litwin, R. J.; Turner, C. E.; Peterson, F. (1998). Palynological evidence on the age of the Morrison Formation, Western Interior U.S. In *The Upper Jurassic Morrison Formation: An Interdisciplinary Study (Carpenter, K.; Chure, D. J.; Kirkland, J. I., eds.)*, pp. 297-319.
 - `kowallis1998a`: Kowallis, B. J.; Christiansen, E. H.; Deino, A. L.; Peterson, F.; Turner, C. E.; Kunk, M. J.; Obradovich, J. D. (1998). The age of the Morrison Formation. *Modern Geology* 22: 235-260.
 
 ## Other references
 
-- `litwin1998a`: Litwin, R. J.; Turner, C. E.; Peterson, F. (1998). Palynological evidence on the age of the Morrison Formation, Western Interior U.S. In *The Upper Jurassic Morrison Formation: An Interdisciplinary Study (Carpenter, K.; Chure, D. J.; Kirkland, J. I., eds.)*, pp. 297-319.
 - `schudack1998a`: Schudack, M. E.; Turner, C. E.; Peterson, F. (1998). Biostratigraphy, paleoecology and biogeography of charophytes and ostracodes from the Upper Jurassic Morrison Formation, Western Interior, USA. In *The Upper Jurassic Morrison Formation: An Interdisciplinary Study (Carpenter, K.; Chure, D. J.; Kirkland, J. I., eds.)*, pp. 379-414.
 - `foster2016a`: Foster, J. R.; Irmis, R. B.; Trujillo, K. C.; McMullen, S. K.; Gillette, D. D. (2016). Dystrophaeus viaemalae Cope from the basal Morrison Formation of Utah: Implications for the origin of eusauropods in North America. *Journal of Vertebrate Paleontology, Program and Abstracts*: 138.

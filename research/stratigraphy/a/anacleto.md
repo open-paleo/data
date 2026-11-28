@@ -1,5 +1,18 @@
 # Anacleto
 
+## Can the Anacleto's C33r correlation be cited from its primary?
+
+*2026-11-28*
+
+**Conclusion.** Yes; Dingus and colleagues (2009) are the primary, and the stages stand. Their composite Auca Mahuevo section gives a long reversed zone at the base, which they correlate with C33r, the start of which approximates the base of the Campanian, and a normal zone above it. The choice of C33r over other reversed chrons rests on pollen ages from the Río Colorado near Neuquén that they cite from Heredia and Salgado (1999), as Dingus and colleagues' preliminary 2000 study did. Governs the Campanian on [Anacleto](../../../stratigraphy/a/anacleto.yml), unchanged.
+
+**Evidence.**
+- dingus2009a, p. 255: "Based on pollen from the Río Colorado Formation near Neuquén (e.g., Heredia and Salgado, 1999), our long reversed magnetozone at the base of the section is correlated to C33r of the Gradstein et al. (2004) GPTS."
+
+**Ruled out.** Nothing.
+
+**Open.** Legarreta and Gulisano (1989), as before.
+
 ## What do Hugo and Leanza (2001) and Garrido (2010) say about the age of the Anacleto?
 
 *2026-11-23*
@@ -20,6 +33,7 @@
 
 ## References
 
+- `dingus2009a`: Dingus, L.; Garrido, A. C.; Scott, G. R.; Chiappe, L. M.; Clarke, J.; Schmitt, J. G. (2009). The litho-, bio-, and magnetostratigraphy of titanosaurian nesting sites in the Anacleto Formation at Auca Mahuevo (Campanian, Neuquén Province, Argentina). In *Papers on Geology, Vertebrate Paleontology, and Biostratigraphy in Honor of Michael O. Woodburne (Albright, L. B., III, ed.)*, pp. 237-258.
 - `hugo2001a`: Hugo, C. A.; Leanza, H. A. (2001). Hoja Geológica 3969-IV, General Roca, provincias de Río Negro y Neuquén [Geological Sheet 3969-IV, General Roca, Río Negro and Neuquén provinces]. *Boletín del Instituto de Geología y Recursos Minerales, Servicio Geológico Minero Argentino* 308: 1-65.
 - `garrido2010a`: Garrido, A. C. (2010). Estratigrafía del Grupo Neuquén, Cretácico Superior de la Cuenca Neuquina (Argentina): nueva propuesta de ordenamiento litoestratigráfico [Stratigraphy of the Neuquén Group, Upper Cretaceous of the Neuquén Basin (Argentina): a new proposal for lithostratigraphic arrangement]. *Revista del Museo Argentino de Ciencias Naturales, Nueva Serie* 12(2): 121-177. doi:10.22179/REVMACN.12.239
 
@@ -30,4 +44,3 @@
 - `cazau1973a`: Cazau, L. B.; Uliana, M. A. (1973). El Cretácico superior continental de la Cuenca Neuquina [The continental Upper Cretaceous of the Neuquén Basin]. In *Actas del V Congreso Geológico Argentino*, pp. 131-163.
 - `legarreta1989a`: Legarreta, L.; Gulisano, C. A. (1989). Análisis estratigráfico secuencial de la Cuenca Neuquina (Triásico superior - Terciario inferior) [Sequential stratigraphic analysis of the Neuquén Basin (Upper Triassic - Lower Tertiary)]. In *Cuencas Sedimentarias Argentinas (Chebli, G.; Spalletti, L., eds.)*, pp. 221-243. Universidad Nacional de Tucumán, Tucumán.
 - `dingus2000a`: Dingus, L.; Clarke, J.; Scott, G. R.; Swisher, C. C., III; Chiappe, L. M.; Coria, R. A. (2000). Stratigraphy and magnetostratigraphic/faunal constraints for the age of sauropod embryo-bearing rocks in the Neuquén Group (Late Cretaceous, Neuquén Province, Argentina). *American Museum Novitates* 3290: 1-11.
-- `dingus2009a`: Dingus, L.; Garrido, A. C.; Scott, G. R.; Chiappe, L. M.; Clarke, J.; Schmitt, J. G. (2009). The litho-, bio-, and magnetostratigraphy of titanosaurian nesting sites in the Anacleto Formation at Auca Mahuevo (Campanian, Neuquén Province, Argentina). In *Papers on Geology, Vertebrate Paleontology, and Biostratigraphy in Honor of Michael O. Woodburne (Albright, L. B., III, ed.)*, pp. 237-258.

@@ -1,5 +1,18 @@
 # Arundel
 
+## Does Doyle (1992) date the Arundel?
+
+*2026-11-28*
+
+**Conclusion.** Yes, as middle Aptian, within the stages it holds. Doyle places two Arundel Clay localities in upper pollen Zone I and dates that zone middle Aptian by correlation with dated Egyptian sections, in his own voice. Frederickson and colleagues (2018) relay "late Aptian or (more probably) early Albian" for the Arundel Clay facies from earlier palynology and do no palynology of their own. Governs `stages` on [Arundel](../../../stratigraphy/a/arundel.yml), unchanged.
+
+**Evidence.**
+- doyle1992a, p. 342: "B. peroreticulatus from its type locality in upper Zone I (United Clay Mine, in the Arundel Clay)"; "upper Zone I lies well below the top of the Aptian—perhaps, considering that lower Zone I is probably also Aptian, in the middle Aptian".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## What do Carrano (2024) and Ostrom (1970) say about the age of the Arundel?
 
 *2026-11-23*
@@ -20,6 +33,7 @@
 
 ## References
 
+- `doyle1992a`: Doyle, J. A. (1992). Revised palynological correlations of the lower Potomac Group (USA) and the Cocobeach sequence of Gabon (Barremian-Aptian). *Cretaceous Research* 13(4): 337-349. doi:10.1016/0195-6671(92)90039-S
 - `carrano2024a`: Carrano, M. T. (2024). First definitive record of Acrocanthosaurus (Theropoda: Carcharodontosauridae) in the Lower Cretaceous of eastern North America. *Cretaceous Research* 157: 105814. doi:10.1016/j.cretres.2023.105814
 - `ostrom1970a`: Ostrom, J. H. (1970). Stratigraphy and paleontology of the Cloverly Formation (Lower Cretaceous) of the Bighorn Basin area, Wyoming and Montana. *Bulletin of the Peabody Museum of Natural History* 35: 1-234.
 
@@ -27,3 +41,4 @@
 
 - `brenner1963a`: Brenner, G. J. (1963). The spores and pollen of the Potomac Group of Maryland. *State of Maryland Board of Natural Resources, Department of Geology, Mines and Water Resources Bulletin* 27: 1-215.
 - `robbins1991a`: Robbins, E. I. (1991). Age of Early Cretaceous palynomorphs in the Muirkirk clay pit fossil locality (Prince Georges County, MD). *U.S. Geological Survey Open-File Report* 91-613.
+- `frederickson2018a`: Frederickson, J. A.; Lipka, T. R.; Cifelli, R. L. (2018). Faunal composition and paleoenvironment of the Arundel Clay (Potomac Formation; Early Cretaceous), Maryland, USA. *Palaeontologia Electronica* 21(2): 31A. doi:10.26879/847

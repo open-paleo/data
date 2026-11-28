@@ -1,5 +1,18 @@
 # Fleming Fjord
 
+## Does Müller and colleagues' (2005) late Carnian for the base stand on its own?
+
+*2026-11-28*
+
+**Conclusion.** No; the Carnian stays out. Answers the 2026-11-23 entry's Open line. Müller and colleagues, writing on the Mid-Norwegian shelf, give the Fleming Fjord's base no stage in their text; the only Carnian placement is their idealized chronostratigraphic chart, whose East Greenland column they base on Clemmensen (1980), Surlyk (1990), Seidler (2000) and Stemmerik (2001). Their Carnian correlation of the Edderfugledal Member with a Norwegian unit rests on facies. A chart relayed from other works is not a reading ([methods](../../methods.md)). Governs `stages: [Norian, Rhaetian]` on [Fleming Fjord](../../../stratigraphy/f/fleming-fjord.yml), unchanged.
+
+**Evidence.**
+- müller2005a, p. 169, Fig. 2 caption: "Chronostratigraphy in East Greenland is based on the work of Clemmensen (1980), Surlyk (1990), Seidler (2000b) and Stemmerik (2001)."
+
+**Ruled out.** - *Late Carnian, from the chart.* Relayed from other works.
+
+**Open.** Nothing.
+
 ## What do the cited works say about the age of the Fleming Fjord Group?
 
 *2026-11-23*
@@ -25,10 +38,13 @@
 
 ## References
 
+- `müller2005a`: Müller, R.; Nystuen, J. P.; Eide, F.; Lie, H. (2005). Late Permian to Triassic basin infill history and palaeogeography of the Mid-Norwegian shelf–East Greenland region. In *Onshore-Offshore Relationships on the North Atlantic Margin (Wandås, B. T. G. et al., eds.)*, pp. 165-189. Elsevier. doi:10.1016/S0928-8937(05)80048-7
 - `clemmensen2020a`: Clemmensen, L. B.; Kent, D. V.; Mau, M.; Mateus, O.; Milàn, J. (2020). Triassic lithostratigraphy of the Jameson Land basin (central East Greenland), with emphasis on the new Fleming Fjord Group. *Bulletin of the Geological Society of Denmark* 68: 95-132. doi:10.37570/bgsd-2020-68-05
 - `kent1996a`: Kent, D. V.; Clemmensen, L. B. (1996). Paleomagnetism and cycle stratigraphy of the Triassic Fleming Fjord and Gipsdalen Formations of East Greenland. *Bulletin of the Geological Society of Denmark* 42: 121-136.
 
 ## Other references
 
 - `clemmensen1980a`: Clemmensen, L. B. (1980). Triassic lithostratigraphy of East Greenland between Scoresby Sund and Kejser Franz Josephs Fjord. *Grønlands Geologiske Undersøgelse Bulletin* 139: 1-56. doi:10.34194/bullggu.v139.6681
-- `müller2005a`: Müller, R.; Nystuen, J. P.; Eide, F.; Lie, H. (2005). Late Permian to Triassic basin infill history and palaeogeography of the Mid-Norwegian shelf–East Greenland region. In *Onshore-Offshore Relationships on the North Atlantic Margin (Wandås, B. T. G. et al., eds.)*, pp. 165-189. Elsevier. doi:10.1016/S0928-8937(05)80048-7
+- `surlyk1990a`: Surlyk, F. (1990). Timing, style and sedimentary evolution of Late Palaeozoic-Mesozoic extensional basins of East Greenland. In *Tectonic Events Responsible for Britain's Oil and Gas Reserves*, pp. 107-125. doi:10.1144/GSL.SP.1990.055.01.05
+- `seidler2000a`: Seidler, L. (2000). Sedimentology and sequence stratigraphy of the Lower Triassic Wordie Creek Formation in northern Jameson Land, Scoresby Land and on Traill Ø, East Greenland. Ph.D. thesis.
+- `stemmerik2001a`: Stemmerik, L. (2001). Sequence stratigraphy of a low productivity carbonate platform succession: the Upper Permian Wegener Halvø Formation, Karstryggen Area, East Greenland. *Sedimentology* 48(1): 79-97. doi:10.1046/j.1365-3091.2001.00352.x

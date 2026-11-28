@@ -1,5 +1,18 @@
 # Farta Pão
 
+## Does Fürsich and colleagues (2009) credit the Freixial as a member of the Farta Pão?
+
+*2026-11-28*
+
+**Conclusion.** No; it adopts Schneider and colleagues' (2009) scheme and says so. Fürsich and colleagues write of the Sobral and Arranhó II members of the Farta Pao formation and credit their lithostratigraphy, figure included, to Schneider and colleagues; the Freixial appears only as a label in that figure, and the text never names it. Mateus and colleagues' (2017) credit to Fürsich and colleagues for the Freixial as a member is not borne out, and Schneider and colleagues, already cited, remain the source. Fürsich and colleagues are not cited on the unit. Governs nothing on [Farta Pão](../../../stratigraphy/f/farta-pão.yml).
+
+**Evidence.**
+- fürsich2009a, p. 163: "Lithostratigraphy of the Upper Jurassic rock succession of the Lusitanian Basin. Note that several of the stratigraphic units have not yet been formalized (modified from Schneider et al. 2009)".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## What do the cited works say about the meaning of the Farta Pão Formation and the age of its top member?
 
 *2026-11-23*
@@ -36,6 +49,7 @@
 
 ## References
 
+- `fürsich2009a`: Fürsich, F. T.; Werner, W.; Schneider, S. (2009). Autochthonous to parautochthonous bivalve concentrations within transgressive marginal marine strata of the Upper Jurassic of Portugal. *Palaeobiodiversity and Palaeoenvironments* 89(3-4): 161-190. doi:10.1007/s12549-009-0008-2
 - `schneider2009a`: Schneider, S.; Fürsich, F. T.; Werner, W. (2009). Sr-isotope stratigraphy of the Upper Jurassic of central Portugal (Lusitanian Basin) based on oyster shells. *International Journal of Earth Sciences* 98(8): 1949-1970. doi:10.1007/s00531-008-0359-3
 - `mateus2017a`: Mateus, O.; Dinis, J.; Cunha, P. P. (2017). The Lourinhã Formation: the Upper Jurassic to lowermost Cretaceous of the Lusitanian Basin, Portugal - landscapes where dinosaurs walked. *Ciências da Terra - Earth Sciences Journal* 19(1): 75-97. doi:10.21695/cterra/esj.v19i1.355
 - `wilson1988a`: Wilson, R. C. L. (1988). Mesozoic development of the Lusitanian basin, Portugal. *Revista de la Sociedad Geológica de España* 1(3-4): 393-407.

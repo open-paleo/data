@@ -1,5 +1,19 @@
 # Bajo Barreal
 
+## Does Clyde and colleagues' magnetostratigraphy add the Campanian?
+
+*2026-11-28*
+
+**Conclusion.** Yes; the stages become Cenomanian to Campanian, with a dispute. Answers the 2026-11-23 entry's Open line. Clyde and colleagues (2014) find a reverse-to-normal reversal in the uppermost Bajo Barreal near Sarmiento; since the Cretaceous Normal Superchron has no reversal younger than the Albian and ends at the Santonian–Campanian boundary, the reversal must be Campanian or younger, and they conclude that the formation there "ranges up to at least the Campanian". This is their own reading, and the formation running from its Cenomanian lower beds up to the Campanian carries the stages between. Against it, the formation's dated tuffs elsewhere are Cenomanian to Turonian: Martínez and colleagues (2016) at 95.8 to 91.0 Ma and Suárez and colleagues (2014) at 99.3 ± 0.7 Ma; the disagreement goes in the dispute. The genera of the formation carry Cenomanian–Turonian, and those without a dated level of their own are to be checked against the new range. Governs `stages` and the dispute on [Bajo Barreal](../../../stratigraphy/b/bajo-barreal.yml).
+
+**Evidence.**
+- clyde2014a, p. 298: "Our results indicate a reverse-to-normal polarity transition in the uppermost Bajo Barreal in the study area."
+- clyde2014a, p. 303: "the Bajo Barreal Formation in this area ranges up to at least the Campanian (i.e., <83.6 Ma)".
+
+**Ruled out.** Nothing.
+
+**Open.** Which of the formation's genera have a dated level of their own, and so keep Cenomanian–Turonian.
+
 ## Does Navarrete and colleagues' Coniacian date the formation?
 
 *2026-11-27*
@@ -43,6 +57,7 @@
 
 ## References
 
+- `clyde2014a`: Clyde, W. C.; Wilf, P.; Iglesias, A.; Slingerland, R. L.; Barnum, T.; Bijl, P. K.; Bralower, T. J.; Brinkhuis, H.; Comer, E. E.; Huber, B. T.; Ibañez-Mejia, M.; Jicha, B. R.; Krause, J. M.; Schueth, J. D.; Singer, B. S.; Raigemborn, M. S.; Schmitz, M. D.; Sluijs, A.; Zamaloa, M. C. (2014). New age constraints for the Salamanca Formation and lower Río Chico Group in the western San Jorge Basin, Patagonia, Argentina: implications for Cretaceous-Paleogene extinction recovery and land mammal age correlations. *Geological Society of America Bulletin* 126(3-4): 289-306. doi:10.1130/B30915.1
 - `navarrete2011a`: Navarrete, C.; Casal, G.; Martínez, R. (2011). Drusilasaura deseadensis gen. et sp. nov., un nuevo titanosaurio (Dinosauria-Sauropoda), de la Formación Bajo Barreal, Cretácico Superior del norte de Santa Cruz, Argentina [Drusilasaura deseadensis gen. et sp. nov., a New Titanosaur (Dinosauria-Sauropoda) of the Bajo Barreal Formation, Upper Cretaceous of North of Santa Cruz, Argentina]. *REVISTA BRASILEIRA DE PALEONTOLOGIA* 14(1): 1-14. doi:10.4072/rbp.2011.1.01
 - `martínez2016a`: Martínez, R. D. F.; Lamanna, M. C.; Novas, F. E.; Ridgely, R. C.; Casal, G. A.; Martínez, J. E.; Vita, J. R.; Witmer, L. M. (2016). A Basal Lithostrotian Titanosaur (Dinosauria: Sauropoda) with a Complete Skull: Implications for the Evolution and Paleobiology of Titanosauria. *PLOS ONE* 11(4): e0151661. doi:10.1371/journal.pone.0151661
 - `casal2015a`: Casal, G. A.; Allard, J. O.; Foix, N. (2015). Análisis estratigráfico y paleontológico del Cretácico Superior en la Cuenca del Golfo San Jorge: nueva unidad litoestratigráfica para el Grupo Chubut. *Revista de la Asociación Geológica Argentina* 72(1): 77-95.
@@ -50,4 +65,4 @@
 
 ## Other references
 
-- `clyde2014a`: Clyde, W. C.; Wilf, P.; Iglesias, A.; Slingerland, R. L.; Barnum, T.; Bijl, P. K.; Bralower, T. J.; Brinkhuis, H.; Comer, E. E.; Huber, B. T.; Ibañez-Mejia, M.; Jicha, B. R.; Krause, J. M.; Schueth, J. D.; Singer, B. S.; Raigemborn, M. S.; Schmitz, M. D.; Sluijs, A.; Zamaloa, M. C. (2014). New age constraints for the Salamanca Formation and lower Río Chico Group in the western San Jorge Basin, Patagonia, Argentina: implications for Cretaceous-Paleogene extinction recovery and land mammal age correlations. *Geological Society of America Bulletin* 126(3-4): 289-306. doi:10.1130/B30915.1
+- `suárez2014a`: Suárez, M.; Márquez, M.; De La Cruz, R.; Navarrete, C.; Fanning, M. (2014). Cenomanian-? early Turonian minimum age of the Chubut Group, Argentina: SHRIMP U–Pb geochronology. *Journal of South American Earth Sciences* 50: 67-74. doi:10.1016/j.jsames.2013.10.008

@@ -1,5 +1,18 @@
 # Chaochuan
 
+## Where was the 105 Ma date that Chen and colleagues (2013) relay measured?
+
+*2026-11-28*
+
+**Conclusion.** At Shanmen, Wenzhou, not in the Yongkang Basin. Xing and colleagues (1999) give Rb-Sr ages of 105.5 Ma for a basalt and 101.5 Ma for a rhyolite in the Chaochuan Formation there, from their own data; Xing and colleagues (2004) do not name the formation. No stage depends on it: the Albian it falls in is already carried. Governs the xing1999a citation on [Chaochuan](../../../stratigraphy/c/chaochuan.yml), with `stages` unchanged.
+
+**Evidence.**
+- xing1999a, p. 85: "In the Chaochuan Formation of Shanmen, Wenzhou, basalts have (⁸⁷Sr/⁸⁶Sr)ᵢ of 0.7081, εNd(t) of –9.76 (t=105.5 Ma), whereas rhyolites have (⁸⁷Sr/⁸⁶Sr)ᵢ of 0.7087, εNd(t) of –7.26 (t=101.5 Ma)."
+
+**Ruled out.** Nothing.
+
+**Open.** An isotopic age from the Chaochuan in the Yongkang Basin itself, as before.
+
 ## Does any work read give a lithology for the whole Chaochuan?
 
 *2026-11-27*
@@ -36,6 +49,7 @@
 
 ## References
 
+- `xing1999a`: Xing, G.; Yang, Z.; Tao, K. (1999). Sources of Cretaceous bimodal volcanic rocks in the coastal region of southeastern China: constraints of the Sr content and its isotopes. *Acta Geologica Sinica (English Edition)* 73(1): 84-92.
 - `chen2013a`: Chen, R.; Zheng, W.; Azuma, Y.; Shibata, M.; Lou, T.; Jin, Q.; Jin, X. (2013). A new nodosaurid ankylosaur from the Chaochuan Formation of Dongyang, Zhejiang Province, China. *Acta Geologica Sinica (English Edition)* 87(3): 658-671. doi:10.1111/1755-6724.12077
 - `ma2016a`: Ma, Z.; Li, J.; Zhang, Y.; Dong, S.; Song, C.; Li, Y. (2016). 浙江南部丽水盆地地层时代及构造演化 [Geochronological and structural constraints on the lithostratigraphic units of the Lishui Basin, southeastern China]. *Geology in China* 43(1): 56-71. doi:10.12029/gc20160103
 - `gale2020a`: Gale, A. S.; Mutterlose, J.; Batenburg, S.; Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Petrizzo, M. R. (2020). The Cretaceous Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 1023-1086. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00027-9
@@ -44,4 +58,4 @@
 
 - `luo2004a`: Luo, Y.; Yu, Y. (2004). 试论永康群时代及区域地层对比 [A tentative discussion on the age of the Yongkang Group and regional stratigraphic correlation]. *Geology in China* 31(4): 395-399. doi:10.12029/gc20040409
 - `cohen2013a`: Cohen, K. M.; Finney, S. C.; Gibbard, P. L.; Fan, J. X. (2013). The ICS International Chronostratigraphic Chart. *Episodes* 36(3): 199-204. doi:10.18814/epiiugs/2013/v36i3/002
-- `xing1999a`: Xing, G.; Yang, Z.; Tao, K. (1999). Sources of Cretaceous bimodal volcanic rocks in the coastal region of southeastern China: constraints of the Sr content and its isotopes. *Acta Geologica Sinica (English Edition)* 73(1): 84-92.
+- `xing2004a`: Xing, G.; Yang, Z.; Chen, R.; Shen, J.; Wei, N.; Zhou, Y. (2004). Three stages of Mesozoic bimodal igneous rocks and their tectonic implications on the continental margin of southeastern China. *Acta Geologica Sinica (English Edition)* 78(1): 27-39. doi:10.1111/j.1755-6724.2004.tb00672.x

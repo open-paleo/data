@@ -1,5 +1,18 @@
 # Lameta
 
+## Is Sahni and Bajpai (1991) the microfossil source for the Lameta's Maastrichtian?
+
+*2026-11-28*
+
+**Conclusion.** No. Sahni and Bajpai report no microfossils from the Lameta: their one Lameta age is "the Maastrichtian dinosaur fauna", with no basis given, and their ostracods, charophytes and palynology come from intertrappean beds, dated by works they relay. The Maastrichtian stands on the readings in the 2026-11-23 entry. Governs `stages: [Maastrichtian]` on [Lameta](../../../stratigraphy/l/lameta.yml), unchanged.
+
+**Evidence.**
+- sahni1991a, p. 180: "These Gondwanic elements are represented by the Maastrichtian dinosaur fauna, particularly sauropods from the infratrappean Lameta Formation".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## On what ground do Chatterjee's Santonian and Huene and Matley's stages stay out?
 
 *2026-11-27*
@@ -79,6 +92,7 @@ Supersedes the Maastrichtian the Sauropod Bed carried until 2026-10-06.
 
 ## References
 
+- `sahni1991a`: Sahni, A.; Bajpai, S. (1991). Eurasiatic elements in the Upper Cretaceous nonmarine biotas of peninsular India. *Cretaceous Research* 12(2): 177-183. doi:10.1016/S0195-6671(05)80023-0
 - `chatterjee1978a`: Chatterjee, S. (1978). Indosuchus and Indosaurus, Cretaceous carnosaurs from India. *Journal of Paleontology* 52(3): 570-580.
 - `huene1933a`: Huene, F. V.; Matley, C. A. (1933). The Cretaceous Saurischia and Ornithischia of the Central Provinces of India. *Palaeontologica Indica (New Series), Memoirs of the Geological Survey of India* 21(1): 1-74.
 - `jain1997a`: Jain, S. L.; Bandyopadhyay, S. (1997). New titanosaurid (Dinosauria: Sauropoda) from the Late Cretaceous of central India. *Journal of Vertebrate Paleontology* 17(1): 114-136. doi:10.1080/02724634.1997.10010958

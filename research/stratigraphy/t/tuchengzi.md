@@ -1,5 +1,19 @@
 # Tuchengzi
 
+## Where does Liu and colleagues' 156 Ma come from, and do Zhang and colleagues' dates widen the Tuchengzi?
+
+*2026-11-28*
+
+**Conclusion.** The 156 Ma is an inferred bound, and the Valanginian is held (user ruling). He and colleagues (1999), among the works Liu and colleagues (2012) credit, state that the formation lacks isotopic ages and infer a base of about 156 Ma from the units above and below; He and colleagues (1998) give the same figure without data. Neither is a reading, so the Oxfordian stays out. Zhang and colleagues (2009) date tuffs within the formation at 147.4 to 141.6 Ma near its base and in its lower member, Tithonian to Berriasian, and at 137.2 ± 6.7 Ma near its top at Sihetun, a sample that includes sedimentary zircons. Their range for the formation, 147 to 136 Ma, takes its young end from that sample and from a Luanping date in Zhang and colleagues (2005), not read; the Valanginian these would add waits on that paper. Governs `stages: [Tithonian, Berriasian]` on [Tuchengzi](../../../stratigraphy/t/tuchengzi.yml), and the absent Oxfordian and Valanginian; [*Chaoyangsaurus*](../../../genera/C/Chaoyangsaurus.yml) is unchanged.
+
+**Evidence.**
+- he1999a, p. 189: "土城子组目前缺乏同位素年龄数据,但可根据其上覆和下伏地层已有的年龄资料(表1) 推断燕辽地区土城子组底界大至为 156Ma" ["Isotopic age data are currently lacking for the Tuchengzi Formation, but from the existing age data for the overlying and underlying strata (Table 1) it can be inferred that in the Yanshan–Liaoning region the base of the Tuchengzi Formation is approximately 156 Ma", translated].
+- zhang2009d, p. 462, Table 1: "CD10 … Chengde lava-tuff bottom 146.5 ± 1.7"; "CY05 … Sihetun, Beipiao tuff top (upper part) 137.2 ± 6.7"; "BP01 … Batuyingzi tuff top of the first Member 141.6 ± 1.3".
+
+**Ruled out.** - *Oxfordian, from 156 Ma.* An inferred bound.
+
+**Open.** Zhang and colleagues (2005), the source of the Luanping date of 136.4 Ma, has not been read.
+
 ## What does Chang and colleagues (2009) date in the Tuchengzi?
 
 *2026-11-26*
@@ -34,6 +48,8 @@
 
 ## References
 
+- `he1999a`: He, Z.; Wang, Z.; Ren, J. (1999). [A preliminary study of the sedimentary characteristics and genetic mechanism of the frontal basins of the large Jurassic nappe belt in northern North China]. *Scientia Geologica Sinica* 34(2): 186-195.
+- `zhang2009d`: Zhang, H.; Wei, Z.; Liu, X.; Li, D. (2009). Constraints on the age of the Tuchengzi Formation by LA-ICP-MS dating in northern Hebei-western Liaoning, China. *Science in China Series D: Earth Sciences* 52(4): 461-470. doi:10.1007/s11430-009-0052-9
 - `chang2009a`: Chang, S. C.; Zhang, H.; Renne, P. R.; Fang, Y. (2009). High-precision 40Ar/39Ar age for the Jehol Biota. *Palaeogeography, Palaeoclimatology, Palaeoecology* 280: 94-104. doi:10.1016/j.palaeo.2009.06.021
 - `liu2012a`: Liu, Y. Q.; Kuang, H. W.; Jiang, X. J.; Peng, N.; Xu, H.; Sun, H. Y. (2012). Timing of the earliest known feathered dinosaurs and transitional pterosaurs older than the Jehol Biota. *Palaeogeography, Palaeoclimatology, Palaeoecology* 323-325: 1-12. doi:10.1016/j.palaeo.2012.01.017
 - `swisher2002a`: Swisher, C. C., III; Wang, X.; Zhou, Z.; Wang, Y.; Jin, F.; Zhang, J.; Xu, X.; Zhang, F.; Wang, Y. (2002). Further support for a Cretaceous age for the feathered-dinosaur beds of Liaoning, China: New 40Ar/39Ar dating of the Yixian and Tuchengzi Formations. *Chinese Science Bulletin* 47(2): 136-139.
@@ -43,3 +59,5 @@
 
 - `zhao1999a`: Zhao, X.; Cheng, Z.; Xu, X. (1999). The earliest ceratopsian from the Tuchengzi Formation of Liaoning, China. *Journal of Vertebrate Paleontology* 19(4): 681-691. doi:10.1080/02724634.1999.10011181
 - `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
+- `he1998b`: He, Z.; Li, J.; Niu, B.; Ren, J. (1998). [Late Jurassic intense thrusting–uplift event and sedimentary response in the Yanshan–Yinshan region]. *Geological Review* 44(4): 407-418.
+- `zhang2005a`: Zhang, H.; Yuan, H. L.; Hu, Z. C. (2005). [U-Pb zircon dating of the Mesozoic volcanic strata in Luanping of North Hebei and its significance]. *Earth Science (Journal of China University of Geosciences)* 30(6): 707-720.

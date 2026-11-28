@@ -1,5 +1,18 @@
 # Patuxent
 
+## Do Doyle (1992) and Zarra (1989) settle whether the Patuxent is early or late Aptian?
+
+*2026-11-28*
+
+**Conclusion.** No. Doyle names the Patuxent only as a formation of the Potomac Group in Maryland and assigns it no sample or age; his lower Zone I, "probably early Aptian", rests on samples he places in no formation. Zarra's report, as held, concerns wells in the Albemarle embayment of North Carolina and never mentions the Patuxent, Arundel or Potomac, so it may not be the work Stanford and colleagues (2011) cite. Governs `stages: [Aptian]` on [Patuxent](../../../stratigraphy/p/patuxent.yml), unchanged.
+
+**Evidence.**
+- doyle1992a, p. 338: "In Maryland three formations can be recognized: the sandy Patuxent Formation, the organic-rich Arundel Clay, and the heterogeneous Patapsco Formation".
+
+**Ruled out.** Nothing.
+
+**Open.** Whether the Patuxent's Aptian is early or late, as before; and whether Stanford and colleagues' Zarra (1989) is the report held.
+
 ## Does Stanford and colleagues' description cover the whole Patuxent?
 
 *2026-11-27*
@@ -38,6 +51,11 @@
 
 ## References
 
+- `doyle1992a`: Doyle, J. A. (1992). Revised palynological correlations of the lower Potomac Group (USA) and the Cocobeach sequence of Gabon (Barremian-Aptian). *Cretaceous Research* 13(4): 337-349. doi:10.1016/0195-6671(92)90039-S
 - `stanford2011a`: Stanford, R.; Weishampel, D. B.; Deleon, V. B. (2011). The First Hatchling Dinosaur Reported from the Eastern United States: Propanoplosaurus marylandicus (Dinosauria: Ankylosauria) from the Early Cretaceous of Maryland, U.S.A. *Journal of Paleontology* 85(5): 916-924. doi:10.1666/10-113.1
 - `d'emic2012a`: D'Emic, M. D.; Melstrom, K. M.; Eddy, D. R. (2012). Paleobiology and geographic range of the large-bodied Cretaceous theropod dinosaur Acrocanthosaurus atokensis. *Palaeogeography, Palaeoclimatology, Palaeoecology* 333-334: 13-23. doi:10.1016/j.palaeo.2012.03.003
 - `oreska2013a`: Oreska, M. P. J.; Carrano, M. T.; Dzikiewicz, K. M. (2013). Vertebrate paleontology of the Cloverly Formation (Lower Cretaceous), I: faunal composition, biogeographic relationships, and sampling. *Journal of Vertebrate Paleontology* 33(2): 264-292. doi:10.1080/02724634.2012.717567
+
+## Other references
+
+- `zarra1989a`: Zarra, L. (1989). Sequence stratigraphy and foraminiferal biostratigraphy for selected wells in the Albemarle Embayment, North Carolina. North Carolina Geological Survey, Raleigh.

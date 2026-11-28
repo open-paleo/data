@@ -1,5 +1,18 @@
 # Tendaguru
 
+## Does Zwierzycki (1914) date the Trigonia schwarzi Bed himself?
+
+*2026-11-28*
+
+**Conclusion.** Yes; the stages gain the Barremian (user ruling). Answers the 2026-11-23 entry's Open line. Zwierzycki dates the bed from its own cephalopods: most of its forms occur "both in the upper Valanginian and the Hauterivian", and "only the *Crioceras* forms and the *Hamulina* species would seem to point to a higher level, perhaps Barremian"; his overview table spans the bed across the Valanginian, Hauterivian and Barremian. The Barremian is a hedged reading of part of the fauna, which counts. No genus record comes from the bed. Governs `stages` on [Tendaguru](../../../stratigraphy/t/tendaguru.yml).
+
+**Evidence.**
+- zwierzycki1914a, p. 83: "In der Mehrzahl sind es Formen, die in anderen Gebieten sowohl im oberen Valengin wie im Hauterive heimisch sind. Nur die Crioceraten und die Hamulinen dürften für ein höheres Niveau, etwa Barrême, sprechen." ["The majority are forms that occur in other regions in both the upper Valanginian and the Hauterivian. Only the *Crioceras* forms and the *Hamulina* species would seem to point to a higher level, perhaps Barremian.", translated].
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Does Bussert and colleagues' "possibly Aptian" add the Aptian?
 
 *2026-11-27*
@@ -53,6 +66,7 @@
 
 ## References
 
+- `zwierzycki1914a`: Zwierzycki, J. (1914). Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika. *Archiv für Biontologie* 3(4): 7-96.
 - `bussert2009a`: Bussert, R.; Heinrich, W. D.; Aberhan, M. (2009). The Tendaguru Formation (Late Jurassic to Early Cretaceous, southern Tanzania): definition, palaeoenvironments, and sequence stratigraphy. *Fossil Record* 12(2): 141-174. doi:10.5194/fr-12-141-2009
 - `schrank2005a`: Schrank, E. (2005). Dinoflagellate cysts and associated aquatic palynomorphs from the Tendaguru Beds (Upper Jurassic–Lower Cretaceous) of southeast Tanzania. *Palynology* 29(1): 49-85. doi:10.1080/01916122.2005.9989604
 - `mannion2019a`: Mannion, P. D.; Upchurch, P.; Schwarz, D.; Wings, O. (2019). Taxonomic affinities of the putative titanosaurs from the Late Jurassic Tendaguru Formation of Tanzania: phylogenetic and biogeographic implications for eusauropod dinosaur evolution. *Zoological Journal of the Linnean Society* 185(3): 784-909. doi:10.1093/zoolinnean/zly068
@@ -60,4 +74,3 @@
 ## Other references
 
 - `dietrich1927a`: Dietrich, W. O. (1927). Das Alter der Trigonienschichten am Tendaguru. *Centralblatt für Mineralogie, Geologie und Paläontologie, Abteilung B* 1927(2): 59-64.
-- `zwierzycki1914a`: Zwierzycki, J. (1914). Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika. *Archiv für Biontologie* 3(4): 7-96.

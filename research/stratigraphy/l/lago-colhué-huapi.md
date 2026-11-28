@@ -1,5 +1,18 @@
 # Lago Colhué Huapi
 
+## Do Suárez and colleagues' dates bear on the Lago Colhué Huapi?
+
+*2026-11-28*
+
+**Conclusion.** Not directly. Suárez and colleagues (2014) never mention the Lago Colhué Huapi; they date tuffs of the Laguna Palacios at 97.6 ± 0.9 and 96.0 ± 0.9 Ma and of the Bajo Barreal at 99.3 ± 0.7 Ma. Where the Lago Colhué Huapi lies relative to the dated Laguna Palacios tuffs is not stated, and a date above a unit is a limit, not an age. The disagreement over the top of the group stays in the [Chubut](../../../stratigraphy/c/chubut.yml) dispute. Governs `stages` on [Lago Colhué Huapi](../../../stratigraphy/l/lago-colhué-huapi.yml), unchanged.
+
+**Evidence.**
+- suárez2014a, pp. 70–71: "Sample CH-8409 (45°26′34.1″-69°37′6.1″; 570 ma.s.l.; Fig. 4) from the Laguna Palacios Formation is from a white ash tuff".
+
+**Ruled out.** Nothing.
+
+**Open.** Where the Lago Colhué Huapi lies relative to the dated Laguna Palacios tuffs, as before.
+
 ## What do Casal and colleagues (2015) base the age of the Lago Colhué Huapi Formation on?
 
 *2026-11-23*
@@ -21,8 +34,5 @@
 
 ## References
 
-- `casal2015a`: Casal, G. A.; Allard, J. O.; Foix, N. (2015). Análisis estratigráfico y paleontológico del Cretácico Superior en la Cuenca del Golfo San Jorge: nueva unidad litoestratigráfica para el Grupo Chubut. *Revista de la Asociación Geológica Argentina* 72(1): 77-95.
-
-## Other references
-
 - `suárez2014a`: Suárez, M.; Márquez, M.; De La Cruz, R.; Navarrete, C.; Fanning, M. (2014). Cenomanian-? early Turonian minimum age of the Chubut Group, Argentina: SHRIMP U–Pb geochronology. *Journal of South American Earth Sciences* 50: 67-74. doi:10.1016/j.jsames.2013.10.008
+- `casal2015a`: Casal, G. A.; Allard, J. O.; Foix, N. (2015). Análisis estratigráfico y paleontológico del Cretácico Superior en la Cuenca del Golfo San Jorge: nueva unidad litoestratigráfica para el Grupo Chubut. *Revista de la Asociación Geológica Argentina* 72(1): 77-95.

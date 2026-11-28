@@ -1,5 +1,18 @@
 # Blackleaf
 
+## Does any Vaughn Member date reach the Turonian?
+
+*2026-11-28*
+
+**Conclusion.** No; the Blackleaf stays Albian–Cenomanian. Answers the 2026-11-23 entry's Open line. Zartman and colleagues (1995) date four porcellanites in the upper Vaughn Member at 96.9 to 95.4 Ma and, for the bed 25 m below the top, "a less precise interpretive age of 95–93 Ma", and conclude that the member is early to middle Cenomanian. The central value of that range, 94 Ma, is Cenomanian on the ICS chart v2024/12. [*Oryctodromeus*](../../../genera/O/Oryctodromeus.yml) keeps Cenomanian. Governs `stages: [Albian, Cenomanian]` on [Blackleaf](../../../stratigraphy/b/blackleaf.yml), unchanged.
+
+**Evidence.**
+- zartman1995a, p. B1: "These data substantiate an early to middle Cenomanian age for the Vaughn Member of the mostly continental Blackleaf Formation"; "A fourth determination, for a bed 80 ft (25 m) below the top of the Vaughn in the eastern Pioneer Mountains, provided a less precise interpretive age of 95–93 Ma".
+
+**Ruled out.** - *Turonian, from the 93 Ma end.* A date is placed by its central value.
+
+**Open.** Nothing.
+
 ## Does Tykoski and colleagues' (2023) paper date the Blackleaf?
 
 *2026-11-25*
@@ -32,10 +45,10 @@
 
 ## References
 
+- `zartman1995a`: Zartman, R. E.; Dyman, T. S.; Tysdal, R. G.; Pearson, R. C. (1995). U-Pb ages of volcanogenic zircon from porcellanite beds in the Vaughn Member of the mid-Cretaceous Blackleaf Formation, southwestern Montana. *U.S. Geological Survey Bulletin* 2113-B: 1-15.
 - `tykoski2023a`: Tykoski, R. S.; Contreras, D. L.; Noto, C. (2023). The first small-bodied ornithopod dinosaur from the Lewisville Formation (middle Cenomanian) of Texas. *Journal of Vertebrate Paleontology* 43(2). doi:10.1080/02724634.2023.2257238
 - `ullmann2011a`: Ullmann, P. V.; Varricchio, D.; Knell, M. J. (2011). Taphonomy and taxonomy of a vertebrate microsite in the mid-Cretaceous (Albian-Cenomanian) Blackleaf Formation, southwest Montana. *Historical Biology* 24(3): 311-328. doi:10.1080/08912963.2011.602405
 
 ## Other references
 
-- `zartman1995a`: Zartman, R. E.; Dyman, T. S.; Tysdal, R. G.; Pearson, R. C. (1995). U-Pb ages of volcanogenic zircon from porcellanite beds in the Vaughn Member of the mid-Cretaceous Blackleaf Formation, southwestern Montana. *U.S. Geological Survey Bulletin* 2113-B: 1-15.
 - `gale2020a`: Gale, A. S.; Mutterlose, J.; Batenburg, S.; Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Petrizzo, M. R. (2020). The Cretaceous Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 1023-1086. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00027-9

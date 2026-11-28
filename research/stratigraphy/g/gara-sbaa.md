@@ -1,5 +1,18 @@
 # Gara Sbaa
 
+## Does Martin and de Lapparent de Broin's late Albian–early Cenomanian date the Gara Sbaa?
+
+*2026-11-28*
+
+**Conclusion.** No. Martin and de Lapparent de Broin (2016) never name the Gara Sbaa; they place *Lavocatchampsa*, which has no record here, only in the Kem-Kem Beds at Oued Tal, at an unknown level, and give the beds a late Albian–early Cenomanian age without stating a basis beyond the traditional correlations of the Saharan Continental Intercalaire they relay. Governs `stages: [Cenomanian]` on [Gara Sbaa](../../../stratigraphy/g/gara-sbaa.yml), unchanged.
+
+**Evidence.**
+- martin2016a, p. e1211534-2: "The locality of OuedTal belongs to the Kem-Kem Beds Formation (Sereno et al., 1996)".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Does any record confuse the Gara Sbaa Formation with the Gara Sbaa Member of the Akrabou?
 
 *2026-11-27*
@@ -34,5 +47,6 @@
 
 ## References
 
+- `martin2016a`: Martin, J. E.; de Lapparent de Broin, F. (2016). A miniature notosuchian with multicuspid teeth from the Cretaceous of Morocco. *Journal of Vertebrate Paleontology* 36(6): e1211534. doi:10.1080/02724634.2016.1211534
 - `ibrahim2020a`: Ibrahim, N.; Sereno, P. C.; Varricchio, D. J.; Martill, D. M.; Dutheil, D. B.; Unwin, D. M.; Baidder, L.; Larsson, H. C. E.; Zouhri, S.; Kaoukaya, A. (2020). Geology and paleontology of the Upper Cretaceous Kem Kem Group of eastern Morocco. *ZooKeys* 928: 1-216. doi:10.3897/zookeys.928.47517
 - `sereno1996a`: Sereno, P. C.; Dutheil, D. B.; Iarochene, M.; Larsson, H. C. E.; Lyon, G. H.; Magwene, P. M.; Sidor, C. A.; Varricchio, D. J.; Wilson, J. A. (1996). Predatory Dinosaurs from the Sahara and Late Cretaceous Faunal Differentiation. *Science* 272(5264): 986-991. doi:10.1126/science.272.5264.986

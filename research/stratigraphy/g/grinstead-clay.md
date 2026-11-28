@@ -1,5 +1,18 @@
 # Grinstead Clay
 
+## What does Rawson and colleagues' (1978) Valanginian for the Grinstead Clay rest on?
+
+*2026-11-28*
+
+**Conclusion.** Only on where their correlation chart draws the unit. Answers the 2026-11-23 entry's Open line. The report's text names the Grinstead Clay without an age, dates the units around it late Valanginian from relayed palynology, one of them by personal communication, and calls its ties to the standard stages "very provisional". The Valanginian stays on Norman (2013), as before; Galton's (2009) credit to Rawson and colleagues adds no reading of its own. Governs `stages: [Valanginian]` on [Grinstead Clay](../../../stratigraphy/g/grinstead-clay.yml), unchanged.
+
+**Evidence.**
+- rawson1978a, p. 39: "Biostratigraphic correlation within these Purbeck/Wealden facies is effected principally by means of ostracod assemblage zones (e.g. Anderson 1967, 1973)"; "the tie lines with the standard stages on the main correlation chart are very provisional".
+
+**Ruled out.** - *Rawson and colleagues as a reading.* A chart position, and a bracket between units dated by relay.
+
+**Open.** Nothing.
+
 ## What do the cited works say about the age and position of the Grinstead Clay?
 
 *2026-11-23*
@@ -23,6 +36,7 @@
 
 ## References
 
+- `rawson1978a`: Rawson, P. F.; Curry, D.; Dilley, F. C.; Hancock, J. M.; Kennedy, W. J.; Neale, J. W.; Wood, C. J.; Worssam, B. C. (1978). A correlation of Cretaceous rocks in the British Isles. *Geological Society of London Special Report* 9: 1-70.
 - `norman2013a`: Norman, D. B. (2013). On the taxonomy and diversity of Wealden iguanodontian dinosaurs (Ornithischia: Ornithopoda). *Revue de Paléobiologie, Genève* 32(2): 385-404.
 - `drew1861a`: Drew, F. (1861). On the succession of beds in the "Hastings Sand" in the northern portion of the Wealden area. *Quarterly Journal of the Geological Society of London* 17: 271-286.
 - `austen2018a`: Austen, P. A.; Batten, D. J. (2018). English Wealden fossils: an update. *Proceedings of the Geologists' Association* 129(2): 171-201. doi:10.1016/j.pgeola.2018.02.007
@@ -30,4 +44,3 @@
 ## Other references
 
 - `galton2009a`: Galton, P. M. (2009). Notes on Neocomian (Lower Cretaceous) ornithopod dinosaurs from England - Hypsilophodon, Valdosaurus, "Camptosaurus", "Iguanodon" - and referred specimens from Romania and elsewhere. *Revue de Paléobiologie, Genève* 28(1): 211-273.
-- `rawson1978a`: Rawson, P. F.; Curry, D.; Dilley, F. C.; Hancock, J. M.; Kennedy, W. J.; Neale, J. W.; Wood, C. J.; Worssam, B. C. (1978). A correlation of Cretaceous rocks in the British Isles. *Geological Society of London Special Report* 9: 1-70.
