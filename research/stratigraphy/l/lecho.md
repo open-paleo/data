@@ -1,5 +1,19 @@
 # Lecho
 
+## Does `part: middle` fit the El Brete fossil level?
+
+*2026-11-28*
+
+**Conclusion.** Yes. Hendrickx and colleagues (2024) place the *Noasaurus* material, which lies among the *Saltasaurus* bones in the same quarry, in "the middle part of the Lecho Formation, 22 m above the base", following Bonaparte and colleagues (1977) and Powell (2003), and give the formation at El Brete as 37 m thick. Powell's 22 m above the base is therefore in the middle of the unit there, not low in it. Governs `location.part: middle` on [*Saltasaurus loricatus*](../../../genera/S/Saltasaurus.yml) and [*Noasaurus leali*](../../../genera/N/Noasaurus.yml), unchanged.
+
+**Evidence.**
+- hendrickx2024a, p. 6: "Stratigraphically, the *Noasaurus* material comes from the middle part of the Lecho Formation, 22 m above the base of the stratigraphic unit".
+- hendrickx2024a, p. 7: "In El Brete, the Lecho Formation is a 37-m thick layer".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Does the Campanian stand on the Lecho?
 
 *2026-11-25*
@@ -38,7 +52,12 @@
 
 ## References
 
+- `hendrickx2024a`: Hendrickx, C.; Cerroni, M. A.; Agnolín, F. L.; Catalano, S.; Ribeiro, C. F.; Delcourt, R. (2024). Osteology, relationship, and feeding ecology of the theropod dinosaur Noasaurus leali, from the Late Cretaceous of North-Western Argentina. *Zoological Journal of the Linnean Society* 202(4): zlae150. doi:10.1093/zoolinnean/zlae150
 - `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum* 111: 1-173.
 - `marquillas2005a`: Marquillas, R. A.; del Papa, C.; Sabino, I. F. (2005). Sedimentary aspects and paleoenvironmental evolution of a rift basin: Salta Group (Cretaceous–Paleogene), northwestern Argentina. *International Journal of Earth Sciences* 94: 94-113. doi:10.1007/s00531-004-0443-2
 - `montano2022a`: Montano, D.; Gasparrini, M.; Rohais, S.; Albert, R.; Gerdes, A. (2022). Depositional age models in lacustrine systems from zircon and carbonate U-Pb geochronology. *Sedimentology* 69: 2507-2534. doi:10.1111/sed.13000
-- `hendrickx2024a`: Hendrickx, C.; Cerroni, M. A.; Agnolín, F. L.; Catalano, S.; Ribeiro, C. F.; Delcourt, R. (2024). Osteology, relationship, and feeding ecology of the theropod dinosaur Noasaurus leali, from the Late Cretaceous of North-Western Argentina. *Zoological Journal of the Linnean Society* 202(4): zlae150. doi:10.1093/zoolinnean/zlae150
+
+## Other references
+
+- `powell1992a`: Powell, J. E. (1992). Osteologia de Saltasaurus loricatus (Sauropoda - Titanosauridae) del Cretácico Superior del noroeste Argentino [Osteology of Saltasaurus loricatus (Sauropoda - Titanosauridae) from the Upper Cretaceous of northwest Argentina]. In *Los Dinosaurios y su Entorno Biótico: Actas del Segundo Curso de Paleontología en Cuenca (Sanz, J. L.; Buscalioni, A. D., eds.)*, pp. 165-230. Instituto "Juan de Valdés", Cuenca.
+- `bonaparte1977a`: Bonaparte, J. F.; Salfity, J. A.; Bossi, G.; et al. (1977). Hallazgo de dinosaurios y aves cretácicas en la Formación Lecho de El Brete (Salta), próximo al límite con Tucumán [Discovery of Cretaceous dinosaurs and birds in the Lecho Formation of El Brete (Salta), near the border with Tucumán]. *Acta Geológica Lilloana* 14: 5-17.

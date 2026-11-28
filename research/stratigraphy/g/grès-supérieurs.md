@@ -1,5 +1,17 @@
 # Grès supérieurs
 
+## Which Hoffet (1937) is the regional geology the earlier entry means?
+
+*2026-11-28*
+
+**Conclusion.** Hoffet's "Note sur la géologie du Bas-Laos", not his paper on the brackish bivalves of Muong Phalane. Both appeared in 1937 in the same volume of the *Bulletin du Service Géologique de l'Indochine*; Allain and colleagues (2012), who cite "Hoffet 1937" for the Grès supérieurs' Early Cretaceous, list the geology note. The 2026-10-11 Open line's "Hoffet's regional geology (1933, 1937)" therefore names Hoffet (1933) and the geology note, which has not been read. Governs nothing on [Grès supérieurs](../../../stratigraphy/g/grès-supérieurs.yml).
+
+**Evidence.** None.
+
+**Ruled out.** Nothing.
+
+**Open.** Hoffet's 1937 geology note, where an erection or definition of the unit might be, has not been read.
+
 ## Can the Thai units Allain and colleagues correlate carry the Barremian for the Grès supérieurs?
 
 *2026-11-26*
@@ -60,3 +72,4 @@
 
 - `hoffet1937a`: Hoffet, J. H. (1937). Les lamellibranches saumâtres du Sénonien de Muong Phalane (Bas-Laos) [The brackish-water bivalves of the Senonian of Muong Phalane (Lower Laos)]. *Bulletin du Service Géologique de l'Indochine* 24: 4-25.
 - `hoffet1933a`: Hoffet, J. H. (1933). Étude géologique sur le centre de l'Indochine entre Tourane et le Mékong (Annam central et Bas-Laos) [Geological study of central Indochina between Tourane and the Mekong (central Annam and Lower Laos)]. *Bulletin du Service Géologique de l'Indochine* 20: 1-154.
+- `hoffet1937b`: Hoffet, J. H. (1937). Note sur la géologie du Bas-Laos [Note on the geology of Lower Laos]. *Bulletin du Service Géologique de l'Indochine* 24: 1-22.

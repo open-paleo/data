@@ -1,5 +1,17 @@
 # Valle de la Luna
 
+## Is Currie and colleagues' 217.0 ± 1.7 Ma a value from Shipman's thesis?
+
+*2026-11-28*
+
+**Conclusion.** No; the thesis does not print it. Shipman (2004), read for the 2026-10-21 entry, gives a 223 Ma date at 611 m in its section 1, credited to Currie and colleagues (2001), and its own 218.5 ± 1.7 Ma at 352 m in its section 3; neither is 217.0 Ma. Currie and colleagues (2009), whose authors include Shipman, credit their 217.0 ± 1.7 Ma to the thesis, so the figure is either a later recalculation by its author or an error in the 2009 paper, and the works read do not say which. The member's Norian does not depend on it, as the 2026-10-21 entry records. Governs nothing on [Valle de la Luna](../../../stratigraphy/v/valle-de-la-luna.yml).
+
+**Evidence.** None.
+
+**Ruled out.** Nothing.
+
+**Open.** Whether the 217.0 ± 1.7 Ma is a recalculation or an error.
+
 ## What carries the Valle de la Luna's Carnian?
 
 *2026-11-27*
