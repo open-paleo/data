@@ -1,5 +1,17 @@
 # Stormberg
 
+## Does the Stormberg take the Toarcian?
+
+*2026-11-28*
+
+**Conclusion.** Yes, to cover its child: the [Clarens](../../../stratigraphy/c/clarens.yml) now reaches the Toarcian (see [Clarens](../c/clarens.md)), and a parent's dating must cover its registered children. Governs `stages` on [Stormberg](../../../stratigraphy/s/stormberg.yml).
+
+**Evidence.** None.
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Does the Stormberg Group get an entry?
 
 *2026-11-27*

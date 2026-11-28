@@ -1,5 +1,19 @@
 # Kenton
 
+## Does Schudack and colleagues' biozone 4 sample lie in the Kenton Member?
+
+*2026-11-28*
+
+**Conclusion.** By position, yes, so the Kimmeridgian stays (user ruling). Answers the 2026-11-26 entry's Open line. Richmond and colleagues (2020) define the Kenton as the uppermost member of the Morrison in Oklahoma, from the top of the limestone–sandstone couplet capping the Boise Member, about 31 to 33 m above the base of the formation in their section north of Kenton, up to the K1 unconformity. Schudack and colleagues (1998) date a sample in the upper Morrison of their Kenton section "40 m above Bell Ranch Formation", about 10 m below the top of a section about 50 m thick (Fig. 2). Measured either way the sample falls in the member. That placement is this entry's own comparison: neither paper relates the two sections, which lie in different sections of the township grid, and Richmond and colleagues find no Bell Ranch above the Exeter in Oklahoma. [*Saurophaganax*](../../../genera/S/Saurophaganax.yml) keeps Kimmeridgian–Tithonian. Governs `stages: [Kimmeridgian, Tithonian]` on [Kenton](../../../stratigraphy/k/kenton.yml), unchanged.
+
+**Evidence.**
+- richmond2020a, p. 498: "The lower contact of the member is defined by the top of the regionally extensive lacustrine limestone/sandstone bed couplet. The upper member boundary is the K1 unconformity".
+- schudack1998a, p. 407: "Type level. Upper part of Morrison Formation, Kimmeridgian, biozone 4 (this paper), 40 m above Bell Ranch Formation (Kenton section)."
+
+**Ruled out.** - *Dropping the Kimmeridgian.* Both measures place the sample in the member.
+
+**Open.** A dated level tied to Richmond and colleagues' section, which would replace the comparison.
+
 ## Does the Kenton keep the Kimmeridgian?
 
 *2026-11-26*
@@ -52,6 +66,7 @@
 
 ## References
 
+- `richmond2020a`: Richmond, D. R.; Hunt, T. C.; Cifelli, R. L. (2020). Stratigraphy and sedimentology of the Morrison Formation in the western panhandle of Oklahoma with reference to the historical Stovall dinosaur quarries. *The Journal of Geology* 128: 477-515.
 - `schudack1998a`: Schudack, M. E.; Turner, C. E.; Peterson, F. (1998). Biostratigraphy, paleoecology and biogeography of charophytes and ostracodes from the Upper Jurassic Morrison Formation, Western Interior, USA. In *The Upper Jurassic Morrison Formation: An Interdisciplinary Study (Carpenter, K.; Chure, D. J.; Kirkland, J. I., eds.)*, pp. 379-414.
 - `chure1995a`: Chure, D. J. (1995). A reassessment of the gigantic theropod Saurophagus maximus from the Morrison Formation (Upper Jurassic) of Oklahoma, USA. In *Sixth Symposium on Mesozoic Terrestrial Ecosystems and Biota, Short Papers (Sun, A.; Wang, Y., eds.)*, pp. 103-106. China Ocean Press, Beijing.
 - `chure2000a`: Chure, D. J. (2000). A new species of Allosaurus from the Morrison Formation of Dinosaur National Monument (UT-CO) and a revision of the theropod family Allosauridae. Doctoral thesis, Columbia University.
@@ -64,4 +79,3 @@
 
 - `kowallis2007a`: Kowallis, B. J.; Britt, B. B.; Greenhalgh, B. W.; Sprinkel, D. A. (2007). New U-Pb zircon ages from an ash bed in the Brushy Basin Member of the Morrison Formation near Hanksville, Utah. In *Central Utah: diverse geology of a dynamic landscape (Willis, G. C.; Hylland, M. D.; Clark, D. L.; Chidsey, T. C., Jr., eds.)*, pp. 75-80.
 - `stovall1938a`: Stovall, J. W. (1938). The Morrison of Oklahoma and its dinosaurs. *Journal of Geology* 46: 583-600.
-- `richmond2020a`: Richmond, D. R.; Hunt, T. C.; Cifelli, R. L. (2020). Stratigraphy and sedimentology of the Morrison Formation in the western panhandle of Oklahoma with reference to the historical Stovall dinosaur quarries. *The Journal of Geology* 128: 477-515.

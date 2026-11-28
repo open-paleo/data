@@ -1,5 +1,20 @@
 # Andakhuduk
 
+## Does Krassilov's (1982) Aptian join the Andakhuduk?
+
+*2026-11-28*
+
+**Conclusion.** Yes; the stages become Hauterivian to Aptian, and the dispute records it. Supersedes the 2026-11-26 entry, which dropped the Aptian until Krassilov was read. Krassilov assigns his *Baierella hastata*–*Araucaria mongolica* plant zone, which takes in the Anda-Khuduk localities, to the Aptian in his own voice, from its comparison with dated Aptian floras of the Bureya basin and Primorye; "provisional" qualifies his zonation as a whole, not the stage. Jerzykiewicz and Russell (1991) accept his age, so it counts once. [*Psittacosaurus amitabha*](../../../genera/P/Psittacosaurus.yml), with no stage reading of its own, takes the formation's range. Governs `stages: [Hauterivian, Barremian, Aptian]` and the dispute on [Andakhuduk](../../../stratigraphy/a/andakhuduk.yml), and the stages of *P. amitabha*.
+
+**Evidence.**
+- krassilov1982a, p. 1: "Zones (1) and (2) are assigned to the Neocomian, (3) and (4) to the Aptian. These age assignments essentially agree with the invertebrate data."
+- krassilov1982a, p. ? (Phytostratigraphy; no folio printed): zone (3) "includes localities of the Shin-Khuduk — Anda-Khuduk level"; "Baierella hastata is closely related to B. uninervis (SAMYL.) KRASSIL. from the Tschemchuco (Aptian) beds of the Bureja basin".
+- jerzykiewicz1991a, p. 350: "an Aptian age, suggested by similarities in plant megafossils to dated remains in eastern Siberia (Krassilov, 1982), is accepted here".
+
+**Ruled out.** Nothing.
+
+**Open.** Which reading holds; the invertebrate and plant datings have not been reconciled by any work read.
+
 ## Does Berkey and Morris (1927) name the formation?
 
 *2026-11-27*
@@ -81,15 +96,15 @@
 
 ## References
 
+- `krassilov1982a`: Krassilov, V. (1982). Early Cretaceous flora of Mongolia. *Palaeontographica Abteilung B* 181: 1-43.
+- `jerzykiewicz1991a`: Jerzykiewicz, T.; Russell, D. A. (1991). Late Mesozoic stratigraphy and vertebrates of the Gobi Basin. *Cretaceous Research* 12(4): 345-377. doi:10.1016/0195-6671(91)90015-5
 - `berkey1927a`: Berkey, C. P.; Morris, F. K. (1927). Geology of Mongolia. American Museum of Natural History, New York.
 - `sinitsa1993a`: Sinitsa, S. M. (1993). Jurassic and Lower Cretaceous of Central Mongolia. *Trudy Sovmestnaya Rossiisko-Mongol'skaya Paleontologicheskaya Ekspeditsiya* 42: 1-236.
 - `khand2000a`: Khand, Y.; Badamgarav, D.; Ariunchimeg, Y.; Barsbold, R. (2000). Cretaceous System in Mongolia and its depositional environments. In *Cretaceous Environments of Asia (Okada, H.; Mateer, N. J., eds). Developments in Palaeontology and Stratigraphy 17*, pp. 49-79. Elsevier, Amsterdam.
-- `jerzykiewicz1991a`: Jerzykiewicz, T.; Russell, D. A. (1991). Late Mesozoic stratigraphy and vertebrates of the Gobi Basin. *Cretaceous Research* 12(4): 345-377. doi:10.1016/0195-6671(91)90015-5
 - `napoli2019a`: Napoli, J. G.; Hunt, T.; Erickson, G. M.; Norell, M. A. (2019). Psittacosaurus amitabha, a new species of ceratopsian dinosaur from the Ondai Sayr Locality, Central Mongolia. *American Museum Novitates* 3932: 1-36. doi:10.1206/3932.1
 
 ## Other references
 
 - `vasil'ev1959a`: Vasil'ev, V. G.; Volkhonin, V. S.; Grishin, G. L.; Ivanov, A. Kh.; Marinov, I. A.; Mokshantsev, K. B. (1959). Geologicheskoye stroyenie Mongolskoy Narodnoy Republiki (stratigrafia i tektonika) [Geological structure of the People's Republic of Mongolia (stratigraphy and tectonics)]. Gostoptekhizdat, Leningrad.
 - `shuvalov1975a`: Shuvalov, V. F. (1975). Stratigrafia mezozoya tsentralnoy Mongolii [Mesozoic stratigraphy of central Mongolia]. In *Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)*, pp. 50-112.
-- `krassilov1982a`: Krassilov, V. (1982). Early Cretaceous flora of Mongolia. *Palaeontographica Abteilung B* 181: 1-43.
 - `shuvalov1980a`: Shuvalov, V. F. (1980). The Jurassic and Lower Cretaceous lacustrine deposits of the East Gobi and distribution of associated fossil fauna and flora. In *The Limnobiosis of the Ancient Lake Basins of Eurasia (Martinson, G. G., ed.)*, pp. 91-118. Nauka, Leningrad.

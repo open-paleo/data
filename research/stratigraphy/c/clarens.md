@@ -1,5 +1,20 @@
 # Clarens
 
+## Do Jourdan and colleagues' lava ages restore the Clarens's Toarcian, and does Knoll give a Sinemurian?
+
+*2026-11-28*
+
+**Conclusion.** The Toarcian returns; the Sinemurian does not. Supersedes the 2026-11-27 entry on both. Sciscio and colleagues (2017) argue in their own voice that the topmost Clarens, interbedded with the lowest lavas, is as old as they are. Jourdan and colleagues (2007), now read, date the lowest flow of the Roma section, which rests on the Clarens, at 181.0 ± 2.0 Ma, Toarcian on the ICS chart v2024/12; the "183±1.0 Ma" Sciscio and colleagues cite to them is not in the paper, but it too falls in the Toarcian. Knoll (2005) makes the lower Clarens "essentially Sinemurian" with no evidence from the formation itself, between a Hettangian upper Elliot and the overlying basalts, which is a bracket, not an age. [*Heterodontosaurus tucki*](../../../genera/H/Heterodontosaurus.yml), [*Geranosaurus atavus*](../../../genera/G/Geranosaurus.yml) and [*Gigantoscelus molengraaffi*](../../../genera/G/Gigantoscelus.yml), with no stage reading of their own, take the formation's range. Governs `stages: [Pliensbachian, Toarcian]` on [Clarens](../../../stratigraphy/c/clarens.yml) and the stages of the three genera.
+
+**Evidence.**
+- sciscio2017a, accepted manuscript, p. 7: "Given the intercalation of the uppermost Clarens Formation with the lowermost lava flows, it is conservative to assume that at least the topmost section of the Clarens Formation is contemporaneous with the lowermost KLIP age."
+- jourdan2007b, p. 200: "ROM-01 is the lowermost flow on the Roma section and this flow lies on the underlying Clarens Sandstone"; Table 2: ROM-01, plateau age "181.0 ± 2.0" Ma.
+- knoll2005a, p. 87: "The lowest horizon of the Clarens Formation (inclusive of the “Lower Clarens Formation”) would be essentially Sinemurian. The poorly fossiliferous uppermost Clarens Formation, which is overlain by basalts of the Drakensberg Group, would therefore correspond to the Pliensbachian (fig. 4)."
+
+**Ruled out.** - *Sinemurian, from Knoll (2005).* Inferred between the units above and below.
+
+**Open.** A dated sample from the base of the Clarens, as before.
+
 ## Which of the Clarens's stages rest on a reading?
 
 *2026-11-27*
@@ -112,9 +127,11 @@
 
 ## References
 
+- `sciscio2017a`: Sciscio, L.; de Kock, M.; Bordy, E. M.; Knoll, F. (2017). Magnetostratigraphy across the Triassic-Jurassic boundary in the main Karoo Basin. *Gondwana Research* 51: 177-192. doi:10.1016/j.gr.2017.07.009
+- `jourdan2007b`: Jourdan, F.; Féraud, G.; Bertrand, H.; Watkeys, M. K.; Renne, P. R. (2007). Distinct brief major events in the Karoo large igneous province clarified by new 40Ar/39Ar ages on the Lesotho basalts. *Lithos* 98(1): 195-209.
+- `knoll2005a`: Knoll, F. (2005). The tetrapod fauna of the Upper Elliot and Clarens formations in the main Karoo Basin (South Africa and Lesotho). *Bulletin de la Société géologique de France* 176: 81-91. doi:10.2113/176.1.81
 - `bordy2020a`: Bordy, E. M.; Abrahams, M.; Sharman, G. R.; Viglietti, P. A.; Benson, R. B. J.; McPhee, B. W.; Barrett, P. M.; Sciscio, L.; Condon, D.; Mundil, R.; Rademan, Z.; Jinnah, Z.; Clark, J. M.; Suarez, C. A.; Chapelle, K. E. J.; Choiniere, J. N. (2020). A chronostratigraphic framework for the upper Stormberg Group: implications for the Triassic-Jurassic boundary in southern Africa. *Earth-Science Reviews* 203: 103120. doi:10.1016/j.earscirev.2020.103120
 - `sereno2012a`: Sereno, P. C. (2012). Taxonomy, morphology, masticatory function and phylogeny of heterodontosaurid dinosaurs. *ZooKeys* 226: 1-225. doi:10.3897/zookeys.226.2840
-- `sciscio2017a`: Sciscio, L.; de Kock, M.; Bordy, E. M.; Knoll, F. (2017). Magnetostratigraphy across the Triassic-Jurassic boundary in the main Karoo Basin. *Gondwana Research* 51: 177-192. doi:10.1016/j.gr.2017.07.009
 - `olsen1984a`: Olsen, P. E.; Galton, P. M. (1984). A review of the reptile and amphibian assemblages from the Stormberg of southern Africa, with special emphasis on the footprints and the age of the Stormberg. *Palaeontologia Africana* 25: 87-110.
 - `norman2011a`: Norman, D. B.; Crompton, A. W.; Butler, R. J.; Porro, L. B.; Charig, A. J. (2011). The Lower Jurassic ornithischian dinosaur Heterodontosaurus tucki Crompton & Charig, 1962: cranial anatomy, functional morphology, taxonomy, and relationships. *Zoological Journal of the Linnean Society*: 182-276. doi:10.1111/j.1096-3642.2011.00697.x
 - `hesselbo2020a`: Hesselbo, S. P.; Ogg, J. G.; Ruhl, M.; Hinnov, L. A.; Huang, C. J. (2020). The Jurassic Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 955-1021. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00026-7
@@ -131,5 +148,3 @@
 
 - `jourdan2005a`: Jourdan, F.; Féraud, G.; Bertrand, H.; Kampunzu, A. B.; Tshoso, G.; Watkeys, M. K. (2005). Karoo large igneous province: brevity, origin, and relation to mass extinction questioned by new 40Ar/39Ar age data. *Geology* 33: 745-748.
 - `jourdan2007a`: Jourdan, F.; Féraud, G.; Bertrand, H.; Watkeys, M. K. (2007). From flood basalts to the inception of oceanization: example from the 40Ar/39Ar high-resolution picture of the Karoo large igneous province. *Geochemistry, Geophysics, Geosystems* 8(2): Q02002. doi:10.1029/2006GC001392
-- `knoll2005a`: Knoll, F. (2005). The tetrapod fauna of the Upper Elliot and Clarens formations in the main Karoo Basin (South Africa and Lesotho). *Bulletin de la Société géologique de France* 176: 81-91. doi:10.2113/176.1.81
-- `jourdan2007b`: Jourdan, F.; Féraud, G.; Bertrand, H.; Watkeys, M. K.; Renne, P. R. (2007). Distinct brief major events in the Karoo large igneous province clarified by new 40Ar/39Ar ages on the Lesotho basalts. *Lithos* 98(1): 195-209.

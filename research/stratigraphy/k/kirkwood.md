@@ -1,5 +1,21 @@
 # Kirkwood
 
+## Does McMillan (2003) date the Kirkwood or the Valanginian of its Algoa Basin genera?
+
+*2026-11-28*
+
+**Conclusion.** No; the 2026-11-27 hold stands. McMillan gives the Kirkwood no age in his text. He dates the base of the overlying Sundays River Formation, which he finds conformable on the Kirkwood over most of the onshore Algoa Basin, as "at oldest" mid-Valanginian from its foraminifera, which limits the top of the Kirkwood without dating it. His Fig. 4 labels the Kirkwood in borehole CO 1/67 "? EARLY VALANGINIAN" with no basis stated, and the Portlandian he gives the Colchester Member near the base of the formation comes from his own unpublished report of 1980. The Valanginian of the four genera still waits on McLachlan and McMillan (1976). Governs the stages of [Kirkwood](../../../stratigraphy/k/kirkwood.yml) and its Algoa Basin genera, unchanged.
+
+**Evidence.**
+- mcmillan2003a, p. 27: the lowest Sundays River assemblages "suggest that the Formation at oldest is of mid-Valanginian age".
+- mcmillan2003a, p. 12: over most of the onshore Algoa Basin "the Kirkwood–Sundays River formational boundary is conformable".
+- mcmillan2003a, p. 10, Fig. 4: "? EARLY VALANGINIAN" beside the Kirkwood in CO 1/67.
+
+**Ruled out.** - *Valanginian, from the overlying Sundays River.* A limit on the top, not an age.
+- *The Fig. 4 label.* A figure label with no stated basis.
+
+**Open.** McLachlan and McMillan (1976), and McMillan's 1980 report on the Colchester Member, have not been read.
+
 ## Do the Kirkwood's genera keep the Valanginian?
 
 *2026-11-27*
@@ -54,6 +70,7 @@
 
 ## References
 
+- `mcmillan2003a`: McMillan, I. K. (2003). The Foraminifera of the Late Valanginian to Hauterivian (Early Cretaceous) Sundays River Formation of the Algoa Basin, Eastern Cape Province, South Africa. *Annals of the South African Museum* 106: 1-274.
 - `forster2023a`: Forster, C. A.; de Klerk, W. J.; Poole, K. E.; Chinsamy-Turan, A.; Roberts, E. M.; Ross, C. F. (2023). Iyuku raathi, a new iguanodontian dinosaur from the Early Cretaceous Kirkwood Formation, South Africa. *The Anatomical Record* 306(7): 1762-1803. doi:10.1002/ar.25038
 - `deklerk2000a`: de Klerk, W. J.; Forster, C. A.; Sampson, S. D.; Chinsamy, A.; Ross, C. F. (2000). A new coelurosaurian dinosaur from the Early Cretaceous of South Africa. *Journal of Vertebrate Paleontology* 20(2): 324-332. doi:10.1671/0272-4634(2000)020[0324:ancdft]2.0.co;2
 - `muir2017b`: Muir, R. A.; Bordy, E. M.; Reddering, J. S. V.; Viljoen, J. H. A. (2017). Lithostratigraphy of the Kirkwood Formation (Uitenhage Group), including the Bethelsdorp, Colchester and Swartkops Members, South Africa. *South African Journal of Geology* 120(2): 281-293. doi:10.25131/gssajg.120.2.281
@@ -68,4 +85,4 @@
 - `dingle1983a`: Dingle, R. V.; Siesser, W. G.; Newton, A. R. (1983). Mesozoic and Tertiary Geology of Southern Africa. Balkema, Rotterdam.
 - `galton1981a`: Galton, P. M.; Coombs, W. P. Jr. (1981). Paranthodon africanus (Broom) a stegosaurian dinosaur from the Lower Cretaceous of South Africa. *Geobios* 14(3): 299-309. doi:10.1016/S0016-6995(81)80177-5
 - `mclachlan1976a`: McLachlan, I. R.; McMillan, I. K. (1976). Review and stratigraphic significance of southern Cape Mesozoic palaeontology. *Transactions of the Geological Society of South Africa* 79: 197-212.
-- `mcmillan2003a`: McMillan, I. K. (2003). The Foraminifera of the Late Valanginian to Hauterivian (Early Cretaceous) Sundays River Formation of the Algoa Basin, Eastern Cape Province, South Africa. *Annals of the South African Museum* 106: 1-274.
+- `mcmillan1980a`: McMillan, I. K. (1980). The foraminifera of the latest Jurassic (Portlandian) Colchester Shale Member of the Uitenhage Trough, onshore Algoa Basin, South Africa. SOEKOR unpublished report.

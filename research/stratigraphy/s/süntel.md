@@ -1,5 +1,20 @@
 # Süntel
 
+## Does Gramann and colleagues' (1997) correlation carry the Süntel into the Tithonian?
+
+*2026-11-28*
+
+**Conclusion.** No; it stays Kimmeridgian. Answers the 2026-11-26 entry's Open line. Gramann and colleagues treat the interval as the lithostratigraphic "Kimmeridge", which Zuo and colleagues (2017) equate with the Süntel. They place most of it in the Eudoxus Zone of the Kimmeridgian and put the Kimmeridgian–Tithonian boundary, marked approximately by the appearance of *Gravesia*, at the base of the overlying Gigas-Schichten, which they give as Tithonian. Governs `stages: [Kimmeridgian]` on [Süntel](../../../stratigraphy/s/süntel.yml), unchanged.
+
+**Evidence.**
+- zuo2017a, pp. 2–3: the Süntel "Formation, which is equivalent to the 'Kimmeridge' in older literature (Hoyer 1965; Gramann et al. 1997; Schweigert 1999), is subdivided into the Lower, Middle and Upper Süntel".
+- gramann1997a, p. 228: "Derzeit ist zu vermuten, daß der Hauptanteil dieser Schichten der Eudoxus-Zone des Kimmeridgium angehört." ["At present it may be supposed that the greater part of these beds belongs to the Eudoxus Zone of the Kimmeridgian.", translated]; "Das Erscheinen der Gattung *Gravesia* belegt näherungsweise die Grenze Kimmeridgium/Tithonium im Niedersächsischen Becken." ["The appearance of the genus *Gravesia* marks approximately the Kimmeridgian/Tithonian boundary in the Lower Saxony Basin.", translated].
+- gramann1997a, p. 166: the "*Gigas*-Schichten", "which are Tithonian in age".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Does the Süntel reach the Tithonian?
 
 *2026-11-26*

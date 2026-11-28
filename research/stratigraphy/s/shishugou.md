@@ -1,5 +1,19 @@
 # Shishugou
 
+## Do Brusatte and colleagues (2010) or Zhao and colleagues (2010) give the *Monolophosaurus* Bathonian?
+
+*2026-11-28*
+
+**Conclusion.** No; the Shishugou stays Callovian to Oxfordian. Both papers give the formation only as "Middle Jurassic", after Eberth and colleagues (2001), and use "Bathonian" only for English units. Brusatte and colleagues' finer age for [*Monolophosaurus*](../../../genera/M/Monolophosaurus.yml), "no younger than late Callovian", is a personal communication from Eberth, and an upper limit. Governs `stages: [Callovian, Oxfordian]` on [Shishugou](../../../stratigraphy/s/shishugou.yml) and *Monolophosaurus*, unchanged.
+
+**Evidence.**
+- brusatte2010b, p. 575: "Monolophosaurus is regarded as no younger than late Callovian (D. A. Eberth, Royal Tyrrell Museum of Palaeontology, Drumheller, Alberta, Canada, pers. comm., 2009)."
+- zhao2010a, p. 14: "Locality and horizon. Middle Jurassic Shishugou Formation (Eberth et al. 2001)".
+
+**Ruled out.** - *A late Callovian ceiling.* A personal communication, and a limit.
+
+**Open.** Chen (1985) and Chen (1996), the remaining sources Eberth and colleagues cite for the Bathonian, have not been read.
+
 ## Does the Shishugou keep the Bathonian?
 
 *2026-11-27*
@@ -53,6 +67,8 @@
 
 ## References
 
+- `brusatte2010b`: Brusatte, S.; Benson, R. B. J.; Zhao, X.-J.; Currie, P. J. (2010). The skull of Monolophosaurus jiangi (Dinosauria: Theropoda) and its implications for early theropod phylogeny and evolution. *Zoological Journal of the Linnean Society* 158: 573-607.
+- `zhao2010a`: Zhao, X.-J.; Benson, R. B. J.; Brusatte, S. L.; Currie, P. J. (2010). The postcranial skeleton of Monolophosaurus jiangi (Dinosauria: Theropoda) from the Middle Jurassic of Xinjiang, China, and a review of Middle Jurassic Chinese theropods. *Geological Magazine* 147: 13-27.
 - `eberth2001a`: Eberth, D. A.; Brinkman, D. B.; Chen, P. J.; Yuan, F. T.; Wu, S. Z.; Li, G.; Cheng, X. S. (2001). Sequence stratigraphy, paleoclimate patterns, and vertebrate fossil preservation in Jurassic–Cretaceous strata of the Junggar Basin, Xinjiang Autonomous Region, People's Republic of China. *Canadian Journal of Earth Sciences* 38(12): 1627-1644. doi:10.1139/e01-067
 - `vincent2001a`: Vincent, S. J.; Allen, M. B. (2001). Sedimentary record of Mesozoic intracontinental deformation in the eastern Junggar Basin, northwest China: Response to orogeny at the Asian margin. In *Paleozoic and Mesozoic Tectonic Evolution of Central Asia: From Continental Assembly to Intracontinental Deformation (Hendrix, M. S.; Davis, G. A., eds.)*, pp. 341-360.
 - `moore2018a`: Moore, A. J.; Mo, J.; Clark, J. M.; Xu, X. (2018). Cranial anatomy of Bellusaurus sui (Dinosauria: Eusauropoda) from the Middle-Late Jurassic Shishugou Formation of northwest China and a review of sauropod cranial ontogeny. *PeerJ* 6. doi:10.7717/peerj.4881

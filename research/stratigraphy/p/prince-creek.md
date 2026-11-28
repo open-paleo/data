@@ -1,5 +1,20 @@
 # Prince Creek
 
+## Do Frederiksen's pollen reports restore the Prince Creek's Campanian and Paleocene?
+
+*2026-11-28*
+
+**Conclusion.** Yes to both; the formation becomes Campanian to Danian, Late Cretaceous to Paleocene. Supersedes the 2026-11-27 entry. Frederiksen and McIntyre (2000) date the Kogosukruk Tongue of the Prince Creek on the Colville River from their own pollen, its lower part mid(?)-upper Campanian and its upper part upper Maastrichtian. Frederiksen and colleagues (1996) date the coal-bearing beds at Sagwon Bluffs "Paleocene and probably lower Paleocene", as the Sagwon Member of the Sagavanirktok; Mull and colleagues (2003), who revised the Prince Creek, put "the underlying coal-bearing rocks in the southern part of the Sagwon Bluffs" in its upper part. Read at their source, the Campanian and the early Paleocene are both readings of Prince Creek rock, and the early Paleocene is the Danian. The "late(?) Paleocene" of the youngest Sagwon section stays out, since Mull and colleagues do not move those beds. The Prince Creek genera carry stages of their own. Governs `period: [Late Cretaceous, Paleocene]` and `stages: [Campanian, Maastrichtian, Danian]` on [Prince Creek](../../../stratigraphy/p/prince-creek.yml).
+
+**Evidence.**
+- frederiksen2000a, p. 11, Fig. 5: the chronostratigraphy column gives "MID(?)-UPPER CAMPANIAN" for the lower part of the Kogosukruk Tongue and "UPPER MAASTRICHTIAN" for its upper part.
+- frederiksen1996a, p. 19: the samples from Section B2 "were Paleocene and probably lower Paleocene".
+- mull2003a, p. 35: "An early Paleocene age reported by Frederiksen and others (1996) from the underlying coal-bearing rocks in the southern part of the Sagwon Bluffs is from beds that are now considered to be part of the upper Prince Creek Formation."
+
+**Ruled out.** - *Late Paleocene.* For beds Mull and colleagues leave in the Sagwon Member.
+
+**Open.** The 1994 consultants' report, the third source Mull and colleagues cite for the range, has not been read.
+
 ## Do the Prince Creek's Campanian and Paleocene rest on a reading?
 
 *2026-11-27*
@@ -77,6 +92,8 @@
 
 ## References
 
+- `frederiksen2000a`: Frederiksen, N. O.; McIntyre, D. J. (2000). Palynomorph biostratigraphy of mid(?)-Campanian to upper Maastrichtian strata along the Colville River, North Slope of Alaska.
+- `frederiksen1996a`: Frederiksen, N. O.; Sheehan, T. P.; Ager, T. A.; Collett, T. S.; Fouch, T. D.; Franczyk, K. J.; Johnsson, M. (1996). Palynomorph biostratigraphy of Upper Cretaceous to Eocene samples from the Sagavanirktok Formation in its type region, North Slope of Alaska.
 - `mull2003a`: Mull, C. G.; Houseknecht, D. W.; Bird, K. J. (2003). Revised Cretaceous and Tertiary stratigraphic nomenclature in the Colville Basin, northern Alaska. *United States Geological Survey Professional Paper* 1673. doi:10.3133/pp1673
 - `frederiksen1990a`: Frederiksen, N. O. (1990). Pollen zonation and correlation of Maastrichtian marine beds and associated strata, Ocean Point dinosaur locality, North Slope, Alaska. *U.S. Geological Survey Bulletin* 1990-E: 1-24.
 - `frederiksen1988a`: Frederiksen, N. O.; Ager, T. A.; Edwards, L. E. (1988). Palynology of Maastrichtian and Paleocene rocks, lower Colville River region, North Slope of Alaska. *Canadian Journal of Earth Sciences* 25(4): 512-527. doi:10.1139/e88-051
@@ -92,6 +109,4 @@
 
 - `carter1985a`: Carter, L. D.; Galloway, J. P. (1985). Engineering-geologic maps of northern Alaska, Harrison Bay quadrangle. *United States Geological Survey Open-File Report* 85-256.
 - `conrad1992a`: Conrad, J. E.; McKee, E. H.; Turrin, B. D. (1992). Age of tephra beds at the Ocean Point dinosaur locality, North Slope, Alaska, based on K-Ar and 40Ar/39Ar analyses. *U.S. Geological Survey Bulletin* 1990-C: 1-12. doi:10.3133/b1990c
-- `frederiksen1996a`: Frederiksen, N. O.; Sheehan, T. P.; Ager, T. A.; Collett, T. S.; Fouch, T. D.; Franczyk, K. J.; Johnsson, M. (1996). Palynomorph biostratigraphy of Upper Cretaceous to Eocene samples from the Sagavanirktok Formation in its type region, North Slope of Alaska.
-- `frederiksen2000a`: Frederiksen, N. O.; McIntyre, D. J. (2000). Palynomorph biostratigraphy of mid(?)-Campanian to upper Maastrichtian strata along the Colville River, North Slope of Alaska.
 - `micropaleo1994a`: Micropaleo Consultants (1994). Biostratigraphic report of 29 outcrop samples from North Slope, Alaska. Unpublished report prepared for the Alaska Division of Geological and Geophysical Surveys.

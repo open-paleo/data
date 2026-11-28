@@ -2,6 +2,19 @@
 
 ## Does the Turney Ranch take the Bisbee Group as parent?
 
+*2026-11-28*
+
+**Conclusion.** Yes; the group now has an entry. Supersedes the 2026-11-27 entry. Dickinson and colleagues (1989), the source Ratkevich (1998) and D'Emic and colleagues (2016) take the group from, describe the Bisbee and date it (see [Bisbee](../b/bisbee.md)), and place the Turney Ranch at the top of its northwestern succession. They give the formation a probable Albian–Cenomanian age by correlation with marine beds near the top of the Mojado Formation. Governs `parent: Bisbee` on [Turney Ranch](../../../stratigraphy/t/turney-ranch.yml); its stages are unchanged.
+
+**Evidence.**
+- dickinson1989a, p. 447: "Strandline deposits near the exposed top of the Bisbee Group probably record a final minor marine transgression of Albian-Cenomanian age."
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
+## Does the Turney Ranch take the Bisbee Group as parent?
+
 *2026-11-27*
 
 **Conclusion.** Held. Ratkevich (1998) and D'Emic and colleagues (2016) place the formation in the Bisbee Group in their own voice, but neither defines or dates the group, which they take from Dickinson and colleagues (1989). Governs nothing yet on [Turney Ranch](../../../stratigraphy/t/turney-ranch.yml).
@@ -47,6 +60,7 @@
 
 ## References
 
+- `dickinson1989a`: Dickinson, W. R.; Fiorillo, A. R.; Hall, D. L.; Monreal, R.; Potochnik, A. R.; Swift, P. N. (1989). Cretaceous strata of southern Arizona. In *Geologic Evolution of Arizona, Arizona Geological Society Digest*, pp. 447-461.
 - `ratkevich1998a`: Ratkevich, R. (1998). New Cretaceous brachiosaurid dinosaur, Sonorasaurus thompsoni gen. et sp. nov., from Arizona. *Journal of the Arizona-Nevada Academy of Science* 31(1): 71-82.
 - `d'emic2016a`: D'Emic, M. D.; Foreman, B. Z.; Jud, N. A. (2016). Anatomy, systematics, paleoenvironment, growth, and age of the sauropod dinosaur Sonorasaurus thompsoni from the Cretaceous of Arizona, USA. *Journal of Paleontology* 90(1): 102-132. doi:10.1017/jpa.2015.67
 - `gale2020a`: Gale, A. S.; Mutterlose, J.; Batenburg, S.; Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Petrizzo, M. R. (2020). The Cretaceous Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 1023-1086. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00027-9
@@ -54,4 +68,3 @@
 ## Other references
 
 - `scarborough2000a`: Scarborough, R. (2000). Site stratigraphy and depositional environment for Sonorasaurus thompsoni in the Whetstone Mountains, Pima County, Arizona. *Southwest Paleontological Symposium* 7: 73-82.
-- `dickinson1989a`: Dickinson, W. R.; Fiorillo, A. R.; Hall, D. L.; Monreal, R.; Potochnik, A. R.; Swift, P. N. (1989). Cretaceous strata of southern Arizona. In *Geologic Evolution of Arizona, Arizona Geological Society Digest*, pp. 447-461.
