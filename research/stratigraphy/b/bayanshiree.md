@@ -55,7 +55,7 @@
 **Ruled out.**
 - *Turonian through early Campanian.* Jerzykiewicz and Russell's "Baynshirenian (Turonian through early Campanian) time" (jerzykiewicz1991a, p. 345) dates a faunal age, not the formation; that Jerzykiewicz's 2000 range revises it is our reading.
 - *Shuvalov's Santonian–Campanian.* Maryańska (1977) tabulates Shuvalov's 1976 "Santonian–Campanian" for a Bayshin Tsav locality in the "Bayn Shireh or Barun Goyot svita" (maryańska1977a, p. 91), an undetermined unit, and herself prefers an Upper Cenomanian–Lower Santonian age (p. 133).
-- *Cenomanian–Campanian.* Jin and colleagues give "Bayanshiree Svita (Cenomanian–Campanian: Makovicky et al., 2004)" (jin2012a, p. 482); Makovicky and colleagues tabulate Cenomanian–Santonian (makovicky2004a, p. 138, Table 6.1). Eberth (2009) gives "Cenomanian-Campanian" for the Bayanshiree together with the overlying Shine Us Khudag redbeds (eberth2009a, p. 295).
+- *Cenomanian–Campanian.* Jin and colleagues give "Bayanshiree Svita (Cenomanian–Campanian: Makovicky et al., 2004)" (jin2012a, p. 482); Makovicky and colleagues tabulate Cenomanian–Santonian (makovicky2004a, p. 138, Table 6.1). Eberth and colleagues (2009) gives "Cenomanian-Campanian" for the Bayanshiree together with the overlying Shine Us Khudag redbeds (eberth2009a, p. 295).
 
 **Open.** Makovicky and colleagues are inconsistent: their text says "Cenomanian or Turonian" (p. 147).
 

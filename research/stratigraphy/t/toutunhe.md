@@ -27,7 +27,7 @@
 
 **Evidence.**
 - averianov2005a, p. 151: "dated on the basis of palynoflora as Bathonian", relayed from Wang (2001).
-- eberth2001a, pp. 1630, 1639: "a Bajocian or Bathonian age is equally likely for the lower redbeds", on fossils and sequence correlation.
+- eberth2001a, p. 1639: "a Bajocian or Bathonian age is equally likely for the lower redbeds", on fossils and sequence correlation.
 - fang2015a, p. 55, Table 1: the youngest zircon population in the Toutunhe runs about 153–161 Ma.
 
 **Ruled out.**

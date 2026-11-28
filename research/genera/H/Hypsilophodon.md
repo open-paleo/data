@@ -9,7 +9,7 @@
 **Evidence.**
 - galton1974a, p. 7, R197: "The holotype, a skull of a small individual plus a partial atlas, a cervical vertebra and a dorsal centrum. Found about 210 yd east of Barnes High (Fox in letter quoted by Owen 1874 : 13)."
 - galton1974a, p. 16, quoting Fox: "This slab [R190] was found in the fallen cliff, about 150 yards east of Barnes High. . . . The skull [R197 – holotype] and broken jaw [R189] were found about 60 yards further eastward."
-- galton1974a, p. 14: "The *Hypsilophodon* Bed is exposed in the cliff at beach level about 100 yd west of Cowleaze Chine and rises in the cliff to end about ¾ mile further west just beyond Barnes High".
+- galton1974a, p. 15: "The *Hypsilophodon* Bed is exposed in the cliff at beach level about 100 yd west of Cowleaze Chine and rises in the cliff to end about ¾ mile further west just beyond Barnes High".
 - galton2009a, p. 215: "*Hypsilophodon foxii* Huxley, 1869 comes from the *Hypsilophodon* Bed [at top of Wessex Formation (=Wealden Marls), not at base of Vectis Formation (=Wealden Shales) as in Benton & Spencer, 1995".
 
 **Ruled out.**

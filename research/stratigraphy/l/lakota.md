@@ -60,7 +60,7 @@
 - d'emic2019a, p. 29: "a significant disconformity present in the Lakota Formation in South Dakota that spans most of the Aptian".
 
 **Ruled out.**
-- *Barremian–Aptian.* McDonald and colleagues (2011) give "Lakota Formation, Barremian–Aptian (Tschudy et al. 1984)" (mcdonald2011a, p. 61); Tschudy and colleagues (1984) never mention the Lakota (zero occurrences in the paper).
+- *Barremian–Aptian.* McDonald (2011) give "Lakota Formation, Barremian–Aptian (Tschudy et al. 1984)" (mcdonald2011a, p. 61); Tschudy and colleagues (1984) never mention the Lakota (zero occurrences in the paper).
 
 **Open.** How the Minnewaste Limestone and Fuson Member relate to the disconformity. D'Emic and colleagues (2019, p. 30) correlate them with units "deposited in both the Aptian and the Albian".
 

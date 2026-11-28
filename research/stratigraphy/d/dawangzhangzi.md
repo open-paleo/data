@@ -4,7 +4,7 @@
 
 *2026-11-23*
 
-**Conclusion.** Two readings, set by the Jurassic–Cretaceous boundary each assumes: Hauterivian on a 135 Ma boundary, Barremian on a 144 Ma boundary. The ICS chart v2024/12 does not use a 135 Ma boundary, so only the Barremian reading stands, in agreement with the U-Pb dating that governs the Yixian's members (see [Yixian](../y/yixian.md)). The paper has two authors; the 2026-10-10 entries below call it "Wang and colleagues (2001)", and every statement they make about it is Wang and Xu's. Governs `stages: [Barremian]` on [Dawangzhangzi](../../../stratigraphy/d/dawangzhangzi.yml), as far as this paper bears on it.
+**Conclusion.** Two readings, set by the Jurassic–Cretaceous boundary each assumes: Hauterivian on a 135 Ma boundary, Barremian on a 144 Ma boundary. The ICS chart v2024/12 does not use a 135 Ma boundary, so only the Barremian reading stands, in agreement with the U-Pb dating that governs the Yixian's members (see [Yixian](../y/yixian.md)). The paper has two authors; the 2026-10-10 entries below call it "Wang and Xu (2001)", and every statement they make about it is Wang and Xu's. Governs `stages: [Barremian]` on [Dawangzhangzi](../../../stratigraphy/d/dawangzhangzi.yml), as far as this paper bears on it.
 
 **Evidence.**
 - wang2001a, p. 1669, Locality and horizon: "Dakangpu member, the middle part of the Yixian Formation (comparable to Dawangzhangzi Bed); Huaterivian, Early Cretaceous (based on a 135 Ma J/K boundary) or Barremian, Early Cretaceous (a 144 Ma J/K boundary)". The paper prints "Huaterivian".
@@ -31,7 +31,7 @@
 
 *2026-10-10*
 
-**Conclusion.** Wang and colleagues (2001) state only a comparison in their own horizon line; their "the same as" is relayed from Wang and colleagues (2000). The equivalence still holds, since Qiu and colleagues (2019), Wu and Godefroit (2012) and Lefèvre and colleagues (2014) all give it, so the 2026-09-30 conclusion stands; this corrects how that entry's evidence reads Wang and colleagues (2001). Governs the `wang2001a` note on [Dawangzhangzi](../../../stratigraphy/d/dawangzhangzi.yml).
+**Conclusion.** Wang and Xu (2001) state only a comparison in their own horizon line; their "the same as" is relayed from Wang and colleagues (2000). The equivalence still holds, since Qiu and colleagues (2019), Wu and Godefroit (2012) and Lefèvre and colleagues (2014) all give it, so the 2026-09-30 conclusion stands; this corrects how that entry's evidence reads Wang and Xu (2001). Governs the `wang2001a` note on [Dawangzhangzi](../../../stratigraphy/d/dawangzhangzi.yml).
 
 **Evidence.**
 - wang2001a, p. 1669: "Dakangpu member, the middle part of the Yixian Formation (comparable to Dawangzhangzi Bed)".
@@ -39,7 +39,7 @@
 - wu2012a, p. 296: "Dakangpu Member (equivalent to the Dawangzhangzi Beds)", the same pairing as Lefèvre and colleagues.
 
 **Ruled out.**
-- *Wang and colleagues (2001) as an independent statement of identity.* The sentence carries a citation, and their own horizon line says "comparable to".
+- *Wang and Xu (2001) as an independent statement of identity.* The sentence carries a citation, and their own horizon line says "comparable to".
 
 **Open.** Wang and colleagues (2000) has not been read.
 

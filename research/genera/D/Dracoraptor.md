@@ -4,7 +4,7 @@
 
 *2026-10-14*
 
-**Conclusion.** Rhaetian and Hettangian, for the holotype and for the Bull Cliff Member it comes from. Martill and colleagues (2016) argue for an Early Hettangian age while granting that these beds "have traditionally been regarded as Late Rhaetian age"; Simms and colleagues (2004) put the base of the Jurassic at Lavernock at the first *Psiloceras planorbis*, about 1.4 m above the top of the Bull Cliff Member, and call the beds below it Triassic. That the Bull Cliff at Lavernock lies within the beds Simms and colleagues call Triassic is our inference from their section. Hillebrandt and colleagues (2013) expect the ratified boundary "in the lowest few meters of the Blue Lias Formation", which could fall on either side of this level. Both readings are the authors' own, so the stage takes both. Governs `period` and `stage: [Rhaetian, Hettangian]` on [*Dracoraptor hanigani*](../../../genera/D/Dracoraptor.yml), and `stages` on the [Bull Cliff Member](../../../stratigraphy/b/bull-cliff.yml).
+**Conclusion.** Rhaetian and Hettangian, for the holotype and for the Bull Cliff Member it comes from. Martill and colleagues (2016) argue for an Early Hettangian age while granting that these beds "have traditionally been regarded as Late Rhaetian age"; Simms (2004) puts the base of the Jurassic at Lavernock at the first *Psiloceras planorbis*, about 1.4 m above the top of the Bull Cliff Member, and call the beds below it Triassic. That the Bull Cliff at Lavernock lies within the beds Simms and colleagues call Triassic is our inference from their section. Hillebrandt and colleagues (2013) expect the ratified boundary "in the lowest few meters of the Blue Lias Formation", which could fall on either side of this level. Both readings are the authors' own, so the stage takes both. Governs `period` and `stage: [Rhaetian, Hettangian]` on [*Dracoraptor hanigani*](../../../genera/D/Dracoraptor.yml), and `stages` on the [Bull Cliff Member](../../../stratigraphy/b/bull-cliff.yml).
 
 **Evidence.**
 - martill2016a, p. 7: the horizon "lies below the first occurrence of the ammonite Psiloceras planorbis"; "these strata have traditionally been regarded as Late Rhaetian age"; p. 9: "the new dinosaur should be regarded as being of Early Hettangian age", and "it may never be possible to define the T/J boundary" in the British Isles.
@@ -12,7 +12,7 @@
 - hillebrandt2013a, p. 189: "The boundary should be expected to occur in the lowest few meters of the Blue Lias Formation".
 
 **Ruled out.**
-- *Hettangian alone.* It takes Martill and colleagues' argued reading and drops Simms and colleagues' reading of the same beds.
+- *Hettangian alone.* It takes Martill and colleagues' argued reading and drops Simms's reading of the same beds.
 - *Hillebrandt and colleagues' sentence as support for the boundary at the base of the formation.* Martill and colleagues quote it so; it places the boundary within the lowest few metres, not at their base.
 
 **Open.** Where the ratified boundary falls at Lavernock.

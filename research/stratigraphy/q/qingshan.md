@@ -44,7 +44,7 @@
 **Evidence.**
 - zhu2010a, p. 281: the volcanics "yielded LA-ICPMS 206Pb/238U zircon weighted mean ages ranging from 135.6 ± 3.9 to 115.5 ± 0.9 Ma"; in the Jiaolai Basin "ages of 119 and 120 Ma".
 - ling2009a, p. 644: "a mean 206Pb/238U age of 128.0± 1.6 Ma" in the Mengyin Basin.
-- xu2015b, in-press version, p. 3: the middle and upper members "yield 40Ar–39Ar ages of 124.3 ± 0.6 Ma" (relayed from Qiu 2002); the lower member's ages range "from 136 to 128 Ma (Ling et al., 2009; Zhu et al., 2010)"; Jiaolai Ar–Ar ages of 120–105 Ma.
+- xu2015b, in-press version, p. 3: the middle and upper members "yield 40Ar–39Ar ages of 124.3 ± 0.6 Ma" (relayed from Qiu 2002); the lower member's ages range "from 136 to 128 Ma (Ling et al., 2009; Zhu et al., 2010)"; p. 4: Jiaolai Ar–Ar ages of 120–105 Ma.
 
 **Ruled out.**
 - *Barremian alone.* Gao and Cheng give the group as "Barremian in age (Harland et al., 1990)" (gao1999a, p. 456); its own dates span the Valanginian to the Aptian at least.

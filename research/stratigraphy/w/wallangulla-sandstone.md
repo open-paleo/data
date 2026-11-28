@@ -53,7 +53,7 @@
 **Conclusion.** It is an informal member of the [Griman Creek Formation](../../../stratigraphy/g/griman-creek.yml), named "Wallangulla Sandstone", never bare "Wallangulla". Governs `rank` and informal status on Wallangulla Sandstone, and `location.member` on species from it, such as [*Fostoria dhimbangunmal*](../../../genera/F/Fostoria.yml) and [*Walgettosuchus woodwardi*](../../../genera/W/Walgettosuchus.yml).
 
 **Evidence.**
-- bell2019b, accepted manuscript, Geological setting: the strata "have been divided into two informal members, the Wallangulla Sandstone member and the overlying Coocoran Claystone member (Moore, 2002)".
+- bell2019b, p. 656, Geological setting: the strata "have been divided into two informal members, the Wallangulla Sandstone member and the overlying Coocoran Claystone member (Moore, 2002)".
 - bell2018a, p. 6: "the GCF is divided into two informal members, the Wallangulla Sandstone member and the overlying Coocoran Claystone member (Moore, 2002)".
 - bell2018a, p. 8: the fossils come from "the claystone lenses (informally referred to as the 'Finch clay facies') within the Wallangulla Sandstone".
 
@@ -70,7 +70,7 @@
 **Conclusion.** Early to middle Cenomanian at the oldest, for the Lightning Ridge exposures and their fauna. Governs `stage: [Cenomanian]` on Lightning Ridge species. It does not remove the Albian from the formation as a whole.
 
 **Evidence.**
-- bell2019b, accepted manuscript, p. 21: "preferred maximum depositional age range is early to mid-Cenomanian, with a range of 100.2–96.6 Ma", from detrital zircon in a volcanogenic claystone; abstract: "confirm an early to mid-Cenomanian age for the fauna, rather than Albian".
+- bell2019b, p. 667: "preferred maximum depositional age range is early to mid-Cenomanian, with a range of 100.2–96.6 Ma", from detrital zircon in a volcanogenic claystone; p. 655, abstract: "confirm an early to mid-Cenomanian age for the fauna, rather than Albian".
 
 **Ruled out.**
 - *Albian for the Lightning Ridge fauna.* Agnolín and colleagues (2010) give "Albian" for the Wallangulla taxa (agnolín2010a, p. 271), relaying Scheibner and Basden (1998). The zircon maximum age is younger.

@@ -8,7 +8,7 @@
 
 **Evidence.**
 - martínez2015a, p. 380: "all specimens of *Leyesaurus* found to date were collected from another stratigraphic unit", a new unit that overlies the Quebrada del Barro Formation; p. 382: "The age of the unit is suggested to be Early Jurassic based on the presence of the massospondylid sauropodomorph dinosaur *Leyesaurus*".
-- colombi2015a (in-press manuscript, p. 9): "la Formación Balde de Leyes es asignada al Jurásico Inferior" ("the Balde de Leyes Formation is assigned to the Lower Jurassic", translated). The unit's vertebrate association is "monoespecífica formada por … *Leyesaurus marayensis*" ("monospecific, formed by … *Leyesaurus marayensis*", translated; manuscript p. 8).
+- colombi2015a, p. 453: "la Formación Balde de Leyes es asignada al Jurásico Inferior" ("the Balde de Leyes Formation is assigned to the Lower Jurassic", translated). The unit's vertebrate association is "monoespecífica formada por … *Leyesaurus marayensis*" ("monospecific, formed by … *Leyesaurus marayensis*", translated; p. 452).
 - martínez2017a, p. 489: "the Quebrada del Barro (upper Norian–Rhaetian) and the Balde de Leyes (Lower Jurassic) formations".
 
 **Ruled out.**

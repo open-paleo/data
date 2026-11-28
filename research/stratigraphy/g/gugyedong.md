@@ -9,7 +9,7 @@
 **Evidence.**
 - choi2019a, p. 552: "반면 구계동층원은 후평동층의 대부분을 차지하며 주로 자색의 이암과 실트암으로 구성된다" ("The Gugyedong Member, in contrast, makes up most of the Hupyeongdong Formation and consists mainly of purple mudstone and siltstone", translated); the lower member, "구미동층원은 역암과 이암이 호층을 이루며" ("the Gumidong Member consists of alternating conglomerate and mudstone", translated).
 - kim1983a, p. 115, Abstract: the bones came from "the light gray granite cobble-bearing paraconglomerate with very coarse lime concretion pebbles in the Gugyedong Formation of the Hayang Group. The paraconglomerate is an exceptional intercalation in the red beds of the Cretaceous System in Korea."
-- kim1983a, p. 117: the section at Tabri runs "아래에서 위로 一直層, 龜尾洞礫岩 및 龜溪洞層" ("from bottom to top, the Iljig Formation, the Gumidong Conglomerate and the Gugyedong Formation", translated); the lower member "주로 灰赤色셰일로 구성되어" ("consists mainly of grayish red shale", translated), and the dinosaur bed is "두께 0~1m인 淡灰綠色準礫岩層" ("a pale grayish green paraconglomerate bed 0–1 m thick", translated).
+- kim1983a, p. 117: the section at Tabri runs "아래에서 위로 一直層, 龜尾洞礫岩 및 龜溪洞層" ("from bottom to top, the Iljig Formation, the Gumidong Conglomerate and the Gugyedong Formation", translated); the lower member "주로 灰赤色세일로 구성되어" ("consists primarily of grayish red shale", translated), and the dinosaur bed is "두께 0〜1m인 淡灰綠色準礫岩層" ("a pale grayish green paraconglomerate layer 0–1 m thick", translated).
 - kim1983a, p. 116, Fig. 1 caption: "B: Gumidong Conglomerate, C: Gugyedong Formation (CL: Lower part, CU: Upper part)".
 
 **Ruled out.**

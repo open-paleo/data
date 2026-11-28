@@ -1,5 +1,18 @@
 # *Aragosaurus*
 
+## Where do Canudo and colleagues (2012) place Las Zabacheras?
+
+*2026-11-28*
+
+**Conclusion.** In the lower El Castellar Formation, from their own mapping and sections around the site; the location note now names them as the primary for that reading, beside Weishampel and colleagues (2004). Canudo and colleagues answer Royo-Torres and colleagues (2009), who had moved the site into the upper Villar del Arzobispo on lithological similarity alone. The record keeps the Villar del Arzobispo in the broad sense of Campos-Soto and colleagues (2019), as the earlier entries give it; the reading is one of the three the note sets out. Governs the location note on [*Aragosaurus ischiaticus*](../../../genera/A/Aragosaurus.yml).
+
+**Evidence.**
+- canudo2012a, p. 259: "Characterizing the series that includes the site of Las Zabacheras (lower El Castellar Formation) as a syn-rift unit affected by a system of local faults provides a sound basis for locating *Aragosaurus ischiaticus* within the lower El Castellar Formation (i.e. at the onset of the Early Cretaceous cycle)."
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Does *Aragosaurus* take Royo-Torres and colleagues' UTM position?
 
 *2026-10-12*
@@ -17,4 +30,9 @@
 
 ## References
 
+- `canudo2012a`: Canudo, J. I.; Gasca, J. M.; Moreno-Azanza, M.; Aurell, M. (2012). New information about the stratigraphic position and age of the sauropod Aragosaurus ischiaticus from the Early Cretaceous of the Iberian Peninsula. *Geological Magazine* 149(2): 252-263. doi:10.1017/s0016756811000732
 - `royo-torres2014a`: Royo-Torres, R.; Upchurch, P.; Mannion, P. D.; Mas, R.; Cobos, A.; Gascó, F.; Alcalá, L.; Sanz, J. L. (2014). The anatomy, phylogenetic relationships, and stratigraphic position of the Tithonian-Berriasian Spanish sauropod dinosaur Aragosaurus ischiaticus. *Zoological Journal of the Linnean Society* 171(3): 623-655. doi:10.1111/zoj.12144
+
+## Other references
+
+- `royo-torres2009a`: Royo-Torres, R.; Cobos, A.; Luque, L.; Aberasturi, A.; Espílez, E.; Fierro, I.; González, A.; Mampel, L.; Alcalá, L. (2009). High European sauropod dinosaur diversity during Jurassic–Cretaceous transition in Riodeva (Teruel, Spain). *Palaeontology* 52(5): 1009-1027. doi:10.1111/j.1475-4983.2009.00898.x

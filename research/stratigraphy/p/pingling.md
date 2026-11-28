@@ -23,7 +23,7 @@
 **Evidence.**
 - zhao1991a, p. 1 (translated): "the boundary between the Pingling Formation and the Shanghu Formation, located in the upper part of geomagnetic polarity zone 29R, has been determined to be the K/T boundary".
 - zhao1991a, p. 3 (translated): chron 29R "includes the upper part of the Pingling Formation and the base of the Shanghu Formation".
-- zhao1991a, p. 6 (translated): the egg species of both formations belong to "the same fossil assemblage, dating to the latest Late Cretaceous (Maastrichtian)".
+- zhao1991a, p. 6 (translated): the egg species of both formations belong to "the same fossil assemblage, dating to the late Late Cretaceous (Maastrichtian)".
 - zhao1991a, p. 14, Summary: the Cretaceous-Tertiary boundary "should be CGD 182.3m by linear interpolation, i.e. 20m above the base of the Shanghu Formation"; p. 15: "the boundary between the Pingling Formation and the Shanghu Fomation is selected as the Cretaceous-Tertiary boundary"; p. 16: the eggshells of both formations "are considered as representing a single assemblage, which indicates clearly Maastrichtian in age".
 
 **Ruled out.**
