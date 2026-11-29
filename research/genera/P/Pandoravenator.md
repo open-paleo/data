@@ -35,3 +35,9 @@
 ## References
 
 - `rauhut2017a`: Rauhut, O. W. M.; Pol, D. (2017). A Theropod Dinosaur from the Late Jurassic Cañadón Calcáreo Formation of Central Patagonia, and the Evolution of the Theropod Tarsus. *Ameghiniana* 54(5): 539-566. doi:10.5710/amgh.12.10.2017.3105
+
+## Other references
+
+- `cabaleri2010b`: Cabaleri, N. G.; Volkheimer, W.; Armella, C.; Gallego, O.; Silva Nieto, D.; Páez, M.; Cagnoni, M.; Ramos, A.; Panarello, H.; Koukharsky, M. (2010). Estratigrafía, análisis de facies y paleoambientes de la Formación Cañadón Asfalto en el depocentro jurásico Cerro Cóndor, provincia del Chubut [Stratigraphy, facies analysis and palaeoenvironments of the Cañadón Asfalto Formation in the Jurassic Cerro Cóndor depocenter, Chubut Province]. *Revista de la Asociación Geológica Argentina* 66: 349-367.
+- `gallego2011a`: Gallego, O. F.; Cabaleri, N. G.; Armella, C.; Volkheimer, W.; Ballent, S. C.; Martínez, S.; Monferran, M. D.; Silva Nieto, D. G.; Páez, M. A. (2011). Paleontology, sedimentology and paleoenvironment of a new fossiliferous locality of the Jurassic Cañadón Asfalto Formation, Chubut Province, Argentina. *Journal of South American Earth Sciences* 31(1): 54-68. doi:10.1016/j.jsames.2010.11.001
+- `volkheimer2015a`: Volkheimer, W.; Quattrocchio, M. E.; Cabaleri, N. G.; Narváez, P. L.; Rosenfeld, U.; Scafati, L.; Melendi, D. L. (2015). Environmental and climatic proxies for the Cañadón Asfalto and Neuquén basins (Patagonia, Argentina): review of Middle to Upper Jurassic continental and near coastal sequences. *Revista Brasileira de Paleontologia* 18(1): 71-82. doi:10.4072/rbp.2015.1.04

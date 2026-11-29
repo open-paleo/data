@@ -27,5 +27,5 @@
 ## Other references
 
 - `stewart1990b`: Stewart, J. D.; Bennett, S. C.; Zakrzewski, R. J. (1990). Road log from Lawrence to the type area of the Niobrara Chalk. In *Niobrara Chalk Excursion Guidebook (Bennett, S. C., ed.)*, pp. 3-12. University of Kansas Museum of Natural History, Lawrence.
-- `stewart1990a`: Stewart, J. D. (1990). Stratigraphic distribution of Niobrara vertebrates. In *Niobrara Chalk Excursion Guidebook (Bennett, S. C., ed.)*, pp. 19-30. University of Kansas Museum of Natural History, Lawrence.
+- `stewart1990a`: Stewart, J. D. (1990). Niobrara Formation vertebrate stratigraphy. In *Niobrara Chalk Excursion Guidebook (Bennett, S. C., ed.)*, pp. 19-30. University of Kansas Museum of Natural History, Lawrence.
 - `bennett1990a`: Bennett, S. C. (1990). Niobrara Chalk Excursion Guidebook. University of Kansas Museum of Natural History, Lawrence.

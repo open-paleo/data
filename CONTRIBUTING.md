@@ -364,6 +364,12 @@ The same field covers a variant transliteration (`author: Ratkevitch` on
 `casamiquela1983a`), and an edited work cited by its title (`author:
 Stratigraphic Dictionary` on `vereshchagin1979a`). Keep each form a pair as
 printed, so the check never accepts a name with a year no source gave it.
+
+A form may also give a `title`, for a work cited under a title other than its
+own: a chapter whose volume's contents page words it differently from the
+chapter's heading, for example (`title: Stratigraphic distribution of Niobrara
+vertebrates` on `stewart1990a`). The `title` field of the entry keeps the
+work's own wording.
 `also_cited_as` serves the check only and is not written to the built
 output.
 

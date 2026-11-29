@@ -718,8 +718,8 @@ export type Identifier = {
 };
 
 /**
- * One form in which a work is cited: an author and a year, either of which may
- * be left to the entry's own.
+ * One form in which a work is cited: an author, a year or a title, any of which
+ * may be left to the entry's own.
  */
 export type CitedForm = {
     /**
@@ -731,6 +731,12 @@ export type CitedForm = {
      * The year the citation gives in place of the entry's own.
      */
     year?: number;
+
+    /**
+     * The title the citation gives in place of the entry's own, such as a
+     * chapter's title on a volume's contents page.
+     */
+    title?: string;
 };
 
 /**

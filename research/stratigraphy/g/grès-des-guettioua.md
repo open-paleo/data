@@ -1,5 +1,21 @@
 # Grès des Guettioua
 
+## Which work introduced the name Grès des Guettioua?
+
+*2026-11-29*
+
+**Conclusion.** Roch's paper to the 1933 Chambéry congress of the Association française pour l'avancement des sciences, published in 1934. Refines the 2026-11-23 entry, which gives the year Jenny, Le Marrec and Monbaron (1981) give, 1933, without the work. Jenny (1988) says Roch introduced the term in 1933 and lists it in the synonymy as "Roch, 1933 & 1939", but the only Roch paper of those years in his reference list is the 1934 printing of the 1933 congress, so the 1933 is the year it was read and 1934 the year it appeared. Roch (1939), his monograph on the mountains east of Marrakech, is the work Jenny and colleagues (1981) cite for the name; with the 1933 paper it assigns the sandstones to the Dogger. Governs the roch1934a, roch1939a and jenny1988a notes on [Grès des Guettioua](../../../stratigraphy/g/grès-des-guettioua.yml).
+
+**Evidence.**
+- jenny1988a, p. 59: "Le terme de « Grès des Guettioùa » a été introduit par E. Roch en 1933 pour l'ensemble des couches rouges de la cuvette des Guettioua" ["The term 'Grès des Guettioùa' was introduced by E. Roch in 1933 for all the red beds of the Guettioua basin", translated]; synonymy: "Grès des Guettioua (Roch, 1933 & 1939)".
+- jenny1988a, p. 61: "Attribuée tout d'abord au Dogger par E. Roch (1933, 1939) en raison surtout de leur passage progressif avec les calcaires sous-jacents" ["Attributed at first to the Dogger by E. Roch (1933, 1939), chiefly because of their gradual transition with the underlying limestones", translated].
+- jenny1988a, p. 97: "ROCH E. (1934) : Sur la série jurassique de la région de Demnat-Azilal (Maroc). C.R. Congr. Ass. française avanct Sci., Chambéry, 1933, publi. Paris, 57, p. 258-259."
+- jenny1981a, p. 629: "E. Roch introduced as early as 1933 [fide Roch, 1939] the term *Guettioua Sandstones* for the entire sequence of red beds in this basin" (translated).
+
+**Ruled out.** Nothing.
+
+**Open.** Neither Roch paper has been read, so whether the 1934 printing uses the name is known only through Jenny (1988).
+
 ## Where does the variant "Guettioua Sandstone" come from?
 
 *2026-11-27*
@@ -50,9 +66,12 @@
 
 ## References
 
+- `roch1934a`: Roch, E. (1934). Sur la série jurassique de la région de Demnat-Azilal (Maroc) [On the Jurassic series of the Demnat-Azilal region (Morocco)]. *Compte rendu du Congrès de l'Association française pour l'avancement des sciences* 57: 258-259.
+- `roch1939a`: Roch, E. (1939). Description géologique des montagnes à l'Est de Marrakech [Geological description of the mountains east of Marrakech]. *Notes et Mémoires du Service des Mines et de la Carte Géologique du Maroc* 51.
+- `jenny1988a`: Jenny, J. (1988). Carte géologique du Maroc au 1/100 000: feuille Azilal (Haut Atlas central). Mémoire explicatif [Geological map of Morocco at 1:100,000: Azilal sheet (central High Atlas). Explanatory memoir]. *Notes et Mémoires du Service Géologique du Maroc* 339bis.
+- `jenny1981a`: Jenny, J.; Le Marrec, A.; Monbaron, M. (1981). Les Couches rouges du Jurassique moyen du Haut Atlas central (Maroc) : corrélations lithostratigraphiques, éléments de datations et cadre tectono-sédimentaire [Middle Jurassic red beds of the Central High Atlas (Morocco): lithostratigraphic correlations, dating elements and tectono-sedimentary framework]. *Bulletin de la Société Géologique de France* 23(6): 627-639. doi:10.2113/gssgfbull.S7-XXIII.6.627
 - `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
 - `souhel1989a`: Souhel, A.; Canerot, J. (1989). Polarités sédimentaires téthysienne puis atlantique : l'exemple des couches rouges jurassico-crétacées du Haut-Atlas central (Maroc) [Tethysian then Atlantic sedimentary polarities: the Jurassic and Cretaceous red beds of the central High Atlas (Morocco)]. In *Colloque franco-marocain de Géologie, Strasbourg, 24-26 mai 1989, Vol. II: Cycle alpin (fin), Quaternaire*, pp. 39-46. Institut de Géologie, Université Louis-Pasteur, Strasbourg. doi:10.3406/sgeol.1989.2078
-- `jenny1981a`: Jenny, J.; Le Marrec, A.; Monbaron, M. (1981). Les Couches rouges du Jurassique moyen du Haut Atlas central (Maroc) : corrélations lithostratigraphiques, éléments de datations et cadre tectono-sédimentaire [Middle Jurassic red beds of the Central High Atlas (Morocco): lithostratigraphic correlations, dating elements and tectono-sedimentary framework]. *Bulletin de la Société Géologique de France* 23(6): 627-639. doi:10.2113/gssgfbull.S7-XXIII.6.627
 - `allain2008a`: Allain, R.; Aquesbi, N. (2008). Anatomy and phylogenetic relationships of Tazoudasaurus naimi (Dinosauria, Sauropoda) from the late Early Jurassic of Morocco. *Geodiversitas* 30(2): 345-424.
 
 ## Other references

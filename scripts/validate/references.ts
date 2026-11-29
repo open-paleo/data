@@ -422,20 +422,20 @@ export function checkReferenceStoreIntegrity(context: ValidationContext): void
                 `reference '${entry.id ?? baseName}': pages '${entry.pages}' uses a dash other than a hyphen; write it as '${String(entry.pages).replace(/[‐-―−]/g, "-")}'`);
         }
 
-        // Each other form a work is cited in changes the author, the year or both;
-        // a form that changes neither, or names a field the check cannot read, is
-        // a typo.
+        // Each other form a work is cited in changes the author, the year, the
+        // title or several of them; a form that changes none, or names a field
+        // the check cannot read, is a typo.
         for (const form of (entry.also_cited_as as Array<unknown> | undefined) ?? [])
         {
             const fields = typeof form === "object" && form !== null ? Object.keys(form) : [];
-            const { author, year } = (form ?? {}) as { author?: unknown; year?: unknown };
+            const { author, year, title } = (form ?? {}) as { author?: unknown; year?: unknown; title?: unknown };
 
-            if (fields.length === 0 || fields.some((field) => field !== "author" && field !== "year") || (author !== undefined && typeof author !== "string") || (year !== undefined && !Number.isInteger(year)))
+            if (fields.length === 0 || fields.some((field) => field !== "author" && field !== "year" && field !== "title") || (author !== undefined && typeof author !== "string") || (year !== undefined && !Number.isInteger(year)) || (title !== undefined && typeof title !== "string"))
             {
                 checkError(
                     "Reference store integrity",
                     filePath,
-                    `reference '${entry.id ?? baseName}': each also_cited_as form takes an author (text), a year (a number) or both, and nothing else`);
+                    `reference '${entry.id ?? baseName}': each also_cited_as form takes an author (text), a year (a number), a title (text) or several of them, and nothing else`);
             }
         }
 
