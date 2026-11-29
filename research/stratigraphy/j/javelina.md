@@ -1,5 +1,19 @@
 # Javelina
 
+## Does Leslie and colleagues' magnetostratigraphy remove the Javelina's Campanian?
+
+*2026-11-28*
+
+**Conclusion.** No; the stages stand. Leslie and colleagues (2018) correlate the polarity zone at the base of the formation at Dawson Creek with chron C31r, which is Maastrichtian; their sanidine dates are maximum ages. Wick and Lehman (2013), in their own voice, place the basal site of [*Bravoceratops*](../../../genera/B/Bravoceratops.yml) in the Edmontonian, "terminal Campanian to early Maastrichtian in age", which keeps the Campanian under the union rule. The two overlap rather than conflict, so there is no dispute; *Bravoceratops* keeps its Maastrichtian. Governs `stages: [Campanian, Maastrichtian]` on [Javelina](../../../stratigraphy/j/javelina.yml), unchanged.
+
+**Evidence.**
+- leslie2018a, p. 1156: "we correlated our polarity stratigraphy to the GPTS as follows: A+ to ≥C32n, B– to C31r, C+ to C31n, D–.1 to C29r, and D–.2 to C27r".
+- wick2013a, p. ? (online-first copy, no folios): "This site is in the base of the Javelina Formation, terminal Campanian to early Maastrichtian in age."
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## What do the cited works say about the age of the Javelina Formation?
 
 *2026-11-23*
@@ -27,6 +41,8 @@
 
 ## References
 
+- `leslie2018a`: Leslie, C. E.; Peppe, D. J.; Williamson, T. E.; Heizler, M.; Jackson, M.; Atchley, S. C.; Nordt, L.; Standhardt, B. (2018). Revised age constraints for Late Cretaceous to early Paleocene terrestrial strata from the Dawson Creek section, Big Bend National Park, west Texas. *Geological Society of America Bulletin* 130(7-8): 1143-1163. doi:10.1130/B31785.1
+- `wick2013a`: Wick, S. L.; Lehman, T. M. (2013). A new ceratopsian dinosaur from the Javelina Formation (Maastrichtian) of West Texas and implications for chasmosaurine phylogeny. *Naturwissenschaften* 100(7): 667-682. doi:10.1007/s00114-013-1063-0
 - `lehman2006a`: Lehman, T. M.; McDowell, F. W.; Connelly, J. N. (2006). First isotopic (U-Pb) age for the Late Cretaceous Alamosaurus vertebrate fauna of west Texas, and its significance as a link between two faunal provinces. *Journal of Vertebrate Paleontology* 26(4): 922-928. doi:10.1671/0272-4634(2006)26[922:fiuaft]2.0.co;2
 - `mcdowell2004a`: McDowell, F. W.; Lehman, T. M.; Connelly, J. N. (2004). A U-Pb age for the Late Cretaceous Alamosaurus vertebrate fauna of west Texas. *Geological Society of America Abstracts with Programs* 36: 6.
 - `breyer2007a`: Breyer, J. A.; Busbey, A. B.; Hanson, R. E.; Befus, K. E.; Griffin, W. R.; Hargrove, U. S.; Bergman, S. C. (2007). Evidence for Late Cretaceous volcanism in Trans-Pecos Texas. *The Journal of Geology* 115: 243-251. doi:10.1086/510640
@@ -35,6 +51,4 @@
 
 ## Other references
 
-- `wick2013a`: Wick, S. L.; Lehman, T. M. (2013). A new ceratopsian dinosaur from the Javelina Formation (Maastrichtian) of West Texas and implications for chasmosaurine phylogeny. *Naturwissenschaften* 100(7): 667-682. doi:10.1007/s00114-013-1063-0
 - `ogg2004a`: Ogg, J. G.; Agterberg, F. P.; Gradstein, F. M. (2004). The Cretaceous Period. In *A Geologic Time Scale 2004 (Gradstein, F. M.; Ogg, J. G.; Smith, A. G., eds)*, pp. 344-383. Cambridge University Press, Cambridge. doi:10.1017/CBO9780511536045.020
-- `leslie2018a`: Leslie, C. E.; Peppe, D. J.; Williamson, T. E.; Heizler, M.; Jackson, M.; Atchley, S. C.; Nordt, L.; Standhardt, B. (2018). Revised age constraints for Late Cretaceous to early Paleocene terrestrial strata from the Dawson Creek section, Big Bend National Park, west Texas. *Geological Society of America Bulletin* 130(7-8): 1143-1163. doi:10.1130/B31785.1

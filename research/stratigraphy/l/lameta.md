@@ -1,5 +1,18 @@
 # Lameta
 
+## What does Buffetaut (1987) give the Lameta?
+
+*2026-11-28*
+
+**Conclusion.** A likely Maastrichtian age, in his own voice; the stage stands. Buffetaut rejects the textbook Turonian for the Lameta's dinosaurs, finds the titanosaurid comparisons point only to the upper part of the Upper Cretaceous, and concludes for the Maastrichtian on other palaeontological evidence and physical dating. Jain and Bandyopadhyay (1997), who relay him, now have the reading at its source. Governs `stages: [Maastrichtian]` on [Lameta](../../../stratigraphy/l/lameta.yml), unchanged.
+
+**Evidence.**
+- buffetaut1987a, p. 5: "there is no firm palaeontological evidence to suggest that the Lameta Formation is of Turonian age"; "A Maastrichtian age is likely, since it is supported by other palaeontological evidence, and is in good agreement with the results of physical dating methods."
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Do the Carnosaur and Sauropod beds take the Maastrichtian?
 
 *2026-11-28*
@@ -104,6 +117,7 @@ Supersedes the Maastrichtian the Sauropod Bed carried until 2026-10-06.
 
 ## References
 
+- `buffetaut1987a`: Buffetaut, E. (1987). On the age of the dinosaur fauna from the Lameta Formation (Upper Cretaceous of Central India). *Newsletters on Stratigraphy* 18: 1-6. doi:10.1127/nos/18/1987/1
 - `sahni1991a`: Sahni, A.; Bajpai, S. (1991). Eurasiatic elements in the Upper Cretaceous nonmarine biotas of peninsular India. *Cretaceous Research* 12(2): 177-183. doi:10.1016/S0195-6671(05)80023-0
 - `chatterjee1978a`: Chatterjee, S. (1978). Indosuchus and Indosaurus, Cretaceous carnosaurs from India. *Journal of Paleontology* 52(3): 570-580.
 - `huene1933a`: Huene, F. V.; Matley, C. A. (1933). The Cretaceous Saurischia and Ornithischia of the Central Provinces of India. *Palaeontologica Indica (New Series), Memoirs of the Geological Survey of India* 21(1): 1-74.
@@ -117,7 +131,6 @@ Supersedes the Maastrichtian the Sauropod Bed carried until 2026-10-06.
 
 - `depéret1896a`: Depéret, C. (1896). Note sur les dinosauriens sauropodes et théropodes du Crétacé supérieur de Madagascar [Note on the sauropod and theropod dinosaurs from the Upper Cretaceous of Madagascar]. *Bulletin de la Société Géologique de France* 24: 176-194.
 - `mohabey1993a`: Mohabey, D. M.; Udhoji, S. G.; Verma, K. K. (1993). Palaeontological and sedimentological observations on non-marine Lameta Formation (Upper Cretaceous) of Maharashtra, India: their palaeoecological and palaeoenvironmental significance. *Palaeogeography, Palaeoclimatology, Palaeoecology* 105(1-2): 83-94. doi:10.1016/0031-0182(93)90108-U
-- `buffetaut1987a`: Buffetaut, E. (1987). On the age of the dinosaur fauna from the Lameta Formation (Upper Cretaceous of Central India). *Newsletters on Stratigraphy* 18: 1-6. doi:10.1127/nos/18/1987/1
 - `dogra1988a`: Dogra, M. N.; Singh, R. Y.; Kulshreshtha, S. K. (1988). Palynological evidence on the age of Jabalpur and Lameta Formation in the type area. *Current Science* 57: 954-956.
 - `udhoji1991a`: Udhoji, S. G.; Mohabey, D. M. (1991). Cretaceous-Eocene biohistory of sedimentary formation associated with Deccan Trap volcanic episode. *Records of the Geological Survey of India* 124: 228-229.
 - `chatterjee1992a`: Chatterjee, S. (1992). A kinematic model for the evolution of the Indian plate since the Late Jurassic. In *New Concepts in Global Tectonics (Chatterjee, S.; Hotton, N., eds.)*, pp. 32-62. Texas Tech University Press, Lubbock.

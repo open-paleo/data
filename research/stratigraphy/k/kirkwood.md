@@ -1,5 +1,19 @@
 # Kirkwood
 
+## Does McLachlan and McMillan's (1976) age keep the Algoa genera's Valanginian?
+
+*2026-11-28*
+
+**Conclusion.** Yes, and the formation drops the Hauterivian. Answers the 2026-11-27 hold. McLachlan and McMillan think the Kirkwood and Enon "fall within the Lower Valanginian to Berriasian" and "much of the upper part of the Kirkwood" Lower Valanginian, a hedged reading in their own voice; it supports Berriasian–Valanginian on [*Algoasaurus*](../../../genera/A/Algoasaurus.yml), [*Nqwebasaurus*](../../../genera/N/Nqwebasaurus.yml) and [*Paranthodon*](../../../genera/P/Paranthodon.yml), and Valanginian on [*Iyuku*](../../../genera/I/Iyuku.yml), from the uppermost member. The formation's Hauterivian rested only on equivalence with the Sundays River, the age of a correlative unit, and McLachlan and McMillan argue for an unconformity between the two; no genus carries it. Governs `stages` on [Kirkwood](../../../stratigraphy/k/kirkwood.yml), without the Hauterivian, and the unchanged stages of the four genera.
+
+**Evidence.**
+- mclachlan1976a, p. 197: "The Kirkwood and Enon Conglomerate Formations are thought to fall within the Lower Valanginian to Berriasian."
+- mclachlan1976a, p. 206: "much of the upper part of the Kirkwood is Lower Valanginian in age while the lower part (including the Colchester member) and the Enon Conglomerate, possibly extend back into the Upper Jurassic".
+
+**Ruled out.** - *Hauterivian, from the Sundays River.* The age of a correlative unit.
+
+**Open.** McMillan's (1980) report on the Colchester Member, as before.
+
 ## Does McMillan (2003) date the Kirkwood or the Valanginian of its Algoa Basin genera?
 
 *2026-11-28*
@@ -70,6 +84,7 @@
 
 ## References
 
+- `mclachlan1976a`: McLachlan, I. R.; McMillan, I. K. (1976). Review and stratigraphic significance of southern Cape Mesozoic palaeontology. *Transactions of the Geological Society of South Africa* 79: 197-212.
 - `mcmillan2003a`: McMillan, I. K. (2003). The Foraminifera of the Late Valanginian to Hauterivian (Early Cretaceous) Sundays River Formation of the Algoa Basin, Eastern Cape Province, South Africa. *Annals of the South African Museum* 106: 1-274.
 - `forster2023a`: Forster, C. A.; de Klerk, W. J.; Poole, K. E.; Chinsamy-Turan, A.; Roberts, E. M.; Ross, C. F. (2023). Iyuku raathi, a new iguanodontian dinosaur from the Early Cretaceous Kirkwood Formation, South Africa. *The Anatomical Record* 306(7): 1762-1803. doi:10.1002/ar.25038
 - `deklerk2000a`: de Klerk, W. J.; Forster, C. A.; Sampson, S. D.; Chinsamy, A.; Ross, C. F. (2000). A new coelurosaurian dinosaur from the Early Cretaceous of South Africa. *Journal of Vertebrate Paleontology* 20(2): 324-332. doi:10.1671/0272-4634(2000)020[0324:ancdft]2.0.co;2
@@ -84,5 +99,4 @@
 - `mcphee2016b`: McPhee, B. W.; Mannion, P. D.; de Klerk, W. J.; Choiniere, J. N. (2016). High diversity in the sauropod dinosaur fauna of the Lower Cretaceous Kirkwood Formation of South Africa: implications for the Jurassic-Cretaceous transition. *Cretaceous Research* 59: 228-248.
 - `dingle1983a`: Dingle, R. V.; Siesser, W. G.; Newton, A. R. (1983). Mesozoic and Tertiary Geology of Southern Africa. Balkema, Rotterdam.
 - `galton1981a`: Galton, P. M.; Coombs, W. P. Jr. (1981). Paranthodon africanus (Broom) a stegosaurian dinosaur from the Lower Cretaceous of South Africa. *Geobios* 14(3): 299-309. doi:10.1016/S0016-6995(81)80177-5
-- `mclachlan1976a`: McLachlan, I. R.; McMillan, I. K. (1976). Review and stratigraphic significance of southern Cape Mesozoic palaeontology. *Transactions of the Geological Society of South Africa* 79: 197-212.
 - `mcmillan1980a`: McMillan, I. K. (1980). The foraminifera of the latest Jurassic (Portlandian) Colchester Shale Member of the Uitenhage Trough, onshore Algoa Basin, South Africa. SOEKOR unpublished report.

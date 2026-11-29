@@ -1,5 +1,20 @@
 # Grès à Reptiles
 
+## Does the Var Grès à Reptiles keep the Campanian?
+
+*2026-11-28*
+
+**Conclusion.** No; it becomes Maastrichtian, and [*Variraptor*](../../genera/V/Variraptor.yml) follows (user ruling). Answers the Open line of the earlier 2026-11-27 entry. Le Lœuff and Buffetaut's (1998) "Late Campanian or Early Maastrichtian" credits Westphal and Durand (1990) and Buffetaut and Le Loeuff (1991). Westphal and Durand, now read, work only in the Arc syncline, never mention the Var, and give the Rognacian as Maastrichtian, its lower part only as chrons; Buffetaut and Le Loeuff find "an early Maastrichtian age" likely for most Provence bone sites, the Upper Var synclines among them. Díez Díaz and colleagues' (2021) "late Campanian – early Maastrichtian" for the Fox-Amphoux-Métisson site relays their own 2012 paper, not read. No reading of the Var beds gives the Campanian. Governs `stages: [Maastrichtian]` on [Grès à Reptiles](../../stratigraphy/g/grès-à-reptiles.yml) and `stage: [Maastrichtian]` on *Variraptor mechinorum*.
+
+**Evidence.**
+- westphal1990a, p. 619: "Au Maastrichtien ne correspond guère que le Rognacien." ["Only the Rognacian corresponds to the Maastrichtian.", translated].
+- buffetaut1991d, pp. 166–167: "an early Maastrichtian age seems likely for the majority of the localities with bony remains".
+
+**Ruled out.** - *Late Campanian, from Le Lœuff and Buffetaut (1998).* Relayed from two works that do not give it.
+- *Late Campanian, from Díez Díaz and colleagues (2021).* Relayed from their 2012 paper.
+
+**Open.** Díez Díaz and colleagues (2012), on the Fox-Amphoux-Métisson titanosaurs, has not been read.
+
 ## Do Cojan and Moreau (2006) print "Lower Argiles Rutilantes"?
 
 *2026-11-28*
@@ -48,8 +63,9 @@
 
 ## References
 
-- `cojan2006a`: Cojan, I.; Moreau, M. G. (2006). Correlation of terrestrial climatic fluctuations with global signals during the Upper Cretaceous-Danian in a compressive setting (Provence, France). *Journal of Sedimentary Research* 76(3): 589-604. doi:10.2110/jsr.2006.045
+- `westphal1990a`: Westphal, M.; Durand, J. P. (1990). Magnétostratigraphie des séries continentales fluvio-lacustres du Crétacé supérieur dans le synclinal de l'Arc (région d'Aix-en-Provence, France) [Magnetostratigraphy of the Upper Cretaceous continental fluvio-lacustrine series of the Arc syncline (Aix-en-Provence region, France)]. *Bulletin de la Société Géologique de France* 6(4): 609-620. doi:10.2113/gssgfbull.VI.4.609
 - `buffetaut1991d`: Buffetaut, E.; Le Loeuff, J. (1991). Late Cretaceous dinosaur faunas of Europe: some correlation problems. *Cretaceous Research* 12(2): 159-176. doi:10.1016/S0195-6671(05)80022-9
+- `cojan2006a`: Cojan, I.; Moreau, M. G. (2006). Correlation of terrestrial climatic fluctuations with global signals during the Upper Cretaceous-Danian in a compressive setting (Provence, France). *Journal of Sedimentary Research* 76(3): 589-604. doi:10.2110/jsr.2006.045
 - `catzigras1969a`: Catzigras, F.; Colomb, E.; Durand, J. P.; et al. (1969). Carte géologique de la France à 1/50 000, feuille Aix-en-Provence (XXXII-44, n° 1021), notice explicative [Geological map of France at 1:50,000, Aix-en-Provence sheet, explanatory notice]. Bureau de Recherches Géologiques et Minières (BRGM).
 - `tabuce2013a`: Tabuce, R.; Tortosa, T.; Vianey-Liaud, M.; Garcia, G.; Lebrun, R.; Godefroit, P.; Dutour, Y.; Berton, S.; Valentin, X.; Cheylan, G. (2013). New eutherian mammals from the Late Cretaceous of Aix-en-Provence Basin, south-eastern France. *Zoological Journal of the Linnean Society* 169(3): 653-672. doi:10.1111/zoj.12074
 - `leloeuff1998a`: Le Loeuff, J.; Buffetaut, E. (1998). A new dromaeosaurid theropod from the Upper Cretaceous of southern France. *Oryctos* 1: 105-112.
@@ -62,4 +78,4 @@
 
 ## Other references
 
-- `westphal1990a`: Westphal, M.; Durand, J. P. (1990). Magnétostratigraphie des séries continentales fluvio-lacustres du Crétacé supérieur dans le synclinal de l'Arc (région d'Aix-en-Provence, France) [Magnetostratigraphy of the Upper Cretaceous continental fluvio-lacustrine series of the Arc syncline (Aix-en-Provence region, France)]. *Bulletin de la Société Géologique de France* 6(4): 609-620. doi:10.2113/gssgfbull.VI.4.609
+- `díezdíaz2021a`: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X. (2021). A new titanosaur (Dinosauria: Sauropoda) from the Upper Cretaceous of Velaux-La-Bastide Neuve (southern France). *Historical Biology* 33(11): 2998-3017. doi:10.1080/08912963.2020.1841184

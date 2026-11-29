@@ -1,5 +1,20 @@
 # Cabaços
 
+## Is the *Alocodon* horizon in the Cabaços?
+
+*2026-11-28*
+
+**Conclusion.** The record keeps it there, with the readings recorded (user ruling). Barrón and Azerêdo (2003) put Upper Callovian beds below the irregular surface at Pedrógão and the Cabaços, "traditionally attributed to the Middle to Upper Oxfordian", above it, but do not mention *Alocodon*. Carvalho (2020) names the beds below the Cabo Mondego Formation and places the [*Alocodon kuehnei*](../../../genera/A/Alocodon.yml) type locality in the units that yield the Cabaços tracks, as Mateus and Milàn's (2009) table does. Thulborn's (1973) own Upper Callovian ostracod age for the *Alocodon* marls fits the Cabo Mondego beds instead; no work places the teeth in the section. The Cabaços keeps the Callovian through *Alocodon*. Governs `location.formation: Cabaços` and `stage: [Callovian, Oxfordian]` on *Alocodon kuehnei*, and `stages` on [Cabaços](../../../stratigraphy/c/cabaços.yml), unchanged.
+
+**Evidence.**
+- carvalho2020a, p. 12: "unidades margocalcárias da Formação de Cabo Mondego datadas do Calloviano superior" ["marly-limestone units of the Cabo Mondego Formation dated to the upper Callovian", translated]; "Esta unidade é separada da Formação de Cabaços por uma desconformidade" ["This unit is separated from the Cabaços Formation by an unconformity", translated].
+- carvalho2020a, p. 14: "nas mesmas unidades foram identificados alguns vestígios osteológicos … Assim, a Praia de Pedrógão inclui o local-tipo para o dinossáurio hypsilophodontídeo *Alocodon kuehnei*" ["some osteological remains have been identified in the same units … Thus, Praia de Pedrógão includes the type locality for the hypsilophodontid dinosaur *Alocodon kuehnei*", translated].
+- barrón2003a, p. 262: "The Cabaços formation lacks good biostratigraphical markers, but is traditionally attributed to the Middle to Upper Oxfordian."
+
+**Ruled out.** - *Moving* Alocodon *to the Cabo Mondego.* It rests on Thulborn's age alone, against two works that place the type locality in the Cabaços.
+
+**Open.** A section placing the *Alocodon* marls relative to the Pedrógão disconformity.
+
 ## Are the Vale Verde and Valverde beds other names for the Cabaços?
 
 *2026-11-27*
@@ -73,6 +88,8 @@
 
 ## References
 
+- `carvalho2020a`: Carvalho, C. N. (2020). Notícia sobre a descoberta de pegadas de dinossáurios no Jurássico da Praia de Pedrógão (Leiria) [News of the discovery of dinosaur tracks in the Jurassic of Pedrógão beach (Leiria)]. *Boletim do Centro Português de Geo-História e Pré-História* 2(1): 11-16.
+- `barrón2003a`: Barrón, E.; Azerêdo, A. C. (2003). Palynology of the Jurassic (Callovian-Oxfordian) succession from Pedrógão (Lusitanian Basin, Portugal). Palaeoecological and palaeobiogeographical aspects. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 227: 259-286.
 - `azerêdo2002a`: Azerêdo, A. C.; Wright, V. P.; Ramalho, M. M. (2002). The Middle–Late Jurassic forced regression and disconformity in central Portugal: eustatic, tectonic and climatic effects on a carbonate ramp system. *Sedimentology* 49(6): 1339-1370. doi:10.1046/j.1365-3091.2002.00501.x
 - `kullberg2013a`: Kullberg, J. C.; Rocha, R. B.; Soares, A. F.; Rey, J.; Terrinha, P.; Azerêdo, A. C.; Callapez, P.; Duarte, L. V.; Kullberg, M. C.; Martins, L.; Miranda, R.; Alves, C.; Mata, J.; Madeira, J.; Mateus, O.; Moreira, M.; Nogueira, C. R. (2013). A Bacia Lusitaniana: Estratigrafia, Paleogeografia e Tectónica [The Lusitanian Basin: stratigraphy, paleogeography and tectonics]. In *Geologia de Portugal, Volume II – Geologia Meso-cenozóica de Portugal*, pp. 989-1141. Escolar Editora, Lisboa.
 - `thulborn1973a`: Thulborn, R. A. (1973). Teeth of ornithischian dinosaurs from the Upper Jurassic of Portugal, with description of a hypsilophodontid (Phyllodon henkeli gen. et sp. nov.) from the Guimarota lignite. *Memórias dos Serviços Geológicos de Portugal* 22: 89-134.
@@ -88,4 +105,3 @@
 - `atrops1986a`: Atrops, F.; Marques, B. (1986). Mise en évidence de la zone à Platynota (Kimméridgien inférieur) dans le massif du Montejunto (Portugal), conséquences stratigraphiques et paléontologiques [The Platynota zone (lower Kimmeridgian) in the Montejunto massif (Portugal): stratigraphic and paleontological consequences]. *Geobios* 19(5): 537-547. doi:10.1016/S0016-6995(86)80053-5
 - `atrops1988a`: Atrops, F.; Marques, B. (1988). Précisions stratigraphiques sur les formations à ammonites du Jurassique supérieur dans le massif du Montejunto (Nord du Tage, Portugal) [Stratigraphic details of the Upper Jurassic ammonite-bearing formations of the Montejunto massif (north of the Tagus, Portugal)]. In *2nd International Symposium on Jurassic Stratigraphy (Rocha, R. B.; Soares, A. F., eds.)*, pp. 505-516.
 - `leinfelder1989a`: Leinfelder, R. R.; Wilson, R. C. L. (1989). Seismic and sedimentologic features of Oxfordian-Kimmeridgian syn-rift sediments on the eastern margin of the Lusitanian Basin. *Geologische Rundschau* 78(1): 81-104. doi:10.1007/BF01988355
-- `barrón2003a`: Barrón, E.; Azerêdo, A. C. (2003). Palynology of the Jurassic (Callovian-Oxfordian) succession from Pedrógão (Lusitanian Basin, Portugal). Palaeoecological and palaeobiogeographical aspects. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 227: 259-286.
