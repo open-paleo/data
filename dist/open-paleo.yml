@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-11-28T13:52:00.584Z
+  built_at: 2026-11-29T05:01:58.383Z
   clade_count: 187
-  commit: 4572dfb1d3a05e3182b5d8e9e63adcfaaea8caeb
+  commit: 09d6c74b130f6f5464f12b7047c5b29a55efa804
   genus_count: 1429
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.8
-  version: 2026.11.28.2
+  version: 2026.11.29
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -21871,7 +21871,7 @@ genera:
           region: Leiria
           formation: Cabaços
           notes: |
-            Thulborn (1973) writes that "The Pedrógão horizon is probably of Callovian age", and Mateus and Milàn (2009) give it as Oxfordian, after Azerêdo and colleagues (2002).
+            Thulborn (1973) writes that "The Pedrógão horizon is probably of Callovian age", and Mateus and Milàn (2009) give it as Oxfordian, after Azerêdo and colleagues (2002). Carvalho (2020) places the type locality in the Cabaços units at Pedrógão beach.
           region_code: PT-10
           paleocoordinates:
             latitude: 25.4577
@@ -21938,6 +21938,16 @@ genera:
         doi: 10.1046/j.1365-3091.2002.00501.x
         notes: |
           The source of the Oxfordian age Mateus and Milàn (2009) give the Pedrógão horizon.
+      - id: carvalho2020a
+        authors: Carvalho, C. N.
+        year: 2020
+        title: Notícia sobre a descoberta de pegadas de dinossáurios no Jurássico da Praia de Pedrógão (Leiria) [News of the discovery of dinosaur tracks in the Jurassic of Pedrógão beach (Leiria)]
+        journal: Boletim do Centro Português de Geo-História e Pré-História
+        volume: "2"
+        issue: "1"
+        pages: 11-16
+        notes: |
+          Places the Alocodon type locality at Pedrógão beach in the units that yield the Cabaços tracks.
     taxonomy:
       - Life
       - Animalia
@@ -28697,7 +28707,7 @@ genera:
           coordinates:
             - 40.661665
             - -0.879339
-          notes: The unit is disputed. Sanz and colleagues (1987) name no formation, placing Las Zabacheras in an informal Unit 3. Later work splits three ways. Aurell and colleagues (2016) erect the Galve Formation for that unit, while Campos-Soto and colleagues (2019) keep it in the Villar del Arzobispo Formation in the broad sense, the reading the horizon follows and the one Jones (2026) follows. Weishampel and colleagues (2004) instead give the Castellar Formation. Royo-Torres and colleagues (2014) give the site in UTM, 679 266 and 4 503 362, without a datum; read on WGS84 it is the recorded position, and on ED50 it lies 236 m away.
+          notes: The unit is disputed. Sanz and colleagues (1987) name no formation, placing Las Zabacheras in an informal Unit 3. Later work splits three ways. Aurell and colleagues (2016) erect the Galve Formation for that unit, while Campos-Soto and colleagues (2019) keep it in the Villar del Arzobispo Formation in the broad sense, the reading the horizon follows and the one Jones (2026) follows. Canudo and colleagues (2012), from new mapping and sections around the site, place it in the lower El Castellar Formation, as do Weishampel and colleagues (2004). Royo-Torres and colleagues (2014) give the site in UTM, 679 266 and 4 503 362, without a datum; read on WGS84 it is the recorded position, and on ED50 it lies 236 m away.
           region_code: ES-TE
           paleocoordinates:
             latitude: 23.1283
@@ -28800,6 +28810,15 @@ genera:
         title: "The Princeton Encyclopedia of Dinosaurs: Sauropods"
         publisher: Princeton University Press
         isbn: 978-0-691-25023-6
+      - id: canudo2012a
+        authors: Canudo, J. I.; Gasca, J. M.; Moreno-Azanza, M.; Aurell, M.
+        year: 2012
+        title: New information about the stratigraphic position and age of the sauropod Aragosaurus ischiaticus from the Early Cretaceous of the Iberian Peninsula
+        journal: Geological Magazine
+        volume: "149"
+        issue: "2"
+        pages: 252-263
+        doi: 10.1017/s0016756811000732
       - id: weishampel2004a
         authors: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.)
         year: 2004
@@ -83666,8 +83685,9 @@ genera:
             - Early Jurassic
           stage:
             - Pliensbachian
+            - Toarcian
           from_ma: 192.9
-          to_ma: 184.2
+          to_ma: 174.7
         location:
           country: ZA
           region: Eastern Cape
@@ -83681,11 +83701,11 @@ genera:
           region_code: ZA-EC
           part_of: formation
           paleocoordinates:
-            latitude: -43.2584
-            longitude: 13.3986
+            latitude: -43.1979
+            longitude: 10.6328
             latitude_present: -31.450001
             longitude_present: 27.85
-            age_ma: 188.55
+            age_ma: 183.8
             model: GOLONKA
             model_plate_id: 701
             approximate: false
@@ -83760,7 +83780,7 @@ genera:
       - Heterodontosauridae
     authors: Broom, R.
     described: 1911
-    description: Geranosaurus is a genus of heterodontosaurid ornithischian dinosaur of uncertain placement within Heterodontosauridae, now considered a nomen dubium, named by Broom in 1911. It lived during the Pliensbachian stage of the Early Jurassic in what is now South Africa, in the Clarens Formation. Its only species is Geranosaurus atavus. It was described from a partial lower jaws with teeth. Geranosaurus was a bipedal herbivore estimated at about 1.2 meters long. Aspects of its classification are disputed.
+    description: Geranosaurus is a genus of heterodontosaurid ornithischian dinosaur of uncertain placement within Heterodontosauridae, now considered a nomen dubium, named by Broom in 1911. It lived during the Pliensbachian to Toarcian stages of the Early Jurassic in what is now South Africa, in the Clarens Formation. Its only species is Geranosaurus atavus. It was described from a partial lower jaws with teeth. Geranosaurus was a bipedal herbivore estimated at about 1.2 meters long. Aspects of its classification are disputed.
   Gideonmantellia:
     genus: Gideonmantellia
     parent: Ornithopoda
@@ -84364,8 +84384,9 @@ genera:
             - Early Jurassic
           stage:
             - Pliensbachian
+            - Toarcian
           from_ma: 192.9
-          to_ma: 184.2
+          to_ma: 174.7
         location:
           country: ZA
           region: Limpopo
@@ -84373,11 +84394,11 @@ genera:
           formation: Clarens
           region_code: ZA-LP
           paleocoordinates:
-            latitude: -36.6301
-            longitude: 18.6926
+            latitude: -36.8842
+            longitude: 16.5549
             latitude_present: -23.7856
             longitude_present: 29.2808
-            age_ma: 188.55
+            age_ma: 183.8
             model: GOLONKA
             model_plate_id: 701
             approximate: true
@@ -84429,7 +84450,7 @@ genera:
       - Sauropodomorpha
     authors: Van Hoepen, E. C. N.
     described: 1916
-    description: Gigantoscelus is a genus of sauropodomorph dinosaur of uncertain placement, now considered a nomen dubium, named by Van Hoepen in 1916. It lived during the Pliensbachian stage of the Early Jurassic in what is now South Africa, in the Clarens Formation. Its only species is Gigantoscelus molengraaffi. It was described from the distal end of a right femur. Gigantoscelus was a bipedal herbivore. Aspects of its classification are disputed.
+    description: Gigantoscelus is a genus of sauropodomorph dinosaur of uncertain placement, now considered a nomen dubium, named by Van Hoepen in 1916. It lived during the Pliensbachian to Toarcian stages of the Early Jurassic in what is now South Africa, in the Clarens Formation. Its only species is Gigantoscelus molengraaffi. It was described from the distal end of a right femur. Gigantoscelus was a bipedal herbivore. Aspects of its classification are disputed.
   Gigantspinosaurus:
     genus: Gigantspinosaurus
     parent: Stegosauria
@@ -91981,8 +92002,9 @@ genera:
             - Early Jurassic
           stage:
             - Pliensbachian
+            - Toarcian
           from_ma: 192.9
-          to_ma: 184.2
+          to_ma: 174.7
         location:
           country: ZA
           locality: Tyindini trading store
@@ -91997,11 +92019,11 @@ genera:
           region_code: ZA-EC
           part_of: formation
           paleocoordinates:
-            latitude: -42.3092
-            longitude: 13.5541
+            latitude: -42.2602
+            longitude: 10.8863
             latitude_present: -30.533333
             longitude_present: 27.533333
-            age_ma: 188.55
+            age_ma: 183.8
             model: GOLONKA
             model_plate_id: 701
             approximate: false
@@ -92154,7 +92176,7 @@ genera:
       - Heterodontosaurinae
     authors: Crompton, A. W.; Charig, A. J.
     described: 1962
-    description: Heterodontosaurus is a genus of heterodontosaurine ornithischian dinosaur named by Crompton and Charig in 1962. It lived during the Pliensbachian stage of the Early Jurassic in what is now South Africa, in the Clarens Formation. Its only species is Heterodontosaurus tucki. It was described from a partial skeleton with almost complete skull and lower jaw. Norman and colleagues redescribed it in 2011. Heterodontosaurus was a bipedal herbivore estimated at 1.2 to 1.8 meters long. A well-known specimen is nicknamed "Tucky".
+    description: Heterodontosaurus is a genus of heterodontosaurine ornithischian dinosaur named by Crompton and Charig in 1962. It lived during the Pliensbachian to Toarcian stages of the Early Jurassic in what is now South Africa, in the Clarens Formation. Its only species is Heterodontosaurus tucki. It was described from a partial skeleton with almost complete skull and lower jaw. Norman and colleagues redescribed it in 2011. Heterodontosaurus was a bipedal herbivore estimated at 1.2 to 1.8 meters long. A well-known specimen is nicknamed "Tucky".
   Hexing:
     genus: Hexing
     parent: Ornithomimosauria
@@ -158513,10 +158535,11 @@ genera:
           stage:
             - Hauterivian
             - Barremian
+            - Aptian
           name:
             - Early Cretaceous
           from_ma: 132.6
-          to_ma: 121.4
+          to_ma: 113.2
         location:
           country: MN
           region: Övörkhangai
@@ -158524,11 +158547,11 @@ genera:
           locality: Ondai Sayr, Ussuk
           region_code: MN-055
           paleocoordinates:
-            latitude: 42.4538
-            longitude: 110.418
+            latitude: 42.095
+            longitude: 112.1947
             latitude_present: 45.8351
             longitude_present: 102.707
-            age_ma: 127
+            age_ma: 122.9
             model: GOLONKA
             model_plate_id: 401
             approximate: true
@@ -198313,7 +198336,7 @@ genera:
           locality: roadside cliff near Bongam pass, 1.6 km southwest of Tabri station, Geumseong-myeon, Euiseong-gun
           part: lower
           notes: |
-            Kim (1983) places the bed about 47 m above the Gumidomari Conglomerate, in what the paper calls the Gugyedong Formation; Choi and Kwon (2019) rank the Gugyedong as the upper member of the Hupyeongdong Formation.
+            Kim (1983) places the bed about 47 m above the Gumidong Conglomerate, in what the paper calls the Gugyedong Formation; Choi and Kwon (2019) rank the Gugyedong as the upper member of the Hupyeongdong Formation.
           region_code: KR-47
           part_of: member
           paleocoordinates:
@@ -200696,9 +200719,8 @@ genera:
           name:
             - Late Cretaceous
           stage:
-            - Campanian
             - Maastrichtian
-          from_ma: 83.6
+          from_ma: 72.2
           to_ma: 66
         location:
           country: FR
@@ -200827,7 +200849,7 @@ genera:
       - Paraves
     authors: Le Loeuff, J.; Buffetaut, E.
     described: 1998
-    description: Variraptor (meaning "Var thief") is a genus of paravian theropod dinosaur of uncertain placement within Paraves, now considered a nomen dubium, named by Le Loeuff and Buffetaut in 1998. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now France, in the Grès à Reptiles Formation. Its only species is Variraptor mechinorum. It was described from an articulated posterior dorsal vertebra and sacrum. Variraptor was a bipedal carnivore estimated at about 1.6 meters long. Aspects of its classification are disputed.
+    description: Variraptor (meaning "Var thief") is a genus of paravian theropod dinosaur of uncertain placement within Paraves, now considered a nomen dubium, named by Le Loeuff and Buffetaut in 1998. It lived during the Maastrichtian stage of the Late Cretaceous in what is now France, in the Grès à Reptiles Formation. Its only species is Variraptor mechinorum. It was described from an articulated posterior dorsal vertebra and sacrum. Variraptor was a bipedal carnivore estimated at about 1.6 meters long. Aspects of its classification are disputed.
   Vayuraptor:
     genus: Vayuraptor
     parent: Megaraptora
@@ -217038,7 +217060,7 @@ stratigraphy:
       - Ondai Sair
       - Ondai Sayr
     lithology: bituminous paper shale, dark coal-bearing mudstone and sandstone, with sporadic limestone and marl
-    description: The Andakhuduk Formation is a formation in Övörkhangai, Mongolia, dated to the Hauterivian to Barremian stages of the Late Jurassic and the Early Cretaceous. It consists mainly of bituminous paper shale, dark coal-bearing mudstone and sandstone, with sporadic limestone and marl. It is also known as the Andaikhudag, Andakhudag, Ondai Sair or Ondai Sayr. The dinosaur Psittacosaurus is known from it.
+    description: The Andakhuduk Formation is a formation in Övörkhangai, Mongolia, dated to the Hauterivian to Aptian stages of the Late Jurassic and the Early Cretaceous. It consists mainly of bituminous paper shale, dark coal-bearing mudstone and sandstone, with sporadic limestone and marl. It is also known as the Andaikhudag, Andakhudag, Ondai Sair or Ondai Sayr. The dinosaur Psittacosaurus is known from it.
     period:
       name:
         - Late Jurassic
@@ -217046,11 +217068,12 @@ stratigraphy:
       stage:
         - Hauterivian
         - Barremian
+        - Aptian
       from_ma: 132.6
-      to_ma: 121.4
+      to_ma: 113.2
     dispute:
       summary: |
-        Sinitsa (1993) dates the formation Late Jurassic, from its ostracods, chiefly Cypridea unicostata, which he places in a Late Jurassic zone, and from its correlation with the Dund-Argalant Series and the Turga series of Transbaikalia. Khand and colleagues (2000) date it Hauterivian–Barremian from its fossil assemblage.
+        Sinitsa (1993) dates the formation Late Jurassic, from its ostracods, chiefly Cypridea unicostata, which he places in a Late Jurassic zone, and from its correlation with the Dund-Argalant Series and the Turga series of Transbaikalia. Khand and colleagues (2000) date it Hauterivian–Barremian from its fossil assemblage, and Krassilov (1982), from its plant megafossils, puts it in the Aptian, an age Jerzykiewicz and Russell (1991) accept.
     references:
       - id: khand2000a
         authors: Khand, Y.; Badamgarav, D.; Ariunchimeg, Y.; Barsbold, R.
@@ -217101,6 +217124,8 @@ stratigraphy:
         journal: Palaeontographica Abteilung B
         volume: "181"
         pages: 1-43
+        notes: |
+          Assigns the Baierella hastata–Araucaria mongolica plant zone, which "includes localities of the Shin-Khuduk — Anda-Khuduk level", to the Aptian, from its comparison with dated Aptian floras of the Bureya basin and Primorye.
       - id: berkey1927a
         authors: Berkey, C. P.; Morris, F. K.
         year: 1927
@@ -217218,6 +217243,16 @@ stratigraphy:
         journal: Boletín del Instituto de Geología y Recursos Minerales, Servicio Geológico Minero Argentino
         volume: "308"
         pages: 1-65
+      - id: volkheimer1973a
+        authors: Volkheimer, W.
+        year: 1973
+        title: Observaciones geológicas en el área de Ingeniero Jacobacci y adyacencias (Provincia de Río Negro) [Geological observations in the area of Ingeniero Jacobacci and surroundings (Río Negro Province)]
+        journal: Revista de la Asociación Geológica Argentina
+        volume: "28"
+        issue: "1"
+        pages: 13-36
+        notes: |
+          Names the formation, with its type locality at the Angostura Colorada and a type section east of it, and gives it as Upper Cretaceous.
   Anjiagou:
     rank: bed
     parent: Jianshangou
@@ -217722,6 +217757,17 @@ stratigraphy:
         doi: 10.7717/peerj.3110
         notes: |
           Source of the lithology.
+      - id: doyle1992a
+        authors: Doyle, J. A.
+        year: 1992
+        title: Revised palynological correlations of the lower Potomac Group (USA) and the Cocobeach sequence of Gabon (Barremian-Aptian)
+        journal: Cretaceous Research
+        volume: "13"
+        issue: "4"
+        pages: 337-349
+        doi: 10.1016/0195-6671(92)90039-S
+        notes: |
+          Places the Arundel Clay at the United and William Allen clay mines in upper pollen Zone I, which it dates middle Aptian by correlation with Egypt.
   Ashdown:
     rank: formation
     parent: Hastings Beds
@@ -217986,15 +218032,21 @@ stratigraphy:
   Bajo Barreal:
     rank: formation
     parent: Chubut
-    description: The Bajo Barreal Formation is a formation of the Chubut Group in Chubut and Santa Cruz, Argentina, dated to the Cenomanian to Turonian stages of the Late Cretaceous. Dinosaurs known from it include Epachthosaurus, Aniksosaurus, Drusilasaura, Katepensaurus and 3 other genera.
+    description: The Bajo Barreal Formation is a formation of the Chubut Group in Chubut and Santa Cruz, Argentina, dated to the Cenomanian to Campanian stages of the Late Cretaceous. Dinosaurs known from it include Epachthosaurus, Aniksosaurus, Drusilasaura, Katepensaurus and 3 other genera.
     period:
       name:
         - Late Cretaceous
       stage:
         - Cenomanian
         - Turonian
+        - Coniacian
+        - Santonian
+        - Campanian
       from_ma: 100.5
-      to_ma: 89.8
+      to_ma: 72.2
+    dispute:
+      summary: |
+        Cenomanian to Turonian, or reaching the Campanian. Martínez and colleagues (2016) date tuffs in the formation by argon-argon at 95.8 to 91.0 Ma, middle Cenomanian to middle Turonian, and Suárez and colleagues (2014) date a tuff at Codo del Río Senguerr at 99.3 ± 0.7 Ma. Clyde and colleagues (2014), from their own paleomagnetic sections near Sarmiento, find a reverse-to-normal reversal in the uppermost Bajo Barreal that must postdate the Cretaceous Normal Superchron, which ends at the Santonian–Campanian boundary, and conclude that the formation there "ranges up to at least the Campanian".
     references:
       - id: ibiricu2013a
         authors: Ibiricu, L. M.; Casal, G. A.; Martínez, R. D.; Lamanna, M. C.; Luna, M.; Salgado, L.
@@ -218054,6 +218106,27 @@ stratigraphy:
         doi: 10.4072/rbp.2007.1.05
         notes: |
           Assigns a preliminary "Campanian-Maastrichtian?" age to the upper levels of the formation southeast of Lago Colhué Huapi, from Aeolosaurus colhuehuapensis and other finds there.
+      - id: clyde2014a
+        authors: Clyde, W. C.; Wilf, P.; Iglesias, A.; Slingerland, R. L.; Barnum, T.; Bijl, P. K.; Bralower, T. J.; Brinkhuis, H.; Comer, E. E.; Huber, B. T.; Ibañez-Mejia, M.; Jicha, B. R.; Krause, J. M.; Schueth, J. D.; Singer, B. S.; Raigemborn, M. S.; Schmitz, M. D.; Sluijs, A.; Zamaloa, M. C.
+        year: 2014
+        title: "New age constraints for the Salamanca Formation and lower Río Chico Group in the western San Jorge Basin, Patagonia, Argentina: implications for Cretaceous-Paleogene extinction recovery and land mammal age correlations"
+        journal: Geological Society of America Bulletin
+        volume: "126"
+        issue: 3-4
+        pages: 289-306
+        doi: 10.1130/B30915.1
+        notes: |
+          Finds a reverse-to-normal polarity transition in the uppermost Bajo Barreal near Sarmiento that postdates the Cretaceous Normal Superchron, and concludes that the formation there "ranges up to at least the Campanian (i.e., <83.6 Ma)".
+      - id: suárez2014a
+        authors: Suárez, M.; Márquez, M.; De La Cruz, R.; Navarrete, C.; Fanning, M.
+        year: 2014
+        title: "Cenomanian-? early Turonian minimum age of the Chubut Group, Argentina: SHRIMP U–Pb geochronology"
+        journal: Journal of South American Earth Sciences
+        volume: "50"
+        pages: 67-74
+        doi: 10.1016/j.jsames.2013.10.008
+        notes: |
+          Dates a tuff in the formation at Codo del Río Senguerr by U–Pb SHRIMP at 99.3 ± 0.7 Ma, which it calls late Albian–early Cenomanian.
   Bajo de la Carpa:
     rank: formation
     parent: Neuquén
@@ -219165,6 +219238,39 @@ stratigraphy:
         publisher: Canadian Society of Petroleum Geologists
         notes: |
           Gives the foothills Belly River, "including Judith River, Pakowki and Milk River equivalents", as "Santonian - Campanian (85.8 - 70.6 ma)", in a header field that names no source; the numbers are GTS2004's stage limits, not dates. Source of the lithology.
+  Bisbee:
+    rank: group
+    description: The Bisbee Group is a group in Arizona, United States, dated to the Aptian to Cenomanian stages of the Early Cretaceous and the Late Cretaceous. It includes the Turney Ranch Formation. The dinosaur Sonorasaurus is known from it.
+    period:
+      name:
+        - Early Cretaceous
+        - Late Cretaceous
+      stage:
+        - Aptian
+        - Albian
+        - Cenomanian
+      from_ma: 121.4
+      to_ma: 93.9
+    references:
+      - id: dickinson1989a
+        authors: Dickinson, W. R.; Fiorillo, A. R.; Hall, D. L.; Monreal, R.; Potochnik, A. R.; Swift, P. N.
+        year: 1989
+        title: Cretaceous strata of southern Arizona
+        book: Geologic Evolution of Arizona, Arizona Geological Society Digest
+        volume: "17"
+        pages: 447-461
+        notes: |
+          Dates the group "dominantly Lower Cretaceous", gives its Mural Limestone "marine faunas of Aptian-Albian age", and has its unfossiliferous top "probably" reaching "the basal Upper Cretaceous". The Late Jurassic it gives the basal Glance Conglomerate rests on radiometric dates it relays.
+      - id: ratkevich1998a
+        authors: Ratkevich, R.
+        year: 1998
+        title: New Cretaceous brachiosaurid dinosaur, Sonorasaurus thompsoni gen. et sp. nov., from Arizona
+        journal: Journal of the Arizona-Nevada Academy of Science
+        volume: "31"
+        issue: "1"
+        pages: 71-82
+        notes: |
+          Places the Turney Ranch Formation in the group.
   Bissekty:
     rank: formation
     lithology: medium-grained, poorly lithified sandstone with infraformational conglomerate
@@ -219398,6 +219504,15 @@ stratigraphy:
         doi: 10.1080/08912963.2011.602405
         notes: |
           Dates the formation "Albian–Cenomanian" and places the BL1 microsite in the Flood Member, which it dates latest Albian, below the early Cenomanian Vaughn Member of the Lima Peaks outcrops.
+      - id: zartman1995a
+        authors: Zartman, R. E.; Dyman, T. S.; Tysdal, R. G.; Pearson, R. C.
+        year: 1995
+        title: U-Pb ages of volcanogenic zircon from porcellanite beds in the Vaughn Member of the mid-Cretaceous Blackleaf Formation, southwestern Montana
+        journal: U.S. Geological Survey Bulletin
+        volume: 2113-B
+        pages: 1-15
+        notes: |
+          Dates porcellanites in the upper Vaughn Member by U-Pb zircon at 96.9 to 95.4 Ma, with an interpretive 95–93 Ma for the highest dated bed, and concludes "an early to middle Cenomanian age for the Vaughn Member".
   Blue Lias:
     rank: formation
     parent: Lias
@@ -220247,6 +220362,25 @@ stratigraphy:
         pages: 833-835
         notes: |
           Cited by Kullberg and colleagues (2013) as one of the works in which Choffat defined the Lusitanian stage.
+      - id: barrón2003a
+        authors: Barrón, E.; Azerêdo, A. C.
+        year: 2003
+        title: Palynology of the Jurassic (Callovian-Oxfordian) succession from Pedrógão (Lusitanian Basin, Portugal). Palaeoecological and palaeobiogeographical aspects
+        journal: Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen
+        volume: "227"
+        pages: 259-286
+        notes: |
+          Gives the Cabaços as "traditionally attributed to the Middle to Upper Oxfordian" and puts it above the irregular surface at Pedrógão that marks the Middle–Upper Jurassic boundary, with Upper Callovian beds below.
+      - id: carvalho2020a
+        authors: Carvalho, C. N.
+        year: 2020
+        title: Notícia sobre a descoberta de pegadas de dinossáurios no Jurássico da Praia de Pedrógão (Leiria) [News of the discovery of dinosaur tracks in the Jurassic of Pedrógão beach (Leiria)]
+        journal: Boletim do Centro Português de Geo-História e Pré-História
+        volume: "2"
+        issue: "1"
+        pages: 11-16
+        notes: |
+          Reports theropod tracks in the middle Oxfordian Cabaços at Pedrógão beach, with the upper Callovian Cabo Mondego Formation below the disconformity, and places the Alocodon type locality in the track-bearing units.
   Cabullona:
     rank: group
     description: The Cabullona Group is a group in Sonora, Mexico, dated to the Campanian stage of the Late Cretaceous. It includes the Packard Shale. The dinosaur Tototlmimus is known from it.
@@ -222003,6 +222137,16 @@ stratigraphy:
         doi: 10.1016/B978-0-12-824360-2.00027-9
         notes: |
           Gives the Aptian "a duration of 8.2 Myr from 121.4 ± 0.6 until 113.2 ± 0.3".
+      - id: xing1999a
+        authors: Xing, G.; Yang, Z.; Tao, K.
+        year: 1999
+        title: "Sources of Cretaceous bimodal volcanic rocks in the coastal region of southeastern China: constraints of the Sr content and its isotopes"
+        journal: Acta Geologica Sinica (English Edition)
+        volume: "73"
+        issue: "1"
+        pages: 84-92
+        notes: |
+          Gives Rb-Sr ages of 105.5 Ma for a basalt and 101.5 Ma for a rhyolite in the Chaochuan Formation at Shanmen, Wenzhou.
   Charmouth Mudstone:
     rank: formation
     parent: Lias
@@ -222652,14 +222796,15 @@ stratigraphy:
       - Cave Sandstone
       - Bushveld Sandstone
     lithology: very fine- to medium-grained sandstone, mostly pale orange to white
-    description: The Clarens Formation is a formation of the Stormberg Group in Eastern Cape and Limpopo, South Africa, dated to the Pliensbachian stage of the Early Jurassic. It consists mainly of very fine- to medium-grained sandstone, mostly pale orange to white. It is also known as the Cave Sandstone or Bushveld Sandstone. Dinosaurs known from it include Heterodontosaurus, Geranosaurus and Gigantoscelus.
+    description: The Clarens Formation is a formation of the Stormberg Group in Eastern Cape and Limpopo, South Africa, dated to the Pliensbachian to Toarcian stages of the Early Jurassic. It consists mainly of very fine- to medium-grained sandstone, mostly pale orange to white. It is also known as the Cave Sandstone or Bushveld Sandstone. Dinosaurs known from it include Heterodontosaurus, Geranosaurus and Gigantoscelus.
     period:
       name:
         - Early Jurassic
       stage:
         - Pliensbachian
+        - Toarcian
       from_ma: 192.9
-      to_ma: 184.2
+      to_ma: 174.7
     references:
       - id: sereno2012a
         authors: Sereno, P. C.
@@ -222870,7 +223015,17 @@ stratigraphy:
         issue: "1"
         pages: 195-209
         notes: |
-          Cited by Sciscio and colleagues (2017) for the 183 ± 1 Ma ages of the lowest lavas, with which the top of the formation interfingers.
+          Dates the lowest flow of the Roma section, which "lies on the underlying Clarens Sandstone", at 181.0 ± 2.0 Ma by argon-argon on plagioclase, and the Lesotho lavas as a whole at 181 to 182 Ma. It does not print the 183 ± 1 Ma that Sciscio and colleagues (2017) cite to it.
+      - id: knoll2005a
+        authors: Knoll, F.
+        year: 2005
+        title: The tetrapod fauna of the Upper Elliot and Clarens formations in the main Karoo Basin (South Africa and Lesotho)
+        journal: Bulletin de la Société géologique de France
+        volume: "176"
+        pages: 81-91
+        doi: 10.2113/176.1.81
+        notes: |
+          Makes the lower Clarens "essentially Sinemurian" and its upper part Pliensbachian, inferred from the Hettangian upper Elliot below and the Drakensberg basalts above.
   Clearwater:
     rank: formation
     description: The Clearwater Formation is a formation in Alberta, Canada, dated to the Aptian to Albian stages of the Early Cretaceous. It includes the Wabiskaw Member. The dinosaur Borealopelta is known from it.
@@ -227513,14 +227668,13 @@ stratigraphy:
           Source of the lithology.
   Grès à Reptiles:
     rank: formation
-    description: The Grès à Reptiles Formation is a formation in Var, France, dated to the Campanian to Maastrichtian stages of the Late Cretaceous. The dinosaur Variraptor is known from it.
+    description: The Grès à Reptiles Formation is a formation in Var, France, dated to the Maastrichtian stage of the Late Cretaceous. The dinosaur Variraptor is known from it.
     period:
       name:
         - Late Cretaceous
       stage:
-        - Campanian
         - Maastrichtian
-      from_ma: 83.6
+      from_ma: 72.2
       to_ma: 66
     references:
       - id: leloeuff1998a
@@ -227542,6 +227696,28 @@ stratigraphy:
         doi: 10.1206/748.1
         notes: |
           Records Variraptor mechinorum from the "Late Campanian to Early Maastrichtian, Late Cretaceous, Grès à Reptiles Formation, La Bastide Neuve".
+      - id: buffetaut1991d
+        authors: Buffetaut, E.; Le Loeuff, J.
+        year: 1991
+        title: "Late Cretaceous dinosaur faunas of Europe: some correlation problems"
+        journal: Cretaceous Research
+        volume: "12"
+        issue: "2"
+        pages: 159-176
+        doi: 10.1016/S0195-6671(05)80022-9
+        notes: |
+          Places most Provence dinosaur bones in the lower Rognacian, at localities in the Aix basin and in the smaller synclines of the Upper Var, Fox- Amphoux among them, and finds "an early Maastrichtian age" likely for most of the bone sites.
+      - id: westphal1990a
+        authors: Westphal, M.; Durand, J. P.
+        year: 1990
+        title: Magnétostratigraphie des séries continentales fluvio-lacustres du Crétacé supérieur dans le synclinal de l'Arc (région d'Aix-en-Provence, France) [Magnetostratigraphy of the Upper Cretaceous continental fluvio-lacustrine series of the Arc syncline (Aix-en-Provence region, France)]
+        journal: Bulletin de la Société Géologique de France
+        volume: "6"
+        issue: "4"
+        pages: 609-620
+        doi: 10.2113/gssgfbull.VI.4.609
+        notes: |
+          Dates the Rognacian of the Arc syncline Maastrichtian by magnetostratigraphy, giving its lower part only as chrons; does not treat the Var.
   Grès des Guettioua:
     rank: formation
     variants:
@@ -228503,6 +228679,24 @@ stratigraphy:
         doi: 10.1017/S0016756816000388
         notes: |
           Source of the lithology.
+      - id: elliot1996a
+        authors: Elliot, D. H.
+        year: 1996
+        title: "The Hanson Formation: a new stratigraphical unit in the Transantarctic Mountains, Antarctica"
+        journal: Antarctic Science
+        volume: "8"
+        issue: "4"
+        pages: 389-394
+        doi: 10.1017/S0954102096000569
+        notes: |
+          Names the formation for the volcaniclastic upper part of Barrett's (1969) Falla Formation, with its type section at Hanson Spur.
+      - id: barrett1969a
+        authors: Barrett, P. J.
+        year: 1969
+        title: Stratigraphy and petrology of the mainly fluviatile Permian and Triassic Beacon rocks, Beardmore Glacier area, Antarctica
+        series: Institute of Polar Studies, Ohio State University, Report
+        volume: "34"
+        pages: 1-132
   Haoling:
     rank: formation
     lithology: purplish-red and greenish-gray conglomerate, interbedded with argillaceous siltstone and lithic sandstone
@@ -230797,6 +230991,17 @@ stratigraphy:
         journal: Geological Society of America Abstracts with Programs
         volume: "36"
         pages: "6"
+      - id: leslie2018a
+        authors: Leslie, C. E.; Peppe, D. J.; Williamson, T. E.; Heizler, M.; Jackson, M.; Atchley, S. C.; Nordt, L.; Standhardt, B.
+        year: 2018
+        title: Revised age constraints for Late Cretaceous to early Paleocene terrestrial strata from the Dawson Creek section, Big Bend National Park, west Texas
+        journal: Geological Society of America Bulletin
+        volume: "130"
+        issue: 7-8
+        pages: 1143-1163
+        doi: 10.1130/B31785.1
+        notes: |
+          Correlates the polarity zone at the base of the formation at Dawson Creek with chron C31r, Maastrichtian, and the upper formation with C29r; its detrital sanidine dates are maximum ages.
   Javkhlant:
     rank: formation
     lithology: red sandstone, sandy clay and gravelite, with some conglomerate
@@ -231899,6 +232104,24 @@ stratigraphy:
         doi: 10.31711/giw.v3.pp101-228
         notes: |
           Reports, from earlier work, the youngest Morrison ages in Utah: 148.96 Ma "from a volcanic ash bed about 9 m below the base of the Naturita Formation", and 150.00 ± 0.52 Ma "from near the top of the Brushy Basin Member". These reach this member through its correlation with the upper Brushy Basin.
+      - id: richmond2020a
+        authors: Richmond, D. R.; Hunt, T. C.; Cifelli, R. L.
+        year: 2020
+        title: Stratigraphy and sedimentology of the Morrison Formation in the western panhandle of Oklahoma with reference to the historical Stovall dinosaur quarries
+        journal: The Journal of Geology
+        volume: "128"
+        pages: 477-515
+        notes: |
+          Names and defines the member, the uppermost of the Morrison in Oklahoma, from the top of the lacustrine limestone–sandstone couplet that caps the Boise Member up to the K1 unconformity, with its stratotype near Kenton.
+      - id: schudack1998a
+        authors: Schudack, M. E.; Turner, C. E.; Peterson, F.
+        year: 1998
+        title: Biostratigraphy, paleoecology and biogeography of charophytes and ostracodes from the Upper Jurassic Morrison Formation, Western Interior, USA
+        book: "The Upper Jurassic Morrison Formation: An Interdisciplinary Study (Carpenter, K.; Chure, D. J.; Kirkland, J. I., eds.)"
+        volume: "22"
+        pages: 379-414
+        notes: |
+          Dates a sample from the upper part of the Morrison in the Kenton section, "40 m above Bell Ranch Formation", Kimmeridgian on its charophyte and ostracod biozone 4.
   Khodzhakul:
     rank: formation
     description: The Khodzhakul Formation is a formation in Karakalpakstan, Uzbekistan, dated to the Albian to Cenomanian stages of the Early Cretaceous and the Late Cretaceous. Dinosaurs known from it include Asiaceratops and Kulceratops.
@@ -232236,7 +232459,7 @@ stratigraphy:
   Kirkwood:
     rank: formation
     lithology: variegated silty mudstone interbedded with sandy channel fill
-    description: The Kirkwood Formation is a formation in Eastern Cape, South Africa, dated to the Aalenian to Hauterivian stages of the Middle Jurassic, the Late Jurassic and the Early Cretaceous. It consists mainly of variegated silty mudstone interbedded with sandy channel fill. Dinosaurs known from it include Algoasaurus, Iyuku, Nqwebasaurus and Paranthodon.
+    description: The Kirkwood Formation is a formation in Eastern Cape, South Africa, dated to the Aalenian to Valanginian stages of the Middle Jurassic, the Late Jurassic and the Early Cretaceous. It consists mainly of variegated silty mudstone interbedded with sandy channel fill. Dinosaurs known from it include Algoasaurus, Iyuku, Nqwebasaurus and Paranthodon.
     period:
       name:
         - Middle Jurassic
@@ -232252,9 +232475,8 @@ stratigraphy:
         - Tithonian
         - Berriasian
         - Valanginian
-        - Hauterivian
       from_ma: 174.7
-      to_ma: 125.77
+      to_ma: 132.6
     references:
       - id: mcphee2016b
         authors: McPhee, B. W.; Mannion, P. D.; de Klerk, W. J.; Choiniere, J. N.
@@ -232327,6 +232549,24 @@ stratigraphy:
         doi: 10.1016/j.gr.2020.02.011
         notes: |
           U–Pb ages on nine Kirkwood tuffs in the western basins run from 172.6 to 139.8 Ma, Aalenian to Berriasian on the ICS chart v2024/12.
+      - id: mcmillan2003a
+        authors: McMillan, I. K.
+        year: 2003
+        title: The Foraminifera of the Late Valanginian to Hauterivian (Early Cretaceous) Sundays River Formation of the Algoa Basin, Eastern Cape Province, South Africa
+        journal: Annals of the South African Museum
+        volume: "106"
+        pages: 1-274
+        notes: |
+          Finds the contact with the overlying Sundays River Formation conformable over most of the onshore Algoa Basin and dates the base of the Sundays River mid-Valanginian at oldest; gives the Kirkwood itself no age in its text.
+      - id: mclachlan1976a
+        authors: McLachlan, I. R.; McMillan, I. K.
+        year: 1976
+        title: Review and stratigraphic significance of southern Cape Mesozoic palaeontology
+        journal: Transactions of the Geological Society of South Africa
+        volume: "79"
+        pages: 197-212
+        notes: |
+          Thinks the Kirkwood and Enon "fall within the Lower Valanginian to Berriasian", with much of the upper Kirkwood Lower Valanginian, and argues for an unconformity beneath the Sundays River Formation.
   Kirtland:
     rank: formation
     lithology: siltstone and sandstone
@@ -233187,6 +233427,17 @@ stratigraphy:
         doi: 10.1098/rspb.2014.1147
         notes: |
           Dates the Laquintasaura bonebed, in a road cut between La Grita and Seboruco in Táchira State, Venezuela, by CA-TIMS U–Pb zircon analysis to a maximum depositional age "placing it in the earliest Jurassic (Hettangian)". Earlier estimates for the unit, it notes, "were poorly constrained and ranged from Late Permian–Lower Cretaceous".
+      - id: maze1984a
+        authors: Maze, W. B.
+        year: 1984
+        title: "Jurassic La Quinta Formation in the Sierra de Perijá, northwestern Venezuela: geology and tectonic environment of red beds and volcanic rocks"
+        book: The Caribbean-South American Plate Boundary and Regional Tectonics
+        series: Geological Society of America Memoir
+        volume: "162"
+        pages: 263-282
+        doi: 10.1130/MEM162-p263
+        notes: |
+          Gives whole-rock Rb-Sr isochrons of 174 and 156 Ma for La Quinta volcanic rocks of the Sierra de Perijá, tied to no level, and relays U-Pb and fission-track dates; its conchostracans run from Late Triassic–Early Jurassic low in the unit to Late Jurassic–Early Cretaceous in its transition zone.
   Lago Colhué Huapi:
     rank: formation
     parent: Chubut
@@ -233487,7 +233738,7 @@ stratigraphy:
         pages: 1-6
         doi: 10.1127/nos/18/1987/1
         notes: |
-          Jain and Bandyopadhyay (1997) list it among works giving the Lameta Formation a Maastrichtian age.
+          Rejects the textbook Turonian for the Lameta's dinosaurs and concludes that "A Maastrichtian age is likely". Jain and Bandyopadhyay (1997) list it among works giving the formation a Maastrichtian age.
       - id: dogra1988a
         authors: Dogra, M. N.; Singh, R. Y.; Kulshreshtha, S. K.
         year: 1988
@@ -239194,12 +239445,14 @@ stratigraphy:
         doi: 10.1660/0022-8443(2007)110[1:sotanc]2.0.co;2
         notes: |
           Gives the Coniacian for the Smoky Hill Chalk within it.
-      - id: weishampel2004a
-        authors: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.)
+      - id: weishampel2004b
+        authors: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R.
         year: 2004
-        title: The Dinosauria, Second Edition
+        title: Dinosaur distribution
+        book: The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
         publisher: University of California Press, Berkeley
-        isbn: 0-520-24209-2
+        pages: 517-606
+        doi: 10.1525/california/9780520242098.003.0027
         notes: |
           A reference work, tabulating the "Niobrara Chalk Formation (Kansas), Niobrara Chalk Formation (Nebraska)" as "Coniacian-early Campanian". Prints the lithic term and the rank word together, which the stratigraphic codes treat as alternatives rather than as a pair.
       - id: huene1929a
@@ -242174,14 +242427,17 @@ stratigraphy:
   Prince Creek:
     rank: formation
     lithology: light-colored sandstone interbedded with carbonaceous mudstone, coal and bentonite
-    description: The Prince Creek Formation is a formation in Alaska, United States, dated to the Maastrichtian stage of the Late Cretaceous. It consists mainly of light-colored sandstone interbedded with carbonaceous mudstone, coal and bentonite. Dinosaurs known from it include Pachyrhinosaurus, Alaskacephale and Nanuqsaurus.
+    description: The Prince Creek Formation is a formation in Alaska, United States, dated to the Campanian to Danian stages of the Late Cretaceous and the Paleocene. It consists mainly of light-colored sandstone interbedded with carbonaceous mudstone, coal and bentonite. Dinosaurs known from it include Pachyrhinosaurus, Alaskacephale and Nanuqsaurus.
     period:
       name:
         - Late Cretaceous
+        - Paleocene
       stage:
+        - Campanian
         - Maastrichtian
-      from_ma: 72.2
-      to_ma: 66
+        - Danian
+      from_ma: 83.6
+      to_ma: 61.66
     references:
       - id: fiorillo2012a
         authors: Fiorillo, A. R.; Tykoski, R. S.
@@ -242266,7 +242522,7 @@ stratigraphy:
         volume: "1673"
         doi: 10.3133/pp1673
         notes: |
-          Revises the formation and gives it as "Campanian to Paleocene", the ages relayed from earlier micropaleontological and palynological work. Cited by Fiorillo and colleagues (2010) for the revision. Source of the lithology.
+          Revises the formation and gives it as "Campanian to Paleocene", the ages relayed from earlier micropaleontological and palynological work, and places in its upper part the coal-bearing beds of the southern Sagwon Bluffs that Frederiksen and colleagues (1996) date early Paleocene. Cited by Fiorillo and colleagues (2010) for the revision. Source of the lithology.
       - id: frederiksen1988a
         authors: Frederiksen, N. O.; Ager, T. A.; Edwards, L. E.
         year: 1988
@@ -242278,6 +242534,24 @@ stratigraphy:
         doi: 10.1139/e88-051
         notes: |
           Dates its highest Maastrichtian sample mid-Maastrichtian and places every Paleocene sample of the lower Colville River in the Sagavanirktok Formation.
+      - id: frederiksen1996a
+        authors: Frederiksen, N. O.; Sheehan, T. P.; Ager, T. A.; Collett, T. S.; Fouch, T. D.; Franczyk, K. J.; Johnsson, M.
+        year: 1996
+        title: Palynomorph biostratigraphy of Upper Cretaceous to Eocene samples from the Sagavanirktok Formation in its type region, North Slope of Alaska
+        series: U.S. Geological Survey Open-File Report
+        volume: 96-84
+        pages: 44 pp.
+        notes: |
+          Dates coal-bearing beds at Sagwon Bluffs "Paleocene and probably lower Paleocene" from pollen, as the Sagwon Member of the Sagavanirktok Formation.
+      - id: frederiksen2000a
+        authors: Frederiksen, N. O.; McIntyre, D. J.
+        year: 2000
+        title: Palynomorph biostratigraphy of mid(?)-Campanian to upper Maastrichtian strata along the Colville River, North Slope of Alaska
+        series: U.S. Geological Survey Open-File Report
+        volume: 00-493
+        pages: 36 pp.
+        notes: |
+          Dates the Kogosukruk Tongue on the Colville River from pollen, its lower part mid(?)-upper Campanian and its upper part upper Maastrichtian.
   Puesto Antigual:
     rank: member
     parent: La Amarga
@@ -246255,7 +246529,7 @@ stratigraphy:
   Stormberg:
     rank: group
     informal: true
-    description: The Stormberg Group is an informal group in South Africa and Lesotho, dated to the Carnian to Pliensbachian stages of the Late Triassic and the Early Jurassic. It includes the Clarens Formation and the Elliot Formation. Dinosaurs known from it include Heterodontosaurus, Massospondylus, Lycorhinus, Eucnemesaurus and 25 other genera.
+    description: The Stormberg Group is an informal group in South Africa and Lesotho, dated to the Carnian to Toarcian stages of the Late Triassic and the Early Jurassic. It includes the Clarens Formation and the Elliot Formation. Dinosaurs known from it include Heterodontosaurus, Massospondylus, Lycorhinus, Eucnemesaurus and 25 other genera.
     period:
       name:
         - Late Triassic
@@ -246267,8 +246541,9 @@ stratigraphy:
         - Hettangian
         - Sinemurian
         - Pliensbachian
+        - Toarcian
       from_ma: 237
-      to_ma: 184.2
+      to_ma: 174.7
     references:
       - id: bordy2020a
         authors: Bordy, E. M.; Abrahams, M.; Sharman, G. R.; Viglietti, P. A.; Benson, R. B. J.; McPhee, B. W.; Barrett, P. M.; Sciscio, L.; Condon, D.; Mundil, R.; Rademan, Z.; Jinnah, Z.; Clark, J. M.; Suarez, C. A.; Chapelle, K. E. J.; Choiniere, J. N.
@@ -246697,7 +246972,7 @@ stratigraphy:
         volume: "148"
         pages: 165-236
         notes: |
-          Cited by Zuo and colleagues (2017) for the correlation of the North German ostracod zonation with the Boreal ammonite zones.
+          Treats the interval as the lithostratigraphic "Kimmeridge", places most of it in the Eudoxus Zone of the Kimmeridgian, and puts the Kimmeridgian–Tithonian boundary at the base of the overlying Gigas- Schichten.
       - id: hornung2012a
         authors: Hornung, J. J.; Böhme, A.; van der Lubbe, T.; Reich, M.; Richter, A.
         year: 2012
@@ -247463,7 +247738,7 @@ stratigraphy:
   Tendaguru:
     rank: formation
     lithology: siltstone and fine-grained sandstone, with bioclastic sandstone
-    description: The Tendaguru Formation is a formation in Lindi, Tanzania, dated to the Oxfordian to Hauterivian stages of the Late Jurassic and the Early Cretaceous. It consists mainly of siltstone and fine-grained sandstone, with bioclastic sandstone. It includes the Middle Dinosaur Member and the Upper Dinosaur Member. Dinosaurs known from it include Dysalotosaurus, Giraffatitan, Dicraeosaurus, Australodocus and 8 other genera.
+    description: The Tendaguru Formation is a formation in Lindi, Tanzania, dated to the Oxfordian to Barremian stages of the Late Jurassic and the Early Cretaceous. It consists mainly of siltstone and fine-grained sandstone, with bioclastic sandstone. It includes the Middle Dinosaur Member and the Upper Dinosaur Member. Dinosaurs known from it include Dysalotosaurus, Giraffatitan, Dicraeosaurus, Australodocus and 8 other genera.
     period:
       name:
         - Late Jurassic
@@ -247475,8 +247750,9 @@ stratigraphy:
         - Berriasian
         - Valanginian
         - Hauterivian
+        - Barremian
       from_ma: 161.5
-      to_ma: 125.77
+      to_ma: 121.4
     references:
       - id: mannion2019a
         authors: Mannion, P. D.; Upchurch, P.; Schwarz, D.; Wings, O.
@@ -247528,6 +247804,17 @@ stratigraphy:
         book: The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
         publisher: University of California Press, Berkeley
         pages: 259-322
+      - id: zwierzycki1914a
+        authors: Zwierzycki, J.
+        year: 1914
+        title: Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika
+        journal: Archiv für Biontologie
+        series: Wissenschaftliche Ergebnisse der Tendaguru-Expedition 1909-1912, Dritter Teil
+        volume: "3"
+        issue: "4"
+        pages: 7-96
+        notes: |
+          Dates the Trigonia schwarzi Bed from its own cephalopods as upper Valanginian and Hauterivian, adding that its crioceratids and hamulinids "would seem to point to a higher level, perhaps Barremian" (translated).
   Terra Cotta Clay:
     rank: member
     parent: Dakota
@@ -248499,7 +248786,7 @@ stratigraphy:
         pages: 135-155
         doi: 10.1111/j.1475-4983.2004.00437.x
         notes: |
-          Places it below the Qigu Formation in the southern Junggar Basin and records a similar vertebrate assemblage from it. "The Toutunhe Formation is dated on the basis of palynoflora as Bathonian", following Wang (2001), while Eberth and colleagues (2001) gave it as "Bathonian–Callovian", though "the reasons for this are not evident from their paper".
+          Places it below the Qigu Formation in the southern Junggar Basin and records a similar vertebrate assemblage from it. "The Toutunhe Formation is dated on the basis of palynoflora as Bathonian", following Wang (2001), while Eberth and colleagues (2001) gave it as "Bathonian–Callovian", though "the reasons for this are not evident from their paper". The relay misstates Eberth and colleagues, who give "a Bajocian or Bathonian age" for the formation's lower red beds at Manas.
       - id: maisch2019a
         authors: Maisch, M. W.; Matzke, A. T.
         year: 2019
@@ -248900,6 +249187,27 @@ stratigraphy:
         doi: 10.1016/j.palaeo.2012.01.017
         notes: |
           Refers the formation to the Tithonian to Berriasian on published radiometric ages, and places it between the Lanqi/Tiaojishan and Zhangjiakou formations. Source of the lithology.
+      - id: zhang2009d
+        authors: Zhang, H.; Wei, Z.; Liu, X.; Li, D.
+        year: 2009
+        title: Constraints on the age of the Tuchengzi Formation by LA-ICP-MS dating in northern Hebei-western Liaoning, China
+        journal: "Science in China Series D: Earth Sciences"
+        volume: "52"
+        issue: "4"
+        pages: 461-470
+        doi: 10.1007/s11430-009-0052-9
+        notes: |
+          Dates tuffs within the formation by LA-ICP-MS zircon U-Pb at 147.4 to 141.6 Ma near its base and in its lower member, and at 137.2 ± 6.7 Ma near its top at Sihetun, a sample with some sedimentary zircons.
+      - id: he1999a
+        authors: He, Z.; Wang, Z.; Ren, J.
+        year: 1999
+        title: "[A preliminary study of the sedimentary characteristics and genetic mechanism of the frontal basins of the large Jurassic nappe belt in northern North China]"
+        journal: Scientia Geologica Sinica
+        volume: "34"
+        issue: "2"
+        pages: 186-195
+        notes: |
+          Reports that the formation lacks isotopic ages and infers a base of about 156 Ma and a top of 145 Ma from the ages of the units above and below.
   Tugrugyin:
     rank: member
     parent: Djadokhta
@@ -249075,7 +249383,8 @@ stratigraphy:
         pages: 957-966
   Turney Ranch:
     rank: formation
-    description: The Turney Ranch Formation is a formation in Arizona, United States, dated to the Albian to Cenomanian stages of the Early Cretaceous and the Late Cretaceous. The dinosaur Sonorasaurus is known from it.
+    parent: Bisbee
+    description: The Turney Ranch Formation is a formation of the Bisbee Group in Arizona, United States, dated to the Albian to Cenomanian stages of the Early Cretaceous and the Late Cretaceous. The dinosaur Sonorasaurus is known from it.
     period:
       name:
         - Early Cretaceous
@@ -249128,6 +249437,15 @@ stratigraphy:
         pages: 73-82
         notes: |
           Cited by D'Emic and colleagues (2016) as an earlier Albian-Cenomanian age assignment for the formation.
+      - id: dickinson1989a
+        authors: Dickinson, W. R.; Fiorillo, A. R.; Hall, D. L.; Monreal, R.; Potochnik, A. R.; Swift, P. N.
+        year: 1989
+        title: Cretaceous strata of southern Arizona
+        book: Geologic Evolution of Arizona, Arizona Geological Society Digest
+        volume: "17"
+        pages: 447-461
+        notes: |
+          Places the formation at the top of the northwestern succession of the Bisbee Group and gives it a probable Albian–Cenomanian age from its correlation with marine beds near the top of the Mojado Formation.
   Twin Mountains:
     rank: formation
     parent: Trinity
