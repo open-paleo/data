@@ -86,27 +86,18 @@ class Discovered(BaseModel):
     by: Optional[str] = None
 
 
-class Reference(BaseModel):
-    id: str
-    authors: Optional[str] = None
-    year: Optional[int] = None
-    title: Optional[str] = None
-    journal: Optional[str] = None
-    book: Optional[str] = None
-    series: Optional[str] = None
-    thesis: Optional[ThesisTypes] = Field(
-        None, description='Degree the work was submitted for, when it is a thesis.'
+class CitedForm(BaseModel):
+    author: Optional[str] = Field(
+        None,
+        description="The name the citation gives in place of the entry's first author.",
     )
-    school: Optional[str] = Field(None, description='Awarding institution of a thesis.')
-    publisher: Optional[str] = None
-    volume: Optional[str] = None
-    issue: Optional[str] = None
-    pages: Optional[str] = None
-    article_number: Optional[str] = None
-    doi: Optional[str] = None
-    isbn: Optional[str] = None
-    url: Optional[str] = None
-    notes: Optional[str] = None
+    year: Optional[int] = Field(
+        None, description="The year the citation gives in place of the entry's own."
+    )
+    title: Optional[str] = Field(
+        None,
+        description="The title the citation gives in place of the entry's own, such as a chapter's title on a volume's contents page.",
+    )
 
 
 class Dispute(BaseModel):
@@ -494,6 +485,33 @@ class NotableSpecimen(BaseModel):
     references: Optional[List[str]] = Field(
         None, description="Reference ids resolving within this genus's references."
     )
+
+
+class Reference(BaseModel):
+    id: str
+    authors: Optional[str] = None
+    year: Optional[int] = None
+    also_cited_as: Optional[List[CitedForm]] = Field(
+        None,
+        description='Other forms in which published works cite this one: a different year, author name or title. Lets a consumer match a citation such as "Kocsis et al., 2014" to an entry keyed 2013.',
+    )
+    title: Optional[str] = None
+    journal: Optional[str] = None
+    book: Optional[str] = None
+    series: Optional[str] = None
+    thesis: Optional[ThesisTypes] = Field(
+        None, description='Degree the work was submitted for, when it is a thesis.'
+    )
+    school: Optional[str] = Field(None, description='Awarding institution of a thesis.')
+    publisher: Optional[str] = None
+    volume: Optional[str] = None
+    issue: Optional[str] = None
+    pages: Optional[str] = None
+    article_number: Optional[str] = None
+    doi: Optional[str] = None
+    isbn: Optional[str] = None
+    url: Optional[str] = None
+    notes: Optional[str] = None
 
 
 class Identifier(BaseModel):

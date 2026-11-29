@@ -215,6 +215,7 @@
         "id": { "type": "string" },
         "authors": { "type": "string" },
         "year": { "type": "integer" },
+        "also_cited_as": { "type": "array", "items": { "$ref": "#/$defs/citedForm" }, "description": "Other forms in which published works cite this one: a different year, author name or title. Lets a consumer match a citation such as \"Kocsis et al., 2014\" to an entry keyed 2013." },
         "title": { "type": "string" },
         "journal": { "type": "string" },
         "book": { "type": "string" },
@@ -230,6 +231,15 @@
         "isbn": { "type": "string" },
         "url": { "type": "string" },
         "notes": { "type": "string" }
+      }
+    },
+    "citedForm": {
+      "type": "object",
+      "description": "One form in which a work is cited. Each field replaces the entry's own; a field left out is the entry's own.",
+      "properties": {
+        "author": { "type": "string", "description": "The name the citation gives in place of the entry's first author." },
+        "year": { "type": "integer", "description": "The year the citation gives in place of the entry's own." },
+        "title": { "type": "string", "description": "The title the citation gives in place of the entry's own, such as a chapter's title on a volume's contents page." }
       }
     },
     "identifier": {

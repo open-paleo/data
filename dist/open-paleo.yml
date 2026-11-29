@@ -1,16 +1,16 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-11-29T13:57:47.452Z
+  built_at: 2026-11-29T23:16:44.107Z
   clade_count: 187
-  commit: b2a419da72f7c04484d8e0f0d3574bdf4b3a2e9b
+  commit: 84ff669da89f8907495caa2151b6fa178c0dded0
   genus_count: 1429
   license: CC-BY-4.0
   paleogeography:
     model: GOLONKA
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
-  schema_version: 0.4.8
-  version: 2026.11.29.2
+  schema_version: 0.4.9
+  version: 2026.11.29.3
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -53545,6 +53545,8 @@ genera:
         series: 全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]
         volume: "37"
         publisher: China University of Geosciences Press, Wuhan
+        also_cited_as: &a2
+          - author: Shandong Bureau of Geology and Mineral Resources
     taxonomy:
       - Life
       - Animalia
@@ -66538,6 +66540,8 @@ genera:
       - id: rauhut2000a
         authors: Rauhut, O. W. M.; Hungerbühler, A.
         year: 2000
+        also_cited_as: &a1
+          - year: 1998
         title: A review of European Triassic theropods
         journal: Gaia
         volume: "15"
@@ -89483,6 +89487,7 @@ genera:
       - id: rauhut2000a
         authors: Rauhut, O. W. M.; Hungerbühler, A.
         year: 2000
+        also_cited_as: *a1
         title: A review of European Triassic theropods
         journal: Gaia
         volume: "15"
@@ -107228,6 +107233,8 @@ genera:
       - id: vereshchagin1979a
         authors: Vereshchagin, V. N. (chief editor)
         year: 1979
+        also_cited_as: &a4
+          - author: Stratigraphic Dictionary
         title: "Stratigraficheskii slovar' SSSR: Trias, Yura, Mel [Stratigraphic Dictionary of the USSR: Triassic, Jurassic, Cretaceous]"
         publisher: Nedra, Leningrad
         pages: 592 pp
@@ -111513,6 +111520,7 @@ genera:
         series: 全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]
         volume: "37"
         publisher: China University of Geosciences Press, Wuhan
+        also_cited_as: *a2
       - id: hu2001a
         authors: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S.
         year: 2001
@@ -136868,6 +136876,7 @@ genera:
       - id: rauhut2000a
         authors: Rauhut, O. W. M.; Hungerbühler, A.
         year: 2000
+        also_cited_as: *a1
         title: A review of European Triassic theropods
         journal: Gaia
         volume: "15"
@@ -159073,6 +159082,7 @@ genera:
       - id: rauhut2000a
         authors: Rauhut, O. W. M.; Hungerbühler, A.
         year: 2000
+        also_cited_as: *a1
         title: A review of European Triassic theropods
         journal: Gaia
         volume: "15"
@@ -178403,6 +178413,8 @@ genera:
       - id: ratkevich1998a
         authors: Ratkevich, R.
         year: 1998
+        also_cited_as: &a3
+          - author: Ratkevitch
         title: New Cretaceous brachiosaurid dinosaur, Sonorasaurus thompsoni gen. et sp. nov., from Arizona
         journal: Journal of the Arizona-Nevada Academy of Science
         volume: "31"
@@ -185327,6 +185339,7 @@ genera:
         series: 全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]
         volume: "37"
         publisher: China University of Geosciences Press, Wuhan
+        also_cited_as: *a2
       - id: hu2001a
         authors: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S.
         year: 2001
@@ -185630,6 +185643,7 @@ genera:
       - id: rauhut2000a
         authors: Rauhut, O. W. M.; Hungerbühler, A.
         year: 2000
+        also_cited_as: *a1
         title: A review of European Triassic theropods
         journal: Gaia
         volume: "15"
@@ -196411,6 +196425,7 @@ genera:
         series: 全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]
         volume: "37"
         publisher: China University of Geosciences Press, Wuhan
+        also_cited_as: *a2
       - id: hu2001a
         authors: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S.
         year: 2001
@@ -201646,6 +201661,7 @@ genera:
       - id: rauhut2000a
         authors: Rauhut, O. W. M.; Hungerbühler, A.
         year: 2000
+        also_cited_as: *a1
         title: A review of European Triassic theropods
         journal: Gaia
         volume: "15"
@@ -218398,7 +218414,7 @@ stratigraphy:
       to_ma: 66
     dispute:
       summary: |
-        The older limit is contested and both readings are current. Gradzinski and colleagues (1977) confine the formation to the "?middle Campanian", and Kielan-Jaworowska (1974) and Averianov and Lopatin (2022) likewise give it as Campanian. Alifanov and Barsbold (2009) give the Ceratonykus horizon as "?Lower Santonian", and Chinzorig and colleagues (2017) still apply the Santonian to the formation. Shuvalov's (2000) Santonian–Campanian is for a Baruungoyot Svita that also takes in the Djadokhta Formation and other red beds, and Karczewska and Ziembinska-Tworzydlo's (1983) "?Late Santonian" follows from the bound their charophytes set on the Nemegt above. Van Itterbeeck and colleagues (2005) treat the question as closed against the Santonian, but the source they rely on does not support them.
+        The older limit is contested and both readings are current. Gradzinski and colleagues (1977) confine the formation to the "?middle Campanian", and Kielan-Jaworowska (1974) and Averianov and Lopatin (2022) likewise give it as Campanian. Alifanov and Barsbold (2009) give the Ceratonykus horizon as "?Lower Santonian", and Chinzorig and colleagues (2017) still apply the Santonian to the formation. Shuvalov's (2000) Santonian–Campanian is for a Baruungoyot Svita that also takes in the Djadokhta Formation and other red beds, and Karczewska and Ziembińska-Tworzydło's (1983) "?Late Santonian" follows from the bound their charophytes set on the Nemegt above. Van Itterbeeck and colleagues (2005) treat the question as closed against the Santonian, but the source they rely on does not support them.
     references:
       - id: gradziński1977a
         authors: Gradziński, R.; Kielan-Jaworowska, Z.; Maryańska, T.
@@ -218409,7 +218425,7 @@ stratigraphy:
         issue: "3"
         pages: 281-318
         notes: |
-          Assigns the Gobi formations as "best guesses": the Djadokhta "?upper Santonian and/or ?lower Campanian", this formation "?middle Campanian", and the Nemegt "?upper Campanian and ?lower Maastrichtian". This is the assignment Karczewska and Ziembinska-Tworzydlo (1983) relay when they date the unit.
+          Assigns the Gobi formations as "best guesses": the Djadokhta "?upper Santonian and/or ?lower Campanian", this formation "?middle Campanian", and the Nemegt "?upper Campanian and ?lower Maastrichtian". This is the assignment Karczewska and Ziembińska-Tworzydło (1983) relay when they date the unit.
       - id: khand2000a
         authors: Khand, Y.; Badamgarav, D.; Ariunchimeg, Y.; Barsbold, R.
         year: 2000
@@ -218515,7 +218531,7 @@ stratigraphy:
         notes: |
           Gives Parvicursor and Ceratonykus as from the "Barun Goyot Formation (lower Maastrichtian)", beside the "Nemegt Formation (~upper Campanian to ~lower Maastrichtian)".
       - id: karczewska1983a
-        authors: Karczewska, J.; Ziembinska-Tworzydlo, M.
+        authors: Karczewska, J.; Ziembińska-Tworzydło, M.
         year: 1983
         title: Age of the Upper Cretaceous Nemegt Formation (Mongolia) on charophytan evidence
         journal: Acta Palaeontologica Polonica
@@ -219273,6 +219289,27 @@ stratigraphy:
         publisher: Canadian Society of Petroleum Geologists
         notes: |
           Gives the foothills Belly River, "including Judith River, Pakowki and Milk River equivalents", as "Santonian - Campanian (85.8 - 70.6 ma)", in a header field that names no source; the numbers are GTS2004's stage limits, not dates. Source of the lithology.
+      - id: jerzykiewicz1994a
+        authors: Jerzykiewicz, T.; Norris, D. K.
+        year: 1994
+        title: Stratigraphy, structure and syntectonic sedimentation of the Campanian 'Belly River' clastic wedge in the southern Canadian Cordillera
+        journal: Cretaceous Research
+        volume: "15"
+        issue: "4"
+        pages: 367-399
+        doi: 10.1006/cres.1994.1022
+        notes: |
+          Raises the Belly River to group rank in the Alberta foothills, as the CSPG lexicon and Rogers and colleagues (2016) report.
+      - id: rogers2016a
+        authors: Rogers, R. R.; Kidwell, S. M.; Deino, A. L.; Mitchell, J. P.; Nelson, K.; Thole, J. T.
+        year: 2016
+        title: Age, correlation, and lithostratigraphic revision of the Upper Cretaceous (Campanian) Judith River Formation in its type area (north-central Montana), with a comparison of low- and high-accommodation alluvial records
+        journal: Journal of Geology
+        volume: "124"
+        pages: 99-135
+        doi: 10.1086/684289
+        notes: |
+          Reports that the Belly River series "was formalized to group status by Jerzykiewicz and Norris (1994)".
   Bisbee:
     rank: group
     description: The Bisbee Group is a group in Arizona, United States, dated to the Aptian to Cenomanian stages of the Early Cretaceous and the Late Cretaceous. It includes the Turney Ranch Formation. The dinosaur Sonorasaurus is known from it.
@@ -219299,6 +219336,7 @@ stratigraphy:
       - id: ratkevich1998a
         authors: Ratkevich, R.
         year: 1998
+        also_cited_as: *a3
         title: New Cretaceous brachiosaurid dinosaur, Sonorasaurus thompsoni gen. et sp. nov., from Arizona
         journal: Journal of the Arizona-Nevada Academy of Science
         volume: "31"
@@ -221283,6 +221321,8 @@ stratigraphy:
       - id: casamiquela1983a
         authors: Casamiquela, R. M.; Miolano, A. O.
         year: 1983
+        also_cited_as:
+          - author: Miolano
         title: Hallazgo de vertebrados en la Sierra de los Morados en Talacasto, San Juan [Discovery of vertebrates in the Sierra de los Morados at Talacasto, San Juan]
         series: Publicación Interna
         publisher: Universidad Nacional de San Juan, Facultad de Filosofía, Humanidades y Artes
@@ -222949,6 +222989,7 @@ stratigraphy:
         volume: "9"
         issue: "6"
         pages: 1-20
+        article_number: Q06009
         doi: 10.1029/2008GC001994
         notes: |
           Dates the Lesotho lava pile above the formation to 181.6 ± 0.7 Ma, and names the Clarens for pipe-related deposits that predate the lavas.
@@ -223497,6 +223538,8 @@ stratigraphy:
       - id: kocsis2013a
         authors: Kocsis, L.; Gheerbrant, E.; Mouflih, M.; Cappetta, H.; Yans, J.; Amaghzaz, M.
         year: 2013
+        also_cited_as: &a5
+          - year: 2014
         title: Comprehensive stable isotope investigation of marine biogenic apatite from the late Cretaceous-early Eocene phosphate series of Morocco
         journal: Palaeogeography, Palaeoclimatology, Palaeoecology
         volume: "394"
@@ -224045,6 +224088,7 @@ stratigraphy:
       - id: vereshchagin1979a
         authors: Vereshchagin, V. N. (chief editor)
         year: 1979
+        also_cited_as: *a4
         title: "Stratigraficheskii slovar' SSSR: Trias, Yura, Mel [Stratigraphic Dictionary of the USSR: Triassic, Jurassic, Cretaceous]"
         publisher: Nedra, Leningrad
         pages: 592 pp
@@ -226751,6 +226795,7 @@ stratigraphy:
         volume: "9"
         issue: "6"
         pages: 1-20
+        article_number: Q06009
         doi: 10.1029/2008GC001994
   Fort:
     rank: member
@@ -227862,6 +227907,33 @@ stratigraphy:
         doi: 10.1525/california/9780520242098.003.0027
         notes: |
           Prints the unit in English as the "Guettioua Sandstone", the form in the variants; Jenny and colleagues (1981) print "Grès des Guettioua".
+      - id: roch1934a
+        authors: Roch, E.
+        year: 1934
+        title: Sur la série jurassique de la région de Demnat-Azilal (Maroc) [On the Jurassic series of the Demnat-Azilal region (Morocco)]
+        journal: Compte rendu du Congrès de l'Association française pour l'avancement des sciences
+        volume: "57"
+        pages: 258-259
+        publisher: Paris
+        notes: |
+          The paper of the 1933 Chambéry congress in which, as Jenny (1988) reports, Roch introduced the name for all the red beds of the Guettioua basin.
+      - id: roch1939a
+        authors: Roch, E.
+        year: 1939
+        title: Description géologique des montagnes à l'Est de Marrakech [Geological description of the mountains east of Marrakech]
+        journal: Notes et Mémoires du Service des Mines et de la Carte Géologique du Maroc
+        volume: "51"
+        notes: |
+          Roch's monograph on the mountains east of Marrakech, which with his 1933 paper assigns the sandstones to the Dogger, "chiefly because of their gradual transition with the underlying limestones", as Jenny (1988) reports.
+      - id: jenny1988a
+        authors: Jenny, J.
+        year: 1988
+        title: "Carte géologique du Maroc au 1/100 000: feuille Azilal (Haut Atlas central). Mémoire explicatif [Geological map of Morocco at 1:100,000: Azilal sheet (central High Atlas). Explanatory memoir]"
+        journal: Notes et Mémoires du Service Géologique du Maroc
+        volume: 339bis
+        publisher: Service Géologique du Maroc, Rabat
+        notes: |
+          Describes the formation on the Azilal sheet, gives its synonymy and naming history, and keeps the Bathonian of Jenny and colleagues (1981).
   Grès supérieurs:
     rank: formation
     description: The Grès supérieurs Formation is a formation in Savannakhet, Laos, dated to the Aptian to Cenomanian stages of the Early Cretaceous and the Late Cretaceous. Dinosaurs known from it include Ichthyovenator and Tangvayosaurus.
@@ -229376,6 +229448,7 @@ stratigraphy:
         series: 全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]
         volume: "37"
         publisher: China University of Geosciences Press, Wuhan
+        also_cited_as: *a2
         notes: |
           Adopts it as the third of the Wangshi Group's five formations, named by Liu Mingwei and colleagues in 1994, with its holostratotype at Guliu, Laiyang. Source of the lithology.
       - id: an2015a
@@ -230550,6 +230623,8 @@ stratigraphy:
       - id: collignon1954a
         authors: Collignon, M.
         year: 1954
+        also_cited_as:
+          - year: 1953
         title: Découverte de dinosauriens à Tsinjorano, district d'Ambato-Boeni [Discovery of dinosaurs at Tsinjorano, Ambato-Boeni district]
         journal: Bulletin de l'Académie Malgache
         volume: "31"
@@ -235105,6 +235180,8 @@ stratigraphy:
       - id: heckert2000a
         authors: Heckert, A. B.; Lucas, S. G.
         year: 2000
+        also_cited_as:
+          - year: 1998
         title: Global correlation of the Triassic theropod record
         journal: Gaia
         volume: "15"
@@ -236481,6 +236558,8 @@ stratigraphy:
       - id: whitehouse1955a
         authors: Whitehouse, F. W.
         year: 1955
+        also_cited_as:
+          - year: 1954
         title: The geology of the Queensland portion of the Great Artesian Basin
         book: Artesian Water Supplies in Queensland
         series: Queensland Parliamentary Paper
@@ -238141,6 +238220,8 @@ stratigraphy:
       - id: olson1975a
         authors: Olson, S. L.
         year: 1975
+        also_cited_as:
+          - year: 1976
         title: Ichthyornis in the Cretaceous of Alabama
         journal: Wilson Bulletin
         volume: "87"
@@ -239193,7 +239274,7 @@ stratigraphy:
         pages: 345-377
         doi: 10.1016/0195-6671(91)90015-5
       - id: karczewska1983a
-        authors: Karczewska, J.; Ziembinska-Tworzydlo, M.
+        authors: Karczewska, J.; Ziembińska-Tworzydło, M.
         year: 1983
         title: Age of the Upper Cretaceous Nemegt Formation (Mongolia) on charophytan evidence
         journal: Acta Palaeontologica Polonica
@@ -239532,7 +239613,9 @@ stratigraphy:
       - id: stewart1990a
         authors: Stewart, J. D.
         year: 1990
-        title: Stratigraphic distribution of Niobrara vertebrates
+        also_cited_as: &a6
+          - title: Stratigraphic distribution of Niobrara vertebrates
+        title: Niobrara Formation vertebrate stratigraphy
         book: Niobrara Chalk Excursion Guidebook (Bennett, S. C., ed.)
         publisher: University of Kansas Museum of Natural History, Lawrence
         pages: 19-30
@@ -240981,6 +241064,7 @@ stratigraphy:
       - id: kocsis2013a
         authors: Kocsis, L.; Gheerbrant, E.; Mouflih, M.; Cappetta, H.; Yans, J.; Amaghzaz, M.
         year: 2013
+        also_cited_as: *a5
         title: Comprehensive stable isotope investigation of marine biogenic apatite from the late Cretaceous-early Eocene phosphate series of Morocco
         journal: Palaeogeography, Palaeoclimatology, Palaeoecology
         volume: "394"
@@ -244831,6 +244915,8 @@ stratigraphy:
       - id: marsicano2015a
         authors: Marsicano, C. A.; Irmis, R. B.; Mancuso, A. C.; Mundil, R.; Chemale, F.
         year: 2015
+        also_cited_as:
+          - year: 2016
         title: The precise temporal calibration of dinosaur origins
         journal: Proceedings of the National Academy of Sciences
         volume: "113"
@@ -246325,7 +246411,8 @@ stratigraphy:
       - id: stewart1990a
         authors: Stewart, J. D.
         year: 1990
-        title: Stratigraphic distribution of Niobrara vertebrates
+        also_cited_as: *a6
+        title: Niobrara Formation vertebrate stratigraphy
         book: Niobrara Chalk Excursion Guidebook (Bennett, S. C., ed.)
         publisher: University of Kansas Museum of Natural History, Lawrence
         pages: 19-30
@@ -246659,12 +246746,6 @@ stratigraphy:
         doi: 10.1186/s42501-019-0028-4
         notes: |
           Gives the member as the lower of two informal members of the 607-m-thick Wangjiashan Formation, 477 m of straw-yellow sandstone, and dates it to the late Bathonian, after the same three works.
-      - id: zhang2009b
-        authors: Zhang, S. (ed.)
-        year: 2009
-        title: Geological Formation Names of China (1866–2000)
-        publisher: Higher Education Press, Beijing; Springer, Berlin
-        doi: 10.1007/978-3-540-93824-8
       - id: du1985a
         authors: Du, B. A.
         year: 1985
@@ -246896,6 +246977,8 @@ stratigraphy:
         volume: "51"
         publisher: China University of Geosciences Press, Wuhan
         isbn: 7-5625-1280-9
+        also_cited_as: &a7
+          - author: Sichuan Bureau of Geology and Mineral Resources
         notes: |
           Source of the lithology.
       - id: liu2017a
@@ -247111,6 +247194,7 @@ stratigraphy:
       - id: vereshchagin1979a
         authors: Vereshchagin, V. N. (chief editor)
         year: 1979
+        also_cited_as: *a4
         title: "Stratigraficheskii slovar' SSSR: Trias, Yura, Mel [Stratigraphic Dictionary of the USSR: Triassic, Jurassic, Cretaceous]"
         publisher: Nedra, Leningrad
         pages: 592 pp
@@ -248878,6 +248962,8 @@ stratigraphy:
         journal: Science China Earth Sciences
         volume: "61"
         doi: 10.1007/s11430-017-9268-7
+        also_cited_as:
+          - year: 2019
         notes: |
           Source of the lithology.
   Tremp:
@@ -249454,6 +249540,7 @@ stratigraphy:
       - id: ratkevich1998a
         authors: Ratkevich, R.
         year: 1998
+        also_cited_as: *a3
         title: New Cretaceous brachiosaurid dinosaur, Sonorasaurus thompsoni gen. et sp. nov., from Arizona
         journal: Journal of the Arizona-Nevada Academy of Science
         volume: "31"
@@ -250845,6 +250932,7 @@ stratigraphy:
         series: 全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]
         volume: "37"
         publisher: China University of Geosciences Press, Wuhan
+        also_cited_as: *a2
         notes: |
           The provincial lithostratigraphy adopts it as a group named by Tan Xichou in 1923, red clastic rocks above the Qingshan or Dasheng Group and below the Wutu Group, of five formations from the base: "Linjiazhuang Formation, Xingezhuang Formation, Hongtuya Formation, Jingangkou Formation, and Jiaozhou Formation" (translated), its age Early Cretaceous to Paleocene. Source of the lithology.
   Wapiti:
@@ -252298,6 +252386,7 @@ stratigraphy:
         volume: "51"
         publisher: China University of Geosciences Press, Wuhan
         isbn: 7-5625-1280-9
+        also_cited_as: *a7
         notes: |
           Source of the lithology.
   Yalovach:
@@ -252657,6 +252746,7 @@ stratigraphy:
         volume: "51"
         publisher: China University of Geosciences Press, Wuhan
         isbn: 7-5625-1280-9
+        also_cited_as: *a7
         notes: |
           Source of the lithology.
   Yixian:
@@ -253297,6 +253387,7 @@ stratigraphy:
         volume: "51"
         publisher: China University of Geosciences Press, Wuhan
         isbn: 7-5625-1280-9
+        also_cited_as: *a7
         notes: |
           Source of the lithology.
   Zhenzhuchong:
@@ -253367,6 +253458,7 @@ stratigraphy:
         volume: "51"
         publisher: China University of Geosciences Press, Wuhan
         isbn: 7-5625-1280-9
+        also_cited_as: *a7
         notes: |
           Adopts the unit as the second of five members of the Ziliujing Formation, "mainly purplish-red mudstone (shale)" with pale gray quartz sandstone bands, 50–260 m thick (translated). Source of the lithology.
       - id: franceschi2022a
@@ -253694,6 +253786,7 @@ stratigraphy:
         volume: "51"
         publisher: China University of Geosciences Press, Wuhan
         isbn: 7-5625-1280-9
+        also_cited_as: *a7
         notes: |
           Source of the lithology.
       - id: franceschi2022a

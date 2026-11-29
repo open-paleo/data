@@ -360,6 +360,10 @@ export interface Reference {
   id: string;
   authors?: string;
   year?: number;
+  /**
+   * Other forms in which published works cite this one: a different year, author name or title. Lets a consumer match a citation such as "Kocsis et al., 2014" to an entry keyed 2013.
+   */
+  also_cited_as?: CitedForm[];
   title?: string;
   journal?: string;
   book?: string;
@@ -381,6 +385,24 @@ export interface Reference {
   isbn?: string;
   url?: string;
   notes?: string;
+  [k: string]: unknown;
+}
+/**
+ * One form in which a work is cited. Each field replaces the entry's own; a field left out is the entry's own.
+ */
+export interface CitedForm {
+  /**
+   * The name the citation gives in place of the entry's first author.
+   */
+  author?: string;
+  /**
+   * The year the citation gives in place of the entry's own.
+   */
+  year?: number;
+  /**
+   * The title the citation gives in place of the entry's own, such as a chapter's title on a volume's contents page.
+   */
+  title?: string;
   [k: string]: unknown;
 }
 export interface Genus {
