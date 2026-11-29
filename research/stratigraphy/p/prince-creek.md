@@ -19,11 +19,11 @@
 
 *2026-11-27*
 
-**Conclusion.** No; the formation becomes Maastrichtian, and the Paleocene leaves `period`. Supersedes the 2026-11-25 entry. Mull and colleagues (2003), revising the formation, make it "Campanian to Paleocene", with the ages of its beds relayed from micropaleontological and palynological reports that have not been read, and Fiorillo and colleagues' papers relay the same span. Frederiksen and colleagues (1990), the only own dating held, place the upper part in the "very late Maastrichtian" by its pollen; that their section's top lies near the Cretaceous–Tertiary boundary rests on a written communication. Governs `period: [Late Cretaceous]`, `stages: [Maastrichtian]` and the note on mull2003a on [Prince Creek](../../../stratigraphy/p/prince-creek.yml); its genera, all Maastrichtian, are unaffected.
+**Conclusion.** No; the formation becomes Maastrichtian, and the Paleocene leaves `period`. Supersedes the 2026-11-25 entry. Mull and colleagues (2003), revising the formation, make it "Campanian to Paleocene", with the ages of its beds relayed from micropaleontological and palynological reports that have not been read, and Fiorillo and colleagues' papers relay the same span. Frederiksen (1991), the only own dating held, place the upper part in the "very late Maastrichtian" by its pollen; that their section's top lies near the Cretaceous–Tertiary boundary rests on a written communication. Governs `period: [Late Cretaceous]`, `stages: [Maastrichtian]` and the note on mull2003a on [Prince Creek](../../../stratigraphy/p/prince-creek.yml); its genera, all Maastrichtian, are unaffected.
 
 **Evidence.**
 - mull2003a, p. 31: "we here extend the age of the Prince Creek Formation into the Tertiary, making the unit Campanian to Paleocene"; "Foraminifera and palynomorphs recovered from the Prince Creek Formation as here revised range in age from Campanian to early Paleocene (Micropaleo Consultants, 1994; Frederiksen and others, 1996; Frederiksen and McIntyre, 2000)".
-- frederiksen1990a, p. E13: "The uppermost part of the Cretaceous sequence of the lower Colville River area must be very late Maastrichtian in age".
+- frederiksen1991a, p. E13: "The uppermost part of the Cretaceous sequence of the lower Colville River area must be very late Maastrichtian in age".
 
 **Ruled out.**
 - *Campanian and Paleocene.* Relayed from unread works.
@@ -49,7 +49,7 @@
 
 *2026-11-23*
 
-**Conclusion.** They call the formation Campanian–Maastrichtian and date two of its fossil sites within that span. Pollen work by Frederiksen (1990) puts the Ocean Point vertebrate deposits close to the Campanian–Maastrichtian boundary, and their own pollen analyses of beds about 50 km up the Colville River, near Kikak Creek, give an earliest Maastrichtian age for the Kikak-Tegoseak Quarry bonebed. That is a stage read from overlapping palynomorph ranges, so it is carried over as given. The tuff dates at Ocean Point that they relay are potassium-argon and argon-argon dates. Governs `stages: [Campanian, Maastrichtian]` on [Prince Creek](../../../stratigraphy/p/prince-creek.yml), unchanged; the restriction of the formation by Mull and colleagues (2003) and the Ocean Point tuff ages are in the 2026-10-01 entry.
+**Conclusion.** They call the formation Campanian–Maastrichtian and date two of its fossil sites within that span. Pollen work by Frederiksen (1991) puts the Ocean Point vertebrate deposits close to the Campanian–Maastrichtian boundary, and their own pollen analyses of beds about 50 km up the Colville River, near Kikak Creek, give an earliest Maastrichtian age for the Kikak-Tegoseak Quarry bonebed. That is a stage read from overlapping palynomorph ranges, so it is carried over as given. The tuff dates at Ocean Point that they relay are potassium-argon and argon-argon dates. Governs `stages: [Campanian, Maastrichtian]` on [Prince Creek](../../../stratigraphy/p/prince-creek.yml), unchanged; the restriction of the formation by Mull and colleagues (2003) and the Ocean Point tuff ages are in the 2026-10-01 entry.
 
 **Evidence.**
 - fiorillo2010a, p. 456: the Prince Creek Formation "(Campanian to Maastrichtian)"; "Overlapping age ranges for some of the palynomorphs indicate an earliest Maastrichtian age for the site".
@@ -86,7 +86,7 @@
 
 **Ruled out.**
 - *Coniacian.* Brett-Surman (1989) lists "Prince Creek Fm, Coniacian ?" (brett-surman1989a, p. 145), under the older scheme, in which the formation included "the Tuluvak Tongue, a lower, coarser-grained tongue generally below and interfingering with the Schrader Bluff Formation" (fiorillo2010a, p. 457).
-- *Turonian.* Frederiksen's (1990) Turonian is for another unit: "The Seabee Formation is at least partly of Turonian age" (frederiksen1990a, p. E3).
+- *Turonian.* Frederiksen's (1991) Turonian is for another unit: "The Seabee Formation is at least partly of Turonian age" (frederiksen1991a, p. E3).
 
 **Open.** Nothing for the stages. Mull and colleagues (2003) have not been read.
 
@@ -95,7 +95,7 @@
 - `frederiksen2000a`: Frederiksen, N. O.; McIntyre, D. J. (2000). Palynomorph biostratigraphy of mid(?)-Campanian to upper Maastrichtian strata along the Colville River, North Slope of Alaska.
 - `frederiksen1996a`: Frederiksen, N. O.; Sheehan, T. P.; Ager, T. A.; Collett, T. S.; Fouch, T. D.; Franczyk, K. J.; Johnsson, M. (1996). Palynomorph biostratigraphy of Upper Cretaceous to Eocene samples from the Sagavanirktok Formation in its type region, North Slope of Alaska.
 - `mull2003a`: Mull, C. G.; Houseknecht, D. W.; Bird, K. J. (2003). Revised Cretaceous and Tertiary stratigraphic nomenclature in the Colville Basin, northern Alaska. *United States Geological Survey Professional Paper* 1673. doi:10.3133/pp1673
-- `frederiksen1990a`: Frederiksen, N. O. (1990). Pollen zonation and correlation of Maastrichtian marine beds and associated strata, Ocean Point dinosaur locality, North Slope, Alaska. *U.S. Geological Survey Bulletin* 1990-E: 1-24.
+- `frederiksen1991a`: Frederiksen, N. O. (1991). Pollen zonation and correlation of Maastrichtian marine beds and associated strata, Ocean Point dinosaur locality, North Slope, Alaska. *U.S. Geological Survey Bulletin* 1990-E: 1-24. doi:10.3133/b1990E
 - `frederiksen1988a`: Frederiksen, N. O.; Ager, T. A.; Edwards, L. E. (1988). Palynology of Maastrichtian and Paleocene rocks, lower Colville River region, North Slope of Alaska. *Canadian Journal of Earth Sciences* 25(4): 512-527. doi:10.1139/e88-051
 - `fiorillo2010a`: Fiorillo, A. R.; McCarthy, P. J.; Flaig, P. P.; Brandlen, E.; Norton, D. W.; Zippi, P.; Jacobs, L.; Gangloff, R. A. (2010). Paleontology and paleoenvironmental interpretation of the Kikak-Tegoseak Quarry (Prince Creek Formation: Late Cretaceous), northern Alaska: a multi-disciplinary study of a high-latitude ceratopsian dinosaur bonebed. In *New Perspectives on Horned Dinosaurs: The Royal Tyrrell Museum Ceratopsian Symposium (Ryan, M. J.; Chinnery-Allgeier, B. J.; Eberth, D. A., eds.)*, pp. 456-477. Indiana University Press, Bloomington.
 - `fiorillo2012a`: Fiorillo, A. R.; Tykoski, R. S. (2012). A new Maastrichtian species of the centrosaurine ceratopsid Pachyrhinosaurus from the North Slope of Alaska. *Acta Palaeontologica Polonica* 57(3): 561-573. doi:10.4202/app.2011.0033

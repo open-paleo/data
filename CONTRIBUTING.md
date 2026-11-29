@@ -301,6 +301,10 @@ For the year itself:
 There is no separate print year or citation year: an entry carries one year,
 and the key and the `year` field never differ.
 
+An accepted manuscript posted before copy editing and page composition (a
+journal pre-proof) does not count; the year is the first release of the
+typeset version.
+
 Old papers often print the date they were read to a society, modern ones the
 date they were accepted, and issue labels are unreliable in both directions.
 Publication date is the only one available for every entry, and it is what

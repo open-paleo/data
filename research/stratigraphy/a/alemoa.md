@@ -35,4 +35,4 @@
 ## Other references
 
 - `darosa2005b`: da Rosa, Á. A. S. (2005). Paleoalterações em depósitos sedimentares de planícies aluviais do Triássico Médio a Superior do sul do Brasil: caracterização, análise estratigráfica e preservação fossilífera [Paleoalterations in alluvial-plain sedimentary deposits of the Middle to Upper Triassic of southern Brazil: characterization, stratigraphic analysis and fossil preservation]. Doctoral thesis, Universidade do Vale dos Sinos.
-- `darosa2015a`: da Rosa, Á. A. S. (2015). Geological context of the dinosauriform-bearing outcrops from the Triassic of Southern Brazil. *Journal of South American Earth Sciences* 61: 108-119. doi:10.1016/j.jsames.2014.10.008
+- `darosa2014a`: da Rosa, Á. A. S. (2014). Geological context of the dinosauriform-bearing outcrops from the Triassic of Southern Brazil. *Journal of South American Earth Sciences* 61: 108-119. doi:10.1016/j.jsames.2014.10.008
