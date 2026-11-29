@@ -560,6 +560,13 @@ across several units, the title of a cited paper, and any age reached by your
 own correlation. A numeric age in millions of years dates a unit only as
 described under [Reading ages on the chart](#reading-ages-on-the-chart).
 
+Nor does the part of an age read from fossils that radiometric dating of the
+unit's base rules out. Where dates from the base of the unit, or from the top
+of the unit beneath it, show that the unit can be no older than a given age, a
+stage that ends before that age does not count, even when a faunal or
+palynological reading includes it; the reference note records the reading.
+The date only removes stages: as a limit, it adds none.
+
 A range printed in impossible order does not date a unit either, because its
 author did not check it against a chart. That covers a range written youngest
 first ("Albian–Aptian"), and a boundary hedge whose two stages are not
