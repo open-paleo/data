@@ -763,11 +763,12 @@ export type Reference = {
     year?: number;
 
     /**
-     * Other forms in which works cite this one, each an author and a year that
-     * differ from the entry's own: a print year beside an online year, a variant
-     * spelling, a second author named alone, or a corporate name for an edited
-     * work. A field left out of a form falls back to the entry's own. Read by
-     * the citation check; never written to the built output.
+     * Other forms in which works cite this one, each an author, a year or a
+     * title that differs from the entry's own: a print year beside an online
+     * year, a variant spelling, a second author named alone, a corporate name
+     * for an edited work, or a contents-page title. A field left out of a form
+     * falls back to the entry's own. Read by the citation check and written to
+     * the built output.
      */
     also_cited_as?: Array<CitedForm>;
 

@@ -370,8 +370,9 @@ own: a chapter whose volume's contents page words it differently from the
 chapter's heading, for example (`title: Stratigraphic distribution of Niobrara
 vertebrates` on `stewart1990a`). The `title` field of the entry keeps the
 work's own wording.
-`also_cited_as` serves the check only and is not written to the built
-output.
+
+`also_cited_as` is written to the built output with the rest of the entry,
+so a consumer can match a citation in one of these forms to the reference.
 
 ## Books, Chapters and Series
 

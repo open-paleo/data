@@ -9,7 +9,7 @@ later publishes the same day).
 
 ## [Unreleased]
 
-Initial public release. The output schema reaches 0.4.8 through the changes
+Initial public release. The output schema reaches 0.4.9 through the changes
 below, and becomes 1.0.0 when this release is cut.
 
 ### Added
@@ -206,6 +206,13 @@ below, and becomes 1.0.0 when this release is cut.
   schema 0.4.6 → 0.4.7.
 - `_metadata.commit`: the full SHA of the source commit the build was run
   from. Output schema 0.4.7 → 0.4.8.
+- `also_cited_as` on references: the other forms in which published works
+  cite a reference, each giving the `author`, `year` or `title` the citation
+  uses in place of the entry's own, so a citation such as "Kocsis et al.,
+  2014" can be matched to an entry keyed 2013. The forms were already kept in
+  the reference store for the citation check, and are now published with the
+  rest of the entry; a form may now also give a `title`. Output schema 0.4.8
+  → 0.4.9.
 
 ### Changed
 - `_metadata.version` names each publish rather than each month: the UTC

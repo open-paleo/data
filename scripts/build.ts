@@ -348,10 +348,8 @@ function inflateReferences(pointers?: Array<ReferencePointer>): Array<Reference>
         const entry = pointer.id ? referenceStore.get(pointer.id) : undefined;
         const inflated: Reference = { ...(entry ?? { id: pointer.id }) };
 
-        // The other forms a work is cited in serve the citation check only, and
-        // a store entry's own notes are bibliographic notes for maintainers: a
+        // A store entry's own notes are bibliographic notes for maintainers: a
         // published reference carries only the citing record's notes.
-        delete inflated.also_cited_as;
         delete inflated.notes;
 
         if (pointer.notes !== undefined)
@@ -1309,7 +1307,7 @@ const dataset: Dataset = {
         ...(plateModel
             ? { paleogeography: { model: plateModel.model, citation: plateModel.citation, license: plateModel.license } }
             : { }),
-        schema_version: "0.4.8",
+        schema_version: "0.4.9",
         version,
     },
     // The chart named in the header of schema.yml's stage table; change both
