@@ -15,8 +15,8 @@
 - langer2018a, accepted manuscript, p. 3: Cerro da Alemoa "is the typesection of the Alemoa Member of the Santa Maria Formation".
 - langer2018a, accepted manuscript, p. 8: "Better age constraints on the Dinodontosaurus Assemblage-Zone in Brazil, which is supposed to be coeval with the Chañares fauna, but older than the Santacruzodon AZ (Abdala and Ribeiro, 2010), will shed more light at these unexpected temporal relationships".
 - martinelli2017a, p. 527: "The age of the Dinodontosaurus AZ is inferred on the basis of biostratigraphic correlations with the Chañares Formation of the Ischigualasto-Villa Unión Basin, western Argentina (Fiorelli et al. 2013; Marsicano et al. 2016) and radiometric dating of the overlying Santa Cruz Sequence (Philipp et al. 2013), both suggesting a late Ladinian–early Carnian age".
-- novas2021a, accepted manuscript, pp. 11–12: "Radioisotopic ages constrained the Massetognathus-Chanaresuchus AZ to 236.1 ± 0.6–233.7 ± 0.4 Ma (earliest Carnian; Marsicano et al., 2016; Ezcurra et al., 2017) and, as a consequence, the older Tarjadia AZ is inferred to extend into the Ladinian".
-- novas2021a, accepted manuscript, p. 12: the Brazilian assemblage "also includes species very closely related to those restricted to the Tarjadia AZ in the Chañares Formation"; "The taxonomic similarities of both AZs of the Chañares Formation with the whole Dinodontosaurus AZ of Brazil suggest that the latter may also include two different faunal associations".
+- novas2021a, p. 4: "Radioisotopic ages constrained the Massetognathus-Chanaresuchus AZ to 236.1 ± 0.6–233.7 ± 0.4 Ma (earliest Carnian; Marsicano et al., 2016; Ezcurra et al., 2017) and, as a consequence, the older Tarjadia AZ is inferred to extend into the Ladinian".
+- novas2021a, p. 4: the Brazilian assemblage "also includes species very closely related to those restricted to the Tarjadia AZ in the Chañares Formation"; "The taxonomic similarities of both AZs of the Chañares Formation with the whole Dinodontosaurus AZ of Brazil suggest that the latter may also include two different faunal associations".
 
 **Ruled out.**
 - *Carnian only, from Colbert (1970).* Colbert treats the Santa Maria fauna as one assemblage and places it in the Carnian on its dinosaurs and rhynchosaurs. The works that divide the formation into assemblage zones date only the upper zone directly, and give the lower one a Ladinian to early Carnian age by correlation with the Chañares; his reading does not address that lower zone.
@@ -34,7 +34,7 @@ Answers the open point of the entry below.
 **Evidence.**
 - martinelli2017a, p. 527: "The age of the Dinodontosaurus AZ is inferred … both suggesting a late Ladinian–early Carnian age", from the Chañares correlation and a dated level.
 - pavanatto2018a, pp. 179–180: "(Pinheiros-Chiniquá Sequence, Ladinian–early Carnian)"; the zone "might have been deposited during Ladinian to early Carnian".
-- novas2021a, accepted manuscript, p. 12: the zone "may also include two different faunal associations", and "the older Tarjadia AZ is inferred to extend into the Ladinian (Ezcurra et a., 2017, 2021b)".
+- novas2021a, p. 4: the zone "may also include two different faunal associations", and "the older Tarjadia AZ is inferred to extend into the Ladinian (Ezcurra et al., 2017, 2021b)".
 
 **Ruled out.**
 - *Carnian only for the lower part.* Sues and Schoch's "Carnian-age Dinodontosaurus and Santacruzodon assemblage zones" (sues2025a, p. 469) is weighed against the three own-voice Ladinian–early Carnian readings above.
@@ -64,7 +64,7 @@ Answers the open point of the entry below.
 - `colbert1970a`: Colbert, E. H. (1970). A saurischian dinosaur from the Triassic of Brazil. *American Museum Novitates* 2405: 1-39.
 - `langer2018a`: Langer, M. C.; Ramezani, J.; Da Rosa, Á. A. S. (2018). U-Pb age constraints on dinosaur rise from south Brazil. *Gondwana Research* 57: 133-140. doi:10.1016/j.gr.2018.01.005
 - `martinelli2017a`: Martinelli, A. G.; Soares, M. B.; de Oliveira, T. V.; Rodrigues, P. G.; Schultz, C. L. (2017). The Triassic eucynodont Candelariodon barberenai revisited and the early diversity of stem prozostrodontians. *Acta Palaeontologica Polonica* 62(3): 527-542. doi:10.4202/app.00344.2017
-- `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 103341. doi:10.1016/j.jsames.2021.103341
+- `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 1-45. doi:10.1016/j.jsames.2021.103341
 - `pavanatto2018a`: Pavanatto, A. E. B.; Pretto, F. A.; Kerber, L.; Müller, R. T.; Da Rosa, Á. A. S.; Dias-da-Silva, S. (2018). A new Upper Triassic cynodont-bearing fossiliferous site from southern Brazil, with taphonomic remarks and description of a new traversodontid taxon. *Journal of South American Earth Sciences* 88: 179-196. doi:10.1016/j.jsames.2018.08.016
 - `sues2025a`: Sues, H. D.; Schoch, R. R. (2025). Synopsis of the Triassic reptiles from Germany. *Fossil Record* 28(2): 411-483. doi:10.3897/fr.28.164405
 - `reig1963a`: Reig, O. A. (1963). La presencia de dinosaurios saurisquios en los "Estratos de Ischigualasto" (Mesotriasico Superior) de las provincias de San Juan y La Rioja (República Argentina) [The presence of saurischian dinosaurs in the "Ischigualasto beds" (upper Middle Triassic) of San Juan and La Rioja Provinces (Argentine Republic)]. *Ameghiniana* 3(1): 3-20.

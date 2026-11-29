@@ -11,7 +11,7 @@
 - nesbitt2020a, p. 152: "The correlation of this informal unit with other units of the Chinle Formation and Dockum Group remains contentious. Some authors (e.g. Schwartz & Gillette, 1994) considered the 'siltstone member' equivalent to the Petrified Forest Member … whereas Lucas & Hunt (1993) and Rinehart et al. (2009) proposed correlation with the Rock Point Member"; p. 153, Locality and horizon: "'Siltstone member' of the Chinle Formation".
 
 **Ruled out.**
-- *Rock Point Member.* Novas and colleagues (2021) say *Daemonosaurus* "was discovered from the Rhaetian Rock Point Member of the Chinle Formation" (novas2021a, pre-proof, p. 47), citing Sues and colleagues (2011), who give only the "siltstone member". It is one side of the correlation that Nesbitt and Sues call contentious, not a horizon reported for this specimen.
+- *Rock Point Member.* Novas and colleagues (2021) say *Daemonosaurus* "was discovered from the Rhaetian Rock Point Member of the Chinle Formation" (novas2021a, p. 16), citing Sues and colleagues (2011), who give only the "siltstone member". It is one side of the correlation that Nesbitt and Sues call contentious, not a horizon reported for this specimen.
 - *Petrified Forest Member.* The other side of the same correlation.
 
 **Open.** The correlation itself. Schwartz and Gillette (1994) on the quarry's geology have not been read.
@@ -20,4 +20,4 @@
 
 - `sues2011a`: Sues, H. D.; Nesbitt, S. J.; Berman, D. S.; Henrici, A. C. (2011). A late-surviving basal theropod dinosaur from the latest Triassic of North America. *Proceedings of the Royal Society B: Biological Sciences* 278(1723): 3459-3464. doi:10.1098/rspb.2011.0410
 - `nesbitt2020a`: Nesbitt, S. J.; Sues, H. D. (2020). The osteology of the early-diverging dinosaur Daemonosaurus chauliodus (Archosauria: Dinosauria) from the Coelophysis Quarry (Triassic: Rhaetian) of New Mexico and its relationships to other early dinosaurs. *Zoological Journal of the Linnean Society* 191: 150-179. doi:10.1093/zoolinnean/zlaa080
-- `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 103341. doi:10.1016/j.jsames.2021.103341
+- `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 1-45. doi:10.1016/j.jsames.2021.103341

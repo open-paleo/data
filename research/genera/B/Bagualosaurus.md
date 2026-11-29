@@ -9,7 +9,7 @@
 **Evidence.**
 - pretto2018a, p. 3: the holotype "was found at the Janner outcrop, about 2 km from the town of Agudo"; the site correlates "with the *Hyperodapedon* Assemblage Zone, part of the Candelária Sequence of the Santa Maria Formation"; the type horizon is the "Candelária Sequence, Santa Maria Supersequence".
 - langer2019b, p. 5, Locality and horizon: "Janner site (53˚17′34.20″ W, 29˚39′10.89″ S) … uppermost part of the Alemoa Member of the Santa Maria Formation", the same printed position as Pretto and colleagues give.
-- novas2021a, accepted manuscript, p. 80: *Pampadromaeus* "comes from Janner site or Várzea do Agudo, Alemoa Member, Santa María Formation"; "these levels also yielded Bagualosaurus".
+- novas2021a, p. 31: the *Pampadromaeus* specimen "comes from Janner site or Várzea do Agudo, Alemoa Member, Santa Maria Formation", and "from the Exaeretodon sub-assemblage zone of the Hyperodapedon AZ"; "these levels also yielded Bagualosaurus". p. 32: *Bagualosaurus* "is known from a single partial skeleton unearthed from the Janner site".
 
 **Ruled out.**
 - *The Candelária Sequence as the member.* It is the describing paper's horizon, but it is a sequence-stratigraphic unit that Langer and colleagues equate with "the 'Santa Maria 2' sequence", not a lithostratigraphic member.
@@ -21,4 +21,4 @@
 
 - `pretto2018a`: Pretto, F. A.; Langer, M. C.; Schultz, C. L. (2018). A new dinosaur (Saurischia: Sauropodomorpha) from the Late Triassic of Brazil provides insights on the evolution of sauropodomorph body plan. *Zoological Journal of the Linnean Society* 185(2): 388-416. doi:10.1093/zoolinnean/zly028
 - `langer2019b`: Langer, M. C.; McPhee, B. W.; Marsola, J. C. de A.; Roberto-da-Silva, L.; Cabreira, S. F. (2019). Anatomy of the dinosaur Pampadromaeus barberenai (Saurischia—Sauropodomorpha) from the Late Triassic Santa Maria Formation of southern Brazil. *PLoS ONE* 14(2): e0212543. doi:10.1371/journal.pone.0212543
-- `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 103341. doi:10.1016/j.jsames.2021.103341
+- `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 1-45. doi:10.1016/j.jsames.2021.103341

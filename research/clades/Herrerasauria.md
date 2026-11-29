@@ -7,7 +7,7 @@
 **Conclusion.** Within Saurischia, no closer. Analyses recover herrerasaurs as a branch of Saurischia outside the clade of theropods and sauropodomorphs, as early theropods, or as the sister of Sauropodomorpha; every one of these lies within Saurischia as traditionally used. A single analysis places them outside Dinosauria. Governs the position of Herrerasauria under Saurischia in `tree.yml` and the dispute on [Herrerasauria](../../clades/Herrerasauria.yml).
 
 **Evidence.**
-- novas2021a, p. 33: besides the theropod and redefined-Saurischia proposals, "A third proposal indicates that herrerasaurids may constitute a non-Eusaurischia branch of Saurischia, as originally proposed by Langer (2004) and followed by several authors".
+- novas2021a, p. 12: besides the theropod and redefined-Saurischia proposals, "A third proposal indicates that herrerasaurids may constitute a non-Eusaurischia branch of Saurischia, as originally proposed by Langer (2004) and followed by several authors".
 - nesbitt2009a, p. 1532: "Herrerasaurus forms a monophyletic Herrerasauridae with Staurikosaurus and Chindesaurus at the base of Theropoda, although clade support is weak".
 - sues2011a, p. 3463: the evidence "further supports placement of Eoraptor and Herrerasauridae as basal theropods … rather than as basal saurischians".
 - baron2017a, p. 501: "Sauropodomorpha and Herrerasauridae (as the redefined Saurischia) forming its monophyletic outgroup".
@@ -21,7 +21,7 @@
 
 ## References
 
-- `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 103341. doi:10.1016/j.jsames.2021.103341
+- `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 1-45. doi:10.1016/j.jsames.2021.103341
 - `nesbitt2009a`: Nesbitt, S. J.; Smith, N. D.; Irmis, R. B.; Turner, A. H.; Downs, A.; Norell, M. A. (2009). A Complete Skeleton of a Late Triassic Saurischian and the Early Evolution of Dinosaurs. *Science* 326(5959): 1530-1533. doi:10.1126/science.1180350
 - `sues2011a`: Sues, H. D.; Nesbitt, S. J.; Berman, D. S.; Henrici, A. C. (2011). A late-surviving basal theropod dinosaur from the latest Triassic of North America. *Proceedings of the Royal Society B: Biological Sciences* 278(1723): 3459-3464. doi:10.1098/rspb.2011.0410
 - `baron2017a`: Baron, M. G.; Norman, D. B.; Barrett, P. M. (2017). A new hypothesis of dinosaur relationships and early dinosaur evolution. *Nature* 543(7646): 501-506. doi:10.1038/nature21700

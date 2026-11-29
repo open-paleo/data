@@ -25,7 +25,7 @@
 
 **Evidence.**
 - wang2013c, p. 1051, measured section, bed 4 (translated): "*Nanyangosaurus zhugeii* Xu et al., 2000 was excavated on the hilltop on the west bank of the river in Donggou, Angou, west of Xiaguan Town, roughly equivalent to this horizon".
-- wang2013c, p. 1058, English abstract: the red beds "has been called Gaogou Formation and Majiacun Formation, Sangping Formation, Xiaguan Formation"; "a stratigraphic unit 'the Xiaguan Formation' of the formation level was established".
+- wang2013c, p. 1058, English abstract: the red beds "has been called Gaogou Formation and Majiacun Formation，Sangping Formation，Xiaguan Formation"; "a stratigraphic unit 'the Xiaguan Formation' of the formation level was established".
 
 **Ruled out.**
 - *Majiacun Formation.* The record's earlier value. The Majiacun is "exposed in the uplifted areas along the edges of the Xixia Basin and the neighboring Xichuan Basin" (xing2014a, p. 2), a different basin, and no source read here places this taxon in it. Jones (2026) gives "Xiaguan Fm., China" (jones2026a, p. 407).

@@ -12,11 +12,11 @@
 - alcober2010a, p. 60, Type locality: "found in the Cancha de Bochas Member (Currie et al. 2009), 40 m above the base of Ischigualasto Formation. The type locality, informally called "Herrera de la base", is located 3 km northwestern of "Cancha de Bochas" locality".
 
 **Ruled out.**
-- *La Peña Member.* Novas and colleagues (2021) write that the holotype was "collected from 40 metres above the base of the Ischigualasto Formation (La Peña Member)" (novas2021a, accepted manuscript, p. 43). They give the same height as the describing paper and no new section, and that height is the base of the Cancha de Bochas in the describing paper's own scheme.
+- *La Peña Member.* Novas and colleagues (2021) write that the holotype was "collected from 40 m above the base of the Ischigualasto Formation (La Peña Member)" (novas2021a, p. 15). They give the same height as the describing paper and no new section, and that height is the base of the Cancha de Bochas in the describing paper's own scheme.
 
 **Open.** Whether the level is at or just below the member boundary. A measured section through the type locality that places the specimen against the La Peña–Cancha de Bochas contact would settle it. The describing paper names the site both "La Gallinita" (p. 57) and "Herrera de la base" (p. 60) without saying whether they are one site; the record takes the type-locality name.
 
 ## References
 
 - `alcober2010a`: Alcober, O. A.; Martínez, R. N. (2010). A new herrerasaurid (Dinosauria, Saurischia) from the Upper Triassic Ischigualasto Formation of northwestern Argentina. *Zookeys* 63: 55-81. doi:10.3897/zookeys.63.550
-- `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 103341. doi:10.1016/j.jsames.2021.103341
+- `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 1-45. doi:10.1016/j.jsames.2021.103341
