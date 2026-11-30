@@ -33,7 +33,7 @@
 
 ## References
 
-- `dingus2009a`: Dingus, L.; Garrido, A. C.; Scott, G. R.; Chiappe, L. M.; Clarke, J.; Schmitt, J. G. (2009). The litho-, bio-, and magnetostratigraphy of titanosaurian nesting sites in the Anacleto Formation at Auca Mahuevo (Campanian, Neuquén Province, Argentina). In *Papers on Geology, Vertebrate Paleontology, and Biostratigraphy in Honor of Michael O. Woodburne (Albright, L. B., III, ed.)*, pp. 237-258.
+- `dingus2009a`: Dingus, L.; Garrido, A. C.; Scott, G. R.; Chiappe, L. M.; Clarke, J.; Schmitt, J. G. (2009). The litho-, bio- and magnetostratigraphy of titanosaurian nesting sites in the Anacleto Formation at Auca Mahuevo (Campanian, Neuquén Province, Argentina). In *Papers on Geology, Vertebrate Paleontology, and Biostratigraphy in Honor of Michael O. Woodburne (Albright, L. B., III, ed.)*, pp. 237-258.
 - `hugo2001a`: Hugo, C. A.; Leanza, H. A. (2001). Hoja Geológica 3969-IV, General Roca, provincias de Río Negro y Neuquén [Geological Sheet 3969-IV, General Roca, Río Negro and Neuquén provinces]. *Boletín del Instituto de Geología y Recursos Minerales, Servicio Geológico Minero Argentino* 308: 1-65.
 - `garrido2010a`: Garrido, A. C. (2010). Estratigrafía del Grupo Neuquén, Cretácico Superior de la Cuenca Neuquina (Argentina): nueva propuesta de ordenamiento litoestratigráfico [Stratigraphy of the Neuquén Group, Upper Cretaceous of the Neuquén Basin (Argentina): a new proposal for lithostratigraphic arrangement]. *Revista del Museo Argentino de Ciencias Naturales, Nueva Serie* 12(2): 121-177. doi:10.22179/REVMACN.12.239
 

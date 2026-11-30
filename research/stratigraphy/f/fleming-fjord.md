@@ -38,7 +38,7 @@
 
 ## References
 
-- `müller2005a`: Müller, R.; Nystuen, J. P.; Eide, F.; Lie, H. (2005). Late Permian to Triassic basin infill history and palaeogeography of the Mid-Norwegian shelf–East Greenland region. In *Onshore-Offshore Relationships on the North Atlantic Margin (Wandås, B. T. G. et al., eds.)*, pp. 165-189. Elsevier. doi:10.1016/S0928-8937(05)80048-7
+- `müller2005a`: Müller, R.; Nystuen, J. P.; Eide, F.; Lie, H. (2005). Late Permian to Triassic basin infill history and palaeogeography of the Mid-Norwegian shelf — East Greenland region. In *Onshore-Offshore Relationships on the North Atlantic Margin (Wandås, B. T. G. et al., eds.)*, pp. 165-189. Elsevier. doi:10.1016/S0928-8937(05)80048-7
 - `clemmensen2020a`: Clemmensen, L. B.; Kent, D. V.; Mau, M.; Mateus, O.; Milàn, J. (2020). Triassic lithostratigraphy of the Jameson Land basin (central East Greenland), with emphasis on the new Fleming Fjord Group. *Bulletin of the Geological Society of Denmark* 68: 95-132. doi:10.37570/bgsd-2020-68-05
 - `kent1996a`: Kent, D. V.; Clemmensen, L. B. (1996). Paleomagnetism and cycle stratigraphy of the Triassic Fleming Fjord and Gipsdalen Formations of East Greenland. *Bulletin of the Geological Society of Denmark* 42: 121-136.
 

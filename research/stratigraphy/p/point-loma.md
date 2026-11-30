@@ -38,7 +38,7 @@
 ## References
 
 - `kennedy1971a`: Kennedy, M. P.; Moore, G. W. (1971). Stratigraphic relations of Upper Cretaceous and Eocene formations, San Diego coastal area, California. *AAPG Bulletin* 55(5): 709-722. doi:10.1306/819A3C5A-16C5-11D7-8645000102C1865D
-- `sliter1968a`: Sliter, W. V. (1968). Upper Cretaceous Foraminifera from southern California and northwestern Baja California, Mexico. *University of Kansas Paleontological Contributions* 49(7).
+- `sliter1968a`: Sliter, W. V. (1968). Upper Cretaceous Foraminifera from southern California and northwestern Baja California, Mexico. *University of Kansas Paleontological Contributions* 49: 1-141.
 - `nilsen1981a`: Nilsen, T. H.; Abbott, P. L. (1981). Paleogeography and sedimentology of Upper Cretaceous turbidites, San Diego, California. *American Association of Petroleum Geologists Bulletin* 65(7): 1256-1284. doi:10.1306/03B59495-16D1-11D7-8645000102C1865D
 
 ## Other references

@@ -52,7 +52,7 @@
 ## References
 
 - `hunt1992a`: Hunt, A. P.; Lucas, S. G. (1992). Stratigraphy, paleontology and age of the Fruitland and Kirtland formations (Upper Cretaceous), San Juan Basin, New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 217-239.
-- `baltz1966a`: Baltz, E. H., Jr.; Ash, S. R.; Anderson, R. Y. (1966). History of nomenclature and stratigraphy of rocks adjacent to the Cretaceous-Tertiary boundary, western San Juan Basin, New Mexico. *U.S. Geological Survey Professional Paper* 524-D: 1-23. doi:10.3133/pp524d
+- `baltz1966a`: Baltz, E. H.; Ash, S. R.; Anderson, R. Y. (1966). History of nomenclature and stratigraphy of rocks adjacent to the Cretaceous-Tertiary boundary, western San Juan Basin, New Mexico. *U.S. Geological Survey Professional Paper* 524-D: 1-23. doi:10.3133/pp524d
 - `fassett1997a`: Fassett, J. E.; Steiner, M. B. (1997). Precise age of C33N-C32R magnetic-polarity reversal, San Juan Basin, New Mexico and Colorado. In *Mesozoic Geology and Paleontology of the Four Corners Region (Anderson, O. J.; Kues, B. S.; Lucas, S. G., eds.)*, pp. 239-247.
 
 ## Other references

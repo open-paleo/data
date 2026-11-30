@@ -47,7 +47,7 @@
 
 ## References
 
-- `zhang2009c`: Zhang, H. (2009). [Sedimentary environments and coal accumulation of the Baojishan-Honghui Basin, eastern Qilian Mountains]. *Acta Sedimentologica Sinica* 27(4): 622-631.
+- `zhang2009c`: Zhang, H.; He, Z. L.; Jin, X. L.; Zhang, H.; Li, G. H.; Yang, Z. Y.; Jia, J. C.; Cao, C. J.; Gan, Z. J. (2009). 祁连山东段宝积山—红会煤盆地沉积环境与聚煤规律 [Sedimentary environments and coal accumulation of the Baojishan-Honghui Basin, eastern Qilian Mountains]. *Acta Sedimentologica Sinica* 27(4): 622-631. doi:10.14027/j.cnki.cjxb.2009.04.004
 - `li2024a`: Li, N.; Maidment, S. C. R.; Li, D.; You, H.; Peng, G. (2024). A new stegosaur (Dinosauria: Ornithischia) from the Middle Jurassic of Gansu Province, China. *Scientific Reports* 14(1). doi:10.1038/s41598-024-66280-x
 
 ## Other references

@@ -45,7 +45,7 @@
 
 ## References
 
-- `zartman1995a`: Zartman, R. E.; Dyman, T. S.; Tysdal, R. G.; Pearson, R. C. (1995). U-Pb ages of volcanogenic zircon from porcellanite beds in the Vaughn Member of the mid-Cretaceous Blackleaf Formation, southwestern Montana. *U.S. Geological Survey Bulletin* 2113-B: 1-15.
+- `zartman1995a`: Zartman, R. E.; Dyman, T. S.; Tysdal, R. G.; Pearson, R. C. (1995). U-Pb ages of volcanogenic zircon from porcellanite beds in the Vaughn Member of the mid-Cretaceous Blackleaf Formation, southwestern Montana. *U.S. Geological Survey Bulletin* 2113-B: B1-B16.
 - `tykoski2023a`: Tykoski, R. S.; Contreras, D. L.; Noto, C. (2023). The first small-bodied ornithopod dinosaur from the Lewisville Formation (middle Cenomanian) of Texas. *Journal of Vertebrate Paleontology* 43(2). doi:10.1080/02724634.2023.2257238
 - `ullmann2011a`: Ullmann, P. V.; Varricchio, D.; Knell, M. J. (2011). Taphonomy and taxonomy of a vertebrate microsite in the mid-Cretaceous (Albian-Cenomanian) Blackleaf Formation, southwest Montana. *Historical Biology* 24(3): 311-328. doi:10.1080/08912963.2011.602405
 

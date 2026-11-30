@@ -71,7 +71,7 @@
 - `li2019b`: Li, D. Q.; Xing, L. D.; Lockley, M. G.; Romilio, A.; Yang, J. T.; Li, L. F. (2019). The first theropod tracks from the Middle Jurassic of Gansu, Northwest China: new and rare evidence of quadrupedal progression in theropod dinosaurs. *Journal of Palaeogeography* 8: 10. doi:10.1186/s42501-019-0028-4
 - `li1982a`: Li, B.; Xu, F.; Ma, Q.; Pan, H.; Wang, S.; Li, Z. (1982). 甘肃靖远王家山盆地中侏罗世地层 [Middle Jurassic strata of the Wangjiashan Basin, Jingyuan, Gansu]. *Journal of Stratigraphy* 6(1): 33-40.
 - `du1985a`: Du, B. A. (1985). Sporo-pollen assemblages from the middle Jurassic in the Wangjiashan Basin of Jingyuan, Gansu, and their stratigraphic and paleogeographic significance. *Geological Review* 31(2): 131-141.
-- `zhang2009c`: Zhang, H. (2009). [Sedimentary environments and coal accumulation of the Baojishan-Honghui Basin, eastern Qilian Mountains]. *Acta Sedimentologica Sinica* 27(4): 622-631.
+- `zhang2009c`: Zhang, H.; He, Z. L.; Jin, X. L.; Zhang, H.; Li, G. H.; Yang, Z. Y.; Jia, J. C.; Cao, C. J.; Gan, Z. J. (2009). 祁连山东段宝积山—红会煤盆地沉积环境与聚煤规律 [Sedimentary environments and coal accumulation of the Baojishan-Honghui Basin, eastern Qilian Mountains]. *Acta Sedimentologica Sinica* 27(4): 622-631. doi:10.14027/j.cnki.cjxb.2009.04.004
 
 ## Other references
 
