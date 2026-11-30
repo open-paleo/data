@@ -1,5 +1,20 @@
 # Guifeng
 
+## Where do the Hekou basalt ages come from?
+
+*2026-11-30*
+
+**Conclusion.** From Lai and Wang (1996), not read, so the group's Coniacian still rests on relays; the stages stand pending that paper (user ruling). Xi and colleagues (2018) relay the 89–86 Ma ages from Wu and colleagues (2002), and Wu and colleagues relay them in turn: their table credits both whole-rock K-Ar ages on Hekou basalt, 89 Ma from the Xiaoxi Basin and 86 Ma from the Ganzhou Basin, to Lai and colleagues (1996), with no errors, samples or levels. In their own voice Wu and colleagues put the Guifeng Group in the "late Late Cretaceous" and its formations in the Late Cretaceous, naming no stage. Governs nothing yet on [Guifeng](../../../stratigraphy/g/guifeng.yml); `stages` unchanged.
+
+**Evidence.**
+- wu2002a, p. 47, Table 2: "小溪盆地 | 河口组 | 玄武岩 | 全岩 K-Ar 法 | 89 | 赖章中等,1996" and "赣州盆地 | 河口组 | 玄武岩 | 全岩 K-Ar 法 | 86 | 赖章中等,1996" ["Xiaoxi Basin, Hekou Formation, basalt, whole-rock K-Ar, 89; Ganzhou Basin … 86; source Lai Zhangzhong and others, 1996", translated].
+- wu2002a, p. 49: "河口组玄武岩2个同位素年龄为89~86 Ma,也指示其地质时代属晚白垩世" ["two isotopic ages of 89–86 Ma from the basalts of the Hekou Formation likewise indicate a Late Cretaceous age", translated].
+- wu2002a, p. ?, Chinese abstract (the first page prints no folio): "圭峰群属晚白垩世晚期" ["the Guifeng Group is late Late Cretaceous", translated].
+
+**Ruled out.** Nothing.
+
+**Open.** Lai and Wang (1996), on the age of Mesozoic volcanism in southern Jiangxi, which would put the Coniacian on its source or remove it.
+
 ## Are the Hekou, Tangbian and Lianhe successive formations?
 
 *2026-11-27*
@@ -63,6 +78,7 @@ Nothing beyond the readings the 2026-10-01 entry rules out.
 
 ## References
 
+- `wu2002a`: Wu, J. H.; Zhou, W. X.; Zhang, B. T. (2002). 江西及广东北部中生代晚期地层层序和时代——兼论《江西省岩石地层》中存在的问题 [Stratigraphical sequence and geochronology of the late Mesozoic Era in Jiangxi Province and Northern Guangdong Province]. *Geological Review* 48(1): 44-53. doi:10.16509/j.georeview.2002.01.009
 - `xie2001a`: Xie, A. Z. (2001). 信江盆地晚白垩世沉积体系特征与圭峰群地层划分的讨论 [Discussion about the subdivision of the Guifeng Group and the sedimentary system and facies model in the Late Cretaceous of the Xinjiang Basin]. *Journal of East China Geological Institute* 24(1): 5-10.
 - `li2018a`: Li, X. H.; Zhang, C. K.; Wang, Y.; Liu, L. (2018). 华南晚中生代陆相地层年代及关系研究 [Age and relationships of Late Mesozoic continental strata in South China]. *Acta Geologica Sinica* 92(6): 1107-1130.
 - `gale2020a`: Gale, A. S.; Mutterlose, J.; Batenburg, S.; Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Petrizzo, M. R. (2020). The Cretaceous Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 1023-1086. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00027-9
@@ -73,5 +89,4 @@ Nothing beyond the readings the 2026-10-01 entry rules out.
 
 ## Other references
 
-- `wu2002a`: Wu, J. H.; Zhou, W. X.; Zhang, B. T. (2002). 江西及广东北部中生代晚期地层层序和时代 [Stratigraphical sequence and geochronology of the late Mesozoic Era in Jiangxi Province and Northern Guangdong Province]. *Geological Review* 48(1): 44-53.
 - `liu1997a`: Liu, Y. G. (1997). The Lithostratigraphy of Jiangxi Province. China University of Geosciences Press, Wuhan, China.

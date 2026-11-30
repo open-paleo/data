@@ -43,4 +43,4 @@
 
 - `zhu2025a`: Zhu, Z.; Wu, J.; You, Y.; Jia, Y.; Chen, C.; Yao, X.; Zheng, W.; Xu, X. (2025). A new ankylosaurid dinosaur from the Upper Cretaceous of Jiangxi Province, southern China. *Historical Biology* 37(12): 2783-2799. doi:10.1080/08912963.2024.2417208
 - `jin2022a`: Jin, X.; Mao, F.; Du, T.; Yang, Y.; Meng, J. (2022). A new multituberculate from the latest Cretaceous of central China and its implications for multituberculate tooth homologies and occlusion. *Journal of Mammalian Evolution* 30(1): 1-20. doi:10.1007/s10914-022-09636-2
-- `wu2002a`: Wu, J. H.; Zhou, W. X.; Zhang, B. T. (2002). 江西及广东北部中生代晚期地层层序和时代 [Stratigraphical sequence and geochronology of the late Mesozoic Era in Jiangxi Province and Northern Guangdong Province]. *Geological Review* 48(1): 44-53.
+- `wu2002a`: Wu, J. H.; Zhou, W. X.; Zhang, B. T. (2002). 江西及广东北部中生代晚期地层层序和时代——兼论《江西省岩石地层》中存在的问题 [Stratigraphical sequence and geochronology of the late Mesozoic Era in Jiangxi Province and Northern Guangdong Province]. *Geological Review* 48(1): 44-53. doi:10.16509/j.georeview.2002.01.009

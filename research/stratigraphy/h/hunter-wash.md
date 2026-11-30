@@ -1,5 +1,20 @@
 # Hunter Wash
 
+## What do Brookins and Rigby (1987) date in the basal Kirtland?
+
+*2026-11-30*
+
+**Conclusion.** Three volcanic ashes in the basal Kirtland, by their own K-Ar runs, at an average of 73.5 ± 2.2 Ma, late Campanian on the ICS chart v2024/12 (Maastrichtian base 72.2 Ma); the Campanian stands. The six dates, on biotite and sanidine, run from 69.8 to 76.1 Ma, and the authors take the average as the age of the ashes; they assign no ash to a member, and name no stage in the text. This is the source of the "73.5 ± 2.2 Ma" Hunt and Lucas (1992) relay (see the [lower Kirtland note](../../topics/lower-kirtland-maastrichtian.md)). Governs the brookins1987a note on [Hunter Wash](../../../stratigraphy/h/hunter-wash.yml); `stages` unchanged.
+
+**Evidence.**
+- brookins1987a, p. 108: "The resultant average age of 73.5 ± 2.2 Ma is the preferred date for biotites and sanidine from the volcanic ashes of the basal Kirtland Formation".
+- brookins1987a, p. 110: "We conclude that the time of deposition of the three volcanic ash units in the basal Kirtland Shale from the study area was 73.5 ± 2.2 Ma."
+
+**Ruled out.**
+- *The single 69.8 ± 2.5 Ma run as a Maastrichtian reading.* The authors fold it into the average they give as the age of the ashes.
+
+**Open.** Nothing.
+
 ## Is "Lower Shale" a variant of the Hunter Wash?
 
 *2026-11-27*
@@ -31,6 +46,7 @@
 
 ## References
 
+- `brookins1987a`: Brookins, D. G.; Rigby, J. K., Jr. (1987). Geochronologic and geochemical study of volcanic ashes from the Kirtland Shale (Cretaceous), San Juan Basin, New Mexico. In *The Cretaceous-Tertiary Boundary in the San Juan and Raton Basins, New Mexico and Colorado*, pp. 105-110. doi:10.1130/SPE209-P105
 - `hunt1992a`: Hunt, A. P.; Lucas, S. G. (1992). Stratigraphy, paleontology and age of the Fruitland and Kirtland formations (Upper Cretaceous), San Juan Basin, New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 217-239.
 
 ## Other references

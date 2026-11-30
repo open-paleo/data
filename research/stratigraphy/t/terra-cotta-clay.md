@@ -1,5 +1,19 @@
 # Terra Cotta Clay
 
+## What does Weimer (1984) give for the 97 Ma unconformity?
+
+*2026-11-30*
+
+**Conclusion.** An estimate, as the 2026-10-07 entry read it through Weimer (1986); nothing changes. Weimer (1984) lists his unconformity ages as "approximate dates … estimated" on the time scale of Obradovich and Cobban (1975), "± 1 million years", and gives the one under the J and Muddy sandstones as "Albian, 97", worked from Denver Basin sections and correlated with a worldwide sea-level fall. He does not call it a maximum age of the Dakota and does not name the Terra Cotta or Janssen. Governs the weimer1984a note on [Terra Cotta Clay](../../../stratigraphy/t/terra-cotta-clay.yml); `stages` unchanged.
+
+**Evidence.**
+- weimer1984a, p. 7: "by use of the time scale of Obradovich and Cobban (1975), with subsequent minor revisions, the approximate dates for unconformities are estimated as follows"; "One is the 97 ± m.y. unconformity, with which the petroleum-producing J and Muddy Sandstone is related."
+- weimer1984a, p. 17: "the sequence spans the time interval of approximately 96 to 98 m.y. ago. The major event correlates with the worldwide sea-level drop 97 m.y. ago".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Where does Hamilton (1994) divide the Terra Cotta Clay Member, and what maximum ages does it give the parts?
 
 *2026-11-23*
@@ -54,6 +68,7 @@
 
 ## References
 
+- `weimer1984a`: Weimer, R. J. (1984). Relation of unconformities, tectonics, and sea-level changes, Cretaceous of Western Interior, U.S.A. In *Interregional Unconformities and Hydrocarbon Accumulation (Schlee, J. S., ed.)*, pp. 7-35. doi:10.1306/M36440C2
 - `hamilton1994a`: Hamilton, V. (1994). Sequence stratigraphy of Cretaceous Albian and Cenomanian strata in Kansas. In *Perspectives on the Eastern Margin of the Cretaceous Western Interior Basin (Shurr, G. W.; Ludvigson, G. A.; Hammond, R. H., eds.)*, pp. 79-96. doi:10.1130/SPE287-p79
 - `ludvigson2010a`: Ludvigson, G. A.; Witzke, B. J.; Joeckel, R. M.; Ravn, R. L.; Phillips, P. L.; González, L. A.; Brenner, R. L. (2010). New insights on the sequence stratigraphic architecture of the Dakota Formation in Kansas–Nebraska–Iowa from a decade of sponsored research activity. *Current Research in Earth Sciences, Kansas Geological Survey Bulletin* 258(2): 1-35.
 - `brenner2000a`: Brenner, R. L.; Ludvigson, G. A.; Witzke, B. J.; Zawistoski, A. N.; Kvale, E. P.; Ravn, R. L.; Joeckel, R. M. (2000). Late Albian Kiowa–Skull Creek marine transgression, lower Dakota Formation, eastern margin of Western Interior Seaway, U.S.A. *Journal of Sedimentary Research* 70(4): 868-878.
@@ -65,5 +80,4 @@
 ## Other references
 
 - `plummer1942a`: Plummer, N. V.; Romary, J. F. (1942). Stratigraphy of the pre-Greenhorn Cretaceous beds of Kansas. *Kansas Geological Survey Bulletin* 41: 315-348. doi:10.17161/kgsbulletin.no.41.21927
-- `weimer1984a`: Weimer, R. J. (1984). Relation of unconformities, tectonics, and sea-level changes, Cretaceous of Western Interior, U.S.A. In *Interregional Unconformities and Hydrocarbon Accumulation (Schlee, J. S., ed.)*, pp. 7-35. doi:10.1306/M36440C2
 - `bergen1990a`: Bergen, J. A.; Evetts, M. J.; Franks, P. C.; Lewan, M. D.; Scott, R. W.; Stein, J. A. (1990). Mid-Cretaceous sequences and cyclostratigraphy, western Kansas. In *Society of Economic Paleontologists and Mineralogists Research Conference on Cretaceous Resources, Events, and Rhythms, Denver, Program and Abstracts*.

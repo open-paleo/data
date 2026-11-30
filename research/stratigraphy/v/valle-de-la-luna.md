@@ -1,5 +1,20 @@
 # Valle de la Luna
 
+## Is Currie and colleagues' Carnian a reading of their dates on Gradstein and colleagues' scale?
+
+*2026-11-30*
+
+**Conclusion.** No; it is a stage they state, and it counts as one (user ruling). Supersedes the 2026-11-27 entry's Ruled-out line and answers the 2026-11-23 entry's Open line. Gradstein and colleagues (1995) put the Carnian–Norian boundary at 220.7 ± 4.4 Ma, so on the scale Currie and colleagues (2009) name, their 217.0 ± 1.7 Ma near the top of the member is already Norian; their Carnian cannot be a lookup of that date on the chart of its day, which is what the 2026-11-27 entry took it to be. They state it of their dates "collectively", and under CONTRIBUTING a stage the authors name is carried over. The Carnian now has two readings, theirs and Martínez and colleagues' (2011); the stages and the dispute are unchanged. Governs the currie2009a and gradstein1995a notes on [Valle de la Luna](../../../stratigraphy/v/valle-de-la-luna.yml); `stages` and `dispute` unchanged.
+
+**Evidence.**
+- gradstein1995a, p. 117, Table 4: "Carnian/Norian 220.7 ± 4.4 6.7 Ladinian/Carnian 227.4 ± 4.5".
+- currie2009a, p. 76: "Collectively, these ages support a Carnian age of deposition based on the Triassic time-scale of Gradstein et al. (1995) (Fig. 2)."
+
+**Ruled out.**
+- *Currie and colleagues' Carnian as an old-chart label.* On the chart they name, their date near the top of the member is Norian too.
+
+**Open.** Nothing.
+
 ## Is Currie and colleagues' 217.0 ± 1.7 Ma a value from Shipman's thesis?
 
 *2026-11-28*
@@ -87,6 +102,7 @@ Supersedes in part the 2026-10-21 entry, which has Ezcurra (2010) combine two of
 ## References
 
 - `currie2009a`: Currie, B. S.; Colombi, C. E.; Tabor, N. J.; Shipman, T. C.; Montañez, I. P. (2009). Stratigraphy and architecture of the Upper Triassic Ischigualasto Formation, Ischigualasto Provincial Park, San Juan, Argentina. *Journal of South American Earth Sciences* 27(1): 74-87. doi:10.1016/j.jsames.2008.10.004
+- `gradstein1995a`: Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Hardenbol, J.; van Veen, P.; Thierry, J.; Huang, Z. (1995). A Triassic, Jurassic and Cretaceous time scale. In *Geochronology, Time Scales and Global Stratigraphic Correlation (Berggren, W. A.; Kent, D. V.; Aubry, M. P.; Hardenbol, J., eds.)*, pp. 95-126. SEPM (Society for Sedimentary Geology). doi:10.2110/pec.95.04.0095
 - `martínez2011a`: Martínez, R. N.; Sereno, P. C.; Alcober, O. A.; Colombi, C. E.; Renne, P. R.; Montañez, I. P.; Currie, B. S. (2011). A Basal Dinosaur from the Dawn of the Dinosaur Era in Southwestern Pangaea. *Science* 331(6014): 206-210. doi:10.1126/science.1198467
 - `ezcurra2010a`: Ezcurra, M. D. (2010). A new early dinosaur (Saurischia: Sauropodomorpha) from the Late Triassic of Argentina: a reassessment of dinosaur origin and phylogeny. *Journal of Systematic Palaeontology* 8(3): 371-425. doi:10.1080/14772019.2010.484650
 - `sciscio2017a`: Sciscio, L.; de Kock, M.; Bordy, E. M.; Knoll, F. (2017). Magnetostratigraphy across the Triassic-Jurassic boundary in the main Karoo Basin. *Gondwana Research* 51: 177-192. doi:10.1016/j.gr.2017.07.009
@@ -97,6 +113,5 @@ Supersedes in part the 2026-10-21 entry, which has Ezcurra (2010) combine two of
 
 ## Other references
 
-- `gradstein1995a`: Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Hardenbol, J.; van Veen, P.; Thierry, J.; Huang, Z. (1995). A Triassic, Jurassic and Cretaceous time scale. In *Geochronology, Time Scales and Global Stratigraphic Correlation (Berggren, W. A.; Kent, D. V.; Aubry, M. P.; Hardenbol, J., eds.)*, pp. 95-126. SEPM (Society for Sedimentary Geology). doi:10.2110/pec.95.04.0095
 - `currie2001a`: Currie, B. S.; Tabor, N. J.; Shipman, T. C.; Montañez, I. P.; Moore, K. (2001). Stratigraphic architecture of the Upper Triassic Ischigualasto Formation, Ischigualasto Provincial Park, northwestern Argentina. *Geological Society of America Abstracts with Programs* 33: 75.
 - `rogers1993a`: Rogers, R. R.; Swisher, C. C., III; Sereno, P. C.; Monetta, A. M.; Forster, C. A.; Martínez, R. N. (1993). The Ischigualasto tetrapod assemblage (Late Triassic, Argentina) and 40Ar/39Ar dating of dinosaur origins. *Science* 260(5109): 794-797. doi:10.1126/science.260.5109.794
