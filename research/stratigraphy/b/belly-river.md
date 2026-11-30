@@ -1,5 +1,20 @@
 # Belly River
 
+## Who raised the Belly River to group rank?
+
+*2026-11-29*
+
+**Conclusion.** Jerzykiewicz and Norris (1994), in the southern Alberta Foothills; the rank stands, and so does the Campanian. They set out "to raise it to group status", there being no earlier formal classification, and divide the group into three new formations, the Connelly Creek, Lundbreck and Drywood Creek, from the first sandstone above the Pakowki to the beds below the Bearpaw. They date the clastic wedge between the Wapiabi regression, about 83 Ma, and the Bearpaw transgression, about 75 Ma, and call it Campanian. Governs `rank: group` and the jerzykiewicz1994a note on [Belly River](../../../stratigraphy/b/belly-river.yml), whose rogers2016a pointer, which relayed the same point, is dropped.
+
+**Evidence.**
+- jerzykiewicz1994a, p. 370: "to refine the stratigraphy of the 'Belly River' succession using surface and subsurface data and to raise it to group status"; "no formal stratigraphic classification of the Belly River was ever presented, and the structural sections utilized 'undivided Belly River Formation'".
+- jerzykiewicz1994a, p. 371: "The Belly River Group is proposed to be subdivided into three formations, the Connelly Creek Formation (former Fluvial Member), the Lundbreck Formation (former Concretionary Member) and the Drywood Creek Formation (former Upper Member)".
+- jerzykiewicz1994a, p. 367: the wedge was deposited "between the regression of the Wapiabi (about 83 Ma) and the transgression of the Bearpaw (about 75 Ma)".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Does the Belly River keep the Santonian?
 
 *2026-11-26*
@@ -56,6 +71,8 @@
 
 ## References
 
+- `jerzykiewicz1994a`: Jerzykiewicz, T.; Norris, D. K. (1994). Stratigraphy, structure and syntectonic sedimentation of the Campanian 'Belly River' clastic wedge in the southern Canadian Cordillera. *Cretaceous Research* 15(4): 367-399. doi:10.1006/cres.1994.1022
+- `rogers2016a`: Rogers, R. R.; Kidwell, S. M.; Deino, A. L.; Mitchell, J. P.; Nelson, K.; Thole, J. T. (2016). Age, correlation, and lithostratigraphic revision of the Upper Cretaceous (Campanian) Judith River Formation in its type area (north-central Montana), with a comparison of low- and high-accommodation alluvial records. *Journal of Geology* 124: 99-135. doi:10.1086/684289
 - `cspg2010a`: Canadian Society of Petroleum Geologists (2010). Belly River Formation. Canadian Society of Petroleum Geologists.
 - `rozhdestvensky1968a`: Rozhdestvensky, A. K. (1968). Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]. *[Upper Paleozoic and Mesozoic Amphibians and Reptiles]. Akademia Naul SSSR, Moscow*: 97-141.
 - `eberth2005a`: Eberth, D. A. (2005). The geology. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 54-82. Indiana University Press, Bloomington.

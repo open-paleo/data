@@ -1,5 +1,20 @@
 # Alto Shale
 
+## Is Lehman (1986) an independent reading of the member's age?
+
+*2026-11-29*
+
+**Conclusion.** Yes; the stages stand, Campanian and Maastrichtian. Answers the Open lines of the 2026-11-23 entries: Lehman (1986) is his paper in the 1986 West Texas Geological Society guidebook, also printed under the same title in the society's Bulletin, and in his own voice it puts the upper parts of the Aguja in the Late Campanian and the upper Aguja in the Maastrichtian, on the change in sandstone lithology and paleocurrents, citing no source. Its Maastrichtian paleocurrent figure includes a rose for the "AGUJA upper shale member", the member Lehman and colleagues (2024) name the Alto Shale. With Lehman (1989, 1991), it gives the "Upper Campanian/Lower Maastrichtian" that Breyer and colleagues (2007) credit to the three works. Governs `stages` on [Alto Shale](../../../stratigraphy/a/alto-shale.yml), unchanged, and its lehman1986a note.
+
+**Evidence.**
+- lehman1986a, p. 107: "During Late Campanian time, the strandline once again prograded northeastward across the Trans-Pecos region, depositing the upper parts of the Aguja and San Carlos formations".
+- lehman1986a, p. 107: "With the onset of Laramide tectonism in Maastrichtian time, a dramatic change occurred in sedimentation within the Trans-Pecos region, a change recorded in sandstone lithology and paleocurrent directions within the upper Aguja, Javelina, and El Picacho formations."
+- lehman1986a, p. 106, Fig. 3: "Maastrichtian paleocurrent data for Trans-Pecos Texas"; one of its roses is labeled "AGUJA upper shale member".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Which Lehman works do Breyer and colleagues (2007) credit for the upper shale member's age?
 
 *2026-11-23*
@@ -48,6 +63,7 @@
 
 ## References
 
+- `lehman1986a`: Lehman, T. M. (1986). Late Cretaceous sedimentation in Trans-Pecos Texas. In *Geology of the Big Bend Area and Solitario Dome, Texas (Pausé, P. H.; Spears, R. G., eds.)*, pp. 105-110.
 - `breyer2007a`: Breyer, J. A.; Busbey, A. B.; Hanson, R. E.; Befus, K. E.; Griffin, W. R.; Hargrove, U. S.; Bergman, S. C. (2007). Evidence for Late Cretaceous volcanism in Trans-Pecos Texas. *The Journal of Geology* 115: 243-251. doi:10.1086/510640
 - `lehman1989b`: Lehman, T. M. (1989). Upper Cretaceous (Maastrichtian) paleosols in Trans-Pecos Texas. *Geological Society of America Bulletin* 101(2): 188-203. doi:10.1130/0016-7606(1989)101<0188:UCMPIT>2.3.CO;2
 - `lehman1991a`: Lehman, T. M. (1991). Sedimentation and tectonism in the Laramide Tornillo Basin of West Texas. *Sedimentary Geology* 75(1-2): 9-28. doi:10.1016/0037-0738(91)90047-H

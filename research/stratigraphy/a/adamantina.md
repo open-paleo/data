@@ -1,5 +1,22 @@
 # Adamantina
 
+## Is the Vale do Rio do Peixe Formation a variant of the Adamantina or a narrower unit?
+
+*2026-11-29*
+
+**Conclusion.** A narrower unit, so it is not a variant of the Adamantina. Supersedes the 2026-11-27 entry, whose premise that Paula e Silva and colleagues (2009) define the unit is wrong: they never use the name and treat the Adamantina as one undivided formation of the Bauru Group, so Dias and colleagues' (2020) credit to them is a misattribution. Fernandes (1998) proposes the Vale do Rio do Peixe Formation, and Fernandes and Coimbra (2000), adopting it, say it "corresponds to much of the former Adamantina Formation" of Soares and colleagues (1980); their correlation table gives the rest of the old unit to the Araçatuba and Presidente Prudente formations. No record names the Vale do Rio do Peixe, so it has no registry entry. Governs `variants` on [Adamantina](../../../stratigraphy/a/adamantina.yml), unchanged.
+
+**Evidence.**
+- dias2020a, p. 2, 2. Geologic context of the Bauru Basin in Triângulo Mineiro: the basin in Minas Gerais "consists of the Uberaba, Adamantina (Vale do Rio do Peixe Formation in Paula e Silva et al., 2009; Dias et al., 2017c) and Marília formations".
+- paulaesilva2009a, p. 25, Abstract: the Bauru Group in São Paulo is "subdivided into the Caiuá, Pirapozinho, Santo Anastácio, Birigüi, Araçatuba, Adamantina and Marília formations".
+- fernandes1998a, p. 4: "O Gr. Bauru reúne as formações Vale do Rio do Peixe, Presidente Prudente (propostas neste estudo), São José do Rio Preto, Araçatuba (aqui redefinidas), Marília e Uberaba" ["The Bauru Gp. comprises the Vale do Rio do Peixe and Presidente Prudente formations (proposed in this study), the São José do Rio Preto and Araçatuba formations (redefined here), and the Marília and Uberaba formations", translated].
+- fernandes2000a, p. 720: the Vale do Rio do Peixe "Corresponde a grande parte da antiga Formação Adamantina definida por Soares et al. (1980)" ["corresponds to much of the former Adamantina Formation defined by Soares et al. (1980)", translated]; p. 719, Tabela 1, matches the Presidente Prudente to "Parte da Litofácies Taciba" and "parte da unidade KaV (Fm. Adamantina)".
+
+**Ruled out.**
+- *The Vale do Rio do Peixe as another name for the Adamantina.* It takes only part of the old formation, and its defining works split the rest among other units.
+
+**Open.** Nothing.
+
 ## Is Dias and colleagues' Vale do Rio do Peixe Formation a variant of the Adamantina or a narrower unit?
 
 *2026-11-27*
@@ -66,19 +83,20 @@
 
 ## References
 
-- `soares1980a`: Soares, P. C.; Landim, P. M. B.; Fúlfaro, V. J.; Sobreiro Neto, A. F. (1980). Ensaio de caracterização estratigráfica do Cretáceo no Estado de São Paulo: Grupo Bauru [Essay on the stratigraphic characterization of the Cretaceous in São Paulo State: Bauru Group]. *Revista Brasileira de Geociências* 10(3): 177-185.
+- `dias2020a`: Dias, A. N. C.; Chemale, F.; Candeiro, C. R. A.; Lana, C. C.; Guadagnin, F.; Sales, A. S. W. (2020). Unraveling multiple tectonic events and source areas in the intracratonic Bauru Basin through combined zircon geo and thermochronological studies. *Journal of South American Earth Sciences* 106: 103061. doi:10.1016/j.jsames.2020.103061
+- `paulaesilva2009a`: Paula e Silva, F.; Kiang, C. H.; Caetano-Chang, M. R. (2009). Sedimentation of the Cretaceous Bauru Group in São Paulo, Paraná Basin, Brazil. *Journal of South American Earth Sciences* 28(1): 25-39. doi:10.1016/j.jsames.2009.02.008
+- `fernandes1998a`: Fernandes, L. A. (1998). Estratigrafia e evolução geológica da parte oriental da Bacia Bauru (Ks, Brasil) [Stratigraphy and geological evolution of the eastern part of the Bauru Basin (Upper Cretaceous, Brazil)]. Doctoral thesis, Instituto de Geociências, Universidade de São Paulo, São Paulo.
 - `fernandes2000a`: Fernandes, L. A.; Coimbra, A. M. (2000). Revisão estratigráfica da parte oriental da Bacia Bauru (Neocretáceo) [Stratigraphic review of the eastern portion of the Bauru Basin (Neocretaceous)]. *Revista Brasileira de Geociências* 30(4): 717-728. doi:10.25249/0375-7536.2000304717728
+- `soares1980a`: Soares, P. C.; Landim, P. M. B.; Fúlfaro, V. J.; Sobreiro Neto, A. F. (1980). Ensaio de caracterização estratigráfica do Cretáceo no Estado de São Paulo: Grupo Bauru [Essay on the stratigraphic characterization of the Cretaceous in São Paulo State: Bauru Group]. *Revista Brasileira de Geociências* 10(3): 177-185.
 - `dias-brito2001a`: Dias-Brito, D.; Musacchio, E. A.; Castro, J. C.; Maranhão, M. S. A. S.; Suárez, J. M.; Rodrigues, R. (2001). Grupo Bauru: uma unidade continental do Cretáceo no Brasil – concepções baseadas em dados micropaleontológicos, isotópicos e estratigráficos [The Bauru Group: a continental Cretaceous unit in Brazil - concepts based on micropaleontological, oxygen isotope and stratigraphical data]. *Revue de Paléobiologie* 20(1): 245-304.
 - `batezelli2015a`: Batezelli, A. (2015). Continental systems tracts of the Brazilian Cretaceous Bauru Basin and their relationship with the tectonic and climatic evolution of South America. *Basin Research* 29(S1): 1-25. doi:10.1111/bre.12128
 - `pinheiro2018a`: Pinheiro, A. E. P.; Pereira, P. V. L. G. C.; de Souza, R. G.; Brum, A. S.; Lopes, R. T.; Machado, A. S.; Bergqvist, L. P.; Simbras, F. M. (2018). Reassessment of the enigmatic crocodyliform "Goniopholis" paulistanus Roxo, 1936: historical approach, systematic, and description by new materials. *PLoS ONE* 13(8): e0199984. doi:10.1371/journal.pone.0199984
 - `arai2023a`: Arai, M.; Dias-Brito, D. (2023). Supersequência Bauru (Cretáceo da Bacia do Paraná): revisão estratigráfica com base em dados paleontológicos recentes [The Bauru Supersequence (Cretaceous of the Paraná Basin): stratigraphic revision based on recent paleontological data]. *Derbyana* 44: e800. doi:10.14295/derb.v44.800
 - `castro2018a`: Castro, M. C.; Goin, F. J.; Ortiz-Jaureguizar, E.; Vieytes, E. C.; Tsukui, K.; Ramezani, J.; Batezelli, A.; Marsola, J. C. A.; Langer, M. C. (2018). A Late Cretaceous mammal from Brazil and the first radioisotopic age for the Bauru Group. *Royal Society Open Science* 5: 180482. doi:10.1098/rsos.180482
-- `dias2020a`: Dias, A. N. C.; Chemale, F.; Candeiro, C. R. A.; Lana, C. C.; Guadagnin, F.; Sales, A. S. W. (2020). Unraveling multiple tectonic events and source areas in the intracratonic Bauru Basin through combined zircon geo and thermochronological studies. *Journal of South American Earth Sciences* 106: 103061. doi:10.1016/j.jsames.2020.103061
 - `aureliano2021a`: Aureliano, T.; Nascimento, C. S. I.; Fernandes, M. A.; Ricardi-Branco, F.; Ghilardi, A. M. (2021). Blood parasites and acute osteomyelitis in a non-avian dinosaur (Sauropoda, Titanosauria) from the Upper Cretaceous Adamantina Formation, Bauru Basin, Southeast Brazil. *Cretaceous Research* 118: 104672. doi:10.1016/j.cretres.2020.104672
 
 ## Other references
 
-- `paulaesilva2009a`: Paula e Silva, F.; Kiang, C. H.; Caetano-Chang, M. R. (2009). Sedimentation of the Cretaceous Bauru Group in São Paulo, Paraná Basin, Brazil. *Journal of South American Earth Sciences* 28(1): 25-39. doi:10.1016/j.jsames.2009.02.008
 - `soares1975a`: Soares, P. C.; Landim, P. M. B. (1975). Comparison between the tectonic evolution of the intracratonic and marginal basins in South Brazil. *Anais da Academia Brasileira de Ciências* 48 (supplement): 313-324.
 - `huene1933b`: Huene, F. (1933). Ein Versuch zur Stammesgeschichte der Krokodile. *Centralblatt für Mineralogie, Geologie und Paläontologie, Abteilung B* 1933(11): 577-585.
 - `price1950a`: Price, L. I. (1950). Os crocodilídeos da fauna da Formação Bauru do Cretáceo terrestre do Brasil Meridional [The crocodilians of the fauna of the Bauru Formation of the terrestrial Cretaceous of southern Brazil]. *Anais da Academia Brasileira de Ciências* 22(4): 473-490.
