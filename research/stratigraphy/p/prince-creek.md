@@ -70,7 +70,7 @@
 - fiorillo2012a, p. 561; fiorillo2013a, p. 2; fiorillo2014a, pp. 2–3: the formation was deposited from the late or latest Campanian "to Paleocene".
 
 **Ruled out.**
-- *Danian from the stated span.* A span ending "to Paleocene" gives the period only; a unit takes the Danian when a source places the boundary within it, as for the [Scollard](../../../stratigraphy/s/scollard.yml) (eberth2020a, accepted manuscript, Fig. 3 caption: "K-Sc, Cretaceous portion of the Scollard Formation … Pg-Sc, Paleogene portion").
+- *Danian from the stated span.* A span ending "to Paleocene" gives the period only; a unit takes the Danian when a source places the boundary within it, as for the [Scollard](../../../stratigraphy/s/scollard.yml) (eberth2020a, p. 1223, Fig. 3 caption: "K-Sc, Cretaceous portion of the Scollard Formation … Pg-Sc, Paleogene portion").
 
 **Open.** Nothing.
 

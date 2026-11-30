@@ -22,4 +22,4 @@
 ## Other references
 
 - `ogg2004a`: Ogg, J. G.; Agterberg, F. P.; Gradstein, F. M. (2004). The Cretaceous Period. In *A Geologic Time Scale 2004 (Gradstein, F. M.; Ogg, J. G.; Smith, A. G., eds)*, pp. 344-383. Cambridge University Press, Cambridge. doi:10.1017/CBO9780511536045.020
-- `walker2009a`: Walker, J. D.; Geissman, J. W. (2009). 2009 GSA Geologic Time Scale. *GSA Today* 19(4-5): 60-61. doi:10.1130/1052-5173-19.4-5.60
+- `walker2009a`: Walker, J. D.; Geissman, J. W. (2009). 2009 GSA Geologic Time Scale. *GSA Today* 19(4): 60-61. doi:10.1130/1052-5173-19.4-5.60
