@@ -1,5 +1,19 @@
 # Guichón
 
+## Do Veroslavsky and colleagues (2019) date the Paysandú Group?
+
+*2026-11-30*
+
+**Conclusion.** No; the question stays held. Answers in part the Open line of the 2026-11-27 entry, fetched in place of Bossi and Navarro (1988). Veroslavsky and colleagues divide the post-basaltic fill of the Norte Basin in Uruguay into the Guichón, Mercedes, Asencio and Queguay formations under no group, and name the Paysandú Group only in the title of a thesis in their reference list, so they give the group no age. Their text gives the Guichón no stage; their one date of their own, about 72 Ma, is of calcretes in the Queguay Formation. Governs nothing yet on [Guichón](../../../stratigraphy/g/guichón.yml).
+
+**Evidence.**
+- veroslavsky2019a, p. 430: "In Uruguay, the sedimentary infill of the Norte Basin (Figure 2) is divided into four lithostratigraphic units: Guichón, Mercedes, Asencio, and Queguay formations (Figure 3)"; of the Guichón, "This unit unconformably overlies Early Cretaceous basalts".
+
+**Ruled out.**
+- *The Guichón's Cenomanian to Santonian on Veroslavsky and colleagues' proposed column (their Fig. 11).* A chart by authors who did not define the unit, with no reading in their text.
+
+**Open.** Bossi and Navarro (1988) have not been read.
+
 ## Does the Guichón take the Paysandú Group as parent?
 
 *2026-11-27*
@@ -51,6 +65,7 @@
 
 ## References
 
+- `veroslavsky2019a`: Veroslavsky, G.; Aubet, N.; Martínez, S.; Heaman, L. M.; Cabrera, F.; Mesa, V. (2019). Late Cretaceous stratigraphy of the southeastern Chaco-Paraná Basin ("Norte Basin" - Uruguay): the Maastrichtian age of the calcretization process. *Geociências* 38(2): 427-449. doi:10.5016/geociencias.v38i2.13779
 - `sotonúñez2026a`: Soto Núñez, M.; Montenegro, F.; Perea, D. (2026). A new Aeolosaurini (Sauropoda, Titanosauria) from the Upper Cretaceous of Uruguay. *Ameghiniana* 63(4): 279-302. doi:10.5710/AMGH.19.06.2026.3689
 - `soto2012a`: Soto, M.; Perea, D.; Cambiaso, A. (2012). First sauropod (Dinosauria: Saurischia) remains from the Guichón Formation, Late Cretaceous of Uruguay. *Journal of South American Earth Sciences* 33(1): 68-79. doi:10.1016/j.jsames.2011.08.003
 
