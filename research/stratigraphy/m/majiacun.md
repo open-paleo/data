@@ -1,5 +1,18 @@
 # Majiacun
 
+## What does Wang and colleagues' (2006) invertebrate study give the Majiacun?
+
+*2026-11-30*
+
+**Conclusion.** "Approximately Turonian–Santonian", jointly for the fossil beds of the Gaogou and the middle Majiacun, from the paper's own fossils; the stages stand. Answers the 2026-11-23 entry's Open line. The authors combine their specialists' opinions on the bivalves, ostracods, conchostracans and gastropods, which range from late Early to middle Late Cretaceous, without saying how; the range lies inside the formation's Turonian to Maastrichtian. Governs the wang2006a note on [Majiacun](../../../stratigraphy/m/majiacun.yml); `stages` unchanged.
+
+**Evidence.**
+- wang2006a, p. ? (the copy prints no folios after p. 494): "综合各门类化石的时代意见，可认为该盆地高沟组、马家村组含化石层的时代大致为晚白垩世 Turonian—Santonian 期。" ["Taking the age opinions from all the fossil groups together, the age of the fossil-bearing beds of the Gaogou and Majiacun formations in this basin can be regarded as approximately Turonian–Santonian of the Late Cretaceous.", translated].
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Does the Majiacun keep the Cenomanian?
 
 *2026-11-26*
@@ -35,8 +48,8 @@
 
 ## References
 
+- `wang2006a`: Wang, D. Y.; Chen, P. J.; Chen, J. H.; Cao, M. Z.; Pan, H. Z.; Li, G.; Zhu, S. G.; Feng, Z. J.; Wu, S. Q.; Pang, F. J.; Li, G. W. (2006). 河南西峡盆地含恐龙蛋地层中无脊椎动物化石的首次发现 [Discovery of invertebrate fossils from the dinosaurian egg-bearing strata in the Xixia Basin of Henan, China]. *Acta Palaeontologica Sinica* 45(4): 494-497.
 - `zhou1983a`: Zhou, S. Q.; Han, S. J.; Zhang, Y. C. (1983). Late Cretaceous strata of Xixia Basin, Henan Province. *Journal of Stratigraphy* 7(1): 64-70.
-- `wang2006a`: Wang, D. Y.; Chen, P. J.; Chen, J. H.; Cao, M. Z.; Pan, H. Z.; Li, G.; Zhu, S. G.; Feng, Z. J.; Wu, S. Q.; Pang, F. J.; Li, G. W. (2006). Discovery of invertebrate fossils from the dinosaurian egg-bearing strata in the Xixia Basin of Henan, China. *Acta Palaeontologica Sinica* 45: 494-497.
 - `lü2010a`: Lü, J.; Xu, L.; Liu, Y.; Zhang, X.; Jia, S.; Ji, Q. (2010). A New Troodontid Theropod from the Late Cretaceous of Central China, and the Radiation of Asian Troodontids. *Acta Palaeontologica Polonica* 55(3): 381-388. doi:10.4202/app.2009.0047
 - `chen2007a`: Chen, J. H.; Wang, D. Y.; Feng, J. C.; Fu, G. H.; Zhu, S. G. (2007). Late Cretaceous non-marine bivalves from the dinosaur egg-bearing strata of Xixia Basin, Henan, China. *Acta Palaeontologica Sinica* 46: 299-313.
 - `pan2007a`: Pan, H. Z.; Wang, D. Y.; Feng, J. C.; Fu, G. H.; Zhu, S. G. (2007). Late Cretaceous non-marine Gastropoda from the dinosaur egg-bearing strata of Xixia Basin, Henan. *Acta Palaeontologica Sinica* 46: 293-298.

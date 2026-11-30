@@ -1,5 +1,18 @@
 # Xinlong
 
+## Do Cuny and colleagues (2017) or Manitkoon and colleagues (2022) date the Xinlong?
+
+*2026-11-30*
+
+**Conclusion.** No; the stages stand. Cuny and colleagues relay the Aptian from Mo and colleagues (2016), who reached it by the formation's hybodont assemblage, the same as the Khok Kruat's; Manitkoon and colleagues name the Xinlong but give it no age, and give the Khok Kruat "Aptian-Albian" after earlier work. Governs the cuny2017a and manitkoon2022a notes on [Xinlong](../../../stratigraphy/x/xinlong.yml).
+
+**Evidence.**
+- cuny2017a, p. 11: "An Aptian age, similar to that of the Khok Kruat Formation, has therefore being proposed for the Xinlong Formation (Mo et al., 2016)."
+
+**Ruled out.** Nothing.
+
+**Open.** Unchanged: a direct dating of the Xinlong.
+
 ## Does the Xinlong keep the Albian?
 
 *2026-11-26*
@@ -37,12 +50,12 @@
 
 ## References
 
+- `cuny2017a`: Cuny, G.; Mo, J.; Amiot, R.; Buffetaut, E.; Suteethorn, S.; Suteethorn, V.; Tong, H. (2017). New data on Cretaceous freshwater hybodont sharks from Guangxi Province, South China. *Research & Knowledge* 3(1): 11-15. doi:10.14456/randk.2017.4
+- `manitkoon2022a`: Manitkoon, S.; Deesri, U.; Lauprasert, K.; Warapeang, P.; Nonsrirach, T.; Nilpanapan, A.; Wongko, K.; Chanthasit, P. (2022). Fossil assemblage from the Khok Pha Suam locality of northeastern, Thailand: an overview of vertebrate diversity from the Early Cretaceous Khok Kruat Formation (Aptian-Albian). *Fossil Record* 25(1): 83-98. doi:10.3897/fr.25.83081
 - `sethapanichsakul2026a`: Sethapanichsakul, T.; Khansubha, S. O.; Manitkoon, S.; Hanta, R.; Mannion, P. D.; Upchurch, P. (2026). The first sauropod dinosaur from the Lower Cretaceous Khok Kruat Formation of Thailand enriches the diversity of somphospondylan titanosauriforms in southeast Asia. *Scientific Reports* 16(1): 12467. doi:10.1038/s41598-026-47482-x
 - `mo2016a`: Mo, J.; Buffetaut, E.; Tong, H.; Amiot, R.; Cavin, L.; Cuny, G.; Suteethorn, V.; Suteethorn, S.; Jiang, S. (2016). Early Cretaceous vertebrates from the Xinlong Formation of Guangxi (southern China): a review. *Geological Magazine* 153(1): 143-159. doi:10.1017/S0016756815000394
 - `ji2022a`: Ji, S.; Zhang, P. (2022). First new genus and species of basal iguanodontian dinosaur (Ornithischia, Ornithopoda) from southern China. *Acta Geoscientica Sinica* 43(1): 1-10. doi:10.3975/cagsb.2021.090701
 
 ## Other references
 
-- `manitkoon2022a`: Manitkoon, S.; et al. (2022). Fossil assemblage from the Khok Pha Suam locality of northeastern, Thailand: An overview of vertebrate diversity from the Early Cretaceous Khok Kruat Formation (Aptian-Albian). *Fossil Record* 25: 83-98.
-- `cuny2017a`: Cuny, G.; et al. (2017). New data on Cretaceous freshwater hybodont sharks from Guangxi Province, South China. *Research & Knowledge* 3: 11-15.
 - `mo2020a`: Mo, J.; et al. (2020). New fossil remains of Fusuisaurus zhaoi (Sauropoda: Titanosauriformes) from the Lower Cretaceous of Guangxi, southern China. *Cretaceous Research* 109: 104379.

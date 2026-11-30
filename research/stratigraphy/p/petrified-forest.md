@@ -1,5 +1,20 @@
 # Petrified Forest
 
+## What do Parker and Martz (2011) give for the Placerias Quarry and the member's top?
+
+*2026-11-30*
+
+**Conclusion.** The quarry in the Blue Mesa Member, as a suggestion, and a possibly Rhaetian top that does not stand; the member stays Norian. They "suggest" the Placerias Quarry lies in the Blue Mesa from their ongoing work, printing no section or level, so the irmis2011a placement rests on that suggestion. Their "may be Rhaetian" for the upper member reads relayed Black Forest Bed dates of 211 and 213 Ma against a Norian–Rhaetian boundary of "about 207–210 Ma"; both dates are Norian on the ICS chart v2024/12 (Rhaetian base 205.7 Ma), as the 2026-10-21 entry rules for Martz and Parker's later paper. Governs the parker2011a note on [Petrified Forest](../../../stratigraphy/p/petrified-forest.yml); `stages` unchanged.
+
+**Evidence.**
+- parker2011a, p. 250: "Based on our ongoing investigations into the stratigraphy of the St Johns and PEFO areas, we suggest that the Placerias Quarry lies within the Blue Mesa Member".
+- parker2011a, p. 251: "recent work by Muttoni et al. (2010) suggested that the Norian–Rhaetian boundary is about 207–210 Ma. Based on these data, dates for the Black Forest Bed of 211 ± 0·7 Ma (Heckert et al. 2009) or 213 ± 1·7 Ma (Riggs et al. 2003) suggest that the upper part of the Petrified Forest Member and the Owl Rock Member … may be Rhaetian in age."
+
+**Ruled out.**
+- *Rhaetian for the upper member.* Relayed dates that are Norian on the current chart.
+
+**Open.** Nothing.
+
 ## Where is the Placerias Quarry, and do Sandoval County records sit below the member?
 
 *2026-11-27*
@@ -52,7 +67,7 @@
 ## References
 
 - `irmis2011a`: Irmis, R. B.; Mundil, R.; Martz, J. W.; Parker, W. G. (2011). High-resolution U–Pb ages from the Upper Triassic Chinle Formation (New Mexico, USA) support a diachronous rise of dinosaurs. *Earth and Planetary Science Letters* 309(3-4): 258-267. doi:10.1016/j.epsl.2011.07.015
-- `parker2011a`: Parker, W. G.; Martz, J. W. (2011). The Late Triassic (Norian) Adamanian–Revueltian tetrapod faunal transition in the Chinle Formation of Petrified Forest National Park, Arizona. *Earth and Environmental Science Transactions of the Royal Society of Edinburgh* 101: 231-260.
+- `parker2011a`: Parker, W. G.; Martz, J. W. (2011). The Late Triassic (Norian) Adamanian–Revueltian tetrapod faunal transition in the Chinle Formation of Petrified Forest National Park, Arizona. *Earth and Environmental Science Transactions of the Royal Society of Edinburgh* 101: 231-260. doi:10.1017/S1755691011020020
 - `lucas1992a`: Lucas, S. G.; Hunt, A. P. (1992). Triassic stratigraphy and paleontology, Chama Basin and adjacent areas, north-central New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 151-172.
 - `martz2017a`: Martz, J. W.; Parker, W. G. (2017). Revised Formulation of the Late Triassic Land Vertebrate "Faunachrons" of Western North America: Recommendations for Codifying Nascent Systems of Vertebrate Biochronology. In *Terrestrial Depositional Systems*, pp. 39-125. doi:10.1016/B978-0-12-803243-5.00002-9
 - `ogg2020a`: Ogg, J. G.; Chen, Z. Q.; Orchard, M. J.; Jiang, H. S. (2020). The Triassic Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 903-953. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00025-5

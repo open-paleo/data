@@ -1,5 +1,19 @@
 # Zhenzhuchong
 
+## What do Meng and colleagues (2003) give the Zhenzhuchong and the Dongyuemiao?
+
+*2026-11-30*
+
+**Conclusion.** The Zhenzhuchong only "Early Jurassic", as a consensus from plant fossils, so its Sinemurian stays on Franceschi and colleagues (2022); and the [Dongyuemiao](../../../stratigraphy/d/dongyuemiao.yml) Toarcian, on the authors' own flora, inside that member's range. Meng and colleagues are one of the two works Han and colleagues (2024) cite for "possibly in Sinemurian", and they do not give it. They put the Lower–Middle Jurassic boundary between the Dongyuemiao and Ma'anshan members. Governs the meng2003a notes on [Zhenzhuchong](../../../stratigraphy/z/zhenzhuchong.yml) and Dongyuemiao; stages unchanged.
+
+**Evidence.**
+- meng2003a, p. 527: "关于珍珠冲段的时代,以往主要来自植物化石方面的证据,将其归属早侏罗世已成共识" ["As for the age of the Zhenzhuchong Member, the evidence has hitherto come mainly from plant fossils, and its assignment to the Early Jurassic has become a consensus", translated].
+- meng2003a, p. 528: "我们认为东岳庙段的时代置入早侏罗世最晚期,即托尔期(Toarcian)比较合适" ["we consider it appropriate to place the age of the Dongyuemiao Member in the latest Early Jurassic, i.e., the Toarcian", translated].
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## What does the Zhenzhuchong's Sinemurian rest on?
 
 *2026-11-26*
@@ -58,9 +72,9 @@
 
 ## References
 
+- `meng2003a`: Meng, F. S.; Li, X. B.; Chen, H. M. (2003). 四川盆地自流井组东岳庙段植物化石及下-中侏罗统的界线 [Fossil plants from Dongyuemiao Member of the Ziliujing Formation and Lower-Middle Jurassic boundary in Sichuan Basin, China]. *Acta Palaeontologica Sinica* 42(4): 525-536.
 - `han2024b`: Han, F.; Yu, Y.; Zhang, S.; Zeng, R.; Wang, X.; Cai, H.; Wu, T.; Wen, Y.; Cai, S.; Li, C.; Wu, R.; Zhao, Q.; Xu, X. (2024). Exceptional Early Jurassic fossils with leathery eggs shed light on dinosaur reproductive biology. *National Science Review* 11(6). doi:10.1093/nsr/nwad258
 - `franceschi2022a`: Franceschi, M.; Jin, X.; Shi, Z.; Chen, B.; Preto, N.; Roghi, G.; Dal Corso, J.; Han, L. (2022). High-resolution record of multiple organic carbon-isotope excursions in lacustrine deposits of Upper Sinemurian through Pliensbachian (Early Jurassic) from the Sichuan Basin, China. *Geological Society of America Bulletin* 135(1-2): 3-17. doi:10.1130/b36235.1
-- `meng2003a`: Meng, F. S.; Li, X. B.; Chen, H. M. (2003). Fossil plants from Dongyuemiao Member of the Ziliujing Formation and Lower-Middle Jurassic boundary in Sichuan Basin, China. *Acta Palaeontologica Sinica* 42(4): 525-536.
 - `dong1983a`: Dong, Z.; Zhou, S.; Zhang, H. (1983). [Dinosaurs from the Jurassic of Sichuan]. *Palaeontologica Sinica, New Series C, Whole Number* 162(23): 1-136.
 - `gu1997a`: Gu, X. D.; Liu, X. H. (eds.) (1997). 四川省岩石地层 [Stratigraphy (Lithostratic) of Sichuan Province]. China University of Geosciences Press, Wuhan.
 - `zhang2009b`: Zhang, S. (ed.) (2009). Geological Formation Names of China (1866–2000). Higher Education Press, Beijing; Springer, Berlin. doi:10.1007/978-3-540-93824-8
