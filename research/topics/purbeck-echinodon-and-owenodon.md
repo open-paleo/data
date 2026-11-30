@@ -44,4 +44,4 @@
 
 ## Other references
 
-- `casey1971a`: Casey, R. (1971). Facies, faunas and tectonics in late Jurassic – early Cretaceous Britain. In *Faunal Provinces in Space and Time (Middlemiss, F. A., ed.)*, pp. 153-168.
+- `casey1971a`: Casey, R. (1971). Facies, faunas and tectonics in late Jurassic – early Cretaceous Britain. In *Faunal Provinces in Space and Time (Middlemiss, F. A.; Rawson, P. F., eds.)*, pp. 153-168.

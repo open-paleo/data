@@ -44,4 +44,4 @@
 
 ## Other references
 
-- `neimongol1991a`: Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region (1991). Regional Geology of Nei Mongol (Inner Mongolia) Autonomous Region.
+- `neimongol1991a`: Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region (1991). Regional Geology of Nei Mongol (Inner Mongolia) Autonomous Region. Geological Publishing House, Beijing.

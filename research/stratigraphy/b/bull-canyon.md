@@ -23,4 +23,4 @@
 
 ## Other references
 
-- `lehman1994a`: Lehman, T. M. (1994). The saga of the Dockum Group and the case of the Texas-New Mexico boundary fault. *New Mexico Bureau of Mines and Mineral Resources Bulletin* 150: 37-52.
+- `lehman1994a`: Lehman, T. M. (1994). The saga of the Dockum Group and the case of the Texas-New Mexico boundary fault. In *Geologic activities in the 1990s (Ahlen, J.; Peterson, J.; Bowsher, A. L., eds.)*, pp. 37-52.

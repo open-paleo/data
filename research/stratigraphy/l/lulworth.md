@@ -37,7 +37,7 @@
 
 ## References
 
-- `casey1971a`: Casey, R. (1971). Facies, faunas and tectonics in late Jurassic – early Cretaceous Britain. In *Faunal Provinces in Space and Time (Middlemiss, F. A., ed.)*, pp. 153-168.
+- `casey1971a`: Casey, R. (1971). Facies, faunas and tectonics in late Jurassic – early Cretaceous Britain. In *Faunal Provinces in Space and Time (Middlemiss, F. A.; Rawson, P. F., eds.)*, pp. 153-168.
 - `hesselbo2020a`: Hesselbo, S. P.; Ogg, J. G.; Ruhl, M.; Hinnov, L. A.; Huang, C. J. (2020). The Jurassic Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 955-1021. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00026-7
 - `dodson1964a`: Dodson, M. H.; Rex, D. C.; Casey, R.; Allen, P. (1964). Glauconite dates from the Upper Jurassic and Lower Cretaceous. *Quarterly Journal of the Geological Society of London* 120S: 145-158. doi:10.1144/gsl.sp.1964.001.01.14
 - `galton1978a`: Galton, P. M. (1978). Fabrosauridae, the basal family of ornithischian dinosaurs (Reptilia: Ornithopoda). *Paläontologische Zeitschrift* 52(1-2): 138-159. doi:10.1007/bf03006735

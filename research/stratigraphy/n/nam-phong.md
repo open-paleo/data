@@ -67,4 +67,4 @@
 
 ## Other references
 
-- `racey1994a`: Racey, A.; Goodall, J. G. S.; Love, M. A.; Polachan, S.; Jones, P. D. (1994). New age data for the Mesozoic Khorat Group of NE Thailand. In *Stratigraphic Correlation of Southeast Asia, IGCP 306 Proceedings, Bangkok, 15-20 November 1994 (Angsuwathana, P. et al., eds.)*, pp. 245-252.
+- `racey1994a`: Racey, A.; Goodall, J. G. S.; Love, M. A.; Polachan, S.; Jones, P. D. (1994). New age data for the Mesozoic Khorat Group of NE Thailand. In *Stratigraphic Correlation of Southeast Asia, IGCP 306 Proceedings, Bangkok, 15-20 November 1994 (Angsuwathana, P. et al., eds.)*, pp. 245-252. Department of Mineral Resources, Bangkok.
