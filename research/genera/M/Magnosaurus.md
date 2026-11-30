@@ -56,5 +56,5 @@
 - `huene1932a`: Huene, F. V. (1932). Die fossile Reptil-Ordnung Saurischia, ihre Entwicklung und Geschichte [The fossil reptile order Saurischia, their development and history]. *Monographien zur Geologie und Palaeontologie, serie 1* 4(1-2): 1-361.
 - `maisch2016a`: Maisch, M. W. (2016). The nomenclatural status of the carnivorous dinosaur genus Altispinax v. Huene, 1923 (Saurischia, Theropoda) from the Lower Cretaceous of England. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 280(2): 215-219. doi:10.1127/njgpa/2016/0576
 - `barron2012a`: Barron, A. J. M.; Lott, G. K.; Riding, J. B. (2012). Stratigraphical framework for the Middle Jurassic strata of Great Britain and the adjoining continental shelf. *British Geological Survey Research Report* RR/11/06.
-- `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. *Simon & Schuster, New York*: 1-464.
+- `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. Simon & Schuster, New York.
 - `walker1964a`: Walker, A. D. (1964). Triassic reptiles from the Elgin area: Ornithosuchus and the origin of carnosaurs. *Philosophical Transactions of the Royal Society of London, Series B, Biological Sciences* 248: 53-134. doi:10.1098/rstb.1964.0009

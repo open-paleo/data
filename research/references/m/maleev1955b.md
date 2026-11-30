@@ -19,7 +19,7 @@
 
 ## References
 
-- `maleev1955b`: Maleev, E. A. (1955). [Giant carnivorous dinosaurs of Mongolia]. *Doklady Akademii Nauk USSR* 104(4): 634-637.
-- `maleev1955a`: Maleev, E. A. (1955). [New carnivorous dinosaurs from the Upper Cretaceous of Mongolia]. *Doklady Akademii Nauk USSR* 104(5): 779-783.
+- `maleev1955b`: Maleev, E. A. (1955). [Giant carnivorous dinosaurs of Mongolia]. *Doklady Akademii Nauk SSSR* 104(4): 634-637.
+- `maleev1955a`: Maleev, E. A. (1955). [New carnivorous dinosaurs from the Upper Cretaceous of Mongolia]. *Doklady Akademii Nauk SSSR* 104(5): 779-783.
 - `rozhdestvensky1965a`: Rozhdestvensky, A. K. (1965). [Growth changes in Asian dinosaurs and some problems of their taxonomy]. *Paleontologicheskii Zhurnal*: 95-109.
 - `tsuihiji2011a`: Tsuihiji, T.; Watabe, M.; Tsogtbaatar, K.; Tsubamoto, T.; Barsbold, R.; Suzuki, S.; Lee, A. H.; Ridgely, R. C.; Kawahara, Y.; Witmer, L. M. (2011). Cranial osteology of a juvenile specimen of Tarbosaurus bataar (Theropoda, Tyrannosauridae) from the Nemegt Formation (Upper Cretaceous) of Bugin Tsav, Mongolia. *Journal of Vertebrate Paleontology* 31(3): 497-517. doi:10.1080/02724634.2011.557116

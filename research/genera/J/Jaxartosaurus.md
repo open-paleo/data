@@ -39,7 +39,7 @@
 ## References
 
 - `riabinin1939a`: Riabinin, A. N. (1939). Fauna pozvonochnykh iz verkhnego mela yuzhnogo Kazakhstana. I. Reptilia. Chast' 1. 1. Ornithischia [The Upper Cretaceous vertebrate fauna of South Kazakhstan. I. Reptilia. Part 1. 1. Ornithischia]. *Transactions of the Central Geological and Prospecting Institute* 118: 1-39.
-- `rozhdestvensky1968a`: Rozhdestvensky, A. K. (1968). Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]. *[Upper Paleozoic and Mesozoic Amphibians and Reptiles]. Akademia Naul SSSR, Moscow*: 97-141.
+- `rozhdestvensky1968a`: Rozhdestvensky, A. K. (1968). Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]. In *[Upper Paleozoic and Mesozoic Amphibians and Reptiles] (Tatarinov, L. P. et al., eds.)*, pp. 97-141. Akademia Nauk SSSR, Moscow.
 - `bell2013a`: Bell, P. R.; Brink, K. S. (2013). Kazaklambia convincens comb. nov., a primitive juvenile lambeosaurine from the Santonian of Kazakhstan. *Cretaceous Research* 45: 265-274. doi:10.1016/j.cretres.2013.05.003
 - `nessov1995a`: Nessov, L. A. (1995). Dinozavri severnoi Yevrazii: Novye dannye o sostave kompleksov, ekologii i paleobiogeografii [Dinosaurs of northern Eurasia: new data about assemblages, ecology, and paleobiogeography]. *Institute for Scientific Research on the Earth's Crust, St. Petersburg State University, St. Petersburg*: 1-156.
 - `vereshchagin1979a`: Vereshchagin, V. N. (chief editor) (1979). Stratigraficheskii slovar' SSSR: Trias, Yura, Mel [Stratigraphic Dictionary of the USSR: Triassic, Jurassic, Cretaceous]. Nedra, Leningrad.

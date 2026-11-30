@@ -60,7 +60,7 @@
 
 - `han2024b`: Han, F.; Yu, Y.; Zhang, S.; Zeng, R.; Wang, X.; Cai, H.; Wu, T.; Wen, Y.; Cai, S.; Li, C.; Wu, R.; Zhao, Q.; Xu, X. (2024). Exceptional Early Jurassic fossils with leathery eggs shed light on dinosaur reproductive biology. *National Science Review* 11(6). doi:10.1093/nsr/nwad258
 - `franceschi2022a`: Franceschi, M.; Jin, X.; Shi, Z.; Chen, B.; Preto, N.; Roghi, G.; Dal Corso, J.; Han, L. (2022). High-resolution record of multiple organic carbon-isotope excursions in lacustrine deposits of Upper Sinemurian through Pliensbachian (Early Jurassic) from the Sichuan Basin, China. *Geological Society of America Bulletin* 135(1-2): 3-17. doi:10.1130/b36235.1
-- `meng2003a`: Meng, F. S.; Li, X. B.; Chen, H. M. (2003). Fossil plants from Dongyuemiao Member of the Ziliujing Formation and Lower-Middle Jurassic boundary in Sichuan Basin, China. *Acta Geol Sin* 42: 525-536.
+- `meng2003a`: Meng, F. S.; Li, X. B.; Chen, H. M. (2003). Fossil plants from Dongyuemiao Member of the Ziliujing Formation and Lower-Middle Jurassic boundary in Sichuan Basin, China. *Acta Palaeontologica Sinica* 42(4): 525-536.
 - `dong1983a`: Dong, Z.; Zhou, S.; Zhang, H. (1983). [Dinosaurs from the Jurassic of Sichuan]. *Palaeontologica Sinica, New Series C, Whole Number* 162(23): 1-136.
 - `gu1997a`: Gu, X. D.; Liu, X. H. (eds.) (1997). 四川省岩石地层 [Stratigraphy (Lithostratic) of Sichuan Province]. China University of Geosciences Press, Wuhan.
 - `zhang2009b`: Zhang, S. (ed.) (2009). Geological Formation Names of China (1866–2000). Higher Education Press, Beijing; Springer, Berlin. doi:10.1007/978-3-540-93824-8

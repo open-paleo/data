@@ -53,4 +53,4 @@
 - `vereshchagin1979a`: Vereshchagin, V. N. (chief editor) (1979). Stratigraficheskii slovar' SSSR: Trias, Yura, Mel [Stratigraphic Dictionary of the USSR: Triassic, Jurassic, Cretaceous]. Nedra, Leningrad.
 - `rozhdestvensky1964a`: Rozhdestvensky, A. K. (1964). [New data on occurrences of dinosaurs in Kazakhstan and Central Asia]. *Tashkentskii Gosudarstvennyi Universitet, Nauchnye Trudy: Geologiya [Tashkent State University, Scientific Publications: Geology]*: 227-241.
 - `bell2013a`: Bell, P. R.; Brink, K. S. (2013). Kazaklambia convincens comb. nov., a primitive juvenile lambeosaurine from the Santonian of Kazakhstan. *Cretaceous Research* 45: 265-274. doi:10.1016/j.cretres.2013.05.003
-- `rozhdestvensky1968a`: Rozhdestvensky, A. K. (1968). Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]. *[Upper Paleozoic and Mesozoic Amphibians and Reptiles]. Akademia Naul SSSR, Moscow*: 97-141.
+- `rozhdestvensky1968a`: Rozhdestvensky, A. K. (1968). Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]. In *[Upper Paleozoic and Mesozoic Amphibians and Reptiles] (Tatarinov, L. P. et al., eds.)*, pp. 97-141. Akademia Nauk SSSR, Moscow.

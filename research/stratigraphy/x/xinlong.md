@@ -44,5 +44,5 @@
 ## Other references
 
 - `manitkoon2022a`: Manitkoon, S.; et al. (2022). Fossil assemblage from the Khok Pha Suam locality of northeastern, Thailand: An overview of vertebrate diversity from the Early Cretaceous Khok Kruat Formation (Aptian-Albian). *Fossil Record* 25: 83-98.
-- `cuny2017a`: Cuny, G.; et al. (2017). New data on Cretaceous freshwater hybodont sharks from Guangxi Province. *South China. Res. Knowl.* 3: 11-15.
+- `cuny2017a`: Cuny, G.; et al. (2017). New data on Cretaceous freshwater hybodont sharks from Guangxi Province, South China. *Research & Knowledge* 3: 11-15.
 - `mo2020a`: Mo, J.; et al. (2020). New fossil remains of Fusuisaurus zhaoi (Sauropoda: Titanosauriformes) from the Lower Cretaceous of Guangxi, southern China. *Cretaceous Research* 109: 104379.

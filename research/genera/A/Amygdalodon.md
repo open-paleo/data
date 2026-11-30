@@ -18,7 +18,7 @@
 
 ## References
 
-- `cabrera1947a`: Cabrera, A. (1947). Un saurópodo nuevo del Jurásico de Patagonia [A New Sauropod from the Jurassic of Patagonia]. *Instituto del Museo de la Universidad Nacional de La Plata, Notas del Mueso de La Plata, Paleontología* 12(95): 1-17.
+- `cabrera1947a`: Cabrera, A. (1947). Un saurópodo nuevo del Jurásico de Patagonia [A New Sauropod from the Jurassic of Patagonia]. *Instituto del Museo de la Universidad Nacional de La Plata, Notas del Museo de La Plata, Paleontología* 12(95): 1-17.
 - `rauhut2003c`: Rauhut, O. W. M. (2003). Revision of Amygdalodon patagonicus Cabrera, 1947 (Dinosauria, Sauropoda). *Fossil Record* 6: 173-181. doi:10.1002/mmng.20030060110
 - `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4
 - `nullo1975a`: Nullo, F.; Proserpio, C. (1975). La Formación Taquetrén en Cañadón del Zaino (Chubut) y sus relaciones estratigráficas en el ámbito de la Patagonia, de acuerdo a la flora, República Argentina [The Taquetrén Formation at Cañadón del Zaino (Chubut) and its stratigraphic relationships within Patagonia, according to the flora, Argentina]. *Revista de la Asociación Geológica Argentina* 30(2): 133-150.

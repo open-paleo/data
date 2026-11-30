@@ -17,5 +17,5 @@
 
 ## References
 
-- `gilmore1909a`: Gilmore, C. W. (1909). Osteology of the Jurassic reptile Camptosaurus, with a revision of the species of the genus, and description of two new species. *Proceedings of the U.S. National Museum* 36: 197-332.
+- `gilmore1909a`: Gilmore, C. W. (1909). Osteology of the Jurassic reptile Camptosaurus, with a revision of the species of the genus, and description of two new species. *Proceedings of the United States National Museum* 36: 197-332.
 - `boyd2015b`: Boyd, C. A.; Pagnac, D. C. (2015). Insight on the anatomy, systematic relationships, and age of the Early Cretaceous ankylopollexian dinosaur Dakotadon lakotaensis. *PeerJ* 3: e1263. doi:10.7717/peerj.1263

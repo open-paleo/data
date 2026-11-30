@@ -21,5 +21,5 @@
 ## References
 
 - `molnar1978a`: Molnar, R. E. (1978). A new theropod dinosaur from the Upper Cretaceous of central Montana. *Journal of Paleontology* 52(1): 73-82.
-- `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. *Simon & Schuster, New York*: 1-464.
+- `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. Simon & Schuster, New York.
 - `olshevsky1995a`: Olshevsky, G.; Ford, T. L.; Yamamoto, S. (1995). The origin and evolution of the tyrannosaurids (Part 1). *Kyoryugaku Saizensen* 9: 92-119.

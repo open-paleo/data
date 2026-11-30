@@ -244,7 +244,7 @@
 - `riabinin1925a`: Riabinin, A. N. (1925). A mounted skeleton of the gigantic reptile Trachodon amurense, nov. sp. *Izvestiya Geologicheskogo Komiteta* 44(1): 1-12.
 - `riabinin1930a`: Riabinin, A. N. (1930). Mandschurosaurus amurensis nov. gen. nov. sp., verkhnemelovoy dinozavr s. r. Amura [Mandschurosaurus amurensis nov. gen, nov. sp., a hadrosaurian dinosaur from the Upper Cretaceous of the Amur River]. *Monografii Russkogo Paleontologicheskogo Obshchestva* 2: 1-36.
 - `riabinin1945a`: Riabinin, A. N. (1945). Dinosaur remains in the Upper Cretaceous of Crimea. *Paleontologiya i Stratigrafiya*: 4-10.
-- `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. *Simon & Schuster, New York*: 1-464.
+- `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. Simon & Schuster, New York.
 - `owen1874b`: Owen, R. (1874). Monograph on the fossil Reptilia of the Wealden and Purbeck Formations. Supplement No. V. Dinosauria (Iguanodon). *Monographs of the Palaeontographical Society* 27(124): 1-18. doi:10.1080/02693445.1874.12113258
 - `ostrom1970a`: Ostrom, J. H. (1970). Stratigraphy and paleontology of the Cloverly Formation (Lower Cretaceous) of the Bighorn Basin area, Wyoming and Montana. *Bulletin of the Peabody Museum of Natural History* 35: 1-234.
 - `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
@@ -349,7 +349,7 @@
 - `mateus2008a`: Mateus, O. (2008). Two ornithischian dinosaurs renamed: Microceratops Bohlin 1953 and Diceratops Lull 1905. *Journal of Paleontology* 82(2): 423-423. doi:10.1666/07-069.1
 - `gilmore1946a`: Gilmore, C. W. (1946). A new carnivorous dinosaur from the Lance Formation of Montana. *Smithsonian Miscellaneous Collections* 106(13): 1-19.
 - `bakker1988b`: Bakker, R. T.; Williams, M.; Currie, P. J. (1988). Nanotyrannus, a new genus of pygmy tyrannosaur, from the latest Cretaceous of Montana. *Hunteria* 1(5): 1-30.
-- `gilmore1909a`: Gilmore, C. W. (1909). Osteology of the Jurassic reptile Camptosaurus, with a revision of the species of the genus, and description of two new species. *Proceedings of the U.S. National Museum* 36: 197-332.
+- `gilmore1909a`: Gilmore, C. W. (1909). Osteology of the Jurassic reptile Camptosaurus, with a revision of the species of the genus, and description of two new species. *Proceedings of the United States National Museum* 36: 197-332.
 - `broom1912a`: Broom, R. (1912). Observations on some specimens of South African fossil reptiles preserved in the British Museum. *Transactions of the Royal Society of South Africa* 2: 19-25. doi:10.1080/00359191009519357
 - `nopcsa1929a`: Nopcsa, B. F. (1929). Dinosaurierreste aus Siebenbürgen V [Dinosaur remains from Transylvania V]. *Geologica Hungarica, Series Palaeontologica* 4(1): 1-76.
 - `parks1926b`: Parks, W. A. (1926). Thescelosaurus warreni, a new species of orthopodous dinosaur from the Edmonton Formation of Alberta. *University of Toronto Studies (Geological Series)* 21: 1-42.
@@ -361,8 +361,8 @@
 - `zhang1988a`: Zhang, Y. (1988). The Middle Jurassic Dinosaur Fauna from Dashanpu, Zigong, Sichuan. Vol. III. Sauropod Dinosaurs (I). Sichuan Publishing House of Science and Technology, Chengdu, China.
 - `nessov1995a`: Nessov, L. A. (1995). Dinozavri severnoi Yevrazii: Novye dannye o sostave kompleksov, ekologii i paleobiogeografii [Dinosaurs of northern Eurasia: new data about assemblages, ecology, and paleobiogeography]. *Institute for Scientific Research on the Earth's Crust, St. Petersburg State University, St. Petersburg*: 1-156.
 - `osborn1917a`: Osborn, H. F. (1917). Skeletal adaptations of Ornitholestes, Struthiomimus, Tyrannosaurus. *Bulletin of the American Museum of Natural History* 35(43): 733-771.
-- `maleev1955b`: Maleev, E. A. (1955). [Giant carnivorous dinosaurs of Mongolia]. *Doklady Akademii Nauk USSR* 104(4): 634-637.
-- `maleev1955a`: Maleev, E. A. (1955). [New carnivorous dinosaurs from the Upper Cretaceous of Mongolia]. *Doklady Akademii Nauk USSR* 104(5): 779-783.
+- `maleev1955b`: Maleev, E. A. (1955). [Giant carnivorous dinosaurs of Mongolia]. *Doklady Akademii Nauk SSSR* 104(4): 634-637.
+- `maleev1955a`: Maleev, E. A. (1955). [New carnivorous dinosaurs from the Upper Cretaceous of Mongolia]. *Doklady Akademii Nauk SSSR* 104(5): 779-783.
 - `nopcsa1900a`: Nopcsa, F. (1900). Dinosaurierreste aus Siebenbürgen (Schädel von Limnosaurus transsylvanicus nov. gen. et spec.) [Dinosaur remains from Transylvania (skull of Limnosaurus transsylvanicus n. gen. et spec.)]. *Denkschriften der Kaiserlichen Akademie der Wissenschaften. Mathematisch-Naturwissenschaftliche Classe* 68: 555-591.
 - `nopcsa1903a`: Nopcsa, B. F. (1903). Telmatosaurus, new name for the dinosaur Limnosaurus. *Geological Magazine, decade 4* 10: 94-95.
 - `marsh1889b`: Marsh, O. C. (1889). Notice of new American Dinosauria. *American Journal of Science* 37(220): 331-336. doi:10.2475/ajs.s3-37.220.331
