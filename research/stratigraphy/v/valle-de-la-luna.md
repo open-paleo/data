@@ -56,8 +56,8 @@ Supersedes in part the 2026-10-21 entry, which has Ezcurra (2010) combine two of
 - currie2009a, p. 76: plagioclase from a bentonite about 70 m from the top of the formation "in Section 1 (Fig. 3) provide a date of 217.0 ± 1.7 Ma (Shipman, 2004)"; "Collectively, these ages support a Carnian age of deposition based on the Triassic time-scale of Gradstein et al. (1995)".
 - ezcurra2010a, p. 372: the ash lies "approximately 610 m from the base of the formation (following Currie et al. 2009, fig. 3) (top of the Valle de la Luna Member, Section 1 of Currie et al. 2009)"; "the Carnian–Norian boundary should be located close to the middle of the formation probably within the Valle the la Luna Member" (sic, for "Valle de la Luna").
 - martínez2011a, p. 209: "radioisotopic ages that bracket the formation between 231.4 and 225.9 million years ago (Ma)".
-- sciscio2017a, accepted manuscript pp. 26–27: "The sole radiometric controls for the Los Colorados Formation come from 40Ar/39Ar dating of the underlying beds of the upper Valle de la Luna Member ... and these provide a discrepancy in ages ... despite being obtained from the same unit"; the discrepancy "is likely to indicate either the low-precision methods of 40Ar/39Ar dating, the complexity in underpinning a central age-date plateau, or other sedimentological complications such as a strongly diachronous Formation with many paraconformities".
-- sciscio2017a, Fig. 8 caption: "(ii) 40Ar/39Ar date of the Valle de la Luna Member (ISCH-6-611): 225.9±0.9 Ma by Martínez et al. (2011)".
+- sciscio2017a, p. 183: "The sole radiometric controls for the Los Colorados Formation come from 40Ar/39Ar dating of the underlying beds of the upper Valle de la Luna Member ... and these provide a discrepancy in ages ... despite being obtained from the same unit"; the discrepancy "is likely to indicate either the low-precision methods of 40Ar/39Ar dating, the complexity in underpinning a central age-date plateau, or other sedimentological complications such as a strongly diachronous Formation with many paraconformities".
+- sciscio2017a, p. 187, Fig. 8 caption: "(ii) 40Ar/39Ar date of the Valle de la Luna Member (ISCH-6-611): 225.9±0.9 Ma by Martínez et al. (2011)".
 
 **Ruled out.**
 - *Carnian only, on Currie and colleagues (2009).* Their Carnian covers all four members, but the two dates from the upper member, theirs and that of Martínez and colleagues (2011), are both Norian on the current chart, and Ezcurra (2010) puts the Carnian–Norian boundary within the member.
@@ -75,7 +75,7 @@ Supersedes in part the 2026-10-21 entry, which has Ezcurra (2010) combine two of
 - shipman2004a, p. 103, Fig. B-8: "611m, 223 Ma (Currie et al., 2001)" beside section 1; "352m, 218.5± 1.7 Ma" beside section 3; "90m, 228.06± 0.78 Ma (Rogers et al., 1993)" beside section 2. Fig. B-9, p. 104, repeats the three labels.
 - shipman2004a, p. 77: "The date we did obtain was from section 3 at 352 m and produced a date of 218 ± 1.7Ma"; p. 126: "Two ashes near the top of the Ischigualasto Formation have been dated at 223 and 218.5±1.5 Ma (this study)".
 - ezcurra2010a, p. 372: "Another age dating has been performed by Shipman (2004) on plagioclase crystals from a bentonite ash, approximately 610 m from the base of the formation … This dating yielded an 40Ar/39Ar date of 217.0 ± 1.7 Ma (Shipman 2004)."
-- sciscio2017a, Fig. 8 caption: "40Ar/39Ar date of the Valle de la Luna Member (feldspars): 217.0±1.7 Ma by Shipman (2004)".
+- sciscio2017a, p. 187, Fig. 8 caption: "40Ar/39Ar date of the Valle de la Luna Member (feldspars): 217.0±1.7 Ma by Shipman (2004)".
 - martínez2012b, p. 17: bentonite ISCH-6-611, "630 m above the base and 70 m below the top of the formation", at 225.9 ± 0.9 Ma.
 
 **Ruled out.**

@@ -28,7 +28,7 @@
 - arcucci2003a, p. 227: "This kind of chronostratigraphical correlation based on co-generic comparisons needs great understanding of the phylogenetic relationships, which is not available at present. Moreover, recognition of the existence of the Rhaethian, a European stage typical of marine facies, is difficult in this predominantly terrestrial South American Triassic basin"; "we consider the age of the Los Colorados Formation as the latest part of the Late Triassic".
 - shubin1991a, p. 220: the assemblage, "generally considered to be Late Triassic in age, weakly clustered with those from the Early Jurassic, emphasizing its peculiar, seemingly intermediate faunal composition".
 - shubin1991a, p. 222: "The cluster analysis supports the impression that this assemblage may either represent an intermediate fauna or that sampling of this formation may have encompassed both Late Triassic and Early Jurassic strata. It is impossible to ascertain from the published information" … "whether, in fact, all these tetrapod taxa were recovered from the same stratigraphic level."
-- langer2018a, accepted manuscript, p. 8: "magnetostratigraphic correlation of upper Los Colorados Formation strata, coeval with those yielding the La Esquina fauna" … "places them between ca. 213 and 216 Ma".
+- langer2018a, p. 138: "magnetostratigraphic correlation of upper Los Colorados Formation strata, coeval with those yielding the La Esquina fauna" … "places them between ca. 213 and 216 Ma".
 - mcphee2017b, p. 457: "The Los Colorados fauna is restricted to the La Esquina Member (upper third of the formation), with an upper age bound of ~213 Ma".
 
 **Ruled out.**

@@ -23,7 +23,7 @@
 
 **Evidence.**
 - pol2022a, p. 138: "The locality where Volkheimeria and Patagosaurus were found is stratigraphically bracketed between the horizons of these two dates" (179.17 and 178.07 Ma, relayed from Pol and colleagues 2020); p. 153: "into the middle Toarcian (ca 179–178 Ma)".
-- cúneo2013a, p. 1273 (in-press version, p. 7): the interval holding the theropods is "essentially early Middle Jurassic in age (Aalenian to probably Bajocian)", with a latest Toarcian not precluded.
+- cúneo2013a, p. 1273: the interval holding the theropods is "essentially early Middle Jurassic in age (Aalenian to probably Bajocian)", with a latest Toarcian not precluded.
 
 **Ruled out.**
 - *Early Middle Jurassic for Patagosaurus and Volkheimeria.* Cúneo and colleagues' "An early Middle Jurassic age for eusauropods such as Patagosaurus and Volkheimeria" (p. 1273) is superseded by Pol and colleagues' bracket.

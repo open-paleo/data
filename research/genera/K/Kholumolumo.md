@@ -23,7 +23,7 @@
 
 **Evidence.**
 - peyredefabrègues2019a, p. e1732996-4: "Based on lithostratigraphic assessments (Van Gend et al., 2015), it has been recently suggested that the Maphutseng bone bed is in the uppermost part of the LEF and thus is of latest Triassic age (ca. 205 Ma). This has been contradicted by other lithostratigraphic observations (Ellenberger and Ellenberger, 1956a; B. Battail, pers. comm., 2018) and magnetostratigraphy (Scissio et al., 2017), which place the site in the lower part of the LEF, suggesting a Norian age (ca. 210 Ma) for the bone bed."
-- sciscio2017a: its sections are Barkly Pass, Quthing, Likhoele, Likhoele east, Maseru, Damplaats, Oldenburg, Seeiso and Golden Gate; Maphutseng is not among them.
+- sciscio2017a, p. 181, Table 1: its sections are Barkly Pass, Quthing, Likhoele, Likhoele east, Maseru, Damplaats, Oldenburg, Seeiso and Golden Gate; Maphutseng is not among them.
 
 **Ruled out.**
 - *Norian and Rhaetian, counting the latest Triassic reading.* The describing paper weighs it and rejects it on field evidence.

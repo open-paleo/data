@@ -10,8 +10,8 @@
 - pol2011b, p. 5: the formation is "more specifically referred to the Pliensbachian–Toarcian [32] or Upper Sinemurian–Toarcian [33], although no direct datings of these sediments are available".
 - page1999a, p. 462: "La edad de esta unidad, liásica con reservas, surge de su posición estratigráfica" ["The age of this unit, Liassic with reservations, stems from its stratigraphic position", translated].
 - page1999a, p. 468, Cuadro 2, captioned "(FIGARI Y COURTADE 1993)": "F. LAS LEONERAS" drawn from the upper Sinemurian to the top of the Toarcian.
-- cúneo2013a, p. 3: tuff sample LL041012-2 was "collected from the Las Leoneras Formation in its type locality (Cañadón Las Leoneras, Fig. 1), about 40 m below the basal agglomerates of the overlying Lonco Trapial Formation"; p. 5, Table 1: "188.946 | 0.096".
-- cúneo2013a, p. 8: "The results indicate a Sinemurian to Pliensbachian age for the Las Leoneras Formation and its equivalents".
+- cúneo2013a, p. 1269: tuff sample LL041012-2 was "collected from the Las Leoneras Formation in its type locality (Cañadón Las Leoneras, Fig. 1), about 40 m below the basal agglomerates of the overlying Lonco Trapial Formation"; p. 1271, Table 1: "188.946 | 0.096".
+- cúneo2013a, p. 1274: "The results indicate a Sinemurian to Pliensbachian age for the Las Leoneras Formation and its equivalents".
 
 **Ruled out.**
 - *Toarcian from Pol and colleagues (2011) and Page and colleagues (1999).* Both relay Figari and Courtade (1993), unread.
@@ -27,9 +27,9 @@
 **Evidence.**
 - pol2011b, p. 5, Systematic Paleontology: the formation was "more specifically referred to the Pliensbachian–Toarcian [32] or Upper Sinemurian–Toarcian [33], although no direct datings of these sediments are available".
 - pol2011b, p. 5, Systematic Paleontology: "the geological context of the area and the stratigraphic relationship with the Lonco Trapial Formation are consistent with a Lower Jurassic age for the Las Leoneras Formation. However, an Upper Triassic age cannot be completely ruled out at the moment, as there is not a well-defined lower constraint for the age of this unit."
-- cúneo2013a, p. 1269 (in-press version, p. 3), Las Leoneras Formation: a tuff "about 40 m below the basal agglomerates of the overlying Lonco Trapial Formation" gives "a weighted mean 206Pb/238U date of 188.946± 0.096/0.13/0.24 Ma".
-- cúneo2013a, p. 1271 (in-press version, p. 5), Geological implications: deposition of the formation "over the basement igneous and metamorphic rocks (Mamil Choike Formation) started in Early Jurassic, most probably in the latest Sinemurian".
-- cúneo2013a, p. 1274 (in-press version, p. 8), Concluding remarks: "The results indicate a Sinemurian to Pliensbachian age for the Las Leoneras Formation and its equivalents".
+- cúneo2013a, p. 1269, Las Leoneras Formation: a tuff "about 40 m below the basal agglomerates of the overlying Lonco Trapial Formation" gives "a weighted mean 206Pb/238U date of 188.946 ± 0.096/0.13/0.24 Ma".
+- cúneo2013a, p. 1271, Geological implications: deposition of the formation "over the basement igneous and metamorphic rocks (Mamil Choike Formation) started in Early Jurassic, most probably in the latest Sinemurian".
+- cúneo2013a, p. 1274, Concluding remarks: "The results indicate a Sinemurian to Pliensbachian age for the Las Leoneras Formation and its equivalents".
 
 **Ruled out.**
 - *Late Triassic.* Pol and colleagues (2011) say only that it "cannot be completely ruled out at the moment", because the formation has no well-defined lower limit. That is a possibility, not a reading, and it adds no epoch under the rule on epochs in `period` in [methods](../../methods.md). Cúneo and colleagues (2013) later date a tuff within the formation to the Pliensbachian and place its base in the latest Sinemurian.

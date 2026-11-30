@@ -8,7 +8,7 @@
 
 **Evidence.**
 - bittencourt2009a, p. 3: "Type locality. An outcrop of the Alemoa Member, Santa Maria Formation (Carnian), locality Sanga Grande".
-- langer2018a, accepted manuscript, p. 4: about 3 m of the Alemoa Member exposed along small ravines "that most probably correspond to what remains of the type-locality (Sanga Grande) of *Staurikosaurus pricei* (Colbert, 1970), correlating with the lower portion of the unit at Cerro da Alemoa".
+- langer2018a, p. 134: about 3 m of the Alemoa Member exposed along small ravines "that most probably correspond to what remains of the type-locality (Sanga Grande) of *Staurikosaurus pricei* (Colbert, 1970), correlating with the lower portion of the unit at Cerro da Alemoa".
 
 **Ruled out.**
 - *`part: upper`.* Novas and colleagues write that the outcrop "belongs to the upper portion of Santa Maria Formation" (novas2021a, p. 13). That is a position in the formation, and the record's finest unit is the member.

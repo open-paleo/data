@@ -8,7 +8,7 @@
 
 **Evidence.**
 - carballido2011a, p. 607: "The holotype of *Tehuelchesaurus* was found as a partial articulated skeleton in a lacustrine silt–sandstone at the base of the Cañadón Calcáreo Formation, some 15–20 m above the discordant contact with the volcanic and volcanoclastic rocks of the Lonco Trapial Formation [note that the stratigraphic section figured by Rich *et al*. (1999: fig. 3) represented a composite sequence with the assumed stratigraphic position of *Tehuelchesaurus*]".
-- cúneo2013a, p. 7: "The middle lacustrine section of the formation is host to the neosauropod dinosaur *Tehuelchesaurus benitezii* recovered from the Estancia Fernández locality (Fig. 1; Rich et al., 1999; Carballido et al., 2011)".
+- cúneo2013a, p. 1273: "The middle lacustrine section of the formation is host to the neosauropod dinosaur *Tehuelchesaurus benitezii* recovered from the Estancia Fernández locality (Fig. 1; Rich et al., 1999; Carballido et al., 2011)".
 
 **Ruled out.**
 - *The middle of the formation.* Cúneo and colleagues cite Carballido and colleagues for it, who place the holotype at the base.
@@ -24,7 +24,7 @@
 **Evidence.**
 - carballido2011a, p. 606: the taxon was described "based on a partially articulated skeleton, allegedly found in the Middle Jurassic Cañadón Asfalto Formation".
 - carballido2011a, p. 606, Geological setting: "the distinction of a separate formation, as advocated by Proserpio (1987), seems justified ... Thus, the type of *Tehuelchesaurus* comes from the Cañadón Calcáreo Formation *sensu* Proserpio (1987)."
-- cúneo2013a, p. 1273 (in-press version, p. 7): "The middle lacustrine section of the formation is host to the neosauropod dinosaur Tehuelchesaurus benitezii recovered from the Estancia Fernández locality", of the Cañadón Calcáreo Formation.
+- cúneo2013a, p. 1273: "The middle lacustrine section of the formation is host to the neosauropod dinosaur Tehuelchesaurus benitezii recovered from the Estancia Fernández locality", of the Cañadón Calcáreo Formation.
 
 **Ruled out.**
 - *Cañadón Asfalto.* Jones (2026) gives "Cañadón Asfalto Fm., Argentina" (jones2026b, Eusauropoda table), and Upchurch and colleagues (2004) "Cañodon Asfalto Formation (Chubut), Argentina" (upchurch2004a, Table 13.1). Both follow the describing paper's assignment, made when the upper beds were still counted in the Cañadón Asfalto.
@@ -38,7 +38,7 @@
 **Conclusion.** Late Jurassic, Oxfordian to Tithonian, the range of the Cañadón Calcáreo Formation. Governs `stages: [Oxfordian, Kimmeridgian, Tithonian]` on [*Tehuelchesaurus benitezii*](../../../genera/T/Tehuelchesaurus.yml).
 
 **Evidence.**
-- cúneo2013a, p. 1270 (in-press version, p. 4): a tuff "directly overlying the lower, thin-bedded, lacustrine section of the Cañadón Calcáreo Formation" gives "a weighted mean 206Pb/238U date of 157.449± 0.056/0.090/0.19 Ma".
+- cúneo2013a, p. 1270: a tuff "directly overlying the lower, thin-bedded, lacustrine section of the Cañadón Calcáreo Formation" gives "a weighted mean 206Pb/238U date of 157.449 ± 0.056/0.090/0.19 Ma".
 - cúneo2013a, p. 1267, abstract: "The diverse palynofloral assemblage of the Cañadón Calcáreo Formation that was once considered to be early Cretaceous in age, is now entirely constrained to the Late Jurassic."
 
 **Ruled out.**

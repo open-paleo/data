@@ -9,7 +9,7 @@
 **Evidence.**
 - bonaparte1999b, p. 90: "From Caturrita Formation, of early Late Triassic age, 100 meters south of RS 287 (RS State Highway), 7.5 km west to the city of Candelária, RS, Brazil".
 - novas2021a, p. 35, Probable early sauropodomorphs: the holotype and hindlimb "were discovered in the Sesmaria do Pinhal 2 locality near Candelária"; a later skeleton "was referred to Guaibasaurus (Bonaparte et al., 2007), collected from the Linha São Luiz locality near the town of Faxinal do Soturno".
-- langer2018a, accepted manuscript, p. 4: "The Linha São Luiz site (Bonaparte et al., 2010) is located to the north of Faxinal do Soturno (29°33′45″S; 53°26′48″W)", its beds rich in fossils "including *Guaibasaurus candelariensis*".
+- langer2018a, p. 134: "The Linha São Luiz site (Bonaparte et al., 2010) is located to the north of Faxinal do Soturno (29°33′45″S; 53°26′48″W)", its beds rich in fossils "including *Guaibasaurus candelariensis*".
 
 **Ruled out.**
 - *The Linha São Luiz position, 29°33′45″S, 53°26′48″W.* It is the site of referred material, not of MCN-PV 2355 (novas2021a, p. 35). Langer and colleagues name *Guaibasaurus* among the site's fauna, which is how the pair reads as the taxon's.
@@ -24,8 +24,8 @@
 **Conclusion.** Norian. The holotype is from the Caturrita Formation (bonaparte1999b, p. 90), whose dated maximum age is early Norian, and the dated Santa Maria Formation below it is Carnian. Governs `stage: [Norian]` on [*Guaibasaurus candelariensis*](../../../genera/G/Guaibasaurus.yml).
 
 **Evidence.**
-- langer2018a, accepted manuscript, abstract: "233.23 ± 0.73 Ma … from the Santa Maria Formation and a single zircon 206Pb/238U date of 225.42 ± 0.37 Ma representing the maximum age of the Caturrita Formation".
-- langer2018a, accepted manuscript, p. 7: "The younger than 225.5 Ma age for the Caturrita Formation at Linha São Luiz (containing *Guaibasaurus candelariensis*)"; "Our Caturrita Formation maximum age is early Norian (Lacian)".
+- langer2018a, p. 133, Abstract: "233.23 ± 0.73 Ma … from the Santa Maria Formation and a single zircon 206Pb/238U date of 225.42 ± 0.37 Ma representing the maximum age of the Caturrita Formation".
+- langer2018a, p. 136: "The younger than 225.5 Ma age for the Caturrita Formation at Linha São Luiz (containing *Guaibasaurus candelariensis*)"; "Our Caturrita Formation maximum age is early Norian (Lacian)".
 - langer2004a, p. 26, Table 2.1: *G. candelariensis*, "Caturrita Formation (Rio Grande do Sul), Brazil", "Norian".
 
 **Ruled out.**

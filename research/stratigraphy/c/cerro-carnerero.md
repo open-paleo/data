@@ -45,7 +45,7 @@
 - rauhut2003c, p. 179, Type locality and horizon: "The section is now considered to belong to the Cerro Carnerero Formation, Toarcian to Bajocian".
 - page1999a, p. 465: Cerro Carnerero is used for "the purely sedimentary sequences that underlie the volcanic rocks in the Sierra de Agnia and overlie the marine Liassic sequences" (translated).
 - page1999a, p. 466: of the absolute ages reviewed for the Lonco Trapial, between 176 and 146 Ma, "The oldest values place the beginning of magmatism during the Aalenian" (translated).
-- cúneo2013a, p. 1271 (in-press version, p. 5), Geological implications: "the Lonco Trapial Formation is now bracketed between 188.95 Ma and 178.77 Ma, entirely within the Early Jurassic (Pliensbachian–Toarcian)".
+- cúneo2013a, p. 1271, Geological implications: "the Lonco Trapial Formation is now bracketed between 188.95 Ma and 178.77 Ma, entirely within the Early Jurassic (Pliensbachian–Toarcian)".
 
 **Ruled out.**
 - *Toarcian to Bajocian, after Rauhut (2003).* Rauhut relays it from earlier regional work, and the Bajocian age "usually cited" for Amygdalodon goes with it. Below or inside the Lonco Trapial, the unit is older than the 178.77 Ma that bounds that formation from above, which Cúneo and colleagues (2013) place in the Toarcian; the Aalenian and Bajocian are younger still.

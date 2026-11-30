@@ -39,7 +39,7 @@
 
 **Evidence.**
 - marsola2018a, p. e1531878-1, abstract: "The Late Triassic (Carnian) upper Santa Maria Formation".
-- langer2018a, accepted manuscript, p. 7: the dated bone bed is at "Cerro da Alemoa (type-locality of Saturnalia tupiniquim)", and the date "is consistent with a late Carnian (Tuvalian) age for their associated fauna"; 225.42 ± 0.37 Ma is "the maximum age of the Caturrita Formation". Marsola and colleagues give Waldsanga and Cerro da Alemoa as one site.
+- langer2018a, p. 136: the dated bone bed is at "Cerro da Alemoa (type-locality of Saturnalia tupiniquim)", and the date's closeness to the base of the Ischigualasto Formation "is consistent with a late Carnian (Tuvalian) age for their associated fauna"; p. 133, Abstract: 225.42 ± 0.37 Ma represents "the maximum age of the Caturrita Formation". Marsola and colleagues give Waldsanga and Cerro da Alemoa as one site.
 
 **Ruled out.**
 - *Norian.* The record's earlier value. It came with the Caturrita assignment, and Langer and colleagues place the Norian in the overlying unit (see [Santa Maria](../../stratigraphy/s/santa-maria.md)).

@@ -11,7 +11,7 @@
 - nullo1975a, p. 142: the group "debe ser considerada como Formación" ("should be considered a Formation", translated), and "las Formaciones que integraban el Grupo Lonco Trapial deben ser consideradas como miembros" ("the formations that made up the Lonco Trapial Group should be considered members", translated).
 - nullo1975a, p. 142: "Formación Lonco Trapial: Miembro Pampa de Agnia. Miembro Cerro Carnerero. Miembro Cajón de Ginebra."
 - nullo1975a, p. 133, Resumen: "este último se redefine como Formación Lonco Trapial" ("the latter is redefined as the Lonco Trapial Formation", translated).
-- cúneo2013a, p. 1269 (in-press version, p. 3), Regional geology and stratigraphy: "The overlying Lonco Trapial Formation".
+- cúneo2013a, p. 1269, Regional geology and stratigraphy: "The overlying Lonco Trapial Formation".
 - pol2020a, p. 3, Radioisotopic geochronology: "volcanic and pyroclastic rocks of the Lonco Trapial Formation".
 - zaffarana2020a, p. 2, Introduction: "known as the Lonco Trapial Formation".
 

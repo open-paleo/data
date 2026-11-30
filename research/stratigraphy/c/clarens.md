@@ -20,7 +20,7 @@
 **Conclusion.** The Toarcian returns; the Sinemurian does not. Supersedes the 2026-11-27 entry on both. Sciscio and colleagues (2017) argue in their own voice that the topmost Clarens, interbedded with the lowest lavas, is as old as they are. Jourdan and colleagues (2007), now read, date the lowest flow of the Roma section, which rests on the Clarens, at 181.0 ± 2.0 Ma, Toarcian on the ICS chart v2024/12; the "183±1.0 Ma" Sciscio and colleagues cite to them is not in the paper, but it too falls in the Toarcian. Knoll (2005) makes the lower Clarens "essentially Sinemurian" with no evidence from the formation itself, between a Hettangian upper Elliot and the overlying basalts, which is a bracket, not an age. [*Heterodontosaurus tucki*](../../../genera/H/Heterodontosaurus.yml), [*Geranosaurus atavus*](../../../genera/G/Geranosaurus.yml) and [*Gigantoscelus molengraaffi*](../../../genera/G/Gigantoscelus.yml), with no stage reading of their own, take the formation's range. Governs `stages: [Pliensbachian, Toarcian]` on [Clarens](../../../stratigraphy/c/clarens.yml) and the stages of the three genera.
 
 **Evidence.**
-- sciscio2017a, accepted manuscript, p. 7: "Given the intercalation of the uppermost Clarens Formation with the lowermost lava flows, it is conservative to assume that at least the topmost section of the Clarens Formation is contemporaneous with the lowermost KLIP age."
+- sciscio2017a, p. 178: "Given the intercalation of the uppermost Clarens Formation with the lowermost lava flows, it is conservative to assume that at least the topmost section of the Clarens Formation is contemporaneous with the lowermost KLIP age."
 - jourdan2007b, p. 200: "ROM-01 is the lowermost flow on the Roma section and this flow lies on the underlying Clarens Sandstone"; Table 2: ROM-01, plateau age "181.0 ± 2.0" Ma.
 - knoll2005a, p. 87: "The lowest horizon of the Clarens Formation (inclusive of the “Lower Clarens Formation”) would be essentially Sinemurian. The poorly fossiliferous uppermost Clarens Formation, which is overlain by basalts of the Drakensberg Group, would therefore correspond to the Pliensbachian (fig. 4)."
 
@@ -37,7 +37,7 @@
 **Evidence.**
 - bordy2020a, p. 4: "this synthesis allows us to infer that the duration of the Elliot depositional episode was middle Norian–Sinemurian, whereas the Clarens depositional episode was mostly Pliensbachian".
 - sereno2012a, p. 11: the Clarens Formation, "the age of which is regarded as Early Jurassic (ca. 195 Ma, Sinemurian) (Knoll 2005; Gradstein and Ogg 2009)".
-- sciscio2017a, accepted manuscript, p. 7: "it is conservative to assume that at least the topmost section of the Clarens Formation is contemporaneous with the lowermost KLIP age".
+- sciscio2017a, p. 178: "it is conservative to assume that at least the topmost section of the Clarens Formation is contemporaneous with the lowermost KLIP age".
 
 **Ruled out.**
 - *Sinemurian.* Relayed from an unread work, or inferred from the age of the unit below and the lavas above.
@@ -128,7 +128,7 @@
 
 **Evidence.**
 - bordy2020a, p. 1: "A mainly Pliensbachian age is obtained for the Clarens Formation"; p. 13: the upper Stormberg records "a sedimentation record from the middle Norian to early Toarcian". The upper Clarens maximum age is 187.5 ± 1.6 Ma (p. 10, Table 1).
-- sciscio2017a, accepted manuscript, p. 7: "the intercalation of the uppermost Clarens Formation with the lowermost lava flows", whose ages "fall into the range 183±1.0 Ma (Jourdan et al., 2007)".
+- sciscio2017a, p. 178: "the intercalation of the uppermost Clarens Formation with the lowermost lava flows", whose ages "fall into the range 183±1.0 Ma (Jourdan et al., 2007)".
 - hesselbo2020a, p. 1001: the base of the Toarcian is 184.2 Ma on GTS 2020, against "182.7 Ma (revised as 183.7 Ma in GTS2016)" on GTS 2012, so lavas at 183 Ma are Toarcian.
 - sereno2012a, p. 11: "*Heterodontosaurus* and the fragmentary *Geranosaurus* were collected in lower levels of the overlying … Clarens Formation"; the referred skull SAM-PK-K1332 is "in the Upper Elliot Formation" (p. 16).
 

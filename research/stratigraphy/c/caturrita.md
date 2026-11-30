@@ -7,7 +7,7 @@
 **Conclusion.** No. The formation is Norian. The one dating from its own rocks is a U-Pb maximum age from its fossil-rich basal beds, early Norian, and every Carnian traces to a single earlier reading. Governs `stages: [Norian]` on [Caturrita](../../../stratigraphy/c/caturrita.yml), and is consistent with `stage: [Norian]` on [*Unaysaurus tolentinoi*](../../../genera/U/Unaysaurus.yml), [*Guaibasaurus candelariensis*](../../../genera/G/Guaibasaurus.yml) and [*Macrocollum itaquii*](../../../genera/M/Macrocollum.yml).
 
 **Evidence.**
-- langer2018a, accepted manuscript, p. 7: "The single youngest analysis from this sample (z24*) with a 206Pb/238U date from 225.42 ± 0.25/0.285/0.37 Ma places a maximum limit on the age of deposition of the fossil-rich beds of the Caturrita Formation"; p. 8: "Our Caturrita Formation maximum age is early Norian (Lacian)". The sample comes from the basal sandstones at Linha São Luiz, which yield *Guaibasaurus*.
+- langer2018a, p. 135: "The single youngest analysis from this sample (z24*) with a 206Pb/238U date from 225.42 ± 0.25/0.285/0.37 Ma places a maximum limit on the age of deposition of the fossil-rich beds of the Caturrita Formation"; p. 136: "Our Caturrita Formation maximum age is early Norian (Lacian)". The sample comes from the basal sandstones at Linha São Luiz, which yield *Guaibasaurus*.
 - müller2023a, geological setting: the formation "is considered early Norian (Late Triassic) according high-precision U–Pb zircon geochronology, which indicates a maximum age of 225.42 ± 0.37 Ma (Langer et al., 2018)", relaying it.
 
 **Ruled out.**

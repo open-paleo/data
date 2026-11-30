@@ -7,7 +7,7 @@
 **Conclusion.** Both. Todd and colleagues' date is a maximum: the beds are no older than the late Callovian and may be younger, and their own reading, made on the older chart, was early Oxfordian. Governs `stage: [Callovian, Oxfordian]` and `period: [Middle Jurassic, Late Jurassic]` on *Rhoetosaurus brownei*. Settles the choice the 2026-10-03 entry left between Callovian and Callovian–Oxfordian.
 
 **Evidence.**
-- todd2019a, accepted manuscript, p. 2: "The *Rhoetosaurus* maximum depositional age determined is 162.6 ± 1.1 Ma, no older than early Oxfordian".
+- todd2019a, p. 19, Abstract: "The *Rhoetosaurus* maximum depositional age was determined to be 162.6 ± 1.1 Ma, no older than early Oxfordian".
 - hesselbo2020a: base of the Oxfordian at 161.5 ± 1.0 Ma, within the error of that date.
 
 **Ruled out.**
@@ -22,7 +22,7 @@
 **Conclusion.** Late Callovian or younger: a U-Pb maximum age from the holotype's own matrix, which on the current timescale falls in the late Callovian, at most touching the base of the Oxfordian. Governs `stage` on *Rhoetosaurus brownei*: Callovian (or Callovian–Oxfordian), not Oxfordian alone and not Bathonian–Callovian.
 
 **Evidence.**
-- todd2019a, accepted manuscript, p. 2: "The *Rhoetosaurus* maximum depositional age determined is 162.6 ± 1.1 Ma, no older than early Oxfordian"; p. 9 argues the youngest zircon population "effectively records the true depositional age".
+- todd2019a, p. 19, Abstract: "The *Rhoetosaurus* maximum depositional age was determined to be 162.6 ± 1.1 Ma, no older than early Oxfordian"; p. 23 argues the youngest zircon population "effectively records the true depositional age".
 - hesselbo2020a: base of the Oxfordian at 161.5 ± 1.0 Ma in GTS 2020 (163.5 Ma in GTS 2012). The [Walloon Coal Measures](../../../stratigraphy/w/walloon-coal-measures.yml) record reads the date the same way on the ICS chart.
 
 **Ruled out.**
@@ -39,10 +39,10 @@
 
 **Evidence.**
 - nair2012a, p. 371: "The material derives from the lowermost section of the Walloon Coal Measures".
-- todd2019a, accepted manuscript, p. 2: the fossils "are younger than expected, and definitely recovered from the Walloon Coal Measures".
+- todd2019a, p. 19, Abstract: the fossils "are younger than expected, and definitely recovered from the Walloon Coal Measures".
 
 **Ruled out.**
-- *Hutton Sandstone, Bajocian.* Upchurch and colleagues (2004) give "Hutton Sandstone Formation (Queensland) | Bajocian" (upchurch2004a, p. 261, Table 13.1). Todd and colleagues trace the Hutton Sandstone to a 1991 review, where "no explanation was provided", and list Upchurch and colleagues among the reviews that repeated it (todd2019a, accepted manuscript, pp. 3–4). Jones (2026) gives "Walloon Coal Measures, Australia" (jones2026b, p. 375).
+- *Hutton Sandstone, Bajocian.* Upchurch and colleagues (2004) give "Hutton Sandstone Formation (Queensland) | Bajocian" (upchurch2004a, p. 261, Table 13.1). Todd and colleagues trace the Hutton Sandstone to a 1991 review, where "no explanation was provided", and list Upchurch and colleagues among the reviews that repeated it (todd2019a, pp. 19–20). Jones (2026) gives "Walloon Coal Measures, Australia" (jones2026b, p. 375).
 
 **Open.** Nothing.
 
