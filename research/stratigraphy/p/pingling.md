@@ -4,7 +4,7 @@
 
 *2026-11-27*
 
-**Conclusion.** Yes, by user ruling. Zhang (1984), who names the unit, makes it the Pingling Member of the Shanghu Formation, and Xing and colleagues (2024) follow him; Lü and colleagues (2005), describing *Shixinggia*, and others call it the Pingling Formation. Following Zhang would need a Shanghu Formation entry, and no work read dates the Shanghu: Zhang's "generally accepted as Paleocene" for it cites nothing, and its upper member is undated. The formation rank stays until a work dating the Shanghu is read. Governs `rank` on [Pingling](../../../stratigraphy/p/pingling.yml), unchanged.
+**Conclusion.** Yes. Zhang (1984), who names the unit, makes it the Pingling Member of the Shanghu Formation, and Xing and colleagues (2024) follow him; Lü and colleagues (2005), describing *Shixinggia*, and others call it the Pingling Formation. Following Zhang would need a Shanghu Formation entry, and no work read dates the Shanghu: Zhang's "generally accepted as Paleocene" for it cites nothing, and its upper member is undated. The formation rank stays until a work dating the Shanghu is read. Governs `rank` on [Pingling](../../../stratigraphy/p/pingling.yml), unchanged.
 
 **Evidence.**
 - zhang1984a, p. 38: "大塱山组与上湖组坪岭段介形类动物群面貌基本相同，完全可以对比。" ["The ostracod faunas of the Dalangshan Formation and the Pingling Member of the Shanghu Formation are basically the same in aspect and can be fully correlated.", translated].

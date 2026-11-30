@@ -355,7 +355,7 @@
 
 **Rule.** `location.group` takes the nearest unit above formation rank that suits the taxon, whether the registry ranks it a group, subgroup or supergroup; the field does not distinguish them. It is still recorded only when the sources give no finer unit, with one exception: a record keeps its group beside a `formation` when that formation's name belongs to units in two separate groups, so that the group says which one is meant. Decides `location.group`. Refines the rule above, whose exceptions it replaces.
 
-**Why.** [*Rhoetosaurus*](../genera/R/Rhoetosaurus.yml) records the Walloon Coal Measures in `group` though the registry ranks it a subgroup (user ruling, 2026-10-06). Adding a `subgroup` field would split one role across two fields for no gain in what a record says.
+**Why.** [*Rhoetosaurus*](../genera/R/Rhoetosaurus.yml) records the Walloon Coal Measures in `group` though the registry ranks it a subgroup. Adding a `subgroup` field would split one role across two fields for no gain in what a record says.
 
 **Exceptions.** The shared-name case above.
 
@@ -435,7 +435,7 @@
 
 **Rule.** Adds to the entry below. A spelling that a national orthographic reform replaced, printed as the unit's name, counts as a variant in the same way as another romanization: "Sînpetru" for Sânpetru, the Romanian spelling before the 1993 reform. A one-off misspelling or a transposed letter does not ("Dabrazinskaya" for Darbazinskaya). Decides `variants` on registry entries.
 
-**Why.** Most of the paleontological literature on the [Sânpetru](stratigraphy/s/sânpetru.md) prints "Sînpetru", and î and â are different letters, so the form is neither a fold nor a romanization; the older spelling is how papers name the unit (user ruling, 2026-11-27).
+**Why.** Most of the paleontological literature on the [Sânpetru](stratigraphy/s/sânpetru.md) prints "Sînpetru", and î and â are different letters, so the form is neither a fold nor a romanization; the older spelling is how papers name the unit.
 
 **Exceptions.** None.
 
@@ -445,7 +445,7 @@
 
 **Rule.** A form counts as a unit's variant when a paper prints it as that unit's name and it romanizes the name differently: another transliteration ("Hüren Dukh" for Khuren Dukh, "Ondai Sayr" for Ondai Sair, "Bayan Gobi" for Bayin-Gobi), or a pinyin form without the apostrophe that marks a syllable break ("Zhangjiaao" for Zhangjia'ao, "Yanan" for Yan'an). A form that differs only in spacing, hyphenation, case or diacritics is a fold, not a variant ("Bayingobi" for Bayin Gobi, "Ondaisair" for Ondai Sair, "Ulaanöösh" for Ulaanoosh). A spelling printed only for the locality is not a variant of the unit. Decides `variants` on registry entries. Refines the summary rule that a variant is never a spelling.
 
-**Why.** Romanizations were being treated inconsistently, some added and some refused. In pinyin the apostrophe separates syllables where the next begins with a vowel, so dropping it gives a different romanization, while a space or hyphen only joins or splits the same syllables (user ruling, 2026-10-07). "Khoren Dukh" and "Khooren Dukh" were refused because the papers that print them list localities (jerzykiewicz1991a, p. 364; averianov2000a).
+**Why.** Romanizations were being treated inconsistently, some added and some refused. In pinyin the apostrophe separates syllables where the next begins with a vowel, so dropping it gives a different romanization, while a space or hyphen only joins or splits the same syllables. "Khoren Dukh" and "Khooren Dukh" were refused because the papers that print them list localities (jerzykiewicz1991a, p. 364; averianov2000a).
 
 **Exceptions.** None.
 

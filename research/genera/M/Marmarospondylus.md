@@ -4,7 +4,7 @@
 
 *2026-11-12*
 
-**Conclusion.** Both in the same paper, Owen's monograph keyed 1874: he names the species *Bothriospondylus robustus* and proposes *Marmarospondylus* conditionally, as the genus to use if more of the skeleton should warrant one. A conditional proposal made before 1961 is available (ICZN Art. 11.5.1), so the genus dates from that paper too, and the record gives it as both the species' and the genus's `erected_in` (user ruling, 2026-11-12). Governs `erected_as: Bothriospondylus robustus` on the species and the genus-level `erected_in: owen1874a` on [*Marmarospondylus*](../../../genera/M/Marmarospondylus.yml).
+**Conclusion.** Both in the same paper, Owen's monograph keyed 1874: he names the species *Bothriospondylus robustus* and proposes *Marmarospondylus* conditionally, as the genus to use if more of the skeleton should warrant one. A conditional proposal made before 1961 is available (ICZN Art. 11.5.1), so the genus dates from that paper too, and the record gives it as both the species' and the genus's `erected_in`. Governs `erected_as: Bothriospondylus robustus` on the species and the genus-level `erected_in: owen1874a` on [*Marmarospondylus*](../../../genera/M/Marmarospondylus.yml).
 
 **Evidence.**
 - owen1874a, pp. 21–22: "propose to call it *Bothriospondylus robustus*"; "unless, indeed, modifications of other parts of the skeleton than are now known of *Bothriospondylus robustus* should be deemed to support a distinct generic name (*Marmarospondylus*, e. g.)".

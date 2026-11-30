@@ -4,7 +4,7 @@
 
 *2026-11-13*
 
-**Conclusion.** Yes. The one published age for the quarry horizon places it at about 152–151 Ma, Kimmeridgian on the current chart, and nothing that dates the horizon puts it in the Tithonian. Governs `stage: [Kimmeridgian]` on [*Torvosaurus tanneri*](../../genera/T/Torvosaurus.yml), [*Supersaurus vivianae*](../../genera/S/Supersaurus.yml) and [*Palaeopteryx thomsoni*](../../genera/P/Palaeopteryx.yml), which had taken the Brushy Basin's Kimmeridgian–Tithonian range (user ruling, 2026-11-13).
+**Conclusion.** Yes. The one published age for the quarry horizon places it at about 152–151 Ma, Kimmeridgian on the current chart, and nothing that dates the horizon puts it in the Tithonian. Governs `stage: [Kimmeridgian]` on [*Torvosaurus tanneri*](../../genera/T/Torvosaurus.yml), [*Supersaurus vivianae*](../../genera/S/Supersaurus.yml) and [*Palaeopteryx thomsoni*](../../genera/P/Palaeopteryx.yml), which had taken the Brushy Basin's Kimmeridgian–Tithonian range.
 
 **Evidence.**
 - sombathy2025a, p. 7: a specimen "collected from the Dry Mesa Quarry in Colorado (Brushy Basin/sequence B, systems tract 3, ca. 152–151 Ma; Maidment & Muxworthy, 2019)". The placement is the authors' own, on Maidment and Muxworthy's framework, and their locality figure gives it as an approximate position; the framework itself does not mention Dry Mesa.

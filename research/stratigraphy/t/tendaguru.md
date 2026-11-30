@@ -4,7 +4,7 @@
 
 *2026-11-28*
 
-**Conclusion.** Yes; the stages gain the Barremian (user ruling). Answers the 2026-11-23 entry's Open line. Zwierzycki dates the bed from its own cephalopods: most of its forms occur "both in the upper Valanginian and the Hauterivian", and "only the *Crioceras* forms and the *Hamulina* species would seem to point to a higher level, perhaps Barremian"; his overview table spans the bed across the Valanginian, Hauterivian and Barremian. The Barremian is a hedged reading of part of the fauna, which counts. No genus record comes from the bed. Governs `stages` on [Tendaguru](../../../stratigraphy/t/tendaguru.yml).
+**Conclusion.** Yes; the stages gain the Barremian. Answers the 2026-11-23 entry's Open line. Zwierzycki dates the bed from its own cephalopods: most of its forms occur "both in the upper Valanginian and the Hauterivian", and "only the *Crioceras* forms and the *Hamulina* species would seem to point to a higher level, perhaps Barremian"; his overview table spans the bed across the Valanginian, Hauterivian and Barremian. The Barremian is a hedged reading of part of the fauna, which counts. No genus record comes from the bed. Governs `stages` on [Tendaguru](../../../stratigraphy/t/tendaguru.yml).
 
 **Evidence.**
 - zwierzycki1914a, p. 83: "In der Mehrzahl sind es Formen, die in anderen Gebieten sowohl im oberen Valengin wie im Hauterive heimisch sind. Nur die Crioceraten und die Hamulinen dürften für ein höheres Niveau, etwa Barrême, sprechen." ["The majority are forms that occur in other regions in both the upper Valanginian and the Hauterivian. Only the *Crioceras* forms and the *Hamulina* species would seem to point to a higher level, perhaps Barremian.", translated].

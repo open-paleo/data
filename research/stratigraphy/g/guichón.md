@@ -1,5 +1,18 @@
 # Guichón
 
+## Can the Guichón take the Paysandú Group as parent without a direct dating of the group?
+
+*2026-11-30*
+
+**Conclusion.** Yes; the Guichón's parent is now the Paysandú Group. Supersedes the 2026-11-27 entry, which held the question because no work read dates the group. CONTRIBUTING lets a group with no direct dating take the union of the ages of the members a published scheme lists, and Soto Núñez and colleagues (2026) list the Guichón, Mercedes and Asencio; the group is dated that way in the [Paysandú note](../p/paysandú.md). The Guichón's own stages fall inside the group's. Governs `parent: Paysandú` on [Guichón](../../../stratigraphy/g/guichón.yml).
+
+**Evidence.**
+- sotonúñez2026a, p. 280, Geological setting: "Along with the overlying Mercedes and Asencio formations, it makes part of the Paysandú Group (Bossi & Navarro, 1988)".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Do Veroslavsky and colleagues (2019) date the Paysandú Group?
 
 *2026-11-30*
@@ -65,8 +78,8 @@
 
 ## References
 
-- `veroslavsky2019a`: Veroslavsky, G.; Aubet, N.; Martínez, S.; Heaman, L. M.; Cabrera, F.; Mesa, V. (2019). Late Cretaceous stratigraphy of the southeastern Chaco-Paraná Basin ("Norte Basin" - Uruguay): the Maastrichtian age of the calcretization process. *Geociências* 38(2): 427-449. doi:10.5016/geociencias.v38i2.13779
 - `sotonúñez2026a`: Soto Núñez, M.; Montenegro, F.; Perea, D. (2026). A new Aeolosaurini (Sauropoda, Titanosauria) from the Upper Cretaceous of Uruguay. *Ameghiniana* 63(4): 279-302. doi:10.5710/AMGH.19.06.2026.3689
+- `veroslavsky2019a`: Veroslavsky, G.; Aubet, N.; Martínez, S.; Heaman, L. M.; Cabrera, F.; Mesa, V. (2019). Late Cretaceous stratigraphy of the southeastern Chaco-Paraná Basin ("Norte Basin" - Uruguay): the Maastrichtian age of the calcretization process. *Geociências* 38(2): 427-449. doi:10.5016/geociencias.v38i2.13779
 - `soto2012a`: Soto, M.; Perea, D.; Cambiaso, A. (2012). First sauropod (Dinosauria: Saurischia) remains from the Guichón Formation, Late Cretaceous of Uruguay. *Journal of South American Earth Sciences* 33(1): 68-79. doi:10.1016/j.jsames.2011.08.003
 
 ## Other references

@@ -43,7 +43,7 @@
 - warner-cowgill2026a, p. 4: *T. tanneri* differs "from all basal or non-coelurosaurian tetanurans by the following autapomorphies of the craniomandibular skeleton".
 
 **Ruled out.**
-- *Keeping Galton and Jensen's characters alongside.* Their own authors called them preliminary, and the 2026 paper diagnoses the genus and species anew (user ruling, 2026-11-10).
+- *Keeping Galton and Jensen's characters alongside.* Their own authors called them preliminary, and the 2026 paper diagnoses the genus and species anew.
 
 **Open.** With ten maxillary alveoli now an autapomorphy of *T. tanneri* (warner-cowgill2026a, p. 4), the *T. gurneyi* differentium "fewer than eleven teeth" no longer separates the two species. The record keeps it while the synonymy question above stays open.
 

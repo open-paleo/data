@@ -4,7 +4,7 @@
 
 *2026-11-30*
 
-**Conclusion.** From Lai and Wang (1996), not read, so the group's Coniacian still rests on relays; the stages stand pending that paper (user ruling). Xi and colleagues (2018) relay the 89–86 Ma ages from Wu and colleagues (2002), and Wu and colleagues relay them in turn: their table credits both whole-rock K-Ar ages on Hekou basalt, 89 Ma from the Xiaoxi Basin and 86 Ma from the Ganzhou Basin, to Lai and colleagues (1996), with no errors, samples or levels. In their own voice Wu and colleagues put the Guifeng Group in the "late Late Cretaceous" and its formations in the Late Cretaceous, naming no stage. Governs nothing yet on [Guifeng](../../../stratigraphy/g/guifeng.yml); `stages` unchanged.
+**Conclusion.** From Lai and Wang (1996), not read, so the group's Coniacian still rests on relays; the stages stand pending that paper. Xi and colleagues (2018) relay the 89–86 Ma ages from Wu and colleagues (2002), and Wu and colleagues relay them in turn: their table credits both whole-rock K-Ar ages on Hekou basalt, 89 Ma from the Xiaoxi Basin and 86 Ma from the Ganzhou Basin, to Lai and colleagues (1996), with no errors, samples or levels. In their own voice Wu and colleagues put the Guifeng Group in the "late Late Cretaceous" and its formations in the Late Cretaceous, naming no stage. Governs nothing yet on [Guifeng](../../../stratigraphy/g/guifeng.yml); `stages` unchanged.
 
 **Evidence.**
 - wu2002a, p. 47, Table 2: "小溪盆地 | 河口组 | 玄武岩 | 全岩 K-Ar 法 | 89 | 赖章中等,1996" and "赣州盆地 | 河口组 | 玄武岩 | 全岩 K-Ar 法 | 86 | 赖章中等,1996" ["Xiaoxi Basin, Hekou Formation, basalt, whole-rock K-Ar, 89; Ganzhou Basin … 86; source Lai Zhangzhong and others, 1996", translated].

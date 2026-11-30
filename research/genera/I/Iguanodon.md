@@ -4,7 +4,7 @@
 
 *2026-11-14*
 
-**Conclusion.** Norman's (2012) diagnosis of *I. bernissartensis*, its potential autapomorphies carried as the genus's `diagnostic_features`, since the genus is monotypic (user ruling, 2026-11-14), with `described_in: norman2012a` on the species. It replaces six genus characters that matched no published diagnosis. Norman (1980), the first full osteology, is cited as a reference. Governs `diagnostic_features`, `described_in` and `type_specimen.material` in [*Iguanodon*](../../../genera/I/Iguanodon.yml).
+**Conclusion.** Norman's (2012) diagnosis of *I. bernissartensis*, its potential autapomorphies carried as the genus's `diagnostic_features`, since the genus is monotypic, with `described_in: norman2012a` on the species. It replaces six genus characters that matched no published diagnosis. Norman (1980), the first full osteology, is cited as a reference. Governs `diagnostic_features`, `described_in` and `type_specimen.material` in [*Iguanodon*](../../../genera/I/Iguanodon.yml).
 
 **Evidence.**
 - norman2012a, p. 196: "*Holotype I. bernissartensis.* RBINS R51 [1534], an almost complete articulated skeleton (Norman, 1980)."
