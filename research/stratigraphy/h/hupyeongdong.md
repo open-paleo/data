@@ -1,5 +1,19 @@
 # Hupyeongdong
 
+## Does the Hupyeongdong keep the Albian?
+
+*2026-11-30*
+
+**Conclusion.** No; the formation and its [Gugyedong Member](../../../stratigraphy/g/gugyedong.yml) take the Hayang Group's range, Cenomanian to Campanian, and [*Ultrasaurus tabriensis*](../../../genera/U/Ultrasaurus.yml) follows. Supersedes the 2026-10-03 entry, which gave the Albian from the formation's position below the Sagok Formation, about 100–97 Ma; that is a bracket from maximum depositional ages above it, not a reading of the formation, and the group's own Albian has been dropped (see the [Hayang](../h/hayang.md) entry of the same date). No work cited dates the Hupyeongdong itself, so it takes its unit's range. The chart references kept only for that bracket are removed. Governs `period` and `stages` on [Hupyeongdong](../../../stratigraphy/h/hupyeongdong.yml) and Gugyedong, and `period` on *Ultrasaurus tabriensis*.
+
+**Evidence.**
+- choi2019a, p. 552: the formation lies above the Iljik and below the Jeomgok in the Euiseong subbasin; the dates the paper gives for the Hayang are maximum depositional ages of formations above it.
+
+**Ruled out.**
+- *Albian, from position below the Sagok.* A bracket from limits.
+
+**Open.** A date from the formation itself.
+
 ## What bounds the Hupyeongdong Formation's age?
 
 *2026-10-03*

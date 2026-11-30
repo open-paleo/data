@@ -1,5 +1,23 @@
 # Hayang
 
+## Does Choi (1985) keep the Hayang Group's Albian?
+
+*2026-11-30*
+
+**Conclusion.** No; the Albian is dropped, and the group is Cenomanian to Campanian, Late Cretaceous. Supersedes the 2026-11-27 entry, which held the Albian until Choi (1985) was read. Choi dates the lower Geoncheonri Formation "Aptian to early Albian" on early angiosperm pollen, but the Geoncheonri lies at the top of the group above the Kusandong (Gusandong) Tuff, which Jwa and colleagues (2009) date themselves to the middle Cenomanian, and under [CONTRIBUTING](../../../CONTRIBUTING.md#age-period-and-stages) a dated bed beneath a unit removes the older stages of a fossil age. Choi's Neocomian for the Iljig Formation is a bracket from its position, not a reading. That leaves the Albian on maximum depositional ages alone, which are limits, so the group takes the Cenomanian to Campanian, as Lee and colleagues (2010) interpret it. Governs `period`, `stages` and the choi1985a note on [Hayang](../../../stratigraphy/h/hayang.yml), and through the [Hupyeongdong](../h/hupyeongdong.md) entry of the same date its formation, member and *Ultrasaurus*.
+
+**Evidence.**
+- choi1985a, p. 45: "the age of the basal Geoncheonri can be estimated as Aptian to early Albian, while those of the Jinju and Iljig Formations, lying well below the Geoncheonri Formation, can be bracketed within the Neocomian"; the reading holds "Provided the Cretaceous latitude of the Korean Peninsula be more or less the same as or slightly higher than that of today".
+- choi2019a, p. 552, table of the Hayang Group in the Euiseong and northern Milyang subbasins: the northern Milyang column runs upward through the "Gusandong Tuff", the "Banyawol Fm.", the "Chaeyaksan volcanics" and the "Geoncheonri Fm." at the top.
+- jwa2009a, p. 265: "The zircon U−Pb ages of the Kusandong Tuff are 97.1 ± 2.0 Ma and 97.3 ± 1.8 Ma, indicating that the tuffaceous bed formed during the middle Cenomanian."
+- lee2010b, p. 654: "the Hayang Group is interpreted to have been deposited during the Cenomanian to early Campanian."
+
+**Ruled out.**
+- *Aptian to early Albian, from Choi (1985).* The Geoncheonri overlies a dated middle Cenomanian tuff.
+- *Neocomian for the Iljig, from Choi (1985).* A bracket from position.
+
+**Open.** A date from the lower formations of the group.
+
 ## Does the Hayang keep the Albian?
 
 *2026-11-27*
@@ -36,12 +54,12 @@
 
 ## References
 
-- `lee2010b`: Lee, Y. I.; Choi, T.; Lim, H. S.; Orihashi, Y. (2010). Detrital zircon geochronology of the Cretaceous Sindong Group, Southeast Korea: implications for depositional age and Early Cretaceous igneous activity. *Island Arc* 19(4): 647-658. doi:10.1111/j.1440-1738.2010.00717.x
-- `jwa2009a`: Jwa, Y. J.; Lee, Y. I.; Orihashi, Y. (2009). Eruption age of the Kusandong Tuff in the Cretaceous Gyeongsang Basin, Korea. *Geosciences Journal* 13(3): 265-273. doi:10.1007/s12303-009-0026-0
+- `choi1985a`: Choi, D. K. (1985). Spores and pollen from the Gyeongsang Supergroup, southeastern Korea and their chronologic and paleoecologic implications. *Journal of the Paleontological Society of Korea* 1: 33-50.
 - `choi2019a`: Choi, T.; Kwon, M. G. (2019). 쇄설성 저어콘 U-Pb 연대 측정을 이용한 백악기 의성소분지 사암의 퇴적시기와 기원지 [Depositional age and provenance of the sandstones in the Cretaceous Euiseong subbasin inferred by detrital zircon U-Pb age dating]. *Journal of the Geological Society of Korea* 55(5): 551-581. doi:10.14770/jgsk.2019.55.5.551
+- `jwa2009a`: Jwa, Y. J.; Lee, Y. I.; Orihashi, Y. (2009). Eruption age of the Kusandong Tuff in the Cretaceous Gyeongsang Basin, Korea. *Geosciences Journal* 13(3): 265-273. doi:10.1007/s12303-009-0026-0
+- `lee2010b`: Lee, Y. I.; Choi, T.; Lim, H. S.; Orihashi, Y. (2010). Detrital zircon geochronology of the Cretaceous Sindong Group, Southeast Korea: implications for depositional age and Early Cretaceous igneous activity. *Island Arc* 19(4): 647-658. doi:10.1111/j.1440-1738.2010.00717.x
 
 ## Other references
 
 - `gale2020a`: Gale, A. S.; Mutterlose, J.; Batenburg, S.; Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Petrizzo, M. R. (2020). The Cretaceous Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 1023-1086. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00027-9
 - `lee2020a`: Lee, T. H.; Park, K. H. (2020). Detrital zircon U-Pb geochronology and Hf isotope geochemistry of the Hayang Group, SE Korea and the Himenoura and Goshoura Groups, SW Japan: Signs of subduction-related magmatism after a long resting period. *Minerals* 10(11): 936. doi:10.3390/min10110936
-- `choi1985a`: Choi, D. K. (1985). Spores and pollen from the Gyeongsang Supergroup, southeastern Korea and their chronologic and paleoecologic implications. *Journal of the Paleontological Society of Korea* 1: 33-50.
