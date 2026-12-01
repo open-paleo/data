@@ -1,5 +1,21 @@
 # Mengyin
 
+## What does T'an's 1923 note give for the Mênyin Series?
+
+*2026-12-01*
+
+**Conclusion.** A Jurassic age, with a part perhaps early Cretaceous, which the Mengyin does not take; the stages stay Berriasian to Valanginian. T'an describes the series between disconformities, over the Red Sandstone and under Eocene beds, and dates it from dinosaurs, turtles, fishes, mussels and plants he leaves for later description. Like the early Tithonian the cited works once accepted from the fauna, the age predates the zircon bracket. This note is not the survey Wiman (1929) follows: Wiman cites T'an's paper in the Geological Survey bulletin, which remains unread, so the Open line of the 2026-11-23 entry stands. Governs the note on t'an1923a on [Mengyin](../../../stratigraphy/m/mengyin.yml); `stages` unchanged.
+
+**Evidence.**
+- t'an1923a, p. 29: "This series overlies the Red Sandstone likely in disconformable contact."
+- t'an1923a, p. 30: "So far as we know from the fossils contained, it is nearly confirmable that this series can be referred to the Jurassic and a part of it may extend to early Cretaceous."
+- t'an1923a, pp. 30–31: "This series rests disconformably upon the Mênyin Series".
+
+**Ruled out.**
+- *Jurassic, from T'an's fossils.* An early faunal dating, hedged and on unidentified fossils, which the zircon bracket postdates.
+
+**Open.** Nothing new.
+
 ## How have the cited works dated the Mengyin?
 
 *2026-11-23*
@@ -38,6 +54,7 @@
 
 ## References
 
+- `t'an1923a`: T'an, H. C. (1923). Post Palæozoic formations of the Mên Yin and Lai Wu valleys of Shantung. *Bulletin of the Geological Society of China* 2(1-2): 29-33. doi:10.1111/j.1755-6724.1923.mp21-2003.x
 - `wiman1929a`: Wiman, C. (1929). Die Kreide-Dinosaurier aus Shantung [The Cretaceous dinosaurs from Shantung]. *Palaeontologia Sinica, Series C* 6(1): 1-67.
 - `wilson2009a`: Wilson, J. A.; Upchurch, P. (2009). Redescription and reassessment of the phylogenetic affinities of Euhelopus zdanskyi (Dinosauria: Sauropoda) from the Early Cretaceous of China. *Journal of Systematic Palaeontology* 7(2): 199-239. doi:10.1017/S1477201908002691
 - `xu2015b`: Xu, J.; Li, Z. (2015). Middle–Late Mesozoic sedimentary provenances of the Luxi and Jiaolai areas: implications for tectonic evolution of the North China Block. *Journal of Asian Earth Sciences* 111: 284-301. doi:10.1016/j.jseaes.2015.07.008
