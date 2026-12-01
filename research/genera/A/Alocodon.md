@@ -35,4 +35,4 @@
 
 ## Other references
 
-- `barrón2003a`: Barrón, E.; Azerêdo, A. C. (2003). Palynology of the Jurassic (Callovian-Oxfordian) succession from Pedrógão (Lusitanian Basin, Portugal). Palaeoecological and palaeobiogeographical aspects. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 227: 259-286.
+- `barrón2003a`: Barrón, E.; Azerêdo, A. C. (2003). Palynology of the Jurassic (Callovian-Oxfordian) succession from Pedrógão (Lusitanian Basin, Portugal). Palaeoecological and palaeobiogeographical aspects. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 227(2): 259-286. doi:10.1127/njgpa/227/2003/259

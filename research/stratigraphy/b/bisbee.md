@@ -34,6 +34,6 @@
 
 ## References
 
-- `dickinson1989a`: Dickinson, W. R.; Fiorillo, A. R.; Hall, D. L.; Monreal, R.; Potochnik, A. R.; Swift, P. N. (1989). Cretaceous strata of southern Arizona. In *Geologic Evolution of Arizona, Arizona Geological Society Digest*, pp. 447-461.
+- `dickinson1989a`: Dickinson, W. R.; Fiorillo, A. R.; Hall, D. L.; Monreal, R.; Potochnik, A. R.; Swift, P. N. (1989). Cretaceous strata of southern Arizona. In *Geologic Evolution of Arizona (Jenney, J. P.; Reynolds, S. J., eds.)*, pp. 447-461. Arizona Geological Society, Tucson.
 - `kluth1982a`: Kluth, C. F.; Butler, R. F.; Harding, L. E.; Shafiqullah, M.; Damon, P. E. (1982). Paleomagnetism of Late Jurassic rocks in the northern Canelo Hills, southeastern Arizona. *Journal of Geophysical Research* 87(B8): 7079-7086. doi:10.1029/JB087iB08p07079
 - `vedder1984a`: Vedder, L. K. (1984). Stratigraphic relationship between the Late Jurassic Canelo Hills Volcanics and the Glance Conglomerate, southeastern Arizona. Masters thesis, University of Arizona, Tucson.

@@ -84,7 +84,7 @@
 
 ## References
 
-- `mclachlan1976a`: McLachlan, I. R.; McMillan, I. K. (1976). Review and stratigraphic significance of southern Cape Mesozoic palaeontology. *Transactions of the Geological Society of South Africa* 79: 197-212.
+- `mclachlan1976a`: McLachlan, I. R.; McMillan, I. K. (1976). Review and stratigraphic significance of southern Cape Mesozoic palaeontology. *Transactions of the Geological Society of South Africa* 79(2): 197-212.
 - `mcmillan2003a`: McMillan, I. K. (2003). The Foraminifera of the Late Valanginian to Hauterivian (Early Cretaceous) Sundays River Formation of the Algoa Basin, Eastern Cape Province, South Africa. *Annals of the South African Museum* 106: 1-274.
 - `forster2023a`: Forster, C. A.; de Klerk, W. J.; Poole, K. E.; Chinsamy-Turan, A.; Roberts, E. M.; Ross, C. F. (2023). Iyuku raathi, a new iguanodontian dinosaur from the Early Cretaceous Kirkwood Formation, South Africa. *The Anatomical Record* 306(7): 1762-1803. doi:10.1002/ar.25038
 - `deklerk2000a`: de Klerk, W. J.; Forster, C. A.; Sampson, S. D.; Chinsamy, A.; Ross, C. F. (2000). A new coelurosaurian dinosaur from the Early Cretaceous of South Africa. *Journal of Vertebrate Paleontology* 20(2): 324-332. doi:10.1671/0272-4634(2000)020[0324:ancdft]2.0.co;2

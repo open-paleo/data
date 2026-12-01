@@ -96,7 +96,7 @@
 
 ## References
 
-- `krassilov1982a`: Krassilov, V. (1982). Early Cretaceous flora of Mongolia. *Palaeontographica Abteilung B* 181: 1-43.
+- `krassilov1982a`: Krassilov, V. (1982). Early Cretaceous flora of Mongolia. *Palaeontographica Abteilung B* 181(1-3): 1-43.
 - `jerzykiewicz1991a`: Jerzykiewicz, T.; Russell, D. A. (1991). Late Mesozoic stratigraphy and vertebrates of the Gobi Basin. *Cretaceous Research* 12(4): 345-377. doi:10.1016/0195-6671(91)90015-5
 - `berkey1927a`: Berkey, C. P.; Morris, F. K. (1927). Geology of Mongolia. American Museum of Natural History, New York.
 - `sinitsa1993a`: Sinitsa, S. M. (1993). Jurassic and Lower Cretaceous of Central Mongolia. *Trudy Sovmestnaya Rossiisko-Mongol'skaya Paleontologicheskaya Ekspeditsiya* 42: 1-236.

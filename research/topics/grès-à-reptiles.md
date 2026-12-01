@@ -63,7 +63,7 @@
 
 ## References
 
-- `westphal1990a`: Westphal, M.; Durand, J. P. (1990). Magnétostratigraphie des séries continentales fluvio-lacustres du Crétacé supérieur dans le synclinal de l'Arc (région d'Aix-en-Provence, France) [Magnetostratigraphy of the Upper Cretaceous continental fluvio-lacustrine series of the Arc syncline (Aix-en-Provence region, France)]. *Bulletin de la Société Géologique de France* 6(4): 609-620. doi:10.2113/gssgfbull.VI.4.609
+- `westphal1990a`: Westphal, M.; Durand, J. P. (1990). Magnétostratigraphie des séries continentales fluvio-lacustres du Crétacé supérieur dans le synclinal de l'Arc (région d'Aix-en-Provence, France) [Magnetostratigraphy of the Upper Cretaceous continental deposits of the basin of Aix-en-Provence (France)]. *Bulletin de la Société Géologique de France* 6(4): 609-620. doi:10.2113/gssgfbull.VI.4.609
 - `buffetaut1991d`: Buffetaut, E.; Le Loeuff, J. (1991). Late Cretaceous dinosaur faunas of Europe: some correlation problems. *Cretaceous Research* 12(2): 159-176. doi:10.1016/S0195-6671(05)80022-9
 - `cojan2006a`: Cojan, I.; Moreau, M. G. (2006). Correlation of terrestrial climatic fluctuations with global signals during the Upper Cretaceous-Danian in a compressive setting (Provence, France). *Journal of Sedimentary Research* 76(3): 589-604. doi:10.2110/jsr.2006.045
 - `catzigras1969a`: Catzigras, F.; Colomb, E.; Durand, J. P.; et al. (1969). Carte géologique de la France à 1/50 000, feuille Aix-en-Provence (XXXII-44, n° 1021), notice explicative [Geological map of France at 1:50,000, Aix-en-Provence sheet, explanatory notice]. Bureau de Recherches Géologiques et Minières (BRGM).

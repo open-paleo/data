@@ -4,7 +4,7 @@
 
 *2026-11-27*
 
-**Conclusion.** Its unit's, Callovian–Oxfordian. Zhao and Currie (1993) place the holotype in "the upper 30 m of the Middle Jurassic Wucaiwan Formation" with no stage. Carrano and colleagues' (2012) "middle Bathonian–late Callovian" for the lower Shishugou is relayed from Brusatte and colleagues (2010) and Zhao and colleagues (2010), neither held, so the holotype has no reading of its own and takes the [Shishugou](../../stratigraphy/s/shishugou.md)'s range. Governs `period` and `stage: [Callovian, Oxfordian]` on [*Monolophosaurus jiangi*](../../../genera/M/Monolophosaurus.yml), replacing `[Bathonian, Callovian]`.
+**Conclusion.** Its unit's, Callovian–Oxfordian. Zhao and Currie (1993) place the holotype in "the upper 30 m of the Middle Jurassic Wucaiwan Formation" with no stage. Carrano and colleagues' (2012) "middle Bathonian–late Callovian" for the lower Shishugou is relayed from Brusatte and colleagues (2010) and Zhao and colleagues (2009), neither held, so the holotype has no reading of its own and takes the [Shishugou](../../stratigraphy/s/shishugou.md)'s range. Governs `period` and `stage: [Callovian, Oxfordian]` on [*Monolophosaurus jiangi*](../../../genera/M/Monolophosaurus.yml), replacing `[Bathonian, Callovian]`.
 
 **Evidence.**
 - zhao1993a, pp. 2027–2028: "The specimen was found in the upper 30 m of the Middle Jurassic Wucaiwan Formation (in the highest of three members)."
@@ -13,7 +13,7 @@
 **Ruled out.**
 - *Bathonian.* Relayed from unread works.
 
-**Open.** Brusatte and colleagues (2010) and Zhao and colleagues (2010) have not been read.
+**Open.** Brusatte and colleagues (2010) and Zhao and colleagues (2009) have not been read.
 
 ## Is the coordinate in the Monolophosaurus type-locality line the holotype's position?
 
@@ -40,5 +40,5 @@
 
 ## Other references
 
-- `brusatte2010b`: Brusatte, S.; Benson, R. B. J.; Zhao, X.-J.; Currie, P. J. (2010). The skull of Monolophosaurus jiangi (Dinosauria: Theropoda) and its implications for early theropod phylogeny and evolution. *Zoological Journal of the Linnean Society* 158: 573-607.
-- `zhao2010a`: Zhao, X.-J.; Benson, R. B. J.; Brusatte, S. L.; Currie, P. J. (2010). The postcranial skeleton of Monolophosaurus jiangi (Dinosauria: Theropoda) from the Middle Jurassic of Xinjiang, China, and a review of Middle Jurassic Chinese theropods. *Geological Magazine* 147: 13-27.
+- `brusatte2010b`: Brusatte, S. L.; Benson, R. B. J.; Currie, P. J.; Zhao, X.-J. (2010). The skull of Monolophosaurus jiangi (Dinosauria: Theropoda) and its implications for early theropod phylogeny and evolution. *Zoological Journal of the Linnean Society* 158(3): 573-607. doi:10.1111/j.1096-3642.2009.00563.x
+- `zhao2009a`: Zhao, X.-J.; Benson, R. B. J.; Brusatte, S. L.; Currie, P. J. (2009). The postcranial skeleton of Monolophosaurus jiangi (Dinosauria: Theropoda) from the Middle Jurassic of Xinjiang, China, and a review of Middle Jurassic Chinese theropods. *Geological Magazine* 147(1): 13-27. doi:10.1017/S0016756809990240

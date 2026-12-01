@@ -51,7 +51,7 @@
 ## References
 
 - `zuo2017a`: Zuo, F.; Heimhofer, U.; Huck, S.; Luppold, F. W.; Wings, O.; Erbacher, J. (2017). Sedimentology and depositional sequences of a Kimmeridgian carbonate ramp system, Lower Saxony Basin, Northern Germany. *Facies* 64(1). doi:10.1007/s10347-017-0513-0
-- `gramann1997a`: Gramann, F.; Heunisch, C.; Klassen, H.; Kockel, F.; Dulce, G.; Harms, F.; Katschorek, T.; Mönnig, E.; Schudack, M.; Schudack, U.; Thies, D.; Weiss, M. (1997). Das Niedersächsische Oberjura-Becken-Ergebnisse Interdisziplinärer Zusammenarbeit. *Zeitschrift der Deutschen Geologischen Gesellschaft* 148: 165-236.
+- `gramann1997a`: Gramann, F.; Heunisch, C.; Klassen, H.; Kockel, F.; Dulce, G.; Harms, F.-J.; Katschorek, T.; Mönnig, E.; Schudack, M.; Schudack, U.; Thies, D.; Weiss, M. (1997). Das Niedersächsische Oberjura-Becken – Ergebnisse interdisziplinärer Zusammenarbeit. *Zeitschrift der Deutschen Geologischen Gesellschaft* 148(2): 165-236.
 - `evers2020a`: Evers, S. W.; Wings, O. (2020). Late Jurassic theropod dinosaur bones from the Langenberg Quarry (Lower Saxony, Germany) provide evidence for several theropod lineages in the central European archipelago. *PeerJ* 8: e8437. doi:10.7717/peerj.8437
 
 ## Other references

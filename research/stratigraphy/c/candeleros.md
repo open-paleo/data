@@ -89,7 +89,7 @@
 
 ## References
 
-- `tunik2010a`: Tunik, M.; Folguera, A.; Naipauer, M.; Pimentel, M.; Ramos, V. (2010). Early uplift and orogenic deformation in the Neuquén Basin: constraints on the Andean uplift from U–Pb and Hf isotopic data of detrital zircons. *Tectonophysics* 489(1-4): 258-273. doi:10.1016/j.tecto.2010.04.017
+- `tunik2010a`: Tunik, M.; Folguera, A.; Naipauer, M.; Pimentel, M.; Ramos, V. A. (2010). Early uplift and orogenic deformation in the Neuquén Basin: constraints on the Andean uplift from U–Pb and Hf isotopic data of detrital zircons. *Tectonophysics* 489(1-4): 258-273. doi:10.1016/j.tecto.2010.04.017
 - `garrido2010a`: Garrido, A. C. (2010). Estratigrafía del Grupo Neuquén, Cretácico Superior de la Cuenca Neuquina (Argentina): nueva propuesta de ordenamiento litoestratigráfico [Stratigraphy of the Neuquén Group, Upper Cretaceous of the Neuquén Basin (Argentina): a new proposal for lithostratigraphic arrangement]. *Revista del Museo Argentino de Ciencias Naturales, Nueva Serie* 12(2): 121-177. doi:10.22179/REVMACN.12.239
 - `hugo2001a`: Hugo, C. A.; Leanza, H. A. (2001). Hoja Geológica 3969-IV, General Roca, provincias de Río Negro y Neuquén [Geological Sheet 3969-IV, General Roca, Río Negro and Neuquén provinces]. *Boletín del Instituto de Geología y Recursos Minerales, Servicio Geológico Minero Argentino* 308: 1-65.
 - `calvo1999a`: Calvo, J. O. (1999). Dinosaurs and other vertebrates of the Lake Ezequiel Ramos Mexía area, Neuquén-Patagonia, Argentina. *National Science Museum Monographs* 15: 13-45.
