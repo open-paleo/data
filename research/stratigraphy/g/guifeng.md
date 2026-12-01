@@ -1,5 +1,20 @@
 # Guifeng
 
+## Do Lai and Wang's (1996) basalt ages date the Guifeng?
+
+*2026-12-01*
+
+**Conclusion.** No; the Coniacian, Santonian and Campanian go, and the group is Maastrichtian. Answers the Open line of the 2026-11-30 entry and supersedes the 2026-10-01 entry's Coniacian–Maastrichtian. Lai and Wang name neither the Guifeng Group nor the Hekou Formation: the two whole-rock K–Ar basalt ages, 88.7 Ma from the Xiaoxi Basin and 85.9 Ma from the Ganzhou Basin, are from the Ganzhou Formation, which they date from late Early to early Late Cretaceous. Wu and colleagues (2002), and Xi and colleagues (2018) after them, set the two ages on Hekou Formation basalt, a correlation rather than a reading. Without them the Coniacian has no source, and the Santonian and Campanian were only the span between it and the Maastrichtian, which rests on the vertebrates of Jin and colleagues (2022) and the pollen of Yao and colleagues (2026). Li and colleagues' (2018) "after ~100 Ma" is a limit. With its early side gone, the dispute over the basal age is removed. Governs `stages: [Maastrichtian]`, the absent `dispute`, and the notes on xi2018a and lai1996a on [Guifeng](../../../stratigraphy/g/guifeng.yml).
+
+**Evidence.**
+- lai1996a, p. 113, Table 1: "小溪盆地 | 赣州组 | 玄武岩 | 全岩 K-Ar 法 | 88.7" ["Xiaoxi Basin | Ganzhou Formation | basalt | whole-rock K-Ar | 88.7", translated]; "赣州盆地 | 赣州组 | 玄武岩 | 全岩 K-Ar 法 | 85.9" ["Ganzhou Basin | Ganzhou Formation | basalt | whole-rock K-Ar | 85.9", translated].
+- lai1996a, p. 114: "赣州组：同位素年龄区间为 106～85Ma，属早白垩纪晚期至晚白垩纪早期。" ["Ganzhou Formation: the isotopic ages range from 106 to 85 Ma, late Early Cretaceous to early Late Cretaceous.", translated]
+
+**Ruled out.**
+- *Coniacian to Campanian, from the 89–86 Ma basalts.* The original assigns them to the Ganzhou Formation in other basins; their place in the Hekou is a later correlation.
+
+**Open.** Nothing.
+
 ## Where do the Hekou basalt ages come from?
 
 *2026-11-30*
@@ -78,11 +93,12 @@ Nothing beyond the readings the 2026-10-01 entry rules out.
 
 ## References
 
+- `xi2018a`: Xi, D. P.; Wan, X. Q.; Li, G. B.; Li, G. (2018). Cretaceous integrative stratigraphy and timescale of China. *Science China Earth Sciences* 62(1): 256-286. doi:10.1007/s11430-017-9262-y
+- `lai1996a`: Lai, Z. Z.; Wang, A. C. (1996). 赣南中生代火山活动时代及岩浆来源 [The Mesozoic volcanic age and the source of magma in South Jiangxi]. *Geology of Jiangxi* 10(2): 111-118.
 - `wu2002a`: Wu, J. H.; Zhou, W. X.; Zhang, B. T. (2002). 江西及广东北部中生代晚期地层层序和时代——兼论《江西省岩石地层》中存在的问题 [Stratigraphical sequence and geochronology of the late Mesozoic Era in Jiangxi Province and Northern Guangdong Province]. *Geological Review* 48(1): 44-53. doi:10.16509/j.georeview.2002.01.009
 - `xie2001a`: Xie, A. Z. (2001). 信江盆地晚白垩世沉积体系特征与圭峰群地层划分的讨论 [Discussion about the subdivision of the Guifeng Group and the sedimentary system and facies model in the Late Cretaceous of the Xinjiang Basin]. *Journal of East China Geological Institute* 24(1): 5-10.
 - `li2018a`: Li, X. H.; Zhang, C. K.; Wang, Y.; Liu, L. (2018). 华南晚中生代陆相地层年代及关系研究 [Age and relationships of Late Mesozoic continental strata in South China]. *Acta Geologica Sinica* 92(6): 1107-1130.
 - `gale2020a`: Gale, A. S.; Mutterlose, J.; Batenburg, S.; Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Petrizzo, M. R. (2020). The Cretaceous Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 1023-1086. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00027-9
-- `xi2018a`: Xi, D. P.; Wan, X. Q.; Li, G. B.; Li, G. (2018). Cretaceous integrative stratigraphy and timescale of China. *Science China Earth Sciences* 62(1): 256-286. doi:10.1007/s11430-017-9262-y
 - `xi2021a`: Xi, D. P.; Sun, L. X.; Qin, Z. H.; Li, G. B.; Li, G.; Wan, X. Q. (2021). Lithostratigraphic subdivision and correlation of the Cretaceous in China. *Journal of Stratigraphy* 45(3): 375-401. doi:10.19839/j.cnki.dcxzz.2021.0030
 - `jin2022a`: Jin, X.; Mao, F.; Du, T.; Yang, Y.; Meng, J. (2022). A new multituberculate from the latest Cretaceous of central China and its implications for multituberculate tooth homologies and occlusion. *Journal of Mammalian Evolution* 30(1): 1-20. doi:10.1007/s10914-022-09636-2
 - `xing2020b`: Xing, L.; Niu, K.; Wang, D.; Prieto-Márquez, A. (2020). A partial articulated hadrosaurid skeleton from the Maastrichtian (Upper Cretaceous) of the Ganzhou area, Jiangxi Province, China. *Historical Biology* 33(10): 2256-2259. doi:10.1080/08912963.2020.1782397

@@ -1,5 +1,19 @@
 # Belly River
 
+## What does Dawson's Report B print in place of the pamphlet?
+
+*2026-12-01*
+
+**Conclusion.** The same arrangement, so the 2026-11-23 entry's reading of Dawson stands; its three Dawson evidence lines, quoted from the 1882 pamphlet, are superseded by Report B's wording. Report B, which Dawson calls a reprint of the pamphlet with additions and corrections, prints the table on p. 4 B with the Belly River series in a "Niobrara ?" brace below the Pierre. In place of the pamphlet's "(including Judith River series)", a footnote on p. 2 B says the term Laramie is not meant to separate the beds from the Judith River and Fort Union series. Governs `rank: group` and `stages` on [Belly River](../../../stratigraphy/b/belly-river.yml), unchanged.
+
+**Evidence.**
+- dawson1883a, p. 1 B: "In submitting the following report, I may state that it is essentially a reprint, with additions and corrections, of a note published in May, 1882."
+- dawson1883a, p. 2 B, footnote: "The term Laramie is used in a general sense for the Upper Cretaceous or Lower Eocene beds which overlie the Fox Hill Series (Cret. No. 5). It is not intended by its use to differentiate the beds so named from those of the Judith River and Fort Union series".
+- dawson1883a, p. 4 B: "PIERRE. { Blackish and lead-coloured shales, with occasional sandstone intercalations, especially toward the mountains."; "NIOBRARA ? { Belly River series. Sandstones, shales and sandy clays, generally of pale greyish tints. Marine and fresh water fossils."
+- dawson1883a, p. 4 B: "So far, no reason has been found to suppose that any Tertiary rocks newer than the Laramie have been found in this district, or indeed in any part of the Canadian North-west Territory."
+
+**Open.** Nothing.
+
 ## Who raised the Belly River to group rank?
 
 *2026-11-29*
@@ -71,13 +85,13 @@
 
 ## References
 
+- `dawson1883a`: Dawson, G. M. (1883). Preliminary report on the geology of the Bow and Belly River region, N. W. Territory, with special reference to the coal deposits. *Geological and Natural History Survey of Canada, Report of Progress for 1880-81-82*: 1-23.
 - `jerzykiewicz1994a`: Jerzykiewicz, T.; Norris, D. K. (1994). Stratigraphy, structure and syntectonic sedimentation of the Campanian 'Belly River' clastic wedge in the southern Canadian Cordillera. *Cretaceous Research* 15(4): 367-399. doi:10.1006/cres.1994.1022
 - `rogers2016a`: Rogers, R. R.; Kidwell, S. M.; Deino, A. L.; Mitchell, J. P.; Nelson, K.; Thole, J. T. (2016). Age, correlation, and lithostratigraphic revision of the Upper Cretaceous (Campanian) Judith River Formation in its type area (north-central Montana), with a comparison of low- and high-accommodation alluvial records. *Journal of Geology* 124: 99-135. doi:10.1086/684289
 - `cspg2010a`: Canadian Society of Petroleum Geologists (2010). Belly River Formation. Canadian Society of Petroleum Geologists.
 - `rozhdestvensky1968a`: Rozhdestvensky, A. K. (1968). Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]. In *[Upper Paleozoic and Mesozoic Amphibians and Reptiles] (Tatarinov, L. P. et al., eds.)*, pp. 97-141. Akademia Nauk SSSR, Moscow.
 - `eberth2005a`: Eberth, D. A. (2005). The geology. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 54-82. Indiana University Press, Bloomington.
 - `ogg2004a`: Ogg, J. G.; Agterberg, F. P.; Gradstein, F. M. (2004). The Cretaceous Period. In *A Geologic Time Scale 2004 (Gradstein, F. M.; Ogg, J. G.; Smith, A. G., eds)*, pp. 344-383. Cambridge University Press, Cambridge. doi:10.1017/CBO9780511536045.020
-- `dawson1883a`: Dawson, G. M. (1883). Preliminary report on the geology of the Bow and Belly rivers region, North-west Territory, with special reference to coal deposits. *Geological and Natural History Survey and Museum of Canada, Report of Progress, 1880–82*: 1-23.
 
 ## Other references
 

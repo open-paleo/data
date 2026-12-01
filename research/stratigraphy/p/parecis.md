@@ -1,5 +1,21 @@
 # Parecis
 
+## Does Gibson and colleagues' (1997) date fall within the Parecis?
+
+*2026-12-01*
+
+**Conclusion.** Not as the paper gives it; the Santonian stays out. Answers the Open line of the entry on whether the Parecis takes the Santonian. Gibson and colleagues date one sample of the Poxoreu Igneous Province, 92SOB52, at 83.9 ± 0.4 Ma by laser Ar–Ar, and their Table 2 places it at Poxoreu, on the rift margin, where the lavas overlie Permo-Carboniferous and Triassic sediments. The lavas they describe as intercalated with the basal Cachoeira do Bom Jardim, a formation Weska (2006) places in the Parecis Group, are in the rift basins such as Dom Aquino, and none of those is dated. The paper names neither the Parecis Group nor the Paredão Grande. Governs `stages: [Campanian, Maastrichtian]` and the note on gibson1997a on [Parecis](../../../stratigraphy/p/parecis.yml), unchanged.
+
+**Evidence.**
+- gibson1997a, p. 305: "A petrographically fresh lava from the PIP has been dated by laser 40Ar/39Ar techniques at the Open University (Hawkesworth et al. 1992). An isochron of 83.9 ± 0.4 Ma (Table 1) was obtained for this sample."
+- gibson1997a, p. 305: "in the rift basins (e.g. Dom Aquino) the lavas are intercalated with the basal conglomerates of the Cachoeira do Bom Jardim fm and on the rift margins (e.g. Poxoreu), lava flows up to 30 m thick overlie Permo-Carboniferous (Aquidauana fm) and Triassic (Botucatu fm) sediments".
+- gibson1997a, p. 306, Table 2: sample 92SOB52 under the locality "Poxoreu".
+
+**Ruled out.**
+- *Santonian, from 83.9 ± 0.4 Ma.* The dated sample is from the rift margin, outside the group's succession.
+
+**Open.** Nothing.
+
 ## Does Weska's (2006) redefinition move any Mato Grosso record?
 
 *2026-11-27*
@@ -43,8 +59,8 @@
 
 ## References
 
-- `bittencourt2011a`: Bittencourt, J. S.; Langer, M. C. (2011). Mesozoic dinosaurs from Brazil and their biogeographic implications. *Anais da Academia Brasileira de Ciências* 83(1): 23-60. doi:10.1590/s0001-37652011000100003
 - `gibson1997a`: Gibson, S. A.; Thompson, R. N.; Weska, R. K.; Dickin, A. P.; Leonardos, O. H. (1997). Late Cretaceous rift-related upwelling and melting of the Trindade starting mantle plume head beneath western Brazil. *Contributions to Mineralogy and Petrology* 126: 303-314.
+- `bittencourt2011a`: Bittencourt, J. S.; Langer, M. C. (2011). Mesozoic dinosaurs from Brazil and their biogeographic implications. *Anais da Academia Brasileira de Ciências* 83(1): 23-60. doi:10.1590/s0001-37652011000100003
 - `weska1996a`: Weska, R. K. (1996). Geologia da região diamantífera de Poxoréu e áreas adjacentes, Mato Grosso [Geology of the diamond-bearing region of Poxoréu and adjacent areas, Mato Grosso]. Doctoral thesis, Instituto de Geociências, Universidade de São Paulo. doi:10.11606/t.44.1996.tde-12112015-162952
 - `weska2006a`: Weska, R. K. (2006). Uma síntese do Cretáceo Superior mato-grossense [A synthesis of the Upper Cretaceous of Mato Grosso]. *Geociências* 25: 71-81.
 

@@ -1,5 +1,16 @@
 # Aïn el Guettar
 
+## Is the Aïn el Guettar's palynological Aptian independent of Busson?
+
+*2026-12-01*
+
+**Conclusion.** Yes. Barale and colleagues (1998) credit the palynological late Aptian to early Albian to D. Pons, in Ben Ismaïl's (1991) thesis, and cite Busson only for other units and for the formation's tree trunks. They add no dating of their own. Answers the Open line of the entry on whether the Aptian traces to a single relayed reading. Governs `stages: [Aptian, Albian]` on [Aïn el Guettar](../../../stratigraphy/a/aïn-el-guettar.yml), unchanged.
+
+**Evidence.**
+- barale1998a, p. 814: "En 1991, D. Pons (in Ben Ismaïl), sur la base d'une association palynologique propose un âge aptien supérieur – albien inférieur pour les grès de la « formation Aïn El Guettar »." ["In 1991, D. Pons (in Ben Ismaïl), on the basis of a palynological association, proposed a late Aptian – early Albian age for the sandstones of the 'Aïn El Guettar Formation'.", translated]
+
+**Open.** Ben Ismaïl (1991), the thesis that holds the palynology, has not been read.
+
 ## Does the Aptian trace to a single relayed reading?
 
 *2026-11-25*
@@ -39,6 +50,7 @@
 
 ## References
 
+- `barale1998a`: Barale, G.; Zarbout, M.; Philippe, M. (1998). Niveaux à végétaux fossiles en environnement fluviatile à marin proximal dans le Dahar (Bathonien à Albien–Sud Tunisien) [Fossil plant levels in fluvial to marine environments from the Dahar (Bathonian to Albian, southern Tunisia)]. *Bulletin de la Société Géologique de France* 169(6): 811-819.
 - `fanti2014a`: Fanti, F.; Cau, A.; Martinelli, A.; Contessi, M. (2014). Integrating palaeoecology and morphology in theropod diversity estimation: a case from the Aptian-Albian of Tunisia. *Palaeogeography, Palaeoclimatology, Palaeoecology* 410: 39-57. doi:10.1016/j.palaeo.2014.05.033
 - `ibrahim2020a`: Ibrahim, N.; Sereno, P. C.; Varricchio, D. J.; Martill, D. M.; Dutheil, D. B.; Unwin, D. M.; Baidder, L.; Larsson, H. C. E.; Zouhri, S.; Kaoukaya, A. (2020). Geology and paleontology of the Upper Cretaceous Kem Kem Group of eastern Morocco. *ZooKeys* 928: 1-216. doi:10.3897/zookeys.928.47517
 - `fanti2012b`: Fanti, F.; Contessi, M.; Franchi, F. (2012). The "Continental Intercalaire" of southern Tunisia: stratigraphy, paleontology, and paleoecology. *Journal of African Earth Sciences* 73-74: 1-23. doi:10.1016/j.jafrearsci.2012.07.006
@@ -47,7 +59,6 @@
 ## Other references
 
 - `benismaïl1991a`: Ben Ismaïl, M. H. (1991). Les bassins mésozoïques (Trias à Aptien) du sud de la Tunisie: stratigraphie intégrée, caractéristiques géophysiques et évolution géodynamique [The Mesozoic basins (Triassic to Aptian) of southern Tunisia: integrated stratigraphy, geophysical characteristics and geodynamic evolution]. Doctoral thesis, Université de Tunis II.
-- `barale1998a`: Barale, G.; Zarbout, M.; Philippe, M. (1998). Niveaux à végétaux fossiles en environnement fluviatile à marin proximal dans le Dahar (Bathonien à Albien–Sud Tunisien) [Fossil plant levels in fluvial to proximal marine environments in the Dahar (Bathonian to Albian, southern Tunisia)]. *Bulletin de la Société Géologique de France* 169: 811-819.
 - `dridi2018a`: Dridi, J. (2018). New fossils of the giant pholidosaurid genus Sarcosuchus from the Early Cretaceous of Tunisia. *Journal of African Earth Sciences* 147: 268-280. doi:10.1016/j.jafrearsci.2018.06.023
 - `busson1967a`: Busson, G. (1967). Le Mésozoïque saharien. 1re partie: l'Extrême-Sud tunisien [The Saharan Mesozoic. Part 1: the far south of Tunisia]. *Publications du Centre de Recherches sur les Zones Arides, Série Géologie* 8: 1-194.
 - `busson1970a`: Busson, G. (1970). Le Mésozoïque saharien. 2ème partie: Essai de synthèse des données des sondages algéro-tunisiens [The Saharan Mesozoic. Part 2: a synthesis of data from Algerian and Tunisian boreholes]. *Publications du Centre de Recherches sur les Zones Arides, Série Géologie* 11: 1-810.

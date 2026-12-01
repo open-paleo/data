@@ -1,5 +1,18 @@
 # Fleming Fjord
 
+## Do Clemmensen's two 1980 bulletins give the Fleming Fjord a Carnian?
+
+*2026-12-01*
+
+**Conclusion.** Bulletin 139 does, queried, and the Carnian still stays out. Answers the Open line of the 2026-11-30 entry for Clemmensen. Clemmensen (1980a), who defines the formation and its members, suggests "a Late Triassic (? Carnian to Rhaetian) age" from its conchostracans and ostracods, and gives the basal Edderfugledal Member as probably Late Triassic, Carnian with a query; his earlier Bulletin 136, Clemmensen (1980b), puts the Edderfugledal beds in the Middle Triassic, Ladinian with a query. Clemmensen and colleagues (2020) narrow the author's own dating to "most likely Norian – early Rhaetian", so the 2026-11-23 entry's ruling against a Carnian base stands. Governs `stages: [Norian, Rhaetian]` on [Fleming Fjord](../../../stratigraphy/f/fleming-fjord.yml), unchanged.
+
+**Evidence.**
+- clemmensen1980a, p. 40: "A Late Triassic (? Carnian to Rhaetian) age is suggested on the basis of the conchostracans (Euestheria minuta (von Zieten)) from the middle part of the formation, and ostracods (Darwinula sp.) in the upper part of the formation (cf. Grasmück & Trümpy, 1969)."
+- clemmensen1980a, p. 43: "The age is probably Late Triassic (Carnian?)."
+- clemmensen1980b, p. 32: "the overlying Middle Triassic (Ladinian?) Sporfjeld Beds".
+
+**Open.** Seidler (2000), the last of the sources behind Müller and colleagues' (2005) chart, has not been read.
+
 ## Do Surlyk (1990) and Stemmerik (2001) give the Fleming Fjord a Carnian?
 
 *2026-11-30*
@@ -43,13 +56,15 @@
 - kent1996a, p. 133: the first option "would imply that the Fleming Fjord section extends from the just within magnetochron E16n (ca. 207.5 Ma) to magnetochron E19n (ca. 211 Ma), representing a duration of about 3.5 m.y. in the late Norian"; the second, "from just within magnetochron E13n (ca. 218 Ma) to just within magnetochron E16n (ca. 212.5 Ma)", in the early Norian; "the first correlation option is preferred".
 
 **Ruled out.**
-- *A Carnian base.* Clemmensen and colleagues (2020) report "late Carnian – early Rhaetian" as the age Clemmensen (1980b) and Müller and colleagues (2005) gave the group, then give their own as "most likely Norian – early Rhaetian" and write that faunal evidence cannot show whether the Edderfugledal reaches the Carnian. Clemmensen's later dating narrows his earlier one. Kent and Clemmensen's (1996) conchostracan "?Carnian to ?Norian" is queried at both ends, a hedge rather than a reading.
+- *A Carnian base.* Clemmensen and colleagues (2020) report "late Carnian – early Rhaetian" as the age Clemmensen (1980a) and Müller and colleagues (2005) gave the group, then give their own as "most likely Norian – early Rhaetian" and write that faunal evidence cannot show whether the Edderfugledal reaches the Carnian. Clemmensen's later dating narrows his earlier one. Kent and Clemmensen's (1996) conchostracan "?Carnian to ?Norian" is queried at both ends, a hedge rather than a reading.
 - *Norian only, from the magnetochronology.* Kent and Clemmensen (1996) sampled the Malmros Klint and the lowest 80 m of the Carlsberg Fjord beds, not the Tait Bjerg Member, so their late Norian and the Ørsted Dal's "latest Norian" that Clemmensen and colleagues (2020) derive from it say nothing against the Tait Bjerg's Rhaetian, which rests on its own ostracods and palynomorphs.
 
 **Open.** Whether the Edderfugledal Formation reaches the Carnian. Clemmensen and colleagues (2020) relay a "late Carnian – early Norian" for it from Müller and colleagues (2005), not read; that paper would show what the Carnian rests on.
 
 ## References
 
+- `clemmensen1980a`: Clemmensen, L. B. (1980). Triassic lithostratigraphy of East Greenland between Scoresby Sund and Kejser Franz Josephs Fjord. *Grønlands Geologiske Undersøgelse Bulletin* 139: 1-56. doi:10.34194/bullggu.v139.6681
+- `clemmensen1980b`: Clemmensen, L. B. (1980). Triassic rift sedimentation and palaeogeography of central East Greenland. *Grønlands Geologiske Undersøgelse Bulletin* 136: 1-72. doi:10.34194/bullggu.v136.6678
 - `surlyk1990a`: Surlyk, F. (1990). Timing, style and sedimentary evolution of Late Palaeozoic-Mesozoic extensional basins of East Greenland. In *Tectonic Events Responsible for Britain's Oil and Gas Reserves (Hardman, R. F. P.; Brooks, J., eds.)*, pp. 107-125. doi:10.1144/GSL.SP.1990.055.01.05
 - `müller2005a`: Müller, R.; Nystuen, J. P.; Eide, F.; Lie, H. (2005). Late Permian to Triassic basin infill history and palaeogeography of the Mid-Norwegian shelf — East Greenland region. In *Onshore-Offshore Relationships on the North Atlantic Margin (Wandås, B. T. G. et al., eds.)*, pp. 165-189. Elsevier. doi:10.1016/S0928-8937(05)80048-7
 - `clemmensen2020a`: Clemmensen, L. B.; Kent, D. V.; Mau, M.; Mateus, O.; Milàn, J. (2020). Triassic lithostratigraphy of the Jameson Land basin (central East Greenland), with emphasis on the new Fleming Fjord Group. *Bulletin of the Geological Society of Denmark* 68: 95-132. doi:10.37570/bgsd-2020-68-05
@@ -57,6 +72,5 @@
 
 ## Other references
 
-- `clemmensen1980a`: Clemmensen, L. B. (1980). Triassic lithostratigraphy of East Greenland between Scoresby Sund and Kejser Franz Josephs Fjord. *Grønlands Geologiske Undersøgelse Bulletin* 139: 1-56. doi:10.34194/bullggu.v139.6681
 - `seidler2000a`: Seidler, L. (2000). Sedimentology and sequence stratigraphy of the Lower Triassic Wordie Creek Formation in northern Jameson Land, Scoresby Land and on Traill Ø, East Greenland. Ph.D. thesis.
 - `stemmerik2001a`: Stemmerik, L. (2001). Sequence stratigraphy of a low productivity carbonate platform succession: the Upper Permian Wegener Halvø Formation, Karstryggen Area, East Greenland. *Sedimentology* 48(1): 79-97. doi:10.1111/j.1365-3091.2001.00352.x

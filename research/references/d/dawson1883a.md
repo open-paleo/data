@@ -1,5 +1,16 @@
 # Dawson (1883)
 
+## What do Report B's title page and pages print?
+
+*2026-12-01*
+
+**Conclusion.** "Preliminary Report on the Geology of the Bow and Belly River Region, N. W. Territory, with special reference to the Coal Deposits", pp. 1–23 B, issued in the Survey's Report of Progress for 1880-81-82 (Montreal, Dawson Brothers, 1883). Answers the 2026-10-06 entry's Open line. The store entry's title and series, which followed the citing literature, now follow the print. Governs `title` and `journal` on this entry.
+
+**Evidence.**
+- dawson1883a, title page: "PRELIMINARY REPORT ON THE GEOLOGY OF THE BOW AND BELLY RIVER REGION, N. W. TERRITORY, WITH SPECIAL REFERENCE TO THE COAL DEPOSITS. BY GEORGE M. DAWSON, D.S., F.G.S., ASSOCIATE ROYAL SCHOOL OF MINES. PUBLISHED BY AUTHORITY OF PARLIAMENT. Montreal: DAWSON BROTHERS. 1883."
+
+**Open.** Nothing.
+
 ## Do the two printings of Dawson's Bow and Belly River report share their title and pages?
 
 *2026-10-06*
@@ -16,4 +27,4 @@
 
 ## References
 
-- `dawson1883a`: Dawson, G. M. (1883). Preliminary report on the geology of the Bow and Belly rivers region, North-west Territory, with special reference to coal deposits. *Geological and Natural History Survey and Museum of Canada, Report of Progress, 1880–82*: 1-23.
+- `dawson1883a`: Dawson, G. M. (1883). Preliminary report on the geology of the Bow and Belly River region, N. W. Territory, with special reference to the coal deposits. *Geological and Natural History Survey of Canada, Report of Progress for 1880-81-82*: 1-23.
