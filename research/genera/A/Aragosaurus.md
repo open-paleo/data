@@ -4,7 +4,7 @@
 
 *2026-11-28*
 
-**Conclusion.** In the lower El Castellar Formation, from their own mapping and sections around the site; the location note now names them as the primary for that reading, beside Weishampel and colleagues (2004). Canudo and colleagues answer Royo-Torres and colleagues (2009), who had moved the site into the upper Villar del Arzobispo on lithological similarity alone. The record keeps the Villar del Arzobispo in the broad sense of Campos-Soto and colleagues (2019), as the earlier entries give it; the reading is one of the three the note sets out. Governs the location note on [*Aragosaurus ischiaticus*](../../../genera/A/Aragosaurus.yml).
+**Conclusion.** In the lower El Castellar Formation, from their own mapping and sections around the site; the location note now names them as the primary for that reading, beside Weishampel and colleagues (2004). Canudo and colleagues answer Royo-Torres and colleagues (2009), who had moved the site into the Villar del Arzobispo (its upper part, as Canudo and colleagues describe it) on lithological similarity with the Riodeva sections and the site's Jurassic-like fauna. The record keeps the Villar del Arzobispo in the broad sense of Campos-Soto and colleagues (2019), as the earlier entries give it; the reading is one of the three the note sets out. Governs the location note on [*Aragosaurus ischiaticus*](../../../genera/A/Aragosaurus.yml).
 
 **Evidence.**
 - canudo2012a, p. 259: "Characterizing the series that includes the site of Las Zabacheras (lower El Castellar Formation) as a syn-rift unit affected by a system of local faults provides a sound basis for locating *Aragosaurus ischiaticus* within the lower El Castellar Formation (i.e. at the onset of the Early Cretaceous cycle)."

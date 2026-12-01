@@ -1,5 +1,17 @@
 # Tornhöj
 
+## Does Rees (2000) place his fossils below the *Neomiodon* bed?
+
+*2026-11-30*
+
+**Conclusion.** Yes, as Christiansen and Bonde (2003) and Bonde (2012) report him: the lizard dentary and its fauna came from a sand layer in the lowermost Jydegård Formation, with the *Neomiodon* clay directly above. He does not name the Tornhöj. The 2026-09-30 entry's rejection of fossils from below the *Neomiodon* bed stands, on the two later papers. Governs nothing on [Tornhöj](../../../stratigraphy/t/tornhöj.yml).
+
+**Evidence.**
+- rees2000a, p. 105: "The lizard dentary described in this paper was found in a sand layer in the lowermost part of the Jydegård Formation (see Fig. 2)."
+- rees2000a, p. 105: "The bivalve *Neomiodon* Fischer, 1887, present in a clay layer directly above the sand layer, is an indication of a non-marine environment."
+
+**Open.** Nothing.
+
 ## How do Christiansen and Bonde (2003) and Bonde (2012) tie the Tornhöj's fossil beds to the Berriasian?
 
 *2026-11-23*
@@ -35,12 +47,12 @@
 
 ## References
 
+- `rees2000a`: Rees, J. (2000). An Early Cretaceous scincomorph lizard dentary from Bornholm, Denmark. *Bulletin of the Geological Society of Denmark* 48: 105-109. doi:10.37570/bgsd-2000-47-08
 - `christiansen2003a`: Christiansen, P.; Bonde, N. (2003). The first dinosaur from Denmark. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 227(2): 287-299. doi:10.1127/njgpa/227/2003/287
 - `bonde2012a`: Bonde, N. (2012). Danish Dinosaurs: A Review. In *Bernissart Dinosaurs and Early Cretaceous Terrestrial Ecosystems (Godefroit, P., ed.)*, pp. 435-449. Indiana University Press, Bloomington.
 
 ## Other references
 
-- `rees2000a`: Rees, J. (2000). An Early Cretaceous scincomorph lizard dentary from Bornholm, Denmark. *Bulletin of the Geological Society of Denmark* 48: 105-109. doi:10.37570/bgsd-2000-47-08
 - `allen1991a`: Allen, P.; Wimbledon, W. A. (1991). Correlation of NW European Purbeck-Wealden (nonmarine Lower Cretaceous) as seen from the English type-areas. *Cretaceous Research* 12(5): 511-526. doi:10.1016/0195-6671(91)90005-W
 - `horne1995a`: Horne, D. J. (1995). A revised ostracod biostratigraphy for the Purbeck-Wealden of England. *Cretaceous Research* 16(6): 639-663. doi:10.1006/cres.1995.1040
 - `gravesen1982a`: Gravesen, P.; Rolle, F.; Surlyk, F. (1982). Lithostratigraphy and sedimentary evolution of the Triassic, Jurassic and Lower Cretaceous of Bornholm, Denmark. *Danmarks Geologiske Undersøgelse, Serie B* 7: 1-51. doi:10.34194/serieb.v7.7062

@@ -1,5 +1,21 @@
 # Fort Crittenden
 
+## Does Drewes's Santonian to Maastrichtian date the Fort Crittenden?
+
+*2026-11-30*
+
+**Conclusion.** No; the formation stays Campanian. Drewes (1971) gives the combined fauna of the shale member as "Santonian to Maestrichtian", but hedges the whole dating, saying no single collection allows "an unequivocal age determination", and the identifications come to him by written communication. His own summary is "probably of Late Cretaceous but not latest Cretaceous age". The 72 m.y. K–Ar age is from rocks overlying the formation, a limit. Governs `stages: [Campanian]` and the note on drewes1971a on [Fort Crittenden](../../../stratigraphy/f/fort-crittenden.yml), and `stage` on [*Crittendenceratops*](../../../genera/C/Crittendenceratops.yml), unchanged.
+
+**Evidence.**
+- drewes1971a, p. C63: "The age of the combined fauna listed above is late Late Cretaceous Santonian to Maestrichtian and more likely late than early in this interval. However, no single collection seems sufficiently adequate for an unequivocal age determination."
+- drewes1971a, p. C64: "In summary, the Fort Crittenden Formation is probably of Late Cretaceous but not latest Cretaceous age."
+- drewes1971a, p. C64: "A rhyodacite welded tuff from the sequence of rocks overlying the red conglomerate on the west side of the mountains contains biotite that gives a potassium-argon age of 72 m.y."
+
+**Ruled out.**
+- *Santonian and Maastrichtian, from Drewes's fauna.* A hedged dating of the whole formation, from identifications by written communication, which the author himself narrows away from the latest Cretaceous.
+
+**Open.** Nothing.
+
 ## Does the Fort Crittenden need members?
 
 *2026-11-27*
@@ -48,6 +64,7 @@
 
 ## References
 
+- `drewes1971a`: Drewes, H. (1971). Mesozoic stratigraphy of the Santa Rita Mountains, southeast of Tucson, Arizona. doi:10.3133/pp658c
 - `dalman2018a`: Dalman, S. G.; Hodnett, J. P. M.; Lichtig, A. J.; Lucas, S. G. (2018). A new ceratopsid dinosaur (Centrosaurinae: Nasutoceratopsini) from the Fort Crittenden Formation, Upper Cretaceous (Campanian) of Arizona. *New Mexico Museum of Natural History and Science Bulletin* 79: 141-164.
 - `sullivan2006c`: Sullivan, R. M.; Lucas, S. G. (2006). The Kirtlandian land-vertebrate "age" — faunal composition, temporal position and biostratigraphic correlation in the nonmarine Upper Cretaceous of western North America. *New Mexico Museum of Natural History and Science Bulletin* 35: 7-29.
 - `stoyanow1949a`: Stoyanow, A. A. (1949). Lower Cretaceous stratigraphy in southeastern Arizona. *Geological Society of America Memoir* 38: 1-169.
@@ -58,6 +75,5 @@
 - `ratkevich1998a`: Ratkevich, R. (1998). New Cretaceous brachiosaurid dinosaur, Sonorasaurus thompsoni gen. et sp. nov., from Arizona. *Journal of the Arizona-Nevada Academy of Science* 31(1): 71-82.
 - `d'emic2016a`: D'Emic, M. D.; Foreman, B. Z.; Jud, N. A. (2016). Anatomy, systematics, paleoenvironment, growth, and age of the sauropod dinosaur Sonorasaurus thompsoni from the Cretaceous of Arizona, USA. *Journal of Paleontology* 90(1): 102-132. doi:10.1017/jpa.2015.67
 - `drewes1968a`: Drewes, H. (1968). New and revised stratigraphic names in the Santa Rita Mountains of southeastern Arizona. doi:10.3133/b1274c
-- `drewes1971a`: Drewes, H. (1971). Mesozoic stratigraphy of the Santa Rita Mountains, southeast of Tucson, Arizona. doi:10.3133/pp658c
 - `drewes1971b`: Drewes, H. (1971). Geologic map of the Mount Wrightson quadrangle, southeast of Tucson, Santa Cruz and Pima counties, Arizona. doi:10.3133/i614
 - `hayes1987a`: Hayes, M. J. (1987). Depositional history of Upper Cretaceous Fort Crittenden Formation in southeastern Arizona. *Arizona Geological Society Digest* 18: 315-325.

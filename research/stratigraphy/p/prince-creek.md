@@ -1,5 +1,18 @@
 # Prince Creek
 
+## Do Carter and Galloway (1985) put the lignitic beds near Ocean Point in the Sagavanirktok?
+
+*2026-11-30*
+
+**Conclusion.** Yes, as Frederiksen and colleagues (1988) relay them. Carter and Galloway map the Prince Creek (unit Kp) in the Colville River bluffs from the south edge of the Harrison Bay quadrangle and give it as most likely Late Cretaceous; marine beds overlie it downstream to Ocean Point, which they tentatively take as Paleocene Sagavanirktok, and the lignitic, gravelly nonmarine beds north of Ocean Point (unit Tsg) they infer to lie above those, also in the Sagavanirktok. Bears on the 2026-11-25 entry; its Open line, on Mull and colleagues' (2003) later restriction, stands. Governs nothing on [Prince Creek](../../../stratigraphy/p/prince-creek.yml).
+
+**Evidence.**
+- carter1985a, p. 4: "Although, as inferred by Gryc (1951), Late Cretaceous seems the most likely age for these deposits, the tephra is being redated to further evaluate the possibility that the dinosaur remains are Tertiary."
+- carter1985a, p. 4: "Nearly flat-lying marine strata conformably or disconformably overlie the deltaic deposits of the Prince Creek Formation"; "We tentatively accept a Paleocene age and assign these beds to the Sagavanirktok Formation."
+- carter1985a, p. 5: "Nonmarine deposits (Tsg) which we infer to overlie the marine strata are poorly exposed in the Colville River bluffs at several localities north of Ocean Point."
+
+**Open.** Nothing new.
+
 ## Do Frederiksen's pollen reports restore the Prince Creek's Campanian and Paleocene?
 
 *2026-11-28*
@@ -92,6 +105,7 @@
 
 ## References
 
+- `carter1985a`: Carter, L. D.; Galloway, J. P. (1985). Engineering-geologic maps of northern Alaska, Harrison Bay quadrangle. *United States Geological Survey Open-File Report* 85-256. doi:10.3133/ofr85256
 - `frederiksen2000a`: Frederiksen, N. O.; McIntyre, D. J. (2000). Palynomorph biostratigraphy of mid(?)-Campanian to upper Maastrichtian strata along the Colville River, North Slope of Alaska.
 - `frederiksen1996a`: Frederiksen, N. O.; Sheehan, T. P.; Ager, T. A.; Collett, T. S.; Fouch, T. D.; Franczyk, K. J.; Johnsson, M. (1996). Palynomorph biostratigraphy of Upper Cretaceous to Eocene samples from the Sagavanirktok Formation in its type region, North Slope of Alaska.
 - `mull2003a`: Mull, C. G.; Houseknecht, D. W.; Bird, K. J. (2003). Revised Cretaceous and Tertiary stratigraphic nomenclature in the Colville Basin, northern Alaska. *United States Geological Survey Professional Paper* 1673. doi:10.3133/pp1673
@@ -107,6 +121,5 @@
 
 ## Other references
 
-- `carter1985a`: Carter, L. D.; Galloway, J. P. (1985). Engineering-geologic maps of northern Alaska, Harrison Bay quadrangle. *United States Geological Survey Open-File Report* 85-256. doi:10.3133/ofr85256
 - `conrad1992a`: Conrad, J. E.; McKee, E. H.; Turrin, B. D. (1992). Age of tephra beds at the Ocean Point dinosaur locality, North Slope, Alaska, based on K-Ar and 40Ar/39Ar analyses. *U.S. Geological Survey Bulletin* 1990-C: 1-12. doi:10.3133/b1990c
 - `micropaleo1994a`: Micropaleo Consultants (1994). Biostratigraphic report of 29 outcrop samples from North Slope, Alaska. Unpublished report prepared for the Alaska Division of Geological and Geophysical Surveys.
