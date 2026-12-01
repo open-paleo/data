@@ -19,14 +19,14 @@
 **Conclusion.** No. It comes from the top of the Forest Sandstone, below the Lower Basalt of the Batoka Basalt Formation. Governs `location.formation: Forest Sandstone` and `location.part: upper` on [*Vulcanodon karibaensis*](../../../genera/V/Vulcanodon.yml).
 
 **Evidence.**
-- viglietti2018a, accepted manuscript, 4.3 Revised Stratigraphy for *Vulcanodon karibaensis*: "no basalt layer could be located stratigraphically below the *Vulcanodon* type locality", and "*Vulcanodon* was found in the uppermost Forest Sandstone, and not within interbedded sandstones of the Batoka Basalt Formation".
-- viglietti2018a, accepted manuscript, 1. Introduction: Marsh and Jackson (1974) "confirmed the presence of the Forest Sandstone and the *Vulcanodon*-bearing horizon below the Lower Basalt on Island 126/127".
+- viglietti2018a, pp. 153–154, 4.3 Revised stratigraphy for *Vulcanodon karibaensis*: "no basalt layer could be located stratigraphically below the *Vulcanodon* type locality", and "*Vulcanodon* was found in the uppermost Forest Sandstone, and not within interbedded sandstones of the Batoka Basalt Formation".
+- viglietti2018a, p. 151, 1. Introduction: Marsh and Jackson (1974) "confirmed the presence of the Forest Sandstone and the *Vulcanodon*-bearing horizon below the Lower Basalt on Island 126/127".
 - cooper1984a, p. 230, Sauropod Ecology: the remains "were found in a bedded siltstone/sandstone sequence cut by a fluviatile channel, at the top of the Forest Sandstone".
 
 **Ruled out.**
 - *A sandstone between two lava flows of the Batoka Basalt Formation.* Bond and colleagues (1970) and Raath (1972), as Viglietti and colleagues (2018) report them, placed the type locality "within a sandstone layer that was sandwiched stratigraphically between two lava flows within the Batoka Basalt Formation", and later dinosaur papers kept that scheme. Viglietti and colleagues found no basalt below the horizon on Island 126/127 or on the islands to the west, and suggest the earlier workers "mistook a dense layer of fallen basalt blocks, which fringes much of the shoreline" for a lower flow. Cooper (1984) had already given the Forest Sandstone but, in Viglietti and colleagues' words, "provided no evidence of his stated stratigraphic position".
 
-**Open.** The quarry's position on the island: "the exact location of the *Vulcanodon* material could not be determined" (viglietti2018a, accepted manuscript, 3. Results). Raath (1972), the describing paper, has not been read; it is the source of the Batoka Basalt reading and the only likely source of a quarry position.
+**Open.** The quarry's position on the island: "the exact location of the *Vulcanodon* material could not be determined" (viglietti2018a, p. 151, 3. Results). Raath (1972), the describing paper, has not been read; it is the source of the Batoka Basalt reading and the only likely source of a quarry position.
 
 ## Is the "Vulcanodon Beds" a unit other than the Forest Sandstone?
 
@@ -35,7 +35,7 @@
 **Conclusion.** No. It is a name for the type horizon from the period when that horizon was read as a sandstone between basalt flows. The horizon is the top of the Forest Sandstone (see the 2026-09-09 entry below). Governs `location.formation: Forest Sandstone` on [*Vulcanodon karibaensis*](../../../genera/V/Vulcanodon.yml).
 
 **Evidence.**
-- viglietti2018a, accepted manuscript, Abstract: "*Vulcanodon* is from lower in the stratigraphy than previously documented, lying within the uppermost Forest Sandstone rather than the interbedded sandstones of the Batoka Basalt Formation".
+- viglietti2018a, p. 149, Abstract: "*Vulcanodon* is from lower in the stratigraphy than previously documented, lying within the uppermost Forest Sandstone rather than the interbedded sandstones of the Batoka Basalt Formation".
 - cooper1984a, p. 230, Sauropod Ecology: the remains were found "at the top of the Forest Sandstone".
 
 **Ruled out.**
@@ -50,8 +50,8 @@
 **Conclusion.** Sinemurian–Pliensbachian. Viglietti and colleagues (2018) date the horizon by its place below the Toarcian Lower Basalt and by correlating the upper Forest Sandstone with the Clarens Formation. Governs `period.stage: [Sinemurian, Pliensbachian]` on [*Vulcanodon karibaensis*](../../../genera/V/Vulcanodon.yml).
 
 **Evidence.**
-- viglietti2018a, accepted manuscript, Abstract: "Sedimentological data suggest that the upper part of the Forest Sandstone correlates with the Clarens Formation of the main Karoo Basin, implying that *Vulcanodon* is likely Sinemurian–Pliensbachian in age".
-- viglietti2018a, accepted manuscript, 4.3 Revised Stratigraphy for *Vulcanodon karibaensis*: the stratum "could be as old as the Rhaetian or as young as the Pliensbachian. A Sinemurian–Pliensbachian age seems most likely for this taxon, given its stratigraphic proximity to the Toarcian-aged Lower Basalt".
+- viglietti2018a, p. 149, Abstract: "Sedimentological data suggest that the upper part of the Forest Sandstone correlates with the Clarens Formation of the main Karoo Basin, implying that *Vulcanodon* is likely Sinemurian–Pliensbachian in age".
+- viglietti2018a, p. 155, 4.3 Revised stratigraphy for *Vulcanodon karibaensis*: the stratum "could be as old as the Rhaetian or as young as the Pliensbachian. A Sinemurian–Pliensbachian age seems most likely for this taxon, given its stratigraphic proximity to the Toarcian-aged Lower Basalt".
 
 **Ruled out.**
 - *?Hettangian.* Upchurch and colleagues (2004) give "?Hettangian" for the "Vulcanodon Beds" (upchurch2004a, Table 13.1). Viglietti and colleagues place a Rhaetian–Hettangian maximum only on the lower Forest Sandstone, from *Coelophysis* and *Massospondylus*, not on the type horizon at the top.

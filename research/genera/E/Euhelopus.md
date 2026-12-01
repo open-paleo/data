@@ -24,8 +24,8 @@
 **Conclusion.** Berriasian–Valanginian, the age of the Mengyin Formation between its youngest detrital zircons and the overlying Qingshan volcanics (see [Mengyin](../../stratigraphy/m/mengyin.md)). No source read dates the type horizon more closely than the formation. Governs `period.stage: [Berriasian, Valanginian]` on [*Euhelopus zdanskyi*](../../../genera/E/Euhelopus.yml).
 
 **Evidence.**
-- xu2015b, in-press version, p. 3: "the more precise depositional age range of the Mengyin Formation could be constrained to 145–136 Ma".
-- xu2015b, in-press version, p. 7: the four youngest zircons "give a weighted mean 206Pb/238U age of 144.6 ± 4.1 Ma".
+- xu2015b, p. 286: "the more precise depositional age range of the Mengyin Formation could be constrained to 145–136 Ma".
+- xu2015b, p. 290: the four youngest zircons "give a weighted mean 206Pb/238U age of 144.6 ± 4.1 Ma".
 
 **Ruled out.**
 - *Kimmeridgian or early Tithonian.* Upchurch and colleagues (2004) give "Meng-Yin Formation … Kimmeridgian, or early Tithonian" (upchurch2004a, p. 262, Table 13.1). Wilson and Upchurch (2009) trace that age to correlations of the dinosaur fauna and conchostracans and report "a growing consensus that the Mengyin Formation is Early Cretaceous, rather than Late Jurassic" (wilson2009a, p. 203).
