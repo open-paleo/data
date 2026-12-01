@@ -1,5 +1,21 @@
 # La Amarga
 
+## Does Musacchio (1993) date the La Amarga himself?
+
+*2026-12-01*
+
+**Conclusion.** Yes, late Hauterivian to early Barremian, and the reading is superseded; the formation stays Barremian to Aptian. Answers the Open line of the 2026-11-27 entry on whether the La Amarga keeps the Hauterivian. Musacchio dates the formation's lacustrine marls from their ostracods, citing his own earlier work, and ties the same assemblage, at a section near Picún Leufú, to the *Atopochara trivolvis triquetra* charophyte zone, which he places in the late Hauterivian–early Barremian. Leanza (2003) answers that interval directly, finding it probable that the latest late Hauterivian and early Barremian left no rocks in the region, and later work follows his Barremian–early Aptian. Replaces the reason given for ruling out the Hauterivian, which called the non-Leanza sources relays only while Musacchio was unread. Governs `stages: [Barremian, Aptian]` and the note on musacchio1993a on [La Amarga](../../../stratigraphy/l/la-amarga.yml), unchanged.
+
+**Evidence.**
+- musacchio1993a, p. 121: "(d) Upper Hauterivian–lower Barremian marls of the La Amarga Formation in Neuquén province (Musacchio, 1971b) containing Dryelba, Clinocypris, Looneyellopsis, Wolburgiopsis, Darwinula and 'Gomphocythere';".
+- musacchio1993a, p. 118: "Above the conglomerate are lacustrine marls and limestones of the La Amarga Formation containing abundant ostracods and charophytes (see Figure 3)"; "At a river section 25 km north-east of Picún Leufú, the same lacustrine assemblage is found, and also includes the charophyte Atopochara trivolvis triquetra Grambast, a guide taxon for the homonymous local zone of late Hauterivian–early Barremian age."
+- leanza2003a, p. 20: "siendo probable que el Hauteriviano superior tardío y el Barremiano temprano no hayan tenido registros sedimentarios en esta región" ["it being probable that the latest late Hauterivian and the early Barremian left no sedimentary record in this region", translated].
+
+**Ruled out.**
+- *Late Hauterivian to early Barremian, from Musacchio's ostracods and charophytes.* Superseded by Leanza (2003), whose hiatus rejects that interval in the region and whose dating later work follows.
+
+**Open.** Nothing.
+
 ## Does the La Amarga keep the Hauterivian?
 
 *2026-11-27*
@@ -61,6 +77,7 @@
 
 ## References
 
+- `musacchio1993a`: Musacchio, E. A. (1993). Use of global time scale in correlating nonmarine Cretaceous rocks in southern South America. *Cretaceous Research* 14(2): 113-126. doi:10.1006/cres.1993.1010
 - `leanza2003a`: Leanza, H. A. (2003). Las sedimentitas huitrinianas y rayosianas (Cretácico Inferior) en el ámbito central y meridional de la cuenca Neuquina, Argentina [The Huitrinian and Rayosian sedimentary rocks (Lower Cretaceous) in the central and southern Neuquén Basin, Argentina]. *Servicio Geológico Minero Argentino, Serie Contribuciones Técnicas, Geología* 2: 1-31.
 - `uliana1975a`: Uliana, M. A.; Dellapé, D. A.; Pando, G. A. (1975). Distribución y génesis de las sedimentitas rayosianas (Cretácico Inferior de las provincias de Neuquén y Mendoza). In *Actas del 2° Congreso Iberoamericano de Geología Económica*, pp. 151-176. Buenos Aires.
 - `dellapé1978a`: Dellapé, D.; Pando, G.; Volkheimer, W. (1978). Estratigrafía y palinología de las Formaciones Mulichinco, Agrio y Grupo de La Amarga, al sur de Zapala (Provincia del Neuquén). In *Actas del 7° Congreso Geológico Argentino*, pp. 593-607.
@@ -68,7 +85,3 @@
 - `leanza1997a`: Leanza, H. A.; Hugo, C. A. (1997). Hoja Geológica 3969-III, Picún Leufú, provincias del Neuquén y Río Negro [Geological Sheet 3969-III, Picún Leufú, Neuquén and Río Negro provinces]. *Boletín del Instituto de Geología y Recursos Minerales, Servicio Geológico Minero Argentino* 218: 1-135.
 - `leanza2004a`: Leanza, H. A.; Apesteguía, S.; Novas, F. E.; de la Fuente, M. S. (2004). Cretaceous terrestrial beds from the Neuquén Basin (Argentina) and their tetrapod assemblages. *Cretaceous Research* 25(1): 61-87.
 - `salgado2006b`: Salgado, L.; Carvalho, I. de S.; Garrido, A. C. (2006). Zapalasaurus bonapartei, un nuevo dinosaurio saurópodo de La Formación La Amarga (Cretácico Inferior), noroeste de Patagonia, Provincia de Neuquén, Argentina. *Geobios* 39(5): 695-707. doi:10.1016/j.geobios.2005.06.001
-
-## Other references
-
-- `musacchio1993a`: Musacchio, E. A. (1993). Use of global time scale in correlating nonmarine Cretaceous rocks in southern South America. *Cretaceous Research* 14: 113-126.
