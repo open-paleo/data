@@ -72,4 +72,4 @@
 
 - `ogg2012a`: Ogg, J. G.; Hinnov, L. A. (2012). Cretaceous. In *The Geologic Time Scale 2012 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 793-853. Elsevier.
 - `vremir2010a`: Vremir, M. (2010). New faunal elements from the late Cretaceous (Maastrichtian) continental deposits of Sebeş area (Transylvania). *Terra Sebus, Acta Musei Sabesiensis* 2: 635-684.
-- `vremir2015a`: Vremir, M.; Dyke, G.; Totoianu, R. (2015). Repertoire of the Late Cretaceous vertebrate localities from Sebeş Area, Alba County (Romania). *Terra Sebus, Acta Musei Sabesiensis* 7: 695-724.
+- `vremir2015a`: Vremir, M.; Dyke, G.; Totoianu, R. (2015). Repertoire of the Late Cretaceous vertebrate localities from Sebeş Area, Alba County (Romania). *Terra Sebus. Acta Musei Sabesiensis* 7: 695-724.

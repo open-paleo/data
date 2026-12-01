@@ -1,5 +1,21 @@
 # Xiaguan
 
+## What do Zhou and colleagues (2003) give for the age of the Xiaguan?
+
+*2026-11-30*
+
+**Conclusion.** "Early, or early to middle, Late Cretaceous", which names no stage; the stages stand on D. Y. Wang and colleagues (2013). Answers the Zhou half of the 2026-11-27 entry's Open line. Zhou and colleagues date the formation from its dinosaur-egg associations, a few spores and pollen, the basin's history and correlation with the Zhuyangguan Formation, measure no age in it, and recommend keeping it in the early Late Cretaceous for want of further data. Their charophyte *Songliaochara* sp. is one they report from the late Late Cretaceous elsewhere, a tension they leave unresolved. Governs the note on zhou2003b on [Xiaguan](../../../stratigraphy/x/xiaguan.yml); `stages` unchanged.
+
+**Evidence.**
+- zhou2003b, p. 72: "孢粉数量虽少,但为夏馆组归属晚白垩世早期或早－中期,提供了较有力的佐证。" ["Although the spores and pollen are few in number, they provide fairly strong supporting evidence for assigning the Xiaguan Formation to the early, or early–middle, Late Cretaceous.", translated]
+- zhou2003b, p. 73: "建议维持现状,不必勉强或在证据不足时,去变更夏馆组属于晚白垩世早期的意见。" ["we recommend keeping the present position, and not forcing a change, while the evidence is insufficient, to the view that the Xiaguan Formation belongs to the early Late Cretaceous.", translated]
+- zhou2003b, p. 72: "*Songliaochara* sp.,该化石在我国首见于松辽盆地嫩江组,在浙江的衢县组、桐乡组、江苏赤山组等地基本上产于晚白垩世晚期。" ["*Songliaochara* sp.; in China this fossil was first found in the Nenjiang Formation of the Songliao Basin, and in the Quxian and Tongxiang formations of Zhejiang, the Chishan Formation of Jiangsu and elsewhere it occurs mainly in the late Late Cretaceous.", translated]
+
+**Ruled out.**
+- *A Cenomanian from "early Late Cretaceous".* As in the 2026-11-27 entry, the phrase names a part of the epoch, not a stage.
+
+**Open.** Feng and colleagues (1999) has not been read.
+
 ## Is R. F. Wang and colleagues' "early Late Cretaceous" a Cenomanian reading?
 
 *2026-11-27*
@@ -34,8 +50,8 @@
 
 ## References
 
+- `zhou2003b`: Zhou, S. Q.; Zhu, G. B.; Feng, Z. J. (2003). 河南内乡夏馆－高丘盆地的夏馆组及其时代 [Xiaguan Formation and its era of Xiaguan-Gaoqiu Basin in Neixiang county, Henan province]. *Resources Survey & Environment* 24(1): 69-74.
 - `wang2013a`: Wang, R. F.; You, H. L.; Xu, S. C.; Wang, S. Z.; Yi, J.; Xie, L. J.; Jia, L.; Li, Y. X. (2013). A New Hadrosauroid Dinosaur from the Early Late Cretaceous of Shanxi Province, China. *PLoS ONE* 8(10): e77058. doi:10.1371/journal.pone.0077058
 - `feng1999a`: Feng, Z. J.; Zhou, S. Q.; Li, Z. Y. (1999). The age of the Late Cretaceous red beds in southwestern Henan Province. *Regional Geology of China* 18(3): 320-328.
-- `zhou2003b`: Zhou, S. Q.; Zhu, G. B.; Feng, Z. J. (2003). The age of Xiaguan Formation in Xiaguan-Gaoqiu Basin of Neixiang County, Henan Province. *Resources Survey & Environment* 24(1): 69-74.
 - `wang2013c`: Wang, D. Y.; Cao, X. Q.; Zhao, H. Y.; Cao, M. Z.; Fu, G. H.; Yan, F. C.; Qiang, W. G.; Wang, Y. Q. (2013). Discovery of invertebrate zoolite in the Xiaguan Formation of Xiaguan-Gaoqiu Basin, Henan, China, and its importance for stratigraphic subdivision comparison. *Acta Geologica Sinica* 87(8): 1049-1058.
 - `xu2000a`: Xu, X.; Zhao, X. J.; Lü, J. C.; Huang, W. B.; Li, Z. Y.; Dong, Z. M. (2000). A new iguanodontian from Sangping Formation of Neixiang, Henan and its stratigraphical implication. *Vertebrata PalAsiatica* 38(3): 176-191.

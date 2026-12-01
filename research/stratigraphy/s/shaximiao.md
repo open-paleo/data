@@ -24,7 +24,7 @@
 
 **Evidence.**
 - dai2022b, p. 2, Introduction: "The Shaximiao Formation is divided into Lower Member and Upper Members"; Locality and Horizon: "Lower Member of the Shaximiao Formation, Middle Jurassic (Bajocian)".
-- moore2020a, Introduction: "radiometric dating of detrital zircons from beds of the lower Shaximiao Formation at Dashanpu now places the entire Shaximiao Formation … within the Late Jurassic"; Implications for sauropod palaeobiogeography: "placing the entirety of the Shaximiao Formation within the Late Jurassic".
+- moore2020a, p. 1300 (online-first version, p. 2), Introduction: "radiometric dating of detrital zircons from beds of the lower Shaximiao Formation at Dashanpu now places the entire Shaximiao Formation … within the Late Jurassic"; p. 1375 (online-first version, p. 77), Implications for sauropod palaeobiogeography: "placing the entirety of the Shaximiao Formation within the Late Jurassic".
 - xing2015a, p. e889701-3: the Jurassic of the Sichuan Basin as the "Zhenzhuchong, Ziliujing, Xintiangou, Xiashaximiao (lower Shaximiao), Shangshaximiao (upper Shaximiao), Suining, and Penglaizhen formations (Peng et al., 2005)".
 - dai2022a, 2.4 Locality and horizon: the *Yuzhoulong* remains "were found in purplish-red silty mudstones located in the middle portion of the Lower Shaximiao Formation".
 - peng1992a, Locality and horizon: "Dashanpu, Zigong, Sichuan; Lower Shaximiao Formation, Middle Jurassic".

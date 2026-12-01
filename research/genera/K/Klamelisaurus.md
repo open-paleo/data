@@ -7,7 +7,7 @@
 **Conclusion.** The lower Shishugou Formation. Wucaiwan is the name its beds were described under before they were included in the Shishugou. Governs `location.formation: Shishugou`, `location.part: lower` and the empty `location.member` on [*Klamelisaurus gobiensis*](../../../genera/K/Klamelisaurus.yml).
 
 **Evidence.**
-- moore2020a, Systematic palaeontology: the specimen came from "the top of what was formerly called the 'Wucaiwan Formation' and is now considered to constitute the lower beds of the Shishugou Formation (Clark et al. 2006)".
+- moore2020a, p. 1302 (online-first version, p. 4), Systematic palaeontology: the specimen came from "the top of what was formerly called the 'Wucaiwan Formation' and is now considered to constitute the lower beds of the Shishugou Formation (Clark et al. 2006)".
 - upchurch2004a, Table 13.1: *K. gobiensis*, "Wucaiwan Formation (Xinjiang Uygur Zizhiqu), People's Republic of China", "Middle Jurassic".
 - jones2026b, p. 376: "Shishugou Fm., China *Middle Jurassic, Callovian*".
 

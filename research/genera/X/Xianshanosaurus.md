@@ -10,7 +10,7 @@
 - mannion2013a, p. 158: "Xianshanosaurus is placed just outside of Lithostrotia (Figs 22, 27)".
 - mannion2019b, p. 17: "Daxiatitan binglingi … and Xianshanosaurus shijiagouensis … are sister taxa, just outside of Lithostrotia, in our EWP analysis".
 - gallina2021a, Results: "The Asiatic taxa, Huabeisaurus, Daxiatitan, and Xianshanosaurus, are here recovered as euhelopodids (Fig. 5.1)".
-- moore2020a, Results: under equal weights it "is recovered in this analysis as either a titanosaurian that is sister to Malawisaurus, or as a turiasaurian"; under implied weights it "is only recovered within Lithostrotia"; the Bayesian analysis places it "within a nonmacronarian Euhelopodidae".
+- moore2020a, p. 1352 (online-first version, p. 54), Phylogenetic results: under equal weights it "is recovered in this analysis as either a titanosaurian that is sister to Malawisaurus, or as a turiasaurian"; under implied weights it "is only recovered within Lithostrotia"; p. 1375 (online-first version, p. 77), Discussion: the Bayesian analysis places it "within a nonmacronarian Euhelopodidae".
 
 **Ruled out.**
 - *Titanosauria as the parent.* Gallina and colleagues (2021) recover it as a euhelopodid.

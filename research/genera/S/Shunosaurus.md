@@ -22,7 +22,7 @@
 **Conclusion.** The lower part of the Shaximiao Formation. Current usage treats the Shaximiao as one formation with a lower and an upper part. Governs `location.formation: Shaximiao` and `location.part: lower` on [*Shunosaurus lii*](../../../genera/S/Shunosaurus.yml).
 
 **Evidence.**
-- moore2020a, p. 1301: "radiometric dating of detrital zircons from beds of the lower Shaximiao Formation at Dashanpu now places the entire Shaximiao Formation" in the Late Jurassic.
+- moore2020a, p. 1300 (online-first version, p. 2), Introduction: "radiometric dating of detrital zircons from beds of the lower Shaximiao Formation at Dashanpu now places the entire Shaximiao Formation" in the Late Jurassic.
 - dai2022b, title: "New stegosaurs from the Middle Jurassic Lower Member of the Shaximiao Formation of Chongqing, China".
 
 **Ruled out.**

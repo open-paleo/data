@@ -11,7 +11,7 @@
 - wilson2009a, p. 203: the formation "was originally considered to be Early Cretaceous (?Neocomian) in age by Wiman (1929). Subsequently, a Late Jurassic age (early Tithonian) was suggested on the basis of the dinosaurian fauna" and conchostracans, "which has been accepted by most authors"; Barrett and Wang's teeth "led them to infer a possible Aptian age for the Mengyin Formation".
 - xu2015b, p. 284, Abstract: "the lowermost Cretaceous Mengyin Formation".
 - xu2015b, p. 286: "disputed biostratigraphic ages of Late Jurassic …, Late Jurassic–Early Cretaceous …, and Early Cretaceous"; after the redefinition of the Eosestheria and Jehol Biota ages, the formation "is currently regarded to be deposited during the Early Cretaceous".
-- moore2020a, accepted manuscript, p. 79: the formation "has historically been considered Late Jurassic (early Tithonian) to Early Cretaceous in age (as late as Aptian; see review in Wilson & Upchurch 2009)".
+- moore2020a, p. 1375 (online-first version, p. 77): the formation "has historically been considered Late Jurassic (early Tithonian) to Early Cretaceous in age (as late as Aptian; see review in Wilson & Upchurch 2009)".
 - tong2021a, p. 14, 5. Turtles from the Phu Kradung Formation and Their Implications for the Age of the Formation: the formation, "previously considered as Late Jurassic by some authors", "has been recently dated using detrital zircons as 145–136 Ma, corresponding to the Berriasian–lower Valanginian"; "the Luohandong Formation … is correlated with the Mengyin Formation"; "The Sinemys–Ordosemys assemblage seems to be typical of the basal Cretaceous formations such as the Mengyin and Luohandong Formations".
 - tong2021a, Table 1: Ordosemys leios, "Mengyin Fm. Early Cretaceous (Berriasian–Valanginian)".
 
@@ -31,7 +31,7 @@
 - xu2015b, p. 286: youngest detrital zircons "weighted average age of 145 ± 4 Ma"; the overlying "maximum U–Pb zircon age … is 135.6 ± 3.9 Ma (Zhu et al., 2010)"; the formation "constrained to 145–136 Ma".
 
 **Ruled out.**
-- *144–130.7 Ma.* Moore and colleagues write "the Mengyin Formation is 144–130.7Ma (J. Xu & Li 2015)" (moore2020a, accepted manuscript, p. 79), which differs from Xu and Li's bracket; 130.7 Ma is probably 132.7 − 2.0, a detrital maximum of an overlying member (our inference).
+- *144–130.7 Ma.* Moore and colleagues write "the Mengyin Formation is 144–130.7 Ma (J. Xu & Li 2015)" (moore2020a, p. 1375; online-first version, p. 77), which differs from Xu and Li's bracket; 130.7 Ma is probably 132.7 − 2.0, a detrital maximum of an overlying member (our inference).
 - *Tithonian, Hauterivian, Barremian, Aptian.* These rested on readings superseded by the bracket above.
 
 **Open.** Nothing.
