@@ -1,5 +1,20 @@
 # Patuxent
 
+## Is Stanford and colleagues' Zarra (1989) the report held, and does it date the Patuxent?
+
+*2026-12-01*
+
+**Conclusion.** It is the report held, and it does not date the Patuxent. Answers the second half of the 2026-11-28 entry's Open line. Stanford and colleagues' reference list gives the held report's title and number, North Carolina Geological Survey Open-File Report 89-5. Zarra dates sequences in North Carolina wells, never naming the Patuxent: *Choffatella decipiens*, "Aptian to Berriasian" after Owens and Gohn (1985), occurs in his sequences K-1 to lower K-4, and he relays a Late Aptian to Early Albian age from Swain and Brown's ostracode zonation; he calls the correlation of an outcrop pollen zonation with his wells "not clear". Stanford and colleagues' "younger end" of the Aptian reaches the Patuxent only by a correlation neither paper makes, so it adds nothing. Governs `stages: [Aptian]` on [Patuxent](../../../stratigraphy/p/patuxent.yml), unchanged.
+
+**Evidence.**
+- stanford2011a, p. 917: "palynologic assemblages (Doyle, 1992) which indicate an Aptian age, evidently in the younger end of this interval (Zarra, 1989)".
+- stanford2011a, p. 924: "ZARRA, L. 1989. Sequence stratigraphy and foraminiferal biostratigraphy for selected wells in the Albemarle Embayment, North Carolina. North Carolina Geological Survey Open File Report 89-5:1–48."
+- zarra1989a, p. 12: "The ostracode based zonation of Swain and Brown (1972) and Brown and others 1972) provides a Late Aptian to Early Albian age for their Unit G".
+- zarra1989a, p. 27: "*Choffatella decipiens*, which indicates an Aptian to Berriasian age (Owens and Gohn, 1985), occurs in sequences K-1 to lower K-4."
+- zarra1989a, p. 28: "Correlation of their predominantly outcrop based pollen zonation for their depositional sequence 1 to rocks from this study area is not clear."
+
+**Open.** Whether the Patuxent's Aptian is early or late, as before.
+
 ## Do Doyle (1992) and Zarra (1989) settle whether the Patuxent is early or late Aptian?
 
 *2026-11-28*
@@ -51,11 +66,8 @@
 
 ## References
 
-- `doyle1992a`: Doyle, J. A. (1992). Revised palynological correlations of the lower Potomac Group (USA) and the Cocobeach sequence of Gabon (Barremian-Aptian). *Cretaceous Research* 13(4): 337-349. doi:10.1016/0195-6671(92)90039-S
 - `stanford2011a`: Stanford, R.; Weishampel, D. B.; Deleon, V. B. (2011). The First Hatchling Dinosaur Reported from the Eastern United States: Propanoplosaurus marylandicus (Dinosauria: Ankylosauria) from the Early Cretaceous of Maryland, U.S.A. *Journal of Paleontology* 85(5): 916-924. doi:10.1666/10-113.1
+- `zarra1989a`: Zarra, L. (1989). Sequence stratigraphy and foraminiferal biostratigraphy for selected wells in the Albemarle Embayment, North Carolina. North Carolina Geological Survey, Raleigh.
+- `doyle1992a`: Doyle, J. A. (1992). Revised palynological correlations of the lower Potomac Group (USA) and the Cocobeach sequence of Gabon (Barremian-Aptian). *Cretaceous Research* 13(4): 337-349. doi:10.1016/0195-6671(92)90039-S
 - `d'emic2012a`: D'Emic, M. D.; Melstrom, K. M.; Eddy, D. R. (2012). Paleobiology and geographic range of the large-bodied Cretaceous theropod dinosaur Acrocanthosaurus atokensis. *Palaeogeography, Palaeoclimatology, Palaeoecology* 333-334: 13-23. doi:10.1016/j.palaeo.2012.03.003
 - `oreska2013a`: Oreska, M. P. J.; Carrano, M. T.; Dzikiewicz, K. M. (2013). Vertebrate paleontology of the Cloverly Formation (Lower Cretaceous), I: faunal composition, biogeographic relationships, and sampling. *Journal of Vertebrate Paleontology* 33(2): 264-292. doi:10.1080/02724634.2012.717567
-
-## Other references
-
-- `zarra1989a`: Zarra, L. (1989). Sequence stratigraphy and foraminiferal biostratigraphy for selected wells in the Albemarle Embayment, North Carolina. North Carolina Geological Survey, Raleigh.
