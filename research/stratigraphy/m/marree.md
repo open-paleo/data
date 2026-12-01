@@ -1,5 +1,18 @@
 # Marree
 
+## How did Forbes (1966) name and define the Marree Formation?
+
+*2026-12-01*
+
+**Conclusion.** After the town of Marree, from three sections rather than a single type section, with an Aptian to Albian microfauna he credits to Ludbrook (1965), then in press; the subgroup's stages are unchanged. The base is described near Western Spur, the central part between Marree and Attraction Hill and the top near Reedy Springs. Its members are the basal Trinity Well Sandstone and Wilpoorinna Breccia and the Attraction Hill Sandstone, which he names here. He describes the formation as grey shales and claystones with minor siltstone, sandstone and concretionary limestone and ironstone, the source of the record's lithology. Governs `lithology` and the note on forbes1966a on [Marree](../../../stratigraphy/m/marree.yml); `stages` unchanged.
+
+**Evidence.**
+- forbes1966a, p. 1: "The Marree Formation is composed of grey Aptian and Albian shales, claystones, minor siltstone, sandstone and concretionary limestone and ironstone."
+- forbes1966a, p. 19: "The characteristic lithology, grey claystone and clay shale, may be seen near the town of Marree, after which the formation is named."
+- forbes1966a, p. 20: "for the purposes of definition, the base is described in a section near Western Spur (Figure 14), the central part is noted in the Marree-Attraction Hill area and the upper limit described in a section near Reedy Springs."
+
+**Open.** Nothing.
+
 ## Who named the Marree Subgroup, and what did Forbes (1982) recommend it include?
 
 *2026-12-01*
@@ -35,6 +48,7 @@ Nothing.
 
 ## References
 
+- `forbes1966a`: Forbes, B. G. (1966). The geology of the Marree 1:250,000 map area. Geological Survey of South Australia, Adelaide.
 - `forbes1982a`: Forbes, B. G. (1982). Margin of the Eromanga Basin South Australia: a review. Department of Mines and Energy, South Australia.
 - `alexander2007a`: Alexander, E. M.; Sansome, A.; Cotton, T. B. (2007). Lithostratigraphy and environments of deposition. In *Petroleum Geology of South Australia. Volume 2: Eromanga Basin, 2nd edition (Cotton, T. B.; Scardigno, M. F.; Hibburt, J. E., eds)*. Primary Industries and Resources South Australia.
 - `barrett2010b`: Barrett, P. M.; Kear, B. P.; Benson, R. B. J. (2010). Opalized archosaur remains from the Bulldog Shale (Aptian: Lower Cretaceous) of South Australia. *Alcheringa: An Australasian Journal of Palaeontology* 34(3): 293-301. doi:10.1080/03115511003664440
