@@ -23,5 +23,5 @@
 
 ## Other references
 
-- `hart1973a`: Hart, M. B. (1973). Foraminiferal evidence for the age of the Cambridge Greensand. *Proceedings of the Geologists' Association* 84: 65-82.
+- `hart1973a`: Hart, M. B. (1973). Foraminiferal evidence for the age of the Cambridge Greensand. *Proceedings of the Geologists' Association* 84: 65-82. doi:10.1016/s0016-7878(73)80007-0
 - `raven2020a`: Raven, T. J.; Barrett, P. M.; Pond, S. B.; Maidment, S. C. R. (2020). Osteology and taxonomy of British Wealden Supergroup (Berriasian-Aptian) ankylosaurs (Ornithischia, Ankylosauria). *Journal of Vertebrate Paleontology*. doi:10.1080/02724634.2020.1826956

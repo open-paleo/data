@@ -44,5 +44,5 @@
 
 ## Other references
 
-- `dawson1994a`: Dawson, F.; Kalkreuth, W.; Sweet, A. (1994). Stratigraphy and coal resource potential of the Upper Cretaceous to Tertiary strata of northwestern Alberta. *Geological Survey of Canada Bulletin* 466.
+- `dawson1994a`: Dawson, F.; Kalkreuth, W.; Sweet, A. (1994). Stratigraphy and coal resource potential of the Upper Cretaceous to Tertiary strata of northwestern Alberta. *Geological Survey of Canada Bulletin* 466. doi:10.4095/133367
 - `fanti2007a`: Fanti, F. (2007). Unfolding the geological history of the North: new comprehensive survey of the Wapiti Formation, Alberta, Canada. In *Dinosaur Park Symposium — Short Papers, Abstracts and Program (Braman, D.; Therrien, F.; Koppelhus, E.; Taylor, W., eds.)*, pp. 33-38.

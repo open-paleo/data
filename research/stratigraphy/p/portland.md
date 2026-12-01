@@ -59,4 +59,4 @@
 
 ## Other references
 
-- `gierlowski-kordesch1994a`: Gierlowski-Kordesch, E.; Rust, B. R. (1994). The Jurassic East Berlin Formation, Hartford Basin, Newark Supergroup (Connecticut and Massachusetts): a saline lake playa alluvial plain system. In *Sedimentology and Geochemistry of Modern and Ancient Saline Lakes (Renaut, R. W.; Last, W. M., eds.)*, pp. 249-265. SEPM (Society for Sedimentary Geology), Tulsa, Oklahoma.
+- `gierlowski-kordesch1994a`: Gierlowski-Kordesch, E.; Rust, B. R. (1994). The Jurassic East Berlin Formation, Hartford Basin, Newark Supergroup (Connecticut and Massachusetts): a saline lake playa alluvial plain system. In *Sedimentology and Geochemistry of Modern and Ancient Saline Lakes (Renaut, R. W.; Last, W. M., eds.)*, pp. 249-265. SEPM (Society for Sedimentary Geology), Tulsa, Oklahoma. doi:10.2110/pec.94.50.0249

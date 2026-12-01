@@ -36,4 +36,4 @@
 
 ## Other references
 
-- `vanhinte1976a`: van Hinte, J. E. (1976). A Cretaceous time scale. *American Association of Petroleum Geologists Bulletin* 60(4): 498-516.
+- `vanhinte1976a`: van Hinte, J. E. (1976). A Cretaceous time scale. *American Association of Petroleum Geologists Bulletin* 60(4): 498-516. doi:10.1306/83d923ed-16c7-11d7-8645000102c1865d

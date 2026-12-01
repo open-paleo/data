@@ -57,7 +57,7 @@
 - `schrader1915a`: Schrader, F. C. (1915). Mineral deposits of the Santa Rita and Patagonia Mountains, Arizona. *U.S. Geological Survey Bulletin* 582: 1-373. doi:10.3133/b582
 - `ratkevich1998a`: Ratkevich, R. (1998). New Cretaceous brachiosaurid dinosaur, Sonorasaurus thompsoni gen. et sp. nov., from Arizona. *Journal of the Arizona-Nevada Academy of Science* 31(1): 71-82.
 - `d'emic2016a`: D'Emic, M. D.; Foreman, B. Z.; Jud, N. A. (2016). Anatomy, systematics, paleoenvironment, growth, and age of the sauropod dinosaur Sonorasaurus thompsoni from the Cretaceous of Arizona, USA. *Journal of Paleontology* 90(1): 102-132. doi:10.1017/jpa.2015.67
-- `drewes1968a`: Drewes, H. (1968). New and revised stratigraphic names in the Santa Rita Mountains of southeastern Arizona.
-- `drewes1971a`: Drewes, H. (1971). Mesozoic stratigraphy of the Santa Rita Mountains, southeast Tucson, Arizona.
-- `drewes1971b`: Drewes, H. (1971). Geologic map of the Mount Wrightson quadrangle, southeast of Tucson, Pima and Santa Cruz counties, Arizona.
+- `drewes1968a`: Drewes, H. (1968). New and revised stratigraphic names in the Santa Rita Mountains of southeastern Arizona. doi:10.3133/b1274c
+- `drewes1971a`: Drewes, H. (1971). Mesozoic stratigraphy of the Santa Rita Mountains, southeast Tucson, Arizona. doi:10.3133/pp658c
+- `drewes1971b`: Drewes, H. (1971). Geologic map of the Mount Wrightson quadrangle, southeast of Tucson, Pima and Santa Cruz counties, Arizona. doi:10.3133/i614
 - `hayes1987a`: Hayes, M. J. (1987). Depositional history of Upper Cretaceous Fort Crittenden Formation in southeastern Arizona. *Arizona Geological Society Digest* 18: 315-325.

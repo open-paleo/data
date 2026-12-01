@@ -107,6 +107,6 @@
 
 ## Other references
 
-- `carter1985a`: Carter, L. D.; Galloway, J. P. (1985). Engineering-geologic maps of northern Alaska, Harrison Bay quadrangle. *United States Geological Survey Open-File Report* 85-256.
+- `carter1985a`: Carter, L. D.; Galloway, J. P. (1985). Engineering-geologic maps of northern Alaska, Harrison Bay quadrangle. *United States Geological Survey Open-File Report* 85-256. doi:10.3133/ofr85256
 - `conrad1992a`: Conrad, J. E.; McKee, E. H.; Turrin, B. D. (1992). Age of tephra beds at the Ocean Point dinosaur locality, North Slope, Alaska, based on K-Ar and 40Ar/39Ar analyses. *U.S. Geological Survey Bulletin* 1990-C: 1-12. doi:10.3133/b1990c
 - `micropaleo1994a`: Micropaleo Consultants (1994). Biostratigraphic report of 29 outcrop samples from North Slope, Alaska. Unpublished report prepared for the Alaska Division of Geological and Geophysical Surveys.

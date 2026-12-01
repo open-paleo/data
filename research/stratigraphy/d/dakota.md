@@ -44,5 +44,5 @@
 
 ## Other references
 
-- `young1960a`: Young, R. G. (1960). Dakota Group of Colorado Plateau. *American Association of Petroleum Geologists Bulletin* 44: 158-194.
-- `young1965a`: Young, R. G. (1965). Type section of the Naturita Formation. *American Association of Petroleum Geologists Bulletin* 49(9): 1512-1531.
+- `young1960a`: Young, R. G. (1960). Dakota Group of Colorado Plateau. *American Association of Petroleum Geologists Bulletin* 44: 158-194. doi:10.1306/0bda5fd2-16bd-11d7-8645000102c1865d
+- `young1965a`: Young, R. G. (1965). Type section of the Naturita Formation. *American Association of Petroleum Geologists Bulletin* 49(9): 1512-1531. doi:10.1306/a663372e-16c0-11d7-8645000102c1865d

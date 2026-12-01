@@ -45,7 +45,7 @@
 
 - `bittencourt2011a`: Bittencourt, J. S.; Langer, M. C. (2011). Mesozoic dinosaurs from Brazil and their biogeographic implications. *Anais da Academia Brasileira de Ciências* 83(1): 23-60. doi:10.1590/s0001-37652011000100003
 - `gibson1997a`: Gibson, S. A.; Thompson, R. N.; Weska, R. K.; Dickin, A. P.; Leonardos, O. H. (1997). Late Cretaceous rift-related upwelling and melting of the Trindade starting mantle plume head beneath western Brazil. *Contributions to Mineralogy and Petrology* 126: 303-314.
-- `weska1996a`: Weska, R. K. (1996). Geologia da região diamantífera de Poxoréu e áreas adjacentes, Mato Grosso [Geology of the diamond-bearing region of Poxoréu and adjacent areas, Mato Grosso]. Doctoral thesis, Instituto de Geociências, Universidade de São Paulo.
+- `weska1996a`: Weska, R. K. (1996). Geologia da região diamantífera de Poxoréu e áreas adjacentes, Mato Grosso [Geology of the diamond-bearing region of Poxoréu and adjacent areas, Mato Grosso]. Doctoral thesis, Instituto de Geociências, Universidade de São Paulo. doi:10.11606/t.44.1996.tde-12112015-162952
 - `weska2006a`: Weska, R. K. (2006). Uma síntese do Cretáceo Superior mato-grossense [A synthesis of the Upper Cretaceous of Mato Grosso]. *Geociências* 25: 71-81.
 
 ## Other references

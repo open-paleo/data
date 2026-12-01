@@ -71,5 +71,5 @@
 
 ## Other references
 
-- `kulp1961a`: Kulp, J. L. (1961). Geologic time scale. *Science* 133: 1105-1114.
+- `kulp1961a`: Kulp, J. L. (1961). Geologic time scale. *Science* 133: 1105-1114. doi:10.1126/science.133.3459.1105
 - `schile1974a`: Schile, C. A. (1974). Sedimentology of the El Gallo Formation (Upper Cretaceous). M.S. thesis, San Diego State University.

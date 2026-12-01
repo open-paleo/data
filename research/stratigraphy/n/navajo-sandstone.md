@@ -45,4 +45,4 @@
 - `galton1971a`: Galton, P. M. (1971). The prosauropod dinosaur Ammosaurus, the crocodile Protosuchus, and their bearing on the age of the Navajo Sandstone of northeastern Arizona. *Journal of Paleontology* 45(5): 781-795.
 - `olsen1977a`: Olsen, P. E.; Galton, P. M. (1977). Triassic-Jurassic tetrapod extinctions: are they real?. *Science* 197(4307): 983-986. doi:10.1126/science.197.4307.983
 - `irmis2005a`: Irmis, R. B. (2005). A review of the vertebrate fauna of the lower Jurassic Navajo Sandstone in Arizona. In *Vertebrate Paleontology of Arizona (McCord, R. D., ed.)*, pp. 55-71.
-- `cornet1973a`: Cornet, B.; Traverse, A.; McDonald, N. G. (1973). Fossil spores, pollen, and fishes from Connecticut indicate Early Jurassic age for part of the Newark Group. *Science* 182: 1243-1247.
+- `cornet1973a`: Cornet, B.; Traverse, A.; McDonald, N. G. (1973). Fossil spores, pollen, and fishes from Connecticut indicate Early Jurassic age for part of the Newark Group. *Science* 182: 1243-1247. doi:10.1126/science.182.4118.1243

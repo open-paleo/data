@@ -58,4 +58,4 @@
 
 ## Other references
 
-- `mo2020a`: Mo, J.; et al. (2020). New fossil remains of Fusuisaurus zhaoi (Sauropoda: Titanosauriformes) from the Lower Cretaceous of Guangxi, southern China. *Cretaceous Research* 109: 104379.
+- `mo2020a`: Mo, J.; et al. (2020). New fossil remains of Fusuisaurus zhaoi (Sauropoda: Titanosauriformes) from the Lower Cretaceous of Guangxi, southern China. *Cretaceous Research* 109: 104379. doi:10.1016/j.cretres.2020.104379
