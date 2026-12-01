@@ -1,5 +1,17 @@
 # West Melbury Marly Chalk
 
+## Does Hart (1973) date the Cambridge Greensand Cenomanian himself?
+
+*2026-11-30*
+
+**Conclusion.** Yes, as the works read relay him: Hart dates the Cambridge Greensand Lower Cenomanian from its foraminifera, and treats its Upper Albian macrofauna as phosphatised fossils derived from the Gault. Governs `stages: [Cenomanian]` on [West Melbury Marly Chalk](../../../stratigraphy/w/west-melbury-marly-chalk.yml), unchanged.
+
+**Evidence.**
+- hart1973a, p. 78: "The Cambridge Greensand has been shown to be of Lower Cenomanian (upper *H. carcitanensis* assemblage subzone) age, even though all the dateable macrofaunal elements belong to the Upper Albian."
+- hart1973a, p. 70: "The derived fauna of phosphatised Upper Albian fossils, however, provides the only available macrofaunal data on the age of the sediment".
+
+**Open.** Nothing.
+
 ## Does any source date the West Melbury Marly Chalk Albian?
 
 *2026-11-25*
@@ -18,10 +30,10 @@
 
 ## References
 
+- `hart1973a`: Hart, M. B. (1973). Foraminiferal evidence for the age of the Cambridge Greensand. *Proceedings of the Geologists' Association* 84(1): 65-82. doi:10.1016/s0016-7878(73)80007-0
 - `hopson2005a`: Hopson, P. M. (2005). A stratigraphical framework for the Upper Cretaceous Chalk of England and Scotland, with statements on the Chalk of Northern Ireland and the UK Offshore Sector. *British Geological Survey Research Report* RR/05/01.
 - `barrett2020a`: Barrett, P. M.; Bonsor, J. A. (2020). A revision of the non-avian dinosaurs 'Eucercosaurus tanyspondylus' and 'Syngonosaurus macrocercus' from the Cambridge Greensand, UK. *Cretaceous Research* 118: 104638. doi:10.1016/j.cretres.2020.104638
 
 ## Other references
 
-- `hart1973a`: Hart, M. B. (1973). Foraminiferal evidence for the age of the Cambridge Greensand. *Proceedings of the Geologists' Association* 84(1): 65-82. doi:10.1016/s0016-7878(73)80007-0
 - `raven2020a`: Raven, T. J.; Barrett, P. M.; Pond, S. B.; Maidment, S. C. R. (2020). Osteology and taxonomy of British Wealden Supergroup (Berriasian-Aptian) ankylosaurs (Ornithischia, Ankylosauria). *Journal of Vertebrate Paleontology*. doi:10.1080/02724634.2020.1826956

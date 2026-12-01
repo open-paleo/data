@@ -1,5 +1,17 @@
 # Coal Ridge
 
+## What does Rogers and colleagues (2023) give for the Coal Ridge?
+
+*2026-11-30*
+
+**Conclusion.** A base at about 76.3 Ma, confirming the reading Warner-Cowgill and colleagues (2025) cite as "Rogers et al. 2024", this paper's issue year. Rogers and colleagues date the discontinuity at the member's base from a bentonite about 4 m below it at 76.329 ± 0.035 Ma, and the member lies below the base of the Bearpaw Formation, 75.219 ± 0.031 Ma; both on Ramezani and colleagues' (2022) CA-ID-TIMS ages. Governs `stages: [Campanian]` on [Coal Ridge](../../../stratigraphy/c/coal-ridge.yml), unchanged.
+
+**Evidence.**
+- rogers2023a, p. 1229: "a bentonite bed estimated to be ∼4 m below the McClelland Ferry–Coal Ridge contact in the type area of the Judith River Formation (ST1-03 bentonite) yielded an age of 76.329 ± 0.035 Ma".
+- rogers2023a, p. 1224: the top of the Judith River Formation "is definitively older than 75.219 ± 0.031 Ma, based on a new bentonite zircon age at the base of the overlying Bearpaw Formation".
+
+**Open.** Nothing.
+
 ## What age do Warner-Cowgill and colleagues (2025) give their site in the Coal Ridge Member?
 
 *2026-11-23*
@@ -18,10 +30,10 @@
 
 ## References
 
+- `rogers2023a`: Rogers, R. R.; Eberth, D. A.; Ramezani, J. (2023). The "Judith River–Belly River problem" revisited (Montana-Alberta-Saskatchewan): New perspectives on the correlation of Campanian dinosaur-bearing strata based on a revised stratigraphic model updated with CA-ID-TIMS U-Pb geochronology. *Geological Society of America Bulletin* 136(3-4): 1221-1237. doi:10.1130/b36999.1
 - `warner-cowgill2025a`: Warner-Cowgill, E.; Storrs, G. W.; Rogers, R. R.; Maltese, A. E. (2025). Cranial anatomy and stratigraphy of a new specimen of the tyrannosaurine dinosaur Daspletosaurus from the Judith River Formation of Central Montana, USA. *Acta Palaeontologica Polonica* 70(1): 159-174. doi:10.4202/app.01143.2024
 
 ## Other references
 
 - `rogers2016a`: Rogers, R. R.; Kidwell, S. M.; Deino, A. L.; Mitchell, J. P.; Nelson, K.; Thole, J. T. (2016). Age, correlation, and lithostratigraphic revision of the Upper Cretaceous (Campanian) Judith River Formation in its type area (north-central Montana), with a comparison of low- and high-accommodation alluvial records. *Journal of Geology* 124: 99-135. doi:10.1086/684289
 - `ramezani2022a`: Ramezani, J.; Beveridge, T. L.; Rogers, R. R.; Eberth, D. A.; Roberts, E. M. (2022). Calibrating the zenith of dinosaur diversity in the Campanian of the Western Interior Basin by CA-ID-TIMS U-Pb geochronology. *Scientific Reports* 12(1): 16026. doi:10.1038/s41598-022-19896-w
-- `rogers2023a`: Rogers, R. R.; Eberth, D. A.; Ramezani, J. (2023). The "Judith River–Belly River problem" revisited (Montana-Alberta-Saskatchewan): New perspectives on the correlation of Campanian dinosaur-bearing strata based on a revised stratigraphic model updated with CA-ID-TIMS U-Pb geochronology. *Geological Society of America Bulletin* 136(3-4): 1221-1237. doi:10.1130/b36999.1

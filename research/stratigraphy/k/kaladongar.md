@@ -1,5 +1,18 @@
 # Kaladongar
 
+## Does Pandey and colleagues (2013) date the Kaladongar's top to the Subfurcatum Zone?
+
+*2026-11-30*
+
+**Conclusion.** No. Fürsich and colleagues (2023) credit the Late Bajocian Subfurcatum Zone at the formation's top to Pandey and colleagues (2013), who never name that zone: they give the Kaladongar *Leptosphinctes* bed as Late Bajocian after Jaitly and Singh (1983), and their own ammonite bed at Sadhara Dome as "Early Bajocian or older". The Bajocian stays on Satyanarayana and colleagues' (1999) own "?Aalenian-Early Bajocian". Governs `stages` on [Kaladongar](../../../stratigraphy/k/kaladongar.yml), Pliensbachian to Bajocian, unchanged.
+
+**Evidence.**
+- fürsich2023a, p. 100: "?Early Jurassic (Rai and Jain, 2013) to Late Bajocian (Subfurcatum Zone; B. Pandey et al., 2013)".
+- pandey2013a, p. 64: "Leptosphinctes of Late Bajocian age recorded by Jaitly and Singh (1983) from Kaladongar of Patcham 'Island' has been the oldest ammonoid known so far from Kachchh."
+- pandey2013a, p. 64: "The age of the present record of Calliphylloceras heterophylloides is either Early Bajocian or older."
+
+**Open.** Jaitly and Singh (1983), the source of the Late Bajocian *Leptosphinctes* bed, has not been read.
+
 ## Does Satyanarayana and colleagues' Table 1 add the Bathonian?
 
 *2026-11-26*
@@ -38,8 +51,9 @@
 
 ## References
 
-- `satyanarayana1999a`: Satyanarayana, K.; Dasgupta, D. K.; Dave, A.; Das, K. K. (1999). Record of skeletal remains of dinosaur from early Middle Jurassic of Kuar Bet, Kutch, Gujarat. *Current Science* 77(5): 639-641.
 - `fürsich2023a`: Fürsich, F. T.; Alberti, M.; Pandey, D. K. (2023). The Kachchh Rift Basin of western India: Jurassic lithostratigraphy revisited. *Special Publication of the Palaeontological Society of India* 5: 1-140.
+- `pandey2013a`: Pandey, B.; Pathak, D. B.; Krishna, J. (2013). Calliphylloceras heterophylloides (Oppel, 1856) from the basalmost Jurassic succession of Sadhara Dome, Kachchh, India. *Journal of the Palaeontological Society of India* 58(1): 61-65. doi:10.1177/0552936020130107
+- `satyanarayana1999a`: Satyanarayana, K.; Dasgupta, D. K.; Dave, A.; Das, K. K. (1999). Record of skeletal remains of dinosaur from early Middle Jurassic of Kuar Bet, Kutch, Gujarat. *Current Science* 77(5): 639-641.
 - `natarajan2026a`: Natarajan, A.; Bhosale, S.; Rakshit, N.; Dasgupta, S. (2026). A new diminutive Jurassic neosauropod from the Kaladongar Formation (Khadir Uplift) of the Kachchh Basin, western India. *Journal of Vertebrate Paleontology*: e2677749. doi:10.1080/02724634.2026.2677749
 
 ## Other references
@@ -47,4 +61,3 @@
 - `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
 - `biswas1980a`: Biswas, S. K. (1980). Mesozoic rock-stratigraphy of Kutch, Gujarat. *Quarterly Journal of the Geological, Mining and Metallurgical Society of India* 49(3-4): 1-52.
 - `rai2013a`: Rai, J.; Jain, S. (2013). Pliensbachian nannofossils from Kachchh: implications on the earliest Jurassic transgressive event on the western Indian margin. *Zitteliana* 53: 105-120.
-- `pandey2013a`: Pandey, B.; Pathak, D. B.; Krishna, J. (2013). Calliphylloceras heterophylloides (Oppel, 1856) from the basalmost Jurassic succession of Sadhara Dome, Kachchh, India. *Journal of the Palaeontological Society of India* 58(1): 61-65. doi:10.1177/0552936020130107

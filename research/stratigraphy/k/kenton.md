@@ -1,5 +1,21 @@
 # Kenton
 
+## Do Carrano and colleagues' sources give the Kenton a Tithonian?
+
+*2026-11-30*
+
+**Conclusion.** No; the Tithonian goes and the member is Kimmeridgian. Supersedes the 2026-11-26 entry that kept the Tithonian on Carrano and colleagues (2012). Their "?Tithonian" for Stovall Quarry 1 credits Stovall (1938) and Chure (1995), and neither names a stage: Stovall gives the Morrison of Oklahoma only as Jurassic, from its place between Triassic and Lower Cretaceous rocks, and Chure only as Upper Jurassic. The stage therefore comes from Carrano and colleagues' own "upper Brushy Basin Member equivalent" correlation, the age of a correlative unit in a compiled table, which is not a reading. The Kimmeridgian rests on Schudack and colleagues' (1998) own biozone 4 sample. [*Saurophaganax*](../../../genera/S/Saurophaganax.yml) follows the member. Governs `stages: [Kimmeridgian]` and the notes on carrano2012a and stovall1938a on [Kenton](../../../stratigraphy/k/kenton.yml), and `stage` on [*Saurophaganax maximus*](../../../genera/S/Saurophaganax.yml).
+
+**Evidence.**
+- carrano2012a, p. 241: "Stovall Quarry 1, east of Kenton, Cimarron County, Oklahoma, USA; upper Brushy Basin Member equivalent, Morrison Formation; ?Tithonian, Late Jurassic (Stovall 1938; Chure 1995)".
+- stovall1938a, p. 583: "because the Morrison has only a few feet of sediment between it and the Triassic, and because it is overlain by Lower Cretaceous sediments, it seems best assigned to the Jurassic."
+- stovall1938a, p. 594: "It is now generally agreed that the Morrison is Jurassic in age".
+
+**Ruled out.**
+- *Tithonian, from Carrano and colleagues (2012).* Their cited sources name no stage; the label rests on a correlation with the Brushy Basin Member.
+
+**Open.** Nothing.
+
 ## Does Schudack and colleagues' biozone 4 sample lie in the Kenton Member?
 
 *2026-11-28*
@@ -66,16 +82,16 @@
 
 ## References
 
+- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
+- `stovall1938a`: Stovall, J. W. (1938). The Morrison of Oklahoma and its dinosaurs. *Journal of Geology* 46: 583-600. doi:10.1086/624660
 - `richmond2020a`: Richmond, D. R.; Hunt, T. C.; Cifelli, R. L. (2020). Stratigraphy and sedimentology of the Morrison Formation in the western panhandle of Oklahoma with reference to the historical Stovall dinosaur quarries. *The Journal of Geology* 128: 477-515. doi:10.1086/712368
 - `schudack1998a`: Schudack, M. E.; Turner, C. E.; Peterson, F. (1998). Biostratigraphy, paleoecology and biogeography of charophytes and ostracodes from the Upper Jurassic Morrison Formation, Western Interior, USA. In *The Upper Jurassic Morrison Formation: An Interdisciplinary Study (Carpenter, K.; Chure, D. J.; Kirkland, J. I., eds.)*, pp. 379-414.
 - `chure1995a`: Chure, D. J. (1995). A reassessment of the gigantic theropod Saurophagus maximus from the Morrison Formation (Upper Jurassic) of Oklahoma, USA. In *Sixth Symposium on Mesozoic Terrestrial Ecosystems and Biota, Short Papers (Sun, A.; Wang, Y., eds.)*, pp. 103-106. China Ocean Press, Beijing.
 - `chure2000a`: Chure, D. J. (2000). A new species of Allosaurus from the Morrison Formation of Dinosaur National Monument (UT-CO) and a revision of the theropod family Allosauridae. Doctoral thesis, Columbia University.
 - `danison2024a`: Danison, A. D.; Wedel, M. J.; Barta, D. E.; Woodward, H. N.; Flora, H. M.; Lee, A. H.; Snively, E. (2024). Chimerism of specimens referred to Saurophaganax maximus reveals a new species of Allosaurus (Dinosauria, Theropoda). *Vertebrate Anatomy Morphology Palaeontology* 12(1): 81-114. doi:10.18435/vamp29404
-- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `kirkland2016a`: Kirkland, J. I.; Suarez, M.; Suarez, C.; Hunt-Foster, R. (2016). The Lower Cretaceous in east-central Utah — the Cedar Mountain Formation and its bounding strata. *Geology of the Intermountain West* 3: 101-228. doi:10.31711/giw.v3.pp101-228
 - `trujillo2015a`: Trujillo, K. C.; Kowallis, B. J. (2015). Recalibrated legacy 40Ar/39Ar ages for the Upper Jurassic Morrison Formation, Western Interior, U.S.A. *Geology of the Intermountain West* 2: 1-8. doi:10.31711/giw.v2.pp1-8
 
 ## Other references
 
 - `kowallis2007a`: Kowallis, B. J.; Britt, B. B.; Greenhalgh, B. W.; Sprinkel, D. A. (2007). New U-Pb zircon ages from an ash bed in the Brushy Basin Member of the Morrison Formation near Hanksville, Utah. In *Central Utah: diverse geology of a dynamic landscape (Willis, G. C.; Hylland, M. D.; Clark, D. L.; Chidsey, T. C., Jr., eds.)*, pp. 75-80.
-- `stovall1938a`: Stovall, J. W. (1938). The Morrison of Oklahoma and its dinosaurs. *Journal of Geology* 46: 583-600. doi:10.1086/624660

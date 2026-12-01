@@ -1,5 +1,18 @@
 # Kirkwood
 
+## Does McMillan and colleagues (1997) date the Kirkwood?
+
+*2026-11-30*
+
+**Conclusion.** Not the formation itself. McMillan and colleagues place the main body of the Kirkwood between the Colchester Member, with "Portlandian foraminifera", and the Sundays River Formation, whose base foraminifera put at about the mid-Valanginian, and they set it in "the same time-span" as Berriasian red beds in the Pletmos Basin, a correlation. All of this falls within the stages the formation carries. Governs `stages` on [Kirkwood](../../../stratigraphy/k/kirkwood.yml), unchanged.
+
+**Evidence.**
+- mcmillan1997a, p. 360: the "Colchester Member equivalent" contains "Portlandian foraminifera".
+- mcmillan1997a, p. 370: "Above the Colchester Member is a thick sequence of fluvial red and green claystones and sandstones (main body of the Kirkwood Formation), overlying which are marine grey claystones and sandstones of the lower Sundays River Formation".
+- mcmillan1997a, p. 355: "The red beds occupy the same time-span as the Kirkwood Formation red beds of the northern Algoa Basin."
+
+**Open.** Nothing new.
+
 ## Does McLachlan and McMillan's (1976) age keep the Algoa genera's Valanginian?
 
 *2026-11-28*
@@ -84,6 +97,7 @@
 
 ## References
 
+- `mcmillan1997a`: McMillan, I. K.; Brink, G. J.; Broad, D. S.; Maier, J. J. (1997). Late Mesozoic sedimentary basins off the south coast of South Africa. In *African Basins (Selley, R. C., ed.)*, pp. 319-376. Elsevier. doi:10.1016/s1874-5997(97)80016-0
 - `mclachlan1976a`: McLachlan, I. R.; McMillan, I. K. (1976). Review and stratigraphic significance of southern Cape Mesozoic palaeontology. *Transactions of the Geological Society of South Africa* 79(2): 197-212.
 - `mcmillan2003a`: McMillan, I. K. (2003). The Foraminifera of the Late Valanginian to Hauterivian (Early Cretaceous) Sundays River Formation of the Algoa Basin, Eastern Cape Province, South Africa. *Annals of the South African Museum* 106: 1-274.
 - `forster2023a`: Forster, C. A.; de Klerk, W. J.; Poole, K. E.; Chinsamy-Turan, A.; Roberts, E. M.; Ross, C. F. (2023). Iyuku raathi, a new iguanodontian dinosaur from the Early Cretaceous Kirkwood Formation, South Africa. *The Anatomical Record* 306(7): 1762-1803. doi:10.1002/ar.25038
@@ -94,7 +108,6 @@
 
 ## Other references
 
-- `mcmillan1997a`: McMillan, I. K.; Brink, G. J.; Broad, D. S.; Maier, J. J. (1997). Late Mesozoic sedimentary basins off the south coast of South Africa. In *African Basins (Selley, R. C., ed.)*, pp. 319-376. Elsevier. doi:10.1016/s1874-5997(97)80016-0
 - `mcmillan2010a`: McMillan, I. K. (2010). The Foraminifera of the Portlandian (Late Jurassic) Bethelsdorp Formation of the onshore Algoa Basin, Eastern Cape Province. Les Rosalines Press, Clovelly.
 - `mcphee2016b`: McPhee, B. W.; Mannion, P. D.; de Klerk, W. J.; Choiniere, J. N. (2016). High diversity in the sauropod dinosaur fauna of the Lower Cretaceous Kirkwood Formation of South Africa: implications for the Jurassic-Cretaceous transition. *Cretaceous Research* 59: 228-248.
 - `dingle1983a`: Dingle, R. V.; Siesser, W. G.; Newton, A. R. (1983). Mesozoic and Tertiary Geology of Southern Africa. Balkema, Rotterdam.
