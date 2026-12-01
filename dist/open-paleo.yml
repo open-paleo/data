@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-01T05:01:41.150Z
+  built_at: 2026-12-01T23:27:18.157Z
   clade_count: 187
-  commit: 28adac2a7fee2b9ae86b699c46e0e990248a49ee
+  commit: c9ec965d97d373c138ba7aaf399ee395cc0901b1
   genus_count: 1429
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.9
-  version: 2026.12.01
+  version: 2026.12.01.2
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -10297,7 +10297,7 @@ clades:
         pages: e79420
         doi: 10.1371/journal.pone.0079420
         notes: Recovered Proceratosauridae as two subclades, one of Stokesosaurus, Juratyrant and Sinotyrannus and one of Proceratosaurus, Kileskus and Guanlong.
-    description: Proceratosauridae is a family of tyrannosauroid theropod dinosaurs named by Rauhut and colleagues in 2010, with Proceratosaurus as its type genus. Its members lived from the Bathonian stage of the Middle Jurassic to the Aptian stage of the Early Cretaceous in what is now China, Russia and the United Kingdom. It contains 5 genera, among them Guanlong, Kileskus and Proceratosaurus. Its members were bipedal carnivores, from 2.98 to 10 meters long.
+    description: Proceratosauridae is a family of tyrannosauroid theropod dinosaurs named by Rauhut and colleagues in 2010, with Proceratosaurus as its type genus. Its members lived from the Bathonian stage of the Middle Jurassic to the Barremian stage of the Early Cretaceous in what is now China, Russia and the United Kingdom. It contains 5 genera, among them Guanlong, Kileskus and Proceratosaurus. Its members were bipedal carnivores, from 2.98 to 10 meters long.
   Protoceratopsidae:
     rank: family
     taxonomy:
@@ -138728,9 +138728,10 @@ genera:
           name:
             - Early Cretaceous
           stage:
+            - Barremian
             - Aptian
           resolution: unit
-          from_ma: 121.4
+          from_ma: 125.77
           to_ma: 113.2
         location:
           country: CN
@@ -138740,11 +138741,11 @@ genera:
           notes: Found by a local farmer and donated to the museum of Hebei GEO University in 2023; the describing authors report checking the original fossil locality.
           region_code: CN-LN
           paleocoordinates:
-            latitude: 40.3139
-            longitude: 134.0515
+            latitude: 40.6356
+            longitude: 133.4815
             latitude_present: 41.3
             longitude_present: 122.6127
-            age_ma: 117.3
+            age_ma: 119.485
             model: GOLONKA
             model_plate_id: 604
             approximate: true
@@ -138798,7 +138799,7 @@ genera:
       - Microraptorinae
     authors: Wang, X.; Ji, Y.; Cau, A.; Kundrát, M.; Liu, Y.; Wang, Y.; Ji, Q.
     described: 2026
-    description: Norellraptor is a genus of microraptorine theropod dinosaur named by Wang and colleagues in 2026. It lived during the Aptian stage of the Early Cretaceous in what is now China, in the Jiufotang Formation. Its only species is Norellraptor barsboldi. Norellraptor is estimated at about 0.57 meters long.
+    description: Norellraptor is a genus of microraptorine theropod dinosaur named by Wang and colleagues in 2026. It lived during the Barremian to Aptian stages of the Early Cretaceous in what is now China, in the Jiufotang Formation. Its only species is Norellraptor barsboldi. Norellraptor is estimated at about 0.57 meters long.
   Normanniasaurus:
     genus: Normanniasaurus
     parent: Titanosauria
@@ -177200,9 +177201,9 @@ genera:
           name:
             - Early Cretaceous
           stage:
-            - Aptian
-          from_ma: 121.4
-          to_ma: 113.2
+            - Barremian
+          from_ma: 125.77
+          to_ma: 121.4
         location:
           country: CN
           region: Liaoning
@@ -177212,11 +177213,11 @@ genera:
           region_code: CN-LN
           part_of: formation
           paleocoordinates:
-            latitude: 40.3139
-            longitude: 134.0515
+            latitude: 41.2164
+            longitude: 132.045
             latitude_present: 41.3
             longitude_present: 122.6127
-            age_ma: 117.3
+            age_ma: 123.585
             model: GOLONKA
             model_plate_id: 604
             approximate: true
@@ -177251,6 +177252,15 @@ genera:
         issue: "10"
         pages: 1369-1374
         notes: Erects Sinotyrannus kazuoensis as a large early-diverging tyrannosauroid; later analyses moved it to Proceratosauridae.
+      - id: zheng2026a
+        authors: Zheng, D.; Zhang, L.; Qu, Z.; Wu, B.; Ji, S. A.; Zhang, S.; Xia, Y.; Fang, R.; Zhang, H.; Chang, S. C.
+        year: 2026
+        title: U-Pb calibrating the evolution of the tyrannosauroid theropod Sinotyrannus kazuoensis Ji, Ji & Zhang, 2009, with a review on the spatiotemporal distribution of the late Jehol Biota in western Liaoning, China
+        journal: Palaeogeography, Palaeoclimatology, Palaeoecology
+        volume: "704"
+        article_number: "114323"
+        doi: 10.1016/j.palaeo.2026.114323
+        notes: Dates the bone bed's horizon, near the base of the Jiufotang Formation, to about 124.0 Ma, early Barremian.
       - id: paul2024a
         authors: Paul, G. S.
         year: 2024
@@ -177306,7 +177316,7 @@ genera:
       - Proceratosauridae
     authors: Ji, Q.; Ji, S. A.; Zhang, L. J.
     described: 2009
-    description: Sinotyrannus (meaning "Chinese tyrant") is a genus of proceratosaurid theropod dinosaur named by Ji and colleagues in 2009. It lived during the Aptian stage of the Early Cretaceous in what is now China, in the Jiufotang Formation. Its only species is Sinotyrannus kazuoensis. Sinotyrannus was a bipedal carnivore estimated at 9 to 10 meters long. Aspects of its classification are disputed.
+    description: Sinotyrannus (meaning "Chinese tyrant") is a genus of proceratosaurid theropod dinosaur named by Ji and colleagues in 2009. It lived during the Barremian stage of the Early Cretaceous in what is now China, in the Jiufotang Formation. Its only species is Sinotyrannus kazuoensis. Sinotyrannus was a bipedal carnivore estimated at 9 to 10 meters long. Aspects of its classification are disputed.
   Sinovenator:
     genus: Sinovenator
     parent: Sinovenatorinae
@@ -219298,8 +219308,8 @@ stratigraphy:
       - id: dawson1883a
         authors: Dawson, G. M.
         year: 1883
-        title: Preliminary report on the geology of the Bow and Belly rivers region, North-west Territory, with special reference to coal deposits
-        journal: Geological and Natural History Survey and Museum of Canada, Report of Progress, 1880–82
+        title: Preliminary report on the geology of the Bow and Belly River region, N. W. Territory, with special reference to the coal deposits
+        journal: Geological and Natural History Survey of Canada, Report of Progress for 1880-81-82
         issue: pt. B
         pages: 1-23
         notes: |
@@ -227752,7 +227762,7 @@ stratigraphy:
         notes: |
           Puts the coal-bearing beds of Grünbach–Neue Welt, with the rest of its studied sediments, in an Upper Gosau Subgroup.
       - id: summesberger2000a
-        authors: Summesberger, H.; Wagreich, M.; Tröger, K. A.; Scholger, R.
+        authors: Summesberger, H.; Wagreich, M.; Tröger, K.-A.; Scholger, R.
         year: 2000
         title: Piesting-Formation, Grünbach-Formation und Maiersdorf-Formation - drei neue lithostratigraphische Termini in der Gosau-Gruppe (Oberkreide) von Grünbach und der Neuen Welt (Niederösterreich)
         journal: Berichte des Instituts für Geologie und Paläontologie der Karl-Franzens Universität Graz
@@ -228317,6 +228327,15 @@ stratigraphy:
       from_ma: 83.6
       to_ma: 72.2
     references:
+      - id: summesberger2000a
+        authors: Summesberger, H.; Wagreich, M.; Tröger, K.-A.; Scholger, R.
+        year: 2000
+        title: Piesting-Formation, Grünbach-Formation und Maiersdorf-Formation - drei neue lithostratigraphische Termini in der Gosau-Gruppe (Oberkreide) von Grünbach und der Neuen Welt (Niederösterreich)
+        journal: Berichte des Instituts für Geologie und Paläontologie der Karl-Franzens Universität Graz
+        volume: "2"
+        pages: "23"
+        notes: |
+          Defines the formation, with the Piesting and Maiersdorf formations, and dates it Lower Campanian from the Upper Santonian Maiersdorf below, the Upper Campanian to Maastrichtian Piesting above and pollen work credited to Draxler.
       - id: csiki-sava2015a
         authors: Csiki-Sava, Z.; Buffetaut, E.; Ősi, A.; Pereda-Suberbiola, X.; Brusatte, S. L.
         year: 2015
@@ -228492,20 +228511,14 @@ stratigraphy:
   Guifeng:
     rank: group
     lithology: red clastic sedimentary rocks
-    description: The Guifeng Group is a group in Jiangxi, China, dated to the Coniacian to Maastrichtian stages of the Late Cretaceous. It consists mainly of red clastic sedimentary rocks. It includes the Lianhe Formation and the Tangbian Formation. Dinosaurs known from it include Gongshuilong and Huaxiazhoulong.
+    description: The Guifeng Group is a group in Jiangxi, China, dated to the Maastrichtian stage of the Late Cretaceous. It consists mainly of red clastic sedimentary rocks. It includes the Lianhe Formation and the Tangbian Formation. Dinosaurs known from it include Gongshuilong and Huaxiazhoulong.
     period:
       name:
         - Late Cretaceous
       stage:
-        - Coniacian
-        - Santonian
-        - Campanian
         - Maastrichtian
-      from_ma: 89.8
+      from_ma: 72.2
       to_ma: 66
-    dispute:
-      summary: |
-        Xi and colleagues (2018) give the group as "early to mid-late Cretaceous" on "two isotopic ages of 89–86 Ma from the basalt of the Hekou Formation", and Xi and colleagues (2021) as "middle to late Late Cretaceous"; Li and colleagues (2018) have it beginning "after ~100 Ma". Xing and colleagues (2020) instead relay paleomagnetic dating of the group "to 71.4–65.0 Ma", and the Hekou and Lianhe formations are dated Maastrichtian from vertebrates near Ganzhou (Jin and colleagues 2022) and from spores and pollen (Yao and colleagues 2026). The readings come from different basins, and Li and colleagues treat the group's three formations as lateral equivalents of one another rather than a stacked sequence.
     references:
       - id: yao2026a
         authors: Yao, H.; Qiu, W.; Yu, J.; Yang, L.; Wang, H.; Cao, S.; Zhao, K.; Xu, M.; Shi, G.; Lou, F.; Zeng, C.; Lu, P.; Wu, R.; Xu, X.; Han, F.; Xing, H.
@@ -228567,7 +228580,17 @@ stratigraphy:
         pages: 256-286
         doi: 10.1007/s11430-017-9262-y
         notes: |
-          Relays two basalt ages of 89–86 Ma from the Hekou Formation, which "imply that the age of the Guifeng Group might be early to mid-late Cretaceous".
+          Relays two basalt ages of 89–86 Ma from the Hekou Formation, which "imply that the age of the Guifeng Group might be early to mid-late Cretaceous"; the original, Lai and Wang (1996), assigns them to the Ganzhou Formation.
+      - id: lai1996a
+        authors: Lai, Z. Z.; Wang, A. C.
+        year: 1996
+        title: 赣南中生代火山活动时代及岩浆来源 [The Mesozoic volcanic age and the source of magma in South Jiangxi]
+        journal: Geology of Jiangxi
+        volume: "10"
+        issue: "2"
+        pages: 111-118
+        notes: |
+          Dates two basalts of the Ganzhou Formation, in the Xiaoxi and Ganzhou basins, at 88.7 and 85.9 Ma by whole-rock K-Ar; names neither the Guifeng Group nor the Hekou Formation.
       - id: xi2021a
         authors: Xi, D. P.; Sun, L. X.; Qin, Z. H.; Li, G. B.; Li, G.; Wan, X. Q.
         year: 2021
@@ -231553,15 +231576,26 @@ stratigraphy:
     rank: formation
     parent: Jehol
     lithology: mudstone, siltstone, shale and sandstone, with tuff
-    description: The Jiufotang Formation is a formation of the Jehol Group in Liaoning, China, dated to the Aptian stage of the Early Cretaceous. It consists mainly of mudstone, siltstone, shale and sandstone, with tuff. It includes the Meileyingzi Bed. Dinosaurs known from it include Microraptor, Jeholornis, Changzhousaurus, Chuanqilong and 5 other genera.
+    description: The Jiufotang Formation is a formation of the Jehol Group in Liaoning, China, dated to the Barremian to Aptian stages of the Early Cretaceous. It consists mainly of mudstone, siltstone, shale and sandstone, with tuff. It includes the Meileyingzi Bed. Dinosaurs known from it include Microraptor, Jeholornis, Changzhousaurus, Chuanqilong and 5 other genera.
     period:
       name:
         - Early Cretaceous
       stage:
+        - Barremian
         - Aptian
-      from_ma: 121.4
+      from_ma: 125.77
       to_ma: 113.2
     references:
+      - id: zheng2026a
+        authors: Zheng, D.; Zhang, L.; Qu, Z.; Wu, B.; Ji, S. A.; Zhang, S.; Xia, Y.; Fang, R.; Zhang, H.; Chang, S. C.
+        year: 2026
+        title: U-Pb calibrating the evolution of the tyrannosauroid theropod Sinotyrannus kazuoensis Ji, Ji & Zhang, 2009, with a review on the spatiotemporal distribution of the late Jehol Biota in western Liaoning, China
+        journal: Palaeogeography, Palaeoclimatology, Palaeoecology
+        volume: "704"
+        article_number: "114323"
+        doi: 10.1016/j.palaeo.2026.114323
+        notes: |
+          Dates a tuffaceous siltstone just above the Sinotyrannus bone bed, near the base of the formation at Huaguoshan in the Kazuo Basin, at about 124.0 Ma by LA-ICP-MS and SIMS zircon U-Pb, early Barremian.
       - id: zhou2003a
         authors: Zhou, Z.; Zhang, F.
         year: 2003
@@ -233419,7 +233453,11 @@ stratigraphy:
         title: Use of global time scale in correlating nonmarine Cretaceous rocks in southern South America
         journal: Cretaceous Research
         volume: "14"
+        issue: "2"
         pages: 113-126
+        doi: 10.1006/cres.1993.1010
+        notes: |
+          Dates the formation's lacustrine marls late Hauterivian to early Barremian from their ostracods and a charophyte zone; a reading superseded by Leanza (2003).
       - id: uliana1975a
         authors: Uliana, M. A.; Dellapé, D. A.; Pando, G. A.
         year: 1975
@@ -237105,7 +237143,8 @@ stratigraphy:
     rank: subgroup
     variants:
       - Marree Formation
-    description: The Marree Subgroup is a subgroup in South Australia, Australia, dated to the Aptian to Albian stages of the Early Cretaceous. It is also known as the Marree Formation. It includes the Bulldog Shale. The dinosaur Kakuru is known from it.
+    lithology: grey shale and claystone, with minor siltstone, sandstone and concretionary limestone and ironstone
+    description: The Marree Subgroup is a subgroup in South Australia, Australia, dated to the Aptian to Albian stages of the Early Cretaceous. It consists mainly of grey shale and claystone, with minor siltstone, sandstone and concretionary limestone and ironstone. It is also known as the Marree Formation. It includes the Bulldog Shale. The dinosaur Kakuru is known from it.
     period:
       name:
         - Early Cretaceous
@@ -237175,6 +237214,26 @@ stratigraphy:
         title: The Cretaceous below the Murray Basin
         journal: Bureau of Mineral Resources, Geology and Geophysics, Australia, Record
         volume: 1967/137
+      - id: forbes1966a
+        authors: Forbes, B. G.
+        year: 1966
+        title: The geology of the Marree 1:250,000 map area
+        series: Geological Survey of South Australia Report of Investigations
+        volume: "28"
+        pages: 47 pp.
+        publisher: Geological Survey of South Australia, Adelaide
+        notes: |
+          Names the Marree Formation after the town, defines it from sections near Western Spur, Marree and Attraction Hill and Reedy Springs, with its members, and gives it an Aptian to Albian microfauna from Ludbrook's then unpublished work. Source of the lithology.
+      - id: forbes1982a
+        authors: Forbes, B. G.
+        year: 1982
+        title: "Margin of the Eromanga Basin South Australia: a review"
+        series: Department of Mines and Energy South Australia Report Book
+        volume: 82/92
+        pages: 10 pp.
+        publisher: Department of Mines and Energy, South Australia
+        notes: |
+          Traces the name Marree Subgroup to the 1980 South Australia 1:1 000 000 geological map (Thomson), not yet formalized, credits the Marree Formation to its author's own earlier work, and recommends that the subgroup take the original Marree Formation's beds without its basal Trinity Well Sandstone Member.
       - id: forbes1986a
         authors: Forbes, B. G.
         year: 1986
@@ -237596,6 +237655,17 @@ stratigraphy:
         doi: 10.1017/S1477201908002691
         notes: |
           Reviews the earlier datings, from Lower Cretaceous to early Tithonian, and on "a growing consensus" for an Early Cretaceous age gives Euhelopus a Barremian–Aptian range.
+      - id: t'an1923a
+        authors: T'an, H. C.
+        year: 1923
+        title: Post Palæozoic formations of the Mên Yin and Lai Wu valleys of Shantung
+        journal: Bulletin of the Geological Society of China
+        volume: "2"
+        issue: 1-2
+        pages: 29-33
+        doi: 10.1111/j.1755-6724.1923.mp21-2003.x
+        notes: |
+          Describes the Mênyin Series between disconformities, over the Red Sandstone and under Eocene beds, and refers it to the Jurassic, a part perhaps to the early Cretaceous, on fossils it leaves unidentified.
       - id: wiman1929a
         authors: Wiman, C.
         year: 1929
@@ -240615,6 +240685,8 @@ stratigraphy:
         journal: Contributions to Mineralogy and Petrology
         volume: "126"
         pages: 303-314
+        notes: |
+          Dates a Poxoreu Igneous Province sample from Poxoreu, on the rift margin, at 83.9 ± 0.4 Ma by laser Ar-Ar; names neither the Parecis Group nor the Paredão Grande.
       - id: weska1996a
         authors: Weska, R. K.
         year: 1996
@@ -249757,6 +249829,16 @@ stratigraphy:
         pages: 73-82
         notes: |
           Cited by D'Emic and colleagues (2016) as an earlier Albian-Cenomanian age assignment for the formation.
+      - id: damon1996a
+        authors: Damon, P. E.; Shafiqullah, M.; Harris, R. C.; Spencer, J. E.
+        year: 1996
+        title: Compilation of unpublished Arizona K-Ar dates from the University of Arizona Laboratory of Isotope Geochemistry, 1971-1991
+        series: Arizona Geological Survey Open-File Report
+        volume: 96-18
+        pages: 53 pp.
+        publisher: Arizona Geological Survey, Tucson
+        notes: |
+          Lists two illite K-Ar ages on mudstones in the Whetstone Mountains, from Dickinson and Klute: 96.68 ± 2.4 Ma on "Turney Ranch mudstone" and 97.73 ± 2.2 Ma on "Apache Canyon mudstone", the date Ratkevich (1998) prints.
       - id: dickinson1989a
         authors: Dickinson, W. R.; Fiorillo, A. R.; Hall, D. L.; Monreal, R.; Potochnik, A. R.; Swift, P. N.
         year: 1989
