@@ -1,5 +1,17 @@
 # Turney Ranch
 
+## What are Ratkevich's two K/Ar ages?
+
+*2026-12-01*
+
+**Conclusion.** Two illite K–Ar ages on mudstones in the Whetstone Mountains, both minimum ages, so the formation stays Albian to Cenomanian. Answers the Open line of the entry on the K/Ar date near the *Sonorasaurus* quarry. Damon and colleagues' (1996) compilation lists Dickinson and Klute's 96.68 ± 2.4 Ma on "Turney Ranch mudstone" and 97.73 ± 2.2 Ma on "Apache Canyon mudstone", the date Ratkevich (1998) prints as 97.7 ± 2.2 Ma. The compilation gives the second only as "black mudstone in Apache Canyon" and names no formation for either sample, so it neither confirms nor contradicts Ratkevich's placement of the dated mudstone above the quarry. As illite dates, which Ratkevich reads as minimal ages, neither adds a stage. Governs `stages: [Albian, Cenomanian]` and the note on damon1996a on [Turney Ranch](../../../stratigraphy/t/turney-ranch.yml), and `stage` on [*Sonorasaurus thompsoni*](../../../genera/S/Sonorasaurus.yml), unchanged.
+
+**Evidence.**
+- damon1996a, p. 40: UAKA 86-16, "Turney Ranch mudstone", illite, 96.68 ± 2.4 Ma, "Illite from mudstone near Turney Ranch".
+- damon1996a, p. 40: UAKA 86-15, "Apache Canyon mudstone", illite, 97.73 ± 2.2 Ma, "Illite from black mudstone in Apache Canyon".
+
+**Open.** Nothing.
+
 ## Does the Turney Ranch take the Bisbee Group as parent?
 
 *2026-11-28*
@@ -60,6 +72,7 @@
 
 ## References
 
+- `damon1996a`: Damon, P. E.; Shafiqullah, M.; Harris, R. C.; Spencer, J. E. (1996). Compilation of unpublished Arizona K-Ar dates from the University of Arizona Laboratory of Isotope Geochemistry, 1971-1991. Arizona Geological Survey, Tucson.
 - `dickinson1989a`: Dickinson, W. R.; Fiorillo, A. R.; Hall, D. L.; Monreal, R.; Potochnik, A. R.; Swift, P. N. (1989). Cretaceous strata of southern Arizona. In *Geologic Evolution of Arizona (Jenney, J. P.; Reynolds, S. J., eds.)*, pp. 447-461. Arizona Geological Society, Tucson.
 - `ratkevich1998a`: Ratkevich, R. (1998). New Cretaceous brachiosaurid dinosaur, Sonorasaurus thompsoni gen. et sp. nov., from Arizona. *Journal of the Arizona-Nevada Academy of Science* 31(1): 71-82.
 - `d'emic2016a`: D'Emic, M. D.; Foreman, B. Z.; Jud, N. A. (2016). Anatomy, systematics, paleoenvironment, growth, and age of the sauropod dinosaur Sonorasaurus thompsoni from the Cretaceous of Arizona, USA. *Journal of Paleontology* 90(1): 102-132. doi:10.1017/jpa.2015.67
