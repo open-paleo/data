@@ -1,5 +1,19 @@
 # Jiufotang
 
+## What does Zheng and colleagues' (2026) date give the Jiufotang and *Sinotyrannus*?
+
+*2026-11-30*
+
+**Conclusion.** The Barremian, for both. Zheng and colleagues (2026) place the [*Sinotyrannus*](../../../genera/S/Sinotyrannus.yml) skull in the upper of two bone beds near the base of the formation at Huaguoshan, in the Kazuo Basin, and date a tuffaceous siltstone just above it by zircon U–Pb at 124.1 ± 1.0 Ma (LA-ICP-MS) and 123.8 ± 1.5 Ma (SIMS), which they give as early Barremian; on the ICS chart v2024/12 the Barremian runs from 125.77 to 121.4 Ma. The formation adds the Barremian to its Aptian, and *Sinotyrannus*, now dated at its own horizon, takes the Barremian alone; [*Norellraptor*](../../../genera/N/Norellraptor.yml), which takes the formation's range, follows the formation. The younger Jiufotang ages the paper reviews are relayed from other works and add nothing here. Governs `stages: [Barremian, Aptian]` and the note on zheng2026a on [Jiufotang](../../../stratigraphy/j/jiufotang.yml), `stage: [Barremian]` on [*Sinotyrannus kazuoensis*](../../../genera/S/Sinotyrannus.yml), and `stage: [Barremian, Aptian]` on [*Norellraptor barsboldi*](../../../genera/N/Norellraptor.yml).
+
+**Evidence.**
+- zheng2026a, p. 2: "Sinotyrannus kazuoensis was unearthed from near the base of the Jiufotang Formation in the Kazuo Basin (Fig. 2), from a horizon known locally as the Huaguoshan 'Bed'".
+- zheng2026a, p. 3: "One greyish-green tuffaceous siltstone sample (KZ-1; Fig. 5F) was collected from just above the upper bone bed for zircon U-Pb dating using LA-ICP-MS"; "The age of the upper bone bed is herein constrained to be ca. 124.0 Ma (early Barremian)."
+- zheng2026a, p. 4: "Twenty-one youngest analyses (127–121 Ma) yielded a weighted mean age of 124.1 ± 1.0 Ma (MSWD = 0.6; Fig. 6B)".
+- zheng2026a, p. 5: "a weighted mean age of 123.8 ± 1.5 Ma (MSWD = 1.8; Fig. 6D)".
+
+**Open.** Nothing.
+
 ## Does the Jiufotang keep the Albian, and does it take the Jehol as parent?
 
 *2026-11-27*
@@ -51,6 +65,7 @@ Supersedes the Aptian the Meileyingzi Beds and *Psittacosaurus meileyingensis* c
 
 ## References
 
+- `zheng2026a`: Zheng, D.; Zhang, L.; Qu, Z.; Wu, B.; Ji, S. A.; Zhang, S.; Xia, Y.; Fang, R.; Zhang, H.; Chang, S. C. (2026). U-Pb calibrating the evolution of the tyrannosauroid theropod Sinotyrannus kazuoensis Ji, Ji & Zhang, 2009, with a review on the spatiotemporal distribution of the late Jehol Biota in western Liaoning, China. *Palaeogeography, Palaeoclimatology, Palaeoecology* 704: 114323. doi:10.1016/j.palaeo.2026.114323
 - `turner2012a`: Turner, A. H.; Makovicky, P. J.; Norell, M. A. (2012). A Review of Dromaeosaurid Systematics and Paravian Phylogeny. *Bulletin of the American Museum of Natural History* 371: 1-206. doi:10.1206/748.1
 - `he2004a`: He, H. Y.; Wang, X. L.; Zhou, Z. H.; Wang, F.; Boven, A.; Shi, G. H.; Zhu, R. X. (2004). Timing of the Jiufotang Formation (Jehol Group) in Liaoning, northeastern China, and its implications. *Geophysical Research Letters* 31(12): L12605. doi:10.1029/2004GL019790
 - `sereno2010a`: Sereno, P. C. (2010). Taxonomy, cranial morphology, and relationships of parrot-beaked dinosaurs (Ceratopsia: Psittacosaurus). In *New Perspectives on Horned Dinosaurs: The Royal Tyrrell Museum Ceratopsian Symposium (Ryan, M. J.; Chinnery-Allgeier, B. J.; Eberth, D. A., eds.)*, pp. 21-58. Indiana University Press, Bloomington.
