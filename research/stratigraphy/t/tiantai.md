@@ -70,4 +70,4 @@
 ## Other references
 
 - `he2012a`: He, H.; Wang, X.; Wang, Q.; Jiang, S.; Cheng, X.; Zhang, J.; Zhou, Z.; Zhao, Z.; Jiang, Y.; Yu, F.; Deng, C.; Yang, J.; Zhu, R. (2012). SIMS zircon U-Pb dating of the Late Cretaceous dinosaur egg-bearing red deposits in the Tiantai Basin, southeastern China. *Journal of Asian Earth Sciences* 62: 654-661. doi:10.1016/j.jseaes.2012.11.015
-- `he2012b`: He, H. Y.; Deng, C. L.; Wang, P. J.; Pan, Y. X.; Zhu, R. X. (2012). Toward age determination of the termination of the Cretaceous Normal Superchron. *Geochemistry, Geophysics, Geosystems* 13(2). doi:10.1029/2011gc003901
+- `he2012b`: He, H. Y.; Deng, C. L.; Wang, P. J.; Pan, Y. X.; Zhu, R. X. (2012). Toward age determination of the termination of the Cretaceous Normal Superchron. *Geochemistry, Geophysics, Geosystems* 13(1): Q02002. doi:10.1029/2011gc003901

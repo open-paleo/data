@@ -40,7 +40,7 @@
 
 ## Other references
 
-- `rees2000a`: Rees, J. (2000). An Early Cretaceous scincomorph lizard dentary from Bornholm, Denmark. *Bulletin of the Geological Society of Denmark* 47: 105-109. doi:10.37570/bgsd-2000-47-08
+- `rees2000a`: Rees, J. (2000). An Early Cretaceous scincomorph lizard dentary from Bornholm, Denmark. *Bulletin of the Geological Society of Denmark* 48: 105-109. doi:10.37570/bgsd-2000-47-08
 - `allen1991a`: Allen, P.; Wimbledon, W. A. (1991). Correlation of NW European Purbeck-Wealden (nonmarine Lower Cretaceous) as seen from the English type-areas. *Cretaceous Research* 12(5): 511-526. doi:10.1016/0195-6671(91)90005-W
 - `horne1995a`: Horne, D. J. (1995). A revised ostracod biostratigraphy for the Purbeck-Wealden of England. *Cretaceous Research* 16(6): 639-663. doi:10.1006/cres.1995.1040
 - `gravesen1982a`: Gravesen, P.; Rolle, F.; Surlyk, F. (1982). Lithostratigraphy and sedimentary evolution of the Triassic, Jurassic and Lower Cretaceous of Bornholm, Denmark. *Danmarks Geologiske Undersøgelse, Serie B* 7: 1-51. doi:10.34194/serieb.v7.7062

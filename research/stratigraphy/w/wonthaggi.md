@@ -49,6 +49,6 @@
 - `helby1987a`: Helby, R.; Morgan, R.; Partridge, A. D. (1987). A palynological zonation of the Australian Mesozoic.
 - `lindsay1982a`: Lindsay, N. M. (1982). The burial history of the Strzelecki Group Sandstones, southeastern Australia: a petrographic and fission track study. Masters thesis, Melbourne University, Melbourne, Victoria, Australia.
 - `agnolín2010a`: Agnolín, F. L.; Ezcurra, M. D.; Pais, D. F.; Salisbury, S. W. (2010). A reappraisal of the Cretaceous non-avian dinosaur faunas from Australia and New Zealand: evidence for their Gondwanan affinities. *Journal of Systematic Palaeontology* 8(2): 257-300. doi:10.1080/14772011003594870
-- `woodward1906a`: Woodward, A. S. (1906). On a tooth of Ceratodus and a dinosaurian claw from the Lower Jurassic of Victoria, Australia. *Annals and Magazine of Natural History, Decade 7* 18: 1-3. doi:10.1080/00222930608562567
+- `woodward1906a`: Woodward, A. S. (1906). On a tooth of Ceratodus and a dinosaurian claw from the Lower Jurassic of Victoria, Australia. *Annals and Magazine of Natural History, series 7* 18(103): 1-3. doi:10.1080/00222930608562567
 - `huene1926b`: Huene, F. V. (1926). The carnivorous Saurischia in the Jura and Cretaceous formations, principally in Europe. *Revista del Museo de La Plata* 29: 35-167.
 - `rich1989a`: Rich, T. H.; Vickers-Rich, P. (1989). Polar dinosaurs and biotas of the Early Cretaceous of southeastern Australia. *National Geographic Research* 5(1): 15-53.

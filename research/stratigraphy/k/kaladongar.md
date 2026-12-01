@@ -47,4 +47,4 @@
 - `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
 - `biswas1980a`: Biswas, S. K. (1980). Mesozoic rock-stratigraphy of Kutch, Gujarat. *Quarterly Journal of the Geological, Mining and Metallurgical Society of India* 49(3-4): 1-52.
 - `rai2013a`: Rai, J.; Jain, S. (2013). Pliensbachian nannofossils from Kachchh: implications on the earliest Jurassic transgressive event on the western Indian margin. *Zitteliana* 53: 105-120.
-- `pandey2013a`: Pandey, B.; Pathak, D. B.; Krishna, J. (2013). Calliphylloceras heterophylloides (Oppel, 1856) from the basalmost Jurassic succession of Sadhara Dome, Kachchh, India. *Journal of the Palaeontological Society of India* 58: 61-65. doi:10.1177/0552936020130107
+- `pandey2013a`: Pandey, B.; Pathak, D. B.; Krishna, J. (2013). Calliphylloceras heterophylloides (Oppel, 1856) from the basalmost Jurassic succession of Sadhara Dome, Kachchh, India. *Journal of the Palaeontological Society of India* 58(1): 61-65. doi:10.1177/0552936020130107

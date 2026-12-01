@@ -45,6 +45,6 @@
 ## Other references
 
 - `clemmensen1980a`: Clemmensen, L. B. (1980). Triassic lithostratigraphy of East Greenland between Scoresby Sund and Kejser Franz Josephs Fjord. *Grønlands Geologiske Undersøgelse Bulletin* 139: 1-56. doi:10.34194/bullggu.v139.6681
-- `surlyk1990a`: Surlyk, F. (1990). Timing, style and sedimentary evolution of Late Palaeozoic-Mesozoic extensional basins of East Greenland. In *Tectonic Events Responsible for Britain's Oil and Gas Reserves*, pp. 107-125. doi:10.1144/GSL.SP.1990.055.01.05
+- `surlyk1990a`: Surlyk, F. (1990). Timing, style and sedimentary evolution of Late Palaeozoic-Mesozoic extensional basins of East Greenland. In *Tectonic Events Responsible for Britain's Oil and Gas Reserves (Hardman, R. F. P.; Brooks, J., eds.)*, pp. 107-125. doi:10.1144/GSL.SP.1990.055.01.05
 - `seidler2000a`: Seidler, L. (2000). Sedimentology and sequence stratigraphy of the Lower Triassic Wordie Creek Formation in northern Jameson Land, Scoresby Land and on Traill Ø, East Greenland. Ph.D. thesis.
 - `stemmerik2001a`: Stemmerik, L. (2001). Sequence stratigraphy of a low productivity carbonate platform succession: the Upper Permian Wegener Halvø Formation, Karstryggen Area, East Greenland. *Sedimentology* 48(1): 79-97. doi:10.1111/j.1365-3091.2001.00352.x
