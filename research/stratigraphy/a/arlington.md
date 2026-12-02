@@ -33,6 +33,6 @@
 ## References
 
 - `dodge1969a`: Dodge, C. F. (1969). Stratigraphic nomenclature of the Woodbine Formation, Tarrant County, Texas. *The Texas Journal of Science* 21(1): 43-62.
-- `hill1901a`: Hill, R. T. (1901). Geography and geology of the Black and Grand Prairies, Texas. *U.S. Geological Survey, 21st Annual Report, 1899–1900*: 666 pp..
+- `hill1901a`: Hill, R. T. (1901). Geography and geology of the Black and Grand Prairies, Texas, with detailed descriptions of the Cretaceous formations and special reference to artesian waters. *Twenty-first Annual Report of the United States Geological Survey, 1899–1900, Part VII*: 5-666. doi:10.3133/ar21_7
 - `head1998a`: Head, J. J. (1998). A new species of basal hadrosaurid (Dinosauria, Ornithischia) from the Cenomanian of Texas. *Journal of Vertebrate Paleontology* 18(4): 718-738. doi:10.1080/02724634.1998.10011101
 - `denne2016a`: Denne, R. A.; Breyer, J. A.; Callender, A. D.; Hinote, R. E.; Kariminia, M.; Kosanke, T. H.; Kita, Z.; Lees, J. A.; Rowe, H.; Spaw, J. M.; Tur, N. (2016). Biostratigraphic and geochemical constraints on the stratigraphy and depositional environments of the Eagle Ford and Woodbine Groups of Texas. In *The Eagle Ford Shale: A Renaissance in U.S. Oil Production (Breyer, J. A., ed.)*, pp. 1-86. doi:10.1306/13541957m1103660
