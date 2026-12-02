@@ -4,7 +4,7 @@
 
 *2026-12-01*
 
-**Conclusion.** From Kowallis and colleagues' (2007) ash in the upper Brushy Basin Member near Hanksville, Utah, which they give as 149.0 +2.5/−2.2 Ma; Kirkland and colleagues (2016) relay the same determination to two decimals. Answers the Open line of the 2026-11-26 entry. It dates Utah rock and reaches the Kenton only by correlation, so the member stays Kimmeridgian, as the entry earlier today decided on other grounds. Governs `stages: [Kimmeridgian]` on [Kenton](../../../stratigraphy/k/kenton.yml), unchanged.
+**Conclusion.** From Kowallis and colleagues' (2007) ash in the upper Brushy Basin Member near Hanksville, Utah, which they give as 149.0 +2.5/−2.2 Ma; Kirkland and colleagues (2016) relay the same determination to two decimals. Answers the Open line of the 2026-11-26 entry. It dates Utah rock and reaches the Kenton only by correlation, so the member stays Kimmeridgian, as the 2026-11-30 entry decided on other grounds. Governs `stages: [Kimmeridgian]` on [Kenton](../../../stratigraphy/k/kenton.yml), unchanged.
 
 **Evidence.**
 - kowallis2007a, p. 75: "A bentonitic ash bed 8.7 m below the top of the Upper Jurassic Morrison Formation near Hanksville, Utah, has been dated by laser ablation multi-collector inductively coupled plasma mass spectrometry and gives a single-crystal U-Pb zircon age of 149.0 +2.5/-2.2 Ma."

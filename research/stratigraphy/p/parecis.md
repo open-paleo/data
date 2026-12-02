@@ -1,5 +1,20 @@
 # Parecis
 
+## Does the 83.9 Ma date lie within the Parecis?
+
+*2026-12-02*
+
+**Conclusion.** Yes; the group takes the Santonian. Supersedes the 2026-12-01 entry, whose reason does not hold: a rift-margin flow can still belong to the group, and Weska (2006) assigns the date to one of the Raizinha flows at Poxoréu, which he includes in the Paredão Grande, a formation of the group. Gibson and colleagues (1997), now read, measured it on 92SOB52, which their text and Table 1 call a lava and their Table 2 a dyke; Weska's thesis (1996), which credits the date to them, lists that sample as a Raizinha flow and has the Raizinha flows intercalated in the Quilombinho. 83.9 Ma is Santonian on the ICS chart v2024/12 (85.7 to 83.6 Ma), and the ± 0.4 reaches the Campanian. The 2026-12-01 entry also says the paper does not name the Paredão Grande; it names the place (pp. 305, 306), not the formation. Governs `stages: [Santonian, Campanian, Maastrichtian]` and the gibson1997a note on [Parecis](../../../stratigraphy/p/parecis.yml).
+
+**Evidence.**
+- gibson1997a, p. 305: "An isochron of 83.9 ± 0.4 Ma (Table 1) was obtained for this sample."
+- gibson1997a, p. 306, Table 2: 92SOB52, "Poxoreu", "Dyke".
+- weska2006a, p. 75: "para um dos corpos dos derrames da Raizinha sugere que o resfriamento magmático ocorreu há 83,9 ± 0,4 Ma" ["for one of the bodies of the Raizinha flows suggests that magmatic cooling occurred 83.9 ± 0.4 Ma ago", translated].
+- weska1996a, p. 86, Table 6: "92SOB52", "Raizinha", "Derrame" ["flow", translated].
+- weska1996a, p. 97: "Levando-se em conta a intercalação dos Derrames da Raizinha na Formação Quilombinho. conclui-se que a porção basal da unidade Quilombinho é mais antiga do que esses corpos vulcânicos e que o topo é mais jovem." ["Taking into account the intercalation of the Raizinha flows in the Quilombinho Formation, it is concluded that the basal part of the Quilombinho unit is older than these volcanic bodies and that the top is younger", translated].
+
+**Open.** Nothing.
+
 ## Does Gibson and colleagues' (1997) date fall within the Parecis?
 
 *2026-12-01*
@@ -60,9 +75,9 @@
 ## References
 
 - `gibson1997a`: Gibson, S. A.; Thompson, R. N.; Weska, R. K.; Dickin, A. P.; Leonardos, O. H. (1997). Late Cretaceous rift-related upwelling and melting of the Trindade starting mantle plume head beneath western Brazil. *Contributions to Mineralogy and Petrology* 126: 303-314.
-- `bittencourt2011a`: Bittencourt, J. S.; Langer, M. C. (2011). Mesozoic dinosaurs from Brazil and their biogeographic implications. *Anais da Academia Brasileira de Ciências* 83(1): 23-60. doi:10.1590/s0001-37652011000100003
-- `weska1996a`: Weska, R. K. (1996). Geologia da região diamantífera de Poxoréu e áreas adjacentes, Mato Grosso [Geology of the diamond-bearing region of Poxoréu and adjacent areas, Mato Grosso]. Doctoral thesis, Instituto de Geociências, Universidade de São Paulo. doi:10.11606/t.44.1996.tde-12112015-162952
 - `weska2006a`: Weska, R. K. (2006). Uma síntese do Cretáceo Superior mato-grossense [A synthesis of the Upper Cretaceous of Mato Grosso]. *Geociências* 25: 71-81.
+- `weska1996a`: Weska, R. K. (1996). Geologia da região diamantífera de Poxoréu e áreas adjacentes, Mato Grosso [Geology of the diamond-bearing region of Poxoréu and adjacent areas, Mato Grosso]. Doctoral thesis, Instituto de Geociências, Universidade de São Paulo. doi:10.11606/t.44.1996.tde-12112015-162952
+- `bittencourt2011a`: Bittencourt, J. S.; Langer, M. C. (2011). Mesozoic dinosaurs from Brazil and their biogeographic implications. *Anais da Academia Brasileira de Ciências* 83(1): 23-60. doi:10.1590/s0001-37652011000100003
 
 ## Other references
 

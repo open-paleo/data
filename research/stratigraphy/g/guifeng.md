@@ -1,5 +1,23 @@
 # Guifeng
 
+## Do Li and colleagues (2018) date the Guifeng, and what does its Maastrichtian rest on?
+
+*2026-12-02*
+
+**Conclusion.** They place it in the early Late Cretaceous, so the dispute over the basal age returns; the group stays Maastrichtian. Supersedes the 2026-12-01 entry on the dispute and on what the Maastrichtian rests on; its finding that Lai and Wang (1996) date the Ganzhou Formation stands. That entry took only "after ~100 Ma" from Li and colleagues, a limit. In their own voice they also prefer the early Late Cretaceous, and their Fig. 8b, the "stratigraphic framework suggested by this work", draws the Hekou and Tangbian from about 98 to 86 Ma (read off the figure), Cenomanian to Coniacian in its stage column. They leave the precise age to further work and query the top, so the placement is a live dispute but adds no stage. The Maastrichtian is relayed in both works that entry rests it on: Yao and colleagues (2026) credit the spores and pollen to T. Li and colleagues (2017), and Jin and colleagues (2022) give the Hekou as "estimated", after earlier works, and find their own multituberculates consistent with that. It stays until those originals are read. For the Santonian and Campanian, the one reading found in the works cited on the record is Zhu and colleagues' (2025) Campanian Tangbian, from Xi and colleagues' charts, which the [Tangbian](../t/tangbian.md) note rules out. Governs `stages: [Maastrichtian]`, unchanged, and `dispute` and the li2018a note on [Guifeng](../../../stratigraphy/g/guifeng.yml).
+
+**Evidence.**
+- li2018a, p. 1121: "本文倾向置之于晚白垩世早期（图8）" ["this paper prefers to place it in the early Late Cretaceous (Fig. 8)", translated].
+- li2018a, p. 1120, Fig. 8: "(b)—stratigraphic framework suggested by this work".
+- yao2026a, p. 3: "can be dated to the Maastrichtian according to the spore and pollen assemblages (T. Li et al., 2017)".
+- jin2022a, pp. 3–4: "By biostratigraphic correlation, the ages of the Maodian and Hekou formations were estimated as Campanian and Maastrichtian, respectively (Zhao et al. 1991; Lucas 2001; Sato et al. 2005; He et al. 2017)."
+- jin2022a, p. 4: "appear consistent with the age estimates".
+
+**Ruled out.**
+- *Cenomanian to Coniacian, from Li and colleagues' Fig. 8b.* A preferred placement with its top queried and its precise age left open; recorded as the dispute.
+
+**Open.** The works behind the Maastrichtian, above all T. Li and colleagues (2017), which would put the Lianhe's spores and pollen on their source.
+
 ## Do Lai and Wang's (1996) basalt ages date the Guifeng?
 
 *2026-12-01*
@@ -93,14 +111,15 @@ Nothing beyond the readings the 2026-10-01 entry rules out.
 
 ## References
 
+- `li2018a`: Li, X. H.; Zhang, C. K.; Wang, Y.; Liu, L. (2018). 华南晚中生代陆相地层年代及关系研究 [Age and relationships of Late Mesozoic continental strata in South China]. *Acta Geologica Sinica* 92(6): 1107-1130.
+- `yao2026a`: Yao, H.; Qiu, W.; Yu, J.; Yang, L.; Wang, H.; Cao, S.; Zhao, K.; Xu, M.; Shi, G.; Lou, F.; Zeng, C.; Lu, P.; Wu, R.; Xu, X.; Han, F.; Xing, H. (2026). A new saurolophine hadrosaurid (Dinosauria: Ornithopoda) from the Upper Cretaceous of South China, providing further support for the possible Asian origin of Brachylophosaurini. *Journal of Systematic Palaeontology* 24(1): 2635569. doi:10.1080/14772019.2026.2635569
+- `jin2022a`: Jin, X.; Mao, F.; Du, T.; Yang, Y.; Meng, J. (2022). A new multituberculate from the latest Cretaceous of central China and its implications for multituberculate tooth homologies and occlusion. *Journal of Mammalian Evolution* 30(1): 1-20. doi:10.1007/s10914-022-09636-2
 - `xi2018a`: Xi, D. P.; Wan, X. Q.; Li, G. B.; Li, G. (2018). Cretaceous integrative stratigraphy and timescale of China. *Science China Earth Sciences* 62(1): 256-286. doi:10.1007/s11430-017-9262-y
 - `lai1996a`: Lai, Z. Z.; Wang, A. C. (1996). 赣南中生代火山活动时代及岩浆来源 [The Mesozoic volcanic age and the source of magma in South Jiangxi]. *Geology of Jiangxi* 10(2): 111-118.
 - `wu2002a`: Wu, J. H.; Zhou, W. X.; Zhang, B. T. (2002). 江西及广东北部中生代晚期地层层序和时代——兼论《江西省岩石地层》中存在的问题 [Stratigraphical sequence and geochronology of the late Mesozoic Era in Jiangxi Province and Northern Guangdong Province]. *Geological Review* 48(1): 44-53. doi:10.16509/j.georeview.2002.01.009
 - `xie2001a`: Xie, A. Z. (2001). 信江盆地晚白垩世沉积体系特征与圭峰群地层划分的讨论 [Discussion about the subdivision of the Guifeng Group and the sedimentary system and facies model in the Late Cretaceous of the Xinjiang Basin]. *Journal of East China Geological Institute* 24(1): 5-10.
-- `li2018a`: Li, X. H.; Zhang, C. K.; Wang, Y.; Liu, L. (2018). 华南晚中生代陆相地层年代及关系研究 [Age and relationships of Late Mesozoic continental strata in South China]. *Acta Geologica Sinica* 92(6): 1107-1130.
 - `gale2020a`: Gale, A. S.; Mutterlose, J.; Batenburg, S.; Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Petrizzo, M. R. (2020). The Cretaceous Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 1023-1086. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00027-9
 - `xi2021a`: Xi, D. P.; Sun, L. X.; Qin, Z. H.; Li, G. B.; Li, G.; Wan, X. Q. (2021). Lithostratigraphic subdivision and correlation of the Cretaceous in China. *Journal of Stratigraphy* 45(3): 375-401. doi:10.19839/j.cnki.dcxzz.2021.0030
-- `jin2022a`: Jin, X.; Mao, F.; Du, T.; Yang, Y.; Meng, J. (2022). A new multituberculate from the latest Cretaceous of central China and its implications for multituberculate tooth homologies and occlusion. *Journal of Mammalian Evolution* 30(1): 1-20. doi:10.1007/s10914-022-09636-2
 - `xing2020b`: Xing, L.; Niu, K.; Wang, D.; Prieto-Márquez, A. (2020). A partial articulated hadrosaurid skeleton from the Maastrichtian (Upper Cretaceous) of the Ganzhou area, Jiangxi Province, China. *Historical Biology* 33(10): 2256-2259. doi:10.1080/08912963.2020.1782397
 
 ## Other references
