@@ -1,5 +1,16 @@
 # Kenton
 
+## Where does the 148.96 Ma age come from?
+
+*2026-12-01*
+
+**Conclusion.** From Kowallis and colleagues' (2007) ash in the upper Brushy Basin Member near Hanksville, Utah, which they give as 149.0 +2.5/−2.2 Ma; Kirkland and colleagues (2016) relay the same determination to two decimals. Answers the Open line of the 2026-11-26 entry. It dates Utah rock and reaches the Kenton only by correlation, so the member stays Kimmeridgian, as the entry earlier today decided on other grounds. Governs `stages: [Kimmeridgian]` on [Kenton](../../../stratigraphy/k/kenton.yml), unchanged.
+
+**Evidence.**
+- kowallis2007a, p. 75: "A bentonitic ash bed 8.7 m below the top of the Upper Jurassic Morrison Formation near Hanksville, Utah, has been dated by laser ablation multi-collector inductively coupled plasma mass spectrometry and gives a single-crystal U-Pb zircon age of 149.0 +2.5/-2.2 Ma."
+
+**Open.** Nothing.
+
 ## Do Carrano and colleagues' sources give the Kenton a Tithonian?
 
 *2026-11-30*
@@ -82,6 +93,7 @@
 
 ## References
 
+- `kowallis2007a`: Kowallis, B. J.; Britt, B. B.; Greenhalgh, B. W.; Sprinkel, D. A. (2007). New U-Pb zircon ages from an ash bed in the Brushy Basin Member of the Morrison Formation near Hanksville, Utah. In *Central Utah: diverse geology of a dynamic landscape (Willis, G. C.; Hylland, M. D.; Clark, D. L.; Chidsey, T. C., Jr., eds.)*, pp. 75-80.
 - `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `stovall1938a`: Stovall, J. W. (1938). The Morrison of Oklahoma and its dinosaurs. *Journal of Geology* 46: 583-600. doi:10.1086/624660
 - `richmond2020a`: Richmond, D. R.; Hunt, T. C.; Cifelli, R. L. (2020). Stratigraphy and sedimentology of the Morrison Formation in the western panhandle of Oklahoma with reference to the historical Stovall dinosaur quarries. *The Journal of Geology* 128: 477-515. doi:10.1086/712368
@@ -91,7 +103,3 @@
 - `danison2024a`: Danison, A. D.; Wedel, M. J.; Barta, D. E.; Woodward, H. N.; Flora, H. M.; Lee, A. H.; Snively, E. (2024). Chimerism of specimens referred to Saurophaganax maximus reveals a new species of Allosaurus (Dinosauria, Theropoda). *Vertebrate Anatomy Morphology Palaeontology* 12(1): 81-114. doi:10.18435/vamp29404
 - `kirkland2016a`: Kirkland, J. I.; Suarez, M.; Suarez, C.; Hunt-Foster, R. (2016). The Lower Cretaceous in east-central Utah — the Cedar Mountain Formation and its bounding strata. *Geology of the Intermountain West* 3: 101-228. doi:10.31711/giw.v3.pp101-228
 - `trujillo2015a`: Trujillo, K. C.; Kowallis, B. J. (2015). Recalibrated legacy 40Ar/39Ar ages for the Upper Jurassic Morrison Formation, Western Interior, U.S.A. *Geology of the Intermountain West* 2: 1-8. doi:10.31711/giw.v2.pp1-8
-
-## Other references
-
-- `kowallis2007a`: Kowallis, B. J.; Britt, B. B.; Greenhalgh, B. W.; Sprinkel, D. A. (2007). New U-Pb zircon ages from an ash bed in the Brushy Basin Member of the Morrison Formation near Hanksville, Utah. In *Central Utah: diverse geology of a dynamic landscape (Willis, G. C.; Hylland, M. D.; Clark, D. L.; Chidsey, T. C., Jr., eds.)*, pp. 75-80.

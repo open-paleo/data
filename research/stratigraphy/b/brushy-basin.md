@@ -1,5 +1,18 @@
 # Brushy Basin
 
+## What does Kowallis and colleagues' (2007) zircon date give the Brushy Basin?
+
+*2026-12-01*
+
+**Conclusion.** The Tithonian, which the member already carries. Kowallis and colleagues date an ash in the upper Brushy Basin Member near Hanksville, 8.7 m below the top of the Morrison, at 149.0 +2.5/−2.2 Ma by single-crystal U–Pb on zircon; on the ICS chart v2024/12, whose Tithonian begins at 149.2 Ma, its central value is Tithonian, and their figure labels the member Kimmeridgian/Tithonian. They find it statistically the same as the 149.3 ± 0.5 Ma ash near the member's top at Notom. Governs `stages: [Kimmeridgian, Tithonian]` and the note on kowallis2007a on [Brushy Basin](../../../stratigraphy/b/brushy-basin.yml), unchanged.
+
+**Evidence.**
+- kowallis2007a, p. 75: "A bentonitic ash bed 8.7 m below the top of the Upper Jurassic Morrison Formation near Hanksville, Utah, has been dated by laser ablation multi-collector inductively coupled plasma mass spectrometry and gives a single-crystal U-Pb zircon age of 149.0 +2.5/-2.2 Ma."
+- kowallis2007a, p. 75: "This age is statistically the same as the 149.3 ± 0.5 Ma age of an ash bed located 0.5 m below the top of the Brushy Basin Member of the Morrison Formation near Notom, Utah, about 25 km to the west."
+- kowallis2007a, p. 77, Fig. 2: "Kimmeridgian/Tithonian", beside the Brushy Basin Member.
+
+**Open.** Nothing.
+
 ## What do the argon dates say about the stages of the Brushy Basin?
 
 *2026-11-23*
@@ -36,6 +49,7 @@
 
 ## References
 
+- `kowallis2007a`: Kowallis, B. J.; Britt, B. B.; Greenhalgh, B. W.; Sprinkel, D. A. (2007). New U-Pb zircon ages from an ash bed in the Brushy Basin Member of the Morrison Formation near Hanksville, Utah. In *Central Utah: diverse geology of a dynamic landscape (Willis, G. C.; Hylland, M. D.; Clark, D. L.; Chidsey, T. C., Jr., eds.)*, pp. 75-80.
 - `kowallis1998a`: Kowallis, B. J.; Christiansen, E. H.; Deino, A. L.; Peterson, F.; Turner, C. E.; Kunk, M. J.; Obradovich, J. D. (1998). The age of the Morrison Formation. *Modern Geology* 22: 235-260.
 - `kirkland2016a`: Kirkland, J. I.; Suarez, M.; Suarez, C.; Hunt-Foster, R. (2016). The Lower Cretaceous in east-central Utah — the Cedar Mountain Formation and its bounding strata. *Geology of the Intermountain West* 3: 101-228. doi:10.31711/giw.v3.pp101-228
 - `gillette1991a`: Gillette, D. D. (1991). Seismosaurus halli, gen. et sp. nov., a new sauropod dinosaur from the Morrison Formation (Upper Jurassic/Lower Cretaceous) of New Mexico, USA. *Journal of Vertebrate Paleontology* 11(4): 417-433. doi:10.1080/02724634.1991.10011413
