@@ -76,4 +76,4 @@
 - `sinitsa2011a`: Sinitsa, S. M. (2011). Environmental cooperative studies in the cross-border ecological region: Russia, China, and Mongolia. Institute of Natural Resources, Ecology and Cryology, Siberian Branch of the Russian Academy of Sciences, Chita.
 - `sinitsa2011b`: Sinitsa, S. M. (2011). Transitional horizons in the stratigraphy of the Upper Mesozoic of Transbaikalia. *Bulletin of Chita State University* 70: 98-103.
 - `sinitsa1986a`: Sinitsa, S. M.; Starukhina, L. P. (1986). New data and problems of stratigraphy and paleontology of the Upper Mesozoic of the Eastern Transbaikalia. New data on the geology of Transbaikalia. Ministry of Geology USSR, Moscow.
-- `gradstein2012a`: Gradstein, F. M.; Ogg, J. G.; Schmitz, M.; Ogg, G. (eds.) (2012). The Geologic Time Scale 2012. Elsevier, Oxford.
+- `gradstein2012a`: Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M. (eds.) (2012). The Geologic Time Scale 2012. Elsevier, Oxford.

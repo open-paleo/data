@@ -75,6 +75,6 @@
 
 - `agnolín2010a`: Agnolín, F. L.; Ezcurra, M. D.; Pais, D. F.; Salisbury, S. W. (2010). A reappraisal of the Cretaceous non-avian dinosaur faunas from Australia and New Zealand: evidence for their Gondwanan affinities. *Journal of Systematic Palaeontology* 8(2): 257-300. doi:10.1080/14772011003594870
 - `helby1987a`: Helby, R.; Morgan, R.; Partridge, A. D. (1987). A palynological zonation of the Australian Mesozoic.
-- `gradstein2012a`: Gradstein, F. M.; Ogg, J. G.; Schmitz, M.; Ogg, G. (eds.) (2012). The Geologic Time Scale 2012. Elsevier, Oxford.
+- `gradstein2012a`: Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M. (eds.) (2012). The Geologic Time Scale 2012. Elsevier, Oxford.
 - `burger1980a`: Burger, D. (1980). Palynological studies in the Lower Cretaceous of the Surat Basin, Australia. *Bureau of Mineral Resources, Geology and Geophysics, Australia, Bulletin* 189.
 - `dettmann1986a`: Dettmann, M. E. (1986). Early Cretaceous palynoflora of subsurface strata correlative with the Koonawarra Fossil Bed, Victoria.
