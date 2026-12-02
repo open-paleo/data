@@ -76,4 +76,4 @@
 - `d'emic2016a`: D'Emic, M. D.; Foreman, B. Z.; Jud, N. A. (2016). Anatomy, systematics, paleoenvironment, growth, and age of the sauropod dinosaur Sonorasaurus thompsoni from the Cretaceous of Arizona, USA. *Journal of Paleontology* 90(1): 102-132. doi:10.1017/jpa.2015.67
 - `drewes1968a`: Drewes, H. (1968). New and revised stratigraphic names in the Santa Rita Mountains of southeastern Arizona. doi:10.3133/b1274c
 - `drewes1971b`: Drewes, H. (1971). Geologic map of the Mount Wrightson quadrangle, southeast of Tucson, Santa Cruz and Pima counties, Arizona. doi:10.3133/i614
-- `hayes1987a`: Hayes, M. J. (1987). Depositional history of Upper Cretaceous Fort Crittenden Formation in southeastern Arizona. *Arizona Geological Society Digest* 18: 315-325.
+- `hayes1987a`: Hayes, M. J. (1987). Depositional history of Upper Cretaceous Fort Crittenden Formation in southeastern Arizona. In *Mesozoic Rocks of Southern Arizona and Adjacent Areas (Dickinson, W. R.; Klute, M. A., eds.)*, pp. 315-325. Arizona Geological Society, Tucson.
