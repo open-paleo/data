@@ -193,8 +193,7 @@ decides per paper, every time:
 > 1. Try to fetch it
 > 2. Build a fallback stub without the paper (no narrative;
 >    type_specimen block omitted; reference cited with metadata from
->    secondary literature; gap logged in the corpus repo's
->    `corpus-paper-report.md` §1)
+>    secondary literature; gap logged in the genus's intake issue)
 > 3. Defer this genus
 
 If the user picks the Wikipedia-fallback path, follow the recipe in

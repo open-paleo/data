@@ -60,8 +60,8 @@ file together with the genus file when committing.
    key — the species's `described_in` if set, else its `erected_in`.
    Confirm `$OPEN_PALEO_CORPUS/markdown/<key>.md`
    exists and is substantive (not an abstract/fragment). If it is
-   missing or wrong, log it in the corpus repo's
-   `corpus-paper-report.md` and stop.
+   missing or wrong, stop and tell the user. A bad local copy is
+   reported to the local corpus, not in a GitHub issue.
 
    Run `npm run research -- genera/<Letter>/<Genus>.yml` and read the
    output and `research/methods.md` before reviewing the extraction (the
@@ -118,9 +118,10 @@ file together with the genus file when committing.
 
 - Extraction artifacts under `scratch/extractions/` and the
   `extraction-*`/`extracted-*` files are gitignored scratch.
-- Corpus-quality problems (missing / wrong / abstract-only markdown,
-  wrong-paper-content, erected_in-vs-descriptive-source cases) go in the
-  corpus repo's `corpus-paper-report.md`.
+- Corpus-quality problems (missing, wrong or abstract-only markdown) are
+  reported to the local corpus, not in a GitHub issue. A wrong
+  `described_in` or `erected_in` is a data problem: correct it or file an
+  issue.
 - `erected_in` is the species authority — do not repoint it to a
   descriptive paper. Record a differing descriptive source as
   `described_in`, which falls back to `erected_in` when omitted.
