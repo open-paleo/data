@@ -50,6 +50,7 @@ Run each script with `npm run <command>`; pass arguments after `--`. Scripts tha
 | `verify-data-integrity.ts`       | `verify-data-integrity`        | Self-consistency checks for values that likely belong to another species or specimen |
 | `audit-dois.ts`                  | `audit-dois`                   | Check reference DOIs against Crossref |
 | `audit-cited-papers.ts`          | `audit-cited-papers`           | Check that the corpus paper filed under each cited key is the paper the store describes |
+| `audit-quotations.ts`            | `audit-quotations`             | Check quotations in reference notes and research notes against the corpus papers they cite |
 | `diagnostic-corpus-candidates.ts`| `diagnostic-corpus-candidates` | List the corpus papers that could carry a genus's erecting or describing paper |
 | `paper-watch.ts`                 | `paper-watch`                  | Find newly published papers on OpenAlex for the daily Paper Watch issue |
 

@@ -673,7 +673,7 @@ The [Development](README.md#development) section of the README gives the setup s
 
 ### Paper corpus and working directory
 
-The maintainer-facing intake, backfill and audit scripts (the `intake-*` and `intake-species-*` scripts, `build-extraction-prompts`, `audit-cited-papers` and `diagnostic-corpus-candidates`) and the Claude Code skills under `.claude/skills/` read from a local paper corpus that is **not** stored in this repo. By default
+The maintainer-facing intake, backfill and audit scripts (the `intake-*` and `intake-species-*` scripts, `build-extraction-prompts`, `audit-cited-papers`, `audit-quotations` and `diagnostic-corpus-candidates`) and the Claude Code skills under `.claude/skills/` read from a local paper corpus that is **not** stored in this repo. By default
 they assume two sibling directories next to your `data/` checkout:
 
 ```
