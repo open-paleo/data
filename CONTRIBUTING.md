@@ -12,7 +12,7 @@ This is a scientific dataset. All taxonomic data must meet the following standar
 
 - **All data must be backed by published scientific literature.** Every addition or change to taxonomy, species status, or clade definitions must include at least one reference to a peer-reviewed paper, monograph, or established scientific database. Personal opinions, blog posts, social media, and an LLM's recall of the literature are not acceptable sources; see [AI and LLM Use](README.md#ai-and-llm-use).
 - **Follow broad consensus, not the latest paper.** A placement or revision is adopted once the field has taken it up, not when a single new analysis proposes it. See [Taxonomic Disputes and Consensus](#taxonomic-disputes-and-consensus) and [How genera are placed in the tree](#how-genera-are-placed-in-the-tree).
-- **Record live debates honestly.** A disagreement that is still live in the literature, over a taxon's validity, placement or age, goes in the record's `dispute:` block with the sources on each side. Use `status: disputed` only when the taxon's own validity lacks consensus; a contested placement alone does not make a taxon disputed. Do not present one side of an active debate as settled fact.
+- **Record live debates honestly.** A disagreement that is still live in the literature, over a taxon's validity, placement or age, goes in the record's `dispute:` block with the sources on each side. Use `status: disputed` only when the taxon's own validity lacks consensus; a contested placement alone does not make a taxon disputed. Do not present one side of an active debate as settled fact. A superseded synonymy, a replacement name or a verdict later work repeats is history: it goes in the reference notes. Open the summary on the first position and who holds it, and keep any account of the placement to a clause.
 
 ## Flagged Publication Sources
 
@@ -69,6 +69,14 @@ In practice this means:
   the record's `dispute:` block, with `status: disputed` where the taxon's
   own validity is in question. The data should describe the state of the
   field, not pick a winner.
+- **`status` follows the weight of opinion.** A taxon most workers treat as
+  valid stays `valid` despite a dissenting minority, and a nomen dubium stays
+  one despite a lone defense. Disputes over age or referred material do not
+  make a taxon `disputed`. When the question is whether two names are one
+  taxon, the senior name stays `valid`, since it survives either way, and only
+  the junior is `disputed`.
+- **A nomen dubium carries no `diagnostic_features`,** because the status says
+  its type material cannot be diagnosed.
 - **Corrections to clear errors are fast-tracked.** If a taxon is
   demonstrably misplaced due to a data-entry mistake or an outdated
   classification the field has long since moved past, that can be
@@ -133,10 +141,12 @@ and any future placement change.
   tribe. Every other clade is `unranked`, including names once used at a
   Linnaean rank such as Stegosauria or Ceratopsia. The validator checks the
   rank against the name.
-- **Nomina dubia and untested taxa are placed conservatively and flagged.** They
-  are parented at the broadest node their material supports, marked in a
-  `dispute:` block, and logged as a `Literature Review` issue for future
-  revisiting.
+- **Nomina dubia and untested taxa are placed conservatively.** They are
+  parented at the broadest node their material supports, with `placement:
+  incertae sedis` where their position among its subclades is unknown. They
+  get a `dispute:` block only for a live disagreement, such as rival
+  placements. Being undiagnosable is not one unless someone argues the name
+  is valid, and a passing "may be valid" is not an argument.
 
 Clade authorities are recorded as `erected_in` (the nomenclatural-act paper)
 and, where different, `described_in` (the authoritative diagnostic source), both
@@ -189,6 +199,17 @@ paper that named it, whichever genus it now sits in.
   field is still set, so the record says the genus was erected there.
   Otherwise the genus authority is the type species' `erected_in`, and the
   genus-level field is left out.
+
+Synonyms are listed on the taxon they sink into:
+
+- **A genus name goes in the genus's `synonyms`; a species name goes in its
+  species' `synonyms`.** *Sterrholophus* is listed for the genus *Triceratops*,
+  and *Telmatosaurus dolloi* for the species *Orthomerus dolloi*, even if the
+  genus has only one species. A synonym's `name` is the name alone; the author
+  and year go in `reason`.
+- **`synonyms` lists names that sink into this taxon, never the reverse.** A
+  paper that sinks this taxon into another is evidence for its `status` and
+  `dispute`.
 
 ## Neutrality and Good Faith
 
