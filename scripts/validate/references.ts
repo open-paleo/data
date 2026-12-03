@@ -1065,12 +1065,11 @@ export function checkUncitedNarrativeCitations(context: ValidationContext): void
         registryEntries,
     } = context;
 
-    const narrativeSkippedKeys = new Set(["id", "history", "beds"]);
+    const narrativeSkippedKeys = new Set(["id", "beds"]);
 
     /**
-     * Collects the prose strings of a record, skipping reference ids, the history
-     * of edits (which often records a source's removal), and nested beds, which
-     * are checked against their own references.
+     * Collects the prose strings of a record, skipping reference ids and nested
+     * beds, which are checked against their own references.
      *
      * @param node - The parsed record or part of it.
      * @param found - Receives each prose string.

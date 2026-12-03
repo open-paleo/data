@@ -365,11 +365,11 @@ export type Location = {
     bed?: string;
 
     /**
-     * Informal position within the finest unit named above: "Upper", "Lower",
-     * "Middle", or an ordinal such as "Second". Qualifies the member when one
-     * is present, otherwise the formation, so a record can say `upper part of
-     * the Yellow Cat Member` without the position becoming part of the
-     * member's name.
+     * Informal position within the finest unit named above: "upper", "lower",
+     * "middle", or an ordinal such as "second". Lowercase, because an informal
+     * division is not a formally erected name. Keeping it out of `member` lets
+     * a record say `upper part of the Yellow Cat Member` without the position
+     * becoming part of the member's name.
      */
     part?: string;
 
@@ -932,10 +932,10 @@ export type GenusData = {
 
     /**
      * Brief account of any active scientific disagreement over the genus
-     * (validity, synonymy, placement). Distinct from `description`: the
-     * description reads like a Wikipedia intro, while this field captures
-     * the disputed status as a UI-renderable callout, plus a dated decision
-     * history. Only set when the taxon's status is contested in the literature.
+     * (validity, synonymy, placement). Distinct from `description`, which the
+     * build writes from the record's fields, while this field captures
+     * the disputed status as a UI-renderable callout. Only set when the
+     * taxon's status is contested in the literature.
      */
     dispute?: Dispute;
 
@@ -1194,8 +1194,8 @@ export type CladeData = {
     references?: Array<ReferencePointer>;
 
     /**
-     * Active disagreement over this clade's placement (or content), with dated
-     * decision history. Set only when the clade's position is contested.
+     * Active disagreement over this clade's placement (or content). Set only
+     * when the clade's position is contested.
      */
     dispute?: Dispute;
 };
