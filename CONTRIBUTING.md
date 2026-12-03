@@ -47,7 +47,8 @@ hold:
   form — we hold it until that dispute resolves.
 
 Recency by itself is never a reason to wait. A well-founded new species
-on a good specimen is included even if it was described this year.
+on a good specimen is included even if it was described this year. Not yet
+having its paper is no reason to wait either.
 
 ### Adopting a taxonomic revision
 
@@ -131,11 +132,20 @@ and any future placement change.
   all matter. A single new study is *reflected* in a dispute, but only *adopted*
   as the parent once it has stood unchallenged and been taken up by later work
   (see the consensus policy above).
+- **A reference work is not a side of a dispute.** An encyclopedia, field guide
+  or edited compendium reports a position rather than testing it, and may
+  predate the papers that matter. Cite primary works for every position, above
+  all the one `parent` takes. Leave a reference work out of a summary unless it
+  adds something they don't, such as how a name is used. Where one reports its
+  own analysis, definition or diagnosis, whether throughout or in a single
+  chapter, it is a primary work for that.
 - **Clades earn their place.** A named clade is kept only where it is a useful,
   currently-used node containing at least one genus; monotypic nodes, tribes,
   and empty clades are collapsed into the level above. A clade whose own higher
   position is contested carries that dispute once, in its `clades/` file, not
-  smeared across its members.
+  smeared across its members. Use is judged from current work. An
+  analysis published before a clade was named is not evidence against it, and a
+  valid clade is never dropped because its naming paper is hard to find.
 - **Every clade gives its `rank`.** A family-group name's ending fixes its rank
   (ICZN Article 29.2): -oidea superfamily, -idae family, -inae subfamily, -ini
   tribe. Every other clade is `unranked`, including names once used at a
@@ -247,6 +257,12 @@ Synonyms are listed on the taxon they sink into:
   of Palaeontology, Australian Opal Centre). The `American English`
   validation check enforces this on editorial fields and ignores
   metadata fields.
+- **Pronunciation.** `phonetic` is hyphen-separated syllables in plain letters,
+  with every stressed syllable in capitals, primary or secondary, and the rest
+  lowercase (`MON-oh-LOF-oh-SOR-uhs`). The vowels are: a as in cat, ah as in
+  father, ay as in bay, aw as in saw, ee as in feet, eh as in bed, i as in sit,
+  ie or y as in eye, o as in hot, oh as in go, oo as in food, uh as the vowel in
+  "the", u as in cup.
 - **English only.** All text content (descriptions, notes, commit messages, issues) should be in English for consistency.
 - **Write about the literature, not the files.** Editorial prose states what
   sources say about a taxon or unit. It does not describe the dataset itself:
@@ -345,6 +361,14 @@ accent is an error. Whether it takes a hyphen or a space (`Pereda-Suberbiola`,
 vary, from what the store and the literature use most. A transliterated name
 follows the form the store already uses, or the one most used in English
 (Nessov, not Nesov). So does a particle (`Huene, F. von`, `de Klerk, W. J.`).
+
+**Journals** with a separate English edition are named with it in parentheses:
+`Acta Geologica Sinica (English Edition)` for the Wiley-hosted translation, and
+the bare title for the Chinese journal.
+
+An entry describes one edition. A paper published in another language and also
+in an English translation has two sets of titles, journals and pages: take them
+all from the edition whose pages you read, and never mix them.
 
 For the year itself:
 
@@ -619,7 +643,8 @@ every stage inside it: "Coniacian–Campanian" includes the Santonian.
 
 These do not date a unit: the age of a different unit (a correlative, or a
 unit of the same name elsewhere), a taxon occurrence table that lists one age
-across several units, the title of a cited paper, and any age reached by your
+across several units, a statement that dates several units together ("these
+deposits as a whole"), the title of a cited paper, and any age reached by your
 own correlation. A numeric age in millions of years dates a unit only as
 described under [Reading ages on the chart](#reading-ages-on-the-chart).
 
@@ -689,6 +714,11 @@ rather than doing it from memory. Cite the correlation on the unit, and put
 the sentence about the conversion in the note on the paper being converted.
 If the unit already has international stages and the regional term is just
 quoted, a conversion is only worth adding when it changes the result.
+
+A land-vertebrate faunachron is converted with the calibration the paper itself
+gives. Where it gives none, use the calibration of the scheme it follows:
+GTS2020 for papers using Lucas's faunachrons, Martz and Parker (2017) for those
+using their revised ones. The two disagree, so never mix them.
 
 Validation requires `period` on every entry and checks each stage against it.
 A record's own age is a separate finding: it must fall within its unit's

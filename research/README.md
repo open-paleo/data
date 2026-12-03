@@ -214,12 +214,13 @@ both.
 - **In:** what the literature says; how sources conflict; which reading was
   adopted and why; readings that were rejected; sources that turned out to be
   the wrong paper, misdated or misattributed.
-- **Out:** pipeline state, such as which tool or agent misread what, and ticket
-  bookkeeping. A value or entry that rests on a paper no one has read belongs in
-  a GitHub issue. A defect in your own copy of a paper (the wrong file, a
-  truncation, an OCR or conversion error) belongs to your local corpus, and goes
-  neither here nor in an issue. A defect in what a source *says* (a translation
-  that renders *Bajo* as "Lower") is a finding and belongs here.
+- **Out:** pipeline state, such as which tool or agent misread what, ticket
+  bookkeeping, or who decided a question. A value or entry that rests on a paper
+  no one has read belongs in a GitHub issue. A defect in your own copy of a paper
+  (the wrong file, a truncation, an OCR or conversion error) belongs to your
+  local corpus, and goes neither here nor in an issue. A defect in what a source
+  *says* (a translation that renders *Bajo* as "Lower") is a finding and belongs
+  here.
 - **Out:** what the record used to hold, and our own misquotations. The commit
   shows the change. A rejected reading goes under **Ruled out** with its
   source, as a reading of the literature. An entry that overturns an earlier

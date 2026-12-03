@@ -134,6 +134,11 @@ it cannot settle is still yours:
   checklist flags the year as unverified. The literature itself can be
   split — Ostafrikasaurus is cited as both 2012 and 2013 — so confirm
   against the paper.
+- **An earlier short notice.** A 19th- or early 20th-century author
+  often published a brief notice in a magazine a year or more before
+  the full paper read to a society. If any source dates the name
+  earlier than the proposed paper, look for that notice: Huxley's 1866
+  note, not his 1867 paper, named *Euskelosaurus*.
 
 Before reporting the proposed key to the user, **always**:
 
@@ -427,7 +432,9 @@ Editorial polish at this stage:
   match the project's house style: source language, source word(s) in
   quotes, gloss in parens, full sentence ending with a period (e.g.
   "From Greek 'mikros' (small) and 'keras' (horn); meaning
-  'small-horned'.").
+  'small-horned'."). Introduce the whole name's meaning with "meaning"
+  and put it in quotes, because the build quotes it in the published
+  description.
 - If the papers do not state the etymology, as is common before the
   twentieth century, write it in house style from the roots. The
   bootstrap's "Fields left unseeded" list quotes Wikipedia's etymology
