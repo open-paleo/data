@@ -79,6 +79,26 @@
 
 **Exceptions.** None.
 
+## A confidence word leaves an age a reading; a possibility word does not
+
+*2026-12-03*
+
+**Rule.** An age the authors give with "probably", "likely", "tentatively", "roughly", "presumably" or "we suggest" is their reading, for stages and epochs. One they give only as "possibly", "perhaps", "may", "might", "could" or "cannot be excluded" is not. Read the whole paper's statement: a stage stated outright elsewhere in it stands. Neither kind turns a bound, a relay or another unit's age into a reading. Decides `stages`, `stage`, `period` and `dispute`. Supersedes "hedge" in the epoch rule's list of what is not a reading.
+
+**Why.** The [Shawan](stratigraphy/s/shawan.md) kept "probably Hettangian" as a hedge of confidence, while the [Fort Crittenden](stratigraphy/f/fort-crittenden.md) ruled a fauna's stages out as "a hedged dating".
+
+**Exceptions.** A queried stage follows the 2026-11-27 entry below.
+
+## An age counts where the paper studies the unit; elsewhere it is a label
+
+*2026-12-03*
+
+**Rule.** An age stated without a citation is the authors' reading of a unit if the paper describes or re-studies rocks or fossils from that unit, or treats the unit's geology. In a list, a table, a comparison or a mention of other finds, it is a passing label and adds nothing, whatever its wording. An age given with only a citation follows CONTRIBUTING's rule on second-hand ages. Decides `stages`, `stage`, `period` and `dispute`.
+
+**Why.** The [Dinosaur Beds](stratigraphy/d/dinosaur-beds.md) took the Aptian from "the Aptian Dinosaur Beds" in a paper on a Tanzanian sauropod, while the [Jinhua](stratigraphy/j/jinhua.md) and the [Bajo de la Carpa](stratigraphy/b/bajo-de-la-carpa.md) set the same kind of label aside.
+
+**Exceptions.** An own table of the defining or describing authors counts under "A stage that the defining or describing authors assign…". A reference work follows its own rule.
+
 ## A stage the authors query counts; a stage they only allow does not
 
 *2026-11-27*
@@ -119,6 +139,16 @@
 
 **Exceptions.** None.
 
+## A supersession is a published statement, not a judgment of ours
+
+*2026-12-03*
+
+**Rule.** [CONTRIBUTING.md](../CONTRIBUTING.md#age-period-and-stages) lists the three ways an older reading is superseded. Quote the sentence that does it. A phrase such as "now regarded as…" supersedes a reading only where the work names that reading or the one who made it. Where no work does so, the older reading stays in the union, and the disagreement is a `dispute` if it is live. Decides `stages`, `stage`, `period` and `dispute`. Supersedes the explicit-supersession sentence of the 2026-09-30 entry "Count each original statement of an age once"; the rest of that entry stands.
+
+**Why.** Units were treated differently on the same facts. The [Iren Dabasu](stratigraphy/i/iren-dabasu.md) kept a reading because no source states that it is superseded, while the [Ischigualasto](stratigraphy/i/ischigualasto.md) lost one to a dated ash and the [Xiagou](stratigraphy/x/xiagou.md) lost two to chemostratigraphy that its own note calls "our characterization".
+
+**Exceptions.** A stage read from fossils that a volcanic date from below rules out.
+
 ## Count each original statement of an age once
 
 *2026-09-30*
@@ -158,6 +188,16 @@
 **Why.** For the [Kota](../stratigraphy/k/kota.yml), Buffetaut (2000) writes that the formation "may in fact be as recent as Early Cretaceous on the basis of palynology; G. V. R. Prasad, personal communication" (buffetaut2000a, main text). Counting it would have stretched the unit from the Jurassic into the Early Cretaceous on a determination nobody has published.
 
 **Exceptions.** None.
+
+## A reference work does not extend a range
+
+*2026-12-03*
+
+**Rule.** A stage or epoch that only a reference work gives is not recorded, even when it adjoins a range that primary sources give. Follow its citation to the primary and read that; until then the note reports what the work says. This covers lexicons, catalogues, distribution chapters and tables that compile occurrences. Decides `stages`, `stage` and `period`. Supersedes "It extends a range a primary source establishes, and its note says so" in the 2026-10-05 entry below; the rest of that entry stands, with its exception.
+
+**Why.** The sentence allowed what the next one forbids. The [Wessex](stratigraphy/w/wessex.md) kept a Berriasian from a lexicon, while the [Kota](stratigraphy/k/kota.md) and the [Yalovach](stratigraphy/y/yalovach.md) dropped stages that rested on a distribution chapter.
+
+**Exceptions.** None beyond the one in the entry below.
 
 ## A reference work corroborates but almost never carries a value alone
 

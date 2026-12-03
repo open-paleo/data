@@ -617,14 +617,25 @@ words, in English translation where the paper is not written in English:
 `period` is required: the epoch or epochs the unit spans, oldest first, from
 the `periods` vocabulary in `schema.yml`. `stages` is optional and refines
 it: the stages the unit spans, oldest first and contiguous, each one inside
-one of the unit's epochs. **An empty or absent `stages` means no source gives
-the age at stage resolution. It does not mean the unit is undated.**
+one of the unit's epochs. A range runs unbroken across a hiatus or between two
+readings that don't meet, and the stages between them are not a claim that the
+unit has rocks of that age. The reference note names the gap. **An empty or
+absent `stages` means no source gives the age at stage resolution. It does not
+mean the unit is undated.**
 
 Both fields hold the union of what the sources publish: a bound, not a choice
 between readings. If one paper dates a unit Cenomanian and another
 Cenomanian–Turonian, the unit spans both stages, and a newer, narrower dating
-adds to the older readings rather than replacing them. A stated range covers
-every stage inside it: "Coniacian–Campanian" includes the Santonian.
+adds to the older readings rather than replacing them. An older reading is
+superseded, and leaves the stages, only where a published work does one of
+these: its own authors revise it; a later work names it, or the work that gave
+it, and rejects it; or a later work re-examines the evidence it rests on and
+finds a different age. Being older, or resting on a weaker kind of evidence, is
+not enough. Readings that don't overlap are a `dispute` where they date the
+same beds, so that both cannot be right, and neither is superseded. Ages for
+different parts of a unit, readings that overlap, and a difference finer than a
+stage are not. A stated range covers every stage inside it:
+"Coniacian–Campanian" includes the Santonian.
 
 - A source that names only an epoch gives `period` alone. The exception is
   a source that places the boundary between two epochs inside the unit, as
@@ -651,22 +662,28 @@ every stage inside it: "Coniacian–Campanian" includes the Santonian.
   stages fall outside its parent's is a finding to resolve by reading: either
   the child's dating or the parent's sources are wrong or incomplete. For a
   nested bed the validator makes this check.
-- A unit that no source dates directly takes its parent's `period`, but never
-  its `stages`.
+- A unit that no source dates directly takes its parent's `period`, but not its
+  `stages`. The one exception is a member or bed whose parent is dated to a
+  single stage, which takes that stage.
 
 These do not date a unit: the age of a different unit (a correlative, or a
-unit of the same name elsewhere), a taxon occurrence table that lists one age
-across several units, a statement that dates several units together ("these
-deposits as a whole"), the title of a cited paper, and any age reached by your
-own correlation. A numeric age in millions of years dates a unit only as
-described under [Reading ages on the chart](#reading-ages-on-the-chart).
+unit of the same name elsewhere), unless the authors themselves give this unit
+an age from it; the age of a unit as it was defined before it was split,
+restricted or redrawn, unless the rock or fossils that were dated lie in the
+unit as it is defined here; a taxon occurrence table that lists one age across
+several units; a statement that dates several units together ("these deposits
+as a whole"); the title of a cited paper; and any age reached by your own
+correlation. A numeric age in millions of years dates a unit only as described
+under [Reading ages on the chart](#reading-ages-on-the-chart).
 
 Nor does the part of an age read from fossils that a volcanic date rules out.
 Where a dated ash or lava at the base of the unit, or at the top of the unit
 beneath it, shows that the unit can be no older than a given age, a stage that
 ends before that age does not count, even when a faunal or palynological
 reading includes it; the reference note records the reading. The date only
-removes stages: as a limit, it adds none.
+removes stages: as a limit, it adds none. A date from above the unit removes
+nothing: where it conflicts with a stage, record the disagreement as a
+`dispute`.
 
 A range printed in impossible order does not date a unit either, because its
 author did not check it against a chart. That covers a range written youngest
@@ -712,14 +729,20 @@ A few more cases come up often:
   (66.0 today), not dating the rock.
 - **Limits are not ages.** A maximum depositional age from detrital zircons,
   or the date of a lava flow above or below the unit, tells you how old or
-  young the unit can be, not when it formed. Do not add a stage from it. If
-  it rules out a stage that another source gives, record the disagreement as
-  a `dispute`. The one exception is a stage read from fossils that a volcanic
-  date from below rules out, which does not count (see
-  [Age](#age-period-and-stages)).
-- **Second-hand dates.** If a paper reports a date from someone else's work,
-  read that original work before the date adds a stage. Until then, the note
-  can mention it as reported.
+  young the unit can be, not when it formed. Do not add a stage from it
+  yourself. A stage counts only where the authors conclude, in their own
+  voice, that the unit was deposited then. A stage given to the number itself,
+  or to a maximum, is not that, and where a paper says both, follow its
+  conclusions. A floor and a ceiling make an age only where the authors give
+  the unit's age as the span between them; do not join limits yourself, from
+  one source or from two. If a limit rules out a stage that another source
+  gives, record the disagreement as a `dispute`. The one exception is a stage
+  read from fossils that a volcanic date from below rules out, which does not
+  count (see [Age](#age-period-and-stages)).
+- **Second-hand ages.** If a paper reports a date or a stage from someone
+  else's work, read that original work before it adds a stage. Until then, the
+  note can mention it as reported. An age with only a citation behind it is
+  reported; one the authors argue for, on evidence they discuss, is their own.
 
 Some papers date units only in regional or obsolete stages (Neocomian,
 Senonian, Rhaetic, Volgian, land-vertebrate faunachrons, North American land
@@ -740,19 +763,21 @@ A record's own age is a separate finding, and falls within its unit's range.
 Where no source dates the type specimen's horizon, the record takes its unit's
 `stages`; if the unit spans more than one stage, it also takes
 `period.resolution: unit`. Where a source does date the horizon, never take the
-unit's range instead. A species' `period` and `stages` describe the horizon its
-type specimen came from, not every horizon the species is known from. Referred
-material from older or younger beds goes in the location notes, and it does not
-widen the stages. Two kinds of record may reach outside their unit, and each
-says so in `period.resolution` and explains why in the location notes: a type
-specimen reworked from older beds (`reworked`) takes the age of the beds it was
-reworked from, and a type whose bed is uncertain (`horizon`) takes the stages of
-every bed it may have come from. Validation reports any other record whose
-epochs or stages fall outside its unit's. Where the record's unit has no
-`stages`, its stages are checked against the nearest dated unit above it: a
-bed or member lies inside its parent even when no source dates the child
-itself. A child whose parent is dated to a single stage takes that stage
-(`research/methods.md`, "A child of a single-stage parent takes that stage").
+unit's range instead. Where the statements about the horizon differ, the record
+takes their union, under the same rules as a unit's `stages`: an older one
+leaves only if it is superseded, and two that can't both be right are a
+`dispute`. The unit's range adds nothing to a dated horizon. A species'
+`period` and `stages` describe the horizon its type specimen came from, not
+every horizon the species is known from. Referred material from older or
+younger beds goes in the location notes, and it does not widen the stages. Two
+kinds of record may reach outside their unit, and each says so in
+`period.resolution` and explains why in the location notes: a type specimen
+reworked from older beds (`reworked`) takes the age of the beds it was reworked
+from, and a type whose bed is uncertain (`horizon`) takes the stages of every
+bed it may have come from. Validation reports any other record whose epochs or
+stages fall outside its unit's. Where the record's unit has no `stages`, its
+stages are checked against the nearest dated unit above it: a bed or member
+lies inside its parent even when no source dates the child itself.
 
 ## Process
 
