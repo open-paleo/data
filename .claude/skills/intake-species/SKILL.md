@@ -1,6 +1,6 @@
 ---
 name: intake-species
-description: Run the per-species intake pipeline. Adds a non-type species to an existing genus YAML. Bootstraps a species-level seed from PBDB and a cached genus Wikipedia article, pauses for the user to fetch the describing paper(s) into the local corpus, dispatches a dual-source Sonnet extraction agent (paper + Wikipedia), applies the result into a proposed merged genus YAML, then promotes/commits/closes.
+description: Run the per-species intake pipeline. Adds a non-type species to an existing genus YAML. Bootstraps a species-level seed from PBDB and a cached genus Wikipedia article, pauses for the user to fetch the describing paper(s) into the local corpus, dispatches a Sonnet extraction agent, applies the result into a proposed merged genus YAML, then promotes/commits/closes.
 user-invocable: true
 argument-hint: "<Genus> <species> [issue]"
 allowed-tools: Bash Read Write Edit Glob Grep Agent AskUserQuestion
@@ -112,8 +112,8 @@ This writes:
   describing-paper citation key checklist
 
 If a Wikipedia article exists for the genus, the bootstrap also
-caches it at `$OPEN_PALEO_WD_DIR/wikipedia/<Genus>.json` so the
-resume step's Sonnet prompts can read it alongside the corpus paper.
+caches it at `$OPEN_PALEO_WD_DIR/wikipedia/<Genus>.json` as a source
+of leads for you, such as which papers to fetch.
 
 After the script returns, **read both `bootstrap.species.yml` and
 `papers-needed.md` yourself** and summarize to the user:
@@ -143,10 +143,11 @@ bootstrap proposes a key:
 2. If the proposed key already exists in the reference store
    (`references/<letter>/<key>.yml`), confirm the store entry's title matches the describing paper for THIS species —
    not a different paper by the same author in the same year.
-3. If the species was previously described in another genus (a
-   recombination), the describing paper is usually the recombining
-   paper, not the original. The synonyms block will record the
-   prior combination.
+3. If the species was first named in another genus (a recombination),
+   the describing paper is still the one that named it: it becomes
+   `erected_in`, and the original binomial goes in `erected_as` (see
+   CONTRIBUTING.md, "A species' `erected_in` is the paper that named
+   the species"). List the recombining paper under "Additional papers".
 
 If the bootstrap is wrong, edit `papers-needed.md` to point at the
 correct key and note the override above the checkbox.
@@ -194,9 +195,8 @@ npm run intake-species-resume -- <Genus> <species>
 
 On success the script writes `prompts.jsonl` — one JSON object per
 line, each with a fully-formed `prompt` field that instructs the
-agent to read both the corpus paper and the cached Wikipedia article
-and to focus only on `<Genus> <species>`. The article is for checking
-facts only; the prompt tells the agent never to reuse its wording.
+agent to read only the corpus paper and to focus only on
+`<Genus> <species>`.
 
 For each line in the JSONL, dispatch a Sonnet sub-agent via the
 Agent tool with `subagent_type: "general-purpose"` and explicit

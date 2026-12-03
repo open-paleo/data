@@ -185,23 +185,28 @@ If the describing paper is in a hard-to-access venue (Soviet-era
 Russian journals, French Comptes Rendus before digitization, Korean
 geological-society papers from the 1970s-80s, predatory venues, lost
 conference abstracts, etc.), surface the problem to the user **before**
-moving on. Do NOT silently apply the Wikipedia-fallback. The user
-decides per paper, every time:
+moving on. Do NOT silently build a stub without it. The user decides
+per paper, every time:
 
 > The describing paper `<key>` is not in the corpus and looks
 > hard to obtain (`<reason>`). Options:
 > 1. Try to fetch it
 > 2. Build a fallback stub without the paper (no narrative;
->    type_specimen block omitted; reference cited with metadata from
->    secondary literature; gap logged in the genus's intake issue)
+>    type_specimen omitted unless another work identifies it; reference
+>    cited with metadata from secondary literature; gap logged in the
+>    genus's intake issue)
 > 3. Defer this genus
 
-If the user picks the Wikipedia-fallback path, follow the recipe in
-`feedback_wikipedia_fallback_pattern` memory. Never invent specimen
-IDs, autapomorphies, or paper-specific claims to paper over the gap.
+If the user picks the stub, take each value from a published work that
+was read, and cite that work. Leave `diagnostic_features` empty unless
+such a work gives a diagnosis, and `type_specimen` out unless it
+identifies the specimen. Wikipedia and the PBDB seed are leads, never
+the source of a value. The reference note states the paper's role and
+nothing about whether it could be obtained. Never invent specimen IDs,
+autapomorphies, or paper-specific claims to paper over the gap.
 
-Do NOT assume an earlier "go with the fallback" answer applies to a
-different paper — every paper is a fresh decision.
+Do NOT assume an earlier answer applies to a different paper — every
+paper is a fresh decision.
 
 ## Step 3 — Resume (build extraction prompts)
 
@@ -660,8 +665,7 @@ Follow the project's persistent rules at every gate:
 - Wikipedia article cache lives at
   `$OPEN_PALEO_WD_DIR/wikipedia/<Genus>.json` — read it before
   falling back to WebFetch — `reference_wikipedia_cache`.
-- Hard stop before applying the Wikipedia-fallback for an
-  unobtainable describing paper; every paper is a fresh decision
-  for the user — `feedback_wikipedia_fallback_pattern`.
+- Hard stop before building a stub without an unobtainable describing
+  paper; every paper is a fresh decision for the user.
 - American English in prose fields (center, not centre); proper-
   noun institution names stay as-is — `feedback_american_english`.

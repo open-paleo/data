@@ -10,10 +10,9 @@
 //   3. Queries PBDB at the species rank for holotype, locality, age,
 //      and authority — the same fields the genus bootstrap seeds for
 //      type species
-//   4. Caches the genus Wikipedia article so the resume step can pass
-//      it to the Sonnet extraction agent alongside the corpus paper
-//      (most non-type species share a single Wikipedia article with
-//      their genus)
+//   4. Caches the genus Wikipedia article as a source of leads (most
+//      non-type species share a single Wikipedia article with their
+//      genus)
 //
 // Output layout:
 //
@@ -372,8 +371,7 @@ function buildPapersNeededBody(
 }
 
 /**
- * Caches a Wikipedia article body to disk so the resume step can hand
- * it to the Sonnet extraction agent alongside the corpus paper. Uses
+ * Caches a Wikipedia article body to disk as a source of leads. Uses
  * the genus article when no species-specific article exists.
  *
  * @param genus - Genus name.

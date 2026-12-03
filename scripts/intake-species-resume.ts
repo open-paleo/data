@@ -1,13 +1,13 @@
 // Resume step of the per-species intake pipeline. Reads
 // `papers-needed.md` for the species being added, validates that
 // every ticked paper is present in the local corpus, and emits a
-// `prompts.jsonl` of dual-source extraction prompts.
+// `prompts.jsonl` of extraction prompts.
 //
-// Each prompt tells the Sonnet agent to read BOTH the corpus paper
-// and the cached genus Wikipedia article, and to focus only on the
-// species at hand. The schema is the species-level subset of the
-// genus extraction schema (no parent, no genus etymology, no
-// description prose — those are genus-level and already set).
+// Each prompt tells the Sonnet agent to read only the corpus paper,
+// and to focus only on the species at hand. The schema is the
+// species-level subset of the genus extraction schema (no parent, no
+// genus etymology, no description prose — those are genus-level and
+// already set).
 //
 // Usage:
 //   npm run intake-species-resume -- Pinacosaurus hilwitnorum
@@ -17,7 +17,6 @@ import * as fs from "node:fs";
 import * as path from "node:path";
 import * as url from "node:url";
 
-import { getWorkingDir } from "./corpus-path.ts";
 import { renderSchemaLines, speciesExtractionFields } from "./intake-types.ts";
 import { parseResumeArguments, prepareResume, writePrompts } from "./intake-shared.ts";
 
@@ -53,12 +52,6 @@ type SpeciesPromptEntry = {
     markdown_path: string;
 
     /**
-     * Absolute path to the cached Wikipedia article body (or null
-     * when the cache is missing).
-     */
-    wikipedia_cache_path: string | null;
-
-    /**
      * Absolute path the extraction agent will write JSON to.
      */
     output_path: string;
@@ -75,7 +68,7 @@ type SpeciesPromptEntry = {
 };
 
 /**
- * Builds the dual-source extraction prompt for a single paper.
+ * Builds the extraction prompt for a single paper.
  *
  * @param entry - Partially built prompt entry.
  * @returns The literal prompt string.
@@ -96,26 +89,15 @@ function buildSpeciesPromptString(
     const role = entry.is_describing ? "DESCRIBING paper" : "SUPPLEMENTARY paper";
     const binomial = `${entry.genus} ${entry.species}`;
 
-    const sources = [
-        `Primary source (paper, authoritative for any factual conflict): ${entry.markdown_path}`,
-    ];
-
-    if (entry.wikipedia_cache_path !== null)
-    {
-        sources.push(
-            `Secondary source (cached Wikipedia article for ${entry.genus}, useful for cross-checking facts such as which roots a name is built from; never reuse its wording, which is CC BY-SA): ${entry.wikipedia_cache_path}`,
-        );
-    }
-
     return [
-        "Read these sources (do NOT explore other corpus paths under any circumstances):",
-        ...sources.map((source) => `  - ${source}`),
+        "Read this paper (do NOT explore other corpus paths under any circumstances):",
+        `  - ${entry.markdown_path}`,
         "",
         `This is the ${role} for adding species ${binomial} to the existing genus ${entry.genus}.`,
         "",
-        `Focus ONLY on ${binomial}. The paper may describe multiple taxa (the genus type species, other new species, referred specimens, comparator taxa) — extract data ONLY about ${binomial}. The Wikipedia article is provided for context: if it has a section on ${binomial}, that section is useful; otherwise it tells you about the genus more generally. The paper always wins on factual conflict.`,
+        `Focus ONLY on ${binomial}. The paper may describe multiple taxa (the genus type species, other new species, referred specimens, comparator taxa) — extract data ONLY about ${binomial}.`,
         "",
-        `If the primary source markdown is empty, fewer than ~50 lines of substantive prose, or just publisher boilerplate, write a sentinel JSON to ${entry.output_path} with ${sentinelJson} and STOP. No further tool calls.`,
+        `If the paper markdown is empty, fewer than ~50 lines of substantive prose, or just publisher boilerplate, write a sentinel JSON to ${entry.output_path} with ${sentinelJson} and STOP. No further tool calls.`,
         "",
         `Otherwise, write JSON to ${entry.output_path} with this schema:`,
         "",
@@ -170,8 +152,6 @@ function main(): void
     }
 
     const { papers, markdownPaths, extractionsDir } = prepareResume(targetDir, corpusDir);
-    const wikipediaCachePath = path.join(getWorkingDir(), "wikipedia", `${genus}.json`);
-    const wikipediaCacheResolved = fs.existsSync(wikipediaCachePath) ? wikipediaCachePath : null;
     const promptEntries = papers.fetched.map((paper) =>
     {
         const partial: Omit<SpeciesPromptEntry, "prompt"> = {
@@ -179,7 +159,6 @@ function main(): void
             species,
             citation_key: paper.key,
             markdown_path: markdownPaths.get(paper.key)!,
-            wikipedia_cache_path: wikipediaCacheResolved,
             output_path: path.join(extractionsDir, `${paper.key}.json`),
             is_describing: paper.isDescribing,
         };
@@ -190,7 +169,6 @@ function main(): void
 
     process.stdout.write(`Resumed ${genus} ${species}.\n`);
     process.stdout.write(`  Prompts written: ${promptsPath}\n`);
-    process.stdout.write(`  Wikipedia cache: ${wikipediaCacheResolved ?? "not available"}\n`);
     process.stdout.write(`  Papers queued (${promptEntries.length}):\n`);
 
     for (const entry of promptEntries)
