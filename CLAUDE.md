@@ -81,10 +81,6 @@ it belongs in a **GitHub issue**, not in the repository. Work items that run
 long, need stopping points, or span more than a session or two are tracked as
 issues; do not create a checked-in file to track them.
 
-The one exception is state a skill itself reads and writes, which lives beside
-that skill's scripts — for example
-`.claude/skills/reference-records/adjudicated.yml`.
-
 ## Research Notes
 
 `research/` holds the reasoning behind records: what the sources say, which
