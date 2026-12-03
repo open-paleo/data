@@ -468,8 +468,7 @@ If `npm run build` modifies `dist/`, restore it:
 git restore dist/
 ```
 
-(per the project's `feedback_no_commit_dist` rule — the GitHub
-Action regenerates these).
+(per `CLAUDE.md`; the Build workflow publishes them).
 
 ## Step 6 — Commit
 
@@ -626,7 +625,7 @@ files that already exist.
 
 Follow the project's persistent rules at every gate:
 
-- Never commit `dist/` — `feedback_no_commit_dist`.
+- Never commit `dist/` — `CLAUDE.md`.
 - Treat each "Wait for the user" as a hard stop —
   `feedback_skill_approval_gates`.
 - No markdown formatting in `notes:` reference fields —

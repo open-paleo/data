@@ -147,7 +147,9 @@ taken from the literature rather than from a taxobox.
   at any of those ranks: Stromer's Spinosauridae is the authority for
   Spinosaurinae, and Powell's Saltasaurinae for Saltasauridae and
   Saltasauroidea. An unranked clade has no coordination; its `erected_in` must
-  use the name itself.
+  use the name itself. A name taken from an unranked clade by changing only its
+  suffix keeps that clade's authority (Microraptorinae, from Senter and
+  colleagues' 2004 Microraptoria).
 - **A corrected misspelling keeps the original authority.** For a name the
   ICZN governs (a family-group name, a genus or a species), correcting an
   incorrect original spelling is a justified emendation, and the corrected
@@ -155,7 +157,9 @@ taken from the literature rather than from a taxobox.
   33.2.2): `erected_in` stays the paper that first published the name, and the
   original spelling is listed under `synonyms`. A name the Code does not
   govern, above the family group or unranked, credits the paper that
-  published its current spelling.
+  published its current spelling. A misprint corrected later is not a new
+  spelling: the name keeps the paper that printed it (Ceratosauria, printed
+  "Cerastosauria" in Marsh 1884).
 - **`described_in` gives a definition or a diagnosis.** It points to a paper
   that defines the clade or diagnoses it. A paper that only recovers the clade,
   tests its membership or applies a definition published elsewhere does not
@@ -511,8 +515,10 @@ words, in English translation where the paper is not written in English:
   sandstone"), in your own words. Take it from a paper that describes the
   whole unit, cite that paper, and end its reference note with "Source of the
   lithology." Do not quote the description; the paper is the source.
-- `variants`: other names papers print for the unit. Not spellings, rank
-  words or rank claims.
+- `variants`: other names papers print for the unit, including another
+  romanization or a spelling replaced by an orthographic reform. Not
+  typographic differences (spacing, hyphens, case, diacritics), misspellings,
+  rank words, rank claims or our own translations.
 - `period` and `stages`: the unit's age, described below.
 - `narrative`: optional. The build writes every unit's description from its
   record (name, rank, parent, age, where species records place it, the units

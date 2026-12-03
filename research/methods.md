@@ -219,6 +219,16 @@
 
 **Exceptions.** A different number, not a different format of the same number, is a change of specimen and needs the designating paper (see the rule above on taking a type's number from the designating paper).
 
+## Each designation and each numbered element is its own `specimen_id`
+
+*2026-12-02*
+
+**Rule.** A specimen with two institutions' numbers lists both, as separate entries. Where a collection numbers a holotype's elements separately, list every element the designating paper's holotype statement names. A slash inside one number is part of that number (`MPC-D 100/764`). Decides `type_specimen.specimen_id`.
+
+**Why.** Czerkas and Yuan (2002) print the [*Scansoriopteryx*](../genera/S/Scansoriopteryx.yml) holotype as "CAGS02-IG-gausa-1/DM 607", which read as one number would match neither collection's. Filippi and colleagues (2011) number each element of [*Petrobrasaurus*](genera/P/Petrobrasaurus.md), so one number would stand for a single bone.
+
+**Exceptions.** None.
+
 ## The registry lists only units a record or another unit names
 
 *2026-10-04*

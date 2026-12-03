@@ -57,9 +57,10 @@ ln -s ../data/node_modules ../data/scratch ../data-<topic>/
 Keep the session in the main checkout and work on the worktree by its full
 path; don't enter it.
 
-Stage explicit paths. Committing never implies pushing. When told to push:
-restore generated files (`dist/`, `dictionaries/taxonomy.txt`) and rebase on
-`origin/main`. Then `npm run validate` must report 0 errors and 0 warnings, and
+Stage explicit paths. Never commit `dist/`; the Build workflow publishes it.
+Committing never implies pushing. When told to push: restore generated files
+(`dist/`, `dictionaries/taxonomy.txt`) and rebase on `origin/main`. Then
+`npm run validate` must report 0 errors and 0 warnings, and
 `npm run spellcheck`, after `npm run generate-dictionary`, must find no unknown
 words. Push with `git push origin HEAD:main`.
 

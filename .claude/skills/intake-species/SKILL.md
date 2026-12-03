@@ -352,7 +352,7 @@ If `npm run build` modifies `dist/`, restore it:
 git restore dist/
 ```
 
-(per `feedback_no_commit_dist`).
+(per `CLAUDE.md`).
 
 ## Step 6 — Commit
 
@@ -460,7 +460,7 @@ immediately pick up another species addition.
 
 Follow the project's persistent rules at every gate:
 
-- Never commit `dist/` — `feedback_no_commit_dist`.
+- Never commit `dist/` — `CLAUDE.md`.
 - Treat each "Wait for the user" as a hard stop —
   `feedback_skill_approval_gates`.
 - No markdown formatting in `notes:` reference fields —
