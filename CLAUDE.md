@@ -37,6 +37,23 @@ Always run `npm run lint` before considering code complete.
 **Do not commit or push unless explicitly told to.** Always show changes
 and wait for the user to say to commit/push.
 
+**Change tracked files only in a worktree**, beside this checkout so that
+`../corpus` resolves:
+
+```
+git fetch origin
+git worktree add -b <topic> ../data-<topic> origin/main
+ln -s ../data/node_modules ../data/scratch ../data-<topic>/
+```
+
+Keep the session in the main checkout and work on the worktree by its full
+path; don't enter it.
+
+Stage explicit paths. Committing never implies pushing. When told to push:
+rebase on `origin/main`, run `npm run validate`, then
+`git push origin HEAD:main`. Don't stash; worktrees share one stash list.
+Remove the worktree only after its work is pushed and the user agrees.
+
 ## Generated Output and Work Tracking
 
 **Everything generated goes in `scratch/`, and nothing in `scratch/` is ever
@@ -72,8 +89,9 @@ and style guide are in [`research/README.md`](research/README.md).
 - **Write after settling something.** When a session settles a question that
   was not obvious, or rejects a candidate reading, add a dated entry to the
   record's research file, or to a topic note when several records share the
-  reasoning. Never edit a committed entry; a later entry says what it
-  supersedes.
+  reasoning. Never change the substance of a committed entry; a
+  later entry says what it supersedes. Corrections to locators, citation form
+  and transcription are made in place (see `research/README.md`).
 
 ## Build & Verify
 

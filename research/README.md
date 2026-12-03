@@ -153,6 +153,19 @@ When a later entry overturns an earlier one, it says so in its first line
 ("Supersedes the 2026-08-12 entry: …") and the earlier entry stays. The wrong
 turn is part of what a reader needs to see.
 
+A committed entry's conclusion, evidence and reasoning are never rewritten; a
+later entry supersedes them. Corrections that leave the substance alone are
+made in place:
+
+- a page or other locator for the same passage
+- the form of a citation, such as a wrong author count, or a wrong year for the
+  right paper
+- a transcription error in a quotation, corrected to the print
+
+Where the corrected words may change what the quotation says, re-read the
+original. If the reading changes, or the citation names the wrong paper or
+passage, write a superseding entry.
+
 ## Citing sources
 
 Every reference id must resolve to a file in `references/`. A paper with no
@@ -205,6 +218,10 @@ both.
   or agent misread what, and ticket bookkeeping belong in GitHub issues. A
   defect in what a source *says* (a translation that renders *Bajo* as
   "Lower") is a finding and belongs here.
+- **Out:** what the record used to hold, and our own misquotations. The commit
+  shows the change. A rejected reading goes under **Ruled out** with its
+  source, as a reading of the literature. An entry that overturns an earlier
+  entry still says so (see Superseded entries).
 
 Quotations stay short. Cite by id; do not paste passages.
 

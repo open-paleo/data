@@ -188,7 +188,7 @@ paper that named it, whichever genus it now sits in.
 
 ## Neutrality and Good Faith
 
-- **No nomenclatural advocacy.** This project records the state of published taxonomy — it does not take sides in naming disputes. Do not use contributions to promote or suppress a particular name, author, or taxonomic opinion. If you have a personal stake in a naming dispute, disclose it.
+- **No nomenclatural advocacy.** This project records the state of published taxonomy — it does not take sides in naming disputes. Do not use contributions to promote or suppress a particular name, author, or taxonomic opinion. If you have a personal stake in a naming dispute, disclose it. An argument that a name is a homonym, unavailable or in need of an ICZN case is not recorded until the Commission rules or usage settles. A case before the Commission goes in `iczn_cases`. A live debate over a taxon's validity goes in `dispute:` as usual, and may mention such an argument where it is part of that debate.
 - **No personal attacks or grudges.** Disagreements about taxonomy are welcome — they are a normal part of science. Disagreements about people are not. Do not use issues, PRs, or commit messages to disparage researchers, authors, or other contributors.
 - **Assume good faith.** If a contribution contains an error, assume it was an honest mistake. Correct it with a reference, not a lecture.
 
