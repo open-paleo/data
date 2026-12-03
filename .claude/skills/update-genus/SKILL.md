@@ -11,8 +11,8 @@ allowed-tools: Bash Read Write Edit Glob Grep Agent
 Fill paper-derived fields on an **existing** genus from a paper already
 in the local corpus (`$OPEN_PALEO_CORPUS/markdown/<key>.md`). Scope:
 `species.type_specimen.material` and top-level `diagnostic_features` (the same
-fields the per-letter backfill handles). Existing values are never
-overwritten.
+fields the per-letter backfill handles). The apply script never overwrites an
+existing value; see "When the record is already filled" for replacing one.
 
 The split between **extract** (LLM, produces a reviewable JSON) and
 **apply** (deterministic, string-level YAML edit) is deliberate — review
@@ -29,22 +29,13 @@ the extraction before applying.
   if set, else `erected_in`). Dispatch each row's `prompt` to a Sonnet
   agent.
 
-## Authority model: erected_in vs described_in (#1886)
+## Authority model: erected_in vs described_in
 
-Each species carries **`erected_in`** (the nomenclatural act — the
-authority) and an optional **`described_in`** (the authoritative
-descriptive source: original description or later redescription).
-`build-extraction-prompts` targets **`described_in` if set, else
-`erected_in`**, so it already points at the right descriptive paper for
-the reassigned / replacement-name cases that carry an explicit
-`described_in` (e.g. Betasuchus → `seeley1883`, Paranthodon →
-`galton1981`, Crichtonpelta → `lü2007b`).
-
-If a reassigned genus's descriptive source differs from its `erected_in`
-but has **no** `described_in` yet, point the extraction at the correct
-reference by hand and add the `described_in` pointer while you are there.
-When the paper uses the original binomial, tell the agent so in the prompt
-("treated as *Megalosaurus bredai* in this paper").
+Each species carries **`erected_in`**, the paper that named it, and may carry
+**`described_in`**, a later redescription or updated diagnosis (CONTRIBUTING).
+`build-extraction-prompts` targets `described_in` if set, else `erected_in`.
+When the naming paper uses another binomial (`erected_as`), tell the agent so
+in the prompt ("treated as *Megalosaurus bredai* in this paper").
 
 The `described_in` target must resolve to a **reference-store** entry
 (`references/<letter>/<key>.yml`) and be cited in the genus's
@@ -115,6 +106,20 @@ file together with the genus file when committing.
 6. **Validate & lint:** `npm run validate` (0 errors; no new warnings),
    `npm run lint`. Then show the diff and wait for the user before
    committing.
+
+## When the record is already filled
+
+- If the species has a `described_in`, extract from it and from the naming
+  paper, in separate agents. Use the amended diagnosis, and keep the naming
+  paper's holotype and locality where the redescription doesn't refine them.
+- Replace `material` only with a more specific account of the same specimen, or
+  to correct an error, and say so when showing the diff. Replace
+  `diagnostic_features` only when a paper publishes an amended diagnosis, and
+  only once the user approves it.
+- Edit a narrative only where the redescription contradicts it, not to mention
+  that the redescription exists.
+- Don't prefix a feature with its rank or species in brackets. Where a scope
+  needs stating, write it in words ("In the type species, …").
 
 ## Notes
 

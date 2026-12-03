@@ -1039,13 +1039,6 @@ export function checkDisputeStructure(context: ValidationContext): void
 /**
  * The "Uncited narrative citations" check.
  *
- * Comment-eaten scalars — YAML starts a comment at a space followed by "#",
- * so an unquoted plain scalar containing " #" silently loses everything from
- * there on. The loss happens at parse time, which is why no other check sees
- * it: they all read the parsed document, where the tail is already gone. Five
- * localities shipped truncated this way before it was noticed -- Emiliasaura
- * reached dist/ as the single word "Quarry" where the file says
- * "Quarry #1, Paraje Pilmatue". The fix is always to quote the value.
  * Uncited narrative citations — every author and year a record's prose names
  * is in that record's own references, read or not (research/methods.md,
  * "Every work cited is in the record's references"), so a reader who meets

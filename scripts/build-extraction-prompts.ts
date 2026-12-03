@@ -212,8 +212,8 @@ function evaluateGenus(yamlPath: string, letter: string, corpusDir: string): Que
     const data = parseYaml<GenusData>(yamlPath);
 
     const representative = pickRepresentativeSpecies(data);
-    // The authoritative descriptive paper: an explicit described_in (original
-    // description / redescription) when present, else the erecting paper.
+    // The descriptive paper: the later redescription in described_in when
+    // present, else the paper that named the species.
     const describedIn = representative?.described_in ?? representative?.erected_in;
 
     if (!isPopulated(describedIn))

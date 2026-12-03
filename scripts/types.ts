@@ -625,10 +625,10 @@ export type Species = {
     erected_as?: string;
 
     /**
-     * Reference ID (resolved against the reference store) of the authoritative paper the
-     * holotype material and diagnosis are drawn from — the original
-     * description or a later redescription. Falls back to `erected_in` when
-     * omitted.
+     * Reference ID (resolved against the reference store) of a paper, later
+     * than `erected_in`, that redescribes the type material or gives the
+     * species an updated diagnosis. The holotype material and diagnosis are
+     * then drawn from it; when omitted, they are drawn from `erected_in`.
      */
     described_in?: string;
 };

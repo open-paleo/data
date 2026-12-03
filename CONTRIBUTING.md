@@ -173,7 +173,10 @@ taken from the literature rather than from a taxobox.
 - **`described_in` gives a definition or a diagnosis.** It points to a paper
   that defines the clade or diagnoses it. A paper that only recovers the clade,
   tests its membership or applies a definition published elsewhere does not
-  qualify; without a qualifying paper, leave `described_in` out.
+  qualify; without a qualifying paper, leave `described_in` out. If a
+  definition first appeared only in an online database, `described_in` is the
+  first printed, peer-reviewed paper that publishes it (Brusatte and Sereno
+  2008 for Carcharodontosauridae).
 
 Species authorities follow the ICZN: a species keeps the author and year of the
 paper that named it, whichever genus it now sits in.
@@ -182,7 +185,16 @@ paper that named it, whichever genus it now sits in.
   species was named in another genus, that binomial goes in
   `erected_as`, and the authority is cited in parentheses:
   *Dromiceiomimus brevitertius* (Parks, 1926), named as *Struthiomimus
-  brevetertius*.
+  brevetertius*. A name that the paper credits to only some of its authors, or
+  to someone else, still takes that paper, and the reference note gives the
+  credit (*Psittacosaurus sibiricus*, credited to Voronkevich and Averianov
+  within Leshchinskiy and colleagues 2000).
+- **A species' `described_in` is a later work that redescribes or rediagnoses
+  it.** It points to a paper, published after the one that named the species,
+  that redescribes its type material or gives it an updated diagnosis. The
+  naming paper does not qualify, nor does an account of the specimen published
+  before it was named, or a paper that only mentions, compares or scores the
+  species. Without one, leave `described_in` out.
 - **An epithet changed within its genus keeps the original authority.** A
   corrected patronym ending or a change to agree with the genus's gender does
   not change who named the species (ICZN Art. 33.2.2, 34.2.1). Record the
@@ -222,7 +234,7 @@ Synonyms are listed on the taxon they sink into:
 - **One change per issue/PR.** Add one genus, correct one taxonomy. This keeps review manageable and git history clean. Batch contributions (e.g., "add 50 genera") should be discussed in an issue first.
 - **Fill in as much as you can.** The more complete a contribution (location, formation, references, a narrative), the more useful it is. Partial contributions are accepted — someone else can fill in the gaps later — but do not submit empty shells.
 - **Write narratives in your own words.** The build writes each genus's and unit's published description from its fields; a `narrative` adds context no field holds. Never copy or closely paraphrase another source: Wikipedia's text, for instance, is CC BY-SA 4.0 and cannot be published under this dataset's CC BY 4.0.
-- **Notes are published prose.** Every `notes` field in a genus, clade or stratigraphy record is in the published dataset, and consumers may show it beside the value it annotates: a citation, a location, a specimen number, a ruling. Hold it to the narrative standard (your own words, the citation rules, American English) and write it for a reader who sees only that value. Say what the cited work contributes, or why the value is what it is, in terms of the value itself ("the formation", "the holotype"), never "the record", a field name, or how we worked. Scope a claim that something is missing to the works cited ("none of the works cited dates the transfer"). A reference note may open on its verb, with the work as its subject ("Named the family."). Every note ends with a period. Validation enforces the ending and rejects talk of the record, of what was read, and of workflow outside quoted text. A reference-store entry's own `notes` are not published: they hold facts about the work itself (its language, its editions, the forms it is cited in) for maintainers, never what it contributes to a record, and the same rules apply to them.
+- **Notes are published prose.** Every `notes` field in a genus, clade or stratigraphy record is in the published dataset, and consumers may show it beside the value it annotates: a citation, a location, a specimen number, a ruling. Hold it to the narrative standard (your own words, the citation rules, American English) and write it for a reader who sees only that value. Say what the cited work contributes, or why the value is what it is, in terms of the value itself ("the formation", "the holotype"), never "the record", a field name, or how we worked. Scope a claim that something is missing to the works cited ("none of the works cited dates the transfer"). A reference note may open on its verb, with the work as its subject ("Named the family."). A pointer that is there because the work is the authority needs a note only when something wants explaining: the name was printed at another rank or spelling, the work named the genus but not the species, or there is a nomenclatural complication. Every note ends with a period. Record text is plain: no markdown, HTML or wiki markup, so a name is never italicized. Validation enforces the ending and rejects talk of the record, of what was read, and of workflow outside quoted text. A reference-store entry's own `notes` are not published: they hold facts about the work itself (its language, its editions, the forms it is cited in) for maintainers, never what it contributes to a record, and the same rules apply to them.
 - **Write for a general audience.** Narratives should be accessible to an interested non-specialist. Avoid unexplained jargon. Technical diagnostic features belong in the `diagnostic_features` field, not the description.
 - **American English.** All editorial prose — `narrative`, `etymology`,
   `dispute`, `diagnostic_features`, `type_specimen.material`, `synonyms[].reason`,
@@ -321,6 +333,18 @@ necessarily that author's first paper of the year.
 Before adding an entry, check the store for the work by DOI and title, not only
 by key: the same work may be filed under another year. A new work takes the next
 free letter, and an existing key is never relettered to make room.
+
+**Author names** are `Surname, F. M.`, separated by semicolons: surname first,
+then initials with a space between them and no hyphen (`Sues, H. D.`,
+`Lü, J. C.`), and a suffix last (`Jenkins, F. A., Jr.`). An organization is
+written out in full.
+
+A surname is spelled as the author spells it, accents included; a dropped
+accent is an error. Whether it takes a hyphen or a space (`Pereda-Suberbiola`,
+`González Riga`) is settled per person, from their own bylines, and where those
+vary, from what the store and the literature use most. A transliterated name
+follows the form the store already uses, or the one most used in English
+(Nessov, not Nesov). So does a particle (`Huene, F. von`, `de Klerk, W. J.`).
 
 For the year itself:
 
