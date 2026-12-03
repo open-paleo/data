@@ -34,8 +34,8 @@ Always run `npm run lint` before considering code complete.
 
 ## Git Workflow
 
-**Do not commit or push unless explicitly told to.** Always show changes
-and wait for the user to say to commit/push.
+**Do not stage, commit or push unless explicitly told to.** Always show
+changes and wait for the user to say to commit/push.
 
 **Change tracked files only in a worktree**, beside this checkout so that
 `../corpus` resolves:
@@ -50,11 +50,15 @@ Keep the session in the main checkout and work on the worktree by its full
 path; don't enter it.
 
 Stage explicit paths. Committing never implies pushing. When told to push:
-restore generated files (`dist/`, `dictionaries/taxonomy.txt`), rebase on
-`origin/main`, run `npm run validate`, then `git push origin HEAD:main`. After
-pushing, fast-forward the main checkout with `git merge --ff-only origin/main`;
-if that fails, stop and say so. Don't stash; worktrees share one stash list.
-Remove the worktree only after its work is pushed and the user agrees.
+restore generated files (`dist/`, `dictionaries/taxonomy.txt`) and rebase on
+`origin/main`. Then `npm run validate` must report 0 errors and 0 warnings, and
+`npm run spellcheck`, after `npm run generate-dictionary`, must find no unknown
+words. Push with `git push origin HEAD:main`.
+
+After pushing, fast-forward the main checkout with
+`git merge --ff-only origin/main`; if that fails, stop and say so. Don't stash;
+worktrees share one stash list. Remove the worktree only after its work is
+pushed and the user agrees.
 
 ## Generated Output and Work Tracking
 
