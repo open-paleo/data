@@ -104,8 +104,9 @@ file together with the genus file when committing.
    fields.
 
 6. **Validate & lint:** `npm run validate` (0 errors; no new warnings),
-   `npm run lint`. Then show the diff and wait for the user before
-   committing.
+   `npm run lint`. Run `npm run audit-quotations` on the files touched,
+   and settle any quotation it can't find before showing the diff. Then
+   show the diff and wait for the user before committing.
 
 ## When the record is already filled
 

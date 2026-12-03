@@ -140,12 +140,13 @@ and any future placement change.
   own analysis, definition or diagnosis, whether throughout or in a single
   chapter, it is a primary work for that.
 - **Clades earn their place.** A named clade is kept only where it is a useful,
-  currently-used node containing at least one genus; monotypic nodes, tribes,
-  and empty clades are collapsed into the level above. A clade whose own higher
-  position is contested carries that dispute once, in its `clades/` file, not
-  smeared across its members. Use is judged from current work. An
-  analysis published before a clade was named is not evidence against it, and a
-  valid clade is never dropped because its naming paper is hard to find.
+  currently-used node containing at least one genus; monotypic and empty clades
+  are collapsed into the level above, and so is a tribe unless it holds several
+  genera and current work uses it. A clade whose own higher position is contested
+  carries that dispute once, in its `clades/` file, not smeared across its
+  members. Use is judged from current work. An analysis published before a clade
+  was named is not evidence against it, and a valid clade is never dropped
+  because its naming paper is hard to find.
 - **Every clade gives its `rank`.** A family-group name's ending fixes its rank
   (ICZN Article 29.2): -oidea superfamily, -idae family, -inae subfamily, -ini
   tribe. Every other clade is `unranked`, including names once used at a

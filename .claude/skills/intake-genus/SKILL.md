@@ -474,6 +474,10 @@ If validation produces errors, surface them and ask whether to fix
 them in-place or revert. If validation produces only warnings, list
 them and ask whether to proceed.
 
+Run `npm run audit-quotations` on the files touched, and settle any
+quotation it can't find before the commit step. Show any change that
+makes to the approved record.
+
 If `npm run build` modifies `dist/`, restore it:
 
 ```
