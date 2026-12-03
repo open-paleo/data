@@ -1,5 +1,22 @@
 # *Iguanodon*
 
+## Are *Hikanodon*, *Iguanoides* and *Proiguanodon* synonyms of *Iguanodon*?
+
+*2026-12-02*
+
+**Conclusion.** None is recorded. Olshevsky (1991) lists *Hikanodon* under *Iguanodon* without an established author or year, and could not find its source. Olshevsky lists *Proiguanodon* under *Psittacosaurus*, as a misspelling of *Protiguanodon*. Neither Olshevsky nor Norman (1986) lists *Iguanoides*. Governs the absence of the three names from `synonyms` on [*Iguanodon*](../../../genera/I/Iguanodon.yml).
+
+**Evidence.**
+- olshevsky1991a, p. 169, under *Iguanodon*: "*Hikanodon* Keferstein?, 1825? [*nomen oblitum*; reference not found]".
+- olshevsky1991a, p. 160, under *Psittacosaurus*: "*Proiguanodon* Dong, 1979 [*sic*]", beside "*Protiguanodon* Osborn, 1923".
+- norman1986a, p. 282, the synonymy under the genus heading: *Iguanosaurus*, *Streptospondylus*, *Cetiosaurus* and *Therosaurus*.
+
+**Ruled out.**
+- *Hikanodon as an objective synonym.* That needs a published name with a known type, and Olshevsky could not find the publication.
+- *Proiguanodon as an Iguanodon synonym.* It is a misprint of a *Psittacosaurus* synonym.
+
+**Open.** Where *Hikanodon* was published, if it was, and where *Iguanoides* was used for the genus, if it was.
+
 ## Which diagnosis does the record carry, and which paper is `described_in`?
 
 *2026-11-14*
@@ -69,6 +86,8 @@
 
 ## References
 
+- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
+- `norman1986a`: Norman, D. B. (1986). On the anatomy of Iguanodon atherfieldensis (Ornithischia: Ornithopoda). *Bulletin de l'Institut Royal des Sciences Naturelles de Belgique, Sciences de la Terre* 56: 281-372.
 - `norman2012a`: Norman, D. B. (2012). Iguanodontian taxa (Dinosauria: Ornithischia) from the Lower Cretaceous of England and Belgium. In *Bernissart Dinosaurs and Early Cretaceous Terrestrial Ecosystems (Godefroit, P., ed.)*, pp. 175-212. Indiana University Press, Bloomington.
 - `norman1980a`: Norman, D. B. (1980). On the ornithischian dinosaur Iguanodon bernissartensis from the Lower Cretaceous of Bernissart (Belgium). *Mémoires de l'Institut Royal des Sciences Naturelles de Belgique* 178.
 - `vanbeneden1881a`: Van Beneden, P. J. (1881). Sur l'arc pelvien chez les dinosauriens de Bernissart [On the pelvic arch in the dinosaurs of Bernissart]. *Bulletins de l'Académie royale des Sciences, des Lettres et des Beaux-Arts de Belgique* 1: 600-608.
