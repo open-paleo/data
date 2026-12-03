@@ -502,6 +502,10 @@ How that resolves per field:
 | Reference `title` | **Native form, with a bracketed English gloss** — `Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]` | A title is a retrieval key: translate it away and the reader cannot find the paper. Brackets marking a supplied translation are the ISO 690 and Crossref convention |
 | Descriptions, notes, dispute prose | American English | These are prose, not identifiers |
 
+A formation in Mongolia takes the form in Benton and colleagues' (2000)
+gazetteer where it lists one; the forms papers print are `variants`. A member,
+or a formation the gazetteer doesn't list, takes the form the literature prints.
+
 **Do not "fix" a native name to an English one without checking.** All eight
 formation names in the dataset that carry a non-English rock-type word were
 tested against the reference literature, and English-language papers use the
@@ -649,12 +653,12 @@ deposits as a whole"), the title of a cited paper, and any age reached by your
 own correlation. A numeric age in millions of years dates a unit only as
 described under [Reading ages on the chart](#reading-ages-on-the-chart).
 
-Nor does the part of an age read from fossils that radiometric dating of the
-unit's base rules out. Where dates from the base of the unit, or from the top
-of the unit beneath it, show that the unit can be no older than a given age, a
-stage that ends before that age does not count, even when a faunal or
-palynological reading includes it; the reference note records the reading.
-The date only removes stages: as a limit, it adds none.
+Nor does the part of an age read from fossils that a volcanic date rules out.
+Where a dated ash or lava at the base of the unit, or at the top of the unit
+beneath it, shows that the unit can be no older than a given age, a stage that
+ends before that age does not count, even when a faunal or palynological
+reading includes it; the reference note records the reading. The date only
+removes stages: as a limit, it adds none.
 
 A range printed in impossible order does not date a unit either, because its
 author did not check it against a chart. That covers a range written youngest
@@ -702,7 +706,9 @@ A few more cases come up often:
   or the date of a lava flow above or below the unit, tells you how old or
   young the unit can be, not when it formed. Do not add a stage from it. If
   it rules out a stage that another source gives, record the disagreement as
-  a `dispute`.
+  a `dispute`. The one exception is a stage read from fossils that a volcanic
+  date from below rules out, which does not count (see
+  [Age](#age-period-and-stages)).
 - **Second-hand dates.** If a paper reports a date from someone else's work,
   read that original work before the date adds a stage. Until then, the note
   can mention it as reported.
@@ -722,8 +728,11 @@ GTS2020 for papers using Lucas's faunachrons, Martz and Parker (2017) for those
 using their revised ones. The two disagree, so never mix them.
 
 Validation requires `period` on every entry and checks each stage against it.
-A record's own age is a separate finding: it must fall within its unit's
-range, not copy it. A species' `period` and `stages` describe the horizon its
+A record's own age is a separate finding, and falls within its unit's range.
+Where no source dates the type specimen's horizon, the record takes its unit's
+`stages`; if the unit spans more than one stage, it also takes
+`period.resolution: unit`. Where a source does date the horizon, never take the
+unit's range instead. A species' `period` and `stages` describe the horizon its
 type specimen came from, not every horizon the species is known from. Referred
 material from older or younger beds goes in the location notes, and it does not
 widen the stages. Two kinds of record may reach outside their unit, and each

@@ -109,6 +109,16 @@
 
 **Exceptions.** None.
 
+## An age bound excludes stages and never adds one
+
+*2026-12-03*
+
+**Rule.** A statement that gives only a limit adds no stage, whether it rests on fossils, a date or neighboring units. "Pre-Aptian" and "older than the Aptian" exclude the Aptian; "no older than the Aptian" leaves the Aptian possible and excludes what is older. Where the authors state an age of their own inside the limits, that age counts. Where they give the unit's age as the span between two limits ("constrained to 145–136 Ma"), the span counts. Decides `stages`. Supersedes the bounded-negative sentence of the 2026-09-30 entry "A reported spread is other authors' readings, and a bound licenses nothing"; the rest of that entry stands.
+
+**Why.** "Includes X" could be read as adding X. The [Alto Shale](stratigraphy/a/alto-shale.md) took no Maastrichtian from "Maastrichtian or older", and the [Dinosaur Beds](stratigraphy/d/dinosaur-beds.md) no Aptian from "no younger than Aptian".
+
+**Exceptions.** None.
+
 ## Count each original statement of an age once
 
 *2026-09-30*
@@ -233,9 +243,9 @@
 
 *2026-10-04*
 
-**Rule.** [CONTRIBUTING.md](../CONTRIBUTING.md#stratigraphic-registry) gives an entry to every unit a record's `location` names. A stratigraphic unit gets an entry in `stratigraphy/` when a taxon record names it in `location` (formation, member, group and the other unit ranks), or when another entry names it in `parent` or `contains`. A unit that appears only in the literature, or only in a research note weighing the evidence, gets no entry. The one addition is a unit needed to settle a dispute, or one that adopting a reading would make a record or parent name. Decides which entries exist in `stratigraphy/`, and whether a `parent` may be set.
+**Rule.** [CONTRIBUTING.md](../CONTRIBUTING.md#stratigraphic-registry) gives an entry to every unit a record's `location` names. A stratigraphic unit gets an entry in `stratigraphy/` when a taxon record names it in `location` (formation, member, group and the other unit ranks), or when another entry names it in `parent`. A unit that appears only in the literature, or only in a research note weighing the evidence, gets no entry. The one addition is a unit needed to settle a dispute, or one that adopting a reading would make a record or parent name. Decides which entries exist in `stratigraphy/`, and whether a `parent` may be set.
 
-**Why.** An entry no record uses is never checked against a fossil's horizon, and the regional literature names far more units than the dataset needs. A `parent` or `contains` value with no entry behind it cannot be checked for rank or age, so a unit named that way is listed even when no taxon record uses it. The [Ganzhou](../stratigraphy/g/ganzhou.yml) Group is the worked case: no record names it, but the [Zhoutian](../stratigraphy/z/zhoutian.yml) gives it as `parent`, so it has an entry. A unit that only bounds or separates others, like the Calcaire de Rognac between the Lower and Upper Argiles Rutilantes, gets none while no record or parent names it; its role stays in the research note (see [Grès à Reptiles](topics/grès-à-reptiles.md)), as decided 2026-10-07.
+**Why.** An entry no record uses is never checked against a fossil's horizon, and the regional literature names far more units than the dataset needs. A `parent` value with no entry behind it cannot be checked for rank or age, so a unit named that way is listed even when no taxon record uses it. The [Ganzhou](../stratigraphy/g/ganzhou.yml) Group is the worked case: no record names it, but the [Zhoutian](../stratigraphy/z/zhoutian.yml) gives it as `parent`, so it has an entry. A unit that only bounds or separates others, like the Calcaire de Rognac between the Lower and Upper Argiles Rutilantes, gets none while no record or parent names it; its role stays in the research note (see [Grès à Reptiles](topics/grès-à-reptiles.md)), as decided 2026-10-07.
 
 **Exceptions.** A bed named in `location.bed` passes the same test, but its entry goes in the `beds` list of its nearest containing unit rather than in a file of its own, because a bed's label ("83", "L9", "Bonebed I") usually means something only within one section or quarry. A variant spelling is not a unit and follows the rule on variant spellings.
 
@@ -426,6 +436,16 @@
 **Rule.** Before treating an unfamiliar or shortened unit name as a different unit, find the authority the source cites for it and whether that authority combines or separates the bodies of rock. A paper writing a name "sensu" an author follows that author's scheme. Decides `location.formation`, `location.member`.
 
 **Why.** "Wulansuhai" is another romanization of the Ulansuhai, not a separate unit (whether the beds at Bayan Mandahu that some papers call Wulansuhai belong to it is a separate question; see [Bayan Mandahu](stratigraphy/b/bayan-mandahu.md)); "Bombarral Sub-basin" is the Consolação under an older name; a bare "Porto Novo Member" usually means the combined Praia da Amoreira-Porto Novo (see [Lusitanian Basin members](topics/lusitanian-basin-members.md)). Each was once misread as a different unit.
+
+**Exceptions.** None.
+
+## A formation in Mongolia takes the gazetteer's form where it lists one
+
+*2026-12-03*
+
+**Rule.** Where Benton and colleagues' (2000) gazetteer lists a unit in Mongolia as a formation or svita, the registry takes that form, per [CONTRIBUTING.md](../CONTRIBUTING.md#names-and-language). A place name the gazetteer changes does not change a member, or a formation it doesn't list, that is named after the place. Decides `name` and `variants` on registry entries, and `location.formation`. Supersedes the sentence "A unit keeps the name it was erected under, even where the gazetteer changes the place name it was built from" in the 2026-09-10 entry "A house spelling governs place names, and never the name a unit was erected under"; the rest of that entry stands.
+
+**Why.** [Baruungoyot](stratigraphy/b/baruungoyot.md) and [Bayanshiree](stratigraphy/b/bayanshiree.md) already follow the gazetteer against the older sentence, and the [Khuren Dukh](stratigraphy/k/khuren-dukh.md) followed neither rule but the count. The gazetteer's "Bayanzag Svita" is a name for the [Djadokhta](stratigraphy/d/djadokhta.md), so it doesn't touch the Bayn Dzak Member.
 
 **Exceptions.** None.
 
