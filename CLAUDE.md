@@ -32,6 +32,14 @@ Key rules that are easy to miss:
 ESLint enforces formatting for `scripts/` and `.github/scripts/`.
 Always run `npm run lint` before considering code complete.
 
+## Schema Changes
+
+**Propose before building.** Never add or change a data field, a vocabulary or
+the output contract, or write a CHANGELOG entry, without proposing it and
+getting an explicit yes. Approval of a direction does not cover design
+decisions made while implementing it. The steps that follow approval are in
+[`docs/VERSIONING.md`](docs/VERSIONING.md).
+
 ## Git Workflow
 
 **Do not stage, commit or push unless explicitly told to.** Always show

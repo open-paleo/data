@@ -293,6 +293,10 @@ so `ősi2010a` files under `o/` and `słowiak2020a` under `s/`.
 Letters are handed out in the order entries were added, so `a` is not
 necessarily that author's first paper of the year.
 
+Before adding an entry, check the store for the work by DOI and title, not only
+by key: the same work may be filed under another year. A new work takes the next
+free letter, and an existing key is never relettered to make room.
+
 For the year itself:
 
 > **Key by the year the work first became available to read, online release
@@ -466,10 +470,7 @@ disambiguated with an
 ISO-3166-1 alpha-2 country suffix: `<CODE>-<ISO>` (e.g. `MCNA-AR` for
 the Mendoza museum, `MCNA-ES` for the Vitoria-Gasteiz museum). No bare
 key may remain when a collision exists — adding a new colliding entry
-must also rename the existing one, in the same commit. This mirrors
-the citation-key disambiguation policy used in `dist/references.bib`
-(`<author><year>` becomes `<author><year>a` and `<author><year>b` when
-a second paper arrives).
+must also rename the existing one, in the same commit.
 
 For within-country collisions, extend the suffix with a city or
 institution-type fragment (e.g. hypothetical `MNCN-ES-MAD` vs
