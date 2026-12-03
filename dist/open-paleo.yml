@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-02T05:01:14.164Z
+  built_at: 2026-12-03T04:35:22.088Z
   clade_count: 187
-  commit: 049af9f4554fb5d49481480bdf9431f0d138dea7
+  commit: db942144b4bbbc585f056289221766dc439e08ba
   genus_count: 1429
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.9
-  version: 2026.12.02
+  version: 2026.12.03
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -214064,7 +214064,7 @@ genera:
           - At least five swallowtail-shaped, imbricate osteoderms in the tail region
           - Small osteoderms attached to the surface of the tail club handle (absent in Z. luoyangensis)
           - Ratio of humeral shaft circumference to humeral length 0.46 (0.55 in Z. luoyangensis)
-        erected_in: zhang2025z
+        erected_in: zhang2025a
         authors: Zhang, J.; Jia, L.; Xu, L.; You, H.; Gao, D.; Liu, D.; Li, Y.; Wang, Y.
         described: 2025
     references:
@@ -214104,7 +214104,7 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25025-0
         notes: Treats Zhongyuansaurus as a synonym of Gobisaurus.
-      - id: zhang2025z
+      - id: zhang2025a
         authors: Zhang, J.; Jia, L.; Xu, L.; You, H.; Gao, D.; Liu, D.; Li, Y.; Wang, Y.
         year: 2025
         title: New ankylosaurid material from the Lower Cretaceous of the Ruyang Basin, Henan Province
@@ -217662,9 +217662,11 @@ stratigraphy:
       - id: hill1901a
         authors: Hill, R. T.
         year: 1901
-        title: Geography and geology of the Black and Grand Prairies, Texas
-        journal: U.S. Geological Survey, 21st Annual Report, 1899–1900
-        pages: 666 pp.
+        title: Geography and geology of the Black and Grand Prairies, Texas, with detailed descriptions of the Cretaceous formations and special reference to artesian waters
+        journal: Twenty-first Annual Report of the United States Geological Survey, 1899–1900, Part VII
+        pages: 5-666
+        publisher: Government Printing Office, Washington
+        doi: 10.3133/ar21_7
   Arnstadt:
     rank: formation
     description: The Arnstadt Formation is a formation in Thuringia and Saxony-Anhalt, Germany, dated to the Norian to Rhaetian stages of the Late Triassic. Dinosaurs known from it include Liliensternus, Pterospondylus and Ruehleia.
@@ -228529,6 +228531,9 @@ stratigraphy:
         - Maastrichtian
       from_ma: 72.2
       to_ma: 66
+    dispute:
+      summary: |
+        Li and colleagues (2018) prefer to place the group in the early Late Cretaceous, from its relationships with the Ganzhou and Huobashan groups, and leave its precise age open. Yao and colleagues (2026) give the Lianhe Formation, its topmost in the stacked order, as Maastrichtian from spores and pollen, and Jin and colleagues (2022) the Hekou Formation, its lowest, as Maastrichtian by biostratigraphic correlation. Li and colleagues treat the Hekou and Lianhe as probably the same unit.
     references:
       - id: yao2026a
         authors: Yao, H.; Qiu, W.; Yu, J.; Yang, L.; Wang, H.; Cao, S.; Zhao, K.; Xu, M.; Shi, G.; Lou, F.; Zeng, C.; Lu, P.; Wu, R.; Xu, X.; Han, F.; Xing, H.
@@ -228621,7 +228626,7 @@ stratigraphy:
         issue: "6"
         pages: 1107-1130
         notes: |
-          Has the group start "after ~100 Ma", and treats the Hekou and Tangbian formations as coeval facies and the Hekou and Lianhe as one sequence under two names.
+          Prefers the early Late Cretaceous for the group, starting "after ~100 Ma"; its Fig. 8b draws the Hekou and Tangbian from about 98 to 86 Ma, with the top queried. Treats the Hekou and Tangbian formations as coeval facies and the Hekou and Lianhe as one sequence under two names.
       - id: xing2020b
         authors: Xing, L.; Niu, K.; Wang, D.; Prieto-Márquez, A.
         year: 2020
@@ -234337,7 +234342,8 @@ stratigraphy:
   Lewisville:
     rank: formation
     parent: Woodbine
-    description: The Lewisville Formation is a formation of the Woodbine Group in Texas, United States, dated to the Cenomanian stage of the Late Cretaceous. It includes the Arlington Member. Dinosaurs known from it include Ampelognathus and Protohadros.
+    lithology: laminated lignitic sand and sandy clay, with brown and ferruginous sandstone
+    description: The Lewisville Formation is a formation of the Woodbine Group in Texas, United States, dated to the Cenomanian stage of the Late Cretaceous. It consists mainly of laminated lignitic sand and sandy clay, with brown and ferruginous sandstone. It includes the Arlington Member. Dinosaurs known from it include Ampelognathus and Protohadros.
     period:
       name:
         - Late Cretaceous
@@ -234346,6 +234352,16 @@ stratigraphy:
       from_ma: 100.5
       to_ma: 93.9
     references:
+      - id: hill1901a
+        authors: Hill, R. T.
+        year: 1901
+        title: Geography and geology of the Black and Grand Prairies, Texas, with detailed descriptions of the Cretaceous formations and special reference to artesian waters
+        journal: Twenty-first Annual Report of the United States Geological Survey, 1899–1900, Part VII
+        pages: 5-666
+        publisher: Government Printing Office, Washington
+        doi: 10.3133/ar21_7
+        notes: |
+          Names the Lewisville beds, substituting the name for Taff's preoccupied Timber Creek beds, in the upper half of the Woodbine, with a type locality on Timber Creek south of Lewisville; dates only the Woodbine as a whole, as of Dakota age. Source of the lithology.
       - id: tykoski2023a
         authors: Tykoski, R. S.; Contreras, D. L.; Noto, C.
         year: 2023
@@ -240647,14 +240663,15 @@ stratigraphy:
   Parecis:
     rank: group
     lithology: volcanic, clastic and chemical rocks
-    description: The Parecis Group is a group in Mato Grosso, Brazil, dated to the Campanian to Maastrichtian stages of the Late Cretaceous. It consists mainly of volcanic, clastic and chemical rocks. The dinosaur Pycnonemosaurus is known from it.
+    description: The Parecis Group is a group in Mato Grosso, Brazil, dated to the Santonian to Maastrichtian stages of the Late Cretaceous. It consists mainly of volcanic, clastic and chemical rocks. The dinosaur Pycnonemosaurus is known from it.
     period:
       name:
         - Late Cretaceous
       stage:
+        - Santonian
         - Campanian
         - Maastrichtian
-      from_ma: 83.6
+      from_ma: 85.7
       to_ma: 66
     references:
       - id: delcourt2017a
@@ -240696,7 +240713,7 @@ stratigraphy:
         volume: "126"
         pages: 303-314
         notes: |
-          Dates a Poxoreu Igneous Province sample from Poxoreu, on the rift margin, at 83.9 ± 0.4 Ma by laser Ar-Ar; names neither the Parecis Group nor the Paredão Grande.
+          Dates a Poxoreu Igneous Province sample, 92SOB52, at 83.9 ± 0.4 Ma by laser Ar-Ar, which Weska (2006) gives for one of the Raizinha flows of the Paredão Grande; does not name the Parecis Group.
       - id: weska1996a
         authors: Weska, R. K.
         year: 1996
@@ -242258,7 +242275,7 @@ stratigraphy:
         doi: 10.1016/j.earscirev.2016.12.014
         notes: |
           Dates the lower Portland by its own astrochronology, anchored by U-Pb on the oldest basalt: the Park River Member base at 200.69 Ma and the S. Hadley Falls Member base at 200.29 Ma, with the Hettangian–Sinemurian boundary at 199.5 Ma higher in the formation, near magnetozone H25r.
-      - id: olsen2002z
+      - id: olsen2002a
         authors: Olsen, P. E.; Kent, D. V.; LeTourneau, P. M.
         year: 2002
         title: "Stratigraphy and age of the Early Jurassic Portland Formation of Connecticut and Massachusetts: a contribution to the time scale of the Early Jurassic"
@@ -251271,7 +251288,6 @@ stratigraphy:
         title: Stratigraphy and coal resource potential of the Upper Cretaceous to Tertiary strata of northwestern Alberta
         journal: Geological Survey of Canada Bulletin
         volume: "466"
-        doi: 10.4095/133367
         notes: |
           Source, via Fanti and Catuneanu (2009), of the Maastrichtian palynology of the Cutbank Coal Zone; not read.
       - id: fanti2009b
