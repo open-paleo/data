@@ -68,6 +68,10 @@ Twice:
 
 ## Step 1 — Confirm scope
 
+Create a worktree as the Git Workflow in `CLAUDE.md` describes, and run every
+command in this skill from it. `staging/` is gitignored and not linked, so the
+staged files live in that worktree; give the user their full paths.
+
 Verify:
 
 - The genus YAML exists at `genera/<Letter>/<Genus>.yml`. If not,
@@ -389,13 +393,14 @@ Append the canonical co-author line.
 
 ## Step 7 — Push and close issue
 
-Pull rebase autostash before push so the genus commit's SHA is
-stable:
+Wait for the user to say to push, then follow the Git Workflow in
+`CLAUDE.md` up to the push, so the commit's SHA is stable. Then push and
+fast-forward the main checkout:
 
 ```
-git pull --rebase --autostash
 commit_sha=$(git rev-parse --short HEAD)
-git push origin main
+git push origin HEAD:main
+git -C ../data merge --ff-only origin/main
 ```
 
 If the commit body has a `Closes #N` trailer, GitHub auto-closes the
@@ -429,8 +434,8 @@ rm -rf staging/intake-species/<Genus>-<species>
 ```
 
 Tell the user the species is fully intaken, give them the final
-commit SHA and issue URL, and ask whether to immediately pick up
-another species addition.
+commit SHA and issue URL, and ask whether to remove the worktree or
+immediately pick up another species addition.
 
 ---
 
@@ -447,16 +452,15 @@ another species addition.
 - **Validation fails after promote**: revert via `git restore
   genera/<Letter>/<Genus>.yml`, surface the validation error, and
   ask the user how to proceed.
-- **Push rejected** (someone else pushed in the meantime): pull
-  rebase autostash and re-push. If the rebase has conflicts, stop
-  and ask the user.
+- **Push rejected** (someone else pushed in the meantime): rebase on
+  `origin/main`, validate and push again. If the rebase has conflicts,
+  stop and ask the user.
 
 ## Memory-rule compliance
 
 Follow the project's persistent rules at every gate:
 
 - Never commit `dist/` — `feedback_no_commit_dist`.
-- Pull rebase autostash before push.
 - Treat each "Wait for the user" as a hard stop —
   `feedback_skill_approval_gates`.
 - No markdown formatting in `notes:` reference fields —

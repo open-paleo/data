@@ -77,6 +77,10 @@ unless they have already provided them.
 
 Tell the user which genus we are about to process before continuing.
 
+Create a worktree as the Git Workflow in `CLAUDE.md` describes, and run every
+command in this skill from it. `staging/` is gitignored and not linked, so the
+staged files live in that worktree; give the user their full paths.
+
 ## Step 2 — Bootstrap
 
 Run the bootstrap script:
@@ -511,16 +515,10 @@ template.
 
 Sequence:
 
-1. Pull rebase autostash FIRST so the genus commit's final SHA is
-   stable before we record it anywhere:
-
-   ```
-   git pull --rebase --autostash
-   ```
-
-   This may reassign the genus commit's SHA if origin advanced
-   while we were working (e.g. the previous genus's `build:`
-   commit landed between our commit and our pull).
+1. Wait for the user to say to push, then follow the Git Workflow in
+   `CLAUDE.md` up to the push, so the genus commit's final SHA is stable
+   before we record it anywhere. The rebase may reassign that SHA if
+   origin advanced while we were working.
 
 2. Capture the (now-stable) genus commit SHA:
 
@@ -528,10 +526,11 @@ Sequence:
    commit_sha=$(git rev-parse --short HEAD)
    ```
 
-3. Push the genus commit:
+3. Push the genus commit and fast-forward the main checkout:
 
    ```
-   git push origin main
+   git push origin HEAD:main
+   git -C ../data merge --ff-only origin/main
    ```
 
 4. Run the GitHub-side close helper with the issue number the user
@@ -564,8 +563,8 @@ Sequence:
 rm -rf staging/intake/<Genus>
 ```
 
-Tell the user the genus is fully intaken, and give them the final commit
-SHA and issue URL.
+Tell the user the genus is fully intaken, give them the final commit
+SHA and issue URL, and ask whether to remove the worktree.
 
 ---
 
@@ -620,16 +619,15 @@ files that already exist.
   surface the validation error, and ask whether to fix-in-place or
   revert via `git restore genera/<Letter>/<Genus>.yml` followed by
   `rm` of the file (since it was new).
-- **Push rejected** (someone else pushed in the meantime): pull
-  rebase autostash and re-push. If the rebase has conflicts, stop
-  and ask the user.
+- **Push rejected** (someone else pushed in the meantime): rebase on
+  `origin/main`, validate and push again. If the rebase has conflicts,
+  stop and ask the user.
 
 ## Memory-rule compliance
 
 Follow the project's persistent rules at every gate:
 
 - Never commit `dist/` — `feedback_no_commit_dist`.
-- Pull rebase autostash before push — recurring pattern.
 - Treat each "Wait for the user" as a hard stop —
   `feedback_skill_approval_gates`.
 - No markdown formatting in `notes:` reference fields —
