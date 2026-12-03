@@ -29,16 +29,16 @@ apply gate. The set is:
 - **valid** — diagnosable, and current work treats it as its own genus.
 - **disputed** — a genuine no-consensus about the taxon's **own**
   validity. Not placement, age, monophyly, or referred-material
-  disagreements, and not a single unadopted reassessment —
-  `feedback_disputed_status_criterion`.
+  disagreements, and not a single unadopted reassessment. See
+  CONTRIBUTING.md, "Taxonomic Disputes and Consensus".
 - **nomen dubium** — validly published, but the type material cannot
   currently diagnose it.
 - **nomen nudum** — the name never met the ICZN's publication
   requirements.
 - **junior synonym carried on another genus** — no file here. The name
-  goes in the senior genus's `synonyms:` block at the matching rank
-  (`feedback_synonyms`), and the intake becomes an edit to that genus
-  instead. Say so and stop rather than promoting a stub.
+  goes in the senior genus's `synonyms:` block at the matching rank,
+  and the intake becomes an edit to that genus instead. Say so and
+  stop rather than promoting a stub.
 - **excluded** — an `excluded.yml` entry, and **only** for the two
   categories that file carries: `non-dinosaurian` (published work
   concludes the type material cannot be diagnosed to Dinosauria) and
@@ -230,8 +230,7 @@ Two cautions on reading a zero:
 - Check the abbreviated binomial and the genus separately. A paper may
   use "*S. brevicollis*" throughout after one full mention.
 - A zero on a 19th-century or OCR'd source proves nothing — ligatures
-  and scanning noise defeat a literal grep
-  (`feedback_search_traps_archaic_sources`). Read a few lines instead.
+  and scanning noise defeat a literal grep. Read a few lines instead.
 
 ### Then build the prompts
 
@@ -280,9 +279,8 @@ and `status_quote` fields for papers cited **about this taxon** that are
 not in the corpus. For each candidate:
 
 1. Resolve it through Crossref or the reference store to a real
-   citation — never from recall (`feedback_verify_against_corpus`).
-   PaleoDB is the backup for pre-DOI work
-   (`reference_paleodb_citation_lookup`).
+   citation — never from recall. PaleoDB is the backup for pre-DOI
+   work.
 2. Confirm it is not already filed under a different key.
 3. Add it to `papers-needed.md` under "Additional papers" as `- [ ]`
    with the resolved DOI and one line on why it matters.
@@ -373,7 +371,7 @@ Editorial polish at this stage:
   **Outcomes** list at the top of this skill, and set `status` by hand —
   apply never writes it. State which quote decided it when you show the
   user `final.yml`. A lone recent reassessment that nobody has adopted
-  is not `disputed` — `feedback_disputed_status_criterion`.
+  is not `disputed`.
 
 - **No copied description.** The build writes every genus's published
   description from its fields, so the record needs none. An optional
@@ -415,14 +413,16 @@ Editorial polish at this stage:
   species genus, or a synonym of the type, or even another genus's
   type species; PBDB-seeded period/age can span the entire range
   the family ever existed; PBDB-seeded coordinates can be from a
-  referred-specimen locality, not the holotype's.
+  referred-specimen locality, not the holotype's; a seeded holotype
+  number can be a paratype's; a seeded size can be wrong by a large
+  factor.
 - **Verify every paper-attributed claim.** If the description prose,
   reference notes, or synonym `reason:` attributes a specific claim
   to a specific author-year (e.g. "synonymised by Smith 1999"),
   that claim must trace back to (a) corpus content actually read, or
   (b) your notes.
   Never invent citations from general/Wikipedia recall when the
-  paper exists in the corpus — `feedback_verify_against_corpus`.
+  paper exists in the corpus.
 - Etymology values from the agent are sometimes terse. Polish them to
   match the project's house style: source language, source word(s) in
   quotes, gloss in parens, full sentence ending with a period (e.g.
@@ -626,46 +626,39 @@ files that already exist.
   `origin/main`, validate and push again. If the rebase has conflicts,
   stop and ask the user.
 
-## Memory-rule compliance
+## Rules at every gate
 
 Follow the project's persistent rules at every gate:
 
 - Never commit `dist/` — `CLAUDE.md`.
-- Treat each "Wait for the user" as a hard stop —
-  `feedback_skill_approval_gates`.
-- No markdown formatting in `notes:` reference fields —
-  `project_reference_conventions`.
+- Treat each "Wait for the user" as a hard stop.
+- No markdown formatting in `notes:` reference fields.
 - A `synonyms:` array records names that sink INTO this taxon, never
   the reverse. If a paper sinks this genus into another, that belongs
-  in the status verdict and the dispute prose, not in `synonyms:` —
-  `feedback_synonyms`.
-- Run spellcheck before apply where applicable —
-  `feedback_intake_pre_apply_steps`. (For intake-apply we have
-  built this in: the agent's JSON is plain text and the apply step
-  is a structured merge, so no separate spellcheck pass is needed
-  — but if you see misspelled tokens in the agent output, fix the
-  JSON before running apply.)
+  in the status verdict and the dispute prose, not in `synonyms:`.
+- If you see misspelled words in the agent output, fix the JSON
+  before running apply.
 - Verify every paper-attributed claim against the corpus when the
   paper exists in `$OPEN_PALEO_CORPUS/markdown/` — never cite
-  from general/Wikipedia recall — `feedback_verify_against_corpus`.
+  from general/Wikipedia recall.
 - The PBDB-seeded species block, period, and location in
   `bootstrap.yml` are routinely wrong; replace them during step 4
-  polish — `feedback_pbdb_species_seed`.
+  polish.
 - A validly published, undiagnosable dinosaur name is a `genera/`
   record with `status: nomen dubium`, never an `excluded.yml` entry —
   see **Outcomes**.
 - `status` is set by hand at the apply gate from the verbatim quotes in
   `status-evidence.md`; apply never writes it.
 - A narrative, if written, is our own prose and follows the American
-  English policy — `feedback_american_english`.
+  English policy in `CONTRIBUTING.md`.
 - The bootstrap reuses a key whose store DOI matches, and lists the
   existing sibling entries with their titles when it mints a fresh
   suffix. Read that list: for a pre-DOI paper there is no DOI to match
   on, so a sibling is often the paper being sought.
 - Wikipedia article cache lives at
   `$OPEN_PALEO_WD_DIR/wikipedia/<Genus>.json` — read it before
-  falling back to WebFetch — `reference_wikipedia_cache`.
+  falling back to WebFetch.
 - Hard stop before building a stub without an unobtainable describing
   paper; every paper is a fresh decision for the user.
 - American English in prose fields (center, not centre); proper-
-  noun institution names stay as-is — `feedback_american_english`.
+  noun institution names stay as-is — `CONTRIBUTING.md`.

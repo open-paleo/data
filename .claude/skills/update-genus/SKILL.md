@@ -83,9 +83,11 @@ file together with the genus file when committing.
    sentinel if the markdown is empty/boilerplate.
 
 3. **Review** the extraction:
-   - Material matches the `specimen_id` we already have; trim any
-     embedded catalog numbers and locality/collector tails; null a value
-     that is only a bare specimen number.
+   - The recorded `specimen_id` is the number the describing paper gives
+     as the holotype, not a paratype's or a referred specimen's. If it
+     differs, stop and raise it. Material describes that specimen; trim
+     any embedded catalog numbers and locality/collector tails; null a
+     value that is only a bare specimen number.
    - Diagnosis bullets are autapomorphies, not clade-shared traits;
      condense to 3–6; American English (e.g. armour→armor).
    - Spot-read the markdown if anything looks off.

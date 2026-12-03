@@ -35,8 +35,8 @@ apply gate. The set is:
   treats it as a distinct species.
 - **disputed** — a genuine no-consensus about this species' **own**
   validity. Not placement, age, or referred-material disagreements, and
-  not a single unadopted reassessment —
-  `feedback_disputed_status_criterion`.
+  not a single unadopted reassessment. See CONTRIBUTING.md,
+  "Taxonomic Disputes and Consensus".
 - **nomen dubium** — validly published, but the type material cannot
   currently diagnose it. It still gets a species block; the status
   carries the verdict.
@@ -44,7 +44,7 @@ apply gate. The set is:
   requirements.
 - **junior synonym of a species already in this genus** — no new block.
   The name goes in the senior species' `synonyms:` array at the
-  matching rank (`feedback_synonyms`), and the intake becomes that
+  matching rank, and the intake becomes that
   smaller edit. Say so and stop rather than adding a block.
 - **belongs to a different genus** — the recombination lands elsewhere.
   Stop and redirect to the correct genus, or to intake-genus if that
@@ -182,8 +182,7 @@ Stop and ask; do not extract from it.
 Grep the epithet rather than the full binomial: a paper that erects the
 species will often abbreviate the genus after first mention. And a zero
 on a 19th-century or OCR'd source proves nothing — ligatures and
-scanning noise defeat a literal grep
-(`feedback_search_traps_archaic_sources`); read a few lines instead.
+scanning noise defeat a literal grep; read a few lines instead.
 
 ### Then build the prompts
 
@@ -217,9 +216,8 @@ settles its validity is often neither the original description nor the
 recombining paper, and appears in no corpus bibliography.
 
 For each candidate: resolve it through Crossref or the reference store
-to a real citation — never from recall
-(`feedback_verify_against_corpus`); PaleoDB is the backup for pre-DOI
-work (`reference_paleodb_citation_lookup`). Confirm it is not already
+to a real citation — never from recall; PaleoDB is the backup for
+pre-DOI work. Confirm it is not already
 filed under a different key. Then add it to `papers-needed.md` under
 "Additional papers" as `- [ ]` with the DOI and one line on why.
 
@@ -285,8 +283,7 @@ genus pipeline:
 - **PBDB seed corrections.** The bootstrap copies whatever PBDB
   reports for the species: locality coordinates, formation, age
   range. These are routinely wrong or imprecise for newly-erected
-  species; correct against the paper before promoting —
-  `feedback_pbdb_species_seed`.
+  species; correct against the paper before promoting.
 - **Holotype institution.** Prefer the canonical abbreviation from
   `institutions.yaml`. Aliases in the registry should be resolved
   to the canonical key.
@@ -313,8 +310,7 @@ genus pipeline:
   update it to reflect the new species addition.
 - **American English** in prose fields; proper-noun institution
   names stay as-is.
-- **Verify every paper-attributed claim** against the corpus —
-  `feedback_verify_against_corpus`.
+- **Verify every paper-attributed claim** against the corpus.
 
 When polish is complete, show the user the diff between
 `genus-current.yml` and `genus-proposed.yml` (the new species block
@@ -412,7 +408,7 @@ bash .claude/skills/intake-species/close-issue.sh <Genus> <species> <issue> <com
 ```
 
 Verify the issue actually closed via `gh issue view <issue> --json
-state` — `feedback_verify_bulk_ops`.
+state`.
 
 Then ask the user whether to publish now. The Build workflow publishes
 `dist/` once a day at 05:00 UTC, so without a manual run the new
@@ -456,31 +452,27 @@ immediately pick up another species addition.
   `origin/main`, validate and push again. If the rebase has conflicts,
   stop and ask the user.
 
-## Memory-rule compliance
+## Rules at every gate
 
 Follow the project's persistent rules at every gate:
 
 - Never commit `dist/` — `CLAUDE.md`.
-- Treat each "Wait for the user" as a hard stop —
-  `feedback_skill_approval_gates`.
-- No markdown formatting in `notes:` reference fields —
-  `project_reference_conventions`.
+- Treat each "Wait for the user" as a hard stop.
+- No markdown formatting in `notes:` reference fields.
 - Verify every paper-attributed claim against the corpus when the
   paper exists in `$OPEN_PALEO_CORPUS/markdown/` — never cite
-  from general/Wikipedia recall — `feedback_verify_against_corpus`.
+  from general/Wikipedia recall.
 - PBDB-seeded fields are routinely wrong; correct against the
-  paper during step 4b polish — `feedback_pbdb_species_seed`.
+  paper during step 4b polish.
 - The seeded `status: valid` is a placeholder. Settle it at the apply
   gate from the verbatim quotes in `status-evidence.md`; apply never
   writes it — see **Outcomes**.
 - A `synonyms:` array records names that sink INTO this taxon, never
   the reverse. If a paper sinks this species into another, that belongs
-  in the status verdict, not in `synonyms:` —
-  `feedback_synonyms`.
+  in the status verdict, not in `synonyms:`.
 - Wikipedia article cache lives at
   `$OPEN_PALEO_WD_DIR/wikipedia/<Genus>.json` — read it before
-  falling back to WebFetch — `reference_wikipedia_cache`.
-- American English in prose fields — `feedback_american_english`.
+  falling back to WebFetch.
+- American English in prose fields — `CONTRIBUTING.md`.
 - Synonym entries match rank: binomials → species-level
-  `synonyms:` nested under the relevant species entry —
-  `feedback_synonyms`.
+  `synonyms:` nested under the relevant species entry.
