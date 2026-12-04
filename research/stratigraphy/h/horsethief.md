@@ -14,7 +14,7 @@
 - eberth2020a, p. 1232, Table 3: the TRB, in the member, is the "lowest position for base of Maastrichtian Stage", and the base of the Morrin Member the "highest position".
 
 **Ruled out.**
-- *Maastrichtian throughout, from the numbers.* On the ICS chart v2024/12 the numeric base of the Maastrichtian is 72.2 Ma, the member's interpolated base, so placing the member's ages on the chart would make it wholly Maastrichtian. Eberth and Kamo (2020) place the stage boundary inside the member, in its upper part, and a stated stage placement is carried over rather than re-derived from the numbers ([methods](../../methods.md)).
+- *Maastrichtian throughout, from the numbers.* On the ICS chart v2024/12 the numeric base of the Maastrichtian is 72.2 Ma, the member's interpolated base, so placing the member's ages on the chart would make it wholly Maastrichtian. Eberth and Kamo (2020) place the stage boundary inside the member, in its upper part, and a stated stage placement is carried over rather than re-derived from the numbers ([ages](../../../rules/ages.md)).
 
 **Open.** Where in the upper half the boundary lies. Eberth and Kamo (2020) cannot tell which of three normal subchrons in the section matches the one at the boundary elsewhere, and the section has no marine biostratigraphic marker to decide it. A marine biostratigraphic tie in the section, such as the ammonoid *B. baculus* they name, would settle it.
 

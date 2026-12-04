@@ -71,13 +71,12 @@ topics.
 
 ### Methods
 
-`research/methods.md` holds the general rules that decide record values and
-belong to no single record: how a maximum depositional age bears on stages, or
-when a dated number is re-placed on the current chart. Read it before working
-on any record. The house rules for contributors are in
-[CONTRIBUTING.md](../CONTRIBUTING.md), which governs where the two differ;
-`methods.md` holds only rules it does not state, and points to it, with worked
-cases, for those it does. A rule never lives in both. A rule entry takes this
+The rules on ages are in [rules/ages.md](../rules/ages.md). `research/methods.md`
+holds the other general rules that decide record values and belong to no single
+record, such as how a locality is named. Read both before working on any record.
+The house rules for contributors are in [CONTRIBUTING.md](../CONTRIBUTING.md),
+which governs where it and `methods.md` differ; `methods.md` holds only rules it
+does not state, and points to it, with worked cases, for those it does. A rule never lives in both. A rule entry takes this
 form:
 
 ```markdown

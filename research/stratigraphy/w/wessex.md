@@ -39,7 +39,7 @@
 
 **Ruled out.**
 - *Early Aptian for the Hypsilophodon Bed.* Galton (1974) offers it as a possibility ("might possibly be") after Hughes (1958), whose "just possibly" Lower Aptian for the top of the Wealden Marls the entry "What do the cited works say about the age of the Wessex?" rules out. Galton (2009) narrows the same author's dating to late Barremian, and Kerth and Hailwood (1988) place the base of the Aptian within the Vectis Formation above the Wessex (see the 2026-10-02 entry).
-- *Hauterivian for the Hypsilophodon Bed, from "~126 Ma" placed on the current chart.* The number is the 2004 time scale's figure for a stage Galton (2009) states, so the stage is carried over and the number is not re-placed ([methods](../../methods.md#rules-stated-in-contributingmd)).
+- *Hauterivian for the Hypsilophodon Bed, from "~126 Ma" placed on the current chart.* The number is the 2004 time scale's figure for a stage Galton (2009) states, so the stage is carried over and the number is not re-placed ([ages](../../../rules/ages.md)).
 - *Gale (2019) as the source of the bed numbers.* Pond and colleagues' own Fig. 1 caption and discussion give the scheme as Stewart's (1978), as every other work cited does.
 
 **Open.** Sweetman and Insole place the L5 exposure of their Fig. 7 "north-east of Chilton Chine" and that of their Fig. 9 "north-west of Chilton Chine", about 25 m south-east of the first; one of the two bearings is probably a slip, and their Fig. 2 map or Stewart's (1978) section would settle which. Neither reading changes the bed. The sorting of bones by flowing water in L9 rests on a personal communication. No source read dates the Hypsilophodon Bed by a method of its own: Galton's (1974) Barremian relays earlier works, among them Hughes (1958).
@@ -93,7 +93,7 @@
 
 Supersedes the Barremian these three beds carried until 2026-10-06.
 
-**Conclusion.** No. Every Barremian printed beside these beds belongs to the Wessex Formation, the base of its exposure, or a specimen, never to the bed itself, so each bed takes the formation's epoch and no stage (see [methods](../../methods.md#a-parent-units-range-repeated-for-a-child-unit-is-the-parents-statement)). The species from them keep the Barremian on statements about their own horizons. Governs `period: [Early Cretaceous]` and the absence of `stages` on L5, L9 and L11 of [Wessex](../../../stratigraphy/w/wessex.yml).
+**Conclusion.** No. Every Barremian printed beside these beds belongs to the Wessex Formation, the base of its exposure, or a specimen, never to the bed itself, so each bed takes the formation's epoch and no stage (see [ages](../../../rules/ages.md)). The species from them keep the Barremian on statements about their own horizons. Governs `period: [Early Cretaceous]` and the absence of `stages` on L5, L9 and L11 of [Wessex](../../../stratigraphy/w/wessex.yml).
 
 **Evidence.**
 - pond2023a, p. 6, Locality and horizon: "Plant debris bed L5 lies close to the base of the exposed Wessex Formation on the Island, which is thought to be earliest Barremian in age".

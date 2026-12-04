@@ -716,6 +716,11 @@ export const researchTopicDirectory = "topics";
 export const researchMethodsFile = "methods.md";
 
 /**
+ * Directory of the rules that decide record values, one file per subject.
+ */
+export const rulesDirectoryName = "rules";
+
+/**
  * Recursively finds all Markdown files in a directory tree.
  *
  * @param dir - The root directory to search.

@@ -6,7 +6,7 @@
 //
 // That is the record's own research file plus every other note that links to
 // the record or to its research file, the notes on the references it cites,
-// and a pointer to research/methods.md. With --references, regenerates each
+// and a pointer to rules/ and research/methods.md. With --references, regenerates each
 // named note's References section from the reference store instead:
 //
 //   npm run research -- --references research/topics/lago-pellegrini-quarries.md
@@ -22,6 +22,7 @@ import {
     findReferenceBucket,
     findResearchFile,
     researchMethodsFile,
+    rulesDirectoryName,
     splitResearchNote,
     createStoreFileLookup,
 } from "./utilities.ts";
@@ -118,7 +119,7 @@ function printNotes(recordArgument: string): number
 
     if (fs.existsSync(path.join(researchDirectory, researchMethodsFile)))
     {
-        console.log(`The general rules in research/${researchMethodsFile} apply to every record.`);
+        console.log(`The general rules in ${rulesDirectoryName}/ and research/${researchMethodsFile} apply to every record.`);
     }
 
     return 0;

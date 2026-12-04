@@ -11,6 +11,7 @@ import {
     recordFileFor,
     researchMethodsFile,
     researchTopicDirectory,
+    rulesDirectoryName,
     splitResearchNote,
 } from "../utilities.ts";
 import { makeRelativePath, checkError } from "./report.ts";
@@ -112,6 +113,34 @@ export function checkResearchNotes(context: ValidationContext): void
                 notePath,
                 "References sections do not match the ids cited, the ids listed under Other references, and the store; "
                 + `run npm run research -- --references ${makeRelativePath(notePath)}`);
+        }
+    }
+}
+
+/**
+ * Runs the "Rules" check: every rules file has a single title and links that
+ * resolve.
+ *
+ * @param context - The loaded data the checks read.
+ */
+export function checkRules(context: ValidationContext): void
+{
+    for (const rulesPath of findMarkdownFiles(path.join(context.root, rulesDirectoryName)))
+    {
+        const rules = fs.readFileSync(rulesPath, "utf8");
+        const titles = rules.match(/^# .*$/gm) ?? [];
+
+        if (!rules.startsWith("# ") || titles.length !== 1)
+        {
+            checkError("Rules", rulesPath, "must open with a single '# ' title");
+        }
+
+        for (const target of extractMarkdownLinkTargets(rules))
+        {
+            if (!fs.existsSync(path.resolve(path.dirname(rulesPath), target)))
+            {
+                checkError("Rules", rulesPath, `link '${target}' does not resolve`);
+            }
         }
     }
 }

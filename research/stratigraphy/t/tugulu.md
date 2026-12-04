@@ -41,7 +41,7 @@
 - zheng2023a, p. 769, Biostratigraphic Age for the Tugulu Group: the fossils give "an Aptian–Albian age for the Lianmuqin Formation", but "our isotopic age from the top of the Shengjinkou Formation indicates that the Lianmuqin Formation could have been deposited as early as the Valanginian. The Tugulu Group thus formed during the Early Cretaceous"; "the following age model for the group: the Qingshuihe Formation as Berriasian, the Hutubihe and Shengjinkou Formations as Valanginian, and the Lianmuqin Formation as Valanginian to Albian".
 
 **Ruled out.**
-- *The Valanginian floor as the formations' ages carried up to the group.* A parent is dated from its own sources, and a child's age is never a reason to widen it (see [methods](../../methods.md#rules-stated-in-contributingmd)). The Valanginian stands because Zheng and colleagues state the age model for the group itself, not because the group must admit the ages of the units inside it.
+- *The Valanginian floor as the formations' ages carried up to the group.* A parent is dated from its own sources, and a child's age is never a reason to widen it (see [ages](../../../rules/ages.md)). The Valanginian stands because Zheng and colleagues state the age model for the group itself, not because the group must admit the ages of the units inside it.
 
 **Open.** Whether the group takes the Berriasian. Zheng and colleagues' age model makes the Qingshuihe Berriasian, from earlier clam shrimp, ostracod and sporopollen work, and Dong's (1992) "Neocomian–Albian", as Tumanova (2018) relays it, also reaches into that stage; under the union rule either would add it. Dong (1992) and the Qingshuihe studies would show whether the Berriasian is a reading in its own right.
 

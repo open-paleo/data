@@ -36,7 +36,7 @@
 **Ruled out.**
 - *Upper Barremian–lower Aptian as Leanza and Hugo's (1997) dating.* Salgado and colleagues (2006) credit it to them in the type horizon line, but Leanza and Hugo (1997) date the formation upper Hauterivian and Barremian and give the member no stage (leanza1997a, p. 57); the wording matches the formation range of Leanza (2003).
 
-**Open.** Whether Salgado and colleagues' "Barremian-lower Aptian" dates the member or repeats the formation range, which would make it the parent's statement under the parent-range rule in methods.md. Leanza (2003) gives the member an Aptian age of its own by position, and Leanza and Hugo's (1995) chart sets all three members in the Barremian (see [Puesto Antigual](puesto-antigual.md)), so the Barremian–Aptian span stands on two readings either way.
+**Open.** Whether Salgado and colleagues' "Barremian-lower Aptian" dates the member or repeats the formation range, which would make it the parent's statement under the parent-range rule in [ages](../../../rules/ages.md). Leanza (2003) gives the member an Aptian age of its own by position, and Leanza and Hugo's (1995) chart sets all three members in the Barremian (see [Puesto Antigual](puesto-antigual.md)), so the Barremian–Aptian span stands on two readings either way.
 
 ## References
 

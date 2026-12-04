@@ -31,7 +31,7 @@
 - jia2022a, p. 3488: a "regional angular unconformity between the Upper Cretaceous Khok Kruat Formation and the Maha Sarakham Formation in the Nakhon Thai Basin" (translated), part of the argument that the remanence of the Nam Phong Formation is primary.
 
 **Ruled out.**
-- *Late Cretaceous.* Jia and colleagues' "Upper Cretaceous" (jia2022a, p. 3488) is a passing label in an argument about another formation's remanence; their stratigraphic summary gives only "Cretaceous" (p. 3483). A passing label is not a reading of the epoch (see [methods](../../methods.md)).
+- *Late Cretaceous.* Jia and colleagues' "Upper Cretaceous" (jia2022a, p. 3488) is a passing label in an argument about another formation's remanence; their stratigraphic summary gives only "Cretaceous" (p. 3483). A passing label is not a reading of the epoch (see [ages](../../../rules/ages.md)).
 
 **Open.** Whether the Barremian is a reading. Shibata and colleagues relay it from the magnetostratigraphy of the overlying Phu Thok Formation as "a possibility" and add that it gives "no direct information" on the Khok Kruat (shibata2011a, p. 970); an age for the overlying unit is a limit on the Khok Kruat, not an age for it. Reading Hasegawa and colleagues (2010) in full, for whether they place the Khok Kruat in the Barremian themselves, would settle it.
 

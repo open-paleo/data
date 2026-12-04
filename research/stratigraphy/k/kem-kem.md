@@ -18,7 +18,7 @@
 - evers2015a, p. 75, Taxonomic and formal considerations: the *Carcharodontosaurus saharicus* syntypes come "from the (?)Albian of the area around Timimoun, western Algeria".
 
 **Ruled out.**
-- *A Turonian top from Sereno and colleagues' "ca. 93" Ma.* The figure would fall in the Turonian on the ICS chart v2024/12, whose Turonian begins at 93.9 Ma, but the paper's reading is the elasmobranch Cenomanian, and the beds lie below a platform whose base is Late Cenomanian. A stated stage is carried over rather than re-placed from its number (see [methods](../../methods.md)).
+- *A Turonian top from Sereno and colleagues' "ca. 93" Ma.* The figure would fall in the Turonian on the ICS chart v2024/12, whose Turonian begins at 93.9 Ma, but the paper's reading is the elasmobranch Cenomanian, and the beds lie below a platform whose base is Late Cenomanian. A stated stage is carried over rather than re-placed from its number (see [ages](../../../rules/ages.md)).
 - *An Albian from Evers and colleagues (2015).* The Albian ages in the paper belong to Algerian localities, Gara Samani and Timimoun, not to the Kem Kem, which the paper dates Cenomanian. The group's Albian rests on Smyth and colleagues (2020), as the 2026-09-21 entry records.
 
 **Open.** Nothing beyond the Albian-or-Cenomanian question the dispute block records.

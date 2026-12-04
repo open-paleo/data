@@ -40,7 +40,7 @@
 - sereno1996a, p. 987: "Nine elasmobranch species strongly support a Cenomanian age for the deposit".
 
 **Ruled out.**
-- *Albian.* It enters only through the sentence on how the "Kem Kem beds" have been regarded, a spread of earlier readings that the same paper resolves to the Cenomanian on the elasmobranchs (ibrahim2020a, pp. 5, 52); a reported spread adds no stage of its own ([methods](../../methods.md)).
+- *Albian.* It enters only through the sentence on how the "Kem Kem beds" have been regarded, a spread of earlier readings that the same paper resolves to the Cenomanian on the elasmobranchs (ibrahim2020a, pp. 5, 52); a reported spread adds no stage of its own ([ages](../../../rules/ages.md)).
 - *The locality or the limestone member as this unit.* The name Gara Sbaa also denotes the locality and a member of the overlying limestone (ibrahim2020a, pp. 8, 48); neither is the formation.
 
 **Open.** Nothing.

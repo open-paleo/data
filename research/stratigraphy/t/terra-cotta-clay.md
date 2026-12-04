@@ -44,7 +44,7 @@
 - eaton1960a, p. 5: the *Silvisaurus* site "stands midway in the Terra Cotta clay member".
 
 **Ruled out.**
-- *Cenomanian only.* It rested on re-placing Hamilton's 97 Ma on the current chart; that number carries the Albian stage it was fitted to (see [methods](../../methods.md)).
+- *Cenomanian only.* It rested on re-placing Hamilton's 97 Ma on the current chart; that number carries the Albian stage it was fitted to (see [ages](../../../rules/ages.md)).
 - *A stage for Silvisaurus from Carpenter.* Carpenter and colleagues (1998) give "Albian: Hamilton, 1994" and Carpenter and colleagues (1999) "Early Cenomanian", each without placing the site within the member.
 
 **Open.** Where the *Silvisaurus* site lies among the palynostratigraphic units: no source cited here correlates its Ottawa County site.

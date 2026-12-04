@@ -17,7 +17,7 @@
 
 *2026-11-23*
 
-**Conclusion.** Albian to Cenomanian. Sprinkel and colleagues (2012) date the formation in northeastern Utah middle to late Albian from palynomorphs, among them marine dinoflagellate cysts in its basal mudstone and shale unit, and a bentonite in its middle carbonaceous interval gives 101.4 ± 0.4 Ma, older than the 100.5 Ma base of the Cenomanian, so the Albian stands on the current chart (see [methods](../../methods.md)). The same paper relays a Cenomanian Dakota to the south, on mollusks, radiometric ages and palynology, and Kirkland and colleagues (2016) give the formation's microvertebrate faunas elsewhere in Utah a "middle to late Cenomanian" age in their own voice. Eaton (1960) places the Kansas Dakota in the uppermost Lower Cretaceous. Governs `stages` and `period` on [Dakota](../../../stratigraphy/d/dakota.yml).
+**Conclusion.** Albian to Cenomanian. Sprinkel and colleagues (2012) date the formation in northeastern Utah middle to late Albian from palynomorphs, among them marine dinoflagellate cysts in its basal mudstone and shale unit, and a bentonite in its middle carbonaceous interval gives 101.4 ± 0.4 Ma, older than the 100.5 Ma base of the Cenomanian, so the Albian stands on the current chart (see [ages](../../../rules/ages.md)). The same paper relays a Cenomanian Dakota to the south, on mollusks, radiometric ages and palynology, and Kirkland and colleagues (2016) give the formation's microvertebrate faunas elsewhere in Utah a "middle to late Cenomanian" age in their own voice. Eaton (1960) places the Kansas Dakota in the uppermost Lower Cretaceous. Governs `stages` and `period` on [Dakota](../../../stratigraphy/d/dakota.yml).
 
 **Evidence.**
 - sprinkel2012a, p. 10: "The Dakota Formation yields middle to late Albian palynoflora in northeastern Utah", from samples in "the basal mudstone and shale unit" and "the carbonaceous shale unit".
@@ -31,7 +31,7 @@
 - eaton1960a, p. 5: the *Silvisaurus* site lies "about one third of the way up in the Dakota (now classified as uppermost Lower Cretaceous in the Kansas region)".
 
 **Ruled out.**
-- *A Turonian top.* Kirkland and colleagues (2016) give the Utah microvertebrate faunas "(95 to 93 Ma)", and on ICS chart v2024/12 the 93 Ma end falls just inside the Turonian, which begins at 93.9 Ma. The paper states the stage, "middle to late Cenomanian", and a stated stage is carried over rather than re-placed from its number (see [methods](../../methods.md)).
+- *A Turonian top.* Kirkland and colleagues (2016) give the Utah microvertebrate faunas "(95 to 93 Ma)", and on ICS chart v2024/12 the 93 Ma end falls just inside the Turonian, which begins at 93.9 Ma. The paper states the stage, "middle to late Cenomanian", and a stated stage is carried over rather than re-placed from its number (see [ages](../../../rules/ages.md)).
 - *A wholly Late Cretaceous formation.* Kirkland and colleagues (2016) call the Colorado Plateau strata above the Cedar Mountain "Upper Cretaceous and not Lower Cretaceous", but the same paper relays middle to late Albian palynomorphs from the base of the formation in northeastern Utah, which Sprinkel and colleagues (2012) report from their own samples with a 101.4 Ma bentonite above them.
 
 **Open.** Nothing.

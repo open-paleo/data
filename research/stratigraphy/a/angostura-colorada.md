@@ -4,7 +4,7 @@
 
 *2026-11-28*
 
-**Conclusion.** The name and an Upper Cretaceous age; the stages stand. Volkheimer gives the formation its type locality and type section and calls it "Cretácico superior". His "probably … pre-Maastrichtian" is a bracket between the Triassic–Jurassic volcanics below and the Maastrichtian Coli Toro, whose contact with it he observed away from the type locality, not an age. His own stratigraphic chart draws the formation in the Maastrichtian row, against his text; as the defining author's own table it is a reading ([methods](../../methods.md)), and it agrees with the Maastrichtian the entry holds. Governs the naming pointer and `stages` on [Angostura Colorada](../../../stratigraphy/a/angostura-colorada.yml), unchanged.
+**Conclusion.** The name and an Upper Cretaceous age; the stages stand. Volkheimer gives the formation its type locality and type section and calls it "Cretácico superior". His "probably … pre-Maastrichtian" is a bracket between the Triassic–Jurassic volcanics below and the Maastrichtian Coli Toro, whose contact with it he observed away from the type locality, not an age. His own stratigraphic chart draws the formation in the Maastrichtian row, against his text; as the defining author's own table it is a reading ([ages](../../../rules/ages.md)), and it agrees with the Maastrichtian the entry holds. Governs the naming pointer and `stages` on [Angostura Colorada](../../../stratigraphy/a/angostura-colorada.yml), unchanged.
 
 **Evidence.**
 - volkheimer1973a, p. 13: "de la Formación Angostura Colorada (Cretácico superior)" ["of the Angostura Colorada Formation (Upper Cretaceous)", translated].

@@ -20,7 +20,7 @@
 - aurell2016a, p. 160, section 6: "the use of the middle–upper Tithonian Villar del Arzobispo Formation should be restricted to an interval with a remarkably homogeneous thickness (140–170 m)".
 
 **Ruled out.**
-- *Valanginian to Aptian–Albian ages.* Campos-Soto and colleagues list these as earlier authors' assignments of the dinosaur-bearing record, several made under other formation names, and replace them with their own foraminiferal dates. A reported spread adds no stage (see [methods](../../methods.md)).
+- *Valanginian to Aptian–Albian ages.* Campos-Soto and colleagues list these as earlier authors' assignments of the dinosaur-bearing record, several made under other formation names, and replace them with their own foraminiferal dates. A reported spread adds no stage (see [ages](../../../rules/ages.md)).
 - *Tithonian–Berriasian only.* The reading of the 1990s dropped the Kimmeridgian, which Campos-Soto and colleagues report has since been shown at Benagéber and in the western Peñagolosa sub-basin.
 - *Middle–upper Tithonian only.* This is Aurell and colleagues' (2016) restricted unit, which the 2026-10-14 entry does not adopt.
 - *The top of the unit below Las Zabacheras.* Canudo and colleagues (2012) put the *Aragosaurus* site above a low-angle unconformity at the top of the unit, in the El Castellar Formation, and Aurell and colleagues (2016) put it in their Galve Formation. Campos-Soto and colleagues (2019), who logged Las Zabacheras afterwards, keep its beds in the unit in the broad sense, which the 2026-10-14 entry follows.

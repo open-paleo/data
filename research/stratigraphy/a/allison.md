@@ -15,7 +15,7 @@
 - mcdonald2021a, p. 5, Systematic paleontology: "Juans Lake Beds …, upper part of the Allison Member, Menefee Formation, approximately 120 meters below the overlying Cliff House Sandstone; middle Campanian, Upper Cretaceous, older than ~78.5 Ma based upon the occurrence of the ammonite index fossil Baculites perplexus in the overlying Cliff House Sandstone".
 
 **Ruled out.**
-- *Santonian for the Juans Lake Beds.* The "uppermost Santonian—middle Campanian" is the conversion of the whole Menefee Formation's 84.0–78.5 Ma span, a statement about the formation (see [methods](../../methods.md#a-parent-units-range-repeated-for-a-child-unit-is-the-parents-statement)). For the beds, all three papers give the Campanian.
+- *Santonian for the Juans Lake Beds.* The "uppermost Santonian—middle Campanian" is the conversion of the whole Menefee Formation's 84.0–78.5 Ma span, a statement about the formation (see [ages](../../../rules/ages.md)). For the beds, all three papers give the Campanian.
 
 **Open.** No radiometric date comes from the Juans Lake Beds themselves; the one Ar/Ar date is from near the top of the Menefee in the Gallina hogback, elsewhere in the basin. Whether the beds are early or middle Campanian is unresolved and does not change the stage.
 

@@ -27,7 +27,7 @@
 - rauhut2009a, p. 263: "Accepting a Jurassic age of the Tiouaren Formation, the fine-grained deposits of the Irhazer Group, including this formation ..., are thus consistent with a low rate of subsidence and deposition during the Jurassic".
 
 **Ruled out.**
-- *Lower Jurassic.* Remes and colleagues (2009) say only that it "cannot be excluded" because the group cannot be dated directly. That is a possibility left open, not a reading, and gives the group no Early Jurassic (see [Methods](../../methods.md)).
+- *Lower Jurassic.* Remes and colleagues (2009) say only that it "cannot be excluded" because the group cannot be dated directly. That is a possibility left open, not a reading, and gives the group no Early Jurassic (see [ages](../../../rules/ages.md)).
 - *Jurassic to "Neocomian".* Both papers report it as the traditional range, after Taquet (1976). Its Cretaceous part was the Early Cretaceous age then given to the Tiourarén at the top of the group, which Rauhut and López-Arbarello (2009) replaced with a pre-Kimmeridgian, probably late Middle Jurassic age.
 - *Early Cretaceous, after Greigert and Pougnet (1967).* It rests on conchostracans and unionid bivalves. Rauhut and López-Arbarello (2009) find the conchostracans consistent with anything from Middle Jurassic to Late Cretaceous and the invertebrates' biostratigraphic utility "questionable at best", and the beds that yielded them are most probably in the Tiourarén.
 

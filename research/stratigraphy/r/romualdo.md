@@ -38,7 +38,7 @@
 - delcourt2025a, p. 2, Introduction: "a world-famous Early Cretaceous (Aptian) fossil Konservat Lagerstätte that crops out along the margins of the Araripe Plateau", citing Arai and Assine (2020) among others; *Aratasaurus* "was recovered from the lower levels of that unit".
 
 **Ruled out.**
-- *Cenomanian.* Sues and colleagues (2002) say only that the member "could be as young as Cenomanian", after giving the Albian as probable. It is a possibility, not a reading, and adds no stage (see [methods](../../methods.md)).
+- *Cenomanian.* Sues and colleagues (2002) say only that the member "could be as young as Cenomanian", after giving the Albian as probable. It is a possibility, not a reading, and adds no stage (see [ages](../../../rules/ages.md)).
 
 **Open.** Whether the Albian stands against Arai and Assine's palynology, the question the Santana note's Open line leaves. Pons and colleagues (1990) are cited for the Albian of the concretion level by Naish and colleagues and by Sues and colleagues, and for the Aptian of the base by Sayão and colleagues; it has not been read here, and reading it would show whether it dates the base and the concretion level differently.
 

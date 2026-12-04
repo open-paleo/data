@@ -4,7 +4,7 @@
 
 *2026-11-23*
 
-**Conclusion.** Rogers and colleagues' (2007), in the same memoir. Krause and colleagues (2007) set aside the earlier Turonian to Campanian range and give the formation no age but Maastrichtian, citing "Rogers et al., this volume", the paleoenvironment chapter of the *Majungasaurus* memoir. Their statement relays that chapter rather than dating the formation independently, so it adds no reading beyond Rogers and colleagues' work (see [methods](../../methods.md), "Count each original statement of an age once"). The stage is unchanged. Governs `stages: [Maastrichtian]` on [Maevarano](../../../stratigraphy/m/maevarano.yml).
+**Conclusion.** Rogers and colleagues' (2007), in the same memoir. Krause and colleagues (2007) set aside the earlier Turonian to Campanian range and give the formation no age but Maastrichtian, citing "Rogers et al., this volume", the paleoenvironment chapter of the *Majungasaurus* memoir. Their statement relays that chapter rather than dating the formation independently, so it adds no reading beyond Rogers and colleagues' work (see [ages](../../../rules/ages.md), "List the statements"). The stage is unchanged. Governs `stages: [Maastrichtian]` on [Maevarano](../../../stratigraphy/m/maevarano.yml).
 
 **Evidence.**
 - krause2007a, p. 3: "there is no litho-, bio-, or magnetostratigraphic evidence to suggest anything other than a Maastrichtian age for the Maevarano Formation (Rogers et al., this volume)".

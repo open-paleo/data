@@ -17,7 +17,7 @@
 
 *2026-11-27*
 
-**Conclusion.** No; the stages stand, Oxfordian to Hauterivian. Bussert and colleagues (2009) commit to a range ending in the Hauterivian and name the Aptian only as a possible extension, which [methods](../../methods.md) excludes for stages as for epochs. Governs `stages` on [Tendaguru](../../../stratigraphy/t/tendaguru.yml), unchanged.
+**Conclusion.** No; the stages stand, Oxfordian to Hauterivian. Bussert and colleagues (2009) commit to a range ending in the Hauterivian and name the Aptian only as a possible extension, which [ages](../../../rules/ages.md) excludes for stages as for epochs. Governs `stages` on [Tendaguru](../../../stratigraphy/t/tendaguru.yml), unchanged.
 
 **Evidence.**
 - bussert2009a, p. 170: "The age of the Tendaguru Formation ranges at least from the middle Oxfordian to the Hauterivian or possibly Aptian".

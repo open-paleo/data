@@ -55,7 +55,7 @@ file together with the genus file when committing.
    reported to the local corpus, not in a GitHub issue.
 
    Run `npm run research -- genera/<Letter>/<Genus>.yml` and read the
-   output and `research/methods.md` before reviewing the extraction (the
+   output, `rules/` and `research/methods.md` before reviewing the extraction (the
    agent itself reads only the paper). A specimen note can show that the
    recorded number is a field number or that a compilation's form was
    rejected.

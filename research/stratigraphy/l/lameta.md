@@ -17,7 +17,7 @@
 
 *2026-11-28*
 
-**Conclusion.** Yes. Supersedes the two 2026-10-06 entries on the absence of stages. Under the [methods](../../methods.md) rule of 2026-10-13, a member or bed whose parent is dated to a single stage takes that stage, and the Lameta is Maastrichtian only. The records in both beds already carry the Maastrichtian. Governs `stages: [Maastrichtian]` on the Carnosaur Bed and the Sauropod Bed of [Lameta](../../../stratigraphy/l/lameta.yml).
+**Conclusion.** Yes. Supersedes the two 2026-10-06 entries on the absence of stages. Under the rule in [ages](../../../rules/ages.md), a member or bed whose parent is dated to a single stage takes that stage, and the Lameta is Maastrichtian only. The records in both beds already carry the Maastrichtian. Governs `stages: [Maastrichtian]` on the Carnosaur Bed and the Sauropod Bed of [Lameta](../../../stratigraphy/l/lameta.yml).
 
 **Evidence.** None.
 
@@ -42,7 +42,7 @@
 
 *2026-11-27*
 
-**Conclusion.** On the rules; the Maastrichtian stands. Confirms the 2026-11-23 entry's rulings and restates one ground. Chatterjee's (1978) "The lower limit may extend down to Santonian" names a stage only as a possible extension of his bound, which [methods](../../methods.md) now excludes for stages as for epochs. Huene and Matley (1933) date Pisdura by correlation with the Madagascan beds that Depéret and Lemoine dated, the age of a correlative unit, and take Bara Simla to be "a little older", supported by an "age not high in the Upper Cretaceous" from its fauna's grade, a bound; their Turonian and lowest Senonian rest on these, not on the later work that the 2026-11-23 entry cites against them. Governs `stages` on [Lameta](../../../stratigraphy/l/lameta.yml), unchanged.
+**Conclusion.** On the rules; the Maastrichtian stands. Confirms the 2026-11-23 entry's rulings and restates one ground. Chatterjee's (1978) "The lower limit may extend down to Santonian" names a stage only as a possible extension of his bound, which [ages](../../../rules/ages.md) now excludes for stages as for epochs. Huene and Matley (1933) date Pisdura by correlation with the Madagascan beds that Depéret and Lemoine dated, the age of a correlative unit, and take Bara Simla to be "a little older", supported by an "age not high in the Upper Cretaceous" from its fauna's grade, a bound; their Turonian and lowest Senonian rest on these, not on the later work that the 2026-11-23 entry cites against them. Governs `stages` on [Lameta](../../../stratigraphy/l/lameta.yml), unchanged.
 
 **Evidence.**
 - chatterjee1978a, p. 571: "The lower limit may extend down to Santonian as the megalosaur is highly advanced and the tyrannosaur is highly primitive."
@@ -84,7 +84,7 @@
 
 Supersedes the Maastrichtian the Carnosaur Bed carried until 2026-10-06, and settles the question the Sauropod Bed entry below left open.
 
-**Conclusion.** No. Carrano and Sampson's (2008) Maastrichtian follows "Lameta Formation" in their occurrence line, and the Matley (1921) they credit gives no Maastrichtian: he dates only the Lameta as a whole, as Albian or Cenomanian. So the bed takes the Lameta's epoch and no stage (see [methods](../../methods.md#a-parent-units-range-repeated-for-a-child-unit-is-the-parents-statement)). The eight taxa from the bed keep the Maastrichtian, the Lameta's whole range. The name is Huene and Matley's (1933), not Matley's (1921). Governs `period: [Late Cretaceous]` and the absence of `stages` on the Carnosaur Bed of [Lameta](../../../stratigraphy/l/lameta.yml).
+**Conclusion.** No. Carrano and Sampson's (2008) Maastrichtian follows "Lameta Formation" in their occurrence line, and the Matley (1921) they credit gives no Maastrichtian: he dates only the Lameta as a whole, as Albian or Cenomanian. So the bed takes the Lameta's epoch and no stage (see [ages](../../../rules/ages.md)). The eight taxa from the bed keep the Maastrichtian, the Lameta's whole range. The name is Huene and Matley's (1933), not Matley's (1921). Governs `period: [Late Cretaceous]` and the absence of `stages` on the Carnosaur Bed of [Lameta](../../../stratigraphy/l/lameta.yml).
 
 **Evidence.**
 - carrano2008a, p. 195, Occurrence: "Bara Simla Hill, Jabalpur, Madhya Pradesh, India; 'Carnosaur Bed', 'infratrappean beds' of the Lameta Formation; Maastrichtian, Late Cretaceous (Matley 1921)"; and the specimens "derived from a single layer in the formation, termed the 'Carnosaur Bed' (Matley 1921)".

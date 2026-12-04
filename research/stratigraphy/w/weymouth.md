@@ -15,7 +15,7 @@
 - barron2012a, p. 96, Table 6: the Weymouth Member against the "MARIAE" and "CORDATUM (part)" zones of the "EARLY/LOWER OXFORDIAN (part)"; the late Callovian Lamberti Zone falls in the Stewartby Member below.
 
 **Ruled out.**
-- *A Callovian age for the member, from Cox and colleagues (1992).* Their "Callovian-Oxfordian" is the Oxford Clay Formation's range; the paper gives the member no age of its own, and a parent's range does not date a child (see [Methods](../../methods.md)). Barron and colleagues' table puts the Callovian zones in the Peterborough and Stewartby Members.
+- *A Callovian age for the member, from Cox and colleagues (1992).* Their "Callovian-Oxfordian" is the Oxford Clay Formation's range; the paper gives the member no age of its own, and a parent's range does not date a child (see [ages](../../../rules/ages.md)). Barron and colleagues' table puts the Callovian zones in the Peterborough and Stewartby Members.
 
 **Open.** Nothing.
 

@@ -62,7 +62,7 @@
 - pittman2020c, p. 50: "IVPP V22530 is from the younger Aptian-Albian Bayan Gobi Formation of Nei Mongol, northern China (Pittman et al., 2015)"; p. 45, Table 3: "Bayan Gobi Formation … Early … Aptian-Albian".
 
 **Ruled out.**
-- *Barremian, from the 125 Ma endpoint.* On the current chart 125 Ma falls 0.77 Myr above the base of the Barremian (125.77 Ma), so a plain conversion yields Barremian, Aptian and Albian. The appendix is not a measurement: its ranges recur as fixed pairs, among them "(83.6–72.1 Ma)", "(72.1–66.0 Ma)" and "(129.4–125 Ma)" (pp. 151–157), and 100.5, 83.6, 72.1 and 66.0 are stage bases. Reading 125 as the base of the Aptian on the chart the chapter used is our inference; the volume's own stage, Aptian–Albian, is what the range stands for. A stated stage is carried over ([CONTRIBUTING](../../../CONTRIBUTING.md#reading-ages-on-the-chart)).
+- *Barremian, from the 125 Ma endpoint.* On the current chart 125 Ma falls 0.77 Myr above the base of the Barremian (125.77 Ma), so a plain conversion yields Barremian, Aptian and Albian. The appendix is not a measurement: its ranges recur as fixed pairs, among them "(83.6–72.1 Ma)", "(72.1–66.0 Ma)" and "(129.4–125 Ma)" (pp. 151–157), and 100.5, 83.6, 72.1 and 66.0 are stage bases. Reading 125 as the base of the Aptian on the chart the chapter used is our inference; the volume's own stage, Aptian–Albian, is what the range stands for. A stated stage is carried over ([ages](../../../rules/ages.md)).
 
 **Open.** Nothing.
 

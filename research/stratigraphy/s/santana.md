@@ -12,7 +12,7 @@
 - kellner2011b, p. 104: "the Albian Romualdo Formation of the Santana Group".
 
 **Ruled out.**
-- *Aptian–Albian for the group.* A child is checked against its parent, not used to widen it ([CONTRIBUTING](../../../CONTRIBUTING.md#age-period-and-stages)).
+- *Aptian–Albian for the group.* A child is checked against its parent, not used to widen it ([ages](../../../rules/ages.md)).
 - *Arai and Assine extending the Romualdo into the Albian.* The record's earlier note had this backwards; they report the extension and conclude Aptian.
 
 **Open.** The Romualdo's Albian against its group's Aptian: Kellner and colleagues (2011) and the Romualdo's older literature date it Albian, while Arai and Assine find the whole group Aptian on palynology.

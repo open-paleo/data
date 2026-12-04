@@ -12,7 +12,7 @@
 - ji2005a, p. 198: "The associated fossils are some common elements of the Jehol Biota".
 
 **Ruled out.**
-- *Late Jurassic in `period`.* Ji and colleagues (2005) relay the Late Jurassic as one of two earlier opinions and adopt neither; under the rule on reported spreads in methods.md, an opinion relayed this way adds a stage or epoch only once traced to its original.
+- *Late Jurassic in `period`.* Ji and colleagues (2005) relay the Late Jurassic as one of two earlier opinions and adopt neither; under the rule on reported spreads in [ages](../../../rules/ages.md), an opinion relayed this way adds a stage or epoch only once traced to its original.
 
 **Open.** Nothing.
 

@@ -24,7 +24,7 @@
 
 **Ruled out.**
 - *Late Jurassic, or "Upper Jurassic or Lower Cretaceous".* Chen and colleagues (1998) report a suggestion from the primitive birds that the beds could be Tithonian, conclude only that they are probably younger than the Solnhofen, and hedge the horizon line across the two periods, while their text favors the Early Cretaceous. The "older ages" they mention are earlier radiometric results that the Ar-Ar and U-Pb dates supersede (see the Yixian note).
-- *128–122 Ma as the member's age.* Wang and colleagues' (2001) dates are a lava below member 3 and a diabase that cuts it: a floor and a ceiling, which license no stage (see [methods](../../methods.md)). The paper itself reads the diabase only as a minimum for the vertebrates.
+- *128–122 Ma as the member's age.* Wang and colleagues' (2001) dates are a lava below member 3 and a diabase that cuts it: a floor and a ceiling, which license no stage (see [ages](../../../rules/ages.md)). The paper itself reads the diabase only as a minimum for the vertebrates.
 - *Bed 8 alone as the Jianshangou.* This is the narrow use of Wang and colleagues (1998). The formal member of Wang and colleagues (2016) is the broad interval, so Sihetun bed 6 and its dates belong to it.
 
 **Open.** Wang and colleagues (2001) list *Zhangheotherium quinquecuspidens* among the fossils of bed 6 (p. 666), where Wang and colleagues (1998) put its holotype in bed 8 at Jianshangou (p. 92). Both beds lie in the member, so the unit is unaffected, but a horizon given as one of the two beds should be checked against the other paper.

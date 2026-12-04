@@ -21,7 +21,7 @@
 
 **Ruled out.**
 - *Ladinian.* Colbert (1970) sets out the case for it from the cynodonts and pseudosuchians (p. 34) and then places the fauna in the Carnian (p. 36). None of the later works cited gives the member a Ladinian age.
-- *Middle Triassic from Da Rosa and Faccini (2005).* Their "Middle to Late Triassic" is the age of the Rosário do Sul Group deposits they map, taken as a whole. A parent unit's range repeated for a child unit is the parent's statement, not a dating of the member (see [methods](../../methods.md)).
+- *Middle Triassic from Da Rosa and Faccini (2005).* Their "Middle to Late Triassic" is the age of the Rosário do Sul Group deposits they map, taken as a whole. A parent unit's range repeated for a child unit is the parent's statement, not a dating of the member (see [ages](../../../rules/ages.md)).
 
 **Open.** The base of the member is not dated directly. The 233.23 Ma maximum comes from 5 m below its top, and the lower part at Cerro da Alemoa is dated only through the *Hyperodapedon* Assemblage Zone. Da Rosa's (2005) dissertation and Da Rosa (2015), which Marsola and colleagues follow for the floodplain levels, have not been read.
 

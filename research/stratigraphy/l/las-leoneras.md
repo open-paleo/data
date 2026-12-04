@@ -32,7 +32,7 @@
 - cúneo2013a, p. 1274, Concluding remarks: "The results indicate a Sinemurian to Pliensbachian age for the Las Leoneras Formation and its equivalents".
 
 **Ruled out.**
-- *Late Triassic.* Pol and colleagues (2011) say only that it "cannot be completely ruled out at the moment", because the formation has no well-defined lower limit. That is a possibility, not a reading, and it adds no epoch under the rule on epochs in `period` in [methods](../../methods.md). Cúneo and colleagues (2013) later date a tuff within the formation to the Pliensbachian and place its base in the latest Sinemurian.
+- *Late Triassic.* Pol and colleagues (2011) say only that it "cannot be completely ruled out at the moment", because the formation has no well-defined lower limit. That is a possibility, not a reading, and it adds no epoch under the rule on epochs in `period` in [ages](../../../rules/ages.md). Cúneo and colleagues (2013) later date a tuff within the formation to the Pliensbachian and place its base in the latest Sinemurian.
 
 **Open.** The Toarcian in `stages` rests on the "Pliensbachian–Toarcian" and "Upper Sinemurian–Toarcian" readings that Pol and colleagues (2011) relay from Figari and Courtade (1993) and Page and colleagues (1999). Cúneo and colleagues (2013) date the formation Sinemurian to Pliensbachian and the overlying Lonco Trapial Pliensbachian–Toarcian. Reading the two relayed works would show whether either is an original dating that carries the Toarcian.
 

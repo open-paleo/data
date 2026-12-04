@@ -24,7 +24,7 @@
 - smith2007a, p. 659: "*Dicroidium odontopteroides* in the Falla Formation 300 meters below the vertebrate bearing layers of the Hanson Formation"; pollen and spore assemblages "provide an upper bound of Carnian–Norian (Late Triassic) for the base of the Hanson Formation"; "A radiometric date of 177±2 Ma of the overlying Prebble Formation and Kirkpatrick Basalt" "gives a lower bound of Aalenian (earliest Middle Jurassic) for the top of the Hanson Formation"; "the lower part of the Hanson Formation, which includes the vertebrate-bearing horizons, is probably middle Early Jurassic".
 
 **Ruled out.**
-- *Late Triassic or Middle Jurassic stages from the bracket.* The Carnian–Norian and the Aalenian are bounds set by units below and above the formation, not ages of the formation itself, and a bound licenses no stage (see [methods](../../methods.md), "A maximum depositional age, or a lava flow above or below, is a limit, not an age").
+- *Late Triassic or Middle Jurassic stages from the bracket.* The Carnian–Norian and the Aalenian are bounds set by units below and above the formation, not ages of the formation itself, and a bound licenses no stage (see [ages](../../../rules/ages.md), "Ages and limits").
 
 **Open.** Nothing.
 

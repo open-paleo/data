@@ -29,7 +29,7 @@
 
 *2026-11-28*
 
-**Conclusion.** No; the Carnian stays out. Answers the 2026-11-23 entry's Open line. Müller and colleagues, writing on the Mid-Norwegian shelf, give the Fleming Fjord's base no stage in their text; the only Carnian placement is their idealized chronostratigraphic chart, whose East Greenland column they base on Clemmensen (1980), Surlyk (1990), Seidler (2000) and Stemmerik (2001). Their Carnian correlation of the Edderfugledal Member with a Norwegian unit rests on facies. A chart relayed from other works is not a reading ([methods](../../methods.md)). Governs `stages: [Norian, Rhaetian]` on [Fleming Fjord](../../../stratigraphy/f/fleming-fjord.yml), unchanged.
+**Conclusion.** No; the Carnian stays out. Answers the 2026-11-23 entry's Open line. Müller and colleagues, writing on the Mid-Norwegian shelf, give the Fleming Fjord's base no stage in their text; the only Carnian placement is their idealized chronostratigraphic chart, whose East Greenland column they base on Clemmensen (1980), Surlyk (1990), Seidler (2000) and Stemmerik (2001). Their Carnian correlation of the Edderfugledal Member with a Norwegian unit rests on facies. A chart relayed from other works is not a reading ([ages](../../../rules/ages.md)). Governs `stages: [Norian, Rhaetian]` on [Fleming Fjord](../../../stratigraphy/f/fleming-fjord.yml), unchanged.
 
 **Evidence.**
 - müller2005a, p. 169, Fig. 2 caption: "Chronostratigraphy in East Greenland is based on the work of Clemmensen (1980), Surlyk (1990), Seidler (2000b) and Stemmerik (2001)."

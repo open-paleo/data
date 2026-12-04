@@ -54,7 +54,7 @@
 - villanueva-amadoz2014a, p. 109: Benammi and colleagues (2005) found hadrosaur remains "in the same stratigraphic column (La Barranca de los Bonetes) where the aforementioned palynological samples were collected", which "attributed these deposits to the Late Cretaceous in a broad sense"; the association "was restudied in greater detail by Benammi et al. (2005)" (translated).
 
 **Ruled out.**
-- *A late Santonian age for the base, from the 84 Ma flow.* Martini and colleagues give the flow as "a possible maximum age", and a lava flow in the basal beds is a limit, not an age, under the rule in [methods](../../methods.md).
+- *A late Santonian age for the base, from the 84 Ma flow.* Martini and colleagues give the flow as "a possible maximum age", and a lava flow in the basal beds is a limit, not an age, under the rule in [ages](../../../rules/ages.md).
 
 **Open.** Which stages the formation takes. Its Santonian rests on Ramírez-Velasco (2022), who gives the *Huehuecanauhtlus* horizon as "from the Late Santonian" after Ramírez-Velasco and colleagues (2012); that paper assigns the horizon to an unnamed formation and takes the Santonian from radiometric data and magnetostratigraphy it cites rather than reports. Neither the Maastrichtian of the lower part nor the Paleocene or earliest Eocene of the upper part that Martini and colleagues give is among the formation's stages. The primary report of the hadrosaur remains and the restudied pollen at La Barranca de los Bonetes, Benammi and colleagues (2005), bears on both questions.
 

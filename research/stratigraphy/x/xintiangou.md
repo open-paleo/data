@@ -12,7 +12,7 @@
 - li2011a, p. 28: "leaving an Aalenian–Bajocian time for the underlying, Middle Jurassic Xintiangou Formation".
 
 **Ruled out.**
-- *Bajocian from the 170 Ma end of Li and colleagues' (2021) dating.* On the ICS chart v2024/12 the base of the Bajocian is 170.9 Ma, so 170 Ma falls in the Bajocian, but the paper states the span as Aalenian–Toarcian, and a stated stage is carried over rather than re-placed from its number ([methods](../../methods.md)).
+- *Bajocian from the 170 Ma end of Li and colleagues' (2021) dating.* On the ICS chart v2024/12 the base of the Bajocian is 170.9 Ma, so 170 Ma falls in the Bajocian, but the paper states the span as Aalenian–Toarcian, and a stated stage is carried over rather than re-placed from its number ([ages](../../../rules/ages.md)).
 
 **Open.** The radiometric range. Li and colleagues (2021) call their U-Pb dating preliminary and say that "More U-Pb dating work is being done"; a published dating with its samples and data would settle the span.
 

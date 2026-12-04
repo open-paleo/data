@@ -44,7 +44,7 @@
 - weishampel2004a, p. 367: "Cambridge Greensand (Cambridgeshire), England", "late Albian"; jones2026a, p. 398: "Early Cretaceous, Albian".
 
 **Ruled out.**
-- *Cenomanian.* It is the Cambridge Greensand's own age. A type reworked from older beds takes the age of those beds (see [methods](../../methods.md)), and the Gault alternative is Albian outright.
+- *Cenomanian.* It is the Cambridge Greensand's own age. A type reworked from older beds takes the age of those beds (see [ages](../../../rules/ages.md)), and the Gault alternative is Albian outright.
 
 **Open.** Pereda-Suberbiola and Barrett's "Upper Albian" cites Rawson and colleagues (1978) together with a personal communication. Which of the two units yielded the syntypes is open (see the entry above on the group).
 

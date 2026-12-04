@@ -49,7 +49,7 @@
 - foth2025a, p. 19: the Altmühltal Formation "begins with the latest Kimmeridgian".
 
 **Ruled out.**
-- *Leaving Holtz's reading out because it hedges at a boundary.* CONTRIBUTING ([Age](../../../CONTRIBUTING.md#age-period-and-stages)) has an undecided dating contribute every alternative it allows.
+- *Leaving Holtz's reading out because it hedges at a boundary.* The rule on ages ([ages](../../../rules/ages.md)) has an undecided dating contribute every alternative it allows.
 
 **Open.** Nothing.
 

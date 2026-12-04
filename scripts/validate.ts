@@ -71,6 +71,7 @@ import {
 } from "./validate/references.ts";
 import {
     checkResearchNotes,
+    checkRules,
 } from "./validate/research.ts";
 import {
     checkCatalogNumberShape,
@@ -160,6 +161,7 @@ const checks: Array<[string, (context: ValidationContext) => void]> = [
     ["Markup in text", checkMarkupInText],
     ["Comment-eaten scalars", checkCommentEatenScalars],
     ["Research notes", checkResearchNotes],
+    ["Rules", checkRules],
 ];
 
 for (const [name, run] of checks)

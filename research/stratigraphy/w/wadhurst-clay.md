@@ -4,7 +4,7 @@
 
 *2026-11-23*
 
-**Conclusion.** Valanginian. Galton (2009) gives the Hastings Beds in descending order as the Upper Tunbridge Wells Sands, Grinstead Clay, Lower Tunbridge Wells Sands, Wadhurst Clay and Ashdown Beds, and dates the Wadhurst Clay of East Sussex to "~137 Ma (middle Valanginian)". The paper takes its dates from Ogg and colleagues' (2004) Cretaceous chapter of the 2004 time scale and from Walker and Geissman (2009). The stated middle Valanginian is the reading, and it is carried over (see [methods](../../methods.md), "A stated stage is carried over; a bare number is placed on the current chart"). Governs `stages: [Valanginian]` on [Wadhurst Clay](../../../stratigraphy/w/wadhurst-clay.yml).
+**Conclusion.** Valanginian. Galton (2009) gives the Hastings Beds in descending order as the Upper Tunbridge Wells Sands, Grinstead Clay, Lower Tunbridge Wells Sands, Wadhurst Clay and Ashdown Beds, and dates the Wadhurst Clay of East Sussex to "~137 Ma (middle Valanginian)". The paper takes its dates from Ogg and colleagues' (2004) Cretaceous chapter of the 2004 time scale and from Walker and Geissman (2009). The stated middle Valanginian is the reading, and it is carried over (see [ages](../../../rules/ages.md), "Which stages does a reading give?"). Governs `stages: [Valanginian]` on [Wadhurst Clay](../../../stratigraphy/w/wadhurst-clay.yml).
 
 **Evidence.**
 - galton2009a, p. 213: "Hastings Beds : in descending order the Upper Tunbridge Wells Sands, Grinstead Clay, Lower Tunbridge Wells Sands, Wadhurst Clay, Ashdown Beds"; "dates from Ogg et al., 2005 ; Walker & Geissman, 2009".

@@ -73,7 +73,7 @@
 
 **Ruled out.** Nothing.
 
-**Open.** Whether the late Hauterivian stands. Leanza (2003), an author of the 1995 and 1997 dating, gives the unconformity at the base of the formation "an intra-Barremian value, it being probable that the late upper Hauterivian and the early Barremian had no sedimentary records in this region" (leanza2003a, p. 20, translated). Read as the author narrowing his own earlier dating, that would move the Hauterivian out of the stages under the rule on counting each original statement once in [methods](../../methods.md). The other source of a Hauterivian, the correlation with the upper Agrio Formation that Salgado and colleagues report, has not been read.
+**Open.** Whether the late Hauterivian stands. Leanza (2003), an author of the 1995 and 1997 dating, gives the unconformity at the base of the formation "an intra-Barremian value, it being probable that the late upper Hauterivian and the early Barremian had no sedimentary records in this region" (leanza2003a, p. 20, translated). Read as the author narrowing his own earlier dating, that would move the Hauterivian out of the stages under the rule on counting each original statement once in [ages](../../../rules/ages.md). The other source of a Hauterivian, the correlation with the upper Agrio Formation that Salgado and colleagues report, has not been read.
 
 ## References
 

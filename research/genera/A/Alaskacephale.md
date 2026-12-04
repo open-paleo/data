@@ -12,7 +12,7 @@
 - jones2026a, p. 413: "Prince Creek Fm., Alaska USA Late Cretaceous, Campanian".
 
 **Ruled out.**
-- *Late Campanian.* Gangloff and colleagues looked the stage up on the chart of their day, and Sullivan (2006) and Jones (2026) repeat it. The numbers the label rests on fall in the Maastrichtian on the current chart, so the number governs ([CONTRIBUTING](../../../CONTRIBUTING.md#reading-ages-on-the-chart)).
+- *Late Campanian.* Gangloff and colleagues looked the stage up on the chart of their day, and Sullivan (2006) and Jones (2026) repeat it. The numbers the label rests on fall in the Maastrichtian on the current chart, so the number governs ([ages](../../../rules/ages.md)).
 
 **Open.** The holotype was found as talus, and the dates come from the bone beds 4 river km away. Giving the squamosal the bone beds' age is the describing paper's inference.
 
