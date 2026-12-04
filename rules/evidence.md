@@ -17,7 +17,7 @@ These rules decide what each kind of source can support, in every field a source
 
 ## Reference works
 
-Reference works are lexicons, encyclopedias, catalogues, distribution chapters (such as the chapter in *The Dinosauria*) and tables that compile occurrences.
+Reference works are lexicons, encyclopedias, catalogues, distribution chapters (such as the chapter in *The Dinosauria*) and tables that compile occurrences. A geological time-scale chapter is a reference work. Use the chapter to convert a regional stage, as the [ages](ages.md#5-which-stages-does-a-reading-give) rules say. A framework report or a formal definition is not a reference work for the units that the report defines or revises, even if a lexicon is based on the report. Case: the [Inferior Oolite](../stratigraphy/i/inferior-oolite.yml).
 
 - Use a reference work to check a reading and to find the literature behind the reading. A reference work does not carry a value that no primary source gives.
 - A stage or epoch that only a reference work gives is not recorded, even when the stage or epoch adjoins a range that primary sources give.
