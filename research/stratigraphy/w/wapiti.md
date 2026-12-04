@@ -34,7 +34,7 @@
 
 **Ruled out.** Nothing.
 
-**Open.** The Maastrichtian rests on passing labels, and the Late Campanian of the Pipestone Creek section on a date relayed as a personal communication and on unpublished palynology, which under the rule on personal communications in [methods](../../methods.md) are not published determinations. Fanti and Catuneanu (2009), the stratigraphy of the formation that Bell and Currie cite for its units and their ages, has not been read and would settle both.
+**Open.** The Maastrichtian rests on passing labels, and the Late Campanian of the Pipestone Creek section on a date relayed as a personal communication and on unpublished palynology, which under the rule on personal communications in [evidence](../../../rules/evidence.md) are not published determinations. Fanti and Catuneanu (2009), the stratigraphy of the formation that Bell and Currie cite for its units and their ages, has not been read and would settle both.
 
 ## References
 

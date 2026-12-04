@@ -71,7 +71,7 @@ topics.
 
 ### Methods
 
-The rules on ages are in [rules/ages.md](../rules/ages.md). `research/methods.md`
+The rules on ages and evidence are in [rules/](../rules/README.md). `research/methods.md`
 holds the other general rules that decide record values and belong to no single
 record, such as how a locality is named. Read both before working on any record.
 The house rules for contributors are in [CONTRIBUTING.md](../CONTRIBUTING.md),

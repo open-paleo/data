@@ -17,7 +17,7 @@
 **Ruled out.**
 - *A disagreement about the formation's top.* Lerbekmo and Braman's Whitemud Formation and Eberth and Braman's Whitemud Member are the same beds placed outside or inside the formation.
 - *33n for the thick normal interval low in the formation at Drumheller.* The reading of Lerbekmo and Coulter (1985), which Lerbekmo and Braman (2002) replace with 32n on the correlation of the Dorothy section with the Cypress Hills.
-- *The 73.2 Ma Rb/Sr date as an age of the formation.* It comes from the Dorothy Bentonite in the upper Bearpaw Formation, below the Horseshoe Canyon, so it limits the formation from below at most. It is unpublished data given without an uncertainty, which by analogy with the rule on personal communications carries no reading of its own (see [methods](../../methods.md)). On the ICS chart v2024/12, whose Maastrichtian begins at 72.2 Ma, the figure is Campanian, 1.0 Myr below the base of the Maastrichtian. The 79.34 Ma is a date from Wyoming for the base of chron 33n, used to scale the chron, not a date of this formation.
+- *The 73.2 Ma Rb/Sr date as an age of the formation.* It comes from the Dorothy Bentonite in the upper Bearpaw Formation, below the Horseshoe Canyon, so it limits the formation from below at most. It is unpublished data given without an uncertainty, which by analogy with the rule on personal communications carries no reading of its own (see [evidence](../../../rules/evidence.md)). On the ICS chart v2024/12, whose Maastrichtian begins at 72.2 Ma, the figure is Campanian, 1.0 Myr below the base of the Maastrichtian. The 79.34 Ma is a date from Wyoming for the base of chron 33n, used to scale the chron, not a date of this formation.
 
 **Open.** Nothing.
 

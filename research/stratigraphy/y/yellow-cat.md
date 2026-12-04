@@ -65,7 +65,7 @@
 
 **Ruled out.**
 - *Aptian from the 120 Ma end of Kirkland and Madsen's range.* On the ICS chart v2024/12 (Aptian base 121.4 Ma) 120 Ma is Aptian, but the number is attached to a faunal, pollen and charophyte correlation rather than measured. CONTRIBUTING places a bare number on the current chart only when the number is the measurement. The paper's own chart queries the Aptian, and a query adds no stage.
-- *Aptian from Mori's "Early Aptian".* The ages are maxima, which are limits rather than ages, and they are Barremian on the current chart except at the very top of the bracket. Mori's work is also a thesis, which never carries a value alone (research/methods.md).
+- *Aptian from Mori's "Early Aptian".* The ages are maxima, which are limits rather than ages, and they are Barremian on the current chart except at the very top of the bracket. Mori's work is also a thesis, which never carries a value alone ([evidence](../../../rules/evidence.md)).
 
 **Open.** Nothing.
 

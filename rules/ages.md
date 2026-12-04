@@ -14,7 +14,7 @@ These rules decide `period`, `stages` and `dispute` on units, and `period` (epoc
 - Trace each statement to the original source and count each original once. A relayed statement adds nothing to the original reading. Case: the twelve Albian statements for *Jiangshanosaurus* all descend from one Rb-Sr date ([note](../research/genera/J/Jiangshanosaurus.md)).
 - **Second-hand ages.** If a paper reports a date or a stage from someone else's work, read the original work before the date or stage counts. Until then, the note can mention the age as reported. An age with only a citation behind the age is reported. An age the authors argue for, on evidence the authors discuss, is the authors' own.
 - **Reported spreads.** "Has been reported to range from…" lists other authors' endpoints. Trace each endpoint to the original work before the endpoint adds a stage. Case: the [Djadokhta](../research/stratigraphy/d/djadokhta.md)'s "Cenomanian to Early Maastrichtian" lists earlier views, and the same paper determines a Campanian age.
-- What a thesis, a personal communication, a reference work, an edited book or a slip can support is decided by the rules on evidence in [methods](../research/methods.md).
+- What a thesis, a personal communication, a reference work, an edited book or a slip can support is decided by the rules in [evidence](evidence.md).
 
 ## 2. Which statements date the unit?
 

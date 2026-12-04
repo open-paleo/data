@@ -33,7 +33,7 @@
 **Ruled out.**
 - *The Albian from Wagstaff and McEwen Mason (1989).* Their Albian belongs to the Otway Group localities; the Wonthaggi is a Strzelecki Group unit.
 - *Wagstaff and McEwen Mason (1989) as naming the formation.* "Wonthaggi" appears in the paper only in the spore epithet *Foraminisporis wonthaggiensis*, in the zone definitions and a range chart.
-- *Herne and colleagues' (2019) late Barremian as a published determination.* It comes from "renewed palynological investigations (personal communication, B. Wagstaff, 2018)", and a personal communication is not a published determination under the rules in methods.md.
+- *Herne and colleagues' (2019) late Barremian as a published determination.* It comes from "renewed palynological investigations (personal communication, B. Wagstaff, 2018)", and a personal communication is not a published determination under the rules in [evidence](../../../rules/evidence.md).
 - *A middle Barremian end from Wagstaff and McEwen Mason (1989).* Herne and colleagues attribute "middle Valanginian–middle Barremian" to them, but the 1989 paper prints no middle Barremian. It places the localities east of Kilcunda in the lower or middle *Cy. hughesii* Subzone, below an upper unit given as "?Barremian–Aptian"; reading that as ending in the middle Barremian is Herne and colleagues' inference, not the paper's statement.
 
 **Open.** Whether the Albian should stand on Carrano and colleagues' (2012) "Valanginian–Albian" alone. The renewed palynology behind Herne and colleagues' late Barremian has not been published in any work cited.

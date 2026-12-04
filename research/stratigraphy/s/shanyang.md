@@ -26,7 +26,7 @@
 - holtz2004a, p. 77, Table 4.1: *Shanyangosaurus niupanggouensis*, "Shanyang Formation (Shaanxi), People's Republic of China", "Late Cretaceous".
 
 **Ruled out.**
-- *Early Cretaceous, from Zhao and colleagues (2008).* The compilation gives no source for the age, and it is contradicted by the work that described the fossils and by the work its own remarks cite. A reference work corroborates a value but does not carry one alone (see [methods](../../methods.md)).
+- *Early Cretaceous, from Zhao and colleagues (2008).* The compilation gives no source for the age, and it is contradicted by the work that described the fossils and by the work its own remarks cite. A reference work corroborates a value but does not carry one alone (see [evidence](../../../rules/evidence.md)).
 
 **Open.** Nothing.
 

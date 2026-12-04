@@ -16,7 +16,7 @@
 
 **Ruled out.**
 - *A Tremp Formation at Arén as a competing unit or rank.* Pereda-Suberbiola and colleagues (2009) write the 1968 Tremp Formation that Cuevas (1992) made a group, so their attribution is the same rock at a coarser resolution, not a conflicting claim (the 2026-09-30 entry). Reading it as a formation of the group would misplace the Blasi sites in the Talarn or another formation the paper does not name; the 2026-09-30 entry records that no formation can be named in the western syncline as an inference.
-- *Five formations.* Cuevas's English abstract says the group "comprises five formations", but the paper lists six and groups "las seis formaciones" (p. 97). The abstract's count is a slip that the paper's own text corrects, under the rule on slips in [methods](../../methods.md).
+- *Five formations.* Cuevas's English abstract says the group "comprises five formations", but the paper lists six and groups "las seis formaciones" (p. 97). The abstract's count is a slip that the paper's own text corrects, under the rule on slips in [evidence](../../../rules/evidence.md).
 
 **Open.** Nothing.
 

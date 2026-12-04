@@ -114,7 +114,7 @@
 
 **Ruled out.**
 - *Bordy and Eriksson (2015) as a third correlation.* The paper does not name the Bushveld Sandstone. It reassigns "the upper part of the Irrigasie Formation (Worthing Member – Springbok Flats Basin)" to the Elliot Formation (bordy2015a, p. 315). Reaching the Bushveld from there needs Haughton's Springbok Flats outliers and an assumption that they are the Irrigasie's upper part, which neither paper states.
-- *The ages in Galton and Upchurch's Table 12.1.* The Bushveld Sandstone appears in the rows for *Euskelosaurus browni*, "late Carnian or early Norian" across four units, and *Massospondylus carinatus*, "Hettangian-Pliensbachian" across the units of three countries (galton2004a, Table 12.1). Each is the taxon's range, not a dating of this unit ([methods](../../methods.md), on counting an edited book and its chapters).
+- *The ages in Galton and Upchurch's Table 12.1.* The Bushveld Sandstone appears in the rows for *Euskelosaurus browni*, "late Carnian or early Norian" across four units, and *Massospondylus carinatus*, "Hettangian-Pliensbachian" across the units of three countries (galton2004a, Table 12.1). Each is the taxon's range, not a dating of this unit ([evidence](../../../rules/evidence.md), on counting an edited book and its chapters).
 - *The Elliot's or the Clarens's stages.* The age of a correlative does not date a unit ([ages](../../../rules/ages.md)).
 - *Late Triassic from White (1973).* A catalogue entry, "Upper Triassic, Stormberg Series, Bushveld Sandstone", under *Gigantoscelus*; the methods rule on reference works uses this unit as its case.
 

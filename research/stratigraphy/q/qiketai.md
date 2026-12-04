@@ -31,7 +31,7 @@
 - fang2015a, p. 50: the southern Junggar Basin Jurassic comprises "the Lower Jurassic Badaowan Formation, the Middle Jurassic Sangonghe and Xishanyao Foramtions, and the Upper Jurassic Toutunhe, Qigu and Kalazha Formations"; p. 59: "the sedimentation age of the Toutunhe Formation (younger than 161.2 Ma)".
 
 **Ruled out.**
-- *Early Jurassic.* Maisch and Matzke's "lower Early Jurassic" is contradicted by their own figure, by their "Upper Jurassic mamenchisaurid", and by the Upper Jurassic Toutunhe of the work they cite for it. A slip that its own document contradicts is not a reading (see [methods](../../methods.md)).
+- *Early Jurassic.* Maisch and Matzke's "lower Early Jurassic" is contradicted by their own figure, by their "Upper Jurassic mamenchisaurid", and by the Upper Jurassic Toutunhe of the work they cite for it. A slip that its own document contradicts is not a reading (see [evidence](../../../rules/evidence.md)).
 
 **Open.** Whether the formation reaches the Upper Jurassic. Maisch and Matzke's Toutunhe comparison and their Callovian or Oxfordian for *Xinjiangtitan* would carry it there, but both depend on beds that the *Xinjiangtitan* note assigns to the Qigu, while Wu and colleagues (2013) list the Qiketai among the Middle Jurassic strata below the Qigu. Greene and colleagues (2000) and Wang and colleagues (1998), who treat the Qiketai as Middle Jurassic (see the [Qigu](../q/qigu.md) note), are the works on the formation itself; a dating of the Turpan Basin beds would settle it.
 

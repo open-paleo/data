@@ -27,7 +27,7 @@
 
 **Ruled out.** Nothing.
 
-**Open.** Whether the Campanian stands. The rule that a personal communication is not a published determination ([methods](../../methods.md)) lets one weigh in a live debate between published readings but never add a stage on its own. Here the communication concerns the Grès des Estous, not the Marnes de la Maurine, and no other work cited dates the Marnes de la Maurine Campanian. If it does not count, the member is Maastrichtian on Bilotte (1985) and Le Loeuff (1995), and the dispute lapses. A published dating of the Grès des Estous or of the Bellevue horizon would settle it.
+**Open.** Whether the Campanian stands. The rule that a personal communication is not a published determination ([evidence](../../../rules/evidence.md)) lets one weigh in a live debate between published readings but never add a stage on its own. Here the communication concerns the Grès des Estous, not the Marnes de la Maurine, and no other work cited dates the Marnes de la Maurine Campanian. If it does not count, the member is Maastrichtian on Bilotte (1985) and Le Loeuff (1995), and the dispute lapses. A published dating of the Grès des Estous or of the Bellevue horizon would settle it.
 
 ## References
 

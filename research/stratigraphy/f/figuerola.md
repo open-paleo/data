@@ -40,7 +40,7 @@
 - colombo1993a, p. 28: "current paleontological knowledge does not allow the position of the K/T boundary in the Àger area to be known with sufficient accuracy, since there is an interval of imprecision of the order of 15-20 m" (translated).
 
 **Ruled out.**
-- *Maastrichtian only, as the formation's full range.* Fondevilla and colleagues' (2019) sentence read on its own would end the Figuerola at the boundary. Their own chron list for the formation includes C29r and C29n, and their Fig. 9 draws 66 Ma inside it, so the sentence does not support dropping the Danian. It is not a typographical slip either, so it is not set aside under the rule on slips in [methods](../../methods.md); it stays as reported in the dispute summary.
+- *Maastrichtian only, as the formation's full range.* Fondevilla and colleagues' (2019) sentence read on its own would end the Figuerola at the boundary. Their own chron list for the formation includes C29r and C29n, and their Fig. 9 draws 66 Ma inside it, so the sentence does not support dropping the Danian. It is not a typographical slip either, so it is not set aside under the rule on slips in [evidence](../../../rules/evidence.md); it stays as reported in the dispute summary.
 
 **Open.** Nothing.
 

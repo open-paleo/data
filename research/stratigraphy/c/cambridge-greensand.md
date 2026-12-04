@@ -29,7 +29,7 @@
 **Ruled out.**
 - *Albian from Kirkland and colleagues (2013).* The label attaches to a fossil, and on p. 34 the same paper gives that fossil to the Gault Clays. Which of the two units yielded the *Anoplosaurus* syntypes is itself unresolved (see [*Anoplosaurus*](../../genera/A/Anoplosaurus.md)).
 - *Albian from Barrett and Bonsor (2020).* Their "upper Albian" is "for these specimens", the reworked fauna, set against a Cenomanian depositional age.
-- *Early Cretaceous from White (1973).* A catalogue entry, which cannot carry a value alone ([methods](../../methods.md)).
+- *Early Cretaceous from White (1973).* A catalogue entry, which cannot carry a value alone ([evidence](../../../rules/evidence.md)).
 
 **Open.** What supports the Albian on the entry. Neither cited reference gives it for the member. Pereda-Suberbiola and Barrett (1999) write that "recent work suggests a Late Albian or Early Cenomanian age for the deposits (Rawson et al. 1978; N.C. Fraser, pers. comm.)" (pereda-suberbiola1999a, p. 185), which is relayed and partly a personal communication; Barrett, a co-author, gives the depositional age as Cenomanian in 2020. Whether the 2020 statement supersedes the 1999 one decides whether the Albian stays.
 

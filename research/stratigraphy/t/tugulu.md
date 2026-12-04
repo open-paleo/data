@@ -55,7 +55,7 @@
 - xu2018c, p. 2853, Locality and Horizon: "Upper Cretaceous (Barremian-Aptian?) upper part of the Tugulu Group"; title: "Two Early Cretaceous Fossils Document Transitional Stages in Alvarezsaurian Dinosaur Evolution".
 
 **Ruled out.**
-- *Late Cretaceous.* A slip that the same line and the title contradict (see [methods](../../methods.md#a-slip-that-its-own-document-contradicts-is-not-a-reading)).
+- *Late Cretaceous.* A slip that the same line and the title contradict (see [evidence](../../../rules/evidence.md)).
 
 **Open.** Nothing.
 

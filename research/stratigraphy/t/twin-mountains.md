@@ -11,7 +11,7 @@
 - d'emic2012c, Systematic Palaeontology, *Paluxysaurus jonesi*: "Early Cretaceous (Aptian–Albian) Twin Mountains Formation of north-central Texas".
 
 **Ruled out.**
-- *Upper Cretaceous.* Myers and Storrs (2007) write "The Jones Ranch site, located in the Upper Cretaceous Twin Mountains Formation in Texas" (p. 663), and their Table 2, on the same page, lists that Texas site as "Early Cretaceous". Both cite Winkler and colleagues (2000), who give "the Lower Cretaceous Twin Mountains Formation of Texas" (p. 100) and "the Early Cretaceous Twin Mountains Formation", and never Upper or Late Cretaceous. A slip that its own table contradicts (see [methods](../../methods.md#a-slip-that-its-own-document-contradicts-is-not-a-reading)).
+- *Upper Cretaceous.* Myers and Storrs (2007) write "The Jones Ranch site, located in the Upper Cretaceous Twin Mountains Formation in Texas" (p. 663), and their Table 2, on the same page, lists that Texas site as "Early Cretaceous". Both cite Winkler and colleagues (2000), who give "the Lower Cretaceous Twin Mountains Formation of Texas" (p. 100) and "the Early Cretaceous Twin Mountains Formation", and never Upper or Late Cretaceous. A slip that its own table contradicts (see [evidence](../../../rules/evidence.md)).
 
 **Open.** Nothing.
 

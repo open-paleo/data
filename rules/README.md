@@ -5,6 +5,7 @@ The rules that decide what records say, one file per subject. Read the file for 
 | Subject | File |
 |---|---|
 | Ages of units and species | [ages.md](ages.md) |
+| What each kind of source can support | [evidence.md](evidence.md) |
 | Every other subject, until its rules move here | [CONTRIBUTING.md](../CONTRIBUTING.md) and [research/methods.md](../research/methods.md) |
 
 ## How a rule is written

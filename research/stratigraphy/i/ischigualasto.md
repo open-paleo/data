@@ -36,7 +36,7 @@
 - caselli2001a, p. 176, Fig. 1: the legend groups "Fm. Los Rastros, Chañares e Ischigualasto" under "Triásico medio" ("Middle Triassic", translated).
 
 **Ruled out.**
-- *Late Norian for the whole formation.* Shipman's abstract (p. 14) is contradicted by the thesis's own "Carnian (Upper Triassic) Ischigualasto Formation" (p. 26) and its middle Carnian lower half (p. 28). A slip that its own document contradicts is not a reading (see [methods](../../methods.md)).
+- *Late Norian for the whole formation.* Shipman's abstract (p. 14) is contradicted by the thesis's own "Carnian (Upper Triassic) Ischigualasto Formation" (p. 26) and its middle Carnian lower half (p. 28). A slip that its own document contradicts is not a reading (see [evidence](../../../rules/evidence.md)).
 - *Middle Triassic from Caselli and colleagues' map.* "Triásico medio" is a legend label covering three formations, with no argument. A label is not a reading that supports an epoch in `period` (see [ages](../../../rules/ages.md)).
 
 **Open.** The Ladinian in `stages`, and with it the Middle Triassic in `period`, come from Martínez and Alcober (2009) and Reig (1963), which this entry does not examine. Martínez and Alcober's "228 My (earliest Carnian)" level near the base lies 0.7 Myr below the current base of the Norian. Shipman's three figures for the 352 m ash (218 ± 1.7, 218.5 and 222.1 ± 2.2 Ma) are not reconciled in the thesis; all three are Norian.

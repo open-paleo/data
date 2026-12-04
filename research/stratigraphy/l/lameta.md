@@ -104,7 +104,7 @@ Supersedes the Maastrichtian the Carnosaur Bed carried until 2026-10-06, and set
 
 Supersedes the Maastrichtian the Sauropod Bed carried until 2026-10-06.
 
-**Conclusion.** No. Its only source for a stage, Chure's (2000) compiled entry for *Orthogoniosaurus matleyi*, gives "AGE: Maastrichtian" beside "HORIZON: Lameta Formation", an age the compilation takes from Weishampel (1990) unless it says otherwise. That dates the formation, and a compiled entry cannot carry a value alone (see [methods](../../methods.md#a-reference-work-corroborates-but-almost-never-carries-a-value-alone)), so the bed takes the Lameta's epoch and no stage. The three taxa from the bed keep the Maastrichtian, which is the Lameta's whole range. Governs `period: [Late Cretaceous]` and the absence of `stages` on the Sauropod Bed of [Lameta](../../../stratigraphy/l/lameta.yml).
+**Conclusion.** No. Its only source for a stage, Chure's (2000) compiled entry for *Orthogoniosaurus matleyi*, gives "AGE: Maastrichtian" beside "HORIZON: Lameta Formation", an age the compilation takes from Weishampel (1990) unless it says otherwise. That dates the formation, and a compiled entry cannot carry a value alone (see [evidence](../../../rules/evidence.md)), so the bed takes the Lameta's epoch and no stage. The three taxa from the bed keep the Maastrichtian, which is the Lameta's whole range. Governs `period: [Late Cretaceous]` and the absence of `stages` on the Sauropod Bed of [Lameta](../../../stratigraphy/l/lameta.yml).
 
 **Evidence.**
 - chure2000a, p. 428, *Orthogoniosaurus matleyi*: "LOCALITY: Sauropod Bed, 50 yards northeast of and slightly stratigraphically above the camosaur bed"; "HORIZON: Lameta Formation"; "AGE: Maastrichtian".

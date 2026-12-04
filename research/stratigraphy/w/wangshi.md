@@ -12,7 +12,7 @@
 - chen1983a, p. 128: the faunal overview lists "the Wangshi Formation of E Shandong" among the localities of the upper Upper Cretaceous Titanosauridae-Hadrosauridae fauna.
 
 **Ruled out.**
-- *Formation rank on Chen (1983, p. 128).* The faunal overview writes "Wangshi Formation", but the regional account that describes the unit and divides it into an upper and a lower part calls it a group throughout; under the rule on slips that their own document contradicts in [methods](../../methods.md), the overview's word is not a reading of the rank.
+- *Formation rank on Chen (1983, p. 128).* The faunal overview writes "Wangshi Formation", but the regional account that describes the unit and divides it into an upper and a lower part calls it a group throughout; under the rule on slips that their own document contradicts in [evidence](../../../rules/evidence.md), the overview's word is not a reading of the rank.
 
 **Open.** Nothing.
 

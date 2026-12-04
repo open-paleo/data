@@ -12,7 +12,7 @@
 
 **Ruled out.**
 - *Cenomanian–Turonian.* Nessov reports Rozhdestvensky's (1964) dating only to reject it (nessov1995a, p. 99).
-- *Turonian to early Santonian.* *The Dinosauria* distribution chapter gives "Yalovach Svita … Age: Turonian-early Santonian (Rozhdestvensky 1977)" for Kazakhstan and Tajikistan (weishampel2004b, pp. 594–595). A reference work alone does not carry a stage (see [methods](../../methods.md#a-reference-work-corroborates-but-almost-never-carries-a-value-alone)). Nessov gives the same 1977 work as Santonian, and elsewhere says a site so dated in the first edition's list "does not belong to the Yalovach Formation and its age is not Late Cretaceous (Turonian - early Santonian)" (nessov1995a, p. 112, translated).
+- *Turonian to early Santonian.* *The Dinosauria* distribution chapter gives "Yalovach Svita … Age: Turonian-early Santonian (Rozhdestvensky 1977)" for Kazakhstan and Tajikistan (weishampel2004b, pp. 594–595). A reference work alone does not carry a stage (see [evidence](../../../rules/evidence.md)). Nessov gives the same 1977 work as Santonian, and elsewhere says a site so dated in the first edition's list "does not belong to the Yalovach Formation and its age is not Late Cretaceous (Turonian - early Santonian)" (nessov1995a, p. 112, translated).
 
 **Open.** Nothing.
 

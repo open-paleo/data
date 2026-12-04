@@ -46,7 +46,7 @@
 - hesselbo2020a, p. 972: the "Idoceras planula Zone of the Sub-Mediterranean province … should be coeval with the lowest Kimmeridgian".
 
 **Ruled out.**
-- *Late Oxfordian to late Kimmeridgian, from the thesis.* Jank's 2004 Basel doctoral thesis states "late Oxfordian to late Kimmeridgian" in its title, where the refereed version queries the Oxfordian. A thesis does not carry a value alone (see [methods](../../methods.md#a-thesis-never-carries-a-value-alone)).
+- *Late Oxfordian to late Kimmeridgian, from the thesis.* Jank's 2004 Basel doctoral thesis states "late Oxfordian to late Kimmeridgian" in its title, where the refereed version queries the Oxfordian. A thesis does not carry a value alone (see [evidence](../../../rules/evidence.md)).
 - *Oxfordian, from the published version.* The only Oxfordian in Jank and colleagues' frame is the queried Planula Zone, which falls in the lowest international Kimmeridgian.
 
 **Open.** Nothing.

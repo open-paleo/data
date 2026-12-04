@@ -56,7 +56,7 @@
 
 **Ruled out.**
 - *Tithonian.* The Tithonian in *The Dinosauria* distribution chapter belongs to the Portland Stone of southern England, listed under English counties. That is a different unit with a similar name.
-- *Late Triassic.* White (1973) gives *Ammosaurus* and *Yaleosaurus* from the "Upper Triassic, Newark Series, Portland Sandstone" (white1973a, catalogue entries for those genera). A catalogue alone does not carry an epoch (see [methods](../../methods.md#a-reference-work-corroborates-but-almost-never-carries-a-value-alone)), and the record's Early Jurassic rests on Olsen and Galton (1984), who give palynoflorules and K/Ar dates.
+- *Late Triassic.* White (1973) gives *Ammosaurus* and *Yaleosaurus* from the "Upper Triassic, Newark Series, Portland Sandstone" (white1973a, catalogue entries for those genera). A catalogue alone does not carry an epoch (see [evidence](../../../rules/evidence.md)), and the record's Early Jurassic rests on Olsen and Galton (1984), who give palynoflorules and K/Ar dates.
 
 **Open.** Nothing.
 

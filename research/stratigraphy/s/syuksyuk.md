@@ -31,7 +31,7 @@
 **Ruled out.**
 - *The Beleutin Formation for the Syuk-Syuk wells bed.* An earlier attribution that Nessov (1995) quotes and rejects: he places the bed in the Syuk-Syuk Formation "rather than the Beleutin Formation", and writes that the Beleutin is not present in the Tashkent region.
 
-**Open.** Whether the Campanian stands. Its readings are Nessov's queried "Santonian -- ? lower Campanian" for the upper part at Mansurata II, given with a citation of Belenky (1961), and the theropod line, which rests on an oral communication and is not a published determination (see [methods](../../methods.md), on personal communications). Belenky (1961, 1966), who named the formation and on whose work both the dictionary and Nessov draw, has not been read.
+**Open.** Whether the Campanian stands. Its readings are Nessov's queried "Santonian -- ? lower Campanian" for the upper part at Mansurata II, given with a citation of Belenky (1961), and the theropod line, which rests on an oral communication and is not a published determination (see [evidence](../../../rules/evidence.md), on personal communications). Belenky (1961, 1966), who named the formation and on whose work both the dictionary and Nessov draw, has not been read.
 
 ## References
 

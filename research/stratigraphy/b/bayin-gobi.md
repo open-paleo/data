@@ -13,7 +13,7 @@
 - russell1993b, p. 2108, Paleoecology and age: "Palynomorphs of *Classopollis*, *Podocarpites*, and of angiospermous affinity have been identified from sediment samples collected by previous geological parties (Z.-J. Zhao, personal communication, 1988)".
 
 **Ruled out.**
-- *The palynomorphs as a dating of the formation.* The identification is credited to a personal communication, and the passage gives no age for the assemblage; a personal communication is not a published determination ([methods](../../methods.md#a-personal-communication-is-not-a-published-determination)).
+- *The palynomorphs as a dating of the formation.* The identification is credited to a personal communication, and the passage gives no age for the assemblage; a personal communication is not a published determination ([evidence](../../../rules/evidence.md)).
 
 **Open.** Whether Jerzykiewicz and Russell (1991) give the comparison fauna an Albian age of their own, or only a broader Early Cretaceous one, has not been checked.
 

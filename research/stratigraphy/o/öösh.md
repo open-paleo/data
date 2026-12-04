@@ -12,7 +12,7 @@
 - cuenca-bescós2003a, p. 580, Fig. 6: in the "Palaeogeography of the Hauterivian", "4, Oshih (Hauterivian, Gobi, China)"; the text on the same page puts the Oshih Depression "in the Gobi desert, Mongolia".
 
 **Ruled out.**
-- *Öösh in China.* The caption of Cuenca-Bescós and Canudo's Fig. 6 gives "Gobi, China"; their text on the same page gives Mongolia, so the caption is a slip that its own paper contradicts (see [methods](../../methods.md)).
+- *Öösh in China.* The caption of Cuenca-Bescós and Canudo's Fig. 6 gives "Gobi, China"; their text on the same page gives Mongolia, so the caption is a slip that its own paper contradicts (see [evidence](../../../rules/evidence.md)).
 
 **Open.** The 130 Ma basalt that Cuenca-Bescós and Canudo invoke belongs to the Tsagantsavian horizon as a whole, not to a dated level at Öösh; which svita the formation belongs to remains open as in the 2026-09-30 entry.
 

@@ -75,7 +75,7 @@
 
 *2026-10-09*
 
-**Conclusion.** The British Geological Survey Lexicon, now cited, extending the Valanginian–Barremian that Robinson and Hesselbo (2004) and Raven and colleagues (2020) give. This is how the reference-work rule in [methods](../../methods.md#a-reference-work-corroborates-but-almost-never-carries-a-value-alone) lets a lexicon act: it extends a range a primary source establishes. Pittman and colleagues' (2020) "Berriasian-Barremian Wessex Formation" corroborates it but is a label with no stated basis, and is not counted on its own. The 2026-10-02 entry stands. Governs the Berriasian in `stages` on [Wessex](../../../stratigraphy/w/wessex.yml).
+**Conclusion.** The British Geological Survey Lexicon, now cited, extending the Valanginian–Barremian that Robinson and Hesselbo (2004) and Raven and colleagues (2020) give. This is how the reference-work rule in [evidence](../../../rules/evidence.md) lets a lexicon act: it extends a range a primary source establishes. Pittman and colleagues' (2020) "Berriasian-Barremian Wessex Formation" corroborates it but is a label with no stated basis, and is not counted on its own. The 2026-10-02 entry stands. Governs the Berriasian in `stages` on [Wessex](../../../stratigraphy/w/wessex.yml).
 
 **Evidence.**
 - bgs2020a: "Age range: Berriasian Age (KR) — Barremian Age (KB)"; "In practice the boundary is taken at the top of the last significant limestone in the top of the underlying Peveril Point Member of the Durlston Formation".
@@ -134,7 +134,7 @@ Supersedes the Barremian these three beds carried until 2026-10-06.
 - pittman2020c, pp. 50, 54: "Six fused sacral vertebrae from the Berriasian-Barremian Wessex Formation of the U.K."
 
 **Ruled out.**
-- *Carrano and colleagues as a source for the Berriasian.* A slip that their own bibliography contradicts (see [methods](../../methods.md#a-slip-that-its-own-document-contradicts-is-not-a-reading)).
+- *Carrano and colleagues as a source for the Berriasian.* A slip that their own bibliography contradicts (see [evidence](../../../rules/evidence.md)).
 
 **Open.** Nothing.
 

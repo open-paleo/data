@@ -4,7 +4,7 @@
 
 *2026-11-27*
 
-**Conclusion.** Nothing yet; the field is removed. The "red mudstone and tuff" came from Molnar (1974), who relays it from Kilmer's (1963) unpublished Ph.D. thesis and notes that the units "have not been formally validated"; Kane and colleagues' (2022) "fluvial sandstones and mudstones" relays Schile's (1974) M.S. thesis, and their own section is a single 6 m log at one site. A thesis never carries a value alone ([methods](../../methods.md)). Governs the removed `lithology` and the note on molnar1974a on [La Bocana Roja](../../../stratigraphy/l/la-bocana-roja.yml).
+**Conclusion.** Nothing yet; the field is removed. The "red mudstone and tuff" came from Molnar (1974), who relays it from Kilmer's (1963) unpublished Ph.D. thesis and notes that the units "have not been formally validated"; Kane and colleagues' (2022) "fluvial sandstones and mudstones" relays Schile's (1974) M.S. thesis, and their own section is a single 6 m log at one site. A thesis never carries a value alone ([evidence](../../../rules/evidence.md)). Governs the removed `lithology` and the note on molnar1974a on [La Bocana Roja](../../../stratigraphy/l/la-bocana-roja.yml).
 
 **Evidence.** None.
 
