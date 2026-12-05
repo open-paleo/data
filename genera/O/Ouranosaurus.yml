@@ -59,12 +59,15 @@ species:
         - 16.7
         - 9.333333
     type_specimen:
-      specimen_id: [ MNHN GDF 300 ]
+      specimen_id: [ MNBH GDF300 ]
       specimen_type: holotype
-      institution: MNHN
+      institution: MNBH
       material: Nearly complete skeleton with skull, missing most of both femora, the
         left tibia and hindfoot, the last caudal vertebrae, some chevrons, and several
         skull bones including the left maxilla
+      notes: The skeleton was returned to Niger after study in Paris, where the
+        Muséum national d'Histoire naturelle holds a complete cast; some works
+        give the holotype as MNHN GDF 300.
     size:
       hip_height_m:
         min: 2.2
@@ -84,3 +87,6 @@ references:
   - id: jones2026a
     notes: Source of the hip height estimate, and the appearance features.
   - id: taquet1976a
+  - id: bertozzo2017a
+    notes: Reports that the holotype was returned to Niger after study and is
+      exhibited in Niamey, with only a plaster copy in Paris.
