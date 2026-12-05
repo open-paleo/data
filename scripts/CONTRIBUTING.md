@@ -46,7 +46,6 @@ Run each script with `npm run <command>`; pass arguments after `--`. Scripts tha
 
 | Script                           | Command                        | Purpose |
 | -------------------------------- | ------------------------------ | ------- |
-| `report-missing-fields.ts`       | `report-missing-fields`        | Report which genera are missing which fields |
 | `verify-data-integrity.ts`       | `verify-data-integrity`        | Self-consistency checks for values that likely belong to another species or specimen |
 | `audit-dois.ts`                  | `audit-dois`                   | Check reference DOIs against Crossref |
 | `audit-cited-papers.ts`          | `audit-cited-papers`           | Check that the corpus paper filed under each cited key is the paper the store describes |

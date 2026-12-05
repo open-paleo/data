@@ -9,11 +9,10 @@ staging/
 .claude/plans/
 
 # Every generated report, cache, queue and intermediate is written under
-# scratch/, and NOTHING there is ever committed: missing-fields reports,
-# extraction prompts, audit slices, paper-watch digests, DOI audits, triage
-# checklists. All of it is regenerable from the data plus the corpus. If
-# something under scratch/ turns out to be worth keeping, it belongs in a GitHub
-# issue, not in the repo.
+# scratch/, and NOTHING there is ever committed: extraction prompts, audit
+# slices, paper-watch digests, DOI audits, triage checklists. All of it is
+# regenerable from the data plus the corpus. If something under scratch/ turns
+# out to be worth keeping, it belongs in a GitHub issue, not in the repo.
 scratch/
 
 # Paper-watch incremental state — persisted between CI runs via actions/cache,
