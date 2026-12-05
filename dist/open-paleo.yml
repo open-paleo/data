@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-03T04:35:22.088Z
+  built_at: 2026-12-05T05:00:56.972Z
   clade_count: 187
-  commit: db942144b4bbbc585f056289221766dc439e08ba
+  commit: c8077293dfc6861cec4e1081a5f6119ed10ecea1
   genus_count: 1429
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.9
-  version: 2026.12.03
+  version: 2026.12.05
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -18061,7 +18061,6 @@ genera:
           - Episquamosals small and elliptical in cross section (large and triangular in A. mariscalensis)
           - Postorbital horncores with low basal circumference and low taper relative to length
         erected_in: lehman2016b
-        described_in: forster1993b
         authors: Lehman, T. M.; Wick, S. L.; Barnes, K. R.
         described: 2016
     references:
@@ -50841,7 +50840,6 @@ genera:
           material: "A partial skeleton: fragmentary dorsals and sacrals, a long caudal series with chevrons (the diplodocid-like tail), the right scapulocoracoid and forelimb, both ilia, and the left hind limb."
           completeness: partial
         erected_in: charig1980a
-        described_in: woodward1905a
         authors: Charig, A. J.
         described: 1980
     notable_specimens:
@@ -50963,7 +50961,7 @@ genera:
       - Eusauropoda
     authors: Huene, F. V.
     described: 1927
-    description: Cetiosauriscus (meaning "resembling Cetiosaurus") is a genus of eusauropod dinosaur of uncertain placement within Eusauropoda named by Huene in 1927. It lived during the Callovian stage of the Middle Jurassic in what is now the United Kingdom, in the Oxford Clay. Its only species is Cetiosauriscus stewarti. Woodward redescribed it in 1905. In 1995 the ICZN ruled that Cetiosauriscus stewarti is its type species (Opinion 1801). Cetiosauriscus was a quadrupedal herbivore estimated at about 15 meters long. Aspects of its classification are disputed.
+    description: Cetiosauriscus (meaning "resembling Cetiosaurus") is a genus of eusauropod dinosaur of uncertain placement within Eusauropoda named by Huene in 1927. It lived during the Callovian stage of the Middle Jurassic in what is now the United Kingdom, in the Oxford Clay. Its only species is Cetiosauriscus stewarti. In 1995 the ICZN ruled that Cetiosauriscus stewarti is its type species (Opinion 1801). Cetiosauriscus was a quadrupedal herbivore estimated at about 15 meters long. Aspects of its classification are disputed.
   Cetiosaurus:
     genus: Cetiosaurus
     parent: Cetiosauridae
@@ -58312,7 +58310,7 @@ genera:
             max: 2000
         erected_as: Centrosaurus brinkmani
         erected_in: ryan2005a
-        described_in: ryan2005a
+        described_in: ryan2012a
         type_specimen:
           specimen_id:
             - TMP 2002.068.0001
@@ -58374,7 +58372,7 @@ genera:
       - Centrosaurinae
     authors: Ryan, M. J.; Evans, D. C.; Shepherd, K. M.
     described: 2012
-    description: Coronosaurus is a genus of centrosaurine ceratopsian dinosaur named by Ryan and colleagues in 2012. It lived during the Campanian stage of the Late Cretaceous in what is now Canada, in the Oldman Formation. Its only species is Coronosaurus brinkmani, first named Centrosaurus brinkmani. Coronosaurus was a quadrupedal herbivore estimated at about 5 meters long.
+    description: Coronosaurus is a genus of centrosaurine ceratopsian dinosaur named by Ryan and colleagues in 2012. It lived during the Campanian stage of the Late Cretaceous in what is now Canada, in the Oldman Formation. Its only species is Coronosaurus brinkmani, first named Centrosaurus brinkmani. Ryan and colleagues redescribed it in 2012. Coronosaurus was a quadrupedal herbivore estimated at about 5 meters long.
   Corythoraptor:
     genus: Corythoraptor
     parent: Citipatiinae
@@ -86374,12 +86372,6 @@ genera:
     paleoenvironment:
       - fluvial
       - lacustrine
-    diagnostic_features:
-      - Premaxillary tooth crown rounded, slightly curved posteriorly, oval, asymmetrical, and laterally convex with a subcircular root cross-section
-      - Anterior and posterior carinae bear laminar ridges with very small, tightly packed denticles
-      - Lingual side of premaxillary crown ornamented with folded laminae compressed from root to apex
-      - Cheek tooth laterally compressed with both sides enamel-covered and a medial inflated ridge extending to form a sharp medial cusp
-      - Cheek tooth lacks both a cingulum and longitudinal laminae on the crown
     appearance:
       integument: scaled
       evidence: inferred
@@ -104153,6 +104145,11 @@ genera:
         id: "484710"
       - source: wikidata
         id: Q124645616
+    synonyms:
+      - name: Jingia
+        type: preoccupied
+        reason: Name preoccupied by Jingia (Lepidoptera).
+    erected_in: ren2024b
     species:
       - name: Jingiella dongxingensis
         etymology: Named for Dongxing City in Guangxi, southern China, where the holotype was discovered.
@@ -104188,8 +104185,8 @@ genera:
           length_m:
             min: 16
             max: 16
-        erected_in: ren2025a
-        described_in: ren2024a
+        erected_as: Jingia dongxingensis
+        erected_in: ren2024a
         type_specimen:
           specimen_id:
             - DXJL2021001
@@ -104197,7 +104194,7 @@ genera:
           institution: Dongxing Municipal Bureau of Natural Resources
           material: Two dorsal vertebrae, one sacral vertebra, three caudal vertebrae, left and right ulnae, and a right femur.
         authors: Ren, X. X.; Wang, X. R.; Ji, Y. N.; Guo, Z.; Ji, Q.
-        described: 2025
+        described: 2024
     references:
       - id: ren2024a
         authors: Ren, X. X.; Wang, X. R.; Ji, Y. N.; Guo, Z.; Ji, Q.
@@ -104210,9 +104207,9 @@ genera:
         pages: 465-478
         doi: 10.1080/08912963.2024.2309287
         notes: Original description of the taxon, published under the genus name Jingia.
-      - id: ren2025a
+      - id: ren2024b
         authors: Ren, X. X.; Wang, X. R.; Ji, Y. N.; Guo, Z.; Ji, Q.
-        year: 2025
+        year: 2024
         title: Addendum
         journal: Historical Biology
         publisher: Informa UK Limited
@@ -104249,8 +104246,8 @@ genera:
       - Eusauropoda
       - Mamenchisauridae
     authors: Ren, X. X.; Wang, X. R.; Ji, Y. N.; Guo, Z.; Ji, Q.
-    described: 2025
-    description: Jingiella is a genus of mamenchisaurid sauropod dinosaur named by Ren and colleagues in 2025. It lived during the Kimmeridgian stage of the Late Jurassic in what is now China, in the Dongxing Formation. Its only species is Jingiella dongxingensis. It was described from two dorsal vertebrae, one sacral vertebra, three caudal vertebrae, left and right ulnae, and a right femur. Ren and colleagues redescribed it in 2024. Jingiella was a quadrupedal herbivore estimated at about 16 meters long.
+    described: 2024
+    description: Jingiella is a genus of mamenchisaurid sauropod dinosaur named by Ren and colleagues in 2024. It lived during the Kimmeridgian stage of the Late Jurassic in what is now China, in the Dongxing Formation. Its only species is Jingiella dongxingensis, first named Jingia dongxingensis. It was described from two dorsal vertebrae, one sacral vertebra, three caudal vertebrae, left and right ulnae, and a right femur. Jingiella was a quadrupedal herbivore estimated at about 16 meters long.
   Jingshanosaurus:
     genus: Jingshanosaurus
     parent: Sauropodiformes
@@ -144342,10 +144339,11 @@ genera:
             approximate: false
         type_specimen:
           specimen_id:
-            - MNHN GDF 300
+            - MNBH GDF300
           specimen_type: holotype
-          institution: Muséum national d'Histoire naturelle
+          institution: Musée National Boubou Hama
           material: Nearly complete skeleton with skull, missing most of both femora, the left tibia and hindfoot, the last caudal vertebrae, some chevrons, and several skull bones including the left maxilla
+          notes: The skeleton was returned to Niger after study in Paris, where the Muséum national d'Histoire naturelle holds a complete cast; some works give the holotype as MNHN GDF 300.
         size:
           hip_height_m:
             min: 2.2
@@ -144382,6 +144380,15 @@ genera:
         title: Géologie et paléontologie du gisement de Gadoufaoua (Aptien du Niger)
         journal: Cahiers de Paléontologie
         publisher: Centre National de la Recherche Scientifique
+      - id: bertozzo2017a
+        authors: Bertozzo, F.; Dalla Vecchia, F. M.; Fabbri, M.
+        year: 2017
+        title: The Venice specimen of Ouranosaurus nigeriensis (Dinosauria, Ornithopoda)
+        journal: PeerJ
+        volume: "5"
+        pages: e3403
+        doi: 10.7717/peerj.3403
+        notes: Reports that the holotype was returned to Niger after study and is exhibited in Niamey, with only a plaster copy in Paris.
     taxonomy:
       - Life
       - Animalia
