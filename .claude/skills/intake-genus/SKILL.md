@@ -156,12 +156,7 @@ If the bootstrap is wrong, edit `papers-needed.md` to point at the
 correct key and explain the glitch in the line above the checkbox so
 the user understands why the bootstrap-proposed key was overridden.
 
-The bootstrap now prints a **"Fields left unseeded"** list (also written
-into `papers-needed.md`) for anything it declined to guess at: a region
-it could not resolve to an ISO 3166-2 code, a PBDB parent absent from
-`tree.yml`, a type species whose binomial belongs to another genus, a
-mass implausible against the seeded length. Relay that list — those are
-the fields you must fill from the paper at Step 4.
+The bootstrap now prints a **"Fields left unseeded"** list (also written into `papers-needed.md`) for anything it declined to guess at and anything it seeded from a weaker source: a region it could not resolve to an ISO 3166-2 code, a PBDB parent absent from `tree.yml`, a type species PBDB does not name (taken from Wikipedia's taxobox or Wikidata when one of them has it, with PBDB's species in the genus listed beside it), a PBDB type specimen with a second number or a remark after the first, a type collection dated to an interval that is not a stage, a mass implausible against the seeded length. Relay that list — those are the fields you must fill or confirm from the paper at Step 4.
 
 ### State the provisional outcome
 
@@ -409,18 +404,7 @@ Editorial polish at this stage:
   and it reads downstream as corroboration that does not exist. Six
   papers were dropped this way across the eight bucket-A genera. Tell
   the user which ones you dropped and why.
-- **PBDB seed corrections are routine.** The bootstrap copies
-  `species[0].name`, `period`, `location.region/formation/coordinates`
-  straight from PBDB; these are wrong often enough that you must
-  inspect each one against the corpus paper / your notes / Wikipedia.
-  Don't promote until you've corrected them. Common patterns:
-  PBDB-seeded species name is often the wrong species of a multi-
-  species genus, or a synonym of the type, or even another genus's
-  type species; PBDB-seeded period/age can span the entire range
-  the family ever existed; PBDB-seeded coordinates can be from a
-  referred-specimen locality, not the holotype's; a seeded holotype
-  number can be a paratype's; a seeded size can be wrong by a large
-  factor.
+- **PBDB seed corrections are routine.** The bootstrap asks PBDB for the genus's type taxon, and then for that species' own type specimen and type-locality collection; `period.stage`, `location` and `type_specimen` come from those (#2385). They are still PBDB's reading, not the paper's, so inspect each one against the corpus paper and your notes and don't promote until you've corrected them. What a comparison with 80 records showed: the catalog number often carries an older or different institution code (GIN or SPS for MPC-D, BMNH for NHMUK) or the number the specimen had before it was renumbered or rehoused; a series or a range of numbers is seeded as its first number only; the type collection's stages often differ from the ones the papers support, and a collection PBDB dates loosely seeds a long run of stages; coordinates can be given to the nearest degree. PBDB names no type taxon for most genera, and the species then comes from Wikipedia or Wikidata. A seeded size can be wrong by a large factor.
 - **Verify every paper-attributed claim.** If the description prose,
   reference notes, or synonym `reason:` attributes a specific claim
   to a specific author-year (e.g. "synonymised by Smith 1999"),

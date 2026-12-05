@@ -123,10 +123,7 @@ After the script returns, **read both `bootstrap.species.yml` and
 - The proposed describing-paper citation key (or "PBDB has no
   record" — common for post-2020 taxa)
 - Whether that key already names a reference-store entry
-- The **"Fields left unseeded"** list, if any. The bootstrap declines to
-  guess a region it cannot resolve to an ISO 3166-2 code, or an interval
-  that is not a stage name; those are yours to fill from the paper at
-  Step 4.
+- The **"Fields left unseeded"** list, if any. The bootstrap declines to guess a region it cannot resolve to an ISO 3166-2 code, a type-collection interval that is not a stage name, or a type specimen that no catalog number leads, and it seeds no locality or stage when PBDB records no type collection for the species; it also lists a type specimen that has a second number or a remark after the first. Those are yours to fill or confirm from the paper at Step 4.
 - Any **sibling store entries** it listed under the proposed key. When
   no DOI is available to match on, one of those siblings is often the
   paper being sought — check their titles before the user fetches
@@ -280,10 +277,7 @@ genus pipeline:
   caps that at 200 characters, the validator's warning threshold, and
   apply warns when an agent overshoots anyway; trim any it flags to the
   paper's role in one sentence rather than letting it reach the validator.
-- **PBDB seed corrections.** The bootstrap copies whatever PBDB
-  reports for the species: locality coordinates, formation, age
-  range. These are routinely wrong or imprecise for newly-erected
-  species; correct against the paper before promoting.
+- **PBDB seed corrections.** The bootstrap seeds the type specimen PBDB enters on the species, and the formation, coordinates and stages of the collection PBDB enters as its type locality (#2385). These are PBDB's reading and are often imprecise or out of date: an older institution code or catalog number, the first number of a series, stages wider than the paper supports. Correct against the paper before promoting.
 - **Holotype institution.** Prefer the canonical abbreviation from
   `institutions.yaml`. Aliases in the registry should be resolved
   to the canonical key.

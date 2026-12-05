@@ -238,14 +238,36 @@ export type PbdbTaxon = {
      * PBDB reference number of the taxon's authority.
      */
     reference_no?: number;
+
+    /**
+     * Name of the taxon's type taxon: for a genus, its type species. PBDB
+     * leaves it empty for many genera.
+     */
+    type_taxon?: string;
+
+    /**
+     * Museum and catalog number of a species' type specimen, as free text:
+     * "AMNH 6515", "NMC 9380 =AMNH 973", "USNM 4834 (formerly YPM 1930)".
+     */
+    type_specimen?: string;
+
+    /**
+     * Number of the PBDB collection that is a species' type locality.
+     */
+    type_locality?: string;
 };
 
 /**
- * Subset of a PBDB occs/list record relevant to a genus's first locality.
+ * Subset of a PBDB colls/single record relevant to a species' type locality.
  */
-export type PbdbOccurrence = {
+export type PbdbCollection = {
     /**
-     * Formation the occurrence is from.
+     * PBDB collection number.
+     */
+    collection_no?: string;
+
+    /**
+     * Formation the collection is from.
      */
     formation?: string;
 
@@ -268,21 +290,64 @@ export type PbdbOccurrence = {
      * Longitude in decimal degrees.
      */
     lng?: number;
+
+    /**
+     * Oldest interval the collection is dated to.
+     */
+    early_interval?: string;
+
+    /**
+     * Youngest interval the collection is dated to, when it differs from the
+     * oldest.
+     */
+    late_interval?: string;
 };
 
 /**
- * Holotype data extracted from PBDB or wikitext.
+ * Type specimen data extracted from PBDB or wikitext.
  */
 export type PbdbHolotype = {
     /**
-     * Holotype catalog number.
+     * Type specimen catalog number.
      */
     specimenId?: string;
 
     /**
-     * Holding institution, as the source names it.
+     * Holding institution, as a registry code.
      */
     institution?: string;
+
+    /**
+     * Kind of type, from the schema's `specimen_types`. Holotype when unset.
+     */
+    specimenType?: string;
+};
+
+/**
+ * What PBDB records about a species' type: its type specimen, the collection
+ * that is its type locality, and the stages that collection is dated to.
+ */
+export type PbdbTypeSeed = {
+    /**
+     * The type specimen, when PBDB records one.
+     */
+    holotype?: PbdbHolotype;
+
+    /**
+     * The type-locality collection, when PBDB records one.
+     */
+    collection?: PbdbCollection;
+
+    /**
+     * Stages the type collection is dated to, oldest first. Empty when there
+     * is no type collection or its interval is not a stage.
+     */
+    stages: Array<string>;
+
+    /**
+     * Fields left unseeded and values that need checking, with why.
+     */
+    warnings: Array<string>;
 };
 
 /**
@@ -479,9 +544,9 @@ export type EnrichedGenus = {
     period?: string;
 
     /**
-     * Stage, from the schema vocabulary.
+     * Stages, from the schema vocabulary, oldest first.
      */
-    stage?: string;
+    stages?: Array<string>;
 
     /**
      * Country name.
@@ -499,17 +564,17 @@ export type EnrichedGenus = {
     region?: string;
 
     /**
-     * Formation of the first occurrence.
+     * Formation of the type locality.
      */
     formation?: string;
 
     /**
-     * Latitude of the first occurrence.
+     * Latitude of the type locality.
      */
     latitude?: number;
 
     /**
-     * Longitude of the first occurrence.
+     * Longitude of the type locality.
      */
     longitude?: number;
 
@@ -534,7 +599,7 @@ export type EnrichedGenus = {
     ipa?: string;
 
     /**
-     * Holotype number and institution.
+     * Type specimen number, institution and kind.
      */
     holotype?: PbdbHolotype;
 
@@ -728,17 +793,19 @@ export async function walkParentChain(parentNo: number): Promise<Array<string>>
 }
 
 /**
- * Fetches taxon data from PBDB for a single genus by name, returning
- * the primary taxon record with classification and ecological data.
+ * Fetches taxon data from PBDB for a single genus or species by name,
+ * returning the primary taxon record with classification and ecological data,
+ * the type taxon of a genus, and the type specimen and type locality of a
+ * species.
  *
- * @param name - The genus name to search for.
+ * @param name - The genus name or species binomial to search for.
  * @returns The PBDB taxon record, or null.
  */
 export async function fetchPbdbTaxon(name: string): Promise<PbdbTaxon | null>
 {
     const params = new URLSearchParams({
         name: name,
-        show: "attr,app,class,ecospace",
+        show: "attr,app,class,ecospace,type,locality",
         vocab: "pbdb",
     });
 
@@ -750,13 +817,14 @@ export async function fetchPbdbTaxon(name: string): Promise<PbdbTaxon | null>
 }
 
 /**
- * Fetches the type species name from PBDB by looking up children taxa
- * of the genus and returning the first species-rank child.
+ * Lists the species PBDB files under a genus and accepts under a name in that
+ * genus. These are candidates for the type species when PBDB names no type
+ * taxon; nothing in the list marks which one is the type.
  *
  * @param name - The genus name.
- * @returns The type species name, or null.
+ * @returns The accepted binomials in the genus, in PBDB's order.
  */
-export async function fetchPbdbTypeSpecies(name: string): Promise<string | null>
+export async function fetchPbdbSpeciesCandidates(name: string): Promise<Array<string>>
 {
     const params = new URLSearchParams({
         name: name,
@@ -765,83 +833,217 @@ export async function fetchPbdbTypeSpecies(name: string): Promise<string | null>
     });
 
     const data = await fetchJson(`${pbdbApiBase}/taxa/list.json?${params}`) as {
-        records?: Array<{ accepted_name?: string; accepted_rank?: string }>;
+        records?: Array<{ taxon_name?: string; taxon_rank?: string; difference?: string }>;
     } | null;
 
-    const species = data?.records?.find(
-        (record) => record.accepted_rank === "species",
-    );
-
-    return species?.accepted_name ?? null;
+    return (data?.records ?? [])
+        .filter((record) => record.taxon_rank === "species" && !record.difference)
+        .map((record) => record.taxon_name ?? "")
+        .filter((taxonName) => taxonName.split(/\s+/)[0] === name);
 }
 
 /**
- * Fetches the first occurrence record for a genus from PBDB.
+ * Fetches a PBDB collection by its number.
  *
- * @param name - The genus name.
- * @returns An occurrence record, or null.
+ * @param collectionNo - The PBDB collection number.
+ * @returns The collection record, or null.
  */
-export async function fetchPbdbOccurrence(name: string): Promise<PbdbOccurrence | null>
+export async function fetchPbdbCollection(collectionNo: string): Promise<PbdbCollection | null>
 {
     const params = new URLSearchParams({
-        base_name: name,
-        show: "coords,loc,strat",
+        id: `col:${collectionNo}`,
+        show: "loc,strat",
         vocab: "pbdb",
-        limit: "1",
     });
 
-    const data = await fetchJson(`${pbdbApiBase}/occs/list.json?${params}`) as {
-        records?: Array<PbdbOccurrence>;
+    const data = await fetchJson(`${pbdbApiBase}/colls/single.json?${params}`) as {
+        records?: Array<PbdbCollection>;
     } | null;
 
-    return data?.records?.[0] ?? null;
+    const collection = data?.records?.[0] ?? null;
+
+    // PBDB files the United Kingdom under "UK"; ISO 3166-1, which the country
+    // and region vocabularies follow, has "GB".
+    if (collection?.cc === "UK")
+    {
+        collection.cc = "GB";
+    }
+
+    return collection;
 }
 
 /**
- * Fetches holotype specimen data from PBDB for a genus.
+ * Parses PBDB's free-text type specimen into a catalog number, an institution
+ * and a kind of type. The text runs from a bare number ("AMNH 6515") to a
+ * number with a second number or a remark after it ("NMC 9380 =AMNH 973",
+ * "USNM 4834 (formerly YPM 1930)", "OUMNH J.13505 (lectotype)"). Only what
+ * precedes the first "=", "(", ";" or "," is taken as the catalog number, and
+ * only when it holds a digit: "Fox collection (lost)" and "LPB (FGGUB) R.2070"
+ * yield no specimen.
  *
- * @param name - The genus name.
- * @returns Holotype data with specimen ID and institution, or null.
+ * @param text - PBDB's `type_specimen` value.
+ * @returns The parsed specimen, or null when no catalog number leads the
+ *     text, and whatever text followed the catalog number.
  */
-export async function fetchPbdbHolotype(name: string): Promise<PbdbHolotype | null>
+export function parsePbdbTypeSpecimen(text: string): { holotype: PbdbHolotype | null; remainder: string }
 {
-    const params = new URLSearchParams({
-        base_name: name,
-        spectype: "holo",
-        show: "methods",
-        vocab: "pbdb",
-        limit: "1",
-    });
+    // PBDB returns some punctuation as a numeric character reference, whose
+    // semicolon would otherwise end the catalog number: "MDS&#8722;RVII" is
+    // "MDS-RVII" written with a minus sign.
+    const trimmed = text
+        .replace(/&#(\d+);/g, (_, codePoint: string) => String.fromCodePoint(Number(codePoint)))
+        .replace(/\u2212/g, "-")
+        .trim();
+    const specimenId = trimmed.split(/[=(;,]/)[0].trim();
+    const remainder = trimmed.slice(specimenId.length).trim();
 
-    const data = await fetchJson(`${pbdbApiBase}/specs/list.json?${params}`) as {
-        records?: Array<{ specimen_id?: string; museum?: string }>;
-    } | null;
-
-    const record = data?.records?.[0];
-
-    if (!record)
+    if (!/\d/.test(specimenId))
     {
-        return null;
+        return { holotype: null, remainder: trimmed };
     }
 
-    const result: PbdbHolotype = {};
+    const holotype: PbdbHolotype = { specimenId };
+    const institution = resolveMuseumAbbreviation(specimenId);
 
-    if (record.specimen_id)
+    if (institution)
     {
-        result.specimenId = record.specimen_id;
+        holotype.institution = institution;
     }
 
-    if (record.museum)
-    {
-        const resolved = resolveInstitutionCode(record.museum.split(",")[0].trim());
+    const lowerRemainder = remainder.toLowerCase();
+    const specimenType = (loadEnrichmentContext().schema.specimen_types ?? [])
+        .find((kind) => kind !== "unknown" && lowerRemainder.includes(kind));
 
-        if (resolved)
+    if (specimenType)
+    {
+        holotype.specimenType = specimenType;
+    }
+
+    return { holotype, remainder };
+}
+
+/**
+ * Fetches what PBDB records about a species' type: the type specimen entered
+ * on the species, the collection entered as its type locality, and the stages
+ * that collection is dated to. The values are leads to check against the
+ * paper.
+ *
+ * Asking for the species' own type is what keeps the seed on the right
+ * specimen and locality. A specimen search under the genus returned nothing
+ * for many genera, and the first occurrence under a genus can be any referred
+ * specimen: for Velociraptor it is "Velociraptor sp." from Alberta (#2385).
+ *
+ * @param binomial - The species binomial.
+ * @param knownTaxon - The species' PBDB record when the caller has already
+ *     fetched it (null when PBDB has none); omit to fetch it here.
+ * @returns The type seed. Every field it could not fill is named in
+ *     `warnings`.
+ */
+export async function fetchPbdbTypeSeed(
+    binomial: string,
+    knownTaxon?: PbdbTaxon | null,
+): Promise<PbdbTypeSeed>
+{
+    const seed: PbdbTypeSeed = { stages: new Array<string>(), warnings: new Array<string>() };
+    const taxon = knownTaxon === undefined ? await fetchPbdbTaxon(binomial) : knownTaxon;
+
+    if (!taxon)
+    {
+        seed.warnings.push(
+            `type specimen, location, period.stage: PBDB has no record of ${binomial}; `
+            + "nothing seeded from it",
+        );
+
+        return seed;
+    }
+    else if (taxon.taxon_name !== binomial)
+    {
+        seed.warnings.push(
+            `type specimen, location, period.stage: PBDB answered ${binomial} with `
+            + `"${taxon.taxon_name ?? ""}"; nothing seeded from it`,
+        );
+
+        return seed;
+    }
+
+    if (taxon.type_specimen)
+    {
+        const { holotype, remainder } = parsePbdbTypeSpecimen(taxon.type_specimen);
+
+        if (holotype)
         {
-            result.institution = resolved;
+            seed.holotype = holotype;
+        }
+
+        if (!holotype)
+        {
+            seed.warnings.push(
+                `type specimen: PBDB reads "${taxon.type_specimen}", which no catalog number leads; `
+                + "left unseeded",
+            );
+        }
+        else if (remainder)
+        {
+            seed.warnings.push(
+                `type specimen: PBDB reads "${taxon.type_specimen}"; seeded "${holotype.specimenId}" `
+                + `as ${holotype.specimenType ?? "holotype"}, the rest is for the paper to settle`,
+            );
+        }
+
+        if (holotype && !holotype.institution)
+        {
+            seed.warnings.push(
+                `type specimen institution: no institutions.yaml code leads "${holotype.specimenId}"; `
+                + "left unseeded",
+            );
         }
     }
+    else
+    {
+        seed.warnings.push(`type specimen: PBDB records none for ${binomial}`);
+    }
 
-    return result.specimenId ?? result.institution ? result : null;
+    const collection = taxon.type_locality ? await fetchPbdbCollection(taxon.type_locality) : null;
+
+    if (collection)
+    {
+        seed.collection = collection;
+
+        const stages = collection.early_interval
+            ? matchStageRange(collection.early_interval, collection.late_interval)
+            : null;
+
+        if (stages)
+        {
+            seed.stages = stages;
+        }
+        else
+        {
+            seed.warnings.push(
+                `period.stage: PBDB dates the type collection (${taxon.type_locality}) to `
+                + `"${[collection.early_interval, collection.late_interval].filter(Boolean).join(" to ")}", `
+                + "which is not a stage name; left unseeded",
+            );
+        }
+    }
+    else
+    {
+        // The taxon's own interval is not a substitute: it spans every
+        // occurrence referred to the name, which for Velociraptor mongoliensis
+        // runs Coniacian to Maastrichtian.
+        const span = [taxon.early_interval, taxon.late_interval].filter(Boolean).join(" to ");
+
+        seed.warnings.push(
+            "location, period.stage: "
+            + (taxon.type_locality
+                ? `PBDB's type collection ${taxon.type_locality} could not be fetched`
+                : `PBDB records no type collection for ${binomial}`)
+            + "; nothing seeded from it"
+            + (span ? `. Every occurrence PBDB refers to the name falls in ${span}, a lead only` : ""),
+        );
+    }
+
+    return seed;
 }
 
 /**
@@ -2032,6 +2234,33 @@ export function matchStage(range: string): string | null
 }
 
 /**
+ * Matches a pair of PBDB intervals to the schema stages they span. PBDB names
+ * a collection's oldest interval and, when it differs, its youngest; either
+ * may be a part of a stage ("Late Campanian").
+ *
+ * @param earlyInterval - The oldest interval.
+ * @param lateInterval - The youngest interval, when it differs.
+ * @returns Every schema stage from the oldest to the youngest, oldest first,
+ *     or null when either interval is not a stage.
+ */
+export function matchStageRange(earlyInterval: string, lateInterval?: string): Array<string> | null
+{
+    // schema.yml lists the stages youngest first.
+    const stageNames = Object.keys(loadEnrichmentContext().schema.stages ?? {});
+    const early = matchStage(earlyInterval);
+    const late = lateInterval ? matchStage(lateInterval) : early;
+
+    if (!early || !late)
+    {
+        return null;
+    }
+
+    const indexes = [stageNames.indexOf(early), stageNames.indexOf(late)];
+
+    return stageNames.slice(Math.min(...indexes), Math.max(...indexes) + 1).reverse();
+}
+
+/**
  * Gets the period for a given stage name from the schema.
  *
  * @param stageName - The geological stage name.
@@ -2192,13 +2421,15 @@ export async function enrichGenus(
             enriched.diet = matchDiet(taxon.diet) ?? undefined;
         }
 
+        // The genus's interval spans every occurrence referred to it
+        // (Velociraptor: Coniacian to Maastrichtian), so it supplies the
+        // period at most. The stage comes from the type collection (#2385).
         const intervalText = taxon.late_interval
             ? (taxon.early_interval ?? "") + " " + taxon.late_interval
             : taxon.early_interval ?? "";
 
         if (intervalText)
         {
-            enriched.stage = matchStage(intervalText) ?? undefined;
             enriched.period = matchPeriod(intervalText) ?? undefined;
         }
 
@@ -2207,80 +2438,116 @@ export async function enrichGenus(
         // pair silently outranks that (#2070 §1.5).
     }
 
-    const [typeSpecies, occurrence, holotype, referenceDoi] = await Promise.allSettled([
-        fetchPbdbTypeSpecies(name),
-        fetchPbdbOccurrence(name),
-        fetchPbdbHolotype(name),
+    const [candidatesResult, referenceDoi, wikitextResult, wikidataResult] = await Promise.allSettled([
+        taxon?.type_taxon ? Promise.resolve(new Array<string>()) : fetchPbdbSpeciesCandidates(name),
         taxon?.reference_no ? fetchPbdbReferenceDoi(taxon.reference_no) : Promise.resolve(null),
+        parseWikitext(name),
+        searchWikidata(name).then((qid) => qid ? fetchWikidataEntity(qid) : null),
     ]);
 
-    // PBDB lists the genus's children, which for a genus whose type species has
-    // been recombined is the SUPERSEDED binomial (Uteodon returned
-    // "Camptosaurus aphanoecetes"). Only seed a binomial in this genus.
-    if (typeSpecies.status === "fulfilled" && typeSpecies.value)
-    {
-        if (typeSpecies.value.split(/\s+/)[0] === name)
-        {
-            enriched.typeSpecies = typeSpecies.value;
-        }
-        else
-        {
-            enriched.warnings.push(
-                `type species: PBDB reported "${typeSpecies.value}", which is not a `
-                + `${name} binomial; left unseeded`,
-            );
-        }
-    }
-
-    if (occurrence.status === "fulfilled" && occurrence.value)
-    {
-        const occurrenceRecord = occurrence.value;
-        enriched.formation = occurrenceRecord.formation ?? undefined;
-        enriched.latitude = occurrenceRecord.lat ?? undefined;
-        enriched.longitude = occurrenceRecord.lng ?? undefined;
-
-        if (occurrenceRecord.cc)
-        {
-            enriched.countryCode = occurrenceRecord.cc;
-            const countries = loadEnrichmentContext().schema.countries ?? {};
-            enriched.country = countries[occurrenceRecord.cc] ?? undefined;
-        }
-
-        // `location.region` holds an ISO 3166-2 code; PBDB reports a plain name.
-        if (occurrenceRecord.state)
-        {
-            enriched.region = resolveRegionCode(
-                occurrenceRecord.state,
-                enriched.countryCode,
-            ) ?? undefined;
-
-            if (!enriched.region)
-            {
-                enriched.warnings.push(
-                    `region: PBDB reported "${occurrenceRecord.state}", which regions.yaml `
-                    + "does not resolve to a single code; left unseeded",
-                );
-            }
-        }
-    }
-
-    if (holotype.status === "fulfilled" && holotype.value)
-    {
-        enriched.holotype = holotype.value;
-    }
+    const candidates = candidatesResult.status === "fulfilled" ? candidatesResult.value : new Array<string>();
+    const wikitext = wikitextResult.status === "fulfilled" ? wikitextResult.value : null;
+    const wikidata = wikidataResult.status === "fulfilled" ? wikidataResult.value : null;
 
     if (referenceDoi.status === "fulfilled" && referenceDoi.value)
     {
         enriched.referenceDoi = referenceDoi.value;
     }
 
-    const [wikitextResult, wikidataResult] = await Promise.allSettled([
-        parseWikitext(name),
-        searchWikidata(name).then((qid) => qid ? fetchWikidataEntity(qid) : null),
-    ]);
+    // PBDB names the type species in `type_taxon`, and leaves it empty for many
+    // genera (Tyrannosaurus, Velociraptor). The genus's children cannot stand
+    // in for it: nothing marks which child is the type, and a child's accepted
+    // name can belong to another genus (Uteodon returned "Camptosaurus
+    // aphanoecetes"). Only a binomial in this genus is seeded, from any source.
+    const isBinomialInGenus = (binomial: string | null | undefined): binomial is string =>
+        typeof binomial === "string" && binomial.split(/\s+/)[0] === name;
 
-    const wikitext = wikitextResult.status === "fulfilled" ? wikitextResult.value : null;
-    const wikidata = wikidataResult.status === "fulfilled" ? wikidataResult.value : null;
+    if (isBinomialInGenus(taxon?.type_taxon))
+    {
+        enriched.typeSpecies = taxon?.type_taxon;
+    }
+    else
+    {
+        let source = "";
+
+        if (isBinomialInGenus(wikitext?.typeSpecies))
+        {
+            enriched.typeSpecies = wikitext?.typeSpecies;
+            source = "Wikipedia's taxobox";
+        }
+        else if (isBinomialInGenus(wikidata?.typeSpecies))
+        {
+            enriched.typeSpecies = wikidata?.typeSpecies ?? undefined;
+            source = "Wikidata";
+        }
+
+        enriched.warnings.push(
+            "type species: "
+            + (taxon?.type_taxon
+                ? `PBDB reported "${taxon.type_taxon}", which is not a ${name} binomial`
+                : `PBDB names no type taxon for ${name}`)
+            + (enriched.typeSpecies
+                ? `; seeded "${enriched.typeSpecies}" from ${source}, to confirm against the paper`
+                : "; left unseeded")
+            + (candidates.length > 0
+                ? `. PBDB's species in the genus: ${candidates.join(", ")}`
+                : ""),
+        );
+    }
+
+    // The type specimen, the locality and the stage are the type species' own,
+    // so PBDB is asked about that species and not about the genus (#2385).
+    if (enriched.typeSpecies)
+    {
+        const typeSeed = await fetchPbdbTypeSeed(enriched.typeSpecies);
+        const collection = typeSeed.collection;
+
+        enriched.warnings.push(...typeSeed.warnings);
+        enriched.holotype = typeSeed.holotype;
+
+        if (typeSeed.stages.length > 0)
+        {
+            enriched.stages = typeSeed.stages;
+        }
+
+        if (collection)
+        {
+            enriched.formation = collection.formation ?? undefined;
+            enriched.latitude = collection.lat ?? undefined;
+            enriched.longitude = collection.lng ?? undefined;
+
+            if (collection.cc)
+            {
+                enriched.countryCode = collection.cc;
+                const countries = loadEnrichmentContext().schema.countries ?? {};
+                enriched.country = countries[collection.cc] ?? undefined;
+            }
+
+            // `location.region` holds an ISO 3166-2 code; PBDB reports a plain name.
+            if (collection.state)
+            {
+                enriched.region = resolveRegionCode(
+                    collection.state,
+                    enriched.countryCode,
+                ) ?? undefined;
+
+                if (!enriched.region)
+                {
+                    enriched.warnings.push(
+                        `region: PBDB reported "${collection.state}", which regions.yaml `
+                        + "does not resolve to a single code; left unseeded",
+                    );
+                }
+            }
+        }
+    }
+    else
+    {
+        enriched.warnings.push(
+            "type specimen, location, period.stage: PBDB was not asked, because it "
+            + "records them on the type species and none was settled",
+        );
+    }
 
     if (wikitext)
     {
@@ -2306,20 +2573,15 @@ export async function enrichGenus(
             enriched.ipa = wikitext.ipa;
         }
 
-        if (!enriched.typeSpecies && wikitext.typeSpecies
-            && wikitext.typeSpecies.split(/\s+/)[0] === name)
-        {
-            enriched.typeSpecies = wikitext.typeSpecies;
-        }
-
         if (!enriched.period && wikitext.temporalRange)
         {
             enriched.period = matchPeriod(wikitext.temporalRange) ?? undefined;
         }
 
-        if (!enriched.stage && wikitext.temporalRange)
+        if (!enriched.stages && wikitext.temporalRange)
         {
-            enriched.stage = matchStage(wikitext.temporalRange) ?? undefined;
+            const stage = matchStage(wikitext.temporalRange);
+            enriched.stages = stage ? [stage] : undefined;
         }
 
         if (!enriched.diet && wikitext.summary)
@@ -2389,11 +2651,6 @@ export async function enrichGenus(
             enriched.zoobankId = wikidata.zoobankId;
         }
 
-        if (!enriched.typeSpecies && wikidata.typeSpecies)
-        {
-            enriched.typeSpecies = wikidata.typeSpecies;
-        }
-
         if (!enriched.diet && wikidata.diet)
         {
             enriched.diet = matchDiet(wikidata.diet) ?? undefined;
@@ -2415,9 +2672,10 @@ export async function enrichGenus(
         }
     }
 
-    if (enriched.stage && !enriched.period)
+    // A stage settles the period more narrowly than the genus's interval can.
+    if (enriched.stages)
     {
-        enriched.period = getPeriodForStage(enriched.stage) ?? undefined;
+        enriched.period = getPeriodForStage(enriched.stages[0]) ?? enriched.period;
     }
 
     if (enriched.referenceDoi)
@@ -2586,18 +2844,27 @@ export function convertToGenusYaml(
     species.status = "valid";
     species.type_species = true;
 
-    if (enriched.period ?? enriched.stage)
+    if (enriched.period ?? enriched.stages)
     {
         const period: Record<string, unknown> = {};
 
-        if (enriched.period)
+        // Stages that cross a boundary name both periods, oldest first.
+        const stagePeriods = (enriched.stages ?? [])
+            .map((stage) => getPeriodForStage(stage))
+            .filter((name) => name !== null);
+
+        if (stagePeriods.length > 0)
+        {
+            period.name = [...new Set(stagePeriods)];
+        }
+        else if (enriched.period)
         {
             period.name = [enriched.period];
         }
 
-        if (enriched.stage)
+        if (enriched.stages)
         {
-            period.stage = [enriched.stage];
+            period.stage = enriched.stages;
         }
 
         species.period = period;
@@ -2640,7 +2907,7 @@ export function convertToGenusYaml(
         if (enriched.holotype.specimenId)
         {
             holotypeData.specimen_id = [enriched.holotype.specimenId];
-            holotypeData.specimen_type = "holotype";
+            holotypeData.specimen_type = enriched.holotype.specimenType ?? "holotype";
         }
 
         if (enriched.holotype.institution)

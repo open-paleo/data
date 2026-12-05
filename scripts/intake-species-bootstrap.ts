@@ -37,11 +37,9 @@ import { parse as parseYamlContent, stringify as stringifyYaml } from "yaml";
 import { getWorkingDir } from "./corpus-path.ts";
 import {
     fetchDoiReference,
-    fetchPbdbHolotype,
-    fetchPbdbOccurrence,
     fetchPbdbReferenceDoi,
     fetchPbdbTaxon,
-    matchStage,
+    fetchPbdbTypeSeed,
     parseAuthority,
     resolveRegionCode,
     takeFetchFailures,
@@ -514,11 +512,12 @@ async function main(): Promise<void>
         process.stdout.write("    PBDB has no record\n");
     }
 
-    process.stdout.write("  Fetching PBDB occurrence + holotype...\n");
-    const [occurrence, holotype] = await Promise.all([
-        fetchPbdbOccurrence(binomial),
-        fetchPbdbHolotype(binomial),
-    ]);
+    // The species' own type specimen and type collection, not the first
+    // specimen and occurrence PBDB lists under the name (#2385).
+    process.stdout.write("  Fetching PBDB type specimen + type locality...\n");
+    const typeSeed = await fetchPbdbTypeSeed(binomial, taxon);
+    const collection = typeSeed.collection;
+    const holotype = typeSeed.holotype;
 
     process.stdout.write("  Caching Wikipedia article (genus)...\n");
     const wikipediaCachePath = await cacheWikipediaArticle(genus);
@@ -532,7 +531,7 @@ async function main(): Promise<void>
         process.stdout.write("    No Wikipedia article found / cache write failed\n");
     }
 
-    const warnings = new Array<string>();
+    const warnings = [...typeSeed.warnings];
 
     // Synthesize the citation key from PBDB's reported authority.
     // Authority text comes from `taxon_attr` ("Surname year") when
@@ -618,38 +617,28 @@ async function main(): Promise<void>
         type_species: false,
     };
 
-    // PBDB's `early_interval` is often an epoch or a period rather than a
-    // stage, and `period.stage` takes stage names only (#2070 §3.1).
-    if (taxon?.early_interval)
+    // The stages are the type collection's. The species' own interval spans
+    // every occurrence referred to it, and an interval that is an epoch or a
+    // period is reported in the type seed's warnings, since `period.stage`
+    // takes stage names only (#2070 §3.1).
+    if (typeSeed.stages.length > 0)
     {
-        const stage = matchStage(taxon.early_interval);
-
-        if (stage)
-        {
-            seed.period = { stage: [stage] };
-        }
-        else
-        {
-            warnings.push(
-                `period.stage: PBDB reported the interval "${taxon.early_interval}", which is `
-                + "not a stage name; left unseeded",
-            );
-        }
+        seed.period = { stage: typeSeed.stages };
     }
 
-    if (occurrence?.cc || occurrence?.formation || occurrence?.lat !== undefined)
+    if (collection?.cc || collection?.formation || collection?.lat !== undefined)
     {
         const location: SpeciesSeed["location"] = {};
 
-        if (occurrence.cc)
+        if (collection.cc)
         {
-            location.country = occurrence.cc;
+            location.country = collection.cc;
         }
 
         // `location.region` holds an ISO 3166-2 code; PBDB reports a plain name.
-        if (occurrence.state)
+        if (collection.state)
         {
-            const regionCode = resolveRegionCode(occurrence.state, occurrence.cc);
+            const regionCode = resolveRegionCode(collection.state, collection.cc);
 
             if (regionCode)
             {
@@ -658,22 +647,22 @@ async function main(): Promise<void>
             else
             {
                 warnings.push(
-                    `location.region: PBDB reported "${occurrence.state}", which regions.yaml `
+                    `location.region: PBDB reported "${collection.state}", which regions.yaml `
                     + "does not resolve to a single code; left unseeded",
                 );
             }
         }
 
-        if (occurrence.formation)
+        if (collection.formation)
         {
-            location.formation = occurrence.formation;
+            location.formation = collection.formation;
         }
 
-        // PBDB hands back decimal degrees as strings, which serialize as
+        // PBDB can hand back decimal degrees as strings, which serialize as
         // quoted YAML scalars where the schema wants numbers.
-        if (occurrence.lat !== undefined && occurrence.lng !== undefined)
+        if (collection.lat !== undefined && collection.lng !== undefined)
         {
-            location.coordinates = [Number(occurrence.lat), Number(occurrence.lng)];
+            location.coordinates = [Number(collection.lat), Number(collection.lng)];
         }
 
         seed.location = location;
@@ -683,7 +672,7 @@ async function main(): Promise<void>
     {
         const holotypeBlock: NonNullable<SpeciesSeed["type_specimen"]> = {
             specimen_id: [holotype.specimenId],
-            specimen_type: "holotype",
+            specimen_type: holotype.specimenType ?? "holotype",
         };
 
         if (holotype.institution)
