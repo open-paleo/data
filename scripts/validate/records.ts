@@ -839,6 +839,27 @@ export function checkSpeciesAuthority(context: ValidationContext): void
                     filePath,
                     `species '${species.name ?? "?"}': legacy 'described' field present (year is derived from erected_in)`);
             }
+
+            // `described_in` is a later redescription or rediagnosis: never
+            // the naming paper, nor an account of the specimen that predates
+            // the name.
+            const erectedYear = referenceStoreById.get(species.erected_in ?? "")?.year;
+            const describedYear = referenceStoreById.get(species.described_in ?? "")?.year;
+
+            if (species.described_in && species.described_in === species.erected_in)
+            {
+                checkError(
+                    "Species authority",
+                    filePath,
+                    `species '${species.name ?? "?"}': described_in ${species.described_in} is the paper that named the species; record only a later redescription or rediagnosis`);
+            }
+            else if (typeof describedYear === "number" && typeof erectedYear === "number" && describedYear < erectedYear)
+            {
+                checkError(
+                    "Species authority",
+                    filePath,
+                    `species '${species.name ?? "?"}': described_in ${species.described_in} (${describedYear}) is older than erected_in ${species.erected_in} (${erectedYear}); an account published before the species was named is not a redescription`);
+            }
         }
     }
 }
