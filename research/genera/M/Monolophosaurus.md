@@ -46,8 +46,8 @@
 
 ## References
 
-- `brusatte2010b`: Brusatte, S. L.; Benson, R. B. J.; Currie, P. J.; Zhao, X.-J. (2010). The skull of Monolophosaurus jiangi (Dinosauria: Theropoda) and its implications for early theropod phylogeny and evolution. *Zoological Journal of the Linnean Society* 158(3): 573-607. doi:10.1111/j.1096-3642.2009.00563.x
-- `zhao2009a`: Zhao, X.-J.; Benson, R. B. J.; Brusatte, S. L.; Currie, P. J. (2009). The postcranial skeleton of Monolophosaurus jiangi (Dinosauria: Theropoda) from the Middle Jurassic of Xinjiang, China, and a review of Middle Jurassic Chinese theropods. *Geological Magazine* 147(1): 13-27. doi:10.1017/S0016756809990240
+- `brusatte2010b`: Brusatte, S. L.; Benson, R. B. J.; Currie, P. J.; Zhao, X. J. (2010). The skull of Monolophosaurus jiangi (Dinosauria: Theropoda) and its implications for early theropod phylogeny and evolution. *Zoological Journal of the Linnean Society* 158(3): 573-607. doi:10.1111/j.1096-3642.2009.00563.x
+- `zhao2009a`: Zhao, X. J.; Benson, R. B. J.; Brusatte, S. L.; Currie, P. J. (2009). The postcranial skeleton of Monolophosaurus jiangi (Dinosauria: Theropoda) from the Middle Jurassic of Xinjiang, China, and a review of Middle Jurassic Chinese theropods. *Geological Magazine* 147(1): 13-27. doi:10.1017/S0016756809990240
 - `zhao1993a`: Zhao, X. J.; Currie, P. J. (1993). A large crested theropod from the Jurassic of Xinjiang, People's Republic of China. *Canadian Journal of Earth Sciences* 30(10): 2027-2036. doi:10.1139/e93-178
 - `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `russell1993c`: Russell, D. A.; Zheng, Z. (1993). A large mamenchisaurid from the Junggar Basin, Xinjiang, People's Republic of China. *Canadian Journal of Earth Sciences* 30(10-11): 2082-2095. doi:10.1139/e93-180

@@ -47,7 +47,7 @@
 
 ## References
 
-- `summesberger2000a`: Summesberger, H.; Wagreich, M.; Tröger, K.-A.; Scholger, R. (2000). Piesting-Formation, Grünbach-Formation und Maiersdorf-Formation - drei neue lithostratigraphische Termini in der Gosau-Gruppe (Oberkreide) von Grünbach und der Neuen Welt (Niederösterreich). *Berichte des Instituts für Geologie und Paläontologie der Karl-Franzens Universität Graz* 2: 23.
+- `summesberger2000a`: Summesberger, H.; Wagreich, M.; Tröger, K. A.; Scholger, R. (2000). Piesting-Formation, Grünbach-Formation und Maiersdorf-Formation - drei neue lithostratigraphische Termini in der Gosau-Gruppe (Oberkreide) von Grünbach und der Neuen Welt (Niederösterreich). *Berichte des Instituts für Geologie und Paläontologie der Karl-Franzens Universität Graz* 2: 23.
 - `hradecká1999a`: Hradecká, L.; Lobitzer, H.; Ottner, F.; Švábenická, L.; Svobodová, M. (1999). Biostratigraphy and facies of selected exposures in the Grünbach-Neue Welt Gosau-Group (Coal-Bearing Series, Inoceramus-Marl and Zweiersdorf-Formation, Late Cretaceous and Paleocene, Lower Austria). *Abhandlungen der Geologischen Bundesanstalt* 56(2): 519-551.
 - `suess1881a`: Suess, E. (1881). Note on the Gosau Beds of the Neue Welt, west of Wiener Neustadt. *Quarterly Journal of the Geological Society of London* 37(1-4): 702-703. doi:10.1144/GSL.JGS.1881.037.01-04.50
 - `csiki-sava2015a`: Csiki-Sava, Z.; Buffetaut, E.; Ősi, A.; Pereda-Suberbiola, X.; Brusatte, S. L. (2015). Island life in the Cretaceous — faunal composition, biogeography, evolution, and extinction of land-living vertebrates on the Late Cretaceous European archipelago. *ZooKeys* 469: 1-161. doi:10.3897/zookeys.469.8439

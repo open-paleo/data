@@ -17,5 +17,5 @@
 
 ## References
 
-- `o'connor2025b`: O'Connor, J. K.; Clark, A. D.; Kuo, P.-C.; Wang, M.; Shinya, A.; Van Beek, C.; Chang, H. (2025). Avian features of Archaeopteryx feeding apparatus reflect elevated demands of flight. *The Innovation* 7(2): 101086. doi:10.1016/j.xinn.2025.101086
+- `o'connor2025b`: O'Connor, J. K.; Clark, A. D.; Kuo, P. C.; Wang, M.; Shinya, A.; Van Beek, C.; Chang, H. (2025). Avian features of Archaeopteryx feeding apparatus reflect elevated demands of flight. *The Innovation* 7(2): 101086. doi:10.1016/j.xinn.2025.101086
 - `o'connor2026a`: O'Connor, J.; Marugán-Lobón, J. (2026). Evaluating variation in Solnhofen avialans. *Biology Letters* 22(3): 20250601. doi:10.1098/rsbl.2025.0601

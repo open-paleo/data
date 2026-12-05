@@ -19,4 +19,4 @@
 
 ## Other references
 
-- `tosolini1999a`: Tosolini, A.-M. P.; McLoughlin, S.; Drinnan, A. N. (1999). Stratigraphy and fluvial sedimentary facies of the Neocomian lower Strzelecki Group, Gippsland Basin, Victoria. *Australian Journal of Earth Sciences* 46: 951-970.
+- `tosolini1999a`: Tosolini, A. M. P.; McLoughlin, S.; Drinnan, A. N. (1999). Stratigraphy and fluvial sedimentary facies of the Neocomian lower Strzelecki Group, Gippsland Basin, Victoria. *Australian Journal of Earth Sciences* 46: 951-970.

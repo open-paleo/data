@@ -34,7 +34,7 @@
 
 ## References
 
-- `tang2001c`: Tang, F.; Jin, X.; Kang, X.; Zhang, G. (2001). Omeisaurus maoianus: a complete Sauropoda from Jingyan, Sichuan. In *Omeisaurus maoianus: a complete Sauropoda from Jingyan, Sichuan*. China Ocean Press, Beijing.
+- `tang2001c`: Tang, F.; Jin, X.; Kang, X.; Zhang, G. (2001). Omeisaurus maoianus: a complete Sauropoda from Jingyan, Sichuan. China Ocean Press, Beijing.
 - `ren2020b`: Ren, X. X.; Huang, J. D.; You, H. L. (2020). The second mamenchisaurid dinosaur from the Middle Jurassic of Eastern China. *Historical Biology* 32(5): 602-610. doi:10.1080/08912963.2018.1515935
 - `dong1983a`: Dong, Z.; Zhou, S.; Zhang, H. (1983). [Dinosaurs from the Jurassic of Sichuan]. *Palaeontologica Sinica, New Series C, Whole Number* 162(23): 1-136.
 - `he1984b`: He, X.; Li, K.; Cai, K.; Gao, Y. (1984). Omeisaurus tianfuensis: a new species of Omeisaurus from Dashanpu, Zigong, Sichuan. *Journal of Chengdu College of Geology* 1984(Supplement 2): 13-32.

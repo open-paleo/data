@@ -16,4 +16,4 @@
 
 ## References
 
-- `chen2025b`: Chen, X.-Y.; Wang, Y.-M.; Zhang, Q.-N.; Wang, T.; You, H.-L. (2025). A new species of Xingxiulong (Dinosauria, Sauropodomorpha) from the lower Jurassic Lufeng formation of Yunnan Province, China. *Historical Biology* 37(12): 2800-2809. doi:10.1080/08912963.2025.2458130
+- `chen2025b`: Chen, X. Y.; Wang, Y. M.; Zhang, Q. N.; Wang, T.; You, H. L. (2025). A new species of Xingxiulong (Dinosauria, Sauropodomorpha) from the lower Jurassic Lufeng formation of Yunnan Province, China. *Historical Biology* 37(12): 2800-2809. doi:10.1080/08912963.2025.2458130

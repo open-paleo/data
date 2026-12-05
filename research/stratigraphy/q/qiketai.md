@@ -37,7 +37,7 @@
 
 ## References
 
-- `wang1998b`: Wang, Y.-D.; Jiang, D.-X.; Yang, H.-Q.; Sun, F. (1998). Middle Jurassic spore-pollen assemblages from Turpan-Shanshan area, Xinjiang. *Acta Botanica Sinica* 40(10): 969-976.
+- `wang1998b`: Wang, Y. D.; Jiang, D. X.; Yang, H. Q.; Sun, F. (1998). Middle Jurassic spore-pollen assemblages from Turpan-Shanshan area, Xinjiang. *Acta Botanica Sinica* 40(10): 969-976.
 - `greene2000a`: Greene, T. J.; Carroll, A. R.; Hendrix, M. S.; Cheng, K.; Zeng, X. (2000). Sedimentology and paleogeography of the Middle Jurassic Qiketai Formation, Turpan-Hami Basin, Northwest China. In *Lake Basins Through Space and Time (Gierlowski-Kordesch, E. H.; Kelts, K. R., eds.)*, pp. 141-152.
 - `maisch2019a`: Maisch, M. W.; Matzke, A. T. (2019). First record of a eusauropod (Dinosauria: Sauropoda) from the Upper Jurassic Qigu-Formation (southern Junggar Basin, China), and a reconsideration of Late Jurassic sauropod diversity in Xinjiang. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 291(1): 109-117. doi:10.1127/njgpa/2019/0792
 - `fang2015a`: Fang, Y.; Wu, C.; Guo, Z.; Hou, K.; Dong, L.; Wang, L.; Li, L. (2015). Provenance of the southern Junggar Basin in the Jurassic: evidence from detrital zircon geochronology and depositional environments. *Sedimentary Geology* 315: 47-63. doi:10.1016/j.sedgeo.2014.10.014

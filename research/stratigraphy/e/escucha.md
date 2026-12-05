@@ -64,4 +64,4 @@
 ## Other references
 
 - `schudack2009a`: Schudack, U.; Schudack, M. (2009). Ostracod biostratigraphy in the Lower Cretaceous of the Iberian Chain (eastern Spain). *Journal of Iberian Geology* 35: 141-168.
-- `tibert2013a`: Tibert, N. E.; Colin, J.-P.; Kirkland, J. I.; Alcalá, L.; Martín-Closas, C. (2013). Lower Cretaceous ostracods from the Escucha Formation, Ariño, Spain (Iberian Basin): paleontological implications for age and depositional environment. *Micropaleontology* 9(1): 83-91.
+- `tibert2013a`: Tibert, N. E.; Colin, J. P.; Kirkland, J. I.; Alcalá, L.; Martín-Closas, C. (2013). Lower Cretaceous ostracods from the Escucha Formation, Ariño, Spain (Iberian Basin): paleontological implications for age and depositional environment. *Micropaleontology* 9(1): 83-91.

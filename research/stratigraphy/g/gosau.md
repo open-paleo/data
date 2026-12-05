@@ -22,4 +22,4 @@
 ## Other references
 
 - `hradecká1999a`: Hradecká, L.; Lobitzer, H.; Ottner, F.; Švábenická, L.; Svobodová, M. (1999). Biostratigraphy and facies of selected exposures in the Grünbach-Neue Welt Gosau-Group (Coal-Bearing Series, Inoceramus-Marl and Zweiersdorf-Formation, Late Cretaceous and Paleocene, Lower Austria). *Abhandlungen der Geologischen Bundesanstalt* 56(2): 519-551.
-- `summesberger2000a`: Summesberger, H.; Wagreich, M.; Tröger, K.-A.; Scholger, R. (2000). Piesting-Formation, Grünbach-Formation und Maiersdorf-Formation - drei neue lithostratigraphische Termini in der Gosau-Gruppe (Oberkreide) von Grünbach und der Neuen Welt (Niederösterreich). *Berichte des Instituts für Geologie und Paläontologie der Karl-Franzens Universität Graz* 2: 23.
+- `summesberger2000a`: Summesberger, H.; Wagreich, M.; Tröger, K. A.; Scholger, R. (2000). Piesting-Formation, Grünbach-Formation und Maiersdorf-Formation - drei neue lithostratigraphische Termini in der Gosau-Gruppe (Oberkreide) von Grünbach und der Neuen Welt (Niederösterreich). *Berichte des Instituts für Geologie und Paläontologie der Karl-Franzens Universität Graz* 2: 23.

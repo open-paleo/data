@@ -46,7 +46,7 @@
 ## References
 
 - `tong2021a`: Tong, H.; Chanthasit, P.; Naksri, W.; Ditbanjong, P.; Suteethorn, S.; Buffetaut, E.; Suteethorn, V.; Wongko, K.; Deesri, U.; Claude, J. (2021). Yakemys multiporcata n. g. n. sp., a large macrobaenid turtle from the basal Cretaceous of Thailand, with a review of the turtle fauna from the Phu Kradung Formation and its stratigraphical implications. *Diversity* 13(12): 630. doi:10.3390/d13120630
-- `nilpanapan2026a`: Nilpanapan, Apirut; Manitkoon, Sita; Suteethorn, Varavudh; Lauprasert, Komsorn (2026). A new mamenchisaurid sauropod from the Lower Phu Kradung Formation, Upper Jurassic of northeastern Thailand. *Scientific Reports* 16(1). doi:10.1038/s41598-026-49822-3
+- `nilpanapan2026a`: Nilpanapan, A.; Manitkoon, S.; Suteethorn, V.; Lauprasert, K. (2026). A new mamenchisaurid sauropod from the Lower Phu Kradung Formation, Upper Jurassic of northeastern Thailand. *Scientific Reports* 16(1). doi:10.1038/s41598-026-49822-3
 - `racey2009b`: Racey, A.; Goodall, J. G. S. (2009). Palynology and stratigraphy of the Mesozoic Khorat Group red bed sequences from Thailand. *Geological Society, London, Special Publications* 315: 69-83. doi:10.1144/SP315.6
 - `jia2022a`: Jia, S. W.; Huang, B. C.; Yan, Y. G.; Zhao, Q.; Li, N. T. (2022). Paleomagnetic study on the Mesozoic tectonic evolution of the Indochina Block. *Chinese Journal of Geophysics* 65(9): 3481-3501. doi:10.6038/cjg2022P0927
 - `racey2009a`: Racey, A. (2009). Mesozoic red bed sequences from SE Asia and the significance of the Khorat Group of NE Thailand. *Geological Society, London, Special Publications* 315(1): 41-67. doi:10.1144/SP315.5

@@ -53,6 +53,6 @@
 
 ## Other references
 
-- `pons1990a`: Pons, D.; Berthou, P.-Y.; Campos, D. de A. (1990). Quelques observations sur la palynologie de l'Aptien supérieur et de l'Albien du Bassin d'Araripe [Some observations on the palynology of the upper Aptian and Albian of the Araripe Basin]. In *Atas do Simpósio sobre a Bacia do Araripe e Bacias Interiores do Nordeste, Crato, 14–16 de Junho de 1990 (Campos, D. de A.; Viana, M. S. S.; Brito, P. M.; Beurlen, G., eds.)*, pp. 241-252.
+- `pons1990a`: Pons, D.; Berthou, P. Y.; Campos, D. de A. (1990). Quelques observations sur la palynologie de l'Aptien supérieur et de l'Albien du Bassin d'Araripe [Some observations on the palynology of the upper Aptian and Albian of the Araripe Basin]. In *Atas do Simpósio sobre a Bacia do Araripe e Bacias Interiores do Nordeste, Crato, 14–16 de Junho de 1990 (Campos, D. de A.; Viana, M. S. S.; Brito, P. M.; Beurlen, G., eds.)*, pp. 241-252.
 - `martill1993a`: Martill, D. M.; Wilby, P. R. (1993). Stratigraphy. In *Fossils of the Santana and Crato Formations, Brazil (Martill, D. M., ed.)*, pp. 20-50. The Palaeontological Association, London.
 - `valença2003a`: Valença, L. M. M.; Neumann, V. H.; Mabesoone, J. M. (2003). An overview on Callovian-Cenomanian intracratonic basins of Northeast Brazil: onshore stratrigraphic [sic] record of the opening of the southern Atlantic. *Geologica Acta* 1(3): 261-275. doi:10.1344/105.000001614
