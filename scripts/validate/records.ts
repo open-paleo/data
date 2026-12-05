@@ -445,6 +445,75 @@ export function checkTypeSpecies(context: ValidationContext): void
 }
 
 /**
+ * Whether a species carries the status nomen dubium.
+ *
+ * @param species - The species to test.
+ * @returns True when its status is "nomen dubium".
+ */
+function isNomenDubium(species: Species): boolean
+{
+    return species.status === "nomen dubium";
+}
+
+/**
+ * The "Nomen dubium diagnosis" check.
+ *
+ * A nomen dubium carries no `diagnostic_features`, because the status says
+ * its type material cannot be diagnosed. A species with that status may not
+ * carry them, and neither may its genus when the genus rests on it: when the
+ * type species is a nomen dubium, or every species is one.
+ *
+ * @param context - The loaded data the checks read.
+ */
+export function checkNomenDubiumDiagnosis(context: ValidationContext): void
+{
+    const {
+        genusParsed,
+    } = context;
+
+    for (const [filePath, doc] of genusParsed)
+    {
+        if (!doc || !Array.isArray(doc.species))
+        {
+            continue;
+        }
+
+        const speciesList = doc.species.filter(species => species);
+
+        for (const species of speciesList)
+        {
+            if (isNomenDubium(species) && species.diagnostic_features?.length)
+            {
+                checkError(
+                    "Nomen dubium diagnosis",
+                    filePath,
+                    `species '${species.name ?? "?"}': a nomen dubium has 'diagnostic_features'`);
+            }
+        }
+
+        if (doc.diagnostic_features?.length)
+        {
+            const typeSpecies = speciesList.find(species => species.type_species === true);
+
+            if (typeSpecies && isNomenDubium(typeSpecies))
+            {
+                checkError(
+                    "Nomen dubium diagnosis",
+                    filePath,
+                    `the genus has 'diagnostic_features' but its type species '${typeSpecies.name ?? "?"}' is a nomen dubium`);
+            }
+            else if (speciesList.length > 0 && speciesList.every(isNomenDubium))
+            {
+                checkError(
+                    "Nomen dubium diagnosis",
+                    filePath,
+                    "the genus has 'diagnostic_features' but every species is a nomen dubium");
+            }
+        }
+    }
+}
+
+/**
  * The "Stage-period agreement" check.
  *
  * Stage-period agreement
