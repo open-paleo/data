@@ -18,6 +18,6 @@
 
 ## References
 
-- `zhao2006a`: Zhao, X.; Cheng, Z.; Xu, X.; Makovicky, P. J. (2006). A new ceratopsian from the Upper Jurassic Houcheng Formation of Hebei, China. *Acta Geologica Sinica* 80(4): 467-473.
+- `zhao2006a`: Zhao, X.; Cheng, Z.; Xu, X.; Makovicky, P. J. (2006). A new ceratopsian from the Upper Jurassic Houcheng Formation of Hebei, China. *Acta Geologica Sinica (English Edition)* 80(4): 467-473.
 - `zhao1983a`: Zhao, X. (1983). Phylogeny and evolutionary stages of Dinosauria. *Acta Palaeontologica Polonica* 28(1-2): 295-306.
 - `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.

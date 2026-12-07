@@ -17,4 +17,4 @@
 ## References
 
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
-- `zhao2006a`: Zhao, X.; Cheng, Z.; Xu, X.; Makovicky, P. J. (2006). A new ceratopsian from the Upper Jurassic Houcheng Formation of Hebei, China. *Acta Geologica Sinica* 80(4): 467-473.
+- `zhao2006a`: Zhao, X.; Cheng, Z.; Xu, X.; Makovicky, P. J. (2006). A new ceratopsian from the Upper Jurassic Houcheng Formation of Hebei, China. *Acta Geologica Sinica (English Edition)* 80(4): 467-473.

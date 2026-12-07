@@ -48,6 +48,6 @@
 ## References
 
 - `you2018a`: You, H.; Morschhauser, E. M.; Li, D.; Dodson, P. (2018). Introducing the Mazongshan Dinosaur Fauna. *Journal of Vertebrate Paleontology* 38(sup1): 1-11. doi:10.1080/02724634.2017.1396995
-- `you2005b`: You, H.; Li, D.; Ji, Q.; Lamanna, M. C.; Dodson, P. (2005). On a new genus of basal neoceratopsian dinosaur from the Early Cretaceous of Gansu Province, China. *Acta Geologica Sinica* 79(5): 593-597.
+- `you2005b`: You, H.; Li, D.; Ji, Q.; Lamanna, M. C.; Dodson, P. (2005). On a new genus of basal neoceratopsian dinosaur from the Early Cretaceous of Gansu Province, China. *Acta Geologica Sinica (English Edition)* 79(5): 593-597.
 - `morschhauser2018a`: Morschhauser, E. M.; You, H.; Li, D.; Dodson, P. (2018). Phylogenetic history of Auroraceratops rugosus (Ceratopsia: Ornithischia) from the Lower Cretaceous of Gansu Province, China. *Journal of Vertebrate Paleontology* 38(sup1): 117-147. doi:10.1080/02724634.2018.1509866
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
