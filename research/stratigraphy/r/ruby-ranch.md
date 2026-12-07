@@ -29,5 +29,5 @@
 
 ## Other references
 
-- `kirkland1998e`: Kirkland, J. I.; Lucas, S. G.; Estep, J. W. (1998). Cretaceous dinosaurs of the Colorado Plateau. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 67-89.
+- `kirkland1998e`: Kirkland, J. I.; Lucas, S. G.; Estep, J. W. (1998). Cretaceous dinosaurs of the Colorado Plateau. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 79-89.
 - `burton2006a`: Burton, D.; Greenhalgh, B. W.; Britt, B. B.; Kowallis, B. J.; Elliott, W. S., Jr.; Barrick, R. (2006). New radiometric ages from the Cedar Mountain Formation, Utah and the Cloverly Formation, Wyoming – implications for contained dinosaur faunas. *Geological Society of America Abstracts with Programs* 38(7): 52.

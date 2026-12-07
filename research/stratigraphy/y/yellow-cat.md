@@ -119,5 +119,5 @@
 
 - `greenhalgh2006a`: Greenhalgh, B. W.; Britt, B. B.; Kowallis, B. J. (2006). New U-Pb age control for the lower Cedar Mountain Formation and an evaluation of the Morrison Formation/Cedar Mountain Formation boundary, Utah. *Geological Society of America Abstracts with Programs* 38(6): 7.
 - `kirkland1997a`: Kirkland, J. I.; Britt, B. B.; Burge, D. L.; Carpenter, K.; Cifelli, R. L.; DeCourten, F. L.; Eaton, J. G.; Hasiotis, S.; Lawton, T. F. (1997). Lower to Middle Cretaceous dinosaur faunas of the Central Colorado Plateau. *Brigham Young University Geological Studies* 42(II): 69-103.
-- `kirkland1998e`: Kirkland, J. I.; Lucas, S. G.; Estep, J. W. (1998). Cretaceous dinosaurs of the Colorado Plateau. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 67-89.
+- `kirkland1998e`: Kirkland, J. I.; Lucas, S. G.; Estep, J. W. (1998). Cretaceous dinosaurs of the Colorado Plateau. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 79-89.
 - `kirkland1999a`: Kirkland, J. I.; Cifelli, R. L.; Britt, B. B.; Burge, D. L.; DeCourten, F.; Eaton, J. G.; Parrish, J. M. (1999). Distribution of vertebrate faunas in the Cedar Mountain Formation, east-central Utah. In *Vertebrate Paleontology in Utah (Gillette, D. D., ed.)*, pp. 201-218.
