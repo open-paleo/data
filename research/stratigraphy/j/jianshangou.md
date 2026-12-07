@@ -41,5 +41,5 @@
 
 ## Other references
 
-- `chen1980a`: Chen, P.; Wen, S.; Zhou, Z.; et al. (1980). 辽宁西部晚中生代陆相地层研究 [Studies on the Late Mesozoic continental formations of western Liaoning]. *Bulletin of the Nanjing Institute of Geology and Palaeontology, Academia Sinica*: 22-55.
+- `chen1980a`: Chen, P. J.; Wen, S. X.; Zhou, Z. Y.; Li, B. X.; Lin, Q. B.; Zhang, L. J.; Li, W. B.; Liu, Z. S.; Li, Z. P. (1980). 辽宁西部晚中生代陆相地层研究 [Studies on the Late Mesozoic continental formations of western Liaoning]. *Bulletin of the Nanjing Institute of Geology and Palaeontology, Academia Sinica*: 22-55.
 - `swisher1999a`: Swisher, C. C., III; Wang, Y.; Wang, X.; Xu, X.; Wang, Y. (1999). Cretaceous age for the feathered dinosaurs of Liaoning, China. *Nature* 400(6739): 58-61. doi:10.1038/21872

@@ -41,7 +41,7 @@
 - `rozhdestvensky1966a`: Rozhdestvensky, A. K. (1966). Novye igyanodonti ie tsentrallinoy Asii. Phillogeneticheskye y taksonomicheskye veaimoothoshenia poednich Iguanodontidae y rannich Hadrosauridae [New iguanodonts from central Asia. Phylogenetic and taxonomic relationships of late Iguanodontidae and early Hadrosauridae]. *Paleontologicheskii Zhurnal* 1966(3): 103-116.
 - `norman1990a`: Norman, D. B.; Weishampel, D. B. (1990). Iguanodontidae and related ornithopods. In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 510-533. University of California Press, Berkeley.
 - `vanitterbeeck2001a`: Van Itterbeeck, J.; Bultynck, P.; Li, G. W.; Vandenberghe, N. (2001). Stratigraphy, sedimentology and palaeoecology of the dinosaur-bearing Cretaceous strata at Dashuiguo (Inner Mongolia, People's Republic China). *Bulletin de l'Institut royal des Sciences naturelles, Sciences de la Terre* 71(Supplément): 51-70.
-- `hao2024a`: Hao, M.; Li, Z.; Wang, Z.; Wang, S.; Ma, F.; Qinggele; Logan King, J.; Pei, R.; Zhao, Q.; Xu, X. (2024). A new oviraptorosaur from the Lower Cretaceous Miaogou Formation of western Inner Mongolia, China. *Cretaceous Research* 167: 106023. doi:10.1016/j.cretres.2024.106023
+- `hao2024a`: Hao, M.; Li, Z.; Wang, Z.; Wang, S.; Ma, F.; Qinggele; King, J. L.; Pei, R.; Zhao, Q.; Xu, X. (2024). A new oviraptorosaur from the Lower Cretaceous Miaogou Formation of western Inner Mongolia, China. *Cretaceous Research* 167: 106023. doi:10.1016/j.cretres.2024.106023
 
 ## Other references
 
