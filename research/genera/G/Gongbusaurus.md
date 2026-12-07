@@ -25,7 +25,7 @@
 - `dong1983a`: Dong, Z.; Zhou, S.; Zhang, H. (1983). [Dinosaurs from the Jurassic of Sichuan]. *Palaeontologica Sinica, New Series C, Whole Number* 162(23): 1-136.
 - `weishampel1990a`: Weishampel, D. B.; Witmer, L. M. (1990). Lesothosaurus, Pisanosaurus, and Technosaurus. In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 416-425. University of California Press, Berkeley.
 - `norman2004c`: Norman, D. B.; Witmer, L. M.; Weishampel, D. B. (2004). Basal Ornithischia. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 325-334. University of California Press, Berkeley.
-- `galton2007c`: Galton, P. M. (2007). Teeth of ornithischian dinosaurs (mostly Ornithopoda) from the Morrison Formation (Upper Jurassic) of the western United States. In *Horns and Beaks: Ceratopsian and Ornithopod Dinosaurs*, pp. 17-47. Indiana University Press, Bloomington.
+- `galton2007c`: Galton, P. M. (2007). Teeth of ornithischian dinosaurs (mostly Ornithopoda) from the Morrison Formation (Upper Jurassic) of the western United States. In *Horns and Beaks: Ceratopsian and Ornithopod Dinosaurs (Carpenter, K., ed.)*, pp. 17-47. Indiana University Press, Bloomington.
 - `butler2008b`: Butler, R. J.; Upchurch, P.; Norman, D. B. (2008). The phylogeny of the ornithischian dinosaurs. *Journal of Systematic Palaeontology* 6(1): 1-40. doi:10.1017/S1477201907002271
 - `boyd2015a`: Boyd, C. A. (2015). The systematic relationships and biogeographic history of ornithischian dinosaurs. *PeerJ* 3: e1523. doi:10.7717/peerj.1523
 

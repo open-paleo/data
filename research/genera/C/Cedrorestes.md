@@ -33,7 +33,7 @@
 
 ## References
 
-- `gilpin2007a`: Gilpin, D.; DiCroce, T.; Carpenter, K. (2007). A possible new basal hadrosaur from the Lower Cretaceous Cedar Mountain Formation of eastern Utah. In *Horns and Beaks: Ceratopsian and Ornithopod Dinosaurs*, pp. 79-89. Indiana University Press, Bloomington. doi:10.2307/j.ctt1zxz1md.10
+- `gilpin2007a`: Gilpin, D.; DiCroce, T.; Carpenter, K. (2007). A possible new basal hadrosaur from the Lower Cretaceous Cedar Mountain Formation of eastern Utah. In *Horns and Beaks: Ceratopsian and Ornithopod Dinosaurs (Carpenter, K., ed.)*, pp. 79-89. Indiana University Press, Bloomington. doi:10.2307/j.ctt1zxz1md.10
 - `kirkland2007a`: Kirkland, J. I.; Madsen, S. K. (2007). The Lower Cretaceous Cedar Mountain Formation, eastern Utah: the view up an always interesting learning curve. In *Field Guide to Geological Excursions in Southern Utah (Geological Society of America Rocky Mountain Section 2007 Annual Meeting)*, pp. 1-108.
 - `mcdonald2010b`: McDonald, A. T.; Kirkland, J. I.; DeBlieux, D. D.; Madsen, S. K.; Cavin, J.; Milner, A. R. C.; Panzarin, L. (2010). New Basal Iguanodonts from the Cedar Mountain Formation of Utah and the Evolution of Thumb-Spiked Dinosaurs. *PLoS ONE* 5(11): e14075. doi:10.1371/journal.pone.0014075
 - `kirkland2016a`: Kirkland, J. I.; Suarez, M.; Suarez, C.; Hunt-Foster, R. (2016). The Lower Cretaceous in east-central Utah — the Cedar Mountain Formation and its bounding strata. *Geology of the Intermountain West* 3: 101-228. doi:10.31711/giw.v3.pp101-228

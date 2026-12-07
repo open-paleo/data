@@ -20,7 +20,7 @@
 
 ## References
 
-- `brill2007a`: Brill, K.; Carpenter, K. (2007). A description of a new ornithopod from the Lytle Member of the Purgatoire Formation (Lower Cretaceous) and a reassessment of the skull of Camptosaurus. *Horns and Beaks: Ceratopsian and Ornithopod Dinosaurs*: 49-67.
+- `brill2007a`: Brill, K.; Carpenter, K. (2007). A description of a new ornithopod from the Lytle Member of the Purgatoire Formation (Lower Cretaceous) and a reassessment of the skull of Camptosaurus. In *Horns and Beaks: Ceratopsian and Ornithopod Dinosaurs (Carpenter, K., ed.)*, pp. 49-67. Indiana University Press, Bloomington.
 - `noblett1987a`: Noblett, J. B.; Cohen, A. S.; Leonard, E. M.; Loeffler, B. M.; Gevirtzman, D. A. (1987). The Garden of the Gods and basal Phanerozoic nonconformity in and near Colorado Springs, Colorado. In *Geological Society of America Centennial Field Guide, Rocky Mountain Section*, pp. 335-338.
 - `mateer1987a`: Mateer, N. J. (1987). The Dakota Group of northeastern New Mexico and southern Colorado. In *New Mexico Geological Society Guidebook, 38th Field Conference, Northeastern New Mexico*, pp. 223-236.
 - `sprinkel2012a`: Sprinkel, D. A.; Madsen, S. K.; Kirkland, J. I.; Waanders, G. L.; Hunt, G. J. (2012). Cedar Mountain and Dakota Formations around Dinosaur National Monument—evidence of the first incursion of the Cretaceous Western Interior Seaway into Utah. *Utah Geological Survey Special Study* 143: 1-21.

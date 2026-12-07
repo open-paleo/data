@@ -23,7 +23,7 @@
 ## References
 
 - `mateer1987a`: Mateer, N. J. (1987). The Dakota Group of northeastern New Mexico and southern Colorado. In *New Mexico Geological Society Guidebook, 38th Field Conference, Northeastern New Mexico*, pp. 223-236.
-- `brill2007a`: Brill, K.; Carpenter, K. (2007). A description of a new ornithopod from the Lytle Member of the Purgatoire Formation (Lower Cretaceous) and a reassessment of the skull of Camptosaurus. *Horns and Beaks: Ceratopsian and Ornithopod Dinosaurs*: 49-67.
+- `brill2007a`: Brill, K.; Carpenter, K. (2007). A description of a new ornithopod from the Lytle Member of the Purgatoire Formation (Lower Cretaceous) and a reassessment of the skull of Camptosaurus. In *Horns and Beaks: Ceratopsian and Ornithopod Dinosaurs (Carpenter, K., ed.)*, pp. 49-67. Indiana University Press, Bloomington.
 - `mcdonald2010b`: McDonald, A. T.; Kirkland, J. I.; DeBlieux, D. D.; Madsen, S. K.; Cavin, J.; Milner, A. R. C.; Panzarin, L. (2010). New Basal Iguanodonts from the Cedar Mountain Formation of Utah and the Evolution of Thumb-Spiked Dinosaurs. *PLoS ONE* 5(11): e14075. doi:10.1371/journal.pone.0014075
 
 ## Other references
