@@ -322,7 +322,8 @@ export function checkSelfContainedReferences(context: ValidationContext): void
  * Reference store integrity — each references/<letter>/<id>.yml file must
  * parse, carry an `id` equal to its filename (NFC + lowercase), and hold the
  * required bibliographic fields, with any page range written with a plain
- * hyphen. This is the single source of truth for
+ * hyphen, initials spaced rather than hyphenated, and no `book` that repeats
+ * the title. This is the single source of truth for
  * bibliographic data, so completeness is enforced here rather than per citing
  * file.
  *
@@ -420,6 +421,33 @@ export function checkReferenceStoreIntegrity(context: ValidationContext): void
                 "Reference store integrity",
                 filePath,
                 `reference '${entry.id ?? baseName}': pages '${entry.pages}' uses a dash other than a hyphen; write it as '${String(entry.pages).replace(/[‐-―−]/g, "-")}'`);
+        }
+
+        // Initials are spaced and never hyphenated (`Zhao, X. J.`), in the
+        // authors and in the editors a chapter names in its `book`, so that one
+        // person cannot be written two ways.
+        for (const field of ["authors", "book"] as const)
+        {
+            const hyphenatedInitials = typeof entry[field] === "string" ? entry[field].match(/\p{Lu}\.-\p{Lu}\./u) : null;
+
+            if (hyphenatedInitials !== null)
+            {
+                checkError(
+                    "Reference store integrity",
+                    filePath,
+                    `reference '${entry.id ?? baseName}': ${field} writes initials with a hyphen ('${hyphenatedInitials[0]}'); space them ('${hyphenatedInitials[0].replace("-", " ")}')`);
+            }
+        }
+
+        // A standalone book has a title and a publisher; `book` names the
+        // volume a chapter sits in, so a `book` that repeats the title is a
+        // standalone book written as a chapter of itself.
+        if (typeof entry.book === "string" && typeof entry.title === "string" && entry.book.replace(/\s+/g, " ").trim() === entry.title.replace(/\s+/g, " ").trim())
+        {
+            checkError(
+                "Reference store integrity",
+                filePath,
+                `reference '${entry.id ?? baseName}': book repeats the title; a standalone book has a title and a publisher and no book`);
         }
 
         // Each other form a work is cited in changes the author, the year, the

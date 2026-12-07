@@ -776,6 +776,67 @@ export function checkUnbalancedQuotation(context: ValidationContext): void
 }
 
 /**
+ * Markup that has no place in plain text, each with what it is.
+ */
+const markupPatterns: Array<[RegExp, string]> = [
+    [/\*/, "a markdown asterisk"],
+    [/(?<![\p{L}\p{N}/_])_[^_\s][^_]*_(?![\p{L}\p{N}_])/u, "markdown underscores"],
+    [/`/, "a markdown backtick"],
+    [/\]\(/, "a markdown link"],
+    [/^#+\s/m, "a markdown heading"],
+    [/<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?\/?>/i, "an HTML tag"],
+    [/&(?:[a-z]+|#\d+|#x[0-9a-f]+);/i, "an HTML entity"],
+    [/''|\[\[|\]\]|\{\{|\}\}/, "wiki markup"],
+];
+
+/**
+ * The "Markup in text" check.
+ *
+ * Markup in text — record text is plain: a consumer shows it as it stands,
+ * so a name italicized with asterisks reaches the page with its asterisks.
+ * Every string in the records, the units, the registries and the reference
+ * store is read, titles included; a URL or DOI is not text. Markup copied
+ * from a source's own formatting is still markup, so quotations are read too.
+ *
+ * @param context - The loaded data the checks read.
+ */
+export function checkMarkupInText(context: ValidationContext): void
+{
+    const {
+        allParsed,
+        findStratigraphyFile,
+        referenceStoreParsed,
+        registrySources,
+        stratigraphy,
+    } = context;
+
+    const documents: Array<[string, unknown, string]> = [
+        ...allParsed.map(([filePath, doc]): [string, unknown, string] => [filePath, doc, ""]),
+        ...[...referenceStoreParsed].map(([filePath, entry]): [string, unknown, string] => [filePath, entry, ""]),
+        ...Object.entries(stratigraphy).map(([unitName, unit]): [string, unknown, string] => [findStratigraphyFile(unitName), unit, unitName]),
+        ...registrySources.flatMap(([filePath, registry]) => Object.entries(registry ?? {}).map(([entryKey, entry]): [string, unknown, string] => [filePath, entry, entryKey])),
+    ];
+
+    for (const [filePath, node, trail] of documents)
+    {
+        walkStrings(node, (text, _, stringTrail) =>
+        {
+            for (const [pattern, markup] of markupPatterns)
+            {
+                const match = pattern.exec(text);
+
+                if (match !== null)
+                {
+                    const excerpt = text.slice(Math.max(0, match.index - 30), match.index + match[0].length + 30).replace(/\s+/g, " ");
+
+                    checkError("Markup in text", filePath, `${stringTrail}: ${markup} in "…${excerpt}…"; record text is plain`);
+                }
+            }
+        }, { skipKeys: new Set(["url", "doi"]) }, trail);
+    }
+}
+
+/**
  * Runs the "Curly quotes" check.
  *
  * @param context - The loaded data the checks read.

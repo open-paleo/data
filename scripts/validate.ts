@@ -15,6 +15,7 @@ import {
     checkCommentEatenScalars,
     checkCurlyQuotes,
     checkIdentifierCompliance,
+    checkMarkupInText,
     checkNotesStyle,
     checkReferenceKeyInProse,
     checkSpaceBeforePunctuation,
@@ -154,6 +155,7 @@ const checks: Array<[string, (context: ValidationContext) => void]> = [
     ["Uncited narrative citations", checkUncitedNarrativeCitations],
     ["Unbalanced quotation", checkUnbalancedQuotation],
     ["Curly quotes", checkCurlyQuotes],
+    ["Markup in text", checkMarkupInText],
     ["Comment-eaten scalars", checkCommentEatenScalars],
     ["Research notes", checkResearchNotes],
 ];
