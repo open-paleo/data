@@ -18,7 +18,9 @@ dispute:
     Tsaagan and Linheraptor, while their Bayesian tree pairs the two Velociraptor
     species with weak support. Neither of the two reanalyses by Bindellini and
     colleagues (2025) groups it with V. mongoliensis, and they support erecting
-    a new genus for it. No new genus has yet been named.
+    a new genus for it. Both analyses of Napoli and colleagues (2026) likewise
+    recover it with Tsaagan and Linheraptor, apart from the other Velociraptor
+    species. No new genus has yet been named.
 diet: carnivore
 locomotion: bipedal
 paleoenvironment:
@@ -27,9 +29,8 @@ appearance:
   features:
     - elongate snout
     - sickle claw
-    - quill knobs
   integument: feathered
-  evidence: direct
+  evidence: inferred
 diagnostic_features:
   - Long, low skull with elongated face and greatly enlarged orbits;
     faciocranial index approximately 170%.
@@ -135,6 +136,87 @@ species:
         serrations on the distal carina (more distinct in V. mongoliensis).
       - Ascending process of the lacrimal less straight than in V. mongoliensis.
     erected_in: godefroit2008b
+  - name: Velociraptor galtuul
+    etymology: From Mongolian 'galt uul' (volcano), for the "Volcano" sublocality
+      at which the holotype and only known specimen was found.
+    status: valid
+    type_species: false
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Campanian
+    location:
+      country: MN
+      region: MN-053
+      formation: Djadokhta
+      member: Bayn Dzak
+      locality: Volcano, Bayan Zag
+    type_specimen:
+      specimen_id:
+        - MPC-D 100/982
+      specimen_type: holotype
+      institution: MPC
+      material: Articulated skull associated with a nearly complete articulated
+        skeleton.
+      completeness: complete
+    diagnostic_features:
+      - Subnarial process of the premaxilla reaches the level of the anterior
+        margin of the antorbital fossa.
+      - Anterior ramus of the maxilla less than 30% of maxillary length (30-35%
+        in V. mongoliensis).
+      - Accessory pneumatic fenestra present posterior to the promaxillary
+        fenestra.
+      - Dorsal ectopterygoid recess present and deeply excavated.
+      - Foramen magnum taller than wide (about as high as wide in V.
+        mongoliensis).
+      - Intertuberal apron of the basisphenoid anteroposteriorly thin (thick in
+        V. mongoliensis).
+    erected_in: napoli2026a
+  - name: Velociraptor djadokhtari
+    etymology: For the Djadokhta Formation, and for "Ovoraptor djadochtari", the
+      name first intended for V. mongoliensis, which was published as a nomen
+      nudum in a popular magazine article.
+    status: valid
+    type_species: false
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Campanian
+    location:
+      country: MN
+      region: MN-053
+      formation: Djadokhta
+      member: Tugrugyin
+      locality: Tögrögiin Shiree
+    type_specimen:
+      specimen_id:
+        - MPC-D 100/976
+      specimen_type: holotype
+      institution: MPC
+      material: Disarticulated partial skull associated with a cervical series and
+        thorax, including a furcula.
+      completeness: partial
+      notes: The skull bears two parallel rows of small punctures on the frontal
+        bones matching the spacing and size of Velociraptor teeth, interpreted
+        as a likely fatal intraspecific bite wound; the bone shows no sign of
+        healing and the specimen was not scavenged.
+    diagnostic_features:
+      - Nasal vascular groove on the premaxilla open dorsolaterally (partially
+        enclosed by a lamina in V. mongoliensis).
+      - Accessory recess anterior to the maxillary fenestra present and open
+        laterally.
+      - Foramen magnum wider than tall (about as high as wide in V.
+        mongoliensis).
+      - Widely separated basal tubera.
+      - Floccular recess narrow and deeply developed.
+      - Posterior exit of the middle cerebral vein a dorsoventrally oriented
+        slit.
+      - Posterior tympanic recess forms a fenestra in the paroccipital process
+        (variable).
+      - Coracoid strongly flexed in lateral view.
+    erected_in: napoli2026a
 notable_specimens:
   - nickname: Fighting Dinosaurs
     specimen_id:
@@ -164,17 +246,6 @@ notable_specimens:
     references:
       - hone2012a
   - specimen_id:
-      - MPC-D 100/976
-    institution: MPC
-    species: Velociraptor mongoliensis
-    category: pathology
-    significance: Skull bearing two parallel rows of small punctures on the frontal
-      bones matching the spacing and size of Velociraptor teeth, interpreted as
-      a likely fatal intraspecific bite wound; the bone shows no sign of healing
-      and the specimen was not scavenged. From the Tugrik Shireh locality.
-    references:
-      - norell1995a
-  - specimen_id:
       - IGM 100/2000
     institution: MPC
     species: Velociraptor mongoliensis
@@ -197,6 +268,7 @@ references:
       Velociraptorinae.
   - id: hone2012a
   - id: norell1995a
+    notes: Source of the bite-wound account for MPC-D 100/976.
   - id: barsbold1999a
   - id: norell2006a
     notes: Describes Tsaagan mangas and supplies modern comparative cranial
@@ -205,11 +277,8 @@ references:
   - id: jones2026c
     notes: Source of the hip height estimate, and the appearance features.
   - id: turner2007c
-    notes: Reported quill knobs on the ulna of Velociraptor.
-  - id: napoli2021a
-    notes: Gives the quill-knob specimen's number as IGM 100/3503, from Zos Wash,
-      which Turner and colleagues (2007) printed as IGM 100/981, and says its
-      referral to V. mongoliensis is provisional.
+    notes: Reported quill knobs on an ulna it referred to Velociraptor; Napoli and
+      colleagues (2026) made that specimen the holotype of Pterolestes fenex.
   - id: evans2013a
     notes: Recovers Velociraptor as paraphyletic, with V. osmolskae closer to
       Tsaagan than to V. mongoliensis.
@@ -227,3 +296,7 @@ references:
   - id: godefroit2008b
     notes: Original description of Velociraptor osmolskae on cranial material from
       the Bayan Mandahu Formation of Inner Mongolia.
+  - id: napoli2026a
+    notes: Divides the V. mongoliensis hypodigm, naming V. galtuul and V.
+      djadokhtari, removing MPC-D 100/3503 to Pterolestes and provisionally
+      referring MPC-D 100/24 to V. djadokhtari.

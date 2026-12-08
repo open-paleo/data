@@ -1,5 +1,28 @@
 # *Velociraptor*
 
+## What does Napoli and colleagues' (2026) division of *Velociraptor mongoliensis* change?
+
+*2026-12-07*
+
+**Conclusion.** Three things. The genus gains *V. galtuul* (holotype MPC-D 100/982) and *V. djadokhtari* (holotype MPC-D 100/976), so the bitten skull MPC-D 100/976 leaves `notable_specimens`, where a type specimen cannot be listed, and its bite-wound account moves to the `type_specimen` notes of *V. djadokhtari*. The quill-knob specimen MPC-D 100/3503 leaves the genus as the holotype of [*Pterolestes fenex*](../../../genera/P/Pterolestes.yml), so `appearance` on [*Velociraptor*](../../../genera/V/Velociraptor.yml) loses `quill knobs` and its `evidence` becomes `inferred`. This supersedes the 2026-10-07 conclusion that the quill-knob ulna stays evidence for *V. mongoliensis*. The *V. osmolskae* dispute gains one more analysis placing that species with *Tsaagan* and *Linheraptor*.
+
+**Evidence.**
+- napoli2026a, p. 4, Results: "PRION does not recover intraspecific links between this specimen and any other, corroborating its status as a distinct species—*V. galtuul* sp. nov."
+- napoli2026a, p. 4, Results: MPC-D 100/976 "does not link to the *V. mongoliensis* cluster. It instead connects only to MPC-D 100/24, a heavily deformed skull. We consider these specimens to represent another new species—*V. djadokhtari* sp. nov."
+- napoli2026a, p. 5, Results: "Therefore, we recognize MPC-D 100/3503 as a new genus and species, *P. fenex* gen. et sp. nov."
+- napoli2026a, p. 4, Systematic Paleontology: the specimens referred to *V. mongoliensis* are "MPC-D 100/25 ("Fighting Dinosaurs" specimen), MPC-D 100/54, MPC-D 100/986, MPC-D 100/1252, and Palaeontological Institute, Russian Academy of Sciences (PIN) 3143/8."
+- napoli2026a, p. 6, Results: under implied weights the three *Velociraptor* species and *Adasaurus* form a clade "which is sister to a clade comprising *T. mangas*, *L. exquisitus*, and *V. osmolskae*".
+- napoli2026a, Supplementary Information, p. 3: "We provisionally refer MPC-D 100/24 to *Velociraptor djadokhtari*, but consider the specimen to warrant renewed study".
+
+**Ruled out.**
+- *Keeping* `evidence: direct` *on* Velociraptor. The only direct feather evidence on the record was the quill-knob ulna, and no other specimen cited there preserves feathers or quill knobs.
+- *Moving IGM 100/2000 or the genus's size figures.* The paper does not mention the juvenile IGM 100/2000, and the sources of the length and weight ranges have not been traced to specimens.
+
+**Open.**
+- The paper's SI gives a new diagnosis of *Velociraptor* and an emended one of *V. mongoliensis*; neither is applied here.
+- Whether the *V. mongoliensis* size ranges rest on MPC-D 100/982 or on Turner and colleagues' (2007) estimate for the quill-knob specimen.
+- No later work has yet adopted or rejected the division.
+
 ## Is the *Velociraptor mongoliensis* holotype Maastrichtian?
 
 *2026-08-05*
@@ -42,6 +65,7 @@
 
 ## References
 
+- `napoli2026a`: Napoli, J. G.; Powers, M. J.; Ruebenstahl, A. A.; Voris, J. T.; Forcellati, M. R.; Chinzorig, T.; Bhullar, B. A. S.; Makovicky, P. J.; Turner, A. H.; Currie, P. J.; Flynn, J. J.; Norell, M. A. (2026). Cryptic species in the dinosaur fossil record. *Proceedings of the National Academy of Sciences* 123(51): e2614968123. doi:10.1073/pnas.2614968123
 - `osborn1924b`: Osborn, H. F. (1924). Three new Theropoda, Protoceratops zone, central Mongolia. *American Museum Novitates* 144: 1-12.
 - `dashzeveg2005a`: Dashzeveg, D.; Dingus, L.; Loope, D. B.; Swisher, C. C., III; Dulam, T.; Sweeney, M. R. (2005). New stratigraphic subdivision, depositional environment, and age estimate for the Upper Cretaceous Djadokhta Formation, southern Ulan Nur Basin, Mongolia. *American Museum Novitates* 3498: 1-31. doi:10.1206/0003-0082(2005)498[0001:NSSDEA]2.0.CO;2
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
