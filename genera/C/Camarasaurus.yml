@@ -54,6 +54,12 @@ synonyms:
     reason: Erected by Jensen (1988) for C. lewisi and synonymized with
       Camarasaurus by McIntosh and colleagues (1996); some workers have since argued for
       its resurrection as a distinct genus.
+  - name: Caulodon
+    type: junior subjective
+    reason: Erected by Cope (1877) for Caulodon diversidens, founded on teeth.
+      Osborn and Mook (1921) found the teeth identical with those of
+      Camarasaurus supremus and provisionally treated the two genera as
+      synonyms, as McIntosh (1990) and Upchurch and colleagues (2004) do.
 species:
   - name: Camarasaurus supremus
     etymology: From Latin 'supremus' meaning 'supreme' or 'highest', reflecting
@@ -95,10 +101,15 @@ species:
         min: 8300
         max: 42300
     synonyms:
-      - name: Caulodon
+      - name: Caulodon diversidens
         type: junior subjective
-        reason: Cope's species C. diversidens and C. leptoganus were based on
-          fragmentary fossils now considered referable to Camarasaurus supremus.
+        reason: Named by Cope (1877) on ten teeth, AMNH 5768, from Garden Park,
+          Colorado. Osborn and Mook (1921) provisionally consider it identical
+          with C. supremus.
+      - name: Caulodon leptoganus
+        type: junior subjective
+        reason: Named by Cope (1878) on a tooth, AMNH 5769, from near Garden
+          Park. Osborn and Mook (1921) provisionally refer it to C. supremus.
     erected_in: cope1877b
     described_in: osborn1921a
   - name: Camarasaurus grandis
@@ -315,3 +326,13 @@ references:
     notes: Redescribes the holotype (BYU 9047, misprinted as BYU 9740 in the
       original description) and synonymizes Cathetosaurus with Camarasaurus,
       providing a revised diagnosis of Camarasaurus lewisi.
+  - id: cope1877d
+    notes: Named Caulodon diversidens, on ten teeth.
+  - id: cope1878c
+    notes: Named Caulodon leptoganus.
+  - id: mcintosh1990a
+    notes: Lists Caulodon under Camarasaurus, and Caulodon diversidens and C.
+      leptoganus under Camarasaurus supremus.
+  - id: upchurch2004a
+    notes: Lists Caulodon under Camarasaurus, and Caulodon diversidens and C.
+      leptoganus under Camarasaurus supremus.

@@ -1,5 +1,29 @@
 # *Plateosaurus*
 
+## Which synonym blocks are *Dimodosaurus* and *D. poligniensis* placed under?
+
+*2026-12-07*
+
+**Conclusion.** *Dimodosaurus* is a genus-level junior subjective synonym of *Plateosaurus*. Its type species, *Dimodosaurus poligniensis*, is a possible subjective synonym of *P. engelhardti*, with Huene's combination *Plateosaurus poligniensis* listed as reassigned. Pidancet and Chopard (1862) named the species on a partial skeleton from Poligny, France, and Huene (1908) moved it to *Plateosaurus*. Galton (1998), the one monograph on the Poligny material, keeps it in *Plateosaurus* because its bones match the Trossingen material. He calls it only a probable junior synonym of *P. engelhardti*, and a separate species if that name belongs instead to the Ellingen material, so the species synonymy is typed possible. Galton (2007) repeats "probably". It cannot sit under *P. trossingensis*: Regalado Fernández and colleagues (2023) decline that referral, and *poligniensis* (1862) is the older name, so it would have priority over *trossingensis* (1913) if the two were united. *P. longiceps* has no block in the record (see the entry on its status). This entry supersedes the description of POL 76 in "Which specimen is the P. engelhardti type?" (2026-08-01). POL 76 is the left femur of the *D. poligniensis* lectotype, not a skeleton referred to *P. engelhardti*. That entry's ruling stands, since POL 76 is still not part of Meyer's series. Governs the genus `synonyms` and the *P. engelhardti* `synonyms` on [*Plateosaurus*](../../../genera/P/Plateosaurus.yml).
+
+**Evidence.**
+- huene1908a, p. 74: "*Plateosaurus poligniensis* PIDANCET et CHOPARD sp.", with "= *Dimodosaurus poligniensis*. 1862. PIDANCET et CHOPARD, Note sur un Saurien gigantesque appartenant aux Marnes irisés. Comptes rendus … T. 54. pag. 1259-1262."
+- galton1990a, Table 15.1: "*Plateosaurus* Meyer, 1837 (= *Dimodosaurus* Pidancet et Chopard, 1862 …)"; "*P. engelhardti* Meyer, 1837 (including … *Dimodosaurus poligniensis* Pidancet et Chopard, 1862 …)".
+- galton1998a, p. 274: "one individual (specimens 1-4) that is designated as the lectotype of *Dimodosaurus poligniensis* PIDANCET & CHOPARD, 1862"; p. 275 lists POL 76 among them.
+- galton1998a, p. 282: "The individual bones of *Plateosaurus (Dimodosaurus) poligniensis* look very much like those from Trossingen".
+- galton1998a, p. 283: "If *Plateosaurus engelhardti* MEYER, 1837 is grouped with the Trossingen material then *P. poligniensis* (PIDANCET & CHOPARD, 1862) would be a junior synonym of this taxon"; if the name belongs instead with the Ellingen material, "the rest of the material with a S-shaped femur would represent a separate species".
+- galton1998a, p. 284: "the conservative approach is taken. This involves the continued use of *Plateosaurus (Dimodosaurus) poligniensis* (PIDANCET & CHOPARD, 1862) for the form with the S-shaped femur (with this taxon as a probable junior synonym of *P. engelhardti* MEYER, 1837)".
+- galton2007a, p. 553: "this taxon and *P. poligniensis* are *nomina dubia* but the bones are probably referable to *Plateosaurus engelhardti*".
+- regaladofernández2023a, p. 68: "The species referred to as *Plateosaurus* '*poligniensis*' in France and *Plateosaurus* '*longiceps*' in Germany should not be considered as representatives of *Plateosaurus trossingensis* either, as these designations require further work."
+
+**Ruled out.**
+- *Dimodosaurus under the species.* The previous placement; it is a genus name.
+- *A possible synonymy at genus level.* Galton and Upchurch (2004) list *D. poligniensis* among the nomina dubia (weishampel2004a, Table 12.1), and the distribution chapter of the same book gives the Jura material as "*Plateosaurus longiceps*" and "Prosauropoda indet. (= *Dimodosaurus poligniensis*)" (weishampel2004a, p. 523). Galton's 1998 monograph and his 2007 paper both keep it in *Plateosaurus*, and no source places it in another genus.
+- *Galton (1998) as the source of a P. longiceps referral.* Jones (2026) lists "*Dimodosaurus poligniensis* … *Plateosaurus longiceps* Galton, 1998" (jones2026b, table "Subjective synonyms"), but Galton (1998) never mentions *P. longiceps*.
+- *D. poligniensis under P. trossingensis.* Declined by Regalado Fernández and colleagues (2023), and *poligniensis* is the older name.
+
+**Open.** Whether *D. poligniensis* is the same species as the Trossingen material. That depends on what *P. engelhardti* refers to, which is the question Galton (1998) leaves open.
+
 ## Does Regalado Fernández and colleagues (2023) settle the status of *Plateosaurus longiceps*?
 
 *2026-11-14*
@@ -127,7 +151,13 @@
 
 ## References
 
+- `huene1908a`: Huene, F. V. (1908). Die Dinosaurier der Europäischen Triasformation mit berücksichtigung der Ausseuropäischen vorkommnisse [The dinosaurs of the European Triassic formations with consideration of occurrences outside Europe]. *Geologische und Palaeontologische Abhandlungen* Suppl. 1(1): 1-419.
+- `galton1990a`: Galton, P. M. (1990). Basal Sauropodomorpha-Prosauropoda. In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 320-344. University of California Press, Berkeley.
+- `galton1998a`: Galton, P. M. (1998). The prosauropod dinosaur Plateosaurus (Dimodosaurus) poligniensis (Pidancet & Chopard, 1862) (Upper Triassic, Poligny, France). *Neues Jahrbuch für Geologie und Paläontologie, Abhandlungen* 207(2): 255-288. doi:10.1127/njgpa/207/1998/255
+- `galton2007a`: Galton, P. M. (2007). Notes on the remains of archosaurian reptiles, mostly basal sauropodomorph dinosaurs, from the 1834 fissure fill (Rhaetian, Upper Triassic) at Clifton in Bristol, southwest England. *Revue de Paléobiologie* 26(2): 505-591.
 - `regaladofernández2023a`: Regalado Fernández, O. R.; Stöhr, H.; Kästle, B.; Werneburg, I. (2023). Diversity and taxonomy of the Late Triassic sauropodomorphs (Saurischia, Sauropodomorpha) stored in the Palaeontological Collection of Tübingen, Germany, historically referred to Plateosaurus. *European Journal of Taxonomy* 913: 1-88. doi:10.5852/ejt.2023.913.2375
+- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
 - `moser2003a`: Moser, M. (2003). Plateosaurus engelhardti Meyer, 1837 (Dinosauria: Sauropodomorpha) aus dem Feuerletten (Mittelkeuper; Obertrias) von Bayern. *Zitteliana Reihe B* 24: 3-186.
 - `prieto-márquez2011a`: Prieto-Márquez, A.; Norell, M. A. (2011). Redescription of a nearly complete skull of Plateosaurus (Dinosauria: Sauropodomorpha) from the Late Triassic of Trossingen (Germany). *American Museum Novitates*: 1-58. doi:10.1206/3727.2
 - `galton2012b`: Galton, P. M. (2012). Case 3560. Plateosaurus engelhardti Meyer, 1837 (Dinosauria, Sauropodomorpha): proposed replacement of unidentifiable name-bearing type by a neotype. *Bulletin of Zoological Nomenclature* 69(3): 203-212. doi:10.21805/bzn.v69i3.a15
@@ -135,6 +165,4 @@
 - `regaladofernández2022a`: Regalado Fernández, O. R.; Werneburg, I. (2022). A new massopodan sauropodomorph from Trossingen Formation (Germany) hidden as 'Plateosaurus' for 100 years in the historical Tübingen collection. *Vertebrate Zoology* 72: 771-822. doi:10.3897/vz.72.e86348
 - `yates2003b`: Yates, A. M. (2003). The species taxonomy of the sauropodomorph dinosaurs from the Löwenstein Formation (Norian, Late Triassic) of Germany. *Palaeontology* 46(2): 317-337. doi:10.1111/j.0031-0239.2003.00301.x
 - `galton1985c`: Galton, P. M. (1985). The poposaurid thecodontian Teratosaurus suevicus v. Meyer, plus referred specimens mostly based on prosauropod dinosaurs, from the Middle Stubensandstein (Upper Triassic) of Nordwürttemberg. *Stuttgarter Beiträge zur Naturkunde, Serie B (Geologie und Paläontologie)* 116: 1-29.
-- `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.

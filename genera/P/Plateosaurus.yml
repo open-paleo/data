@@ -60,6 +60,12 @@ synonyms:
       plieningeri into Plateosaurus engelhardti, but argues that the type
       species G. ingens is generically distinct on a sacral character, so the
       genus-level synonymy is unsettled.
+  - name: Dimodosaurus
+    type: junior subjective
+    reason: Erected by Pidancet and Chopard (1862) for Dimodosaurus
+      poligniensis, on a partial skeleton from Poligny, France. Huene (1908)
+      moved the species to Plateosaurus, and Galton (1998), redescribing the
+      material, keeps it there.
 erected_in: meyer1837a
 species:
   - name: Plateosaurus trossingensis
@@ -141,10 +147,17 @@ species:
         max: 2.3
     erected_in: meyer1837a
     synonyms:
-      - name: Dimodosaurus
-        type: junior subjective
-        reason: D. poligniensis was created for material now considered referable to
-          Plateosaurus engelhardti.
+      - name: Dimodosaurus poligniensis
+        type: possible subjective
+        reason: Named by Pidancet and Chopard (1862) on a partial skeleton from
+          Poligny, France. Galton (1998) calls it a probable junior synonym of P.
+          engelhardti, and a separate species if that name belongs instead to
+          the Ellingen material; Galton (2007) again calls its bones probably P.
+          engelhardti. Regalado Fernández and colleagues (2023) leave it
+          unassigned.
+      - name: Plateosaurus poligniensis
+        type: reassigned
+        reason: Huene (1908) moved Dimodosaurus poligniensis to Plateosaurus.
   - name: Plateosaurus gracilis
     etymology: From Latin 'gracilis' meaning 'slender'.
     pronunciation:
@@ -225,3 +238,17 @@ references:
   - id: galton2012b
     notes: The case for replacing the P. engelhardti name-bearing type; sets out
       the competing classifications of the German Plateosaurus species.
+  - id: pidancet1862a
+    notes: In French. Named Dimodosaurus poligniensis.
+  - id: huene1908a
+    notes: In German. Moved Dimodosaurus poligniensis to Plateosaurus.
+  - id: galton1998a
+    notes: Redescribes the Poligny material, designates a lectotype for
+      Dimodosaurus poligniensis, and treats it as a probable junior synonym
+      of Plateosaurus engelhardti.
+  - id: galton2007a
+    notes: Treats Plateosaurus poligniensis as a nomen dubium whose bones are
+      probably Plateosaurus engelhardti.
+  - id: regaladofernández2023a
+    notes: Leaves the French material called Plateosaurus poligniensis
+      unassigned pending comparison with the type of P. trossingensis.

@@ -1,5 +1,24 @@
 # *Shantungosaurus*
 
+## Which synonym blocks are *Zhuchengosaurus* and its type species placed under?
+
+*2026-12-07*
+
+**Conclusion.** *Zhuchengosaurus* is a genus-level synonym of *Shantungosaurus*, and *Zhuchengosaurus maximus* a species-level synonym of *S. giganteus*, both junior subjective. Zhao and colleagues (2007) erected both for a skeleton assembled from several individuals from Zhucheng. Xing and colleagues (2014) sink them, attributing every unequivocal difference to intraspecific variation and post-depositional distortion. Later papers follow them or hedge without disagreeing. Governs the genus `synonyms` and the *S. giganteus* `synonyms` on [*Shantungosaurus*](../../../genera/S/Shantungosaurus.yml).
+
+**Evidence.**
+- zhao2007a, p. 111: "*Zhuchengosaurus maximus* Zhao, gen. et sp. nov. … is a skeleton assembled from selected material of several individuals of the same species."
+- xing2014b, p. 1630: under *Shantungosaurus giganteus*, "**Synonym:** *Zhuchengosaurus maximus* Zhao et al., 2007; *Huaxiaosaurus aigahtens* Zhao et al., 2011."
+- xing2014b, p. 1648: "All unequivocal morphological discrepancies among these three taxa could be attributed to intraspecific variation (including ontogenetic and polymorphic variation) and post-depositional distortion."
+- xing2020b: "*Zhuchengosaurus maximus* (Zhao et al. 2007; junior synonym of *Shantungosaurus giganteus* according to Xing et al. 2014)".
+- paul2024a: *Shantungosaurus giganteus* "May include *Zhuchengosaurus maximus*, *Huaxiaosaurus aigahtens*."
+
+**Ruled out.**
+- *Zhuchengosaurus under the species.* The previous placement; it is a genus name.
+- *A live dispute.* Xing and colleagues (2014, p. 1625) call the synonymy "contentious (Ji et al., 2011)" before resolving it. No later paper read keeps the genus separate.
+
+**Open.** Ji and colleagues (2011), the source of the earlier doubt, are not in the corpus.
+
 ## Which diagnosis and holotype does *Shantungosaurus giganteus* take, and does Hu and colleagues' Xingezhuang change its formation?
 
 *2026-10-23*
@@ -38,7 +57,10 @@
 
 ## References
 
+- `zhao2007a`: Zhao, X. J.; Li, D. J.; Han, G.; Zhao, H. X.; Liu, F. G.; Li, L. J.; Fang, X. S. (2007). Zhuchengosaurus maximus from Shandong Province. *Acta Geoscientica Sinica* 28(2): 111-122.
 - `xing2014b`: Xing, H.; Zhao, X.; Wang, K.; Li, D.; Chen, S.; Mallon, J. C.; Zhang, Y.; Xu, X. (2014). Comparative osteology and phylogenetic relationship of Edmontosaurus and Shantungosaurus (Dinosauria: Hadrosauridae) from the Upper Cretaceous of North America and East Asia. *Acta Geologica Sinica (English Edition)* 88(6): 1623-1652. doi:10.1111/1755-6724.12334
+- `xing2020b`: Xing, L.; Niu, K.; Wang, D.; Prieto-Márquez, A. (2020). A partial articulated hadrosaurid skeleton from the Maastrichtian (Upper Cretaceous) of the Ganzhou area, Jiangxi Province, China. *Historical Biology* 33(10): 2256-2259. doi:10.1080/08912963.2020.1782397
+- `paul2024a`: Paul, G. S. (2024). The Princeton Field Guide to Dinosaurs (3rd ed.). Princeton University Press.
 - `hu2001a`: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S. (2001). Shantungosaurus giganteus. Geological Publishing House, Beijing.
 - `zhang1996a`: Zhang, Z. Q.; Liu, M. W. (eds.) (1996). 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]. China University of Geosciences Press, Wuhan.
 - `an2015a`: An, W.; Kuang, H. W.; Liu, Y. Q.; Peng, N.; Xu, K. M.; Xu, H.; Zhang, P.; Wang, K. B.; Chen, S. Q.; Zhang, Y. X. (2015). Detrital zircon dating and tracing the provenance of dinosaur bone beds from the Late Cretaceous Wangshi Group in Zhucheng, Shandong, East China. *Journal of Palaeogeography* 5(1): 72-99. doi:10.1016/j.jop.2015.11.002

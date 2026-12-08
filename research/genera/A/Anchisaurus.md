@@ -1,5 +1,23 @@
 # *Anchisaurus*
 
+## Which synonym blocks are *Yaleosaurus*, *Ammosaurus* and their type species placed under?
+
+*2026-12-07*
+
+**Conclusion.** *Yaleosaurus* and *Ammosaurus* are genus-level synonyms of *Anchisaurus*. Their type species, *Anchisaurus colurus* and *Anchisaurus major*, are species-level synonyms of *A. polyzelus*, and *Ammosaurus major*, the combination most of the literature uses, is listed as well, typed `reassigned`. *Yaleosaurus* is junior objective because Opinion 2361 made the holotype of its type species the neotype of *A. polyzelus*. *Ammosaurus* is junior subjective, resting on Yates's (2004) synonymy of its type species. Sereno (2007) used *Ammosaurus major* and called *A. polyzelus* a nomen dubium, a position the 2015 neotype answered, so no dispute is recorded. Governs the genus `synonyms` and the species `synonyms` on [*Anchisaurus*](../../../genera/A/Anchisaurus.yml).
+
+**Evidence.**
+- iczn2015a, p. 176: "The fragmentary and non-diagnostic holotype of *M. polyzelus* has been replaced with a diagnostic neotype, an almost complete skull and skeleton (YPM1883, holotype of *A. colurus* Marsh, 1891)."
+- galton2012a, p. 45: "*Anchisaurus colurus* Marsh, 1891 is the type species of *Yaleosaurus* Huene, 1932"; "*A. major* Marsh, 1889 (type species of *Ammosaurus* Marsh, 1891 …) was based on the largest individual (YPM 208…)"; the characters used to distinguish the two genera "have been considered to represent ontogenetic differences, preservational differences, errors in reconstruction, and inaccurate measurements".
+- galton2012a, p. 47: "In the absence of a Commission's ruling, *Yaleosaurus* Huene, 1932 … would apply to the concept that for the last 35 years has been uniformly considered as *Anchisaurus*."
+- marsh1891a: "the one described by the writer as *Anchisaurus major* is quite distinct, and hence a new genus is here established for its reception."
+- yates2004a, p. 6: "*Ammosaurus major* Marsh (1889) is hereby placed as a junior synonym of *Anchisaurus polyzelus* Hithcock (1865) (NEW SYNONYMY)."
+
+**Ruled out.**
+- *Yaleosaurus and Ammosaurus under the species.* The previous placement; they are genus names.
+
+**Open.** *Anchisaurus solus* Marsh, 1892 (YPM 209), which Galton (2012, p. 45) says Yates also sank, is not listed; Yates (2004) mentions only the specimen, and Marsh's naming paper has not been read.
+
 ## What stages does *Anchisaurus* take?
 
 *2026-10-13*
@@ -32,7 +50,10 @@
 
 ## References
 
+- `iczn2015a`: International Commission on Zoological Nomenclature (2015). Opinion 2361 (Case 3561). Anchisaurus Marsh, 1885 (Dinosauria, Sauropodomorpha): usage conserved by designation of a neotype for its type species Megadactylus polyzelus Hitchcock, 1865. *Bulletin of Zoological Nomenclature* 72(2): 176-177. doi:10.21805/bzn.v72i2.a2
+- `galton2012a`: Galton, P. M. (2012). Case 3561. Anchisaurus Marsh, 1885 (Dinosauria, Sauropodomorpha): proposed conservation of usage by designation of a neotype for its type species Megadactylus polyzelus Hitchcock, 1865. *Bulletin of Zoological Nomenclature* 69(1): 44-50. doi:10.21805/bzn.v69i1.a14
+- `marsh1891a`: Marsh, O. C. (1891). Notice of new vertebrate fossils. *American Journal of Science* s3-42(249): 265-269. doi:10.2475/ajs.s3-42.249.265
+- `yates2004a`: Yates, A. M. (2004). Anchisaurus polyzelus (Hitchcock): the smallest known sauropod dinosaur and the evolution of gigantism among sauropodomorph dinosaurs. *Postilla* 230: 1-57.
 - `olsen1984a`: Olsen, P. E.; Galton, P. M. (1984). A review of the reptile and amphibian assemblages from the Stormberg of southern Africa, with special emphasis on the footprints and the age of the Stormberg. *Palaeontologia Africana* 25: 87-110.
 - `galton2004a`: Galton, P. M.; Upchurch, P. (2004). Prosauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 232-258. University of California Press, Berkeley.
-- `iczn2015a`: International Commission on Zoological Nomenclature (2015). Opinion 2361 (Case 3561). Anchisaurus Marsh, 1885 (Dinosauria, Sauropodomorpha): usage conserved by designation of a neotype for its type species Megadactylus polyzelus Hitchcock, 1865. *Bulletin of Zoological Nomenclature* 72(2): 176-177. doi:10.21805/bzn.v72i2.a2
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.

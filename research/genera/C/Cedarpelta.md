@@ -1,5 +1,21 @@
 # *Cedarpelta*
 
+## Where does *Bilbeyhallorum* sit, and who printed it?
+
+*2026-12-07*
+
+**Conclusion.** *Bilbeyhallorum* is a genus-level nomen nudum. Burge and colleagues (1999) used it in an SVP abstract for the ankylosaur CEUM 12360 without naming a species or fixing a type, which leaves a genus name published after 1930 unavailable (ICZN Art. 13.3). Carpenter and colleagues (2001) made the same specimen the holotype of *Cedarpelta bilbeyhallorum*. Governs the genus `synonyms` on [*Cedarpelta*](../../../genera/C/Cedarpelta.yml).
+
+**Evidence.**
+- burge1999a, p. 34A: "The ankylosaur *Bilbeyhallorum* (CEUM 12360) is known from two partial skulls, possibly juvenile … teeth in a large jaw, and a variety of post cranial elements including some armor."
+- carpenter2001a: "*Holotype.* CEUM 12360, partial skull missing the snout and lower jaws".
+
+**Ruled out.**
+- *Bilbeyhallorum under the species.* The previous placement; the abstract uses it as a genus name.
+- *A species-level synonym.* The abstract names no species.
+
+**Open.** Nothing.
+
 ## Which site is the *Cedarpelta* holotype from?
 
 *2026-10-12*
@@ -36,6 +52,7 @@
 
 ## References
 
+- `burge1999a`: Burge, D. L.; Bird, J. H.; McClelland, B. K.; Cicconetti, M. A. (1999). Comparison of four armored dinosaurs from the Cedar Mountain Formation of eastern Utah. *Journal of Vertebrate Paleontology* 19(3, Supplement): 34A.
 - `carpenter2001a`: Carpenter, K.; Kirkland, J. I.; Burge, D. L.; Bird, J. (2001). Disarticulated skull of a new primitive ankylosaurid from the Lower Cretaceous of eastern Utah. In *The Armored Dinosaurs*, pp. 211-238. Indiana University Press, Bloomington.
 - `kirkland2016a`: Kirkland, J. I.; Suarez, M.; Suarez, C.; Hunt-Foster, R. (2016). The Lower Cretaceous in east-central Utah — the Cedar Mountain Formation and its bounding strata. *Geology of the Intermountain West* 3: 101-228. doi:10.31711/giw.v3.pp101-228
 - `kirkland2007a`: Kirkland, J. I.; Madsen, S. K. (2007). The Lower Cretaceous Cedar Mountain Formation, eastern Utah: the view up an always interesting learning curve. In *Field Guide to Geological Excursions in Southern Utah (Geological Society of America Rocky Mountain Section 2007 Annual Meeting)*, pp. 1-108.

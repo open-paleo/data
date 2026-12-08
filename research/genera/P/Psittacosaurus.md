@@ -1,5 +1,23 @@
 # *Psittacosaurus*
 
+## Which synonym blocks are *Hongshanosaurus* and *H. houi* placed under?
+
+*2026-12-08*
+
+**Conclusion.** *Hongshanosaurus* is a genus-level junior subjective synonym of *Psittacosaurus*, a reading every work since Sereno (2010) shares. Its species, *H. houi*, is a possible subjective synonym of *P. lujiatunensis*. Hedrick and Dodson (2013) sink it there. Sereno (2010) lists it as a nomen dubium and refers it to *P. lujiatunensis* with a query. Ishikawa and colleagues (2025) keep it valid as *P. houi*, which is listed as reassigned. This supersedes the clause in "Are *P. major* and *P. houi* species of the record?" (2026-10-29) that keeps *Hongshanosaurus houi* as a genus-level synonym; that entry's ruling against a *P. houi* species block stands. Governs the genus `synonyms` and the *P. lujiatunensis* `synonyms` on [*Psittacosaurus*](../../../genera/P/Psittacosaurus.yml).
+
+**Evidence.**
+- sereno2010a, p. 23, Table 2.1: under "Junior synonyms", "*Hongshanosaurus* … You et al. 2003 … *Psittacosaurus*"; under "Nomina dubia", "*Hongshanosaurus houi* … You et al. 2003 … ? *P. lujiatunensis*".
+- sereno2010a, p. 25: "to regard *Hongshanosaurus* as a junior synonym of *Psittacosaurus* and *P. houi* as a nomen dubium".
+- hedrick2013a, p. 9: "*P. major* and *Hongshanosaurus* are both junior synonyms of *P. lujiatunensis*".
+- ishikawa2025a, p. 1: "the genus *Hongshanosaurus* is a junior synonym of *Psittacosaurus*"; p. 28: "*Psittacosaurus houi* is a valid species".
+
+**Ruled out.**
+- *H. houi as a junior subjective synonym of P. lujiatunensis.* Ishikawa and colleagues (2025) answer Hedrick and Dodson (2013) with a new skull, so the sinking is disputed.
+- *H. houi at genus level.* A species name; the genus is listed on its own.
+
+**Open.** Whether later work adopts *P. houi*.
+
 ## Which stage does the *Psittacosaurus meileyingensis* holotype take?
 
 *2026-11-27*
@@ -62,10 +80,11 @@
 
 ## References
 
-- `napoli2019a`: Napoli, J. G.; Hunt, T.; Erickson, G. M.; Norell, M. A. (2019). Psittacosaurus amitabha, a new species of ceratopsian dinosaur from the Ondai Sayr Locality, Central Mongolia. *American Museum Novitates* 3932: 1-36. doi:10.1206/3932.1
+- `sereno2010a`: Sereno, P. C. (2010). Taxonomy, cranial morphology, and relationships of parrot-beaked dinosaurs (Ceratopsia: Psittacosaurus). In *New Perspectives on Horned Dinosaurs: The Royal Tyrrell Museum Ceratopsian Symposium (Ryan, M. J.; Chinnery-Allgeier, B. J.; Eberth, D. A., eds.)*, pp. 21-58. Indiana University Press, Bloomington.
 - `hedrick2013a`: Hedrick, B. P.; Dodson, P. (2013). Lujiatun psittacosaurids: understanding individual and taphonomic variation using 3D geometric morphometrics. *PLoS ONE* 8(8): e69265. doi:10.1371/journal.pone.0069265
-- `fonseca2024a`: Fonseca, A. O.; Reid, I. J.; Venner, A.; Duncan, R. J.; Garcia, M. S.; Müller, R. T. (2024). A comprehensive phylogenetic analysis on early ornithischian evolution. *Journal of Systematic Palaeontology* 22: 2346577. doi:10.1080/14772019.2024.2346577
 - `ishikawa2025a`: Ishikawa, A.; Zheng, W.; Imai, T.; Hattori, S.; Shibata, M.; Kawabe, S.; Jin, X. (2025). Psittacosaurus houi, a longer snouted psittacosaurid from the Lower Cretaceous Lujiatun Unit of Yixian Formation, China, with the synonymy of the unresolved genus Hongshanosaurus revisited. *PeerJ* 13: e19547. doi:10.7717/peerj.19547
+- `napoli2019a`: Napoli, J. G.; Hunt, T.; Erickson, G. M.; Norell, M. A. (2019). Psittacosaurus amitabha, a new species of ceratopsian dinosaur from the Ondai Sayr Locality, Central Mongolia. *American Museum Novitates* 3932: 1-36. doi:10.1206/3932.1
+- `fonseca2024a`: Fonseca, A. O.; Reid, I. J.; Venner, A.; Duncan, R. J.; Garcia, M. S.; Müller, R. T. (2024). A comprehensive phylogenetic analysis on early ornithischian evolution. *Journal of Systematic Palaeontology* 22: 2346577. doi:10.1080/14772019.2024.2346577
 - `averianov2006a`: Averianov, A. O.; Voronkevich, A. V.; Leshchinskiy, S. V.; Fayngertz, A. V. (2006). A ceratopsian dinosaur Psittacosaurus sibiricus from the Early Cretaceous of West Siberia. *Journal of Systematic Palaeontology* 4(4): 359-395. doi:10.1017/S1477201906001933
 
 ## Other references

@@ -42,6 +42,13 @@ identifiers:
     id: Q134618
   - source: gbif
     id: "4822668"
+synonyms:
+  - name: Becklespinax
+    type: junior objective
+    reason: Erected by Olshevsky (1991) for the Battle vertebrae, as
+      Becklespinax altispinax. Maisch (2016) shows that Huene (1923) had
+      already founded Altispinax on the same specimen, making Becklespinax a
+      junior objective synonym.
 species:
   - name: Altispinax dunkeri
     etymology: Named by Dames for Wilhelm Dunker, monographer of the North German
@@ -79,10 +86,17 @@ species:
         neural spines
       completeness: fragmentary
     synonyms:
-      - name: Becklespinax
+      - name: Acrocanthosaurus altispinax
         type: junior objective
-        reason: Based on the same vertebrae as Altispinax dunkeri, making it a junior
+        reason: Named by Paul (1988) for the Battle vertebrae, with a query on the
+          genus. Maisch (2016) shows that Huene (1923) had already founded
+          Altispinax dunkeri on the same specimen, making Paul's name a junior
           objective synonym.
+      - name: Becklespinax altispinax
+        type: reassigned
+        reason: Combination used for Paul's species once Olshevsky (1991) made it
+          the type species of Becklespinax, including by Carrano and colleagues
+          (2012).
     erected_in: huene1923a
 references:
   - id: huene1926a
@@ -117,3 +131,9 @@ references:
       genus questionably to Carcharodontosauridae.
   - id: morrison2026a
     notes: Calls the Wealden vertebrae a possible carcharodontosaurian.
+  - id: olshevsky1991a
+    notes: Erected Becklespinax for the vertebrae, with Acrocanthosaurus
+      altispinax Paul, 1988 as its type species.
+  - id: paul1988a
+    notes: Named Acrocanthosaurus? altispinax for the vertebrae, taking the
+      epithet from Huene's genus name.

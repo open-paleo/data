@@ -1,5 +1,24 @@
 # *Camarasaurus*
 
+## Which synonym blocks are *Caulodon* and its species placed under?
+
+*2026-12-07*
+
+**Conclusion.** *Caulodon* is a genus-level synonym of *Camarasaurus*, and its two species, *Caulodon diversidens* and *C. leptoganus*, are species-level synonyms of *C. supremus*, all junior subjective. Osborn and Mook (1921) treat the genus and both species as identical with *Camarasaurus supremus*, provisionally, because all three rest on teeth. McIntosh (1990) and Upchurch and colleagues (2004) keep that arrangement at both levels. Olshevsky (1991) lists *Caulodon* under *Camarasaurus* but flags it as a nomen dubium; no work found argues for the genus as distinct, so no dispute is recorded. Governs the genus `synonyms` and the species `synonyms` on [*Camarasaurus*](../../../genera/C/Camarasaurus.yml).
+
+**Evidence.**
+- cope1877d, p. 194: "CAULODON DIVERSIDENS gen. et. sp. nov. This large saurian is represented by ten teeth found together".
+- osborn1921a, p. 270, on the genus: "The teeth appear, however, to be identical with those of *Camarasaurus supremus*. It is provisionally held, therefore, that *Caulodon* is identical with *Camarasaurus* and that the two names are synonymous, the latter having priority over the former."
+- osborn1921a, p. 271: *C. diversidens* "is provisionally considered identical with *Camarasaurus supremus* Cope"; the type of *C. leptoganus* is "provisionally referred to *Camarasaurus supremus*".
+- mcintosh1990a, Table 16.1: "*Camarasaurus* Cope, 1877e (= *Caulodon* Cope, 1877c …)"; "*C. supremus* Cope, 1877e (including … *Caulodon diversidens* Cope, 1877c, *Caulodon leptoganus* Cope, 1878d)".
+- upchurch2004a, Table 13.1: "*Camarasaurus* Cope, 1877c (= *Caulodon* Cope, 1877c; *Morosaurus* Marsh, 1878a …)", with both *Caulodon* species under *C. supremus*.
+- olshevsky1991a: "= *Caulodon* Cope, 1877 [*nomen dubium*]" under *Camarasaurus*.
+
+**Ruled out.**
+- *Caulodon under the species.* The previous placement; it is a genus name.
+
+**Open.** Cope (1878), which names *C. leptoganus*, has not been read; its details rest on Osborn and Mook's reference line.
+
 ## Which Garden Park quarry is the *Camarasaurus supremus* type material from, and in which unit?
 
 *2026-08-14*
@@ -50,7 +69,11 @@
 
 ## References
 
+- `cope1877d`: Cope, E. D. (1877). On reptilian remains from the Dakota Beds of Colorado. *Proceedings of the American Philosophical Society* 17(100): 193-196.
 - `osborn1921a`: Osborn, H. F.; Mook, C. C. (1921). Camarasaurus, Amphicoelias and other sauropods of Cope. *Memoirs of the American Museum of Natural History, New Series* 3(3): 249-387.
+- `mcintosh1990a`: McIntosh, J. S. (1990). Sauropoda. In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 345-401. University of California Press, Berkeley.
+- `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
+- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
 - `carpenter2018b`: Carpenter, K.; Galton, P. M. (2018). A photo documentation of bipedal ornithischian dinosaurs from the Upper Jurassic Morrison Formation, USA. *Geology of the Intermountain West* 5: 167-207. doi:10.31711/giw.v5.pp167-207
 - `marsh1877c`: Marsh, O. C. (1877). Notice of new dinosaurian reptiles from the Jurassic formation. *American Journal of Science* s3-14(84): 514-516. doi:10.2475/ajs.s3-14.84.514
 - `ikejiri2005a`: Ikejiri, T.; Tidwell, V.; Trexler, D. L. (2005). New adult specimens of Camarasaurus lentus highlight ontogenetic variation within the species. In *Thunder-Lizards: The Sauropodomorph Dinosaurs*, pp. 154-179. Indiana University Press, Bloomington.

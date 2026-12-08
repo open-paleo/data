@@ -26,6 +26,14 @@ identifiers:
     id: "4823522"
   - source: eol
     id: "47459256"
+synonyms:
+  - name: Teyuwasu
+    type: possible subjective
+    reason: Erected by Kischlat (1999) for Teyuwasu barberenai, on a femur and
+      tibia from the Alemoa Member. Garcia and colleagues (2019) find no
+      differences from Staurikosaurus and sink it; Novas and colleagues (2021)
+      doubt the referral, since the shared character states also occur in
+      immature non-dinosaurian dinosauriforms.
 species:
   - name: Staurikosaurus pricei
     etymology: "Named for Llewellyn Ivor Price, the Brazilian paleontologist who
@@ -62,10 +70,12 @@ species:
         min: 12
         max: 12
     synonyms:
-      - name: Teyuwasu
-        type: junior subjective
-        reason: Tentatively treated as a junior synonym of Staurikosaurus pricei pending
-          further research.
+      - name: Teyuwasu barberenai
+        type: possible subjective
+        reason: Named by Kischlat (1999) on a right femur and tibia, BSPG AS XXV
+          53 and 54. Garcia and colleagues (2019) refer the bones to S. pricei,
+          and question whether Kischlat's abstract makes the name available
+          (ICZN Art. 9.10); Novas and colleagues (2021) doubt the referral.
     erected_in: colbert1970a
     described_in: bittencourt2009a
 references:
@@ -73,3 +83,11 @@ references:
   - id: bittencourt2009a
     notes: Redescribes the holotype and gives the type locality as Sanga Grande,
       an outcrop of the Alemoa Member of the Santa Maria Formation.
+  - id: kischlat1999a
+    notes: Named Teyuwasu barberenai, in an abstract.
+  - id: garcia2019a
+    notes: Refers the Teyuwasu barberenai femur and tibia to Staurikosaurus
+      pricei, and questions whether the name was made available.
+  - id: novas2021a
+    notes: Doubts the referral of the Teyuwasu barberenai femur and tibia to
+      Staurikosaurus.

@@ -39,6 +39,16 @@ synonyms:
   - name: Dracorex
     type: junior subjective
     reason: Now generally interpreted as a juvenile individual of Pachycephalosaurus.
+  - name: Stygimoloch
+    type: junior subjective
+    reason: Erected by Galton and Sues (1983) for Stygimoloch spinifer. Horner
+      and Goodwin (2009) treat its specimens as subadults of Pachycephalosaurus.
+  - name: Stenotholus
+    type: junior subjective
+    reason: Erected by Giffin, Gabriel and Johnson (1987) for Stenotholus
+      kohleri, which Sullivan (2003) formally sank into Stygimoloch spinifer.
+      Horner and Goodwin (2009) place its holotype in their growth series of
+      Pachycephalosaurus wyomingensis.
 species:
   - name: Pachycephalosaurus wyomingensis
     etymology: "Named for Wyoming, the U.S. state from which the holotype was recovered."
@@ -74,16 +84,18 @@ species:
         min: 370
         max: 450
     synonyms:
-      - name: Stygimoloch
+      - name: Stygimoloch spinifer
         type: junior subjective
-        reason: S. spinifer is currently interpreted as a juvenile of Pachycephalosaurus
-          wyomingensis; if future research confirms it as distinct, the species
-          would be treated as P. spinifer.
-      - name: Stenotholus
+        reason: Named by Galton and Sues (1983) on the squamosal UCMP 119433.
+          Horner and Goodwin (2009) treat it as a subadult growth stage of P.
+          wyomingensis; Woodruff and colleagues (2025) tentatively keep it as a
+          later species of Pachycephalosaurus, P. spinifer, from the upper Hell
+          Creek Formation.
+      - name: Stenotholus kohleri
         type: junior subjective
-        reason: S. kohleri was reclassified as juvenile Stygimoloch spinifer; with
-          Stygimoloch itself now interpreted as a juvenile of Pachycephalosaurus
-          wyomingensis, Stenotholus is also treated as a junior synonym.
+        reason: Named by Giffin, Gabriel and Johnson (1987) on the frontoparietal
+          MPM 7111. Sullivan (2003) sank it into Stygimoloch spinifer, and Horner
+          and Goodwin (2009) treat MPM 7111 as a subadult P. wyomingensis.
       - name: Pachycephalosaurus grangeri
         type: junior subjective
         reason: Erected by Brown and Schlaikjer (1943) on a more complete skull;
@@ -102,3 +114,15 @@ references:
   - id: brown1943a
   - id: jones2026a
     notes: Source of the hip height estimate, and the appearance features.
+  - id: galton1983b
+    notes: Named Stygimoloch spinifer.
+  - id: giffin1987a
+    notes: Named Stenotholus kohleri.
+  - id: sullivan2003b
+    notes: Formally sinks Stenotholus kohleri into Stygimoloch spinifer.
+  - id: horner2009a
+    notes: Treats Dracorex hogwartsia and Stygimoloch spinifer as juvenile and
+      subadult growth stages of Pachycephalosaurus wyomingensis.
+  - id: woodruff2025a
+    notes: Tentatively treats Stygimoloch spinifer as a later species of
+      Pachycephalosaurus, P. spinifer.

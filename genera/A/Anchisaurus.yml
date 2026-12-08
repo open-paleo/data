@@ -40,6 +40,18 @@ synonyms:
   - name: Megadactylus
     type: preoccupied
     reason: Name preoccupied by Megadactylus (Coleoptera).
+  - name: Yaleosaurus
+    type: junior objective
+    reason: Erected by Huene (1932) for Anchisaurus colurus Marsh, 1891. The
+      Commission's Opinion 2361 (2015) made the holotype of that species, YPM
+      1883, the neotype of Anchisaurus polyzelus, so both genera rest on the
+      same specimen.
+  - name: Ammosaurus
+    type: junior subjective
+    reason: Erected by Marsh (1891) for Anchisaurus major Marsh, 1889. Yates
+      (2004) placed that species in synonymy with Anchisaurus polyzelus,
+      attributing the differences used to separate the two genera to size and
+      preservation.
 erected_in: marsh1885a
 species:
   - name: Anchisaurus polyzelus
@@ -83,16 +95,19 @@ species:
         Terminal phalanx from fourth toe. Additional claw fragment.
       completeness: fragmentary
     synonyms:
-      - name: Yaleosaurus
+      - name: Anchisaurus colurus
         type: junior objective
-        reason: Originally described as Y. colurus (later Anchisaurus colurus) on
-          YPM 1883. Opinion 2361 designated that same specimen the neotype of
-          Megadactylus polyzelus, so the two names share a name-bearing type.
-      - name: Ammosaurus
+        reason: Named by Marsh (1891) on YPM 1883, which Opinion 2361 (2015)
+          designated the neotype of Megadactylus polyzelus.
+      - name: Anchisaurus major
         type: junior subjective
-        reason: Originally described as A. major and later treated as Anchisaurus major;
-          ultimately recognized as referable to An. polyzelus, with supposed
-          differences attributed to growth and misinterpretation.
+        reason: Named by Marsh (1889) on YPM 208, and later the type species of
+          Ammosaurus. Yates (2004) placed it in synonymy with Anchisaurus
+          polyzelus.
+      - name: Ammosaurus major
+        type: reassigned
+        reason: Combination used for Marsh's species once Marsh (1891) made it
+          the type species of Ammosaurus, including by Yates (2004), who sank it.
     erected_as: Megadactylus polyzelus
     erected_in: hitchcock1865a
 notable_specimens:
@@ -111,7 +126,8 @@ references:
   - id: hitchcock1865a
   - id: marsh1885a
   - id: yates2004a
-    notes: Source of the Portland Formation assignment for the neotype.
+    notes: Source of the Portland Formation assignment for the neotype; places
+      Ammosaurus major in synonymy with Anchisaurus polyzelus.
   - id: marsh1889b
   - id: galton2012a
     notes: Petitioned the Commission to set aside the fragmentary holotype of
@@ -121,3 +137,8 @@ references:
       neotype.
   - id: jones2026b
     notes: Source of the hip height estimate.
+  - id: marsh1891a
+    notes: Erected Ammosaurus for Anchisaurus major and named Anchisaurus
+      colurus on YPM 1883.
+  - id: huene1932a
+    notes: Erected Yaleosaurus for Anchisaurus colurus.

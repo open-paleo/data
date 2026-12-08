@@ -37,6 +37,17 @@ synonyms:
   - name: Darwinsaurus
     type: junior subjective
     reason: Erected by Paul (2012) from material previously assigned to Hypselospinus fittoni; the genus remains contested but is currently treated as a synonym.
+  - name: Wadhurstia
+    type: junior objective
+    reason: Erected by Carpenter and Ishida (2010) for Iguanodon fittoni, the
+      type species of Hypselospinus, which Norman (2010) had erected earlier
+      the same year. Norman (2013) treats it as a junior objective synonym.
+  - name: Huxleysaurus
+    type: junior subjective
+    reason: Erected by Paul (2012) for Iguanodon hollingtoniensis Lydekker,
+      1889, which Norman (2010) had sunk into Hypselospinus fittoni. Norman
+      (2015) finds Paul's diagnosis nondiagnostic and refers the holotype of
+      I. hollingtoniensis to H. fittoni.
 erected_in: norman2010a
 species:
   - name: Hypselospinus fittoni
@@ -84,12 +95,19 @@ species:
         type: junior subjective
         reason: Treated as a junior synonym of Hypselospinus fittoni by Norman
           (2010).
-      - name: Wadhurstia
-        type: junior objective
-        reason: Originally described as Iguanodon fittoni and then re-erected as Wadhurstia; the material is now placed in Hypselospinus fittoni, with Wadhurstia treated as a junior synonym.
-      - name: Huxleysaurus
-        type: junior subjective
-        reason: Currently regarded as a junior synonym of Hypselospinus fittoni, though this may change with additional material.
+      - name: Wadhurstia fittoni
+        type: reassigned
+        reason: Combination proposed by Carpenter and Ishida (2010) for
+          Lydekker's species, as the type species of Wadhurstia.
+      - name: Huxleysaurus hollingtoniensis
+        type: reassigned
+        reason: Combination used by Paul (2012) for Lydekker's Iguanodon
+          hollingtoniensis, as the type species of Huxleysaurus.
+      - name: Huxleysaurus fittoni
+        type: reassigned
+        reason: Combination printed by Paul (2012), who suggested that the
+          fittoni and hollingtoniensis material might be two species of
+          Huxleysaurus. Norman (2015) lists it in the synonymy of H. fittoni.
 references:
   - id: norman2010a
   - id: paul2024a
@@ -98,4 +116,14 @@ references:
     notes: Prints the National Grid reference for Shornden Quarry and places this
       taxon above the horizon that yielded Barilium's type.
   - id: paul2012a
+    notes: Erected Huxleysaurus for Iguanodon hollingtoniensis and Darwinsaurus
+      for Darwinsaurus evolutionis.
   - id: lydekker1889c
+  - id: carpenter2010a
+    notes: Erected Wadhurstia for Iguanodon fittoni.
+  - id: norman2013a
+    notes: Treats Wadhurstia fittoni as a junior objective synonym of
+      Hypselospinus fittoni.
+  - id: norman2015a
+    notes: Refers the holotype of Iguanodon hollingtoniensis to Hypselospinus
+      fittoni and treats Huxleysaurus hollingtoniensis as a nomen dubium.

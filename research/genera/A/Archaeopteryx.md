@@ -1,5 +1,22 @@
 # *Archaeopteryx*
 
+## Which synonym blocks are *Jurapteryx* and *Archaeopteryx recurva* placed under?
+
+*2026-12-07*
+
+**Conclusion.** *Jurapteryx* is a genus-level synonym of *Archaeopteryx*, and *Archaeopteryx recurva*, its type species, is a species-level synonym of *A. lithographica*, both junior subjective. *Jurapteryx recurva* is listed as well, typed `reassigned`. Howgate (1984) named the species for the Eichstätt specimen, and Howgate (1985) erected the genus for it. Senter (2007) sinks the species into *A. lithographica*, which sinks the genus with it. Padian's chapter in *The Dinosauria* (2004) also lists *Jurapteryx* under *Archaeopteryx*, but it has no entry of its own in the reference store and is not cited. Governs the genus `synonyms` and the species `synonyms` on [*Archaeopteryx*](../../../genera/A/Archaeopteryx.yml).
+
+**Evidence.**
+- senter2007a, p. 432: "'*Jurapteryx recurva*,' '*Archaeopteryx siemensi*' and '*A. bavarica*' are considered junior synonyms of *Archaeopteryx lithographica*. The proportional and dental differences cited as reasons for taxonomic separation of '*J. recurva*' and '*A. siemensi*' (Howgate 1984; Elzanowski 2001) can be explained as ontogenetic effects".
+- olshevsky1991a, p. 123: "Genus: *Jurapteryx* Howgate, 1985 / *J. recurva* (Howgate, 1984) (Type) / = *Archaeopteryx recurva* Howgate, 1984".
+- wellnhofer1993a, p. 23: Howgate "(1984; 1985) separated the Eichstätt specimen as an independent taxon, *Jurapteryx recurva*" (translated).
+- weishampel2004a, p. 211, Padian's Table 11.1: *Archaeopteryx* "(= *Archaeornis* …; *Griphosaurus* Wagner, 1861; *Jurapteryx* Howgate, 1985)".
+
+**Ruled out.**
+- *Jurapteryx under the species.* The previous placement; it is a genus name.
+
+**Open.** Neither Howgate paper has been read; the authorship and dates of both names rest on Olshevsky (1991) and Wellnhofer (1993).
+
 ## Where and from what horizon was the Solnhofen specimen collected?
 
 *2026-09-27*
@@ -55,10 +72,13 @@
 
 ## References
 
+- `senter2007a`: Senter, P. (2007). A new look at the phylogeny of Coelurosauria (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 5(4): 429-463. doi:10.1017/S1477201907002143
+- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
+- `wellnhofer1993a`: Wellnhofer, P. (1993). Das siebte Exemplar von Archaeopteryx aus den Solnhofener Schichten [The Seventh Specimen of Archaeopteryx from the Solnhofen Layers]. *Archaeopteryx* 11: 1-48.
+- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
 - `wellnhofer1988a`: Wellnhofer, P. (1988). A new specimen of Archaeopteryx. *Science* 240(4860): 1790-1792. doi:10.1126/science.240.4860.1790
 - `elżanowski2001a`: Elżanowski, A. (2001). A new genus and species for the largest specimen of Archaeopteryx. *Acta Palaeontologica Polonica* 46(4): 519-532.
 - `foth2025a`: Foth, C.; van de Kamp, T.; Tischlinger, H.; Kantelis, T.; Carney, R. M.; Zuber, M.; Hamann, E.; Wallaard, J. J. W.; Lenz, N.; Rauhut, O. W. M.; Frey, E. (2025). A new Archaeopteryx from the lower Tithonian Mörnsheim Formation at Mühlheim (Late Jurassic). *Fossil Record* 28(1): 17-43. doi:10.3897/fr.28.131671
-- `wellnhofer1993a`: Wellnhofer, P. (1993). Das siebte Exemplar von Archaeopteryx aus den Solnhofener Schichten [The Seventh Specimen of Archaeopteryx from the Solnhofen Layers]. *Archaeopteryx* 11: 1-48.
 - `dames1884a`: Dames, W. (1884). Ueber Archaeopteryx. *Palaeontologische Abhandlungen* 2(3): 119-196.
 - `niebuhr2014a`: Niebuhr, B.; Pürner, T. (2014). Plattenkalk und Frankendolomit – Lithostratigraphie der Weißjura-Gruppe der Frankenalb (außeralpiner Oberjura, Bayern) [Plattenkalk and Franconian dolomite: lithostratigraphy of the White Jura Group of the Franconian Alb (extra-Alpine Upper Jurassic, Bavaria)]. *Schriftenreihe der Deutschen Gesellschaft für Geowissenschaften* 83: 5-72. doi:10.1127/sdgg/83/2014/5
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.

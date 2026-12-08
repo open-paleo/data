@@ -49,14 +49,11 @@ identifiers:
   - source: eol
     id: "4532049"
 synonyms:
-  - name: Hongshanosaurus houi
+  - name: Hongshanosaurus
     type: junior subjective
-    reason: Erected by You and colleagues (2003) on an immature, dorsoventrally
-      crushed skull from the Yixian Formation; the genus was sunk into
-      Psittacosaurus by Sereno (2010), who treated the species itself as a nomen
-      dubium (too crushed and immature to diagnose) and suggested that the
-      referred adult skull likely pertains to P. lujiatunensis. The name
-      therefore attaches to the genus rather than to any one species.
+    reason: Erected by You, Xu and Wang (2003). Sereno (2010) sank the genus
+      into Psittacosaurus, and Hedrick and Dodson (2013) and Ishikawa and
+      colleagues (2025) agree, though they differ over the species.
 species:
   - name: Psittacosaurus mongoliensis
     etymology: From mongoliensis ("of Mongolia"), referring to the country of origin
@@ -321,6 +318,18 @@ species:
         in P. mongoliensis
     erected_in: zhou2006b
     described_in: sereno2010a
+    synonyms:
+      - name: Hongshanosaurus houi
+        type: possible subjective
+        reason: Named by You, Xu and Wang (2003). Hedrick and Dodson (2013)
+          sank it into P. lujiatunensis. Sereno (2010) lists it as a nomen
+          dubium and refers it to P. lujiatunensis with a query. Ishikawa and
+          colleagues (2025) treat it as a valid species of Psittacosaurus.
+      - name: Psittacosaurus houi
+        type: reassigned
+        reason: Sereno (2010) moved the species to Psittacosaurus, as a nomen
+          dubium; Ishikawa and colleagues (2025) use the combination for a
+          valid species.
   - name: Psittacosaurus gobiensis
     etymology: Gobi, after the Gobi Desert; -ensis (Latin) belonging to.
     pronunciation:
@@ -502,6 +511,7 @@ references:
       the locality's naming from Osborn's Ashile through the Oshih of Berkey
       and Morris.
   - id: you2003e
+    notes: Named Hongshanosaurus houi.
   - id: zhong2021a
     notes: "Dates the base of the Yixian Formation, the Lujiatun Unit that yielded P. lujiatunensis, to 125.755 Ma: Barremian on the ICS chart v2024/12 at its central value; its error reaches the Hauterivian."
   - id: gale2020a

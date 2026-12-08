@@ -35,6 +35,13 @@ identifiers:
     id: "4823330"
   - source: eol
     id: "4530880"
+synonyms:
+  - name: Bilbeyhallorum
+    type: nomen nudum
+    reason: Used by Burge and colleagues (1999) in a meeting abstract for the
+      ankylosaur CEUM 12360, with no species or type designation. Carpenter
+      and colleagues (2001) made the same specimen the holotype of Cedarpelta
+      bilbeyhallorum, keeping the name as its epithet.
 species:
   - name: Cedarpelta bilbeyhallorum
     etymology: Named for Sue Ann Bilbey and Evan Hall, who discovered the
@@ -73,11 +80,6 @@ species:
       weight_kg:
         min: 5000
         max: 5000
-    synonyms:
-      - name: Bilbeyhallorum
-        type: nomen nudum
-        reason: Informal genus name originally applied to the specimen; the name
-          persists as the species epithet of Cedarpelta bilbeyhallorum.
     erected_in: carpenter2001a
 references:
   - id: kirkland2016a
@@ -86,3 +88,5 @@ references:
   - id: carpenter2001a
   - id: jones2026a
     notes: Source of the hip height estimate, and the appearance features.
+  - id: burge1999a
+    notes: Used the name Bilbeyhallorum for CEUM 12360 without naming a species.

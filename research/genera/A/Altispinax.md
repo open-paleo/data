@@ -1,5 +1,22 @@
 # *Altispinax*
 
+## Which synonym blocks are *Becklespinax* and *Acrocanthosaurus altispinax* placed under?
+
+*2026-12-07*
+
+**Conclusion.** *Becklespinax* is a genus-level synonym of *Altispinax*, and *Acrocanthosaurus altispinax* is a species-level synonym of *A. dunkeri*. Both are junior objective. Maisch (2016) names the generic and the specific synonym separately. Olshevsky (1991) erected *Becklespinax* for Paul's species, with R1828 as its type, so the genus name and the species name share Huene's type specimen. *Becklespinax altispinax*, the combination in use from 1991 until Maisch, is listed as well, typed `reassigned`, as *Gryposaurus incurvimanus* is on *Gryposaurus notabilis*. Governs the genus `synonyms` and the species `synonyms` on [*Altispinax*](../../../genera/A/Altispinax.yml).
+
+**Evidence.**
+- maisch2016a, abstract: "Both the specific name *Acrocanthosaurus altispinax* Paul, 1988 and the generic name *Becklespinax* Olshevsky, 1991 are junior objective synonyms."
+- olshevsky1991a, p. 23: "I have removed the species *Acrocanthosaurus altispinax* from the allosaurid genus *Acrocanthosaurus* into a new eustreptospondylid genus, which I name *Becklespinax* … The type species of the genus thus becomes *Becklespinax altispinax* (Paul, 1988)."
+- paul1988a, pp. 314–315: "*ACROCANTHOSAURUS? ALTISPINAX* new species … TYPE—BMNH R1828"; "a new species is prudent, so I reemploy the name von Huene invented for it."
+- carrano2012a, p. 257: treats the vertebrae as *Becklespinax altispinax* throughout, for instance "Huene (1923) also considered that the holotype vertebrae of *Becklespinax altispinax* might be referred to *M. dunkeri*".
+
+**Ruled out.**
+- *Becklespinax under the species.* The previous placement; it is a genus name.
+
+**Open.** Nothing.
+
 ## Does Owen's description of the vertebrae agree on Battle?
 
 *2026-10-29*
@@ -122,14 +139,15 @@
 
 ## References
 
+- `maisch2016a`: Maisch, M. W. (2016). The nomenclatural status of the carnivorous dinosaur genus Altispinax v. Huene, 1923 (Saurischia, Theropoda) from the Lower Cretaceous of England. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 280(2): 215-219. doi:10.1127/njgpa/2016/0576
+- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
+- `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. Simon & Schuster, New York.
+- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `owen1856a`: Owen, R. (1856). Monograph on the fossil Reptilia of the Wealden Formations. Part III. Megalosaurus bucklandi. *Monographs of the Palaeontographical Society* 9(34): 1-26. doi:10.1080/02693445.1857.12023335
 - `owen1855a`: Owen, R. (1855). Monograph on the fossil Reptilia of the Wealden and Purbeck Formations. Part II. Dinosauria (Iguanodon) (Wealden). *Monographs of the Palaeontographical Society* 8(27): 1-54. doi:10.1080/02693445.1854.12113208
 - `lydekker1888a`: Lydekker, R. (1888). Catalogue of the Fossil Reptilia and Amphibia in the British Museum (Natural History). Part I. *British Museum (Natural History), London*: 1-309.
 - `huene1926a`: Huene, F. V. (1926). On several known and unknown reptiles of the order Saurischia from England and France. *Annals and Magazine of Natural History, series 9* 17: 473-489. doi:10.1080/00222932608633437
-- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
 - `naish2007a`: Naish, D.; Martill, D. M. (2007). Dinosaurs of Great Britain and the role of the Geological Society of London in their discovery: basal Dinosauria and Saurischia. *Journal of the Geological Society* 164(3): 493-510. doi:10.1144/0016-76492006-032
-- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
-- `maisch2016a`: Maisch, M. W. (2016). The nomenclatural status of the carnivorous dinosaur genus Altispinax v. Huene, 1923 (Saurischia, Theropoda) from the Lower Cretaceous of England. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 280(2): 215-219. doi:10.1127/njgpa/2016/0576
 - `stovall1950a`: Stovall, J. W.; Langston, W. (1950). Acrocanthosaurus atokensis, a New Genus and Species of Lower Cretaceous Theropoda from Oklahoma. *American Midland Naturalist* 43(3): 696. doi:10.2307/2421859
 - `dames1885a`: Dames, W. B. (1885). Vorlegung eines Zahnes von Megalosaurus aus den Wealden des Deisters. *Sitzungsberichte der Gesellschaft naturforschender Freunde zu Berlin* 36: 186-188.
 - `huene1923a`: Huene, F. V. (1923). Carnivorous Saurischia in Europe since the Triassic. *Bulletin of the Geological Society of America* 34: 449-458. doi:10.1130/gsab-34-449

@@ -1,5 +1,25 @@
 # *Bagaceratops*
 
+## Which synonym blocks are *Platyceratops*, *Magnirostris*, *Lamaceratops*, *Gobiceratops* and their type species placed under?
+
+*2026-12-07*
+
+**Conclusion.** All four are genus-level synonyms of *Bagaceratops*, and their type species are species-level synonyms of *B. rozhdestvenskyi*, all junior subjective. Makovicky and Norell (2006) sink *Lamaceratops*, *Platyceratops* and *Magnirostris* at genus level. Czepiński (2019) sinks all four type species, including *Gobiceratops minutus*, which was named after Makovicky and Norell wrote. Later work follows Czepiński, and no paper found defends any of the four, so no dispute is recorded. *Gobiceratops* was named by Alifanov (2008), as Czepiński's text and bibliography give it; his Fig. 3 caption's "Alifanov 2003" is a misprint. Each genus was named together with its only species, so no other combination is listed. Governs the genus `synonyms` and the species `synonyms` on [*Bagaceratops*](../../../genera/B/Bagaceratops.yml).
+
+**Evidence.**
+- makovicky2006a, p. 28: "These taxa in question are Bainoceratops …, Lamaceratops, and Platyceratops (Alifanov, 2003) … and Magnisrostris (You and Dong, 2003) … we take the conservative view and consider these taxa as junior synonyms of Bagaceratops in this generic level analysis."
+- czepiński2019a, p. 12: "I propose to consider 'Gobiceratops minutus' a junior synonym of Bag. rozhdestvenskyi. The only features making PIN 3142/299 different from the other specimens of Bag. rozhdestvenskyi are related to the early ontogenetic stage of the individual."
+- czepiński2019a, p. 13: "I propose to consider PIN 4487/26 a small individual of Bag. rozhdestvenskyi and, consequently, 'Lamaceratops tereschenkoi' as its junior synonym."
+- czepiński2019a, p. 14: "I propose to consider PIN 3142/4 a large individual of Bag. rozhdestvenskyi and, consequently, 'Platyceratops tatarinovi' as its junior synonym."
+- czepiński2019a, p. 15: "Thus, 'Magnirostris dodsoni' is a junior synonym of Bag. rozhdestvenskyi."
+- ishikawa2023a, phylogenetic analysis: "*Magnirostris dodsoni* and *Bagaceratops rozhdestvenskyi* were combined into a single OTU because the former is currently considered to be a junior synonym of the latter (Czepiński, 2020)."
+
+**Ruled out.**
+- *The genus names under the species.* The previous placement; they are genus names.
+- *Makovicky and Norell (2006) for Gobiceratops.* The previous reasons credited them for all four; their paper predates the name.
+
+**Open.** None of the three naming papers (alifanov2003b, alifanov2008a, you2003f) has been read; the authorship and dates rest on the bibliographies of Makovicky and Norell (2006) and Czepiński (2019).
+
 ## Is the *Bagaceratops rozhdestvenskyi* holotype from Hermiin Tsav I or Hermiin Tsav II?
 
 *2026-08-17*
@@ -20,6 +40,11 @@
 
 ## References
 
+- `makovicky2006a`: Makovicky, P. J.; Norell, M. A. (2006). Yamaceratops dorngobiensis, a New Primitive Ceratopsian (Dinosauria: Ornithischia) from the Cretaceous of Mongolia. *American Museum Novitates* 3530: 1-42. doi:10.1206/0003-0082(2006)3530[1:ydanpc]2.0.co;2
+- `czepiński2019a`: Czepiński, Ł. (2019). Ontogeny and variation of a protoceratopsid dinosaur Bagaceratops rozhdestvenskyi from the Late Cretaceous of the Gobi Desert. *Historical Biology* 32: 1394-1421. doi:10.1080/08912963.2019.1593404
+- `ishikawa2023a`: Ishikawa, H.; Tsuihiji, T.; Manabe, M. (2023). Furcatoceratops elucidans, a new centrosaurine (Ornithischia: Ceratopsidae) from the upper Campanian Judith River Formation, Montana, USA. *Cretaceous Research* 151. doi:10.1016/j.cretres.2023.105660
+- `alifanov2003b`: Alifanov, V. R. (2003). Two new dinosaurs of the infraorder Neoceratopsia (Ornithischia) from the Upper Cretaceous of the Nemegt depression, Mongolian People's Republic. *Paleontological Journal* 37(5): 524-534.
+- `alifanov2008a`: Alifanov, V. R. (2008). The tiny horned dinosaur Gobiceratops minutus gen. et sp. nov. (Bagaceratopidae, Neoceratopsia) from the Upper Cretaceous of Mongolia. *Paleontological Journal* 42: 621-633.
+- `you2003f`: You, H. L.; Dong, Z. M. (2003). A new protoceratopsid (Dinosauria: Neoceratopsia) from the Late Cretaceous of Inner Mongolia, China. *Acta Geologica Sinica (English Edition)* 77(3): 299-303.
 - `maryańska1975a`: Maryańska, T.; Osmólska, H. (1975). Protoceratopsidae (Dinosauria) of Asia. *Palaeontologia Polonica* 33: 133-182.
 - `gradziński1972a`: Gradziński, R.; Jerzykiewicz, T. (1972). Additional geographical and geological data from the Polish-Mongolian Palaeontological Expeditions. *Palaeontologia Polonica* 27: 17-30.
-- `czepiński2019a`: Czepiński, Ł. (2019). Ontogeny and variation of a protoceratopsid dinosaur Bagaceratops rozhdestvenskyi from the Late Cretaceous of the Gobi Desert. *Historical Biology* 32: 1394-1421. doi:10.1080/08912963.2019.1593404

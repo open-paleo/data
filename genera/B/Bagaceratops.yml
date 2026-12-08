@@ -31,6 +31,27 @@ identifiers:
     id: Q18511050
   - source: gbif
     id: "4823251"
+synonyms:
+  - name: Platyceratops
+    type: junior subjective
+    reason: Erected by Alifanov (2003) for Platyceratops tatarinovi. Makovicky
+      and Norell (2006) treat it as a junior synonym of Bagaceratops, and
+      Czepiński (2019) refers its holotype to Bagaceratops rozhdestvenskyi.
+  - name: Magnirostris
+    type: junior subjective
+    reason: Erected by You and Dong (2003) for Magnirostris dodsoni, from Bayan
+      Mandahu in Inner Mongolia. Makovicky and Norell (2006) treat it as a
+      junior synonym of Bagaceratops, and Czepiński (2019) refers its holotype
+      to Bagaceratops rozhdestvenskyi.
+  - name: Lamaceratops
+    type: junior subjective
+    reason: Erected by Alifanov (2003) for Lamaceratops tereschenkoi. Makovicky
+      and Norell (2006) treat it as a junior synonym of Bagaceratops, and
+      Czepiński (2019) refers its holotype to Bagaceratops rozhdestvenskyi.
+  - name: Gobiceratops
+    type: junior subjective
+    reason: Erected by Alifanov (2008) for Gobiceratops minutus. Czepiński
+      (2019) refers its holotype to Bagaceratops rozhdestvenskyi.
 species:
   - name: Bagaceratops rozhdestvenskyi
     etymology: "Named for Russian paleontologist Anatoly Konstantinovich
@@ -66,23 +87,27 @@ species:
         min: 23
         max: 45
     synonyms:
-      - name: Platyceratops
+      - name: Platyceratops tatarinovi
         type: junior subjective
-        reason: P. tatarinovi is now interpreted as a growth stage or individual variant
-          of Bagaceratops rozhdestvenskyi (Makovicky 2006; Czepiński 2019).
-      - name: Magnirostris
+        reason: Named by Alifanov (2003) on PIN 3142/4 from Hermiin Tsav.
+          Czepiński (2019) treats it as a large individual of B.
+          rozhdestvenskyi, with that species' autapomorphies and no features of
+          its own.
+      - name: Magnirostris dodsoni
         type: junior subjective
-        reason: M. dodsoni is now interpreted as a growth stage or individual variant of
-          Bagaceratops rozhdestvenskyi (Makovicky 2006; Czepiński 2019).
-      - name: Lamaceratops
+        reason: Named by You and Dong (2003) on IVPP V12513 from Bayan Mandahu.
+          Czepiński (2019) refers it to B. rozhdestvenskyi, which it matches in
+          every characteristic, with no clear features of its own.
+      - name: Lamaceratops tereschenkoi
         type: junior subjective
-        reason: L. tereschenkoi is now interpreted as a growth stage or individual
-          variant of Bagaceratops rozhdestvenskyi (Makovicky 2006; Czepiński
-          2019).
-      - name: Gobiceratops
+        reason: Named by Alifanov (2003) on PIN 4487/26 from Khulsan. Czepiński
+          (2019) treats it as a small individual of B. rozhdestvenskyi, with
+          that species' autapomorphies and no features of its own.
+      - name: Gobiceratops minutus
         type: junior subjective
-        reason: G. minutus is now interpreted as a growth stage or individual variant of
-          Bagaceratops rozhdestvenskyi (Makovicky 2006; Czepiński 2019).
+        reason: Named by Alifanov (2008) on PIN 3142/299 from Hermiin Tsav.
+          Czepiński (2019) attributes its differences from B. rozhdestvenskyi to
+          its early growth stage.
     erected_in: maryańska1975a
 notable_specimens:
   - specimen_id: [MPC-D 100/535]
@@ -100,5 +125,16 @@ references:
   - id: jones2026a
     notes: Source of the hip height estimate, and the appearance features.
   - id: makovicky2006a
-    notes: Interpreted the referred species tatarinovi as a growth stage of Bagaceratops rozhdestvenskyi.
+    notes: Treats Lamaceratops, Platyceratops and Magnirostris as junior
+      synonyms of Bagaceratops, their supposed differences varying with growth
+      or preservation.
   - id: czepiński2019a
+    notes: Refers the holotypes of Platyceratops tatarinovi, Lamaceratops
+      tereschenkoi, Gobiceratops minutus and Magnirostris dodsoni to
+      Bagaceratops rozhdestvenskyi.
+  - id: alifanov2003b
+    notes: Named Lamaceratops tereschenkoi and Platyceratops tatarinovi.
+  - id: alifanov2008a
+    notes: Named Gobiceratops minutus.
+  - id: you2003f
+    notes: Named Magnirostris dodsoni.

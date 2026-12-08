@@ -1,5 +1,19 @@
 # *Euskelosaurus*
 
+## Is *Euskelosaurus capensis* a synonym of *E. browni*?
+
+*2026-12-08*
+
+**Conclusion.** No. It is a combination of *Orosaurus capensis*, which has its own record, and no source sinks it into *E. browni*; the reasoning is in the *Orosaurus* research file. Governs the absence of *E. capensis* from the genus `synonyms` on [*Euskelosaurus*](../../../genera/E/Euskelosaurus.yml).
+
+**Evidence.**
+- vanheerden1979a, p. 64: "A number of genera and species can be referred to *Euskelosaurus* but the holotypes are so incomplete that no specific designation is possible", followed by "*OROSAURUS CAPENSIS*".
+
+**Ruled out.**
+- *E. capensis as a synonym on Euskelosaurus.* The previous placement; no source sinks the species into *E. browni*.
+
+**Open.** Nothing.
+
 ## How far can *Euskelosaurus* be identified?
 
 *2026-10-21*
@@ -62,12 +76,12 @@
 
 ## References
 
+- `vanheerden1979a`: Van Heerden, J. (1979). The morphology and taxonomy of Euskelosaurus (Reptilia: Saurischia; Late Triassic) from South Africa. *Navorsinge van die Nasionale Museum* 4: 21-84.
 - `yates2003a`: Yates, A. M.; Kitching, J. W. (2003). The earliest known sauropod dinosaur and the first steps towards sauropod locomotion. *Proceedings of the Royal Society of London. Series B: Biological Sciences* 270(1525): 1753-1758. doi:10.1098/rspb.2003.2417
 - `yates2003c`: Yates, A. M. (2003). A definite prosauropod dinosaur from the Lower Elliot Formation (Norian: Upper Triassic) of South Africa. *Palaeontologia africana* 39: 63-68.
 - `huxley1867b`: Huxley, T. H. (1867). On some Remains of large Dinosaurian Reptiles from the Stormberg Mountains, South Africa. *Quarterly Journal of the Geological Society of London* 23(1-2): 1-6. doi:10.1144/gsl.jgs.1867.023.01-02.07
 - `galton1985c`: Galton, P. M. (1985). The poposaurid thecodontian Teratosaurus suevicus v. Meyer, plus referred specimens mostly based on prosauropod dinosaurs, from the Middle Stubensandstein (Upper Triassic) of Nordwürttemberg. *Stuttgarter Beiträge zur Naturkunde, Serie B (Geologie und Paläontologie)* 116: 1-29.
 - `galton1985a`: Galton, P. M. (1985). Notes on the Melanorosauridae, a family of large Prosauropod Dinosaurs (Saurischia: Sauropodomorpha). *Geobios* 18(5): 671-676. doi:10.1016/s0016-6995(85)80065-6
-- `vanheerden1979a`: Van Heerden, J. (1979). The morphology and taxonomy of Euskelosaurus (Reptilia: Saurischia; Late Triassic) from South Africa. *Navorsinge van die Nasionale Museum* 4: 21-84.
 - `haughton1924a`: Haughton, S. H. (1924). The fauna and stratigraphy of the Stormberg Series. *Annals of the South African Museum* 12: 323-497.
 
 ## Other references

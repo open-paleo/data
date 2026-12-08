@@ -1,6 +1,6 @@
 # *Padillasaurus*
 
-## Where was the Padillasaurus holotype found, and how firm is its horizon?
+## Where was the Padillasaurus holotype found, and how certain is its horizon?
 
 *2026-09-01*
 
