@@ -1,9 +1,9 @@
 {
   "_metadata": {
     "attribution": "Open Paleo contributors",
-    "built_at": "2026-12-08T01:54:25.940Z",
+    "built_at": "2026-12-08T05:00:43.278Z",
     "clade_count": 187,
-    "commit": "c5e397f60e9dcfe3ce587f294ff423d5a432a1de",
+    "commit": "f33103f02c5aacb71bfd0995f41a8f2c62d0ec97",
     "genus_count": 1430,
     "license": "CC-BY-4.0",
     "paleogeography": {
@@ -12,7 +12,7 @@
       "license": "CC-BY-3.0-AU"
     },
     "schema_version": "0.4.9",
-    "version": "2026.12.08"
+    "version": "2026.12.08.2"
   },
   "timescale": {
     "chart": "ICS International Chronostratigraphic Chart v2024/12",
@@ -256472,14 +256472,15 @@
         "evidence": "inferred"
       },
       "diagnostic_features": [
-        "Long, low skull with elongated face and greatly enlarged orbits; faciocranial index approximately 170%.",
-        "Postorbital region of the cranium extremely abbreviated; jaws excessively long and slender.",
-        "Teeth recurved and unilaterally or bilaterally serrate, set in relatively wide interdental spaces; about 11 maxillary and 14 dentary teeth.",
-        "Pronounced lacrimal boss at the dorsal margin of the preorbital bar; lacrimal broadly exposed on the skull roof.",
-        "Cervical centra with strongly developed epipophyses overhanging the postzygapophyseal facets; axis centrum pneumatic.",
-        "Anterior caudal vertebrae bearing elongate ossified tendons of the prezygapophyses and chevrons that form a stiffening sheath over 8-10 caudals.",
-        "Pelvis opisthopubic and dolichoiliac, with the pubis directed posteroventrally and a shortened ischium bearing a distally placed obturator process.",
-        "Pedal digit II hyperextensible and bearing an enlarged, sickle-shaped predatory ungual; metatarsal III mediolaterally pinched proximally and slightly shorter than II and IV."
+        "Rostrum shallow and subtly concave.",
+        "Nasals excluded from the antorbital fossa.",
+        "Posterodorsal process of the lacrimal more than 75% of the length of the ventral process (putative autapomorphy).",
+        "No contact between the jugal and the squamosal.",
+        "Jugal ramus of the quadratojugal longer than the quadrate ramus.",
+        "Subcondylar recess present as a shallow fossa (putative autapomorphy).",
+        "Dorsal tympanic recess deeply excavated (putative autapomorphy).",
+        "Coracoid gently flexed in lateral view.",
+        "Humerus 70-90% of femur length."
       ],
       "identifiers": [
         {
@@ -256542,15 +256543,15 @@
           },
           "size": {
             "hip_height_m": {
-              "min": 0.6,
-              "max": 0.6
+              "min": 0.5,
+              "max": 0.5
             },
             "length_m": {
-              "min": 1.5,
+              "min": 2.07,
               "max": 2.07
             },
             "weight_kg": {
-              "min": 14,
+              "min": 15,
               "max": 20
             }
           },
@@ -256563,7 +256564,19 @@
             "material": "Skull and lower jaws plus one manual ungual and adjoining phalanges.",
             "completeness": "partial"
           },
+          "diagnostic_features": [
+            "Narial vascular foramen and groove on the premaxillary body partially enclosed dorsolaterally by a plate-like lamina (putative autapomorphy).",
+            "External naris more than 82% of premaxillary length.",
+            "Anterior ramus of the maxilla 30-35% of maxillary length.",
+            "Pila promaxillaris about as long as the pila interfenestralis.",
+            "Foramen magnum about as high as wide.",
+            "Intertuberal apron of the basisphenoid thick.",
+            "Fifteen dentary teeth.",
+            "Short internal tuberosity of the humerus.",
+            "Deeply excavated collateral ligament pits on pedal phalanx II-2."
+          ],
           "erected_in": "osborn1924b",
+          "described_in": "napoli2026a",
           "authors": "Osborn, H. F.",
           "described": 1924
         },
@@ -256773,9 +256786,8 @@
             "IGM 100/2000"
           ],
           "institution": "Paleontological Center, Mongolian Academy of Sciences",
-          "species": "Velociraptor mongoliensis",
           "category": "ontogeny",
-          "significance": "Juvenile Velociraptor represented by a complete skeleton including the skull of a young individual, from the Tugriken Shireh locality of the Djadokhta Formation, documenting an early growth stage of the taxon.",
+          "significance": "Complete skeleton with skull of a young individual from Tögrögiin Shiree, described by Barsbold and Osmólska (1999) as Velociraptor mongoliensis. Napoli and colleagues (2026) do not list it among the specimens of any species they recognize, so its species is undetermined.",
           "discovered": {
             "by": "Mongolian-Japanese Palaeontological Expeditions"
           },
@@ -256854,7 +256866,28 @@
           "title": "The Princeton Encyclopedia of Dinosaurs: Theropods",
           "publisher": "Princeton University Press",
           "isbn": "978-0-691-25021-2",
-          "notes": "Source of the hip height estimate, and the appearance features."
+          "notes": "Source of the appearance features."
+        },
+        {
+          "id": "paul1988a",
+          "authors": "Paul, G. S.",
+          "year": 1988,
+          "title": "Predatory Dinosaurs of the World",
+          "publisher": "Simon & Schuster, New York",
+          "pages": "1-464",
+          "notes": "Source of the length, the hip height and the lower weight, all estimated for MPC-D 100/25."
+        },
+        {
+          "id": "campione2014a",
+          "authors": "Campione, N. E.; Evans, D. C.; Brown, C. M.; Carrano, M. T.",
+          "year": 2014,
+          "title": "Body mass estimation in non-avian bipeds using a theoretical conversion to quadruped stylopodial proportions",
+          "journal": "Methods in Ecology and Evolution",
+          "volume": "5",
+          "issue": "9",
+          "pages": "913-923",
+          "doi": "10.1111/2041-210X.12226",
+          "notes": "Source of the upper weight, estimated for MPC-D 100/25 from its femoral circumference."
         },
         {
           "id": "turner2007c",
@@ -256972,7 +257005,7 @@
       ],
       "authors": "Osborn, H. F.",
       "described": 1924,
-      "description": "Velociraptor (meaning \"swift thief\") is a genus of velociraptorine theropod dinosaur named by Osborn in 1924. It lived during the Campanian stage of the Late Cretaceous in what is now Mongolia and China, in the Djadokhta and Bayan Mandahu formations. It contains 4 species, of which Velociraptor mongoliensis is the type species. It was described from a skull and lower jaws plus one manual ungual and adjoining phalanges. Velociraptor was a bipedal carnivore estimated at 1.5 to 2.07 meters long. A well-known specimen is nicknamed \"Fighting Dinosaurs\". Aspects of its classification are disputed."
+      "description": "Velociraptor (meaning \"swift thief\") is a genus of velociraptorine theropod dinosaur named by Osborn in 1924. It lived during the Campanian stage of the Late Cretaceous in what is now Mongolia and China, in the Djadokhta and Bayan Mandahu formations. It contains 4 species, of which Velociraptor mongoliensis is the type species. It was described from a skull and lower jaws plus one manual ungual and adjoining phalanges. Napoli and colleagues redescribed it in 2026. Velociraptor was a bipedal carnivore estimated at about 2.07 meters long. A well-known specimen is nicknamed \"Fighting Dinosaurs\". Aspects of its classification are disputed."
     },
     "Velocisaurus": {
       "genus": "Velocisaurus",
