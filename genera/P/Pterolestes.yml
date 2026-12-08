@@ -1,0 +1,87 @@
+genus: Pterolestes
+parent: Eudromaeosauria
+placement: incertae sedis
+dispute:
+  summary: >
+    The two analyses of Napoli and colleagues (2026) disagree on where
+    Pterolestes sits among eudromaeosaurs. Under equal weights it falls outside
+    both Velociraptorinae and Dromaeosaurinae; under implied weights it is in a
+    polytomy with Shri devi, Shri rapax and a clade holding Velociraptor,
+    Adasaurus, Tsaagan and Linheraptor. Neither analysis pairs it with a
+    Velociraptor species.
+pronunciation:
+  phonetic: TEH-roh-LES-teez
+etymology: From Ancient Greek 'pteron' (feather or wing) and 'lestes' (thief);
+  meaning "feather thief", for the quill knobs on the holotype, the first
+  direct evidence of pennaceous feathers in a eudromaeosaur.
+diet: carnivore
+locomotion: bipedal
+diagnostic_features:
+  - Distinct inflection point separating the postorbital process of the frontal
+    from the remainder of the orbital margin
+  - Planar nasal articular surface of the frontal
+  - Small anterior notch in the frontal for articulation with the lacrimal
+  - Concave dorsal surface of the frontal
+  - Dorsal ectopterygoid recess absent
+  - Mesial serrations absent from the lateral teeth
+  - Ulnar papillae on the posterior margin of the ulna
+appearance:
+  features:
+    - quill knobs
+  integument: feathered
+  evidence: direct
+identifiers:
+  - source: wikidata
+    id: Q142407842
+species:
+  - name: Pterolestes fenex
+    etymology: Named for the Goetic demon Phenex, a Great Marquis of Hell who takes
+      the form of a great bird and "speaks marvelously of all wonderful
+      sciences".
+    status: valid
+    type_species: true
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Campanian
+    location:
+      country: MN
+      region: MN-053
+      formation: Djadokhta
+      locality: Gilvent Wash, near Ukhaa Tolgod
+      notes: The formation and stage are from Turner and colleagues (2007), who
+        give "the Gilvent Wash locality near Ukhaa Tolgod (Campanian Djadokhta
+        Formation)"; Napoli and colleagues (2026) name the locality without a
+        formation. Napoli and colleagues (2021) give the locality as "Zos Wash
+        (near Ukhaa Tolgod)".
+    size:
+      length_m:
+        min: 1.5
+        max: 1.5
+      weight_kg:
+        min: 15
+        max: 15
+    type_specimen:
+      specimen_id:
+        - MPC-D 100/3503
+      specimen_type: holotype
+      institution: MPC
+      material: Fragmentary skull, including the left frontal, both ectopterygoids,
+        the left pterygoid and both dentaries, and an incomplete postcranial
+        skeleton with a right ulna bearing six quill knobs.
+      completeness: fragmentary
+      notes: Turner and colleagues (2007) published the specimen as IGM 100/981, the
+        number of the holotype of Kuru kulla; Napoli and colleagues (2021)
+        corrected it to IGM 100/3503.
+    erected_in: napoli2026a
+references:
+  - id: napoli2026a
+    notes: Names Pterolestes fenex on MPC-D 100/3503, removed from the Velociraptor
+      mongoliensis hypodigm; the diagnosis is in its SI Appendix.
+  - id: turner2007c
+    notes: Reports six quill knobs on the ulna of the specimen, as IGM 100/981 and
+      as Velociraptor; source of the formation, stage and size estimates.
+  - id: napoli2021a
+    notes: Corrects the specimen's number to IGM 100/3503, and notes that it is not
+      referable to Tsaagan mangas and may prove to be a distinct taxon.
