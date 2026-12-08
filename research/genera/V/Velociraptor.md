@@ -1,5 +1,35 @@
 # *Velociraptor*
 
+## What do Napoli and colleagues' (2026) diagnoses change on *Velociraptor*?
+
+*2026-12-07*
+
+**Conclusion.** Supersedes the last Open item of the 2026-10-07 entry, under which the genus `diagnostic_features` were unchanged, and the line of the 2026-12-07 entry below that rules out moving IGM 100/2000 or the size figures; it settles that entry's first two Open items. The genus `diagnostic_features` are the nine characters of the 2026 diagnosis, three of them putative autapomorphies. *V. mongoliensis* takes the nine characters of the emended diagnosis and `described_in: napoli2026a`. Its size figures all rest on MPC-D 100/25, which stays in the species: a length of 2.07 m, a hip height of 0.5 m and a weight of 15 kg from Paul (1988), and a weight of 19.7 kg from Campione and colleagues (2014). The juvenile IGM 100/2000 stays in `notable_specimens` without a species. Governs `diagnostic_features`, `species[].described_in`, `species[].size` and `notable_specimens` on [*Velociraptor*](../../../genera/V/Velociraptor.yml).
+
+**Evidence.**
+- napoli2026a, Supplementary Information, p. 2: "*Velociraptor* is distinguished from other eudromaeosaurs by the following combination of characters (putative autapomorphies denoted by \*)". Nine characters follow, with the asterisk on the lacrimal, subcondylar recess and dorsal tympanic recess characters.
+- napoli2026a, Supplementary Information, p. 2: "*Velociraptor mongoliensis*. *Velociraptor* distinguished by the following characters". Nine follow, among them "15 dentary teeth".
+- napoli2026a, Supplementary Information, p. 3: MPC-D 100/24 has "12 maxillary alveoli on one side of the snout (compared to 10 or 11 in *Velociraptor mongoliensis*; C51.2), and there are 16 dentary alveoli".
+- napoli2026a, Supplementary Information, p. 6, taxonomic character 48: "Lacrimal, boss: present (1); absent (0)."
+- paul1988a, pp. 369–370: the table for *Velociraptor mongoliensis* gives GI 100/25 a total length of 2.07 m, a hip height of .5 m and 15 kg, and the type a skull length and about 6.7 kg only; "the proportions of the skeletal restoration are approximate".
+- campione2014a, p. 919, Table 3: the row for *Velociraptor mongoliensis*, MPC-D 100/25, gives a mass of 19.7 kg from a femoral circumference of 64 mm, with a range of 14.8 to 24.6 kg. A footnote on the two femoral diameters reads "Based on IGM 100/988".
+- turner2007c, p. 1721: IGM 100/981 "is estimated to have been 1.5 m long and to have weighed roughly 15 kg".
+- barsbold1999a, Material: GIN 100/2000 "is represented by the complete skeleton of a young individual. It includes skull with mandible and postcranium."
+- napoli2026a, p. 4, Systematic Paleontology: the specimens referred to *V. mongoliensis*, quoted in the entry below, do not include MPC-D 100/2000. A search of the main text and the Supplementary Information found no mention of the specimen.
+
+**Ruled out.**
+- *Osborn's (1924) skull proportions as a genus diagnosis.* They describe AMNH 6515 alone, and the 2026 diagnosis does not use them.
+- *Fourteen dentary teeth and a lacrimal boss as genus characters.* The emended *V. mongoliensis* diagnosis gives 15 dentary teeth and MPC-D 100/24 has 16; the lacrimal boss is a character of the 2026 taxonomic matrix, so it varies among the specimens scored. The scores were not seen.
+- *The sickle claw, opisthopubic pelvis, caudal rods and cervical epipophyses as genus characters.* None is in the 2026 diagnosis. That they are shared with other dromaeosaurids is our reading.
+- *A length of 1.5 m for* V. mongoliensis. Turner and colleagues' (2007) estimate is for IGM 100/981, now MPC-D 100/3503, the holotype of [*Pterolestes fenex*](../../../genera/P/Pterolestes.yml).
+- *A hip height of 0.6 m.* Jones (2026) gives it with no specimen (jones2026c, Velociraptor); Paul's (1988) 0.5 m is for MPC-D 100/25.
+- *IGM 100/2000 as* V. djadokhtari *by its site.* Tögrögiin Shiree yields the holotype of *V. djadokhtari* and the *V. mongoliensis* specimen MPC-D 100/25.
+
+**Open.**
+- The species of IGM 100/2000, which no work has assessed since the division.
+- Which specimen the femoral diameters in Campione and colleagues' (2014) row were measured on.
+- The 2026 genus diagnosis leaves out *V. osmolskae*, which the record keeps in the genus under its dispute.
+
 ## What does Napoli and colleagues' (2026) division of *Velociraptor mongoliensis* change?
 
 *2026-12-07*
@@ -66,9 +96,13 @@
 ## References
 
 - `napoli2026a`: Napoli, J. G.; Powers, M. J.; Ruebenstahl, A. A.; Voris, J. T.; Forcellati, M. R.; Chinzorig, T.; Bhullar, B. A. S.; Makovicky, P. J.; Turner, A. H.; Currie, P. J.; Flynn, J. J.; Norell, M. A. (2026). Cryptic species in the dinosaur fossil record. *Proceedings of the National Academy of Sciences* 123(51): e2614968123. doi:10.1073/pnas.2614968123
+- `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. Simon & Schuster, New York.
+- `campione2014a`: Campione, N. E.; Evans, D. C.; Brown, C. M.; Carrano, M. T. (2014). Body mass estimation in non-avian bipeds using a theoretical conversion to quadruped stylopodial proportions. *Methods in Ecology and Evolution* 5(9): 913-923. doi:10.1111/2041-210X.12226
+- `turner2007c`: Turner, A. H.; Makovicky, P. J.; Norell, M. A. (2007). Feather quill knobs in the dinosaur Velociraptor. *Science* 317(5845): 1721. doi:10.1126/science.1145076
+- `barsbold1999a`: Barsbold, R.; Osmólska, H. (1999). The skull of Velociraptor (Theropoda) from the Late Cretaceous of Mongolia. *Acta Palaeontologica Polonica* 44(2): 189-219.
+- `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `osborn1924b`: Osborn, H. F. (1924). Three new Theropoda, Protoceratops zone, central Mongolia. *American Museum Novitates* 144: 1-12.
 - `dashzeveg2005a`: Dashzeveg, D.; Dingus, L.; Loope, D. B.; Swisher, C. C., III; Dulam, T.; Sweeney, M. R. (2005). New stratigraphic subdivision, depositional environment, and age estimate for the Upper Cretaceous Djadokhta Formation, southern Ulan Nur Basin, Mongolia. *American Museum Novitates* 3498: 1-31. doi:10.1206/0003-0082(2005)498[0001:NSSDEA]2.0.CO;2
-- `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `evans2013a`: Evans, D. C.; Larson, D. W.; Currie, P. J. (2013). A new dromaeosaurid (Dinosauria: Theropoda) with Asian affinities from the latest Cretaceous of North America. *Naturwissenschaften* 100(11): 1041-1049. doi:10.1007/s00114-013-1107-5
 - `czepiński2023a`: Czepiński, Ł. (2023). Skull of a dromaeosaurid dinosaur Shri devi from the Upper Cretaceous of the Gobi Desert suggests convergence to the North American forms. *Acta Palaeontologica Polonica* 68(2): 227-243. doi:10.4202/app.01065.2023
 - `wang2022a`: Wang, X.; Cau, A.; Guo, B.; Ma, F.; Qing, G.; Liu, Y. (2022). Intestinal preservation in a birdlike dinosaur supports conservatism in digestive canal evolution among theropods. *Scientific Reports* 12(1). doi:10.1038/s41598-022-24602-x
