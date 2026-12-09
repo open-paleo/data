@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-08T05:00:43.278Z
+  built_at: 2026-12-09T05:00:56.605Z
   clade_count: 187
-  commit: f33103f02c5aacb71bfd0995f41a8f2c62d0ec97
+  commit: 73d14fa269a27fcfc41789c471b780bc6ce4aa69
   genus_count: 1430
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.9
-  version: 2026.12.08.2
+  version: 2026.12.09
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -22283,6 +22283,10 @@ genera:
         id: Q134618
       - source: gbif
         id: "4822668"
+    synonyms:
+      - name: Becklespinax
+        type: junior objective
+        reason: Erected by Olshevsky (1991) for the Battle vertebrae, as Becklespinax altispinax. Maisch (2016) shows that Huene (1923) had already founded Altispinax on the same specimen, making Becklespinax a junior objective synonym.
     species:
       - name: Altispinax dunkeri
         etymology: Named by Dames for Wilhelm Dunker, monographer of the North German Wealden, who lent him the tooth on which he founded Megalosaurus dunkeri.
@@ -22330,9 +22334,12 @@ genera:
           material: Three articulated, nearly complete posterior dorsal vertebrae, probably the ninth to eleventh or tenth to twelfth, with very tall neural spines
           completeness: fragmentary
         synonyms:
-          - name: Becklespinax
+          - name: Acrocanthosaurus altispinax
             type: junior objective
-            reason: Based on the same vertebrae as Altispinax dunkeri, making it a junior objective synonym.
+            reason: Named by Paul (1988) for the Battle vertebrae, with a query on the genus. Maisch (2016) shows that Huene (1923) had already founded Altispinax dunkeri on the same specimen, making Paul's name a junior objective synonym.
+          - name: Becklespinax altispinax
+            type: reassigned
+            reason: Combination used for Paul's species once Olshevsky (1991) made it the type species of Becklespinax, including by Carrano and colleagues (2012).
         erected_in: huene1923a
         authors: Huene, F. V.
         described: 1923
@@ -22438,6 +22445,21 @@ genera:
         article_number: "260937"
         doi: 10.1098/rsos.260937
         notes: Calls the Wealden vertebrae a possible carcharodontosaurian.
+      - id: olshevsky1991a
+        authors: Olshevsky, G.
+        year: 1991
+        title: A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia
+        journal: Mesozoic Meanderings
+        volume: "2"
+        pages: 1-196
+        notes: Erected Becklespinax for the vertebrae, with Acrocanthosaurus altispinax Paul, 1988 as its type species.
+      - id: paul1988a
+        authors: Paul, G. S.
+        year: 1988
+        title: Predatory Dinosaurs of the World
+        publisher: Simon & Schuster, New York
+        pages: 1-464
+        notes: Named Acrocanthosaurus? altispinax for the vertebrae, taking the epithet from Huene's genus name.
     taxonomy:
       - Life
       - Animalia
@@ -22455,7 +22477,7 @@ genera:
       - Tetanurae
     authors: Huene, F. V.
     described: 1923
-    description: Altispinax (meaning "with high spines") is a genus of tetanuran theropod dinosaur of uncertain placement within Tetanurae named by Huene in 1923. It lived during the Valanginian stage of the Early Cretaceous in what is now the United Kingdom, in the Hastings Beds. Its only species is Altispinax dunkeri. Altispinax was a bipedal carnivore estimated at about 8 meters long. Aspects of its classification are disputed.
+    description: Altispinax (meaning "with high spines") is a genus of tetanuran theropod dinosaur of uncertain placement within Tetanurae named by Huene in 1923. It lived during the Valanginian stage of the Early Cretaceous in what is now the United Kingdom, in the Hastings Beds. Its only species is Altispinax dunkeri. The name Becklespinax was based on the same type and is a junior synonym of Altispinax. Altispinax was a bipedal carnivore estimated at about 8 meters long. Aspects of its classification are disputed.
   Alvarezsaurus:
     genus: Alvarezsaurus
     parent: Alvarezsauridae
@@ -25251,6 +25273,12 @@ genera:
       - name: Megadactylus
         type: preoccupied
         reason: Name preoccupied by Megadactylus (Coleoptera).
+      - name: Yaleosaurus
+        type: junior objective
+        reason: Erected by Huene (1932) for Anchisaurus colurus Marsh, 1891. The Commission's Opinion 2361 (2015) made the holotype of that species, YPM 1883, the neotype of Anchisaurus polyzelus, so both genera rest on the same specimen.
+      - name: Ammosaurus
+        type: junior subjective
+        reason: Erected by Marsh (1891) for Anchisaurus major Marsh, 1889. Yates (2004) placed that species in synonymy with Anchisaurus polyzelus, attributing the differences used to separate the two genera to size and preservation.
     erected_in: marsh1885a
     species:
       - name: Anchisaurus polyzelus
@@ -25303,12 +25331,15 @@ genera:
           material: Right foot bones with phalanges, notably robust first toe (pollex). Terminal phalanx from fourth toe. Additional claw fragment.
           completeness: fragmentary
         synonyms:
-          - name: Yaleosaurus
+          - name: Anchisaurus colurus
             type: junior objective
-            reason: Originally described as Y. colurus (later Anchisaurus colurus) on YPM 1883. Opinion 2361 designated that same specimen the neotype of Megadactylus polyzelus, so the two names share a name-bearing type.
-          - name: Ammosaurus
+            reason: Named by Marsh (1891) on YPM 1883, which Opinion 2361 (2015) designated the neotype of Megadactylus polyzelus.
+          - name: Anchisaurus major
             type: junior subjective
-            reason: Originally described as A. major and later treated as Anchisaurus major; ultimately recognized as referable to An. polyzelus, with supposed differences attributed to growth and misinterpretation.
+            reason: Named by Marsh (1889) on YPM 208, and later the type species of Ammosaurus. Yates (2004) placed it in synonymy with Anchisaurus polyzelus.
+          - name: Ammosaurus major
+            type: reassigned
+            reason: Combination used for Marsh's species once Marsh (1891) made it the type species of Ammosaurus, including by Yates (2004), who sank it.
         erected_as: Megadactylus polyzelus
         erected_in: hitchcock1865a
         authors: Hitchcock, E.
@@ -25354,7 +25385,7 @@ genera:
         journal: Postilla
         volume: "230"
         pages: 1-57
-        notes: Source of the Portland Formation assignment for the neotype.
+        notes: Source of the Portland Formation assignment for the neotype; places Ammosaurus major in synonymy with Anchisaurus polyzelus.
       - id: marsh1889b
         authors: Marsh, O. C.
         year: 1889
@@ -25393,6 +25424,26 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25023-6
         notes: Source of the hip height estimate.
+      - id: marsh1891a
+        authors: Marsh, O. C.
+        year: 1891
+        title: Notice of new vertebrate fossils
+        journal: American Journal of Science
+        publisher: American Journal of Science (AJS)
+        volume: s3-42
+        issue: "249"
+        pages: 265-269
+        doi: 10.2475/ajs.s3-42.249.265
+        notes: Erected Ammosaurus for Anchisaurus major and named Anchisaurus colurus on YPM 1883.
+      - id: huene1932a
+        authors: Huene, F. V.
+        year: 1932
+        title: Die fossile Reptil-Ordnung Saurischia, ihre Entwicklung und Geschichte [The fossil reptile order Saurischia, their development and history]
+        journal: Monographien zur Geologie und Palaeontologie, serie 1
+        volume: "4"
+        issue: 1-2
+        pages: 1-361
+        notes: Erected Yaleosaurus for Anchisaurus colurus.
     taxonomy:
       - Life
       - Animalia
@@ -25411,7 +25462,7 @@ genera:
       - Sauropodiformes
     authors: Marsh, O. C.
     described: 1885
-    description: Anchisaurus is a genus of sauropodiform sauropodomorph dinosaur named by Marsh in 1885. It lived during the Pliensbachian to Toarcian stages of the Early Jurassic in what is now the United States, in the Portland Formation. Its only species is Anchisaurus polyzelus, first named Megadactylus polyzelus. It was described from right foot bones with phalanges, notably robust first toe. Terminal phalanx from fourth toe. Additional claw fragment. In 2015 the ICZN designated a new type specimen for it (Opinion 2361). Anchisaurus was a bipedal herbivore estimated at 2 to 4.9 meters long.
+    description: Anchisaurus is a genus of sauropodiform sauropodomorph dinosaur named by Marsh in 1885. It lived during the Pliensbachian to Toarcian stages of the Early Jurassic in what is now the United States, in the Portland Formation. Its only species is Anchisaurus polyzelus, first named Megadactylus polyzelus. It was described from right foot bones with phalanges, notably robust first toe. Terminal phalanx from fourth toe. Additional claw fragment. The name Yaleosaurus was based on the same type and is a junior synonym of Anchisaurus. In 2015 the ICZN designated a new type specimen for it (Opinion 2361). Anchisaurus was a bipedal herbivore estimated at 2 to 4.9 meters long.
   Andesaurus:
     genus: Andesaurus
     parent: Titanosauria
@@ -29563,6 +29614,9 @@ genera:
       - name: Wellnhoferia
         type: junior subjective
         reason: Erected by Elżanowski (2001) for the Solnhofen specimen on the basis of a shortened tail and a four-phalanx fourth pedal digit. Mayr and colleagues (2007) found the specimen not convincingly distinct from the London specimen, and the specimen-based phylogeny of Foth and Rauhut (2026) recovers it within Archaeopteryx.
+      - name: Jurapteryx
+        type: junior subjective
+        reason: Erected by Howgate (1985) for the Eichstätt specimen, which Howgate (1984) had named Archaeopteryx recurva. Senter (2007) treats the species as a junior synonym of Archaeopteryx lithographica, explaining its proportional and dental differences as effects of growth.
     species:
       - name: Archaeopteryx lithographica
         etymology: Named for the lithographic limestone of the Solnhofen deposits in Germany from which the specimens were recovered.
@@ -29610,9 +29664,12 @@ genera:
           material: Feather from the Solnhofen lithographic limestone; near-complete skeleton of a feathered animal from the lithographic limestone
           completeness: partial
         synonyms:
-          - name: Jurapteryx
+          - name: Archaeopteryx recurva
             type: junior subjective
-            reason: Senter (2007) demonstrated that the proposed diagnostic features could be explained by ontogenetic variation, treating it as a junior synonym of Archaeopteryx lithographica.
+            reason: Named by Howgate (1984) on the Eichstätt specimen. Senter (2007) treats it as a junior synonym of A. lithographica, explaining the proportional and dental differences as effects of growth.
+          - name: Jurapteryx recurva
+            type: reassigned
+            reason: Combination used for Howgate's species once Howgate (1985) made it the type species of Jurapteryx.
           - name: Wellnhoferia grandis
             type: junior subjective
             reason: Named by Elżanowski (2001) on the Solnhofen specimen, which Mayr and colleagues (2007) concluded had not been convincingly shown to differ from the London specimen of A. lithographica. Foth and Rauhut (2026) place it within Archaeopteryx but leave species-level taxonomy unresolved.
@@ -29799,6 +29856,7 @@ genera:
         issue: "4"
         pages: 429-463
         doi: 10.1017/S1477201907002143
+        notes: Treats Jurapteryx recurva, Archaeopteryx siemensii and A. bavarica as junior synonyms of A. lithographica.
       - id: wellnhofer1988a
         authors: Wellnhofer, P.
         year: 1988
@@ -29842,6 +29900,23 @@ genera:
         pages: "20250601"
         doi: 10.1098/rsbl.2025.0601
         notes: Morphometrics of all 15 Solnhofen avialans suggest a single taxon along a growth curve, referring the Haarlem specimen and Alcmonavis to Archaeopteryx.
+      - id: howgate1984a
+        authors: Howgate, M. E.
+        year: 1984
+        title: The teeth of Archaeopteryx and a reinterpretation of the Eichstätt specimen
+        journal: Zoological Journal of the Linnean Society
+        volume: "82"
+        pages: 159-175
+        doi: 10.1111/j.1096-3642.1984.tb00540.x
+        notes: Named Archaeopteryx recurva for the Eichstätt specimen.
+      - id: howgate1985a
+        authors: Howgate, M. E.
+        year: 1985
+        title: Problems of the osteology of Archaeopteryx. Is the Eichstätt specimen a distinct genus?
+        book: The Beginnings of Birds (Hecht, M. K.; Ostrom, J. H.; Viohl, G.; Wellnhofer, P., eds.)
+        publisher: Freunde des Jura-Museums, Eichstätt
+        pages: 105-112
+        notes: Erected Jurapteryx for Archaeopteryx recurva.
     taxonomy:
       - Life
       - Animalia
@@ -35917,6 +35992,19 @@ genera:
         id: Q18511050
       - source: gbif
         id: "4823251"
+    synonyms:
+      - name: Platyceratops
+        type: junior subjective
+        reason: Erected by Alifanov (2003) for Platyceratops tatarinovi. Makovicky and Norell (2006) treat it as a junior synonym of Bagaceratops, and Czepiński (2019) refers its holotype to Bagaceratops rozhdestvenskyi.
+      - name: Magnirostris
+        type: junior subjective
+        reason: Erected by You and Dong (2003) for Magnirostris dodsoni, from Bayan Mandahu in Inner Mongolia. Makovicky and Norell (2006) treat it as a junior synonym of Bagaceratops, and Czepiński (2019) refers its holotype to Bagaceratops rozhdestvenskyi.
+      - name: Lamaceratops
+        type: junior subjective
+        reason: Erected by Alifanov (2003) for Lamaceratops tereschenkoi. Makovicky and Norell (2006) treat it as a junior synonym of Bagaceratops, and Czepiński (2019) refers its holotype to Bagaceratops rozhdestvenskyi.
+      - name: Gobiceratops
+        type: junior subjective
+        reason: Erected by Alifanov (2008) for Gobiceratops minutus. Czepiński (2019) refers its holotype to Bagaceratops rozhdestvenskyi.
     species:
       - name: Bagaceratops rozhdestvenskyi
         etymology: Named for Russian paleontologist Anatoly Konstantinovich Rozhdestvensky for notable work on dinosaurs.
@@ -35964,18 +36052,18 @@ genera:
             min: 23
             max: 45
         synonyms:
-          - name: Platyceratops
+          - name: Platyceratops tatarinovi
             type: junior subjective
-            reason: P. tatarinovi is now interpreted as a growth stage or individual variant of Bagaceratops rozhdestvenskyi (Makovicky 2006; Czepiński 2019).
-          - name: Magnirostris
+            reason: Named by Alifanov (2003) on PIN 3142/4 from Hermiin Tsav. Czepiński (2019) treats it as a large individual of B. rozhdestvenskyi, with that species' autapomorphies and no features of its own.
+          - name: Magnirostris dodsoni
             type: junior subjective
-            reason: M. dodsoni is now interpreted as a growth stage or individual variant of Bagaceratops rozhdestvenskyi (Makovicky 2006; Czepiński 2019).
-          - name: Lamaceratops
+            reason: Named by You and Dong (2003) on IVPP V12513 from Bayan Mandahu. Czepiński (2019) refers it to B. rozhdestvenskyi, which it matches in every characteristic, with no clear features of its own.
+          - name: Lamaceratops tereschenkoi
             type: junior subjective
-            reason: L. tereschenkoi is now interpreted as a growth stage or individual variant of Bagaceratops rozhdestvenskyi (Makovicky 2006; Czepiński 2019).
-          - name: Gobiceratops
+            reason: Named by Alifanov (2003) on PIN 4487/26 from Khulsan. Czepiński (2019) treats it as a small individual of B. rozhdestvenskyi, with that species' autapomorphies and no features of its own.
+          - name: Gobiceratops minutus
             type: junior subjective
-            reason: G. minutus is now interpreted as a growth stage or individual variant of Bagaceratops rozhdestvenskyi (Makovicky 2006; Czepiński 2019).
+            reason: Named by Alifanov (2008) on PIN 3142/299 from Hermiin Tsav. Czepiński (2019) attributes its differences from B. rozhdestvenskyi to its early growth stage.
         erected_in: maryańska1975a
         authors: Maryańska, T.; Osmólska, H.
         described: 1975
@@ -36024,7 +36112,7 @@ genera:
         volume: "3530"
         pages: 1-42
         doi: 10.1206/0003-0082(2006)3530[1:ydanpc]2.0.co;2
-        notes: Interpreted the referred species tatarinovi as a growth stage of Bagaceratops rozhdestvenskyi.
+        notes: Treats Lamaceratops, Platyceratops and Magnirostris as junior synonyms of Bagaceratops, their supposed differences varying with growth or preservation.
       - id: czepiński2019a
         authors: Czepiński, Ł.
         year: 2019
@@ -36033,6 +36121,33 @@ genera:
         volume: "32"
         pages: 1394-1421
         doi: 10.1080/08912963.2019.1593404
+        notes: Refers the holotypes of Platyceratops tatarinovi, Lamaceratops tereschenkoi, Gobiceratops minutus and Magnirostris dodsoni to Bagaceratops rozhdestvenskyi.
+      - id: alifanov2003b
+        authors: Alifanov, V. R.
+        year: 2003
+        title: Two new dinosaurs of the infraorder Neoceratopsia (Ornithischia) from the Upper Cretaceous of the Nemegt depression, Mongolian People's Republic
+        journal: Paleontological Journal
+        volume: "37"
+        issue: "5"
+        pages: 524-534
+        notes: Named Lamaceratops tereschenkoi and Platyceratops tatarinovi.
+      - id: alifanov2008a
+        authors: Alifanov, V. R.
+        year: 2008
+        title: The tiny horned dinosaur Gobiceratops minutus gen. et sp. nov. (Bagaceratopidae, Neoceratopsia) from the Upper Cretaceous of Mongolia
+        journal: Paleontological Journal
+        volume: "42"
+        pages: 621-633
+        notes: Named Gobiceratops minutus.
+      - id: you2003f
+        authors: You, H. L.; Dong, Z. M.
+        year: 2003
+        title: "A new protoceratopsid (Dinosauria: Neoceratopsia) from the Late Cretaceous of Inner Mongolia, China"
+        journal: Acta Geologica Sinica (English Edition)
+        volume: "77"
+        issue: "3"
+        pages: 299-303
+        notes: Named Magnirostris dodsoni.
     taxonomy:
       - Life
       - Animalia
@@ -38021,6 +38136,9 @@ genera:
       - name: Kukufeldia
         type: junior subjective
         reason: Material is indistinguishable from Barilium and is treated as a junior synonym.
+      - name: Torilion
+        type: junior objective
+        reason: Erected by Carpenter and Ishida (2010) for Iguanodon dawsoni, the type species of Barilium, which Norman (2010) had erected earlier the same year. Norman (2013) treats it as a junior objective synonym.
     erected_in: norman2010a
     species:
       - name: Barilium dawsoni
@@ -38071,9 +38189,9 @@ genera:
           - name: Iguanodon dawsoni
             type: reassigned
             reason: Original combination established by Lydekker (1888); reassigned to the new genus Barilium by Norman (2010).
-          - name: Torilion
-            type: junior objective
-            reason: Iguanodon dawsoni was first reassigned to Barilium dawsoni and then independently re-erected as Torilion dawsoni; Torilion is now treated as a junior synonym of Barilium.
+          - name: Torilion dawsoni
+            type: reassigned
+            reason: Combination proposed by Carpenter and Ishida (2010) for Lydekker's species, as the type species of Torilion.
         authors: Lydekker, R.
         described: 1888
     references:
@@ -38182,6 +38300,23 @@ genera:
         issue: "1"
         doi: 10.1080/14772019.2025.2536347
         notes: Recovered Barilium in a more basal position, outside Hadrosauriformes, dissolving Iguanodontidae.
+      - id: norman2013a
+        authors: Norman, D. B.
+        year: 2013
+        title: "On the taxonomy and diversity of Wealden iguanodontian dinosaurs (Ornithischia: Ornithopoda)"
+        journal: Revue de Paléobiologie, Genève
+        volume: "32"
+        issue: "2"
+        pages: 385-404
+        notes: Treats Torilion dawsoni as a junior objective synonym of Barilium dawsoni.
+      - id: carpenter2010a
+        authors: Carpenter, K.; Ishida, Y.
+        year: 2010
+        title: Early and "Middle" Cretaceous iguanodonts in time and space
+        journal: Journal of Iberian Geology
+        volume: "36"
+        pages: 145-164
+        notes: Erected Torilion for Iguanodon dawsoni.
     taxonomy:
       - Life
       - Animalia
@@ -38203,7 +38338,7 @@ genera:
       - Styracosterna
     authors: Norman, D. B.
     described: 2010
-    description: Barilium is a genus of styracosternan ornithopod dinosaur named by Norman in 2010. It lived during the Valanginian stage of the Early Cretaceous in what is now the United Kingdom, in the Wadhurst Clay. Its only species is Barilium dawsoni, first named Iguanodon dawsoni. It was described from a partial skeleton. Barilium was a facultatively bipedal herbivore estimated at about 8 meters long. Aspects of its classification are disputed.
+    description: Barilium is a genus of styracosternan ornithopod dinosaur named by Norman in 2010. It lived during the Valanginian stage of the Early Cretaceous in what is now the United Kingdom, in the Wadhurst Clay. Its only species is Barilium dawsoni, first named Iguanodon dawsoni. It was described from a partial skeleton. The name Torilion was based on the same type and is a junior synonym of Barilium. Barilium was a facultatively bipedal herbivore estimated at about 8 meters long. Aspects of its classification are disputed.
   Barosaurus:
     genus: Barosaurus
     parent: Diplodocinae
@@ -46881,6 +47016,9 @@ genera:
       - name: Cathetosaurus
         type: possible subjective
         reason: Erected by Jensen (1988) for C. lewisi and synonymized with Camarasaurus by McIntosh and colleagues (1996); some workers have since argued for its resurrection as a distinct genus.
+      - name: Caulodon
+        type: junior subjective
+        reason: Erected by Cope (1877) for Caulodon diversidens, founded on teeth. Osborn and Mook (1921) found the teeth identical with those of Camarasaurus supremus and provisionally treated the two genera as synonyms, as McIntosh (1990) and Upchurch and colleagues (2004) do.
     species:
       - name: Camarasaurus supremus
         etymology: From Latin 'supremus' meaning 'supreme' or 'highest', reflecting the very large size of the type species as recognized by Cope in describing it in 1877.
@@ -46931,9 +47069,12 @@ genera:
             min: 8300
             max: 42300
         synonyms:
-          - name: Caulodon
+          - name: Caulodon diversidens
             type: junior subjective
-            reason: Cope's species C. diversidens and C. leptoganus were based on fragmentary fossils now considered referable to Camarasaurus supremus.
+            reason: Named by Cope (1877) on ten teeth, AMNH 5768, from Garden Park, Colorado. Osborn and Mook (1921) provisionally consider it identical with C. supremus.
+          - name: Caulodon leptoganus
+            type: junior subjective
+            reason: Named by Cope (1878) on a tooth, AMNH 5769, from near Garden Park. Osborn and Mook (1921) provisionally refer it to C. supremus.
         erected_in: cope1877b
         described_in: osborn1921a
         authors: Cope, E. D.
@@ -47243,6 +47384,39 @@ genera:
         volume: "41"
         pages: 73-115
         notes: Redescribes the holotype (BYU 9047, misprinted as BYU 9740 in the original description) and synonymizes Cathetosaurus with Camarasaurus, providing a revised diagnosis of Camarasaurus lewisi.
+      - id: cope1877d
+        authors: Cope, E. D.
+        year: 1877
+        title: On reptilian remains from the Dakota Beds of Colorado
+        journal: Proceedings of the American Philosophical Society
+        volume: "17"
+        issue: "100"
+        pages: 193-196
+        notes: Named Caulodon diversidens, on ten teeth.
+      - id: cope1878c
+        authors: Cope, E. D.
+        year: 1878
+        title: On the Vertebrata of the Dakota Epoch of Colorado
+        journal: Proceedings of the American Philosophical Society
+        volume: "17"
+        pages: 233-247
+        notes: Named Caulodon leptoganus.
+      - id: mcintosh1990a
+        authors: McIntosh, J. S.
+        year: 1990
+        title: Sauropoda
+        book: The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 345-401
+        notes: Lists Caulodon under Camarasaurus, and Caulodon diversidens and C. leptoganus under Camarasaurus supremus.
+      - id: upchurch2004a
+        authors: Upchurch, P.; Barrett, P. M.; Dodson, P.
+        year: 2004
+        title: Sauropoda
+        book: The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 259-322
+        notes: Lists Caulodon under Camarasaurus, and Caulodon diversidens and C. leptoganus under Camarasaurus supremus.
     taxonomy:
       - Life
       - Animalia
@@ -49395,6 +49569,10 @@ genera:
         id: "4823330"
       - source: eol
         id: "4530880"
+    synonyms:
+      - name: Bilbeyhallorum
+        type: nomen nudum
+        reason: Used by Burge and colleagues (1999) in a meeting abstract for the ankylosaur CEUM 12360, with no species or type designation. Carpenter and colleagues (2001) made the same specimen the holotype of Cedarpelta bilbeyhallorum, keeping the name as its epithet.
     species:
       - name: Cedarpelta bilbeyhallorum
         etymology: Named for Sue Ann Bilbey and Evan Hall, who discovered the locality.
@@ -49445,10 +49623,6 @@ genera:
           weight_kg:
             min: 5000
             max: 5000
-        synonyms:
-          - name: Bilbeyhallorum
-            type: nomen nudum
-            reason: Informal genus name originally applied to the specimen; the name persists as the species epithet of Cedarpelta bilbeyhallorum.
         erected_in: carpenter2001a
         authors: Carpenter, K.; Kirkland, J. I.; Burge, D. L.; Bird, J.
         described: 2001
@@ -49477,6 +49651,15 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25025-0
         notes: Source of the hip height estimate, and the appearance features.
+      - id: burge1999a
+        authors: Burge, D. L.; Bird, J. H.; McClelland, B. K.; Cicconetti, M. A.
+        year: 1999
+        title: Comparison of four armored dinosaurs from the Cedar Mountain Formation of eastern Utah
+        journal: Journal of Vertebrate Paleontology
+        volume: "19"
+        issue: 3, Supplement
+        pages: 34A
+        notes: Used the name Bilbeyhallorum for CEUM 12360 without naming a species.
     taxonomy:
       - Life
       - Animalia
@@ -77743,9 +77926,6 @@ genera:
       - name: Euskelosaurus africanus
         type: junior subjective
         reason: Erected by Haughton (1924) on smaller Kromme Spruit material (S. Af. Mus. Cat. No. 3608, sacrals and ischia); modern usage treats it as a nomen dubium indistinguishable from other Elliot sauropodomorphs.
-      - name: Euskelosaurus capensis
-        type: junior subjective
-        reason: Originally Orinosaurus (=Orosaurus) capensis Lydekker (1889); placed by Haughton (1924) within Euskelosaurus on a proximal tibia and femur fragment; modern usage treats it as a nomen dubium.
     species:
       - name: Euskelosaurus browni
         etymology: Named after Alfred Brown, the discoverer of the type material.
@@ -96253,6 +96433,12 @@ genera:
       - name: Darwinsaurus
         type: junior subjective
         reason: Erected by Paul (2012) from material previously assigned to Hypselospinus fittoni; the genus remains contested but is currently treated as a synonym.
+      - name: Wadhurstia
+        type: junior objective
+        reason: Erected by Carpenter and Ishida (2010) for Iguanodon fittoni, the type species of Hypselospinus, which Norman (2010) had erected earlier the same year. Norman (2013) treats it as a junior objective synonym.
+      - name: Huxleysaurus
+        type: junior subjective
+        reason: Erected by Paul (2012) for Iguanodon hollingtoniensis Lydekker, 1889, which Norman (2010) had sunk into Hypselospinus fittoni. Norman (2015) finds Paul's diagnosis nondiagnostic and refers the holotype of I. hollingtoniensis to H. fittoni.
     erected_in: norman2010a
     species:
       - name: Hypselospinus fittoni
@@ -96309,12 +96495,15 @@ genera:
           - name: Iguanodon hollingtoniensis
             type: junior subjective
             reason: Treated as a junior synonym of Hypselospinus fittoni by Norman (2010).
-          - name: Wadhurstia
-            type: junior objective
-            reason: Originally described as Iguanodon fittoni and then re-erected as Wadhurstia; the material is now placed in Hypselospinus fittoni, with Wadhurstia treated as a junior synonym.
-          - name: Huxleysaurus
-            type: junior subjective
-            reason: Currently regarded as a junior synonym of Hypselospinus fittoni, though this may change with additional material.
+          - name: Wadhurstia fittoni
+            type: reassigned
+            reason: Combination proposed by Carpenter and Ishida (2010) for Lydekker's species, as the type species of Wadhurstia.
+          - name: Huxleysaurus hollingtoniensis
+            type: reassigned
+            reason: Combination used by Paul (2012) for Lydekker's Iguanodon hollingtoniensis, as the type species of Huxleysaurus.
+          - name: Huxleysaurus fittoni
+            type: reassigned
+            reason: Combination printed by Paul (2012), who suggested that the fittoni and hollingtoniensis material might be two species of Huxleysaurus. Norman (2015) lists it in the synonymy of H. fittoni.
         authors: Lydekker, R.
         described: 1889
     references:
@@ -96350,6 +96539,7 @@ genera:
         book: Actas de V Jornadas Internacionales sobre Paleontología de Dinosaurios y su Entorno, Salas de los Infantes, Burgos
         publisher: Colectivo Arqueológico-Paleontológico de Salas de los Infantes (Burgos)
         pages: 121-131
+        notes: Erected Huxleysaurus for Iguanodon hollingtoniensis and Darwinsaurus for Darwinsaurus evolutionis.
       - id: lydekker1889c
         authors: Lydekker, R.
         year: 1889
@@ -96358,6 +96548,32 @@ genera:
         volume: "6"
         pages: 352-356
         doi: 10.1017/S0016756800176587
+      - id: carpenter2010a
+        authors: Carpenter, K.; Ishida, Y.
+        year: 2010
+        title: Early and "Middle" Cretaceous iguanodonts in time and space
+        journal: Journal of Iberian Geology
+        volume: "36"
+        pages: 145-164
+        notes: Erected Wadhurstia for Iguanodon fittoni.
+      - id: norman2013a
+        authors: Norman, D. B.
+        year: 2013
+        title: "On the taxonomy and diversity of Wealden iguanodontian dinosaurs (Ornithischia: Ornithopoda)"
+        journal: Revue de Paléobiologie, Genève
+        volume: "32"
+        issue: "2"
+        pages: 385-404
+        notes: Treats Wadhurstia fittoni as a junior objective synonym of Hypselospinus fittoni.
+      - id: norman2015a
+        authors: Norman, D. B.
+        year: 2015
+        title: "On the history, osteology, and systematic position of the Wealden (Hastings group) dinosaur Hypselospinus fittoni (Iguanodontia: Styracosterna)"
+        journal: Zoological Journal of the Linnean Society
+        volume: "173"
+        pages: 92-189
+        doi: 10.1111/zoj.12193
+        notes: Refers the holotype of Iguanodon hollingtoniensis to Hypselospinus fittoni and treats Huxleysaurus hollingtoniensis as a nomen dubium.
     taxonomy:
       - Life
       - Animalia
@@ -96379,7 +96595,7 @@ genera:
       - Styracosterna
     authors: Norman, D. B.
     described: 2010
-    description: Hypselospinus is a genus of styracosternan ornithopod dinosaur named by Norman in 2010. It lived during the Valanginian stage of the Early Cretaceous in what is now the United Kingdom, in the Wadhurst Clay. Its only species is Hypselospinus fittoni, first named Iguanodon fittoni. It was described from an ilium and associated elements comprising posterior sacrum, anterior caudal centrum. Hypselospinus was a facultatively bipedal herbivore estimated at about 6 meters long.
+    description: Hypselospinus is a genus of styracosternan ornithopod dinosaur named by Norman in 2010. It lived during the Valanginian stage of the Early Cretaceous in what is now the United Kingdom, in the Wadhurst Clay. Its only species is Hypselospinus fittoni, first named Iguanodon fittoni. It was described from an ilium and associated elements comprising posterior sacrum, anterior caudal centrum. The name Wadhurstia was based on the same type and is a junior synonym of Hypselospinus. Hypselospinus was a facultatively bipedal herbivore estimated at about 6 meters long.
   Hypsibema:
     genus: Hypsibema
     parent: Hadrosauroidea
@@ -124206,6 +124422,9 @@ genera:
       - name: Dollodon
         type: junior subjective
         reason: McDonald (2012) found no discrete differences between the Dollodon bampingi skeleton and Mantellisaurus atherfieldensis and referred it to the latter; Norman (2013) reached the same result independently, holding the name undiagnosable as well as synonymous.
+      - name: Mantellodon
+        type: junior subjective
+        reason: Erected by Paul (2012) for Mantellodon carpenteri, on the Maidstone specimen NHMUK R3741. Norman (2013) calls the name a nomen dubium and refers the specimen to Mantellisaurus atherfieldensis, which later work follows; Paul (2024) still lists the genus.
     erected_in: paul2007a
     species:
       - name: Mantellisaurus atherfieldensis
@@ -124257,9 +124476,9 @@ genera:
           - name: Iguanodon atherfieldensis
             type: reassigned
             reason: Original combination established by Hooley (1925) for the gracile Wealden iguanodontian. Paul (2007) placed the species in the new genus Mantellisaurus, and Norman (2010) formally removed it from Iguanodon.
-          - name: Mantellodon
+          - name: Mantellodon carpenteri
             type: junior subjective
-            reason: M. carpenteri is now considered referable to Mantellisaurus atherfieldensis.
+            reason: Named by Paul (2012) on NHMUK R3741 from the Lower Greensand of Maidstone, Kent. Norman (2013) refers the specimen to M. atherfieldensis on its visible anatomy.
         erected_as: Iguanodon atherfieldensis
         erected_in: hooley1925a
         described_in: bonsor2023a
@@ -124328,6 +124547,7 @@ genera:
         volume: "32"
         issue: "2"
         pages: 385-404
+        notes: Treats Dollodon bampingi and Mantellodon carpenteri as nomina dubia and refers their specimens to Mantellisaurus atherfieldensis.
       - id: lockwood2024a
         authors: Lockwood, J. A. F.; Martill, D. M.; Maidment, S. C. R.
         year: 2024
@@ -124358,6 +124578,20 @@ genera:
         issue: "1"
         pages: 47-66
         doi: 10.11646/zootaxa.2489.1.3
+      - id: paul2012a
+        authors: Paul, G. S.
+        year: 2012
+        title: Notes on the rising diversity of iguanodont taxa, and iguanodonts named after Darwin, Huxley, and evolutionary science
+        book: Actas de V Jornadas Internacionales sobre Paleontología de Dinosaurios y su Entorno, Salas de los Infantes, Burgos
+        publisher: Colectivo Arqueológico-Paleontológico de Salas de los Infantes (Burgos)
+        pages: 121-131
+        notes: Erected Mantellodon carpenteri for the Maidstone specimen.
+      - id: paul2024a
+        authors: Paul, G. S.
+        year: 2024
+        title: The Princeton Field Guide to Dinosaurs (3rd ed.)
+        publisher: Princeton University Press
+        notes: Keeps Mantellodon carpenteri as a separate taxon.
     taxonomy:
       - Life
       - Animalia
@@ -143412,6 +143646,10 @@ genera:
           institution: Natural History Museum
           material: Vertebrae
           completeness: fragmentary
+        synonyms:
+          - name: Euskelosaurus capensis
+            type: reassigned
+            reason: Huene (1906) moved the species to Euskelosaurus, and Haughton (1924) kept it there while noting it might be generically distinct. Van Heerden (1979) refers it to Euskelosaurus at genus level only.
         authors: Huxley, T. H.
         described: 1867
     references:
@@ -143442,6 +143680,22 @@ genera:
         volume: "4"
         pages: 21-84
         notes: Finds no diagnostic features in the type and refers it to Euskelosaurus as an indeterminate species.
+      - id: huene1906a
+        authors: Huene, F. von
+        year: 1906
+        title: Ueber die Dinosaurier der aussereuropäischen Trias
+        journal: Geologische und Paläontologische Abhandlungen
+        volume: "8"
+        pages: 99-156
+        notes: In German. Moved the species to Euskelosaurus as E. capensis.
+      - id: haughton1924a
+        authors: Haughton, S. H.
+        year: 1924
+        title: The fauna and stratigraphy of the Stormberg Series
+        journal: Annals of the South African Museum
+        volume: "12"
+        pages: 323-497
+        notes: Keeps Euskelosaurus capensis, noting it may be generically distinct from E. browni.
     taxonomy:
       - Life
       - Animalia
@@ -145274,6 +145528,12 @@ genera:
       - name: Dracorex
         type: junior subjective
         reason: Now generally interpreted as a juvenile individual of Pachycephalosaurus.
+      - name: Stygimoloch
+        type: junior subjective
+        reason: Erected by Galton and Sues (1983) for Stygimoloch spinifer. Horner and Goodwin (2009) treat its specimens as subadults of Pachycephalosaurus.
+      - name: Stenotholus
+        type: junior subjective
+        reason: Erected by Giffin, Gabriel and Johnson (1987) for Stenotholus kohleri, which Sullivan (2003) formally sank into Stygimoloch spinifer. Horner and Goodwin (2009) place its holotype in their growth series of Pachycephalosaurus wyomingensis.
     species:
       - name: Pachycephalosaurus wyomingensis
         etymology: Named for Wyoming, the U.S. state from which the holotype was recovered.
@@ -145321,12 +145581,12 @@ genera:
             min: 370
             max: 450
         synonyms:
-          - name: Stygimoloch
+          - name: Stygimoloch spinifer
             type: junior subjective
-            reason: S. spinifer is currently interpreted as a juvenile of Pachycephalosaurus wyomingensis; if future research confirms it as distinct, the species would be treated as P. spinifer.
-          - name: Stenotholus
+            reason: Named by Galton and Sues (1983) on the squamosal UCMP 119433. Horner and Goodwin (2009) treat it as a subadult growth stage of P. wyomingensis; Woodruff and colleagues (2025) tentatively keep it as a later species of Pachycephalosaurus, P. spinifer, from the upper Hell Creek Formation.
+          - name: Stenotholus kohleri
             type: junior subjective
-            reason: S. kohleri was reclassified as juvenile Stygimoloch spinifer; with Stygimoloch itself now interpreted as a juvenile of Pachycephalosaurus wyomingensis, Stenotholus is also treated as a junior synonym.
+            reason: Named by Giffin, Gabriel and Johnson (1987) on the frontoparietal MPM 7111. Sullivan (2003) sank it into Stygimoloch spinifer, and Horner and Goodwin (2009) treat MPM 7111 as a subadult P. wyomingensis.
           - name: Pachycephalosaurus grangeri
             type: junior subjective
             reason: Erected by Brown and Schlaikjer (1943) on a more complete skull; now regarded as conspecific with, and a junior synonym of, the type species P. wyomingensis.
@@ -145368,6 +145628,54 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25025-0
         notes: Source of the hip height estimate, and the appearance features.
+      - id: galton1983b
+        authors: Galton, P. M.; Sues, H. D.
+        year: 1983
+        title: "New data on pachycephalosaurid dinosaurs (Reptilia: Ornithischia) from North America"
+        journal: Canadian Journal of Earth Sciences
+        volume: "20"
+        issue: "3"
+        pages: 462-472
+        notes: Named Stygimoloch spinifer.
+      - id: giffin1987a
+        authors: Giffin, E. B.; Gabriel, D. L.; Johnson, R. E.
+        year: 1987
+        title: A new pachycephalosaurid skull (Ornithischia) from the Cretaceous Hell Creek Formation of Montana
+        journal: Journal of Vertebrate Paleontology
+        volume: "7"
+        pages: 398-407
+        notes: Named Stenotholus kohleri.
+      - id: sullivan2003b
+        authors: Sullivan, R. M.
+        year: 2003
+        title: Revision of the dinosaur Stegoceras Lambe (Ornithischia, Pachycephalosauridae)
+        journal: Journal of Vertebrate Paleontology
+        publisher: Informa UK Limited
+        volume: "23"
+        issue: "1"
+        pages: 181-207
+        doi: 10.1671/0272-4634(2003)23[181:rotdsl]2.0.co;2
+        notes: Formally sinks Stenotholus kohleri into Stygimoloch spinifer.
+      - id: horner2009a
+        authors: Horner, J. R.; Goodwin, M. B.
+        year: 2009
+        title: Extreme cranial ontogeny in the Upper Cretaceous dinosaur Pachycephalosaurus
+        journal: PLoS ONE
+        volume: "4"
+        issue: "10"
+        pages: e7626
+        doi: 10.1371/journal.pone.0007626
+        notes: Treats Dracorex hogwartsia and Stygimoloch spinifer as juvenile and subadult growth stages of Pachycephalosaurus wyomingensis.
+      - id: woodruff2025a
+        authors: Woodruff, D. C.; Horner, J. R.; Goodwin, M. B.; Evans, D. C.
+        year: 2025
+        title: "The first pachycephalosaurid from the Late Cretaceous Two Medicine Formation: effects of the Western Interior Seaway on North American pachycephalosaurid evolution"
+        journal: Zoological Journal of the Linnean Society
+        publisher: Oxford University Press (OUP)
+        volume: "205"
+        issue: "2"
+        doi: 10.1093/zoolinnean/zlaf087
+        notes: Tentatively treats Stygimoloch spinifer as a later species of Pachycephalosaurus, P. spinifer.
     taxonomy:
       - Life
       - Animalia
@@ -153520,6 +153828,9 @@ genera:
       - name: Gresslyosaurus
         type: possible subjective
         reason: Moser (2003) sinks Gresslyosaurus robustus, G. torgeri and plieningeri into Plateosaurus engelhardti, but argues that the type species G. ingens is generically distinct on a sacral character, so the genus-level synonymy is unsettled.
+      - name: Dimodosaurus
+        type: junior subjective
+        reason: Erected by Pidancet and Chopard (1862) for Dimodosaurus poligniensis, on a partial skeleton from Poligny, France. Huene (1908) moved the species to Plateosaurus, and Galton (1998), redescribing the material, keeps it there.
     erected_in: meyer1837a
     species:
       - name: Plateosaurus trossingensis
@@ -153617,9 +153928,12 @@ genera:
             max: 2.3
         erected_in: meyer1837a
         synonyms:
-          - name: Dimodosaurus
-            type: junior subjective
-            reason: D. poligniensis was created for material now considered referable to Plateosaurus engelhardti.
+          - name: Dimodosaurus poligniensis
+            type: possible subjective
+            reason: Named by Pidancet and Chopard (1862) on a partial skeleton from Poligny, France. Galton (1998) calls it a probable junior synonym of P. engelhardti, and a separate species if that name belongs instead to the Ellingen material; Galton (2007) again calls its bones probably P. engelhardti. Regalado Fernández and colleagues (2023) leave it unassigned.
+          - name: Plateosaurus poligniensis
+            type: reassigned
+            reason: Huene (1908) moved Dimodosaurus poligniensis to Plateosaurus.
         authors: Meyer, H. V.
         described: 1837
       - name: Plateosaurus gracilis
@@ -153773,6 +154087,51 @@ genera:
         pages: 203-212
         doi: 10.21805/bzn.v69i3.a15
         notes: The case for replacing the P. engelhardti name-bearing type; sets out the competing classifications of the German Plateosaurus species.
+      - id: pidancet1862a
+        authors: Pidancet, J.; Chopard, S.
+        year: 1862
+        title: Note sur un saurien gigantesque appartenant aux Marnes irisées
+        journal: Comptes Rendus Hebdomadaires des Séances de l'Académie des Sciences
+        volume: "54"
+        pages: 1259-1262
+        notes: In French. Named Dimodosaurus poligniensis.
+      - id: huene1908a
+        authors: Huene, F. V.
+        year: 1908
+        title: Die Dinosaurier der Europäischen Triasformation mit berücksichtigung der Ausseuropäischen vorkommnisse [The dinosaurs of the European Triassic formations with consideration of occurrences outside Europe]
+        journal: Geologische und Palaeontologische Abhandlungen
+        volume: Suppl. 1
+        issue: "1"
+        pages: 1-419
+        notes: In German. Moved Dimodosaurus poligniensis to Plateosaurus.
+      - id: galton1998a
+        authors: Galton, P. M.
+        year: 1998
+        title: The prosauropod dinosaur Plateosaurus (Dimodosaurus) poligniensis (Pidancet & Chopard, 1862) (Upper Triassic, Poligny, France)
+        journal: Neues Jahrbuch für Geologie und Paläontologie, Abhandlungen
+        volume: "207"
+        issue: "2"
+        pages: 255-288
+        doi: 10.1127/njgpa/207/1998/255
+        notes: Redescribes the Poligny material, designates a lectotype for Dimodosaurus poligniensis, and treats it as a probable junior synonym of Plateosaurus engelhardti.
+      - id: galton2007a
+        authors: Galton, P. M.
+        year: 2007
+        title: Notes on the remains of archosaurian reptiles, mostly basal sauropodomorph dinosaurs, from the 1834 fissure fill (Rhaetian, Upper Triassic) at Clifton in Bristol, southwest England
+        journal: Revue de Paléobiologie
+        volume: "26"
+        issue: "2"
+        pages: 505-591
+        notes: Treats Plateosaurus poligniensis as a nomen dubium whose bones are probably Plateosaurus engelhardti.
+      - id: regaladofernández2023a
+        authors: Regalado Fernández, O. R.; Stöhr, H.; Kästle, B.; Werneburg, I.
+        year: 2023
+        title: Diversity and taxonomy of the Late Triassic sauropodomorphs (Saurischia, Sauropodomorpha) stored in the Palaeontological Collection of Tübingen, Germany, historically referred to Plateosaurus
+        journal: European Journal of Taxonomy
+        volume: "913"
+        pages: 1-88
+        doi: 10.5852/ejt.2023.913.2375
+        notes: Leaves the French material called Plateosaurus poligniensis unassigned pending comparison with the type of P. trossingensis.
     taxonomy:
       - Life
       - Animalia
@@ -158222,9 +158581,9 @@ genera:
       - source: eol
         id: "4532049"
     synonyms:
-      - name: Hongshanosaurus houi
+      - name: Hongshanosaurus
         type: junior subjective
-        reason: Erected by You and colleagues (2003) on an immature, dorsoventrally crushed skull from the Yixian Formation; the genus was sunk into Psittacosaurus by Sereno (2010), who treated the species itself as a nomen dubium (too crushed and immature to diagnose) and suggested that the referred adult skull likely pertains to P. lujiatunensis. The name therefore attaches to the genus rather than to any one species.
+        reason: Erected by You, Xu and Wang (2003). Sereno (2010) sank the genus into Psittacosaurus, and Hedrick and Dodson (2013) and Ishikawa and colleagues (2025) agree, though they differ over the species.
     species:
       - name: Psittacosaurus mongoliensis
         etymology: From mongoliensis ("of Mongolia"), referring to the country of origin of the holotype.
@@ -158523,6 +158882,13 @@ genera:
           - External mandibular fenestra closed, unlike the retained open fenestra in P. mongoliensis
         erected_in: zhou2006b
         described_in: sereno2010a
+        synonyms:
+          - name: Hongshanosaurus houi
+            type: possible subjective
+            reason: Named by You, Xu and Wang (2003). Hedrick and Dodson (2013) sank it into P. lujiatunensis. Sereno (2010) lists it as a nomen dubium and refers it to P. lujiatunensis with a query. Ishikawa and colleagues (2025) treat it as a valid species of Psittacosaurus.
+          - name: Psittacosaurus houi
+            type: reassigned
+            reason: Sereno (2010) moved the species to Psittacosaurus, as a nomen dubium; Ishikawa and colleagues (2025) use the combination for a valid species.
         authors: Zhou, C. F.; Gao, K. Q.; Fox, R. C.; Chen, S. H.
         described: 2006
       - name: Psittacosaurus gobiensis
@@ -158821,6 +159187,7 @@ genera:
         issue: "1"
         pages: 15-20
         doi: 10.1111/j.1755-6724.2003.tb00105.x
+        notes: Named Hongshanosaurus houi.
       - id: zhong2021a
         authors: Zhong, Y.; Huyskens, M. H.; Yin, Q. Z.; Wang, Y.; Ma, Q.; Xu, Y. G.
         year: 2021
@@ -172226,6 +172593,9 @@ genera:
       - name: Huaxiaosaurus
         type: junior subjective
         reason: Huaxiaosaurus aigahtens Zhao and colleagues, 2011. Xing and colleagues (2014) treat the differences given for it, in the sacral count and sulcus, the supratemporal fenestra and femur length, as intraspecific variation or distortion.
+      - name: Zhuchengosaurus
+        type: junior subjective
+        reason: Erected by Zhao and colleagues (2007) for Zhuchengosaurus maximus, a skeleton assembled from several individuals from Zhucheng. Xing and colleagues (2014) sink it into Shantungosaurus, attributing its differences from S. giganteus to intraspecific variation and post-depositional distortion.
     species:
       - name: Shantungosaurus giganteus
         etymology: From Latin 'giganteus' meaning 'gigantic', a reference to this dinosaur being one of the largest known hadrosauroids.
@@ -172278,9 +172648,9 @@ genera:
           material: Partial, articulated posterior portion of a skull, including most of the braincase and some neighboring dermal bones of the skull roof (paired postorbitals and squamosals)
           completeness: fragmentary
         synonyms:
-          - name: Zhuchengosaurus
+          - name: Zhuchengosaurus maximus
             type: junior subjective
-            reason: Zhuchengosaurus maximus Zhao and colleagues, 2007. Xing and colleagues (2014) treat the differences between it, Huaxiaosaurus and S. giganteus as intraspecific variation or distortion.
+            reason: Named by Zhao and colleagues (2007) on a skeleton assembled from several individuals from Zhucheng. Xing and colleagues (2014) list it as a synonym of S. giganteus.
         erected_in: hu1973a
         described_in: xing2014b
         authors: Hu, C. C.
@@ -172328,6 +172698,7 @@ genera:
         volume: "28"
         issue: "2"
         pages: 111-122
+        notes: Named Zhuchengosaurus maximus.
       - id: zhao2011a
         authors: Zhao, X. J.; Wang, K. B.; Li, D. J.
         year: 2011
@@ -180278,6 +180649,10 @@ genera:
         id: "4823522"
       - source: eol
         id: "47459256"
+    synonyms:
+      - name: Teyuwasu
+        type: possible subjective
+        reason: Erected by Kischlat (1999) for Teyuwasu barberenai, on a femur and tibia from the Alemoa Member. Garcia and colleagues (2019) find no differences from Staurikosaurus and sink it; Novas and colleagues (2021) doubt the referral, since the shared character states also occur in immature non-dinosaurian dinosauriforms.
     species:
       - name: Staurikosaurus pricei
         etymology: Named for Llewellyn Ivor Price, the Brazilian paleontologist who discovered the holotype specimen in 1936.
@@ -180323,9 +180698,9 @@ genera:
             min: 12
             max: 12
         synonyms:
-          - name: Teyuwasu
-            type: junior subjective
-            reason: Tentatively treated as a junior synonym of Staurikosaurus pricei pending further research.
+          - name: Teyuwasu barberenai
+            type: possible subjective
+            reason: Named by Kischlat (1999) on a right femur and tibia, BSPG AS XXV 53 and 54. Garcia and colleagues (2019) refer the bones to S. pricei, and question whether Kischlat's abstract makes the name available (ICZN Art. 9.10); Novas and colleagues (2021) doubt the referral.
         erected_in: colbert1970a
         described_in: bittencourt2009a
         authors: Colbert, E. H.
@@ -180349,6 +180724,35 @@ genera:
         pages: 1-56
         doi: 10.11646/zootaxa.2079.1.1
         notes: Redescribes the holotype and gives the type locality as Sanga Grande, an outcrop of the Alemoa Member of the Santa Maria Formation.
+      - id: kischlat1999a
+        authors: Kischlat, E. E.
+        year: 1999
+        title: 'A new dinosaurian "rescued" from the Brazilian Triassic: Teyuwasu barberenai, new taxon'
+        journal: Paleontologia em Destaque
+        volume: "14"
+        issue: "26"
+        pages: "58"
+        notes: Named Teyuwasu barberenai, in an abstract.
+      - id: garcia2019a
+        authors: Garcia, M. S.; Müller, R. T.; Dias-Da-Silva, S.
+        year: 2019
+        title: "On the taxonomic status of Teyuwasu barberenai Kischlat, 1999 (Archosauria: Dinosauriformes), a challenging taxon from the Upper Triassic of southern Brazil"
+        journal: Zootaxa
+        volume: "4629"
+        issue: "1"
+        pages: 146-150
+        doi: 10.11646/zootaxa.4629.1.12
+        notes: Refers the Teyuwasu barberenai femur and tibia to Staurikosaurus pricei, and questions whether the name was made available.
+      - id: novas2021a
+        authors: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C.
+        year: 2021
+        title: Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications
+        journal: Journal of South American Earth Sciences
+        volume: "110"
+        pages: 1-45
+        article_number: "103341"
+        doi: 10.1016/j.jsames.2021.103341
+        notes: Doubts the referral of the Teyuwasu barberenai femur and tibia to Staurikosaurus.
     taxonomy:
       - Life
       - Animalia
@@ -180867,9 +181271,9 @@ genera:
       - source: zoobank
         id: 1E80BEA4-EB3D-44EB-9F44-87B94BE9394B
     synonyms:
-      - name: Diracodon laticeps
+      - name: Diracodon
         type: junior subjective
-        reason: Erected by Marsh (1881) on two imperfect maxillae from Como Bluff, Wyoming (YPM 1885). Gilmore (1914) found the genus to rest entirely on teeth and maxillary characters that agree with Stegosaurus, and the carpal and tarsal characters Marsh added later to be features of immaturity. The caudal vertebrae and spines Marsh figured under the name in 1887 were referred to S. stenops, but Gilmore expressly excluded the 1881 name from that species synonymy, so the binomial attaches to the genus rather than to any one species.
+        reason: Erected by Marsh (1881). Gilmore (1914) judged the genus invalid, and Galton and Upchurch (2004) and Maidment and colleagues (2008) list it within Stegosaurus. Bakker (1986) revived it, a reading Galton (2011) calls incorrect.
     erected_in: marsh1877a
     iczn_cases:
       - type: type-species
@@ -180921,6 +181325,13 @@ genera:
           material: Articulated and largely complete skeleton with skull, lower jaws, full presacral and sacral columns, 22 caudal vertebrae, both pectoral and pelvic girdles, fore- and hindlimbs, 17 dermal plates, one dermal spine, and numerous dermal ossicles.
           completeness: complete
         erected_in: marsh1887a
+        synonyms:
+          - name: Diracodon laticeps
+            type: possible subjective
+            reason: Named by Marsh (1881) on a pair of tooth-bearing bones from Quarry 13, Como Bluff (YPM 1885). Galton (1990) and Galton and Upchurch (2004) include it in S. stenops. Maidment and colleagues (2008) sink it provisionally into S. armatus, and Carpenter and Galton (2001) treat it as a nomen dubium.
+          - name: Stegosaurus laticeps
+            type: reassigned
+            reason: The combination appears in Olshevsky (1991), who follows Bakker in keeping Diracodon apart.
         authors: Marsh, O. C.
         described: 1887
       - name: Stegosaurus ungulatus
@@ -181100,6 +181511,44 @@ genera:
         issue: "2"
         pages: 127-133
         doi: 10.21805/bzn.v68i2.a14
+      - id: galton2004b
+        authors: Galton, P. M.; Upchurch, P.
+        year: 2004
+        title: Stegosauria
+        book: The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 343-362
+        notes: Includes Diracodon laticeps in S. stenops.
+      - id: galton1990b
+        authors: Galton, P. M.
+        year: 1990
+        title: Stegosauria
+        book: The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 435-455
+        notes: Includes Diracodon laticeps in S. stenops, as Galton (2010, 2011) reports.
+      - id: carpenter2001e
+        authors: Carpenter, K.; Galton, P. M.
+        year: 2001
+        title: Othniel Charles Marsh and the myth of the eight-spiked Stegosaurus
+        book: The Armored Dinosaurs
+        publisher: Indiana University Press, Bloomington
+        pages: 76-102
+        notes: Treats Diracodon laticeps as a nomen dubium, as Galton (2011) reports, and first figures the YPM 1885 bones as dentaries.
+      - id: bakker1986a
+        authors: Bakker, R. T.
+        year: 1986
+        title: "The Dinosaur Heresies: New Theories Unlocking the Mystery of the Dinosaurs and Their Extinction"
+        publisher: William Morrow, New York
+        notes: Revived Diracodon laticeps, with S. stenops as its junior synonym, as Galton (2010) reports.
+      - id: olshevsky1991a
+        authors: Olshevsky, G.
+        year: 1991
+        title: A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia
+        journal: Mesozoic Meanderings
+        volume: "2"
+        pages: 1-196
+        notes: Follows Bakker in keeping Diracodon valid, with S. stenops as D. stenops.
     taxonomy:
       - Life
       - Animalia
@@ -186329,6 +186778,9 @@ genera:
       - name: Jenghizkhan
         type: possible subjective
         reason: Paul (2025) lists Jenghizkhan among the synonyms of Tarbosaurus but marks it doubtful, and offers no supporting discussion; the name is Paul's own coinage.
+      - name: Shanshanosaurus
+        type: possible subjective
+        reason: Erected by Dong (1977) for Shanshanosaurus huoyanshanensis, on a small partial skeleton from the Subashi Formation of Xinjiang, China. Currie and Dong (2001) find it a juvenile tyrannosaurine, possibly Tarbosaurus, but keep the genus until adult Tarbosaurus is found at the site; Holtz (2004) lists it under Tarbosaurus with a query, and Carr (2023) treats it as a juvenile T. bataar.
     erected_in: maleev1955a
     species:
       - name: Tarbosaurus bataar
@@ -186392,9 +186844,9 @@ genera:
           - name: Gorgosaurus novojilovi
             type: junior subjective
             reason: Named by Maleev (1955); made the basis of Maleevosaurus by Carpenter (1992) and later regarded as a juvenile Tarbosaurus.
-          - name: Shanshanosaurus
-            type: junior subjective
-            reason: S. houyanshanensis has been provisionally accepted as referable to Tarbosaurus bataar.
+          - name: Shanshanosaurus huoyanshanensis
+            type: possible subjective
+            reason: Named by Dong (1977) on IVPP V4878. Currie and Dong (2001) suggest it may be a juvenile T. bataar but cannot confirm it from the limited material; Carr (2023) considers it one.
         erected_as: Tyrannosaurus bataar
         erected_in: maleev1955b
         authors: Maleev, E. A.
@@ -186486,6 +186938,44 @@ genera:
         journal: Kyoryugaku Saizensen
         volume: "9"
         pages: 92-119
+      - id: dong1977b
+        authors: Dong, Z. M.
+        year: 1977
+        title: On the dinosaurian remains from Turpan, Xinjiang
+        journal: Vertebrata PalAsiatica
+        volume: "15"
+        issue: "1"
+        pages: 59-66
+        doi: 10.19615/j.cnki.1000-3118.1977.01.007
+        notes: In Chinese. Named Shanshanosaurus huoyanshanensis.
+      - id: currie2001b
+        authors: Currie, P. J.; Dong, Z.
+        year: 2001
+        title: New information on Shanshanosaurus huoyanshanensis, a juvenile tyrannosaurid (Theropoda, Dinosauria) from the Late Cretaceous of China
+        journal: Canadian Journal of Earth Sciences
+        volume: "38"
+        issue: "12"
+        pages: 1729-1737
+        doi: 10.1139/e01-042
+        notes: Redescribes Shanshanosaurus as a juvenile tyrannosaurine, possibly Tarbosaurus, but keeps the genus distinct.
+      - id: holtz2004b
+        authors: Holtz, T. R.
+        year: 2004
+        title: Tyrannosauroidea
+        book: The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 111-136
+        notes: Lists Shanshanosaurus huoyanshanensis under Tarbosaurus with a query.
+      - id: carr2023a
+        authors: Carr, T. D.
+        year: 2023
+        title: A reappraisal of tyrannosauroid fossils from the Iren Dabasu Formation (Coniacian–Campanian), Inner Mongolia, People's Republic of China
+        journal: Journal of Vertebrate Paleontology
+        volume: "42"
+        issue: "5"
+        article_number: e2199817
+        doi: 10.1080/02724634.2023.2199817
+        notes: Treats Shanshanosaurus as a juvenile Tarbosaurus bataar.
     taxonomy:
       - Life
       - Animalia
