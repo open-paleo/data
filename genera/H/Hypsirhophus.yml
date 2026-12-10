@@ -3,16 +3,16 @@ parent: Stegosauria
 placement: incertae sedis
 pronunciation:
   phonetic: HIP-si-ROH-fus
-etymology: From Greek hypsi (high) and rhophos (roof); meaning
-  "high roof", referring to the tall dorsal vertebrae. Cope's
-  original spelling "Hypsirophus" (without the second h) is
-  considered a typesetting variant.
+etymology: From Greek hypsi (high) and rhophos (roof); meaning "high roof",
+  referring to the tall dorsal vertebrae. Cope's original spelling "Hypsirophus"
+  (without the second h) is considered a typesetting variant.
 dispute:
   summary: >
-    The validity of Hypsirhophus is contested. Maidment and colleagues (2008) treated
-    Hypsirhophus discursus as a junior synonym of Stegosaurus armatus, while
-    other workers retain it as a poorly known but possibly distinct stegosaur
-    (Carpenter and colleagues, 2001; Galton, 2010). It is retained at Stegosauria incertae sedis.
+    The validity of Hypsirhophus is contested. Maidment and colleagues (2008)
+    treated Hypsirhophus discursus as a junior synonym of Stegosaurus armatus,
+    while other workers retain it as a poorly known but possibly distinct
+    stegosaur (Carpenter and colleagues, 2001; Galton, 2010). It is retained at
+    Stegosauria incertae sedis.
 diet: herbivore
 locomotion: quadrupedal
 diagnostic_features:
@@ -40,20 +40,12 @@ identifiers:
 synonyms:
   - name: Hypsirophus
     type: emended spelling
-    reason: Cope's original spelling, later emended to Hypsirhophus, which is
-      the form in modern use. Olshevsky (1991) takes the opposite view,
-      treating Hypsirophus as the correct rendering and the second-h form as
-      an error.
-  - name: Hypsirhophus seeleyanus
-    type: nomen nudum
-    reason: Second species erected by Cope (1879) on dorsal
-      and caudal vertebrae, teeth, and a femur from an unknown
-      locality in Colorado named in honor of Professor Seeley;
-      the original description is generally regarded as
-      inadequate, making the name a nomen nudum.
+    reason: Cope's original spelling, later emended to Hypsirhophus, which is the
+      form in modern use. Olshevsky (1991) takes the opposite view, treating
+      Hypsirophus as the correct rendering and the second-h form as an error.
 species:
   - name: Hypsirhophus discurus
-    etymology: "No meaning was assigned by Cope (1878)."
+    etymology: No meaning was assigned by Cope (1878).
     status: disputed
     type_species: true
     period:
@@ -80,23 +72,74 @@ species:
         two partial neural spines, two caudal centra, and a rib fragment.
       completeness: fragmentary
     erected_in: cope1878a
+  - name: Hypsirhophus seeleyanus
+    etymology: Named in honor of Cope's friend Professor Seeley.
+    status: nomen dubium
+    type_species: false
+    period:
+      name:
+        - Late Jurassic
+      stage:
+        - Oxfordian
+        - Kimmeridgian
+        - Tithonian
+      resolution: unit
+    location:
+      country: US
+      region: US-CO
+      formation: Morrison
+      notes: Cope (1879) says only that the bones came from "another locality".
+        Gilmore (1914) gives the Jurassic of Colorado and Maidment and
+        colleagues (2008) the Morrison of Colorado, while Galton (2010) has
+        "presumably from Colorado".
+    type_specimen:
+      specimen_type: holotype
+      institution: AMNH
+      status: lost
+      material: Dorsal and caudal vertebrae, the distal end of a femur and teeth,
+        found together.
+      completeness: fragmentary
+      notes: Never illustrated or cataloged. Maidment and colleagues (2008)
+        could recover no record of it at the American Museum of Natural
+        History, and Galton (2010) calls it lost and the teeth theropod.
+    erected_in: cope1879a
+    synonyms:
+      - name: Stegosaurus seeleyanus
+        type: reassigned
+        reason: Hay (1902) listed the species in Stegosaurus, and Gilmore (1914)
+          and Olshevsky (1991) kept it there.
 references:
   - id: cope1878a
     notes: Brief General Notes entry erecting Hypsirhophus discurus on vertebral
       material from the "Dakota Beds" of Colorado (now Morrison Formation); Cope
       proposed no formal higher placement beyond Dinosauria.
   - id: cope1879a
-    notes: Treats Hypsirhophus as a carnivorous dinosaur on associated vertebrae,
-      limb bones and teeth, and erects H. seeleyanus (later a nomen nudum); also
-      names Camarasaurus leptodirus.
+    notes: Treats Hypsirhophus as a carnivorous dinosaur and erects H. seeleyanus
+      on associated vertebrae, limb bones and teeth, with a description and
+      nine measurements; also names Camarasaurus leptodirus.
   - id: carpenter2001b
-    notes: Treats Hypsirhophus discurus as valid, stating it "differs enough
-      from Stegosaurus to warrant recognition"; restricts it to Morrison
-      Dinosaur Zone 4.
+    notes: Treats Hypsirhophus discurus as valid, stating it "differs enough from
+      Stegosaurus to warrant recognition"; restricts it to Morrison Dinosaur
+      Zone 4.
   - id: maidment2008a
-    notes: Treated Hypsirhophus discursus as a junior synonym of Stegosaurus armatus.
+    notes: Treated Hypsirhophus discursus as a junior synonym of Stegosaurus
+      armatus, and H. seeleyanus as a nomen nudum that "has never been figured
+      or described".
   - id: galton2010a
-    notes: Bearing on the validity of Hypsirhophus relative to Stegosaurus.
+    notes: Bearing on the validity of Hypsirhophus relative to Stegosaurus. Calls
+      H. seeleyanus a nomen nudum, citing Gilmore (1914) and Maidment and
+      colleagues (2008).
   - id: olshevsky1991a
-    notes: Records the competing spellings of the name and treats Hypsirophus
-      as the correct rendering.
+    notes: Records the competing spellings of the name and treats Hypsirophus as the
+      correct rendering. Lists Stegosaurus seeleyanus as a nomen dubium.
+  - id: gilmore1914b
+    notes: Writes that Cope "described a second species, H. seeleyanus", from the
+      Jurassic of Colorado, and lists it as a species of Stegosaurus without
+      calling it a nomen nudum.
+  - id: hay1902a
+    notes: Listed the species as Stegosaurus seeleyanus, as Gilmore (1914) reports.
+  - id: galton2004b
+    notes: Table 16.1 includes H. seeleyanus in Stegosaurus armatus.
+  - id: hennig1925a
+    notes: In German. Finds Cope's account of H. seeleyanus too slight to judge
+      and places it in Stegosaurus only with reservation.
