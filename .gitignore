@@ -15,8 +15,9 @@ staging/
 # out to be worth keeping, it belongs in a GitHub issue, not in the repo.
 scratch/
 
-# Paper-watch incremental state — persisted between CI runs via actions/cache,
-# never committed (and written locally by a dry run with --write-state).
+# Paper-watch incremental state — kept on the paper-watch-state branch, which
+# CI checks out here; never committed to main (and written locally by a run
+# with --write-state).
 .github/paper-watch/
 
 # Local environment / secrets (e.g. OPENALEX_API_KEY for paper-watch).

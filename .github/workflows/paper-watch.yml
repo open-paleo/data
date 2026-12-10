@@ -14,8 +14,9 @@ on:
         required: false
         type: string
 
+# contents: write lets the run push the watch state to its branch.
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 jobs:
@@ -34,15 +35,17 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # The state lists every paper already reported. It lives on the
+      # paper-watch-state branch, not in the Actions cache: GitHub deletes a
+      # cache entry that goes seven days unread, and a run without the state
+      # reports every paper in the window again. A missing branch fails the
+      # run here rather than letting that happen.
       - name: Restore watch state
-        uses: actions/cache/restore@v6
+        uses: actions/checkout@v7
         with:
+          ref: paper-watch-state
           path: .github/paper-watch
-          # The run-id key never hits on a fresh run, so the restore falls
-          # through to the most recent paper-watch-state-* entry.
-          key: paper-watch-state-${{ github.run_id }}
-          restore-keys: |
-            paper-watch-state-
+          persist-credentials: true
 
       - name: Run paper watch
         env:
@@ -55,13 +58,6 @@ jobs:
             args+=(--since "$SINCE")
           fi
           npm run paper-watch -- "${args[@]}"
-
-      - name: Save watch state
-        if: always()
-        uses: actions/cache/save@v6
-        with:
-          path: .github/paper-watch
-          key: paper-watch-state-${{ github.run_id }}
 
       - name: Upload digest artifact
         if: always()
@@ -84,3 +80,16 @@ jobs:
           script: |
             const script = require('./.github/scripts/paper-watch-issue.cjs');
             await script({ github, context, jsonPath: 'scratch/paper-watch.json', itemsPath: 'scratch/paper-watch-items.md' });
+
+      # Pushed only after the issue is filed, so a run that fails before then
+      # reports its papers again next time.
+      - name: Save watch state
+        working-directory: .github/paper-watch
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -m "Paper watch state after run $GITHUB_RUN_ID"
+            git push origin HEAD:paper-watch-state
+          fi
