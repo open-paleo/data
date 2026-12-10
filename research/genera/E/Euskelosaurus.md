@@ -1,5 +1,25 @@
 # *Euskelosaurus*
 
+## Is *Euskelosaurus africanus* a synonym of *E. browni*?
+
+*2026-12-10*
+
+**Conclusion.** No; it has its own species block as a nomen dubium. Van Heerden (1979) sank it into *E. browni* together with *Plateosauravus cullingworthi*, and Galton (1990) and Olshevsky (1991) followed. Galton and Upchurch (2004) then list it as a nomen dubium of its own, and McPhee and colleagues (2015) treat *Plateosauravus cullingworthi* as valid while doubting that the *E. africanus* material belongs to it. Its type is No. 3608 alone, as the [*Plateosauravus*](../P/Plateosauravus.md) entries of 2026-10-04 and 2026-10-09 already record. Governs the *E. africanus* species block, its `status: nomen dubium` and `type_specimen.specimen_id: SAM-PK-3608`, and the absence of *E. africanus* from the genus `synonyms`, on [*Euskelosaurus*](../../../genera/E/Euskelosaurus.yml).
+
+**Evidence.**
+- haughton1924a, pp. 424–425: "The animals represented by these bones must have been somewhat smaller than *E. browni* and I have therefore decided to keep them in the already-established genus and to designate them as *Euskelesaurus africanus* n. sp."; p. 427: "*Type.* Sacral vertebrae, ischia. (S. Af. Mus. Cat. No. 3608.) *Locality.* Kromme Spruit, Herschel, C. P. *Horizon.* Base of Red Beds."
+- vanheerden1979a, p. 26: "none of these elements is significantly different from those described for *E. africanus* and *P. cullingworthi* by Haughton (1924) and therefore it is justified to synonymize the three species"; p. 24: "*Euskelosaurus africanus:* SAM 3607-9 (holotype)".
+- galton1990a, Table 15.1: "E. browni Huxley, 1866 (including E. africanus Haughton, 1924, Plateosaurus cullingworthi Haughton, 1924".
+- olshevsky1991a, p. 131: "= *Euskelosaurus africanus* Haughton, 1924", under *E. browni*.
+- galton2004a, p. 236, Table 12.1: "*Euskelosaurus africanus* Haughton, 1924", under the heading "Nomina dubia", with the material "Vertebrae, ischia, incomplete ilia, tibiae and femora".
+- mcphee2015b, p. 20: "This latter, larger material (SAM-PK-3607-3609) was originally selected as the type material for Euskelosaurus africanus by Haughton (1924), and doubt remains as to the conspecifity of this material to the rest of the Plateosauravus type material".
+
+**Ruled out.**
+- *A junior subjective synonym of E. browni.* The previous placement, and the reading of van Heerden (1979), Galton (1990) and Olshevsky (1991). Galton and Upchurch (2004) list the name separately among the nomina dubia, and *Plateosauravus cullingworthi*, sunk in the same sentence, is treated as valid by McPhee and colleagues (2015).
+- *SAM-PK-3607 to 3609 as the type.* The run of van Heerden (1979) and McPhee and colleagues (2015); Haughton's type line gives No. 3608 only.
+
+**Open.** Whether the material is diagnostic has not been argued in any work read; the nomen dubium verdict is a table row. That the Olshevsky page is 131 was read from the PDF's printed folio.
+
 ## Is *Euskelosaurus capensis* a synonym of *E. browni*?
 
 *2026-12-08*
@@ -76,13 +96,17 @@
 
 ## References
 
+- `haughton1924a`: Haughton, S. H. (1924). The fauna and stratigraphy of the Stormberg Series. *Annals of the South African Museum* 12: 323-497.
 - `vanheerden1979a`: Van Heerden, J. (1979). The morphology and taxonomy of Euskelosaurus (Reptilia: Saurischia; Late Triassic) from South Africa. *Navorsinge van die Nasionale Museum* 4: 21-84.
+- `galton1990a`: Galton, P. M. (1990). Basal Sauropodomorpha-Prosauropoda. In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 320-344. University of California Press, Berkeley.
+- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
+- `galton2004a`: Galton, P. M.; Upchurch, P. (2004). Prosauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 232-258. University of California Press, Berkeley.
+- `mcphee2015b`: McPhee, B. W.; Choiniere, J. N.; Yates, A. M.; Viglietti, P. A. (2015). A second species of Eucnemesaurus Van Hoepen, 1920 (Dinosauria, Sauropodomorpha): new information on the diversity and evolution of the sauropodomorph fauna of South Africa's lower Elliot Formation (latest Triassic). *Journal of Vertebrate Paleontology* 35(5): e980504. doi:10.1080/02724634.2015.980504
 - `yates2003a`: Yates, A. M.; Kitching, J. W. (2003). The earliest known sauropod dinosaur and the first steps towards sauropod locomotion. *Proceedings of the Royal Society of London. Series B: Biological Sciences* 270(1525): 1753-1758. doi:10.1098/rspb.2003.2417
 - `yates2003c`: Yates, A. M. (2003). A definite prosauropod dinosaur from the Lower Elliot Formation (Norian: Upper Triassic) of South Africa. *Palaeontologia africana* 39: 63-68.
 - `huxley1867b`: Huxley, T. H. (1867). On some Remains of large Dinosaurian Reptiles from the Stormberg Mountains, South Africa. *Quarterly Journal of the Geological Society of London* 23(1-2): 1-6. doi:10.1144/gsl.jgs.1867.023.01-02.07
 - `galton1985c`: Galton, P. M. (1985). The poposaurid thecodontian Teratosaurus suevicus v. Meyer, plus referred specimens mostly based on prosauropod dinosaurs, from the Middle Stubensandstein (Upper Triassic) of Nordwürttemberg. *Stuttgarter Beiträge zur Naturkunde, Serie B (Geologie und Paläontologie)* 116: 1-29.
 - `galton1985a`: Galton, P. M. (1985). Notes on the Melanorosauridae, a family of large Prosauropod Dinosaurs (Saurischia: Sauropodomorpha). *Geobios* 18(5): 671-676. doi:10.1016/s0016-6995(85)80065-6
-- `haughton1924a`: Haughton, S. H. (1924). The fauna and stratigraphy of the Stormberg Series. *Annals of the South African Museum* 12: 323-497.
 
 ## Other references
 

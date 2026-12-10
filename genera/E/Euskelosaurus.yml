@@ -1,19 +1,18 @@
 genus: Euskelosaurus
 parent: Sauropodomorpha
 placement: incertae sedis
-etymology: From Greek eu ("good"), skelos ("leg"), and sauros
-  ("lizard"); meaning "good-legged lizard", chosen by Huxley
-  in reference to the unusually large femur of the type
-  material.
+etymology: From Greek eu ("good"), skelos ("leg"), and sauros ("lizard");
+  meaning "good-legged lizard", chosen by Huxley in reference to the unusually
+  large femur of the type material.
 pronunciation:
   phonetic: yoo-SKEE-lo-SOR-us
 dispute:
   summary: >
     Euskelosaurus browni is a nomen dubium: Yates (2003) found no derived
-    characters or unique combination of characters distinguishing it from
-    other early sauropodomorphs, and its material cannot be identified
-    further than Sauropodomorpha. It was earlier treated as an anchisaurid
-    (Galton, 1985) or a melanorosaurid (Cooper, 1980).
+    characters or unique combination of characters distinguishing it from other
+    early sauropodomorphs, and its material cannot be identified further than
+    Sauropodomorpha. It was earlier treated as an anchisaurid (Galton, 1985) or
+    a melanorosaurid (Cooper, 1980).
 diet: herbivore
 locomotion: quadrupedal
 paleoenvironment:
@@ -27,17 +26,9 @@ identifiers:
     id: "38640"
   - source: wikidata
     id: Q29057512
-synonyms:
-  - name: Euskelosaurus africanus
-    type: junior subjective
-    reason: Erected by Haughton (1924) on smaller Kromme
-      Spruit material (S. Af. Mus. Cat. No. 3608, sacrals and
-      ischia); modern usage treats it as a nomen dubium
-      indistinguishable from other Elliot sauropodomorphs.
 species:
   - name: Euskelosaurus browni
-    etymology: Named after Alfred Brown, the discoverer of
-      the type material.
+    etymology: Named after Alfred Brown, the discoverer of the type material.
     pronunciation:
       phonetic: BROWN-eye
     status: nomen dubium
@@ -52,31 +43,66 @@ species:
       country: ZA
       region: ZA-EC
       formation: Elliot
-      locality: Stormberg range of mountains, about thirty miles from the town of Aliwal North
+      locality: Stormberg range of mountains, about thirty miles from the town of
+        Aliwal North
       part: lower
     type_specimen:
       specimen_id:
         - NHMUK PV R 1625
       specimen_type: lectotype
       institution: NHMUK
-      material: A portion of a right femur, ~25.5 in (65 cm)
-        preserved length; the entire femur is inferred to have
-        exceeded 30 in (76 cm). Part of Huxley's (1866) original
-        type series; Cooper (1980) designated it the lectotype.
+      material: A portion of a right femur, ~25.5 in (65 cm) preserved length; the
+        entire femur is inferred to have exceeded 30 in (76 cm). Part of
+        Huxley's (1866) original type series; Cooper (1980) designated it the
+        lectotype.
       completeness: fragmentary
     erected_in: huxley1866a
+  - name: Euskelosaurus africanus
+    etymology: From Latin africanus, meaning "African".
+    pronunciation:
+      phonetic: AF-ri-KAN-us
+    status: nomen dubium
+    type_species: false
+    period:
+      name:
+        - Late Triassic
+      stage:
+        - Norian
+        - Rhaetian
+    location:
+      country: ZA
+      region: ZA-EC
+      formation: Elliot
+      part: lower
+      locality: Kromme Spruit
+    type_specimen:
+      specimen_id:
+        - SAM-PK-3608
+      specimen_type: holotype
+      institution: SAM
+      material: Two fused sacral vertebrae, probably the first and second, lacking
+        the sacral ribs and neural spines, and both ischia, lacking the
+        subacetabular expansions.
+      completeness: fragmentary
+      notes: Haughton (1924) gives the type as "Sacral vertebrae, ischia" under
+        the single catalog number 3608. Van Heerden (1979) and McPhee and
+        colleagues (2015) give the numbers 3607 to 3609 for the same animal,
+        the largest among the Kromme Spruit bones that also yielded
+        Plateosauravus cullingworthi.
+    erected_in: haughton1924a
 references:
   - id: huxley1866a
-    notes: Two-page note erecting Euskelosaurus browni on a partial right femur
-      from the Stormberg mountains; Huxley distinguishes the new genus from
+    notes: Two-page note erecting Euskelosaurus browni on a partial right femur from
+      the Stormberg mountains; Huxley distinguishes the new genus from
       Megalosaurus by trochanter form.
   - id: huxley1867b
-    notes: Fuller follow-up to the 1866 Geological Magazine note (read 7 Nov
-      1866, published 1867); uses the variant spelling 'Euskelesaurus' (an
-      incorrect subsequent spelling).
+    notes: Fuller follow-up to the 1866 Geological Magazine note (read 7 Nov 1866,
+      published 1867); uses the variant spelling 'Euskelesaurus' (an incorrect
+      subsequent spelling).
   - id: haughton1924a
-    notes: Recognizes E. browni Huxley as the type, accepts E. capensis (Lyd.),
-      and erects E. africanus on smaller Kromme Spruit material.
+    notes: Recognizes E. browni Huxley as the type, accepts E. capensis (Lyd.), and
+      erects E. africanus, spelling the genus Euskelesaurus, on sacral vertebrae
+      and ischia from Kromme Spruit.
   - id: cooper1980a
     notes: Designated NHMUK PV R 1625 (a right femur) as the lectotype of
       Euskelosaurus browni.
@@ -93,4 +119,17 @@ references:
   - id: lydekker1889c
     notes: Coined Orinosaurus (=Orosaurus) capensis, later referred to Euskelosaurus.
   - id: yates2003c
-    notes: Regards Euskelosaurus browni as a nomen dubium that cannot be identified further than Sauropodomorpha.
+    notes: Regards Euskelosaurus browni as a nomen dubium that cannot be identified
+      further than Sauropodomorpha.
+  - id: vanheerden1979a
+    notes: Refers E. africanus and Plateosauravus cullingworthi to E. browni,
+      finding the Kromme Spruit bones to be one larger and one smaller
+      individual of a single species.
+  - id: galton1990a
+    notes: Table 15.1 includes E. africanus in E. browni.
+  - id: galton2004a
+    notes: Table 12.1 lists E. africanus among the prosauropod nomina dubia.
+  - id: mcphee2015b
+    notes: Reports that doubt remains whether the larger Kromme Spruit animal,
+      Haughton's E. africanus type material, belongs to the same species as the
+      rest of the Plateosauravus cullingworthi type series.
