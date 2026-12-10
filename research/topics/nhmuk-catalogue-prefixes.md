@@ -1,5 +1,26 @@
 # NHMUK catalogue prefixes
 
+## Which register holds 2544 to 2550 and 2239, numbers the online catalogue lacks or holds in part?
+
+*2026-12-10*
+
+**Conclusion.** The old register, for both. The museum's printed catalog of 1888 writes R-register numbers with the letter ("R. 141") and old-register numbers bare, and it lists "2544–50" and "No. 2239" bare, each from the Mantell Collection. Supersedes the entry below on one point: the four *Cetiosaurus brevis* caudal vertebrae, 2544 to 2547, are in OR on Lydekker's listing of the series, not by inference from the chevrons. Governs `type_specimen.specimen_id` (`NHMUK PV OR 2544` to `NHMUK PV OR 2550`) on [*Pelorosaurus*](../../genera/P/Pelorosaurus.yml), and the number `NHMUK PV OR 2239` in the notes on Blows (1995) in [*Ornithopsis*](../../genera/O/Ornithopsis.yml).
+
+**Evidence.**
+- lydekker1888a, p. 140: "**2544–50.** Four associated anterior caudal vertebræ, with two associated chevrons; from Cuckfield. These specimens, which are described by Owen in the 'Rep. Brit. Assoc.' for 1841, pp. 97–99, it will be convenient to regard as the types."
+- lydekker1888a, p. 139: "the smaller undetermined vertebra, No. 2239 (p. 142). *Mantell Collection. Purchased, 1838.*"; p. 148: "he makes the specimen No. 2239, noticed on p. 142, the type".
+- lydekker1888a, pp. 139–148: R-register specimens are headed with the letter, as "**R. 141.** The centrum of a very similar vertebra; from the Isle of Wight. *Fox Collection. Purchased,* 1882."
+- hulke1879a, p. 754: "The second, No. 2239, Mantell regarded and figured as the tympanic bone of *Iguanodon*".
+- blows1995a, p. 188: "a vertebra from Sussex (BMNH 2239)".
+- taylor2007a, p. 1559: "Four proximal caudal vertebrae (BMNH R2544–2547) and three chevrons (BMNH R2548–2550)".
+- mannion2010a, p. 279: "a dorsal vertebra (NHM R2239)".
+
+**Ruled out.**
+- *NHMUK PV R 2544 to R 2547.* The form of Taylor and Naish (2007). The 1888 catalog lists the series bare among Mantell Collection specimens, the online catalog has the three chevrons as "PV OR 2548" to "PV OR 2550" (see the entry below), and its "PV R 2546" is another animal.
+- *NHMUK PV R 2239.* The form of Mannion (2010). Hulke (1879), Lydekker (1888) and Blows (1995) print the number bare, and it came with Mantell's collection in 1838.
+
+**Open.** Lydekker lists two chevrons under 2544–50 where Taylor and Naish (2007) give three, 2548 to 2550; which of the seven numbers each element carries has not been checked. The copy of Lydekker (1888) read is a set of excerpts and lacks p. 142, where 2239 has its own entry.
+
 ## Which register does the museum's own catalogue give each number?
 
 *2026-12-10*
@@ -96,13 +117,16 @@
 
 ## References
 
+- `lydekker1888a`: Lydekker, R. (1888). Catalogue of the Fossil Reptilia and Amphibia in the British Museum (Natural History). Part I. *British Museum (Natural History), London*: 1-309.
+- `hulke1879a`: Hulke, J. W. (1879). Note (3rd) on (Eucamerotus, Hulke) Ornithopsis, H. G. Seeley, = Bothrospondylus magnus, Owen, = Chondrosteosaurus magnus, Owen. *Quarterly Journal of the Geological Society* 35(1-4): 752-762. doi:10.1144/GSL.JGS.1879.035.01-04.55
+- `blows1995a`: Blows, W. T. (1995). The Early Cretaceous brachiosaurid dinosaurs Ornithopsis and Eucamerotus from the Isle of Wight, England. *Palaeontology* 38(1): 187-197.
+- `taylor2007a`: Taylor, M. P.; Naish, D. (2007). An unusual new neosauropod dinosaur from the Lower Cretaceous Hastings Beds Group of East Sussex, England. *Palaeontology* 50(6): 1547-1564. doi:10.1111/j.1475-4983.2007.00728.x
+- `mannion2010a`: Mannion, P. D. (2010). A revision of the sauropod dinosaur genus 'Bothriospondylus' with a redescription of the type material of the Middle Jurassic form 'B. madagascariensis'. *Palaeontology* 53(2): 277-296. doi:10.1111/j.1475-4983.2009.00919.x
 - `ostrom1970a`: Ostrom, J. H. (1970). Stratigraphy and paleontology of the Cloverly Formation (Lower Cretaceous) of the Bighorn Basin area, Wyoming and Montana. *Bulletin of the Peabody Museum of Natural History* 35: 1-234.
 - `white1973a`: White, T. E. (1973). Catalogue of the genera of dinosaurs. *Annals of Carnegie Museum* 44: 117-155. doi:10.5962/p.243870
 - `upchurch2015a`: Upchurch, P.; Mannion, P. D.; Taylor, M. P. (2015). The Anatomy and Phylogenetic Relationships of "Pelorosaurus" becklesii (Neosauropoda, Macronaria) from the Early Cretaceous of England. *PLOS ONE* 10(6): e0125819. doi:10.1371/journal.pone.0125819
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
 - `mannion2011a`: Mannion, P. D.; Upchurch, P.; Mateus, O.; Barnes, R. N.; Jones, M. E. H. (2011). New information on the anatomy and systematic position of Dinheirosaurus lourinhanensis (Sauropoda: Diplodocoidea) from the Late Jurassic of Portugal, with a review of European diplodocoids. *Journal of Systematic Palaeontology* 10(3): 521-551. doi:10.1080/14772019.2011.595432
-- `hulke1879a`: Hulke, J. W. (1879). Note (3rd) on (Eucamerotus, Hulke) Ornithopsis, H. G. Seeley, = Bothrospondylus magnus, Owen, = Chondrosteosaurus magnus, Owen. *Quarterly Journal of the Geological Society* 35(1-4): 752-762. doi:10.1144/GSL.JGS.1879.035.01-04.55
-- `blows1995a`: Blows, W. T. (1995). The Early Cretaceous brachiosaurid dinosaurs Ornithopsis and Eucamerotus from the Isle of Wight, England. *Palaeontology* 38(1): 187-197.
 - `sereno2012a`: Sereno, P. C. (2012). Taxonomy, morphology, masticatory function and phylogeny of heterodontosaurid dinosaurs. *ZooKeys* 226: 1-225. doi:10.3897/zookeys.226.2840
 - `sabaj2020a`: Sabaj, M. H. (2020). Codes for natural history collections in ichthyology and herpetology. *Copeia* 108(3): 593-669. doi:10.1643/ASIHCODONS2020
 - `butler2008b`: Butler, R. J.; Upchurch, P.; Norman, D. B. (2008). The phylogeny of the ornithischian dinosaurs. *Journal of Systematic Palaeontology* 6(1): 1-40. doi:10.1017/S1477201907002271
@@ -110,7 +134,3 @@
 - `chapelle2018a`: Chapelle, K. E. J.; Choiniere, J. N. (2018). A revised cranial description of Massospondylus carinatus Owen (Dinosauria: Sauropodomorpha) based on computed tomographic scans and a review of cranial characters for basal Sauropodomorpha. *PeerJ* 6: e4224. doi:10.7717/peerj.4224
 - `hendrickx2022a`: Hendrickx, C.; Bell, P. R.; Pittman, M.; Milner, A. R. C.; Cuesta, E.; O'Connor, J.; Loewen, M.; Currie, P. J.; Mateus, O.; Kaye, T. G.; Delcourt, R. (2022). Morphology and distribution of scales, dermal ossifications, and other non-feather integumentary structures in non-avialan theropod dinosaurs. *Biological Reviews* 97(3): 960-1004. doi:10.1111/brv.12829
 - `isasmendi2024a`: Isasmendi, E.; Cuesta, E.; Díaz-Martínez, I.; Company, J.; Sáez-Benito, P.; Viera, L. I.; Torices, A.; Pereda-Suberbiola, X. (2024). Increasing the theropod record of Europe: a new basal spinosaurid from the Enciso Group of the Cameros Basin (La Rioja, Spain). Evolutionary implications and palaeobiodiversity. *Zoological Journal of the Linnean Society* 202(3). doi:10.1093/zoolinnean/zlad193
-
-## Other references
-
-- `taylor2007a`: Taylor, M. P.; Naish, D. (2007). An unusual new neosauropod dinosaur from the Lower Cretaceous Hastings Beds Group of East Sussex, England. *Palaeontology* 50(6): 1547-1564. doi:10.1111/j.1475-4983.2007.00728.x
