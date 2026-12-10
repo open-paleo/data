@@ -1680,7 +1680,9 @@ function extractRespelling(summary: string, name: string): string
     const looksLikeRespelling = /[a-z]+-[A-Z]+/.test(parenthetical)
         || /[ə]/.test(parenthetical);
 
-    return looksLikeRespelling ? parenthetical : "";
+    // Wikipedia's respelling key writes the schwa as "ə"; the house style
+    // writes it "uh".
+    return looksLikeRespelling ? parenthetical.replaceAll("ə", "uh") : "";
 }
 
 /**

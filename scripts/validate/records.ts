@@ -1909,6 +1909,80 @@ export function checkPaleoenvironmentCompliance(context: ValidationContext): voi
 }
 
 /**
+ * Finds the faults in one `phonetic` value against the pronunciation style
+ * in CONTRIBUTING.md.
+ *
+ * @param phonetic - The respelling to check.
+ * @returns One message per fault; empty when the value follows the style.
+ */
+function findPhoneticFaults(phonetic: string): Array<string>
+{
+    const faults = new Array<string>();
+
+    if (!/^[A-Za-z]+(-[A-Za-z]+)*$/.test(phonetic))
+    {
+        faults.push("must be letters in hyphen-separated syllables, one form only");
+
+        return faults;
+    }
+
+    const syllables = phonetic.split("-");
+
+    const mixedCase = syllables.filter((syllable) => syllable !== syllable.toUpperCase() && syllable !== syllable.toLowerCase());
+
+    if (mixedCase.length > 0)
+    {
+        faults.push(`capitals inside a syllable (${mixedCase.join(", ")}); a syllable is all capitals when stressed and all lowercase otherwise`);
+    }
+    else if (syllables.length > 1 && phonetic === phonetic.toLowerCase())
+    {
+        faults.push("no stressed syllable in capitals");
+    }
+
+    return faults;
+}
+
+/**
+ * The "Phonetic style" check.
+ *
+ * A genus or species `phonetic` value that breaks the pronunciation style:
+ * a character other than a letter or a hyphen (a second form, a comment, an
+ * IPA symbol), capitals inside a syllable, or more than one syllable with
+ * none in capitals.
+ *
+ * @param context - The loaded data the checks read.
+ */
+export function checkPhoneticStyle(context: ValidationContext): void
+{
+    for (const [filePath, doc] of context.genusParsed)
+    {
+        if (!doc)
+        {
+            continue;
+        }
+
+        if (typeof doc.pronunciation?.phonetic === "string")
+        {
+            for (const fault of findPhoneticFaults(doc.pronunciation.phonetic))
+            {
+                checkError("Phonetic style", filePath, `genus phonetic '${doc.pronunciation.phonetic}': ${fault}`);
+            }
+        }
+
+        for (const species of Array.isArray(doc.species) ? doc.species : [])
+        {
+            if (typeof species?.pronunciation?.phonetic === "string")
+            {
+                for (const fault of findPhoneticFaults(species.pronunciation.phonetic))
+                {
+                    checkError("Phonetic style", filePath, `species '${species.name}' phonetic '${species.pronunciation.phonetic}': ${fault}`);
+                }
+            }
+        }
+    }
+}
+
+/**
  * The "Output schema sync" check.
  *
  * Output schema sync — the shipped JSON Schema (schemas/open-paleo.schema.json)
