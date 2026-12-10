@@ -9,7 +9,7 @@ later publishes the same day).
 
 ## [Unreleased]
 
-Initial public release. The output schema reaches 0.4.9 through the changes
+Initial public release. The output schema reaches 0.4.10 through the changes
 below, and becomes 1.0.0 when this release is cut.
 
 ### Added
@@ -213,6 +213,13 @@ below, and becomes 1.0.0 when this release is cut.
   the reference store for the citation check, and are now published with the
   rest of the entry; a form may now also give a `title`. Output schema 0.4.8
   → 0.4.9.
+- `miscited` in the `former_ids` `reason` vocabulary, for a catalog number
+  the literature prints for a specimen that the specimen never carried, so
+  the cited number can still be looked up. `from_id` is the number as cited
+  and `to_id` the number the specimen carries. Used only where the wrong
+  number prevails in print or stands in a type designation. Validation now
+  checks `former_ids` on `notable_specimens[]` as it does on a type
+  specimen. Output schema 0.4.9 → 0.4.10.
 
 ### Changed
 - `_metadata.version` names each publish rather than each month: the UTC

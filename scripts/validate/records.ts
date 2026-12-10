@@ -1467,6 +1467,9 @@ export function checkTypeSpecimenConsistency(context: ValidationContext): void
                 else
                 {
                     validateFormerIds(
+                        "Type specimen consistency",
+                        allowedFormerIdReasons,
+                        allowedInstitutionKeys,
                         holotype.former_ids,
                         hasSpecimenIdArray ? holotype.specimen_id! : [],
                         holotype.institution,
@@ -1476,121 +1479,157 @@ export function checkTypeSpecimenConsistency(context: ValidationContext): void
             }
         }
     }
+}
 
-    /**
-     * Validates one `former_ids` list: every entry well formed, institution keys
-     * resolvable, and the end of the chain matching the identifier the record
-     * actually holds.
-     *
-     * A specimen may move more than once, recorded as consecutive entries (A to B,
-     * then B to C). The last hop is the one that has to agree with the block's own
-     * `specimen_id` and `institution` — otherwise a record can document its history
-     * and forget to update its number.
-     *
-     * @param formerIds - The former_ids array, already known to be an array.
-     * @param specimenIds - The block's own catalog numbers.
-     * @param institution - The block's own institution key, if any.
-     * @param filePath - Genus file being validated, for the error message.
-     * @param label - Human label for the record, for the error message.
-     * @returns Nothing; failures are reported through checkError.
-     */
-    function validateFormerIds(
-        formerIds: Array<Record<string, unknown>>,
-        specimenIds: Array<string>,
-        institution: string | undefined,
-        filePath: string,
-        label: string,
-    ): void
+/**
+ * Validates one `former_ids` list: every entry well formed, institution keys
+ * resolvable, and the end of the chain matching the identifier the record
+ * actually holds.
+ *
+ * A specimen may move more than once, recorded as consecutive entries (A to B,
+ * then B to C). The last hop is the one that has to agree with the block's own
+ * `specimen_id` and `institution` — otherwise a record can document its history
+ * and forget to update its number.
+ *
+ * A "miscited" entry is not a hop. It pairs a number in print that the specimen
+ * never carried with the number it does carry, so its `to_id` has to be one of
+ * the block's own `specimen_id` values, and no other entry may lead to its
+ * `from_id`.
+ *
+ * @param checkName - Name of the check the failures are reported under.
+ * @param allowedFormerIdReasons - The `former_id_reasons` vocabulary.
+ * @param allowedInstitutionKeys - The keys of institutions.yaml.
+ * @param formerIds - The former_ids array, already known to be an array.
+ * @param specimenIds - The block's own catalog numbers.
+ * @param institution - The block's own institution key, if any.
+ * @param filePath - Genus file being validated, for the error message.
+ * @param label - Human label for the record, for the error message.
+ * @returns Nothing; failures are reported through checkError.
+ */
+function validateFormerIds(
+    checkName: string,
+    allowedFormerIdReasons: Set<string>,
+    allowedInstitutionKeys: Set<string>,
+    formerIds: Array<Record<string, unknown>>,
+    specimenIds: Array<string>,
+    institution: string | undefined,
+    filePath: string,
+    label: string,
+): void
+{
+    const held = new Set(specimenIds);
+    const originIds = new Set<string>();
+    const miscitedIds = new Set<string>();
+
+    for (const [index, entry] of formerIds.entries())
     {
-        const held = new Set(specimenIds);
-        const originIds = new Set<string>();
+        const position = `former_ids[${index}]`;
 
-        for (const [index, entry] of formerIds.entries())
+        if (!entry || typeof entry !== "object")
         {
-            const position = `former_ids[${index}]`;
+            checkError(checkName, filePath,
+                `${label}: ${position} must be a mapping`);
+            continue;
+        }
 
-            if (!entry || typeof entry !== "object")
+        for (const field of ["from_id", "to_id"])
+        {
+            if (typeof entry[field] !== "string" || !(entry[field] as string).trim())
             {
-                checkError("Type specimen consistency", filePath,
-                    `${label}: ${position} must be a mapping`);
-                continue;
-            }
-
-            for (const field of ["from_id", "to_id"])
-            {
-                if (typeof entry[field] !== "string" || !(entry[field] as string).trim())
-                {
-                    checkError("Type specimen consistency", filePath,
-                        `${label}: ${position}.${field} must be a non-empty string`);
-                }
-            }
-
-            const reason = entry.reason;
-
-            if (typeof reason !== "string" || !allowedFormerIdReasons.has(reason))
-            {
-                checkError("Type specimen consistency", filePath,
-                    `${label}: ${position}.reason '${String(reason)}' must be one of: `
-                    + `${[...allowedFormerIdReasons].join(", ")}`);
-            }
-
-            const institutionFields = ["from_institution", "to_institution"] as const;
-
-            for (const field of institutionFields)
-            {
-                const value = entry[field];
-
-                if (value === undefined)
-                {
-                    if (reason === "rehoused")
-                    {
-                        checkError("Type specimen consistency", filePath,
-                            `${label}: ${position}.${field} is required when reason is 'rehoused'`);
-                    }
-                }
-                else if (typeof value !== "string" || !allowedInstitutionKeys.has(value))
-                {
-                    checkError("Type specimen consistency", filePath,
-                        `${label}: ${position}.${field} '${String(value)}' is not a valid key in institutions.yaml`);
-                }
-                else if (reason !== "rehoused")
-                {
-                    checkError("Type specimen consistency", filePath,
-                        `${label}: ${position}.${field} is only meaningful when reason is 'rehoused'`);
-                }
-            }
-
-            if (typeof entry.from_id === "string")
-            {
-                originIds.add(entry.from_id);
+                checkError(checkName, filePath,
+                    `${label}: ${position}.${field} must be a non-empty string`);
             }
         }
 
-        // The end of every chain is a to_id that no other entry supersedes; each
-        // one has to be a number this record actually holds.
-        for (const [index, entry] of formerIds.entries())
+        const reason = entry.reason;
+
+        if (typeof reason !== "string" || !allowedFormerIdReasons.has(reason))
         {
-            const target = entry?.to_id;
+            checkError(checkName, filePath,
+                `${label}: ${position}.reason '${String(reason)}' must be one of: `
+                + `${[...allowedFormerIdReasons].join(", ")}`);
+        }
 
-            if (typeof target !== "string" || originIds.has(target))
+        const institutionFields = ["from_institution", "to_institution"] as const;
+
+        for (const field of institutionFields)
+        {
+            const value = entry[field];
+
+            if (value === undefined)
             {
-                continue;
+                if (reason === "rehoused")
+                {
+                    checkError(checkName, filePath,
+                        `${label}: ${position}.${field} is required when reason is 'rehoused'`);
+                }
             }
+            else if (typeof value !== "string" || !allowedInstitutionKeys.has(value))
+            {
+                checkError(checkName, filePath,
+                    `${label}: ${position}.${field} '${String(value)}' is not a valid key in institutions.yaml`);
+            }
+            else if (reason !== "rehoused")
+            {
+                checkError(checkName, filePath,
+                    `${label}: ${position}.${field} is only meaningful when reason is 'rehoused'`);
+            }
+        }
 
+        if (typeof entry.from_id !== "string")
+        {
+            continue;
+        }
+        else if (reason === "miscited")
+        {
+            miscitedIds.add(entry.from_id);
+        }
+        else
+        {
+            originIds.add(entry.from_id);
+        }
+    }
+
+    // The end of every chain is a to_id that no other entry supersedes; each
+    // one has to be a number this record actually holds.
+    for (const [index, entry] of formerIds.entries())
+    {
+        const target = entry?.to_id;
+
+        if (typeof target !== "string")
+        {
+            continue;
+        }
+        else if (miscitedIds.has(target))
+        {
+            checkError(checkName, filePath,
+                `${label}: former_ids[${index}].to_id '${target}' is a miscited number, which the specimen never carried`);
+        }
+        else if (entry.reason === "miscited")
+        {
             if (!held.has(target))
             {
-                checkError("Type specimen consistency", filePath,
-                    `${label}: former_ids[${index}].to_id '${target}' ends the chain but is not in specimen_id`);
+                checkError(checkName, filePath,
+                    `${label}: former_ids[${index}].to_id '${target}' corrects a miscited number but is not in specimen_id`);
             }
-            else if (entry.reason === "rehoused"
-                && institution !== undefined
-                && entry.to_institution !== undefined
-                && entry.to_institution !== institution)
-            {
-                checkError("Type specimen consistency", filePath,
-                    `${label}: former_ids[${index}].to_institution '${String(entry.to_institution)}' `
-                    + `ends the chain but does not match institution '${institution}'`);
-            }
+        }
+        else if (originIds.has(target))
+        {
+            continue;
+        }
+        else if (!held.has(target))
+        {
+            checkError(checkName, filePath,
+                `${label}: former_ids[${index}].to_id '${target}' ends the chain but is not in specimen_id`);
+        }
+        else if (entry.reason === "rehoused"
+            && institution !== undefined
+            && entry.to_institution !== undefined
+            && entry.to_institution !== institution)
+        {
+            checkError(checkName, filePath,
+                `${label}: former_ids[${index}].to_institution '${String(entry.to_institution)}' `
+                + `ends the chain but does not match institution '${institution}'`);
         }
     }
 }
@@ -1605,6 +1644,7 @@ export function checkTypeSpecimenConsistency(context: ValidationContext): void
 export function checkNotableSpecimens(context: ValidationContext): void
 {
     const {
+        allowedFormerIdReasons,
         allowedHolotypeStatus,
         allowedInstitutionKeys,
         allowedSpecimenCategories,
@@ -1730,6 +1770,29 @@ export function checkNotableSpecimens(context: ValidationContext): void
                     "Notable specimens",
                     filePath,
                     `notable_specimens '${label}': species '${specimen.species}' does not match any species name in this genus`);
+            }
+
+            if (specimen.former_ids !== undefined)
+            {
+                if (!Array.isArray(specimen.former_ids))
+                {
+                    checkError(
+                        "Notable specimens",
+                        filePath,
+                        `notable_specimens '${label}': former_ids must be an array`);
+                }
+                else
+                {
+                    validateFormerIds(
+                        "Notable specimens",
+                        allowedFormerIdReasons,
+                        allowedInstitutionKeys,
+                        specimen.former_ids,
+                        hasSpecimenId ? specimen.specimen_id! : [],
+                        specimen.institution,
+                        filePath,
+                        `notable_specimens '${label}'`);
+                }
             }
 
             if (specimen.references !== undefined)

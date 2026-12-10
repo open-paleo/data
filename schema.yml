@@ -60,16 +60,25 @@ specimen_types:
   - neotype
   - unknown
 
-# Why a specimen's catalogue number changed (former_ids[].reason). A prefix
-# changing because the institution was recoded (BMNH -> NHMUK) is NOT recorded
-# here: that is resolved through the aliases in institutions.yaml, which are
-# append-only for exactly this purpose.
+# Why a specimen's catalogue number changed, or why a number in print is not
+# the specimen's (former_ids[].reason). A prefix changing because the
+# institution was recoded (BMNH -> NHMUK) is NOT recorded here: that is
+# resolved through the aliases in institutions.yaml, which are append-only for
+# exactly this purpose.
 former_id_reasons:
   # Renumbered within one institution, e.g. BYU 5500 -> BYU 9025.
   - renumbered
   # Moved to a different institution, whatever the cause -- repatriation,
   # transfer, a collection being absorbed. Both institutions are recorded.
   - rehoused
+  # A number the literature prints for the specimen that the specimen never
+  # carried, e.g. NHMUK PV R 3741 for the Maidstone Mantellisaurus, which is
+  # NHMUK PV OR 3791. Only when the wrong number is the prevailing one in
+  # print or is the number in a type designation; a one-off misprint stays in
+  # the research note. from_id is the number as cited, in the house form, one
+  # entry per register letter in print; to_id is one of the block's own
+  # specimen_id values; source is the work that documents the right number.
+  - miscited
 
 # The degree a thesis was submitted for (reference store `thesis`). A thesis
 # entry names its awarding institution in `school` and carries no `journal`

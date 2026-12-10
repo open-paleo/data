@@ -53,19 +53,25 @@ export type InstitutionEntry = {
  * recorded as two entries (A to B, then B to C), so neither end is called
  * "current" — that would be false of the earlier hop.
  *
+ * An entry whose `reason` is "miscited" is not a step. It pairs a number the
+ * literature prints for the specimen, which the specimen never carried, with
+ * the number it does carry, so the cited number can be looked up.
+ *
  * A prefix changing because the institution was recoded (BMNH to NHMUK) is NOT
  * recorded here. That resolves through the aliases in `institutions.yaml`,
  * which are append-only for exactly this reason.
  */
 export type FormerId = {
     /**
-     * The catalog number before the change.
+     * The catalog number before the change. On a "miscited" entry, the number
+     * as cited, in the house form.
      */
     from_id: string;
 
     /**
-     * The catalog number after the change. On the last hop this must be one
-     * of the block's own `specimen_id` values.
+     * The catalog number after the change. On the last hop, and on every
+     * "miscited" entry, this must be one of the block's own `specimen_id`
+     * values.
      */
     to_id: string;
 
@@ -83,16 +89,17 @@ export type FormerId = {
     to_institution?: string;
 
     /**
-     * Why the number changed. Allowed values come from `schema.yml` under
-     * `former_id_reasons` ("renumbered", "rehoused").
+     * Why the number changed, or "miscited" for a number in print that was
+     * never the specimen's. Allowed values come from `schema.yml` under
+     * `former_id_reasons` ("renumbered", "rehoused", "miscited").
      */
     reason: string;
 
     /**
      * Reference id of the work documenting the change — not the works that
-     * merely used the old number, which are unbounded. Absent when no
-     * publication documents it, as when a photograph of the specimen settled
-     * it.
+     * merely used the old number, which are unbounded. On a "miscited" entry,
+     * the work that documents the right number. Absent when no publication
+     * documents it, as when a photograph of the specimen settled it.
      */
     source?: string;
 
@@ -1268,8 +1275,8 @@ export type Schema = {
     specimen_types?: Array<string>;
 
     /**
-     * Allowed reasons a specimen's catalog number changed (e.g.
-     * "renumbered", "rehoused"). Applied to
+     * Allowed reasons a specimen's catalog number changed or is cited wrongly
+     * (e.g. "renumbered", "rehoused", "miscited"). Applied to
      * `species.type_specimen.former_ids[].reason` and the same field on
      * `notable_specimens[]`.
      */

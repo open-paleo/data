@@ -527,6 +527,8 @@ A species' type specimen lives in its `type_specimen` block. `notable_specimens`
 
 A type specimen known by a nickname, such as "Happy" for the holotype of *Haplocanthosaurus delfsi*, takes it in `type_specimen.nickname`, as a notable specimen takes its `nickname`: the bare name, without quotation marks. Cite the source of the nickname in the genus `references`, with a note saying so.
 
+Where the literature gives a specimen a catalog number it never carried, `specimen_id` holds the number the specimen carries, and `former_ids` lists the cited number with `reason: miscited` so that it can still be looked up. Use it only where the wrong number prevails in print or stands in a type designation; a single misprint goes in the research note. `from_id` is the number as cited, in the house form, with one entry for each register letter in print; `to_id` is one of the block's `specimen_id` values; `source` is the work that documents the right number.
+
 ## Institution Registry
 
 Every `type_specimen.institution` value must be a key in

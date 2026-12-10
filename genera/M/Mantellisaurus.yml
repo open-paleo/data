@@ -119,14 +119,28 @@ species:
     described_in: bonsor2023a
 notable_specimens:
   - nickname: Maidstone specimen
-    specimen_id: [NHMUK PV R 3741]
+    specimen_id: [NHMUK PV OR 3791]
     institution: NHMUK
+    former_ids:
+      - from_id: NHMUK PV R 3741
+        to_id: NHMUK PV OR 3791
+        reason: miscited
+        source: charig1998a
+        notes: Paul (2012) gives the Mantellodon carpenteri holotype as
+          NHMUK R3741; Paul (2008) and Norman (2012) print 3741 with no
+          register letter. The museum's catalog lists another animal's
+          skeleton under R 3741.
+      - from_id: NHMUK PV OR 3741
+        to_id: NHMUK PV OR 3791
+        reason: miscited
+        source: charig1998a
+        notes: The form Norman (2013) prints.
     category: historic
     significance: "Found in a Maidstone quarry in February 1834 and acquired by Gideon Mantell, who identified it as Iguanodon from its teeth. It was used in the first skeletal reconstructions and artistic renderings of Iguanodon, later excluded from Iguanodon and referred to Mantellisaurus."
     discovered:
       year: 1834
       by: "William Harding Bensted"
-    references: [mantell1834a, mcdonald2012b, norman2013a]
+    references: [mantell1834a, mcdonald2012b, norman2013a, charig1998a]
 references:
   - id: paul2007a
   - id: bonsor2023a
@@ -149,3 +163,11 @@ references:
     notes: Erected Mantellodon carpenteri for the Maidstone specimen.
   - id: paul2024a
     notes: Keeps Mantellodon carpenteri as a separate taxon.
+  - id: charig1998a
+    notes: Reports that the Maidstone specimen still bears Mantell's catalog
+      number 3791.
+  - id: paul2008a
+    notes: Refers the Maidstone specimen, as BMNH 3741, to Mantellisaurus
+      atherfieldensis.
+  - id: norman2012a
+    notes: Gives the Maidstone specimen as NHMUK 3741.
