@@ -75,8 +75,10 @@ former_id_reasons:
   # carried, e.g. NHMUK PV R 3741 for the Maidstone Mantellisaurus, which is
   # NHMUK PV OR 3791. Only when the wrong number is the prevailing one in
   # print or is the number in a type designation; a one-off misprint stays in
-  # the research note. from_id is the number as cited, in the house form, one
-  # entry per register letter in print; to_id is one of the block's own
+  # the research note. The test is whether a search for the number alone would
+  # find the specimen: the right number under the wrong register letter (R 3775
+  # for OR 3775) is found by its digits and is NOT miscited. from_id is the
+  # number as cited, in the house form; to_id is one of the block's own
   # specimen_id values; source is the work that documents the right number.
   - miscited
 

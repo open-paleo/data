@@ -1,5 +1,18 @@
 # *Mantellisaurus*
 
+## Does the Maidstone specimen need a `former_ids` entry for each register letter in print?
+
+*2026-12-10*
+
+**Conclusion.** No. One entry, `NHMUK PV R 3741`, the form in Paul's (2012) holotype statement. A search for 3741 finds it whichever letter a paper prints, so the OR form of Norman (2013) is given in that entry's notes and not as an entry of its own. Supersedes the entry below on the number of `former_ids` entries only; its reading of the specimen's number stands. Governs `former_ids` on the Maidstone specimen under `notable_specimens` of [*Mantellisaurus*](../../../genera/M/Mantellisaurus.yml).
+
+**Evidence.** None beyond the entry below.
+
+**Ruled out.**
+- *A second entry for NHMUK PV OR 3741.* The reading of the entry below. Its digits are those of the first entry, and only the register letter differs.
+
+**Open.** Nothing.
+
 ## Is the Maidstone specimen number 3741 or 3791?
 
 *2026-12-10*
