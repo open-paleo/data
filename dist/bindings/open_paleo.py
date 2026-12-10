@@ -51,6 +51,7 @@ class Metadata(BaseModel):
 class FormerIdReasons(Enum):
     renumbered = 'renumbered'
     rehoused = 'rehoused'
+    miscited = 'miscited'
 
 
 class ThesisTypes(Enum):
@@ -61,7 +62,10 @@ class ThesisTypes(Enum):
 
 
 class FormerId(BaseModel):
-    from_id: str = Field(..., description='The catalogue number before the change.')
+    from_id: str = Field(
+        ...,
+        description="The catalogue number before the change, or the number as cited when reason is 'miscited'.",
+    )
     to_id: str = Field(..., description='The catalogue number after the change.')
     from_institution: Optional[str] = Field(
         None,
@@ -74,7 +78,7 @@ class FormerId(BaseModel):
     reason: FormerIdReasons
     source: Optional[str] = Field(
         None,
-        description='Reference id of the work documenting the change -- not the works that merely used the old number. Absent when no publication documents it.',
+        description="Reference id of the work documenting the change, or the right number when reason is 'miscited' -- not the works that merely used the old number. Absent when no publication documents it.",
     )
     notes: Optional[str] = Field(
         None, description='Why the change happened, when that is itself of interest.'
@@ -462,7 +466,7 @@ class TypeSpecimen(BaseModel):
     completeness: Optional[Completeness] = None
     former_ids: Optional[List[FormerId]] = Field(
         None,
-        description='Identifier history: numbers this specimen was catalogued under before its current one.',
+        description='Identifier history: numbers this specimen was catalogued under before its current one, and numbers it is cited under in print that it never carried.',
     )
     notes: Optional[str] = None
 
@@ -480,7 +484,7 @@ class NotableSpecimen(BaseModel):
     discovered: Optional[Discovered] = None
     former_ids: Optional[List[FormerId]] = Field(
         None,
-        description='Identifier history: numbers this specimen was catalogued under before its current one.',
+        description='Identifier history: numbers this specimen was catalogued under before its current one, and numbers it is cited under in print that it never carried.',
     )
     references: Optional[List[str]] = Field(
         None, description="Reference ids resolving within this genus's references."

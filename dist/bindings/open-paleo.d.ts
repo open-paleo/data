@@ -106,7 +106,7 @@ export type Status = "valid" | "nomen dubium" | "nomen nudum" | "disputed";
 export type Completeness = "complete" | "partial" | "fragmentary";
 export type SpecimenTypes = "holotype" | "syntype" | "lectotype" | "neotype" | "unknown";
 export type HolotypeStatus = "destroyed" | "lost" | "uncataloged" | "unknown";
-export type FormerIdReasons = "renumbered" | "rehoused";
+export type FormerIdReasons = "renumbered" | "rehoused" | "miscited";
 export type Periods =
   | "Late Triassic"
   | "Middle Triassic"
@@ -522,18 +522,18 @@ export interface TypeSpecimen {
   status?: HolotypeStatus;
   completeness?: Completeness;
   /**
-   * Identifier history: numbers this specimen was catalogued under before its current one.
+   * Identifier history: numbers this specimen was catalogued under before its current one, and numbers it is cited under in print that it never carried.
    */
   former_ids?: FormerId[];
   notes?: string;
   [k: string]: unknown;
 }
 /**
- * One step in a specimen's identifier history. A specimen that moved twice is recorded as two entries (A to B, then B to C), so neither end is called "current". Prefix changes caused by an institution being recoded (BMNH to NHMUK) are NOT recorded here; those resolve through the append-only aliases in institutions.yaml.
+ * One step in a specimen's identifier history. A specimen that moved twice is recorded as two entries (A to B, then B to C), so neither end is called "current". An entry whose reason is 'miscited' is not a step: from_id is a number the literature prints for the specimen that it never carried, and to_id is the number it carries. Prefix changes caused by an institution being recoded (BMNH to NHMUK) are NOT recorded here; those resolve through the append-only aliases in institutions.yaml.
  */
 export interface FormerId {
   /**
-   * The catalogue number before the change.
+   * The catalogue number before the change, or the number as cited when reason is 'miscited'.
    */
   from_id: string;
   /**
@@ -550,7 +550,7 @@ export interface FormerId {
   to_institution?: string;
   reason: FormerIdReasons;
   /**
-   * Reference id of the work documenting the change -- not the works that merely used the old number. Absent when no publication documents it.
+   * Reference id of the work documenting the change, or the right number when reason is 'miscited' -- not the works that merely used the old number. Absent when no publication documents it.
    */
   source?: string;
   /**
@@ -686,7 +686,7 @@ export interface NotableSpecimen {
     [k: string]: unknown;
   };
   /**
-   * Identifier history: numbers this specimen was catalogued under before its current one.
+   * Identifier history: numbers this specimen was catalogued under before its current one, and numbers it is cited under in print that it never carried.
    */
   former_ids?: FormerId[];
   /**
