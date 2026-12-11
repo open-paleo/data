@@ -1,5 +1,28 @@
 # Phonetic respellings
 
+## How are a final "-us" and the ending "-gnathus" spelled?
+
+*2026-12-11*
+
+**Conclusion.** A final "-us" is `us`. "-gnathus" is `OG-nuh-thus` after a linking "o", with the stress on that syllable and the "g" sounded, and `NATH-us` after anything else. No describing paper was read for any of these. Governs `pronunciation.phonetic` on the records listed below.
+
+Final "-us": [*Acristavus*](../../genera/A/Acristavus.yml) (`AK-riss-TAH-vus`), [*Acrotholus*](../../genera/A/Acrotholus.yml) (`ACK-rho-THO-lus`), [*Adelolophus*](../../genera/A/Adelolophus.yml) (`ah-DELL-o-LOW-fus`), [*Anserimimus*](../../genera/A/Anserimimus.yml) (`AN-suhr-im-EYE-mus`), [*Austrocheirus*](../../genera/A/Austrocheirus.yml) (`OSS-tro-KIE-rus`), [*Avimimus*](../../genera/A/Avimimus.yml) (`AY-vim-EYE-mus`), [*Brontomerus*](../../genera/B/Brontomerus.yml) (`bron-to-MEE-rus`), [*Brontotholus*](../../genera/B/Brontotholus.yml) (`BRON-to-thole-lus`), [*Cetiosauriscus*](../../genera/C/Cetiosauriscus.yml) (`SEE-tee-o-SOR-iss-kus`), [*Chuandongocoelurus*](../../genera/C/Chuandongocoelurus.yml) (`chwahn-DONG-uh-si-LURE-us`), [*Comptonatus*](../../genera/C/Comptonatus.yml) (`COMP-tuh-NAH-tus`), [*Deinocheirus*](../../genera/D/Deinocheirus.yml) (`DY-no-KY-rus`), [*Deinonychus*](../../genera/D/Deinonychus.yml) (`dy-NON-ih-kus`), [*Duonychus*](../../genera/D/Duonychus.yml) (`ju-o-NI-kus`), [*Erectopus*](../../genera/E/Erectopus.yml) (`ee-REK-to-pus`), [*Euoplocephalus*](../../genera/E/Euoplocephalus.yml) (`yoo-OP-lo-SEF-uh-lus`), [*Eustreptospondylus*](../../genera/E/Eustreptospondylus.yml) (`yoo-STREPT-o-spon-DY-lus`), [*Gallimimus*](../../genera/G/Gallimimus.yml) (`GAL-im-EYE-mus`), [*Haplocheirus*](../../genera/H/Haplocheirus.yml) (`HAP-lo-KY-rus`), [*Kileskus*](../../genera/K/Kileskus.yml) (`kill-ESS-kus`), [*Lophostropheus*](../../genera/L/Lophostropheus.yml) (`LOH-fuh-STROH-fee-us`), [*Microceratus*](../../genera/M/Microceratus.yml) (`MIKE-ro-KER-ah-tus`), [*Mononykus*](../../genera/M/Mononykus.yml) (`muh-NON-ik-us`), [*Platytholus*](../../genera/P/Platytholus.yml) (`plah-tee-THO-lus`), [*Sphaerotholus*](../../genera/S/Sphaerotholus.yml) (`SFEE-ro-THO-lus`), [*Talarurus*](../../genera/T/Talarurus.yml) (`TAL-uh-ROOR-us`) and [*Trierarchuncus*](../../genera/T/Trierarchuncus.yml) (`TREE-uh-rar-CHUN-kus`).
+
+[*Lepidus*](../../genera/L/Lepidus.yml) (`LEP-i-dus`) follows its `ipa`, /ˈlɛpɪdəs/.
+
+"-gnathus" after a linking "o": [*Compsognathus*](../../genera/C/Compsognathus.yml) (`komp-SOG-nuh-thus`), [*Procompsognathus*](../../genera/P/Procompsognathus.yml) (`PRO-komp-SOG-nuh-thus`), [*Penelopognathus*](../../genera/P/Penelopognathus.yml) (`PEN-el-o-POG-nuh-thus`), [*Priodontognathus*](../../genera/P/Priodontognathus.yml) (`PRY-o-don-TOG-nuh-thus`) and [*Ampelognathus*](../../genera/A/Ampelognathus.yml) (`AM-pel-OG-nuh-thus`). After anything else: [*Caenagnathus*](../../genera/C/Caenagnathus.yml) (`KAY-nag-NATH-us`), with [*Beipiaognathus*](../../genera/B/Beipiaognathus.yml), [*Huaxiagnathus*](../../genera/H/Huaxiagnathus.yml) and [*Obelignathus*](../../genera/O/Obelignathus.yml), which already ended `NATH-us`. The "o" of *Beipiaognathus* belongs to the pinyin syllable "piao".
+
+**Evidence.**
+- Of 703 values for names ending in "-us" on 2026-12-11, 675 ended `us`, 16 `uhs`, 11 `uss` and one `oos`. Eleven of the 16 carry an `ipa` with /əs/.
+- The `ipa` on *Compsognathus*, /kɒmpˈsɒɡnəθəs/, and on *Procompsognathus*, /ˌproʊkɒmpˈsɒɡnəθəs/.
+
+**Ruled out.**
+- *`doos` for* Lepidus*.* A Latin reading its `ipa` does not have.
+- *`na`, `nah` and `nay` for the unstressed "na" of "-gnathus".* Three spellings of the /nə/ in the two `ipa` values; under the vowel key that sound is `nuh`.
+- *`NAY-thus` for* Caenagnathus*.* The three other values without a linking "o" have `NATH-us`.
+
+**Open.** *Ampelognathus* changed reading from `NATH-us`, by rule and not from a source. *Kansaignathus* has no value, and its `ipa`, /ˌkɛnsɑːiˈnɛiθəs/, has the `NAY-thus` reading ruled out here for *Caenagnathus*.
+
 ## How are the stems of the "-raptor", "-venator" and "-ceratops" values read?
 
 *2026-12-11*
