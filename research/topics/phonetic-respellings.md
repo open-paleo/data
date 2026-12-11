@@ -1,0 +1,127 @@
+# Phonetic respellings
+
+## Which language decides how a stem taken from a place, a people or a deity is read?
+
+*2026-12-11*
+
+**Conclusion.** The language the stem comes from, in the form English speakers use to approximate it, written with the vowel key in [CONTRIBUTING.md](../../CONTRIBUTING.md). The consonants follow the source language even where an English reader would guess otherwise from the spelling. Governs `pronunciation.phonetic` on [*Choyrodon*](../../genera/C/Choyrodon.yml) (`CHOY-ro-don`), [*Tachiraptor*](../../genera/T/Tachiraptor.yml) (`TAH-chee-RAP-tor`), [*Tuebingosaurus*](../../genera/T/Tuebingosaurus.yml) (`TOO-bing-o-SOR-us`), [*Pendraig*](../../genera/P/Pendraig.yml) (`PEN-drieg`), [*Alpkarakush*](../../genera/A/Alpkarakush.yml) (`ALP-kah-rah-KOOSH`), [*Maxakalisaurus*](../../genera/M/Maxakalisaurus.yml) (`mah-shah-kah-LEE-SOR-us`) and [*Igai*](../../genera/I/Igai.yml) (`ee-GAH-ee`). The readings of the source languages below are the ordinary ones for each language and rest on no cited source.
+
+- *Choyrodon.* Choyr is one Mongolian syllable, "ch" as in "chop" with the vowel of "boy". The town's name is also romanized "Choir".
+- *Tachiraptor.* Spanish "ch" is the sound in "church", and the accent in Táchira marks the first syllable.
+- *Tuebingosaurus.* English speakers give the "ü" of Tübingen as "oo". The "ng" is one sound, with no "j".
+- *Pendraig.* Welsh *draig* is one syllable with the vowel of "eye" and a hard "g", and Welsh stresses the syllable before the last.
+- *Alpkarakush.* The Kyrgyz name is *alp*, *kara* and *kush* run together. The "u" is the vowel of "food", and Kyrgyz stresses the last syllable.
+- *Maxakalisaurus.* In the Portuguese spelling of the people's name, "x" is "sh" and the stress is on the final "i".
+- *Igai.* Egyptologists read a name of unknown vowels by convention: "i" as "ee", "a" as "ah", and "g" always hard.
+
+**Evidence.**
+- gates2018a, p. 2, Etymology: "Choyr, a city near the Khuren Dukh locality where this taxon was discovered".
+- benton2000c, p. 3 of the chapter file: "Choir [town]".
+- langer2014a, p. 4, Etymology: "The generic name derives from Táchira, the Venezuelan state where the fossil was found".
+- regaladofernández2022a, p. 784: "The genus name refers to the city of Tübingen, Germany."
+- spiekman2021a, p. 4, Etymology: "Pendraig from the Welsh Pen (head, chief or top) and Draig (dragon)".
+- rauhut2024a, p. 7: "Named after *Alpkarakush*, a mythological large bird that often comes to the help of heroes".
+- kellner2006a, p. 5: "honoring the Maxakali ethnic group that is present in the Minas Gerais State".
+- gorscak2022a, p. 5, Etymology: "'Igai' is the name of the enigmatic 'lord of the oasis' deity".
+
+**Ruled out.**
+- *`KWA-yuh-ROW-don` for* Choyrodon*.* Reads "Choyr" as the English word "choir".
+- *`TAH-shee` for* Tachiraptor*.* Reads Spanish "ch" as "sh".
+- *`TUR-bin-jo` for* Tuebingosaurus*.* "ur" is the English stand-in for German "ö", a different vowel, and Tübingen has no "j" sound.
+- *`PEN-dry-guh` for* Pendraig*.* Adds a syllable after the final "g". A reading with the "ai" of English "vague" was not weighed against a recording.
+- *`ALF` and `KUSH` for* Alpkarakush*.* The name has "p", not "ph", and under the vowel key `u` is the vowel of "cup".
+- *`MAX` for* Maxakalisaurus*.* The English reading of "x", found in several published respellings. Neither Portuguese nor the Maxakalí language has "ks" there.
+- *`EE-jee` for* Igai*.* A soft "g", and the "a" is dropped.
+- *`EE-gy` for* Igai*.* Two syllables with "ai" as in "eye". "gy" invites the same soft "g".
+
+**Open.** No describing paper was read whole for a stated pronunciation; one that states it decides the syllables (see [methods](../methods.md)). The Egyptological writing of Igai's name was taken from an article on the god that the reference store does not hold. A recording of the authors saying *Pendraig*, *Alpkarakush* or *Maxakalisaurus* would test those three.
+
+## How is a pinyin syllable respelled?
+
+*2026-12-11*
+
+**Conclusion.** By its pinyin value, and by the name's published spelling where that differs from the Chinese word behind it. Pinyin "ch" is `ch`, "t" is `t`, and "x" is `sh` with a "y" glide before "iong". Pinyin "ao" is spelled `aow` where `ow` would make an English word with another vowel ("show", "tow"). Governs `pronunciation.phonetic` on [*Chuanqilong*](../../genera/C/Chuanqilong.yml) (`chwahn-CHEE-long`), [*Taohelong*](../../genera/T/Taohelong.yml) (`taow-HUH-long`), [*Xiongguanlong*](../../genera/X/Xiongguanlong.yml) (`shyong-GWAN-LONG`) and [*Shaochilong*](../../genera/S/Shaochilong.yml) (`shaow-CHEE-long`). The capitals on *Xiongguanlong* follow its `ipa`, which marks a secondary stress on "guan" and the primary on "long". The pinyin values rest on no cited source.
+
+**Evidence.**
+- han2014a, p. 2, Etymology: "The generic name is derived from Chinese Chuanqi (legendary".
+- yang2013a, p. 4 of the article file, Etymology: "Taohe, dedicated to the Taohe River" (translated); the original gives 洮河.
+- li2010d, p. 184: "from the Mandarin Xiong Guan for Grand Pass".
+- brusatte2009a, p. 5, Etymology: "Shaochi: Chinese for 'shark tooth,'".
+- The six other genera with "chuan" in the name all had `chwahn` on 2026-12-10, and 13 values spelled pinyin "ao" as `ow`.
+
+**Ruled out.**
+- *`shwahn` for* Chuanqilong*.* "sh" is a separate pinyin letter.
+- *`dow` for* Taohelong*.* The Wade-Giles reading of "t", correct for *Tsintaosaurus* and wrong for a pinyin name.
+- *`zhong` for* Xiongguanlong*.* "zh" is a separate pinyin letter, close to English "j".
+- *`sha` or `shah` for* Shaochilong*.* The Mandarin word for shark is *shā*, so this follows the word and not the published spelling "Shao". Brusatte and colleagues (2009) give no characters, and nothing read shows how they say the name.
+- *`show` and `tow`.* Both match the 13 `ow` values, and both will be read with the vowel of "go".
+
+**Open.** Whether the 13 `ow` values should also become `aow`. Whether "Shaochi" is a slip for *shāchǐ* in the describing paper.
+
+## How are Greek and Latin elements read?
+
+*2026-12-11*
+
+**Conclusion.** As Latinized names are read in English, with the Latin stress rule and the vowel key. Governs `pronunciation.phonetic` on [*Bannykus*](../../genera/B/Bannykus.yml) (`BAN-ik-us`, unchanged), [*Migmanychion*](../../genera/M/Migmanychion.yml) (`MIG-mah-NIK-ee-on`), [*Rhinorex*](../../genera/R/Rhinorex.yml) (`RIE-no-rex`), [*Beipiaognathus*](../../genera/B/Beipiaognathus.yml) (`BAY-pyow-NATH-us`), [*Eousdryosaurus*](../../genera/E/Eousdryosaurus.yml) (`ee-OH-us-DRY-o-SOR-us`) and [*Normanniasaurus*](../../genera/N/Normanniasaurus.yml) (`nor-MAN-ee-uh-SOR-us`). The quantities of the Greek and Latin vowels rest on no cited source.
+
+- *Bannykus.* The upsilon of *onyx* is short, so the stress falls on the syllable before it, as in *Mononykus* (`muh-NON-ik-uhs`) and *Deinonychus* (`dy-NON-ih-kuhs`).
+- *Migmanychion.* "ch" is `k` and "i-on" is two syllables, as in the English "paronychia".
+- *Rhinorex.* "Rhino" has the vowel of "eye", which the key spells `ie`; under the key `RI` is the vowel of "sit".
+- *Beipiaognathus.* The "g" of "-gnathus" is sounded only where a short vowel before it can take it; "piao" already fills its syllable.
+- *Eousdryosaurus.* Latin *eous* is three syllables with a long "o".
+- *Normanniasaurus.* The record's `ipa` has /iə/, which is `ee-uh`.
+
+**Evidence.**
+- xu2018c, p. 2855, Etymology: "'*Ban*' (Mandarin), half, referring to the transitional features seen in this animal, and '*onyx*' (Greek), claw".
+- wang2023a, p. 6, Etymology: "The genus name is from Greek words" for "claw mixture".
+- gates2014a, p. 3: "Rhino (Greek)– nose; rex (Latin)– king".
+- hu2016a, p. 192, Etymology: "The genus name is derived from the fossil locality: Beipiao City of Western Liaoning, China".
+- escaso2014a, p. 5 of the article file, Etymology: "The generic name is derived from the Latin 'Eous,' eastern, and from *Dryosaurus*".
+- leloeuff2013a, p. 24: "from *Normannia*, the Latin name of Normandy".
+- Of the 15 genera ending in "-nykus", 10 had a long vowel there on 2026-12-10 and 4 a short one; *Nemegtonykus* had no value.
+
+**Ruled out.**
+- *`NYE-kus` for* Bannykus*.* The reading of 10 other "-nykus" values. It makes the short upsilon long.
+- *A modern Greek reading of* Migmanychion*.* Wang and colleagues (2023) quote the modern Greek phrase, in which the second word is stressed on its last syllable. No other value follows modern Greek, and `NEE-shon` matches neither reading.
+- *`GNA` for* Beipiaognathus*.* English does not sound both letters at the start of a syllable.
+- *`yuss` for* Eousdryosaurus*.* One syllable for three.
+- *`eye-ah` for* Normanniasaurus*.* Contradicts the record's `ipa`.
+
+**Open.** Whether the 10 long-vowel "-nykus" values should follow *Bannykus*. The nine other "-gnathus" values follow three patterns.
+
+## Is a shared stem or ending respelled the same in every value?
+
+*2026-12-11*
+
+**Conclusion.** Yes. An ending takes the spelling the [methods](../methods.md) rule on stress names for it, and a stem shared by several genera takes one spelling. Governs `pronunciation.phonetic` on [*Albertaceratops*](../../genera/A/Albertaceratops.yml) (`al-BUHR-tuh-SEH-ruh-tops`), [*Liaoceratops*](../../genera/L/Liaoceratops.yml) (`LYOW-SEH-ruh-tops`) and the ending of [*Tachiraptor*](../../genera/T/Tachiraptor.yml) (`-RAP-tor`). `al-BUHR-tuh` is the spelling [*Albertadromeus*](../../genera/A/Albertadromeus.yml) has for the same stem.
+
+**Evidence.**
+- Of the 64 "-ceratops" values, 40 ended `SEH-ruh-tops` on 2026-12-11, 14 `SER-a-tops`, 7 `SERR-uh-tops`, 1 `SAYR-a-tops` and these two `SERRA-tops`.
+- Of the 96 genera ending in "-tor", 52 values ended `-tor` on 2026-12-10, 30 `-tuh`, 13 `-tuhr` and 1 `-or`.
+
+**Ruled out.**
+- *`SERRA-tops`.* Two syllables written as one, so the stressed vowel cannot be told from the spelling.
+- *`RAP-tuh`.* The ending with the "r" dropped, as in British speech.
+
+**Open.** The 22 "-ceratops" values and 42 "-tor" values with another ending. *Albertosaurus* has `to` where its `ipa` has /ə/.
+
+## References
+
+- `gates2018a`: Gates, T. A.; Tsogtbaatar, K.; Zanno, L. E.; Chinzorig, T.; Watabe, M. (2018). A new iguanodontian (Dinosauria: Ornithopoda) from the Early Cretaceous of Mongolia. *PeerJ* 6: e5300. doi:10.7717/peerj.5300
+- `benton2000c`: Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N. (2000). Mongolian place names and stratigraphic terms. In *The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)*, pp. xxii-xxviii. Cambridge University Press, Cambridge.
+- `langer2014a`: Langer, M. C.; Rincón, A. D.; Ramezani, J.; Solórzano, A.; Rauhut, O. W. M. (2014). New dinosaur (Theropoda, stem-Averostra) from the earliest Jurassic of the La Quinta formation, Venezuelan Andes. *Royal Society Open Science* 1(2). doi:10.1098/rsos.140184
+- `regaladofernández2022a`: Regalado Fernández, O. R.; Werneburg, I. (2022). A new massopodan sauropodomorph from Trossingen Formation (Germany) hidden as 'Plateosaurus' for 100 years in the historical Tübingen collection. *Vertebrate Zoology* 72: 771-822. doi:10.3897/vz.72.e86348
+- `spiekman2021a`: Spiekman, S. N. F.; Ezcurra, M. D.; Butler, R. J.; Fraser, N. C.; Maidment, S. C. R. (2021). Pendraig milnerae, a new small-sized coelophysoid theropod from the Late Triassic of Wales. *Royal Society Open Science* 8(10). doi:10.1098/rsos.210915
+- `rauhut2024a`: Rauhut, O. W. M.; Bakirov, A. A.; Wings, O.; Fernandes, A. E.; Hübner, T. R. (2024). A new theropod dinosaur from the Callovian Balabansai Formation of Kyrgyzstan. *Zoological Journal of the Linnean Society* 201(4). doi:10.1093/zoolinnean/zlae090
+- `kellner2006a`: Kellner, A. W. A.; Campos, D. de A.; de Azevedo, S. A. K.; Trotta, M. N. F.; Henriques, D. D. R.; Craik, M. M. T.; de Paula Silva, H. (2006). On a new titanosaur sauropod from the Bauru Group, Late Cretaceous of Brazil. *Boletim do Museu Nacional, Nova Série, Geologia* 74: 1-31.
+- `gorscak2022a`: Gorscak, E.; Lamanna, M. C.; Schwarz, D.; Díez Díaz, V.; Salem, B. S.; Sallam, H. M.; Wiechmann, M. F. (2022). A new titanosaurian (Dinosauria: Sauropoda) from the Upper Cretaceous (Campanian) Quseir Formation of the Kharga Oasis, Egypt. *Journal of Vertebrate Paleontology* 42(6). doi:10.1080/02724634.2023.2199810
+- `han2014a`: Han, F.; Zheng, W.; Hu, D.; Xu, X.; Barrett, P. M. (2014). A New Basal Ankylosaurid (Dinosauria: Ornithischia) from the Lower Cretaceous Jiufotang Formation of Liaoning Province, China. *PLoS ONE* 9(8): e104551. doi:10.1371/journal.pone.0104551
+- `yang2013a`: Yang, J. T.; You, H. L.; Li, D. Q.; Kong, D. L. (2013). [First discovery of polacanthine ankylosaur dinosaur in Asia]. *Vertebrata PalAsiatica* 51(4): 265-277.
+- `li2010d`: Li, D.; Norell, M. A.; Gao, K. Q.; Smith, N. D.; Makovicky, P. J. (2010). A longirostrine tyrannosauroid from the Early Cretaceous of China. *Proceedings of the Royal Society B: Biological Sciences* 277(1679): 183-190. doi:10.1098/rspb.2009.0249
+- `brusatte2009a`: Brusatte, S. L.; Benson, R. B. J.; Chure, D. J.; Xu, X.; Sullivan, C.; Hone, D. W. E. (2009). The first definitive carcharodontosaurid (Dinosauria: Theropoda) from Asia and the delayed ascent of tyrannosaurids. *Naturwissenschaften* 96(9): 1051-1058. doi:10.1007/s00114-009-0565-2
+- `xu2018c`: Xu, X.; Choiniere, J.; Tan, Q.; Benson, R. B. J.; Clark, J.; Sullivan, C.; Zhao, Q.; Han, F.; Ma, Q.; He, Y.; Wang, S.; Xing, H.; Tan, L. (2018). Two Early Cretaceous Fossils Document Transitional Stages in Alvarezsaurian Dinosaur Evolution. *Current Biology* 28(17): 2853-2860.e3. doi:10.1016/j.cub.2018.07.057
+- `wang2023a`: Wang, X.; Cau, A.; Wang, Z.; Yu, K.; Wu, W.; Wang, Y.; Liu, Y. (2023). A new theropod dinosaur from the Lower Cretaceous Longjiang Formation of Inner Mongolia (China). *Cretaceous Research* 151. doi:10.1016/j.cretres.2023.105605
+- `gates2014a`: Gates, T. A.; Scheetz, R. (2014). A new saurolophine hadrosaurid (Dinosauria: Ornithopoda) from the Campanian of Utah, North America. *Journal of Systematic Palaeontology* 13(8): 711-725. doi:10.1080/14772019.2014.950614
+- `hu2016a`: Hu, Y.; Wang, X.; Huang, J. (2016). A new species of compsognathid from the Early Cretaceous Yixian Formation of western Liaoning, China. *Journal of Geology* 40(2): 191-196. doi:10.3969/j.issn.1674-3636.2016.02.191
+- `escaso2014a`: Escaso, F.; Ortega, F.; Dantas, P.; Malafaia, E.; Silva, B.; Gasulla, J. M.; Mocho, P.; Narváez, I.; Sanz, J. L. (2014). A new dryosaurid ornithopod (Dinosauria, Ornithischia) from the Late Jurassic of Portugal. *Journal of Vertebrate Paleontology* 34(5): 1102-1112. doi:10.1080/02724634.2014.849715
+- `leloeuff2013a`: Le Loeuff, J.; Suteethorn, S.; Buffetaut, E. (2013). A new sauropod dinosaur from the Albian of Le Havre (Normandy, France). *Oryctos* 10: 23-30.
