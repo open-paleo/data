@@ -34,7 +34,7 @@
 
 **Evidence.**
 - haughton1924a, p. 427: "it is of a type that occurs apparently only near the base of the Red Beds in the Cape Province".
-- weishampel2004a, p. 528: the Bushveld Sandstone row that includes *Gigantoscelus*, "Age: late Carnian or early Norian (?= Lower Elliot Formation; Kitching, pers. comm.)".
+- weishampel2004b, p. 528: the Bushveld Sandstone row that includes *Gigantoscelus*, "Age: late Carnian or early Norian (?= Lower Elliot Formation; Kitching, pers. comm.)".
 
 **Ruled out.**
 - *Hettangian to Sinemurian.* It follows the Clarens correlation, which no cited source applies to this bed, against the one statement about this femur.
@@ -79,7 +79,7 @@
 
 - `bordy2018a`: Bordy, E. M.; Head, H. V. (2018). Lithostratigraphy of the Clarens Formation (Stormberg Group, Karoo Supergroup), South Africa. *South African Journal of Geology* 121(1): 119-130. doi:10.25131/sajg.121.0009
 - `haughton1924a`: Haughton, S. H. (1924). The fauna and stratigraphy of the Stormberg Series. *Annals of the South African Museum* 12: 323-497.
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
 - `vanheerden1979a`: Van Heerden, J. (1979). The morphology and taxonomy of Euskelosaurus (Reptilia: Saurischia; Late Triassic) from South Africa. *Navorsinge van die Nasionale Museum* 4: 21-84.
 - `vanhoepen1916a`: Van Hoepen, E. C. N. (1916). De ouderdom der Transvaalsche Karroolagen [The age of the Transvaal Karoo beds]. *Verhandelingen van het Geologisch-Mijnbouwkundig Genootschap voor Nederland en Koloniën. Geologische Serie* 3: 107-117.
 - `sabaj2020a`: Sabaj, M. H. (2020). Codes for natural history collections in ichthyology and herpetology. *Copeia* 108(3): 593-669. doi:10.1643/ASIHCODONS2020

@@ -41,7 +41,7 @@
 **Evidence.**
 - pereda-suberbiola1999a, p. 186: "?Upper Gault Clay or ?Cambridge Greensand, Upper Albian".
 - barrett2020a, p. 2, Geological background: "Although the depositional age of the Cambridge Greensand Member is thought to be Cenomanian on the basis of its foraminiferan fauna (Hart, 1973), many fossils within it … were reworked from the underlying Albian Gault Formation", "suggesting an upper Albian age for these specimens".
-- weishampel2004a, p. 367: "Cambridge Greensand (Cambridgeshire), England", "late Albian"; jones2026a, p. 398: "Early Cretaceous, Albian".
+- vickaryous2004a, p. 367: "Cambridge Greensand (Cambridgeshire), England", "late Albian"; jones2026a, p. 398: "Early Cretaceous, Albian".
 
 **Ruled out.**
 - *Cenomanian.* It is the Cambridge Greensand's own age. A type reworked from older beds takes the age of those beds (see [ages](../../../rules/ages.md)), and the Gault alternative is Albian outright.
@@ -55,4 +55,4 @@
 - `hopson2005a`: Hopson, P. M. (2005). A stratigraphical framework for the Upper Cretaceous Chalk of England and Scotland, with statements on the Chalk of Northern Ireland and the UK Offshore Sector. *British Geological Survey Research Report* RR/05/01.
 - `seeley1879a`: Seeley, H. G. (1879). On the Dinosauria of the Cambridge Greensand. *Quarterly Journal of the Geological Society of London* 35(1-4): 591-636. doi:10.1144/gsl.jgs.1879.035.01-04.42
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `vickaryous2004a`: Vickaryous, M. K.; Maryańska, T.; Weishampel, D. B. (2004). Ankylosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 363-392. University of California Press, Berkeley.

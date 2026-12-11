@@ -44,7 +44,7 @@
 - ryan2005b, p. 318: "The specimen was collected from the Oldman Formation near the Park (Sullivan 2003)."
 
 **Ruled out.**
-- *Dinosaur Park Formation.* The distribution in *The Dinosauria* gives "Dinosaur Park Formation (Alberta), Canada" (weishampel2004a, p. 465, Table 21.1), and Jones (2026) gives "Dinosaur Park Fm., Oldman Fm." (jones2026a, p. 413). Neither cites a source for the horizon, and the Dinosaur Park overlies the Oldman (see [Oldman and Dinosaur Park](../../topics/oldman-and-dinosaur-park.md)).
+- *Dinosaur Park Formation.* The distribution in *The Dinosauria* gives "Dinosaur Park Formation (Alberta), Canada" (maryańska2004a, p. 465, Table 21.1), and Jones (2026) gives "Dinosaur Park Fm., Oldman Fm." (jones2026a, p. 413). Neither cites a source for the horizon, and the Dinosaur Park overlies the Oldman (see [Oldman and Dinosaur Park](../../topics/oldman-and-dinosaur-park.md)).
 
 **Open.** Nothing.
 
@@ -56,5 +56,5 @@
 - `wall1979a`: Wall, W. P.; Galton, P. M. (1979). Notes on pachycephalosaurid dinosaurs (Reptilia: Ornithischia) from North America, with comments on their status as ornithopods. *Canadian Journal of Earth Sciences* 16(6): 1176-1186. doi:10.1139/e79-104
 - `jasinski2011a`: Jasinski, S. E.; Sullivan, R. M. (2011). Re-evaluation of pachycephalosaurids from the Fruitland-Kirtland transition (Kirtlandian, late Campanian), San Juan Basin, New Mexico, with a description of a new species of Stegoceras and a reassessment of Texacephale langstoni. *New Mexico Museum of Natural History and Science Bulletin* 53: 202-215.
 - `ryan2005b`: Ryan, M. J.; Evans, D. C. (2005). Ornithischian dinosaurs. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 312-348. Indiana University Press, Bloomington.
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `maryańska2004a`: Maryańska, T.; Chapman, R. E.; Weishampel, D. B. (2004). Pachycephalosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 464-477. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0024
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.

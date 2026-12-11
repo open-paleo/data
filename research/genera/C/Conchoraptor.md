@@ -10,7 +10,7 @@
 - funston2018a, p. 107, *Conchoraptor gracilis*, Holotype: "MPC-D 100/20; nearly complete skull, partial mandible, and hand; Baruungoyot Formation, Hermiin Tsav, Mongolia."
 
 **Ruled out.**
-- *Red Beds of Hermiin Tsav.* Weishampel and colleagues (2004) list the species from "Red Beds of Hermiin Tsav (Ömnögov')" (weishampel2004a, p. 167, Table 8.1). This is the informal "Khermeen Tsav formation" that the Baruungoyot note rules out as a separate unit.
+- *Red Beds of Hermiin Tsav.* Osmólska and colleagues (2004) list the species from "Red Beds of Hermiin Tsav (Ömnögov')" (osmólska2004a, p. 167, Table 8.1). This is the informal "Khermeen Tsav formation" that the Baruungoyot note rules out as a separate unit.
 - *Barun Goyot as another formation.* Jones (2026) writes "Barun Goyot Fm." (jones2026c, p. 507), the same formation in the older transcription.
 
 **Open.** Nothing.
@@ -33,6 +33,6 @@
 ## References
 
 - `funston2018a`: Funston, G. F.; Mendonca, S. E.; Currie, P. J.; Barsbold, R. (2018). Oviraptorosaur anatomy, diversity and ecology in the Nemegt Basin. *Palaeogeography, Palaeoclimatology, Palaeoecology* 494: 101-120. doi:10.1016/j.palaeo.2017.10.023
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `osmólska2004a`: Osmólska, H.; Currie, P. J.; Barsbold, R. (2004). Oviraptorosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 165-183. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0010
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.

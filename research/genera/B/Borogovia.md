@@ -11,7 +11,7 @@
 - cau2021a, p. 9, Systematic Paleontology: "Type locality. Altan Uul IV, lower Nemegt Formation; Maastrichtian, Upper Cretaceous; Mongolia."
 
 **Ruled out.**
-- *Bügiin Tsav.* Makovicky and Norell's Troodontidae chapter in *The Dinosauria* says the species "is based on a partial hindlimb from the Bügiin Tsav locality of Mongolia (Osmólska 1987)" (weishampel2004a, p. 192). The paper it cites gives Altan Ula IV for the type and names Bugeen Tsav as the site of a different troodontid: "B. gracilicrus (Altan Ula IV) and S. junior (Bugeen Tsav)" (osmólska1987a, p. 137).
+- *Bügiin Tsav.* Makovicky and Norell's Troodontidae chapter in *The Dinosauria* says the species "is based on a partial hindlimb from the Bügiin Tsav locality of Mongolia (Osmólska 1987)" (makovicky2004b, p. 192). The paper it cites gives Altan Ula IV for the type and names Bugeen Tsav as the site of a different troodontid: "B. gracilicrus (Altan Ula IV) and S. junior (Bugeen Tsav)" (osmólska1987a, p. 137).
 
 **Open.** Nothing.
 
@@ -19,4 +19,4 @@
 
 - `osmólska1987a`: Osmólska, H. (1987). Borogovia gracilicrus gen. et sp. n., a new troodontid dinosaur from the Late Cretaceous of Mongolia. *Acta Palaeontologica Polonica* 32(1-2): 133-150.
 - `cau2021a`: Cau, A.; Madzia, D. (2021). The phylogenetic affinities and morphological peculiarities of the bird-like dinosaur Borogovia gracilicrus from the Upper Cretaceous of Mongolia. *PeerJ* 9: e12640. doi:10.7717/peerj.12640
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `makovicky2004b`: Makovicky, P. J.; Norell, M. A. (2004). Troodontidae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 184-195. University of California Press, Berkeley.

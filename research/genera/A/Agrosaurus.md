@@ -42,7 +42,7 @@
 **Evidence.**
 - vickers-rich1999a, Conclusions: "the species is quite probably a junior synonym of Thecodontosaurus antiquus Morris, 1843".
 - galton2007a, section on the tibiae: "This tibia ... is the only possibly definable bone of BMNH 49984 ... so it is designated as the lectotype of Agrosaurus macgillivrayi Seeley, 1891."
-- olshevsky1991a lists "Agrosaurus Seeley, 1891 [nomen dubium]"; weishampel2004a lists "Prosauropoda indet. (= Agrosaurus macgillivrayi)".
+- olshevsky1991a lists "Agrosaurus Seeley, 1891 [nomen dubium]"; weishampel2004b lists "Prosauropoda indet. (= Agrosaurus macgillivrayi)".
 
 **Ruled out.**
 - *Junior synonym of* Thecodontosaurus antiquus. Vickers-Rich and colleagues (1999) hedge it, and Galton (2007) calls the lectotype only possibly definable. Recording the synonymy would fold the genus into *Thecodontosaurus*, a revision no source states outright.
@@ -57,4 +57,4 @@
 - `seeley1891a`: Seeley, H. G. (1891). On Agrosaurus Macgillivrayi (Seeley), a Saurischian Reptile from the N.E. Coast of Australia. *Quarterly Journal of the Geological Society of London* 47(1-4): 164-165. doi:10.1144/gsl.jgs.1891.047.01-04.14
 - `white1973a`: White, T. E. (1973). Catalogue of the genera of dinosaurs. *Annals of Carnegie Museum* 44: 117-155. doi:10.5962/p.243870
 - `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027

@@ -53,7 +53,7 @@
 **Evidence.**
 - kurzanov1976b, introduction (translated): "The upper red-colored beds are characterized only by scattered fragments of skulls"; *Alioramus remotus* "occurs in the lower gray beds".
 - barsbold1983a (translated), p. 82, Nemegtskaya Horizon: "The theropod complex consists of tyrannosaurids (*Tarbosaurus, Alioramus*)"; "Верхняя часть представлена отложениями различного генезиса, в отношении остатков динозавров существенно обедненными. Подобные толщи имеют выходы, в частности, в местонахождении Ногон-Цав (здесь они выделялись под названием ногонцавской свиты" ["The upper part is represented by deposits of varied genesis, substantially impoverished in dinosaur remains. Similar beds crop out, in particular, at the Nogon-Tsav locality (here they were distinguished under the name of the Nogon Tsav Svita", translated].
-- jones2026c, p. 502: "Beds of Nogon Tsav, Mongolia"; weishampel2004a, pp. 112–113: "Beds of Nogoon Tsav (Bayankhongor), Mongolia".
+- jones2026c, p. 502: "Beds of Nogon Tsav, Mongolia"; holtz2004b, pp. 112–113: "Beds of Nogoon Tsav (Bayankhongor), Mongolia".
 
 **Ruled out.**
 - *The Nogon Tsav beds as the holotype's unit.* Both reference works use the name, but Barsbold gives it to the upper beds, not the lower gray beds that yielded the holotype.
@@ -68,4 +68,4 @@
 - `brusatte2009b`: Brusatte, S. L.; Carr, T. D.; Erickson, G. M.; Bever, G. S.; Norell, M. A. (2009). A long-snouted, multihorned tyrannosaurid from the Late Cretaceous of Mongolia. *Proceedings of the National Academy of Sciences* 106(41): 17261-17266. doi:10.1073/pnas.0906911106
 - `barsbold1983a`: Barsbold, R. (1983). Khishchnye dinozavry mela Mongolii [Carnivorous dinosaurs from the Cretaceous of Mongolia]. *Trudy - Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya* 19: 5-119.
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `holtz2004b`: Holtz, T. R. (2004). Tyrannosauroidea. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 111-136. University of California Press, Berkeley.

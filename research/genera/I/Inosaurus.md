@@ -8,7 +8,7 @@
 
 **Evidence.**
 - lapparent1960a: "Small theropod, incompletely known by twenty-five vertebrae and a portion of the tibia"; "It seems to be related to the family Megalosauridae" (translated).
-- holtz2004a lists *Inosaurus tedreftensis* among the nomina dubia; weishampel2004a gives "Theropoda indet. (= *Inosaurus tedreftensis*, *Elaphrosaurus iguidiensis*, *E. gautieri*)".
+- holtz2004a lists *Inosaurus tedreftensis* among the nomina dubia; weishampel2004b gives "Theropoda indet. (= *Inosaurus tedreftensis*, *Elaphrosaurus iguidiensis*, *E. gautieri*)".
 - jones2026c: "These fossils have since been largely ignored; it is unknown what kind of theropod they belonged to."
 
 **Ruled out.**
@@ -38,7 +38,7 @@
 
 - `lapparent1960a`: Lapparent, A. F. D. (1960). Les Dinosauriens du "Continental intercalaire" du Saharal central [The dinosaurs of the "Continental Intercalaire" of the central Sahara]. *Mémoires de la Société géologique de France, nouvelle série* 39(88A): 1-57.
 - `holtz2004a`: Holtz, T. R.; Molnar, R. E.; Currie, P. J. (2004). Basal Tetanurae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 71-110. University of California Press, Berkeley.
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `carrano2008a`: Carrano, M. T.; Sampson, S. D. (2008). The Phylogeny of Ceratosauria (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 6(2): 183-236. doi:10.1017/S1477201907002246
 - `sereno2004a`: Sereno, P. C.; Wilson, J. A.; Conrad, J. L. (2004). New dinosaurs link southern landmasses in the Mid-Cretaceous. *Proceedings of the Royal Society of London. Series B: Biological Sciences* 271(1546): 1325-1330. doi:10.1098/rspb.2004.2692

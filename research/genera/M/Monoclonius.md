@@ -41,7 +41,7 @@
 - ishikawa2023a, Discussion: "Although "M. crassus" is considered to lack any diagnoses, it cannot be eliminated as a candidate in a strict sense."
 
 **Ruled out.**
-- *Valid, or disputed.* Dodson and colleagues (2004), in *The Dinosauria* (weishampel2004a), list "M. crassus Cope, 1876a (including M. lowei Sternberg, 1940b)" among recognized ceratopsids, following the heterochrony argument of Tumarkin and Dodson (1998), which has not been read. Ryan and Russell (2006) answer it directly, and no work read since treats the species as diagnosable. A dissent that ended in 2004 is history, not a live dispute.
+- *Valid, or disputed.* Dodson and colleagues (2004), in *The Dinosauria* (dodson2004a), list "M. crassus Cope, 1876a (including M. lowei Sternberg, 1940b)" among recognized ceratopsids, following the heterochrony argument of Tumarkin and Dodson (1998), which has not been read. Ryan and Russell (2006) answer it directly, and no work read since treats the species as diagnosable. A dissent that ended in 2004 is history, not a live dispute.
 
 **Open.** Nothing.
 
@@ -53,4 +53,4 @@
 - `mallon2016a`: Mallon, J. C.; Ott, C. J.; Larson, P. L.; Iuliano, E. M.; Evans, D. C. (2016). Spiclypeus shipporum gen. et sp. nov., a Boldly Audacious New Chasmosaurine Ceratopsid (Dinosauria: Ornithischia) from the Judith River Formation (Upper Cretaceous: Campanian) of Montana, USA. *PLOS ONE* 11(5): e0154218. doi:10.1371/journal.pone.0154218
 - `cope1876a`: Cope, E. D. (1876). Descriptions of some vertebrate remains from the Fort Union Beds of Montana. *Proceedings of the Academy of Natural Sciences of Philadelphia* 28: 248-261.
 - `ishikawa2023a`: Ishikawa, H.; Tsuihiji, T.; Manabe, M. (2023). Furcatoceratops elucidans, a new centrosaurine (Ornithischia: Ceratopsidae) from the upper Campanian Judith River Formation, Montana, USA. *Cretaceous Research* 151. doi:10.1016/j.cretres.2023.105660
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `dodson2004a`: Dodson, P.; Forster, C. A.; Sampson, S. D. (2004). Ceratopsidae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 494-513. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0026

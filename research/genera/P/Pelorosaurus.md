@@ -28,7 +28,7 @@
 
 **Ruled out.**
 - *Tunbridge Wells Sand Formation.* The record's earlier value. Norman (2010) places the same quarries in "the Grinstead Clay Member, a diachronous lithological unit within the Tunbridge Wells Sand Formation" (norman2010a, p. 47), so the value was the containing unit under that ranking, coarser rather than a different rock.
-- *Hastings Beds.* Weishampel and colleagues (2004) give "Hastings Beds (West Sussex), England" for *P. conybearei* (weishampel2004a, Table 13.1). It is the group, and a formation inside it is now recorded.
+- *Hastings Beds.* Upchurch and colleagues (2004) give "Hastings Beds (West Sussex), England" for *P. conybearei* (upchurch2004a, Table 13.1). It is the group, and a formation inside it is now recorded.
 
 **Open.** The rank of the Grinstead Clay, formation or member, differs between Norman (2010) and Norman (2013); see [Wealden units](../../topics/wealden-units.md).
 
@@ -53,6 +53,6 @@
 - `norman2013a`: Norman, D. B. (2013). On the taxonomy and diversity of Wealden iguanodontian dinosaurs (Ornithischia: Ornithopoda). *Revue de Paléobiologie, Genève* 32(2): 385-404.
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
 - `norman2010a`: Norman, D. B. (2010). A taxonomy of iguanodontians (Dinosauria: Ornithopoda) from the lower Wealden Group (Cretaceous: Valanginian) of southern England. *Zootaxa* 2489(1): 47-66. doi:10.11646/zootaxa.2489.1.3
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
 - `taylor2007a`: Taylor, M. P.; Naish, D. (2007). An unusual new neosauropod dinosaur from the Lower Cretaceous Hastings Beds Group of East Sussex, England. *Palaeontology* 50(6): 1547-1564. doi:10.1111/j.1475-4983.2007.00728.x
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.

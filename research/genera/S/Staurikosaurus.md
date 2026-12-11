@@ -10,7 +10,7 @@
 - garcia2019a, p. 146: "Kischlat (1999) presented it in a symposium abstract which does not constitute a published work [which is not allowed under the Art. 9.10 of the International Commission on Zoological Nomenclature (ICZN)]"; "assigning these bones as part of a single individual is tentative."
 - garcia2019a, p. 147: "we did not recognize any unambiguous differences between both taxa"; "we consider '*Teyuwasu barberenai*' a junior synonym of *Staurikosaurus pricei*, following the Principle of Priority of the ICZN (Art. 23)."
 - novas2021a, p. 13: "all these character states co-occur in some non-dinosaurian dinosauriform skeletally immature specimens of *Lewisuchus admixtus* … and *Asilisaurus kongwe*"; "the tibia of '*Teyuwasu*' possesses a straight cnemial crest that differs from the curved crest synapomorphic of dinosaurs … we cast doubts on the referall".
-- weishampel2004a, Table 12.1 (Langer): "*Teyuwasu barberenai* Kischlat, 1999", among the nomina dubia, "Right femur and tibia".
+- langer2004a, Table 2.1: "*Teyuwasu barberenai* Kischlat, 1999", among the nomina dubia, "Right femur and tibia".
 - paul2024b: "Probably includes *Teyuwasu barberenai*."
 
 **Ruled out.**
@@ -39,7 +39,7 @@
 
 - `garcia2019a`: Garcia, M. S.; Müller, R. T.; Dias-Da-Silva, S. (2019). On the taxonomic status of Teyuwasu barberenai Kischlat, 1999 (Archosauria: Dinosauriformes), a challenging taxon from the Upper Triassic of southern Brazil. *Zootaxa* 4629(1): 146-150. doi:10.11646/zootaxa.4629.1.12
 - `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 1-45. doi:10.1016/j.jsames.2021.103341
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `langer2004a`: Langer, M. C. (2004). Basal Saurischia. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 25-46. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0004
 - `paul2024b`: Paul, G. S. (2024). The Princeton Field Guide to Predatory Dinosaurs. Princeton University Press.
 - `bittencourt2009a`: Bittencourt, J. S.; Kellner, A. W. A. (2009). The anatomy and phylogenetic position of the Triassic dinosaur Staurikosaurus pricei Colbert, 1970. *Zootaxa* 2079(1): 1-56. doi:10.11646/zootaxa.2079.1.1
 - `langer2018a`: Langer, M. C.; Ramezani, J.; Da Rosa, Á. A. S. (2018). U-Pb age constraints on dinosaur rise from south Brazil. *Gondwana Research* 57: 133-140. doi:10.1016/j.gr.2018.01.005

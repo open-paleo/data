@@ -18,7 +18,7 @@
 
 **Ruled out.**
 - *Dimodosaurus under the species.* The previous placement; it is a genus name.
-- *A possible synonymy at genus level.* Galton and Upchurch (2004) list *D. poligniensis* among the nomina dubia (weishampel2004a, Table 12.1), and the distribution chapter of the same book gives the Jura material as "*Plateosaurus longiceps*" and "Prosauropoda indet. (= *Dimodosaurus poligniensis*)" (weishampel2004a, p. 523). Galton's 1998 monograph and his 2007 paper both keep it in *Plateosaurus*, and no source places it in another genus.
+- *A possible synonymy at genus level.* Galton and Upchurch (2004) list *D. poligniensis* among the nomina dubia (galton2004a, Table 12.1), and the distribution chapter of the same book gives the Jura material as "*Plateosaurus longiceps*" and "Prosauropoda indet. (= *Dimodosaurus poligniensis*)" (weishampel2004b, p. 523). Galton's 1998 monograph and his 2007 paper both keep it in *Plateosaurus*, and no source places it in another genus.
 - *Galton (1998) as the source of a P. longiceps referral.* Jones (2026) lists "*Dimodosaurus poligniensis* … *Plateosaurus longiceps* Galton, 1998" (jones2026b, table "Subjective synonyms"), but Galton (1998) never mentions *P. longiceps*.
 - *D. poligniensis under P. trossingensis.* Declined by Regalado Fernández and colleagues (2023), and *poligniensis* is the older name.
 
@@ -116,7 +116,7 @@
 
 **Ruled out.**
 - *Klettgau.* The record held it until 2026-08-03. Jones (2026) lists "Klettgau Fm., Switzerland" among the occurrences of *P. trossingensis* (jones2026b, p. 372); the Heroldsberg lectotype is from Bavaria. That the value came from the Swiss material is an inference.
-- *Feuerletten Formation as a separate unit.* Weishampel and colleagues (2004) give "Feuerletten Formation (Bayern), Germany" (weishampel2004a, p. 236, Table 12.1). Sues and Schoch (2025) equate it with the Trossingen Formation, so this is the unit's older regional name, not a rival reading.
+- *Feuerletten Formation as a separate unit.* Galton and Upchurch (2004) give "Feuerletten Formation (Bayern), Germany" (galton2004a, p. 236, Table 12.1). Sues and Schoch (2025) equate it with the Trossingen Formation, so this is the unit's older regional name, not a rival reading.
 
 **Open.** Nothing.
 
@@ -156,7 +156,8 @@
 - `galton1998a`: Galton, P. M. (1998). The prosauropod dinosaur Plateosaurus (Dimodosaurus) poligniensis (Pidancet & Chopard, 1862) (Upper Triassic, Poligny, France). *Neues Jahrbuch für Geologie und Paläontologie, Abhandlungen* 207(2): 255-288. doi:10.1127/njgpa/207/1998/255
 - `galton2007a`: Galton, P. M. (2007). Notes on the remains of archosaurian reptiles, mostly basal sauropodomorph dinosaurs, from the 1834 fissure fill (Rhaetian, Upper Triassic) at Clifton in Bristol, southwest England. *Revue de Paléobiologie* 26(2): 505-591.
 - `regaladofernández2023a`: Regalado Fernández, O. R.; Stöhr, H.; Kästle, B.; Werneburg, I. (2023). Diversity and taxonomy of the Late Triassic sauropodomorphs (Saurischia, Sauropodomorpha) stored in the Palaeontological Collection of Tübingen, Germany, historically referred to Plateosaurus. *European Journal of Taxonomy* 913: 1-88. doi:10.5852/ejt.2023.913.2375
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `galton2004a`: Galton, P. M.; Upchurch, P. (2004). Prosauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 232-258. University of California Press, Berkeley.
+- `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
 - `moser2003a`: Moser, M. (2003). Plateosaurus engelhardti Meyer, 1837 (Dinosauria: Sauropodomorpha) aus dem Feuerletten (Mittelkeuper; Obertrias) von Bayern. *Zitteliana Reihe B* 24: 3-186.
 - `prieto-márquez2011a`: Prieto-Márquez, A.; Norell, M. A. (2011). Redescription of a nearly complete skull of Plateosaurus (Dinosauria: Sauropodomorpha) from the Late Triassic of Trossingen (Germany). *American Museum Novitates*: 1-58. doi:10.1206/3727.2

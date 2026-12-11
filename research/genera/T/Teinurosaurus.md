@@ -23,7 +23,7 @@
 **Evidence.**
 - huene1932a: "This concerns only a distal caudal vertebra of a Coelosaurus"; it "resembles Elaphrosaurus to some extent" (translated).
 - nopcsa1928c: "†Aublysodontinae … (†Albertosaurus, †Aublysodon, †Dryptosaurus, †Gorgosaurus, †Teinurosaurus, †Tyrannosaurus)".
-- weishampel2004a: "Theropoda indet. (including ?Megalosaurus insignis, Teinurosaurus sauvagei)"; holtz2004a lists it among the nomina dubia.
+- weishampel2004b: "Theropoda indet. (including ?Megalosaurus insignis, Teinurosaurus sauvagei)"; holtz2004a lists it among the nomina dubia.
 
 **Ruled out.**
 - *Tetanurae incertae sedis.* The earlier parent; no recent treatment places it there.
@@ -66,7 +66,7 @@
 
 - `nopcsa1928c`: Nopcsa, B. F. (1928). The genera of reptiles. *Palaeobiologica* 1: 163-188.
 - `huene1932a`: Huene, F. V. (1932). Die fossile Reptil-Ordnung Saurischia, ihre Entwicklung und Geschichte [The fossil reptile order Saurischia, their development and history]. *Monographien zur Geologie und Palaeontologie, serie 1* 4(1-2): 1-361.
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
 - `holtz2004a`: Holtz, T. R.; Molnar, R. E.; Currie, P. J. (2004). Basal Tetanurae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 71-110. University of California Press, Berkeley.
 - `white1973a`: White, T. E. (1973). Catalogue of the genera of dinosaurs. *Annals of Carnegie Museum* 44: 117-155. doi:10.5962/p.243870
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.

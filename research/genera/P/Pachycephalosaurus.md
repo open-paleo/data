@@ -32,7 +32,7 @@
 
 **Ruled out.**
 - *Hell Creek Formation, Ekalaka, Montana.* The record's earlier values, with coordinates near Ekalaka. They are the provenance of AMNH 1696, not of the type.
-- *The species' range as the type's formation.* Jones (2026) gives "Lance Fm., Hell Creek Fm., USA" for a row covering "USNM 12031—cranial dome; numerous specimens" (jones2026a, Pachycephalosauria systematics table), and The Dinosauria lists Lance, Hell Creek and Judith River occurrences for the species with its synonyms (weishampel2004a, p. 465, Table 21.1). Both describe the hypodigm, not the type.
+- *The species' range as the type's formation.* Jones (2026) gives "Lance Fm., Hell Creek Fm., USA" for a row covering "USNM 12031—cranial dome; numerous specimens" (jones2026a, Pachycephalosauria systematics table), and The Dinosauria lists Lance, Hell Creek and Judith River occurrences for the species with its synonyms (maryańska2004a, p. 465, Table 21.1). Both describe the hypodigm, not the type.
 
 **Open.** A coordinate. Brown and Schlaikjer give a distance and direction from Warren post office, not a point.
 
@@ -43,4 +43,4 @@
 - `woodruff2025a`: Woodruff, D. C.; Horner, J. R.; Goodwin, M. B.; Evans, D. C. (2025). The first pachycephalosaurid from the Late Cretaceous Two Medicine Formation: effects of the Western Interior Seaway on North American pachycephalosaurid evolution. *Zoological Journal of the Linnean Society* 205(2). doi:10.1093/zoolinnean/zlaf087
 - `brown1943a`: Brown, B.; Schlaikjer, E. M. (1943). A study of the troödont dinosaurs with the description of a new genus and four new species. *Bulletin of the American Museum of Natural History* 82(5): 115-150.
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `maryańska2004a`: Maryańska, T.; Chapman, R. E.; Weishampel, D. B. (2004). Pachycephalosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 464-477. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0024

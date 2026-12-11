@@ -28,7 +28,7 @@
 
 **Ruled out.**
 - *"Stubensandstein" as the formation.* Jones (2026) gives "Stubensandstein, Germany" (jones2026c, *Procompsognathus triassicus* table row). It is the traditional name, which Sues and Schoch (2025) keep only for the divisions S1 to S4 inside the Löwenstein Formation.
-- *"Middle Stubensandstein" as the formation.* Weishampel and colleagues (2004) give "Middle Stubensandstein (Baden-Württemberg), Germany" (weishampel2004a, *P. triassicus* table row). It names the division that `location.part: middle` records.
+- *"Middle Stubensandstein" as the formation.* Tykoski and Rowe (2004) give "Middle Stubensandstein (Baden-Württemberg), Germany" (tykoski2004a, *P. triassicus* table row). It names the division that `location.part: middle` records.
 
 **Open.** Nothing.
 
@@ -37,4 +37,4 @@
 - `sues2025a`: Sues, H. D.; Schoch, R. R. (2025). Synopsis of the Triassic reptiles from Germany. *Fossil Record* 28(2): 411-483. doi:10.3897/fr.28.164405
 - `fraas1913a`: Fraas, E. (1913). Die neuesten Dinosaurierfunde in der schwäbischen Trias [The latest dinosaur finds in the Swabian Triassic]. *Naturwissenschaften* 1(45): 1097-1100. doi:10.1007/BF01493265
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `tykoski2004a`: Tykoski, R. S.; Rowe, T. (2004). Ceratosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 47-70. University of California Press, Berkeley.

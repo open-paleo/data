@@ -13,7 +13,7 @@
 - chure2000a: "It is here considered a *nomen nudum* and Theropoda *incertae sedis* and is excluded from the Allosauridae", the term nomen nudum being misapplied to a described name.
 
 **Ruled out.**
-- *Ceratosauria incertae sedis.* The earlier parent; it rests on tykoski2004a's table of nomina dubia and weishampel2004a's fauna list, neither of which discusses the genus.
+- *Ceratosauria incertae sedis.* The earlier parent; it rests on tykoski2004a's table of nomina dubia and weishampel2004b's fauna list, neither of which discusses the genus.
 
 **Open.** Nothing.
 
@@ -40,6 +40,6 @@
 - `olshevsky1995a`: Olshevsky, G.; Ford, T. L.; Yamamoto, S. (1995). The origin and evolution of the tyrannosaurids (Part 1). *Kyoryugaku Saizensen* 9: 92-119.
 - `chure2000a`: Chure, D. J. (2000). A new species of Allosaurus from the Morrison Formation of Dinosaur National Monument (UT-CO) and a revision of the theropod family Allosauridae. Doctoral thesis, Columbia University.
 - `tykoski2004a`: Tykoski, R. S.; Rowe, T. (2004). Ceratosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 47-70. University of California Press, Berkeley.
-- `weishampel2004a`: Weishampel, D. B.; Dodson, P.; Osmólska, H. (eds.) (2004). The Dinosauria, Second Edition. University of California Press, Berkeley.
+- `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
 - `das-gupta1930a`: Das-Gupta, H. C. (1930). On a new theropod dinosaur (Orthogoniosaurus matleyi, n. gen. et n. sp.) from the Lameta beds of Jubbulpore. *Journal of the Asiatic Society of Bengal, New Series* 26(20): 367-369.
 - `huene1933a`: Huene, F. V.; Matley, C. A. (1933). The Cretaceous Saurischia and Ornithischia of the Central Provinces of India. *Palaeontologica Indica (New Series), Memoirs of the Geological Survey of India* 21(1): 1-74.
