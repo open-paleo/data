@@ -1,5 +1,32 @@
 # *Stegosaurus*
 
+## Why does *Stegosaurus armatus* have its own species block, and what does it carry?
+
+*2026-12-10*
+
+**Conclusion.** It is an available name and a nomen dubium. Opinion 2320 replaced it as type species with *S. stenops* and did not suppress it. Galton (2010, 2011) argues that the holotype, YPM 1850, shows no character that diagnoses the species; Maidment and colleagues (2008) had kept it valid on referred material, with *S. stenops* and *S. ungulatus* among its synonyms, and Maidment and colleagues (2015) use *S. stenops* after the ruling. The block lists no synonyms: the record holds *S. stenops* and *S. ungulatus* as valid, and the inclusions of Galton and Upchurch (2004) are tentative. The holotype is from Quarry 5 at Morrison, Colorado. The earlier entry on *Diracodon laticeps* calls *S. armatus* a name the record does not hold; that clause is superseded, and the placement of *D. laticeps* under *S. stenops* stands. Governs the *S. armatus* species block on [*Stegosaurus*](../../../genera/S/Stegosaurus.yml).
+
+**Evidence.**
+- marsh1877a, pp. 513–514: "*Stegosaurus armatus*, gen. et sp. nov."; "who found the first remains in Colorado near the locality of the gigantic *Atlantosaurus montanus*".
+- gilmore1914b, p. 103: "Stegosaurus armatus is the type-species of the genus, and was founded upon a specimen from the Morrison beds near Morrison, Colorado."; p. 104: "Stegosaurus armatus Marsh, Dec., 1877 (No. 1850, Yale University Museum)."
+- galton2010a, p. 189: "The holotype of Stegosaurus armatus, YPM 1850, was found in an extremely hard rock layer at Lake's YPM Saurian Quarry 5 near the base as exposed of the type section for the Morrison Formation north of Morrison, Colorado"; "two incomplete dorsal vertebrae (Fig. 1c, h), a first or second caudal (Fig. 1a), and several blocks containing 17 incomplete articulated caudal vertebrae from the proximal half of the tail"; "a partial proximal right ischium, a partial femoral shaft, and a fragmentary large dermal plate (Fig. 1i, tallest piece 414 mm), the basis for the species name armatus"; "maxillary teeth of the sauropod Diplodocus lacustris (YPM 1922, Marsh 1884; originally referred to Stegosaurus armatus by Marsh 1877, 1880)".
+- galton2010a, p. 196: "Based on the holotype, there are no autapomorphies for the species armatus so, even within the framework of Maidment et al. (2008), Stegosaurus armatus MARSH 1877 is a nomen dubium."
+- galton2010a, p. 187, abstract: "from the Morrison Formation (Late Jurassic) of Morrison, Wyoming, USA"; p. 188, Fig. 1: "from the Morrison Formation (Kimmeridgian–Tithonian) of Wyoming, USA".
+- galton2011a, p. 127: "based on unfigured material (YPM 1850) from Morrison, Wyoming"; "several blocks containing 16 incomplete articulated vertebrae from the proximal half of the tail"; p. 130: "*S. armatus* as defined by the holotype should therefore be considered a nomen dubium".
+- iczn2013a, p. 129: "replacing Stegosaurus armatus Marsh, 1877, the unidentifiable type species"; p. 130, Bouchet voting against: "The technical solution offered by the applicant left the name Stegosaurus armatus in limbo."
+- maidment2008a, p. 377: "HOLOTYPE. YPM 1850, comprising an anterior caudal vertebra (Fig. 7), fragmentary vertebrae, a fragmentary dermal plate and a large number of bone fragments."
+- galton2004b, p. 345, Table 16.1: "S. armatus Marsh, 1877c (including S. ungulatus Marsh, 1879c; S. sulcatus Marsh, 1887; S. duplex Marsh, 1887b; Hypsirhophus seeleyanus Cope, 1879)"; p. 359: "the synonymies given in table 16.1 are tentative".
+- maidment2015a, p. 8: "replacing the former type species, Stegosaurus armatus, with the better known species Stegosaurus stenops".
+
+**Ruled out.**
+- *Valid, with S. stenops and S. ungulatus as its synonyms.* The reading of Maidment and colleagues (2008). It rests on referred material, and their 2015 paper uses *S. stenops*.
+- *Disputed.* No work read after Opinion 2320 uses *S. armatus* as a valid name.
+- *Morrison, Wyoming.* Printed in Galton's (2010) abstract and figure caption and in Galton (2011); Marsh, Gilmore and the body of Galton (2010) give Colorado.
+- *PaleoDB's type data.* Its Kimmeridge Clay and BMNH 46013 belong to *Omosaurus armatus* Owen.
+- *Synonyms on the block.* An undiagnosable name receives none.
+
+**Open.** Carpenter and Galton (2001, pp. 81–85), which first described the holotype, has not been read. Galton (2011) cites an abstract by Mossbrucker and colleagues (2009) for taller mid-caudal neural spines as a possibly diagnostic character; it has not been read.
+
 ## Which synonym blocks are *Diracodon* and *D. laticeps* placed under?
 
 *2026-12-08*
@@ -54,10 +81,13 @@
 
 ## References
 
+- `marsh1877a`: Marsh, O. C. (1877). A new order of extinct Reptilia (Stegosauria) from the Jurassic of the Rocky Mountains. *American Journal of Science* s3-14(84): 513-514. doi:10.2475/ajs.s3-14.84.513
 - `gilmore1914b`: Gilmore, C. W. (1914). Osteology of the armored Dinosauria in the United States National Museum, with special reference to the genus Stegosaurus. *United States National Museum Bulletin* 89: 1-143.
-- `galton2004b`: Galton, P. M.; Upchurch, P. (2004). Stegosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 343-362. University of California Press, Berkeley.
-- `maidment2008a`: Maidment, S. C. R.; Norman, D. B.; Barrett, P. M.; Upchurch, P. (2008). Systematics and phylogeny of Stegosauria (Dinosauria: Ornithischia). *Journal of Systematic Palaeontology* 6(4): 367-407. doi:10.1017/S1477201908002459
-- `galton2011a`: Galton, P. M. (2011). Case 3536. Stegosaurus Marsh, 1877 (Dinosauria, Ornithischia): proposed replacement of the type species with Stegosaurus stenops Marsh, 1887. *Bulletin of Zoological Nomenclature* 68(2): 127-133. doi:10.21805/bzn.v68i2.a14
-- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
 - `galton2010a`: Galton, P. M. (2010). Species of plated dinosaur Stegosaurus (Morrison Formation, Late Jurassic) of western USA: new type species designation needed. *Swiss Journal of Geosciences* 103(2): 187-198. doi:10.1007/s00015-010-0022-4
+- `galton2011a`: Galton, P. M. (2011). Case 3536. Stegosaurus Marsh, 1877 (Dinosauria, Ornithischia): proposed replacement of the type species with Stegosaurus stenops Marsh, 1887. *Bulletin of Zoological Nomenclature* 68(2): 127-133. doi:10.21805/bzn.v68i2.a14
+- `iczn2013a`: International Commission on Zoological Nomenclature (2013). Opinion 2320 (Case 3536). Stegosaurus Marsh, 1877 (Dinosauria, Ornithischia): type species replaced with Stegosaurus stenops Marsh, 1887. *Bulletin of Zoological Nomenclature* 70(2): 129-130.
+- `maidment2008a`: Maidment, S. C. R.; Norman, D. B.; Barrett, P. M.; Upchurch, P. (2008). Systematics and phylogeny of Stegosauria (Dinosauria: Ornithischia). *Journal of Systematic Palaeontology* 6(4): 367-407. doi:10.1017/S1477201908002459
+- `galton2004b`: Galton, P. M.; Upchurch, P. (2004). Stegosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 343-362. University of California Press, Berkeley.
+- `maidment2015a`: Maidment, S. C. R.; Brassey, C.; Barrett, P. M. (2015). The postcranial skeleton of an exceptionally complete individual of the plated dinosaur Stegosaurus stenops (Dinosauria: Thyreophora) from the Upper Jurassic Morrison Formation of Wyoming, U.S.A. *PLOS ONE* 10(10): e0138352. doi:10.1371/journal.pone.0138352
+- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
 - `dalman2014a`: Dalman, S. G. (2014). New data on small theropod dinosaurs from the Upper Jurassic Morrison Formation of Como Bluff, Wyoming, USA. *Volumina Jurassica* 12(2): 181-196.

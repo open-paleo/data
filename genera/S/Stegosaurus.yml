@@ -167,6 +167,47 @@ species:
           ungulatus.
     erected_in: marsh1879a
     described_in: gilmore1914b
+  - name: Stegosaurus armatus
+    etymology: From Latin armatus, meaning "armed".
+    pronunciation:
+      phonetic: ar-MAH-tus
+    status: nomen dubium
+    type_species: false
+    period:
+      name:
+        - Late Jurassic
+      stage:
+        - Kimmeridgian
+        - Tithonian
+    location:
+      country: US
+      region: US-CO
+      formation: Morrison
+      locality: Quarry 5, Morrison
+      notes: Marsh (1877) says only that the first remains were found in
+        Colorado, near the locality of Atlantosaurus montanus. Gilmore (1914)
+        gives the Morrison beds near Morrison, Colorado, and Galton (2010)
+        Lakes's Quarry 5, north of the town. Galton's (2010) abstract and
+        Galton (2011) print "Morrison, Wyoming", which conflicts with the body
+        of the 2010 paper.
+    type_specimen:
+      specimen_id:
+        - YPM 1850
+      specimen_type: holotype
+      institution: YPM
+      material: Two incomplete dorsal vertebrae, a first or second caudal
+        vertebra, an anterior caudal vertebra, blocks holding 17 incomplete
+        articulated vertebrae from the proximal half of the tail, a partial
+        right ischium, a partial femoral shaft and a fragmentary large dermal
+        plate.
+      completeness: fragmentary
+      notes: Marsh (1877) gave no number; Gilmore (1914) lists the type as
+        No. 1850 of the Yale museum. Carpenter and Galton (2001) first
+        described and figured it, as Galton (2010) reports. Galton (2010)
+        counts 17 articulated caudal vertebrae and Galton (2011) 16. The
+        teeth Marsh described with it are those of the sauropod Diplodocus
+        lacustris (YPM 1922).
+    erected_in: marsh1877a
 notable_specimens:
   - nickname: Sophie
     specimen_id:
@@ -185,8 +226,9 @@ notable_specimens:
       - maidment2015a
 references:
   - id: galton2010a
-    notes: Gives Stegosaurus ungulatus as "based upon two syntypes", YPM 1853
-      from Quarry 12 and YPM 1858 from Quarry 11.
+    notes: Gives S. ungulatus as "based upon two syntypes", YPM 1853 and YPM
+      1858. Argues S. armatus is a nomen dubium, itemizes its holotype and
+      gives the large dermal plate as the basis for the name.
   - id: maidment2015a
   - id: marsh1877a
     notes: Erects the genus Stegosaurus and the order Stegosauria on a partial
@@ -203,9 +245,9 @@ references:
       holotype of S. stenops). Establishes the alternating plate arrangement and
       supplies the first detailed osteology of the genus.
   - id: maidment2008a
-    notes: Alpha-level revision of Stegosauria; sinks Hesperosaurus and Wuerhosaurus
-      into Stegosaurus (as S. mjosi and S. homheni). Both synonymies are
-      contested in subsequent literature.
+    notes: Revision of Stegosauria. Keeps S. armatus valid, with S. stenops and
+      S. ungulatus among its synonyms, and sinks Hesperosaurus and
+      Wuerhosaurus into Stegosaurus; later work contests these.
   - id: iczn2013a
     notes: Resolves Case 3536 (Galton, 2011). Sets aside all prior type-species
       fixations under plenary power and designates S. stenops Marsh, 1887
@@ -215,8 +257,12 @@ references:
   - id: marsh1881b
     notes: Erected Diracodon laticeps, later synonymized with Stegosaurus.
   - id: galton2011a
+    notes: The application behind Opinion 2320. Itemizes the S. armatus
+      holotype and argues that the species is a nomen dubium.
   - id: galton2004b
-    notes: Includes Diracodon laticeps in S. stenops.
+    notes: Includes Diracodon laticeps in S. stenops, and S. ungulatus, S.
+      sulcatus, S. duplex and Hypsirhophus seeleyanus in S. armatus, all
+      tentatively.
   - id: galton1990b
     notes: Includes Diracodon laticeps in S. stenops, as Galton (2010, 2011)
       reports.
