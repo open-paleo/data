@@ -1,5 +1,24 @@
 # Phonetic respellings
 
+## Is "-nykus" read with a short or a long vowel?
+
+*2026-12-11*
+
+**Conclusion.** Both, by how the name divides. Where the "n" is drawn into a stressed syllable before it, the ending is `ik-us`: *Mononykus* (`muh-NON-ik-uhs`), *Patagonykus*, *Xiyunykus* and *Bannykus*. Where the stem stands whole and keeps its own stress, the ending carries a stress of its own and is `NY-kus`. This answers the question left open under "How are Greek and Latin elements read?", and [*Bannykus*](../../genera/B/Bannykus.yml) stays `BAN-ik-us`. Governs `pronunciation.phonetic` on [*Albertonykus*](../../genera/A/Albertonykus.yml) (`al-BUHR-toh-NY-kus`), [*Albinykus*](../../genera/A/Albinykus.yml) (`AL-bi-NY-kus`), [*Bonapartenykus*](../../genera/B/Bonapartenykus.yml) (`BOH-nuh-PAR-tuh-NY-kus`), [*Boreonykus*](../../genera/B/Boreonykus.yml) (`BOR-ee-o-NY-kus`), [*Ceratonykus*](../../genera/C/Ceratonykus.yml) (`SEH-ruh-toh-NY-kus`), [*Jaculinykus*](../../genera/J/Jaculinykus.yml) (`JAK-yoo-li-NY-kus`), [*Linhenykus*](../../genera/L/Linhenykus.yml) (`LIN-huh-NY-kus`), [*Qiupanykus*](../../genera/Q/Qiupanykus.yml) (`chee-OO-pah-NY-kus`), [*Shishugounykus*](../../genera/S/Shishugounykus.yml) (`shih-shoo-GOH-NY-kus`) and [*Xixianykus*](../../genera/X/Xixianykus.yml) (`shee-SHYAH-NY-kus`). The division describes how the names are read in English. It is not the Latin stress rule, which gives the short vowel throughout, and it rests on no cited source.
+
+**Evidence.**
+- The `ipa` on *Qiupanykus*, /ˌtɕʰuˈpaːˈnɑ͡ikəs/, has the long vowel and a stress on the ending.
+- The `ipa` on *Mononykus*, /məˈnɒnɪkəs/, has the short vowel and the stress on "non".
+- Of the 14 values on 2026-12-10, the four short ones all had the "n" in a stressed syllable before the ending. The ten long ones spelled the ending four ways: `NY-kus`, `NYE-kuss`, `NI-kuss` and `EYE-kus`.
+
+**Ruled out.**
+- *The short vowel in all 14.* The Latin reading. It moves the stress onto the last syllable of a stem that English stresses elsewhere, as "lin-HUH-nik-us" for *Linhenykus* and "al-buhr-TON-ik-us" for *Albertonykus*.
+- *The long vowel in all 14.* Contradicts the `ipa` on *Mononykus*.
+- *`EYE-kus` for* Jaculinykus*.* Drops the "n" of the ending.
+- *`NI-kuss` for* Bonapartenykus*.* Under the vowel key `NI` is the vowel of "sit".
+
+**Open.** *Nemegtonykus* has no value. *Qiupanykus* and *Qiupalong* give "Qiu" two syllables, where pinyin has one. No describing paper was read whole for a stated pronunciation, and no recording was heard.
+
 ## Which language decides how a stem taken from a place, a people or a deity is read?
 
 *2026-12-11*
