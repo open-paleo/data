@@ -1105,12 +1105,15 @@ export function checkSynonymIntegrity(context: ValidationContext): void
     } = context;
 
     /**
-     * Validates an array of synonym entries against the controlled vocabulary.
+     * Validates an array of synonym entries against the controlled vocabulary,
+     * and checks that each name is listed at its own level: a genus name on
+     * the genus, a species name on the species it sinks into.
      * @param synonyms - The synonym entries to validate.
      * @param filePath - The file path for error reporting.
      * @param context - A label like "genus" or "species 'T. rex'" for error messages.
+     * @param level - The level of the list the entries are in.
      */
-    function validateSynonyms(synonyms: Array<Record<string, unknown>>, filePath: string, context: string): void
+    function validateSynonyms(synonyms: Array<Record<string, unknown>>, filePath: string, context: string, level: "genus" | "species" | "clade"): void
     {
         for (const synonym of synonyms)
         {
@@ -1120,6 +1123,25 @@ export function checkSynonymIntegrity(context: ValidationContext): void
                     "Synonym integrity",
                     filePath,
                     `${context}: synonym entry missing required 'name' field`);
+            }
+            else
+            {
+                const wordCount = synonym.name.trim().split(/\s+/).length;
+
+                if (level === "genus" && wordCount > 1)
+                {
+                    checkError(
+                        "Synonym integrity",
+                        filePath,
+                        `${context}: synonym '${synonym.name}' is a species name; list it in the synonyms of the species it sinks into`);
+                }
+                else if (level === "species" && wordCount === 1)
+                {
+                    checkError(
+                        "Synonym integrity",
+                        filePath,
+                        `${context}: synonym '${synonym.name}' is a genus name; list it in the genus's synonyms`);
+                }
             }
 
             if (!synonym.type || typeof synonym.type !== "string")
@@ -1151,6 +1173,7 @@ export function checkSynonymIntegrity(context: ValidationContext): void
             validateSynonyms(
                 doc.synonyms as Array<Record<string, unknown>>,
                 filePath,
+                "genus",
                 "genus");
         }
 
@@ -1163,7 +1186,8 @@ export function checkSynonymIntegrity(context: ValidationContext): void
                     validateSynonyms(
                         species.synonyms as Array<Record<string, unknown>>,
                         filePath,
-                        `species '${species.name ?? "?"}'`);
+                        `species '${species.name ?? "?"}'`,
+                        "species");
                 }
             }
         }
@@ -1176,6 +1200,7 @@ export function checkSynonymIntegrity(context: ValidationContext): void
             validateSynonyms(
                 doc.synonyms as Array<Record<string, unknown>>,
                 filePath,
+                "clade",
                 "clade");
         }
     }
