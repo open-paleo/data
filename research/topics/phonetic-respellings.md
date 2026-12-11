@@ -1,5 +1,20 @@
 # Phonetic respellings
 
+## Does a final unstressed "o" follow the same spelling?
+
+*2026-12-11*
+
+**Conclusion.** Yes, `o`, except where the describing paper states the pronunciation. Governs `pronunciation.phonetic` on [*Ligabueino*](../../genera/L/Ligabueino.yml) (`LEE-gah-BOO-ay-EE-no`), [*Pantydraco*](../../genera/P/Pantydraco.yml) (`PANT-ee-DRAY-ko`) and [*Hippodraco*](../../genera/H/Hippodraco.yml) (`hip-o-DRAH-ko`), which also takes the `ko` the other "-draco" values have. [*Oksoko*](../../genera/O/Oksoko.yml) keeps `OAK-soak-oh`, the syllables its describing paper gives (see [methods](../methods.md)).
+
+**Evidence.**
+- Seven values ended in an unstressed "o" on 2026-12-11: four spelled `o` or `co` and three `oh`.
+- funston2020a, p. 2, Results: "Oak-soak-oh", as quoted in the methods rule on stress.
+
+**Ruled out.**
+- *`OAK-soak-o` for* Oksoko*.* A pronunciation the describing paper states decides the syllables.
+
+**Open.** *Pantydraco* has `DRAY` where the three other "-draco" values have `DRAH`; its `ipa`, /ˌpæntɪˈdreɪkoʊ/, has /eɪ/.
+
 ## What do the genera with these endings and no value take?
 
 *2026-12-11*
@@ -244,6 +259,7 @@
 
 ## References
 
+- `funston2020a`: Funston, G. F.; Chinzorig, T.; Tsogtbaatar, K.; Kobayashi, Y.; Sullivan, C.; Currie, P. J. (2020). A new two-fingered dinosaur sheds light on the radiation of Oviraptorosauria. *Royal Society Open Science* 7(10): 201184. doi:10.1098/rsos.201184
 - `gates2018a`: Gates, T. A.; Tsogtbaatar, K.; Zanno, L. E.; Chinzorig, T.; Watabe, M. (2018). A new iguanodontian (Dinosauria: Ornithopoda) from the Early Cretaceous of Mongolia. *PeerJ* 6: e5300. doi:10.7717/peerj.5300
 - `benton2000c`: Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N. (2000). Mongolian place names and stratigraphic terms. In *The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)*, pp. xxii-xxviii. Cambridge University Press, Cambridge.
 - `langer2014a`: Langer, M. C.; Rincón, A. D.; Ramezani, J.; Solórzano, A.; Rauhut, O. W. M. (2014). New dinosaur (Theropoda, stem-Averostra) from the earliest Jurassic of the La Quinta formation, Venezuelan Andes. *Royal Society Open Science* 1(2). doi:10.1098/rsos.140184
