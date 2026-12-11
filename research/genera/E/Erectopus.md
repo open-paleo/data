@@ -1,5 +1,18 @@
 # *Erectopus*
 
+## Is *Megalosaurus superbus* listed among the synonyms of *Erectopus superbus*?
+
+*2026-12-10*
+
+**Conclusion.** Supersedes the 2026-10-28 entry in part: no. *Megalosaurus superbus* is the species' original combination, which `erected_as` records, and CONTRIBUTING keeps an original combination out of `synonyms`. The rest of that entry stands. Governs `erected_as: Megalosaurus superbus` and the one synonym, *Erectopus sauvagei*, on [*Erectopus superbus*](../../../genera/E/Erectopus.yml).
+
+**Evidence.** None beyond the 2026-10-28 entry.
+
+**Ruled out.**
+- *Listing it as a `reassigned` synonym as well.* The binomial would be recorded twice on one species.
+
+**Open.** Nothing.
+
 ## On what did Huene found *Erectopus sauvagei*?
 
 *2026-10-28*

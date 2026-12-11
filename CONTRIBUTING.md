@@ -233,6 +233,11 @@ Synonyms are listed on the taxon they sink into:
 - **`synonyms` lists names that sink into this taxon, never the reverse.** A
   paper that sinks this taxon into another is evidence for its `status` and
   `dispute`.
+- **The original combination goes in `erected_as`, not in `synonyms`.** A
+  species named in another genus records that binomial once, in `erected_as`.
+  Any other combination the species has carried is a species synonym typed
+  `reassigned`: *Hanssuesia sternbergi*, named as *Troodon sternbergi*, lists
+  only *Stegoceras sternbergi*.
 
 ## Neutrality and Good Faith
 

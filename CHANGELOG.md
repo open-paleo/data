@@ -276,6 +276,13 @@ below, and becomes 1.0.0 when this release is cut.
   dataset. A consumer that tests for the old value must test for the new
   one; the old value is no longer emitted or accepted. Output schema
   0.3.5 → 0.4.0.
+- A species' original combination is given by `erected_as` alone and is no
+  longer repeated in its `synonyms`. 41 species had listed it there as well,
+  38 typed `reassigned` and 3 `preoccupied`; those entries are removed. A
+  consumer resolving a former name must read `erected_as` together with
+  `synonyms`, which still lists any other combination the species has
+  carried, typed `reassigned`. Validation rejects a species synonym that
+  repeats `erected_as`. The output schema is unchanged.
 
 ### Removed
 - `dispute.history`, the dated log on genus and clade `dispute` blocks. Its

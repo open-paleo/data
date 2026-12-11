@@ -1,5 +1,18 @@
 # *Stygivenator*
 
+## Where does the record give Paul's spelling *molnaris*?
+
+*2026-12-10*
+
+**Conclusion.** Supersedes the 2026-10-04 entry in part: in `erected_as`, not in a synonym. *Aublysodon molnaris* is the species' original combination, and CONTRIBUTING keeps an original combination out of `synonyms`; `erected_as` gives the binomial as Paul (1988) printed it. The specimen number in that entry stands. Governs `erected_as: Aublysodon molnaris` on [*Stygivenator molnari*](../../../genera/S/Stygivenator.yml).
+
+**Evidence.** None beyond the 2026-10-04 entry.
+
+**Ruled out.**
+- *Listing* Aublysodon molnaris *as a `reassigned` synonym as well.* The binomial would be recorded twice on one species.
+
+**Open.** Nothing.
+
 ## What is the number of the Jordan theropod (Aublysodon molnaris), and how did Paul spell the name?
 
 *2026-10-04*

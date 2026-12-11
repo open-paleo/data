@@ -1107,13 +1107,16 @@ export function checkSynonymIntegrity(context: ValidationContext): void
     /**
      * Validates an array of synonym entries against the controlled vocabulary,
      * and checks that each name is listed at its own level: a genus name on
-     * the genus, a species name on the species it sinks into.
+     * the genus, a species name on the species it sinks into. A species'
+     * original combination is recorded in `erected_as` alone, so it may not
+     * be listed again as a synonym.
      * @param synonyms - The synonym entries to validate.
      * @param filePath - The file path for error reporting.
      * @param context - A label like "genus" or "species 'T. rex'" for error messages.
      * @param level - The level of the list the entries are in.
+     * @param erectedAs - The species' `erected_as`, when the list is a species' and it has one.
      */
-    function validateSynonyms(synonyms: Array<Record<string, unknown>>, filePath: string, context: string, level: "genus" | "species" | "clade"): void
+    function validateSynonyms(synonyms: Array<Record<string, unknown>>, filePath: string, context: string, level: "genus" | "species" | "clade", erectedAs?: string): void
     {
         for (const synonym of synonyms)
         {
@@ -1141,6 +1144,13 @@ export function checkSynonymIntegrity(context: ValidationContext): void
                         "Synonym integrity",
                         filePath,
                         `${context}: synonym '${synonym.name}' is a genus name; list it in the genus's synonyms`);
+                }
+                else if (erectedAs !== undefined && synonym.name.trim() === erectedAs.trim())
+                {
+                    checkError(
+                        "Synonym integrity",
+                        filePath,
+                        `${context}: synonym '${synonym.name}' is the original combination, which 'erected_as' already records; remove it from synonyms`);
                 }
             }
 
@@ -1187,7 +1197,8 @@ export function checkSynonymIntegrity(context: ValidationContext): void
                         species.synonyms as Array<Record<string, unknown>>,
                         filePath,
                         `species '${species.name ?? "?"}'`,
-                        "species");
+                        "species",
+                        typeof species.erected_as === "string" ? species.erected_as : undefined);
                 }
             }
         }
