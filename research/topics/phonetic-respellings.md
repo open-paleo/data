@@ -1,5 +1,23 @@
 # Phonetic respellings
 
+## Do the remaining "-ceratops" values take `SEH-ruh-tops`?
+
+*2026-12-11*
+
+**Conclusion.** Yes, all 22, and every "-ceratops" value now ends that way. Only the ending was respelled; the stress did not move, and stems were left as they were. [*Albertavenator*](../../genera/A/Albertavenator.yml) takes `al-BUHR-tuh`, the spelling the other "Alberta-" values have, and [*Albertosaurus*](../../genera/A/Albertosaurus.yml) keeps `al-BUHR-to-SOR-us`. Governs `pronunciation.phonetic` on those two and on [*Anchiceratops*](../../genera/A/Anchiceratops.yml) (`ANG-kee-SEH-ruh-tops`), [*Archaeoceratops*](../../genera/A/Archaeoceratops.yml) (`AHR-kee-o-SEH-ruh-tops`), [*Arrhinoceratops*](../../genera/A/Arrhinoceratops.yml) (`a-RIEN-o-SEH-ruh-tops`), [*Asiaceratops*](../../genera/A/Asiaceratops.yml) (`AY-zha-SEH-ruh-tops`), [*Avaceratops*](../../genera/A/Avaceratops.yml) (`AY-va-SEH-ruh-tops`), [*Bagaceratops*](../../genera/B/Bagaceratops.yml) (`BAH-gah-SEH-ruh-tops`), [*Brachyceratops*](../../genera/B/Brachyceratops.yml) (`BRAK-i-SEH-ruh-tops`), [*Breviceratops*](../../genera/B/Breviceratops.yml) (`BREV-i-SEH-ruh-tops`), [*Diabloceratops*](../../genera/D/Diabloceratops.yml) (`dy-AB-loh-SEH-ruh-tops`), [*Graciliceratops*](../../genera/G/Graciliceratops.yml) (`GRAS-i-li-SEH-ruh-tops`), [*Judiceratops*](../../genera/J/Judiceratops.yml) (`JOO-dee-SEH-ruh-tops`), [*Koreaceratops*](../../genera/K/Koreaceratops.yml) (`ko-REE-uh-SEH-ruh-tops`), [*Kulceratops*](../../genera/K/Kulceratops.yml) (`kool-SEH-ruh-tops`), [*Leptoceratops*](../../genera/L/Leptoceratops.yml) (`LEP-to-SEH-ruh-tops`), [*Montanoceratops*](../../genera/M/Montanoceratops.yml) (`mon-TAN-o-SEH-ruh-tops`), [*Pentaceratops*](../../genera/P/Pentaceratops.yml) (`PEN-ta-SEH-ruh-tops`), [*Protoceratops*](../../genera/P/Protoceratops.yml) (`PROH-toh-SEH-ruh-tops`), [*Sierraceratops*](../../genera/S/Sierraceratops.yml) (`see-EH-ruh-SEH-ruh-tops`), [*Triceratops*](../../genera/T/Triceratops.yml) (`try-SEH-ruh-tops`), [*Turanoceratops*](../../genera/T/Turanoceratops.yml) (`too-RAHN-o-SEH-ruh-tops`), [*Udanoceratops*](../../genera/U/Udanoceratops.yml) (`oo-DAHN-o-SEH-ruh-tops`) and [*Zuniceratops*](../../genera/Z/Zuniceratops.yml) (`ZOO-nee-SEH-ruh-tops`).
+
+**Evidence.**
+- All eight "-ceratops" records with an `ipa` end /ˈsɛrətɒps/, among them *Triceratops*, /traɪˈsɛrətɒps/.
+- Of the 314 "-osaurus" genera with a value on 2026-12-11, 224 spelled the linking vowel `o`, 51 `oh` and 22 `uh`.
+
+**Ruled out.**
+- *`SER-a-tops`.* Under the vowel key `a` is the vowel of "cat", where the `ipa` values have /ə/.
+- *`SERR-uh-tops`.* The same sounds in another spelling.
+- *`SAYR-a-tops`.* The vowel of "bay", against the `ipa` values.
+- *`al-BUHR-toh-SOR-us` for* Albertosaurus*.* Matches *Albertonykus* but sets the value apart from the 224 with `o`; its `ipa` has /ə/ there, which neither spelling gives.
+
+**Open.** *Bainoceratops* and *Tatankaceratops* have no value. One spelling for the linking vowel before "-saurus", and `SOR-us` against `SOR-uhs`. The stems of these values were not reviewed. No describing paper was read whole for a stated pronunciation, and no recording was heard.
+
 ## How are "-raptor" and "-venator" respelled?
 
 *2026-12-11*
