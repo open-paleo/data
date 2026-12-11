@@ -1,5 +1,35 @@
 # Phonetic respellings
 
+## How are the stems of the "-raptor", "-venator" and "-ceratops" values read?
+
+*2026-12-11*
+
+**Conclusion.** By the entries below on origin language, pinyin, and Greek and Latin elements, with a shared stem spelled the same in every value. The earlier entries on these endings changed only the endings; this one supersedes the stems they list for the records here. No describing paper was read for any of these, and the stems rest on no cited source. Governs `pronunciation.phonetic` on the records listed under each heading, and `pronunciation.ipa` on *Variraptor* (/ˌværɪˈræptər/).
+
+Stress restored to the ending: [*Gigantoraptor*](../../genera/G/Gigantoraptor.yml) (`ji-GAN-to-RAP-tor`), [*Joaquinraptor*](../../genera/J/Joaquinraptor.yml) (`wah-KEEN-RAP-tor`) and [*Variraptor*](../../genera/V/Variraptor.yml) (`VARR-i-RAP-tor`). The `ipa` on *Variraptor* marked no stress on the ending and is rewritten to match; it has no source.
+
+Stress marked on the stem: [*Martharaptor*](../../genera/M/Martharaptor.yml) (`MAR-thuh-RAP-tor`), [*Megaraptor*](../../genera/M/Megaraptor.yml) (`MEG-uh-RAP-tor`), [*Concavenator*](../../genera/C/Concavenator.yml) (`KON-kuh-veh-NAY-tor`), [*Nedoceratops*](../../genera/N/Nedoceratops.yml) (`NED-o-SEH-ruh-tops`) and [*Notoceratops*](../../genera/N/Notoceratops.yml) (`NOT-o-SEH-ruh-tops`).
+
+Spanish: [*Ojoceratops*](../../genera/O/Ojoceratops.yml) (`OH-ho-SEH-ruh-tops`) and [*Ojoraptorsaurus*](../../genera/O/Ojoraptorsaurus.yml) (`OH-ho-RAP-tor-SOR-us`) take "h" for the "j" of Ojo. [*Neuquenraptor*](../../genera/N/Neuquenraptor.yml) (`neh-oo-KEN-RAP-tor`) and [*Neuquensaurus*](../../genera/N/Neuquensaurus.yml) (`neh-oo-KEN-SOR-us`) take the stress of Neuquén, on the last syllable.
+
+Pinyin: [*Changyuraptor*](../../genera/C/Changyuraptor.yml) (`CHAHNG-yoo-RAP-tor`), [*Xinjiangovenator*](../../genera/X/Xinjiangovenator.yml) (`SHEEN-JYAHNG-o-veh-NAY-tor`), [*Xinjiangtitan*](../../genera/X/Xinjiangtitan.yml) (`SHEEN-JYAHNG-TIE-tan`), [*Xuanhuaceratops*](../../genera/X/Xuanhuaceratops.yml) (`SHWEN-HWAH-SEH-ruh-tops`), [*Hualianceratops*](../../genera/H/Hualianceratops.yml) (`HWAH-lyen-SEH-ruh-tops`), [*Zhuchengceratops*](../../genera/Z/Zhuchengceratops.yml) (`JOO-chuhng-SEH-ruh-tops`), [*Zhuchengtyrannus*](../../genera/Z/Zhuchengtyrannus.yml) (`JOO-chuhng-tie-RAN-us`), [*Zhuchengtitan*](../../genera/Z/Zhuchengtitan.yml) (`JOO-chuhng-TIE-tuhn`), [*Liaoningotitan*](../../genera/L/Liaoningotitan.yml) (`LYOW-ning-o-TIE-tuhn`), [*Liaoningvenator*](../../genera/L/Liaoningvenator.yml) (`LYOW-ning-veh-NAY-tor`), [*Qiupanykus*](../../genera/Q/Qiupanykus.yml) (`chyoo-PAH-NY-kus`) and [*Qiupalong*](../../genera/Q/Qiupalong.yml) (`chyoo-PAH-long`). "Jiang", "lian", "liao" and "qiu" are each one syllable. The capitals on the two "Qiupa-" values follow their `ipa`, which stresses "pa".
+
+Greek, Latin and English: [*Acheroraptor*](../../genera/A/Acheroraptor.yml) (`AK-uh-ro-RAP-tor`), [*Taurovenator*](../../genera/T/Taurovenator.yml) (`TOR-o-veh-NAY-tor`), [*Furcatoceratops*](../../genera/F/Furcatoceratops.yml) (`fur-KAY-to-SEH-ruh-tops`), [*Australovenator*](../../genera/A/Australovenator.yml) (`aw-STRAY-lo-veh-NAY-tor`), [*Australodocus*](../../genera/A/Australodocus.yml) (`aw-STRAY-lo-DOH-kus`), [*Asiaceratops*](../../genera/A/Asiaceratops.yml) (`AY-zhuh-SEH-ruh-tops`), [*Juravenator*](../../genera/J/Juravenator.yml) (`JOO-ruh-veh-NAY-tor`) and [*Lokiceratops*](../../genera/L/Lokiceratops.yml) (`LOH-kee-SEH-ruh-tops`).
+
+**Evidence.**
+- Sibling values as they stood on 2026-12-11: `NOT-o` on *Notocolossus* and *Notohypsilophodon*; `aw-STRAY-lo` on *Australotitan*; `SHWEN` on *Xuanhanosaurus*; `HWAH` on nine "Hua-" values; `chahng` on three other "Chang-" values; `JYAHNG` on *Kaijiangosaurus* and *Tuojiangosaurus*; `LYOW` on *Liaoningosaurus* and *Liaoceratops*; `ho` on *Navajoceratops*.
+- The `ipa` on *Qiupanykus*, /ˌtɕʰuˈpaːˈnɑ͡ikəs/, and on *Qiupalong*, /ˌtɕʰuˈpaːloŋ/.
+
+**Ruled out.**
+- *`ah-SHEH-ro` for* Acheroraptor*.* "Sh" for a Greek "ch".
+- *`JYAHNG` for "Chang-", `schwan-ha` for "Xuanhua-", `WAH` for "Hua-", `chang` for "cheng".* None is the pinyin syllable.
+- *`JEE-yon-go`, `lee-YOW` and `chee-OO`.* Each splits one pinyin syllable into two.
+- *`NEW-kin` and `nayoo-ken` for "Neuquen-".* Two spellings of one stem, neither with the Spanish stress.
+- *`YOO-rah` for* Juravenator*.* The German reading; the English one was taken because "Jura" is also the English term and *Juratyrant* has `joo`.
+- *`fuh-KAH-to` for* Furcatoceratops*.* It drops the "r" of "furcatus".
+
+**Open.** `chuhng` for "cheng" could be spelled `chung`. `KAY` in *Furcatoceratops* is the English reading of "furcate"; a Latin reading gives `KAH`. Stems of values with other endings have not been reviewed.
+
 ## Does a final unstressed "o" follow the same spelling?
 
 *2026-12-11*
