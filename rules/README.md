@@ -1,17 +1,19 @@
 # Rules
 
-The rules that decide what records say, one file per subject. Read the file for each subject you are working on before you set a value.
+The files in this folder outline the rules we use to make sure we always arrive at a consistent set of facts when reading the literature. These rules govern how we populate values such as the dating of rock units, the taxonomic placement of genera, and the place a type specimen was found. Before you change a record, please read the rules for the values you're changing, as outlined below:
 
-| Subject | File |
+| If you're working on | Read |
 |---|---|
-| Ages of units and species | [ages.md](ages.md) |
-| What each kind of source can support | [evidence.md](evidence.md) |
-| Every other subject, until its rules move here | [CONTRIBUTING.md](../CONTRIBUTING.md) and [research/methods.md](../research/methods.md) |
+| The age of a rock unit or a species | [ages.md](ages.md) |
+| How far you can rely on a thesis, a personal communication, a reference work, an edited book or a misprint | [evidence.md](evidence.md) |
+| Anything else | [CONTRIBUTING.md](../CONTRIBUTING.md) and [research/methods.md](../research/methods.md). We're moving those rules here one subject at a time. |
 
-## How a rule is written
+## How to write and change a rule
 
-- State each rule once. Other files link to the rule and do not repeat it.
-- Edit a rule in place, so that the text is always current. Git keeps the history.
-- Where a case showed that the rule was needed, name the case in one sentence and link its research note. The reasoning about that record stays in the note.
-- Repeat the noun rather than write "it", "they", "this", "that" or "one" wherever more than one noun could be meant. Put alternatives in a list, not in a sentence joined by semicolons.
-- Propose a change to a rule, and list the records the change affects, before editing.
+- Write each rule once. Everywhere else, link to it.
+- When a rule changes, edit it where it is, so the file always gives the current rule. Git keeps the history.
+- Write for someone new to the project. Use "we" and "you", define a term before you use it, and give the reason for a rule when the reason isn't obvious.
+- If a particular record showed us that we needed the rule, describe what happened in a sentence and link the record's research note. The full reasoning about that record stays in its note.
+- Use "it" or "they" when only one noun could be meant. If two could be meant, rewrite the sentence.
+- Put alternatives in a list. Don't string them together with semicolons.
+- Before you change what a rule requires, propose the change and list the records it would affect.

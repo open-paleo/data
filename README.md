@@ -108,7 +108,7 @@ open-paleo/
   references/               # Canonical reference store (references/<letter>/<key>.yml)
   stratigraphy/             # Registry of lithostratigraphic units (stratigraphy/<letter>/<unit>.yml)
   research/                 # Research notes: the reasoning behind record values
-  rules/                    # The rules that decide record values
+  rules/                    # Rules for reading the literature consistently (ages, evidence)
   schemas/                  # JSON Schema source describing the built dataset
   dist/                     # Built outputs (JSON, YAML, JSON Schema, Newick, NEXUS, BibTeX; typed bindings under dist/bindings/)
   docs/                     # Versioning and stability policy
