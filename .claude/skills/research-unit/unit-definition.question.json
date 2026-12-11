@@ -1,0 +1,176 @@
+{
+  "name": "unit-definition",
+  "version": 2,
+  "system": "You read one scientific paper, supplied in full as the user message, and report what it prints. You have no tools. Answer only from the text supplied. Never use outside knowledge about the rock unit, and never judge whether an age is right.",
+  "prompt": "The text after the line of equals signs is one complete paper, converted from PDF. Conversion leaves defects: words hyphenated across lines, running heads, misread letters, and sometimes parts of neighboring articles. A marker of the form {{page_marker}} starts PDF page N. An image of a PDF page may be attached after the text; report what a figure on it shows about the unit's names, parts or boundaries as acts too, with read_from_image true and a description beginning \"FIGURE:\" in quote.\n\nRock unit: {{subject.name}}\nOther names it may be printed under: {{subject.variants}}\nIt may also appear with a rank word (Formation, Shale, Sandstone, Group, Member), in another language, or abbreviated.\n{{context}}\nReport every place where the paper states what rocks this unit consists of, or changes that. Read to the end of the paper before answering. Report an act whether or not the sentence gives an age. Report acts the paper performs itself and acts it attributes to earlier workers; by_this_paper tells them apart. When one sentence performs two acts (it names a part and moves rocks into the unit), report it once, under the kind that changes which rocks the unit contains, and name the other act in also_kinds.\n\nThe kinds of act:\n- names_unit: the unit is named or formally defined.\n- names_part: a member, bed, tongue or other part of the unit is named or defined.\n- renames: a name is replaced by another for the same rocks.\n- moves_in: rocks that were in another unit, or in no unit, are placed in this unit.\n- moves_out: rocks that were in this unit are placed in another unit.\n- changes_rank: the unit or a part is raised or lowered in rank, or assigned to a different group or formation.\n- abandons: a name is abandoned or restricted.\n- designates_section: a type section, reference section or type locality is designated.\n- assigns_locality: the paper states that a named locality, quarry, measured section, well, or named bed belongs to this unit or to a named part of it, without changing anything. Report it only when the sentence names the place or bed. Do not report general statements of where the unit crops out, how thick it is, or what it is made of.\n\nFor each act give:\n- quote: the sentence or sentences that state it, copied exactly as printed, with no ellipsis and no corrections.\n- pdf_page: the N of the page marker that precedes the quote, or null.\n- kind: one of the kinds above.\n- also_kinds: any other kinds the same sentence performs. Empty if none.\n- by_this_paper: true if this paper performs the act (\"here named\", \"we assign\", \"is proposed\"); false if it reports an earlier worker's act.\n- cited_works: for an earlier worker's act, every work the paper credits with it or cites for it in the quote. Empty for an act the paper performs itself with no citation. For each give:\n  - citation_as_printed: the citation as it stands in the text.\n  - reference_entry: that work's entry in the paper's reference list, copied exactly as printed, or null if the list has no entry for it. Do not compose an entry from memory.\n- rocks: the rocks concerned, in the paper's words.\n- name_before: the name or names the rocks had before the act, as printed, or null.\n- name_after: the name or names after the act, as printed, or null.\n- read_from_image: true only when the act describes an attached page image. Otherwise false.\n- localities: named localities, sections, wells or map areas the paper ties the act to. Empty if none.\n\nAlso give:\n- names_for_unit_and_parts: every name the paper uses for the unit, for any part of it, and for rocks it places in or removes from it, each once, as printed.\n- parts_in_order: if the paper lists the unit's parts in stratigraphic order, the list from lowest to highest, as printed; otherwise empty.\n- acts_in_figures_not_in_text: figures or charts that show the unit's names, parts or boundaries (a nomenclature chart, a correlation chart, a column) and that you cannot read from the text. Give the figure number and page.\n- defects_in_copy: defects that may have hidden an act.\n\nIf the paper never mentions the unit, set unit_mentioned to false and return no acts.\n\n====================\n{{paper}}",
+  "context_intro": "Other papers place the following rocks in this unit or remove them from it. This paper may print them under a different unit name:",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "unit_mentioned",
+      "statements",
+      "names_for_unit_and_parts",
+      "parts_in_order",
+      "defects_in_copy",
+      "acts_in_figures_not_in_text"
+    ],
+    "properties": {
+      "unit_mentioned": {
+        "type": "boolean"
+      },
+      "statements": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "quote",
+            "pdf_page",
+            "kind",
+            "by_this_paper",
+            "rocks",
+            "name_before",
+            "name_after",
+            "localities",
+            "also_kinds",
+            "cited_works",
+            "read_from_image"
+          ],
+          "properties": {
+            "quote": {
+              "type": "string"
+            },
+            "pdf_page": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "names_unit",
+                "names_part",
+                "renames",
+                "moves_in",
+                "moves_out",
+                "changes_rank",
+                "abandons",
+                "designates_section",
+                "assigns_locality"
+              ]
+            },
+            "by_this_paper": {
+              "type": "boolean"
+            },
+            "rocks": {
+              "type": "string"
+            },
+            "name_before": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "name_after": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "localities": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "also_kinds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "names_unit",
+                  "names_part",
+                  "renames",
+                  "moves_in",
+                  "moves_out",
+                  "changes_rank",
+                  "abandons",
+                  "designates_section",
+                  "assigns_locality"
+                ]
+              }
+            },
+            "cited_works": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "citation_as_printed",
+                  "reference_entry"
+                ],
+                "properties": {
+                  "citation_as_printed": {
+                    "type": "string"
+                  },
+                  "reference_entry": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            },
+            "read_from_image": {
+              "type": "boolean"
+            }
+          }
+        }
+      },
+      "names_for_unit_and_parts": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "parts_in_order": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "defects_in_copy": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "acts_in_figures_not_in_text": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "quote_fields": [
+    "statements[].quote"
+  ],
+  "page_field": "pdf_page",
+  "union_fields": [
+    "localities",
+    "also_kinds",
+    "cited_works"
+  ],
+  "reference_fields": [
+    "statements[].cited_works[].reference_entry"
+  ],
+  "citation_fields": [
+    "statements[].cited_works[].citation_as_printed"
+  ],
+  "image_field": "read_from_image",
+  "figure_field": "acts_in_figures_not_in_text"
+}

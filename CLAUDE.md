@@ -107,6 +107,21 @@ and style guide are in [`research/README.md`](research/README.md).
   `research/README.md`). Corrections to locators, citation form
   and transcription are made in place (see `research/README.md`).
 
+## Reading Papers
+
+**Never establish what a paper contains by searching it.** A search hit shows that a paper is worth reading. It doesn't show what the paper states, and it can't show that a paper doesn't state something.
+
+The corpus provides commands for this. Run them as `"${OPEN_PALEO_CORPUS:-../corpus}/.runtime/venv/bin/corpus"`.
+
+- **Find** papers with `corpus find`. Its output is a reading list.
+- **Read** a paper with `corpus extract run`, which gives a model the whole paper and one fixed question, and stores the answer. Use the stored extraction if one is current.
+- **Check** the text around a statement with `corpus quote check --context`.
+- Don't read, grep or cat files under the corpus's `markdown/` folder, and don't write into the corpus. Its commands do both.
+
+Skills named `research-*` hold the procedure for one kind of question. To work out the age of a rock unit, use `research-unit`. At a natural stopping point, ask the user whether to have the corpus session commit new extractions.
+
+The `intake-genus`, `intake-species`, `update-genus` and `triage-papers` skills still read corpus files directly. Follow them as written until each is converted.
+
 ## Build & Verify
 
 ```

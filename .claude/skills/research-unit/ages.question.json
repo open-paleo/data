@@ -1,0 +1,211 @@
+{
+  "name": "ages",
+  "version": 4,
+  "system": "You read one scientific paper, supplied in full as the user message, and report what it prints. You have no tools. Answer only from the text supplied. Never use outside knowledge about the rock unit, and never judge whether an age is right.",
+  "prompt": "The text after the line of equals signs is one complete paper, converted from PDF. Conversion leaves defects: words hyphenated across lines, running heads, misread letters, and sometimes parts of neighboring articles. A marker of the form {{page_marker}} starts PDF page N.\n\nRock unit: {{subject.name}}\nOther names it may be printed under: {{subject.variants}}\nIt may also appear with a rank word (Formation, Shale, Sandstone, Group, Member), in another language, or abbreviated.\n{{context}}\nReport every sentence, table row or caption in the paper that gives, implies or limits the geological age of this unit, or of any named part, member, bed, locality or section of it. Include the abstract, captions, tables, the systematic section and passing mentions. Include statements that give only an epoch or period, numerical dates, maximum or minimum ages, and statements of what earlier workers thought. Read to the end of the paper before answering.\n\nDo not report:\n- a sentence that contains no age;\n- an age word used only to describe something else, when the sentence does not date the unit's rocks (\"these Cretaceous turtles\", a key-word line, the paper's title as a running head);\n- the single measurements behind a date (rows for one crystal or one analysis), when the paper states the resulting date. Report the resulting date, and the row that gives the mean;\n- the age of another unit, unless the paper states that unit's position against this one (it lies above, below, beside or within it, or passes into it) in the same passage. When you do report one, name the other unit and the stated position in subject_as_printed.\n\nFor each statement give:\n- quote: the sentence, clause or table row, copied exactly as printed in the text supplied, with no ellipsis and no corrections. Include the citation if one is printed with it. If the paper is supplied as a translation followed by its original-language text, quote the original-language text.\n- quote_in_english: an English translation if the quote is not in English, otherwise null.\n- pdf_page: the N of the page marker that precedes the quote, or null if there is none.\n- section: where it appears (abstract, introduction, geological setting, systematic paleontology, discussion, table, figure caption, ...).\n- age_as_printed: the age in the paper's words.\n- subject_as_printed: what the paper gives that age to, in the paper's words (the unit, a member, a locality, a bed, several units together, an overlying unit, ...).\n- hedge_words: words such as probably, possibly, may, ?, tentatively, printed with the age.\n- cited_works: every work cited inside the quoted sentence, and every work cited in the sentence before or after when that sentence is about the same age. Empty if none. For each give:\n  - citation_as_printed: the citation as it stands in the text.\n  - position: \"in sentence\" or \"adjacent sentence\".\n  - reference_entry: that work's entry in the paper's reference list, copied exactly as printed, or null if the list has no entry for it. Do not compose an entry from memory.\n- evidence_kind: one of\n  - \"own\": the paper itself sets out evidence for this age in or beside the statement (its own fossils, samples, dates, measurements or argument).\n  - \"reports another work\": the statement gives what an earlier worker concluded or thought.\n  - \"cites only\": the paper gives the age as its own statement and supports it only by citing other works.\n  - \"none\": the paper gives the age with no evidence and no citation, as a label.\n- read_from_image: true only when the statement describes a page image attached after the text; then put a description of what is drawn or printed in quote, beginning with \"FIGURE:\". Otherwise false.\n- evidence_given: the evidence the paper itself sets out for the age in or beside the statement (fossils, a dated bed, magnetostratigraphy, position), or \"none\".\n\nAlso give:\n- age_term_definitions: every sentence where the paper defines, calibrates or converts an age term that it applies to the unit: a land-mammal age, biochron, biozone, polarity chron, regional stage, the numerical age of a boundary, or the time scale it follows. Give these even when the sentence does not name the unit.\n- cited_titles_with_age: titles in the bibliography that contain an age for the unit, copied as printed. Do not list these as statements.\n- age_in_figures_or_tables_not_in_text: ages for the unit that appear only in a figure or table you cannot read from the text.\n- attached_images: one item for each page image attached after the text, and empty when none is attached. Give pdf_page and, in note, what the page shows: the kind of figure, the units, columns and ages drawn or labeled on it, and whether the unit appears. Fill this even when the image gives no statement.\n- defects_in_copy: defects that may have hidden a statement.\n\nIf the paper never mentions the unit, set unit_mentioned to false and return no statements.\n\nThe paper may be followed by a block headed ENTRIES FROM THE REFERENCE LIST OF THE BOOK THIS CHAPTER IS PART OF. Those entries are not part of the paper's pages: never quote a statement from them. Use them for reference_entry and for cited_titles_with_age.\n\n====================\n{{paper}}",
+  "context_intro": "Other papers place the following rocks in this unit. This paper may print them under a different unit name, or under no unit name. Report the ages it gives them as well, and give the name this paper uses in subject_as_printed:",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "paper_subject": {
+        "type": "string"
+      },
+      "unit_mentioned": {
+        "type": "boolean"
+      },
+      "names_used_for_unit": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "statements": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "quote": {
+              "type": "string"
+            },
+            "quote_in_english": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "pdf_page": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "section": {
+              "type": "string"
+            },
+            "age_as_printed": {
+              "type": "string"
+            },
+            "subject_as_printed": {
+              "type": "string"
+            },
+            "hedge_words": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "evidence_given": {
+              "type": "string"
+            },
+            "read_from_image": {
+              "type": "boolean"
+            },
+            "cited_works": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "citation_as_printed",
+                  "position",
+                  "reference_entry"
+                ],
+                "properties": {
+                  "citation_as_printed": {
+                    "type": "string"
+                  },
+                  "position": {
+                    "type": "string",
+                    "enum": [
+                      "in sentence",
+                      "adjacent sentence"
+                    ]
+                  },
+                  "reference_entry": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            },
+            "evidence_kind": {
+              "type": "string",
+              "enum": [
+                "own",
+                "reports another work",
+                "cites only",
+                "none"
+              ]
+            }
+          },
+          "required": [
+            "quote",
+            "quote_in_english",
+            "pdf_page",
+            "section",
+            "age_as_printed",
+            "subject_as_printed",
+            "hedge_words",
+            "evidence_given",
+            "read_from_image",
+            "cited_works",
+            "evidence_kind"
+          ]
+        }
+      },
+      "age_term_definitions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "quote": {
+              "type": "string"
+            },
+            "pdf_page": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "term": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "quote",
+            "pdf_page",
+            "term"
+          ]
+        }
+      },
+      "cited_titles_with_age": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "age_in_figures_or_tables_not_in_text": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "defects_in_copy": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "attached_images": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pdf_page",
+            "note"
+          ],
+          "properties": {
+            "pdf_page": {
+              "type": "integer"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "required": [
+      "paper_subject",
+      "unit_mentioned",
+      "names_used_for_unit",
+      "statements",
+      "age_term_definitions",
+      "cited_titles_with_age",
+      "age_in_figures_or_tables_not_in_text",
+      "defects_in_copy",
+      "attached_images"
+    ]
+  },
+  "quote_fields": [
+    "statements[].quote",
+    "age_term_definitions[].quote"
+  ],
+  "page_field": "pdf_page",
+  "image_field": "read_from_image",
+  "union_fields": [
+    "cited_works",
+    "hedge_words"
+  ],
+  "figure_field": "age_in_figures_or_tables_not_in_text",
+  "reference_fields": [
+    "statements[].cited_works[].reference_entry"
+  ],
+  "citation_fields": [
+    "statements[].cited_works[].citation_as_printed"
+  ],
+  "image_note_field": "attached_images"
+}
