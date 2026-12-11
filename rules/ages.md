@@ -63,6 +63,9 @@ Set aside every statement that isn't about the age of this unit. None of the fol
   - Where the registry doesn't settle the question, go by the latest paper that defines or revises the unit.
   - If some of the old unit's rock is now outside the unit, a source that doesn't identify the part a fossil came from doesn't date this unit.
   - Example: for the [Kirtland](../research/stratigraphy/k/kirtland.md), the registry records the Naashoibito under the Ojo Alamo, and Ford (2000) names no member.
+- **Beds the source doesn't firmly assign.** Where a paper maps the dated beds undivided with a neighboring unit, or notes that its boundary conflicts with another worker's, the claim adds no stage until a source that draws the boundary places those beds in the unit.
+  - Record it on the **Open** line of the research entry.
+  - Example: Fassett and Hinds (1971) find the top of the [Kirtland](../research/stratigraphy/k/kirtland.md) Paleocene on Mesa Portales, in rocks they map undivided with the Fruitland.
 - **One age for several units together.** A table or map legend with one age for several units, a sentence with one age for two named formations, or an age for "these deposits as a whole".
   - An age like this dates none of the units individually.
   - A table cell that gives each unit its own age does date each unit.
@@ -212,6 +215,7 @@ A limit is the oldest or the youngest age that a unit can have. It isn't the age
 - **Uncertainties.** Place a date by its central value, and write in the research entry if the error range reaches into the next stage.
   - Example: the date for the [Lujiatun](../research/stratigraphy/l/lujiatun.md) is 0.015 million years above the current base of the Barremian.
 - **Recalibrated dates.** Use the newer figure and mention the older one.
+  - Where two recalibrations of one date disagree, or a later paper rejects a recalibration, give each in the research entry. If they fall in different stages, both stages count.
   - Watch for old boundary ages quoted as dates. A range that ends at "65.5 Ma" uses an older age for the end of the Cretaceous (66.0 Ma today), and doesn't date the rock.
 
 ### Regional and obsolete stages
