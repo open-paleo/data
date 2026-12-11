@@ -1,5 +1,20 @@
 # Phonetic respellings
 
+## Are *Fukuisaurus* and *Puertasaurus* exceptions to the stress on "-saurus"?
+
+*2026-12-11*
+
+**Conclusion.** No. Both had an unstressed `sor-us`, the only two "-saurus" values that did, and neither record has an `ipa` or a note that gives a reason. Governs `pronunciation.phonetic` on [*Fukuisaurus*](../../genera/F/Fukuisaurus.yml) (`foo-KOO-ee-SOR-us`) and [*Puertasaurus*](../../genera/P/Puertasaurus.yml) (`PWER-tah-SOR-us`). The stem of *Fukuisaurus* is the one [*Fukuiraptor*](../../genera/F/Fukuiraptor.yml), [*Fukuivenator*](../../genera/F/Fukuivenator.yml) and [*Fukuititan*](../../genera/F/Fukuititan.yml) have. *Puertasaurus* is named for Pablo Puerta, and a Spanish final "a" is `tah`; that reading rests on no cited source.
+
+**Evidence.**
+- The three other "Fukui-" values all began `foo-KOO-ee` on 2026-12-11.
+
+**Ruled out.**
+- *`foo-koo-I` for* Fukuisaurus*.* Under the vowel key `I` is the vowel of "sit", and the stem ends in "ee".
+- *`PWER-ta` for* Puertasaurus*.* Under the key `a` is the vowel of "cat".
+
+**Open.** Neither describing paper was read whole for a stated pronunciation, and no recording was heard.
+
 ## How is the vowel that links a stem to "-saurus" spelled?
 
 *2026-12-11*
