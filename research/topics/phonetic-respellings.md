@@ -1,5 +1,25 @@
 # Phonetic respellings
 
+## Which vowel does `ow` stand for?
+
+*2026-12-11*
+
+**Conclusion.** The vowel of "cow". The vowel key in [CONTRIBUTING.md](../../CONTRIBUTING.md) had no spelling for that sound and now gives `ow`. A value that used `ow` for the vowel of "go" takes `oh` or `o`. Pinyin "ao" is `ow`, except where that would spell an English word said with the vowel of "go" (show, tow, bow, low), which takes `aow`; this extends the rule the pinyin entry below gave for *Shaochilong* and *Taohelong*. No describing paper was read for any of these. Governs `pronunciation.phonetic` on [*Adelolophus*](../../genera/A/Adelolophus.yml) (`ah-DELL-o-LOH-fus`), [*Europatitan*](../../genera/E/Europatitan.yml) (`yoo-ROH-pah-TIE-tuhn`), [*Tamarro*](../../genera/T/Tamarro.yml) (`tah-MAH-ro`), [*Bonapartesaurus*](../../genera/B/Bonapartesaurus.yml) (`BOH-nuh-PAR-tuh-SOR-us`), [*Baotianmansaurus*](../../genera/B/Baotianmansaurus.yml) (`baow-tyen-MAHN-SOR-us`), [*Pulaosaurus*](../../genera/P/Pulaosaurus.yml) (`poo-LAOW-SOR-us`), [*Aorun*](../../genera/A/Aorun.yml) (`OW-roon`) and [*Emausaurus*](../../genera/E/Emausaurus.yml) (`EM-ow-SOR-us`).
+
+- *Bonapartesaurus* takes the stem of [*Bonapartenykus*](../../genera/B/Bonapartenykus.yml), which sounds the final "e" of Bonaparte.
+- *Aorun* had `AW`, the vowel of "saw", for pinyin "Ao".
+- *Emausaurus* had no stress marked on its stem.
+- [*Pantydraco*](../../genera/P/Pantydraco.yml) keeps `DRAY` where the three other "-draco" values have `DRAH`: its `ipa`, /ˌpæntɪˈdreɪkoʊ/, has /eɪ/.
+
+**Evidence.**
+- On 2026-12-11, 17 values had `ow` for the vowel of "cow", 4 had it for the vowel of "go", and 2 had `aow`.
+
+**Ruled out.**
+- *`aow` for every pinyin "ao".* Uniform across 15 values, but `aow` is not in the vowel key and reads awkwardly after "y", as in `lyaow`.
+- *`bow` and `LOW` for* Baotianmansaurus *and* Pulaosaurus*.* Each is an English word that can be said with the vowel of "go".
+
+**Open.** *Aoniraptor* (`ay-OH-nee-RAP-tor`), whose "Ao" is not pinyin, was not reviewed.
+
 ## How are a final "-us" and the ending "-gnathus" spelled?
 
 *2026-12-11*

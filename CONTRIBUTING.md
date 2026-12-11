@@ -267,10 +267,10 @@ Synonyms are listed on the taxon they sink into:
   with every stressed syllable in capitals, primary or secondary, and the rest
   lowercase (`MON-o-LOF-o-SOR-us`). The vowels are: a as in cat, ah as in
   father, ay as in bay, aw as in saw, ee as in feet, eh as in bed, i as in sit,
-  ie or y as in eye, o as in hot, oh as in go, oo as in food, or as in for, uh
-  as the vowel in "the", u as in cup. An unstressed vowel said as in go is
-  written `o`. A value holds one form of the name, in letters and hyphens only; a
-  one-syllable name needs no capitals.
+  ie or y as in eye, o as in hot, oh as in go, oo as in food, ow as in cow, or
+  as in for, uh as the vowel in "the", u as in cup. An unstressed vowel said as
+  in go is written `o`. A value holds one form of the name, in letters and
+  hyphens only; a one-syllable name needs no capitals.
 - **English only.** All text content (descriptions, notes, commit messages, issues) should be in English for consistency.
 - **Write about the literature, not the files.** Editorial prose states what
   sources say about a taxon or unit. It does not describe the dataset itself:
