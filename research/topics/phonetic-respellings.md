@@ -1,5 +1,26 @@
 # Phonetic respellings
 
+## What do the genera with these endings and no value take?
+
+*2026-12-11*
+
+**Conclusion.** Each takes its stem from the record's etymology, or from a sibling's value where one exists, and the ending settled in the entries below. Governs `pronunciation.phonetic` on [*Nemegtonykus*](../../genera/N/Nemegtonykus.yml) (`NAY-meg-to-NY-kus`), [*Dinevenator*](../../genera/D/Dinevenator.yml) (`dih-NAY-veh-NAY-tor`), [*Stygivenator*](../../genera/S/Stygivenator.yml) (`STIJ-i-veh-NAY-tor`), [*Orkoraptor*](../../genera/O/Orkoraptor.yml) (`OR-ko-RAP-tor`), [*Tatankaceratops*](../../genera/T/Tatankaceratops.yml) (`tuh-TAHN-kuh-SEH-ruh-tops`), [*Tameryraptor*](../../genera/T/Tameryraptor.yml) (`tah-MEH-ree-RAP-tor`), [*Norellraptor*](../../genera/N/Norellraptor.yml) (`no-REL-RAP-tor`), [*Bainoceratops*](../../genera/B/Bainoceratops.yml) (`BIEN-o-SEH-ruh-tops`), [*Rinconraptor*](../../genera/R/Rinconraptor.yml) (`rin-KOHN-RAP-tor`), [*Rinconsaurus*](../../genera/R/Rinconsaurus.yml) (`rin-KOHN-SOR-us`) and [*Phuwiangvenator*](../../genera/P/Phuwiangvenator.yml) (`POO-WYAHNG-veh-NAY-tor`), and `pronunciation.ipa` on *Phuwiangvenator* (/ˌpuːˌwjɑːŋvɛˈneɪtər/). No describing paper was read for any of these, and the stems rest on no cited source.
+
+- *Nemegtonykus* and *Phuwiangvenator* take the stems of [*Nemegtosaurus*](../../genera/N/Nemegtosaurus.yml) (`NAY-meg-to`) and [*Phuwiangosaurus*](../../genera/P/Phuwiangosaurus.yml) (`POO-WYAHNG`).
+- *Dinevenator* takes the "Diné" of [*Dineobellator*](../../genera/D/Dineobellator.yml), whose `ipa` has /neɪ/.
+- *Rinconraptor* and *Rinconsaurus* take the Spanish stress of Rincón, on the last syllable.
+- *Norellraptor* follows the surname as it is usually said in English, stressed on the second syllable.
+- The `ipa` on *Phuwiangvenator* was written to match the value. It replaces one that had "f" for Thai "ph" and no stress on the ending.
+
+**Evidence.**
+- The values of the three siblings named above, as they stood on 2026-12-11.
+
+**Ruled out.**
+- *`RIN-con` for the two "Rincon-" genera.* The previous value on *Rinconsaurus*; an English stress on a Spanish name.
+- */fuˈwɛŋvɪnɑːtər/ for* Phuwiangvenator*.* Thai "ph" is an aspirated "p", and the transcription stresses only "wiang".
+
+**Open.** *Norellraptor* is the least certain of these; a recording would settle it. The `ipa` on *Phuwiangvenator* has no source. Eighty-four other genera have no value.
+
 ## Is an unstressed "o" spelled `o` or `oh`?
 
 *2026-12-11*
