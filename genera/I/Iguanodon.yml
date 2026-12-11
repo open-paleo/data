@@ -71,13 +71,6 @@ synonyms:
     reason: Fitzinger (1843) renamed Mantell's genus in the Systema Reptilium.
       Carrying the same type, it is an objective synonym; Norman (1986) lists
       it as one, and Olshevsky (1991) carries it in the Iguanodon synonymy.
-  - name: Iguanodon anglicus
-    type: nomen rejectum
-    reason: The original 1825 type species, based on isolated and
-      diagnostically inadequate teeth from Tilgate Forest. ICZN Opinion 1947
-      (2000) set aside all prior type-species fixations under plenary power,
-      replacing it with I. bernissartensis. Not formally placed on the
-      Official Index, but its type-species status is fully superseded.
 erected_in: mantell1825a
 iczn_cases:
   - type: type-species
@@ -122,6 +115,52 @@ species:
       completeness: complete
     erected_in: vanbeneden1881a
     described_in: norman2012a
+  - name: Iguanodon anglicus
+    etymology: From Latin anglicus, meaning "English".
+    pronunciation:
+      phonetic: ANG-gli-kus
+    status: nomen dubium
+    type_species: false
+    period:
+      name:
+        - Early Cretaceous
+      stage:
+        - Valanginian
+    location:
+      country: GB
+      region: GB-WSX
+      formation: Grinstead Clay
+      locality: Cuckfield
+      notes: Lydekker (1888) catalogs the lectotype as from Cuckfield, and Norman
+        (2013) writes that it is still embedded in Cuckfield Stone and most
+        likely came from the quarries at Whiteman's Green. Holl (1829) gives
+        the iron-bearing sand of Tilgate Forest in Sussex for the species.
+        Charig and Chapman (1998) found no evidence of where the teeth came
+        from beyond Lydekker's listing.
+    type_specimen:
+      specimen_id:
+        - NHMUK PV OR 2392
+      specimen_type: lectotype
+      institution: NHMUK
+      material: A partially worn dentary tooth in matrix.
+      completeness: fragmentary
+      notes: Holl (1829) named the species for teeth, limb bones and vertebrae,
+        citing Mantell's (1825) plate 14, which figures seven teeth. Norman
+        (1986) designated this tooth the lectotype, as the one in figures 1a
+        and 1b of that plate, leaving six paralectotypes. Charig and Chapman
+        (1998) could not verify that the tooth is the one figured.
+    erected_in: holl1829a
+    synonyms:
+      - name: Iguanodon anglicum
+        type: emended spelling
+        reason: Holl's (1829) original spelling. Norman (1986) corrected the
+          ending to anglicus because Iguanodon is masculine.
+      - name: Iguanodon mantelli
+        type: junior subjective
+        reason: Named by von Meyer (1832) in part on the teeth Mantell (1825)
+          illustrated. Charig and Chapman (1998) treat the two names as
+          subjective synonyms; Norman (1986) called I. mantelli an objective
+          one.
 notable_specimens:
   - specimen_id: [CMP-11/8]
     institution: MTD-ES
@@ -131,21 +170,23 @@ notable_specimens:
     references: [salas-herrera2026a]
 references:
   - id: mantell1825a
-    notes: Erects Iguanodon on isolated tooth material from Whiteman's Green,
-      Sussex. Mantell's original type species (I. anglicus) was later superseded
-      by I. bernissartensis under ICZN Opinion 1947.
+    notes: Erects Iguanodon on isolated teeth from Sussex, without naming a
+      species. Plate 14 illustrates the seven teeth that became the type
+      series of I. anglicus.
   - id: paul2008a
     notes: Initiates the modern split of Iguanodon by erecting Mantellisaurus
-      and Dakotadon, restricting Iguanodon to I. bernissartensis.
+      and Dakotadon, restricting Iguanodon to I. bernissartensis. Places the
+      I. anglicus teeth in the middle Valanginian Grinstead Clay.
   - id: norman1986a
-    notes: Gives the genus synonymy, listing Iguanosaurus and Therosaurus as
-      objective junior synonyms and Streptospondylus and Cetiosaurus as
-      subjective ones.
+    notes: Gives the genus synonymy, with Iguanosaurus and Therosaurus as
+      objective junior synonyms, Streptospondylus and Cetiosaurus as
+      subjective. Emends anglicum to anglicus and designates its lectotype.
   - id: olshevsky1991a
     notes: Carries Therosaurus and Sphenospondylus in the Iguanodon synonymy.
   - id: norman2010a
     notes: Splits the lower Wealden iguanodontians, removing dawsoni to Barilium
-      and fittoni/hollingtoniensis to Hypselospinus.
+      and fittoni/hollingtoniensis to Hypselospinus. Figures the I. anglicus
+      lectotype.
   - id: iczn2000a
     notes: Resolves Case 3037 (Charig and Chapman, 1998). Designates I.
       bernissartensis as the type species and skeleton Q (RBINS 1534) as
@@ -156,7 +197,8 @@ references:
     notes: First full osteology of Iguanodon bernissartensis.
   - id: norman2012a
     notes: Revised diagnosis of Iguanodon bernissartensis, with potential
-      autapomorphies marked.
+      autapomorphies marked. Recounts how I. anglicus came to be proposed as a
+      nomen dubium.
   - id: vanbeneden1881a
     notes: In French. Van Beneden's report on Boulenger's notice, which proposes
       the name Iguanodon bernissartensis, the designated type species.
@@ -168,3 +210,20 @@ references:
   - id: ritgen1828a
   - id: fitzinger1843a
   - id: charig1998a
+    notes: The application behind Opinion 1947. Argues that the I. anglicus teeth
+      are specifically indeterminate and the name a nomen dubium, and treats
+      I. mantelli as its subjective synonym.
+  - id: holl1829a
+    notes: In German. Names I. anglicum on p. 84 for teeth, limb bones and
+      vertebrae from Tilgate Forest, citing Mantell's plate 14.
+  - id: meyer1832a
+    notes: In German. Names Iguanodon mantelli, citing Mantell's and Cuvier's
+      figures.
+  - id: norman2013a
+    notes: Gives the lectotype as NHMUK OR2392, embedded in Cuckfield Stone of the
+      Grinstead Clay, and suggests the name keep a "reserved status" while
+      Wealden iguanodontians are reassessed.
+  - id: lydekker1888a
+    notes: Catalogs tooth 2392, among the specifically undetermined Iguanodon
+      specimens, as a partially worn lower tooth from Cuckfield, bought with
+      the Mantell Collection in 1838.

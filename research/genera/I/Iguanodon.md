@@ -1,5 +1,33 @@
 # *Iguanodon*
 
+## Why does *Iguanodon anglicus* have its own species block, and what does it carry?
+
+*2026-12-10*
+
+**Conclusion.** It is an available name and a nomen dubium, not a rejected one. Opinion 1947 set aside the type fixations for the genus and placed *Iguanodon* and *bernissartensis* on the Official Lists; it places nothing on an Official Index, so *I. anglicus* is neither suppressed nor rejected. Holl (1829) named it *Iguanodon anglicum* for teeth, limb bones and vertebrae from Tilgate Forest, citing the plate of teeth in Mantell (1825), and Norman (1986) corrected the ending and designated a lectotype. Charig and Chapman (1998) argue it is a nomen dubium, and Norman (2010, 2012, 2013) follows. The lectotype is written `NHMUK PV OR 2392`, the form of the museum's catalog, under the rule in [NHMUK catalogue prefixes](../../topics/nhmuk-catalogue-prefixes.md). Its unit and age are those Norman (2013) gives for the Cuckfield quarries. *Iguanodon mantelli* is listed as a junior subjective synonym, after Charig and Chapman. The genus keeps the `diagnostic_features` that the 2026-11-14 entry placed on it as a monotypic genus; the second species here is undiagnosable, and whether the diagnosis should move to *I. bernissartensis* is undecided. Governs the *I. anglicus* species block and the absence of *I. anglicus* from the genus `synonyms` on [*Iguanodon*](../../../genera/I/Iguanodon.yml).
+
+**Evidence.**
+- holl1829a, pp. 83–84: under "Iguanodon Mantell. Iguanosaurus.", "I. anglicum Holl."; "Teeth, several bones of the extremities, and vertebrae that are slightly depressed at both ends have so far been found only in the iron-bearing Cretaceous sand at Tilgate Forest in Sussex"; "(Philosophic. Transact. Tom. 115. pl. XIV.)" (translated). The copy read is the 1843 "Neue Ausgabe", Quedlinburg und Leipzig, Verlag der Ernst'schen Buchhandlung.
+- iczn2000a, p. 61: "all previous fixations of type species for the nominal genus *Iguanodon* Mantell, 1825 are hereby set aside and *Iguanodon bernissartensis* Boulenger in Beneden, 1881 is designated as the type species".
+- charig1998a, p. 99: "In 1829 Holl (p. 84) proposed the nominal species *Iguanodon anglicum*, which thus became the type species of *Iguanodon* by subsequent monotypy"; "Holl did not select a holotype from among these teeth."
+- charig1998a, p. 100: "The tooth appears under that number (not BMNH R 2392 as cited by Norman) in Mantell's own catalogue and subsequently in the Natural History Museum register"; "the identification of this tooth with the figures in Mantell (1825), referred to by Norman, cannot be verified absolutely".
+- charig1998a, p. 101: "The nominal species *Iguanodon anglicus* Holl, 1829 and *I. mantelli* von Meyer, 1832, being based in part upon the same material, are subjective synonyms"; "Mantell's (1825) seven syntype teeth (the lectotype of *I. anglicus*, designated by Norman, 1986, and six paralectotypes)"; "there is no evidence of their provenance (except in so far as, if the identifications are correct, some of them were listed by Lydekker in 1888 as being from Cuckfield, West Sussex)"; "these teeth are indeterminate specifically, and the name *I. anglicus* must be considered a nomen dubium".
+- norman1986a, p. 284: "I have selected the best, and most frequently illustrated, example (BMNH R2392) as the lectotype (Mantell, 1825: pl. XIV, figs. 1a, 1b)"; "*Iguanodon mantelli* von Meyer, 1832 … is clearly an objective junior synonym of *I. anglicus* (Holl, 1829)"; "the species name anglicum proposed by Holl has the neuter gender ending, this is emended to the correct masculine form anglicus".
+- lydekker1888a, p. 227, under "Specifically undetermined Specimens": "2392. A partially worn lower tooth; from Cuckfield. Figured by Mantell, op. cit. pl. iv. fig. 4, and in his 'Geology of the South-east of England,' p. 272, figs. 4, 5. Same history.", the history being that of 3388, "Mantell Collection. Purchased, 1838."; p. 218: "Iguanodon mantelli, Meyer. The type species."
+- norman2013a, p. 389: "Several of the paratype specimens and the originally designated lectotype of *Iguanodon anglicus* (see below) in the Mantell Collection, retain the calcareous, gritty sandstone (Cuckfield Stone)"; p. 390: "He designated the most commonly illustrated specimen (NHMUK OR2392 – Fig. 3A) as the lectotype"; p. 391: "it is suggested here that, while the current wave of taxonomic reassessments is taking place, the taxonomic name *Iguanodon anglicus* and the material to which it refers should be considered to have 'reserved status'".
+- norman2012a, p. 180: "*I. anglicus* Holl, 1829, was therefore proposed to be a *nomen dubium*".
+- paul2008a, pp. 205–206: "The teeth actually derive from the Grinstead Clay Formation, which includes the Tilgate stone of Mantell, and dates from the later portion of the middle Valanginian".
+- meyer1832a, p. 110: "**Iguanodon Mantelli.**", citing "Philos. Trans. CXV. t. 14." among its figures.
+- The museum's Data Portal download of 2026-12-10 (doi:10.5519/qd.z7mwd5ts): "PV OR 2392", "Tooth in matrix", "Township: Cuckfield", donor "Dr Gideon A. Mantell", determinations "Iguanodontia Baur, 1891 | Iguanodon anglicus Holl, 1829", type status "NON-TYPE".
+
+**Ruled out.**
+- *A nomen rejectum on the genus.* The previous entry. The Opinion rejects no name, and a species name is not listed among a genus's synonyms.
+- *NHMUK PV R 2392.* Norman's (1986) form, repeated by Norman (2010, 2012) in their text; Charig and Chapman correct it, and the catalog files the tooth in OR.
+- *Tilgate Forest as the lectotype's locality, and the Hauterivian.* Holl gives Tilgate Forest for all the material of the species. Lydekker (1888), the catalog and Norman (2013) place the lectotype tooth at Cuckfield, in the Grinstead Clay, which Paul (2008) and Norman date Valanginian; the Hauterivian "Tilgate Grit" of Norman (1986) and Charig and Chapman (1998) is superseded by both.
+- *I. mantelli as a junior objective synonym.* Norman's (1986) reading; von Meyer based the name on more than Mantell's teeth, so the two share only part of their material.
+
+**Open.** The 1829 imprint, Hilscher, Dresden, 115 pp., is taken from Charig and Chapman; the copy read is the 1843 issue, whose imprint Norman's papers give. That the two share their pagination is our inference from the name falling on p. 84 in both. The catalog's "NON-TYPE" for the lectotype is unexplained.
+
 ## Are *Hikanodon*, *Iguanoides* and *Proiguanodon* synonyms of *Iguanodon*?
 
 *2026-12-02*
@@ -86,9 +114,16 @@
 
 ## References
 
-- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
+- `holl1829a`: Holl, F. (1829). Handbuch der Petrefactenkunde, part 1. Hilscher, Dresden.
+- `iczn2000a`: International Commission on Zoological Nomenclature (2000). Opinion 1947. Iguanodon Mantell, 1825 (Reptilia, Ornithischia): Iguanodon bernissartensis Boulenger in Beneden, 1881 designated as the type species. *Bulletin of Zoological Nomenclature* 57(1): 61-62.
+- `charig1998a`: Charig, A. J.; Chapman, S. D. (1998). Case 3037. Iguanodon Mantell, 1825 (Reptilia, Ornithischia): proposed designation of Iguanodon bernissartensis Boulenger in Beneden, 1881 as the type species, and proposed designation of a lectotype. *Bulletin of Zoological Nomenclature* 55: 99-104.
 - `norman1986a`: Norman, D. B. (1986). On the anatomy of Iguanodon atherfieldensis (Ornithischia: Ornithopoda). *Bulletin de l'Institut Royal des Sciences Naturelles de Belgique, Sciences de la Terre* 56: 281-372.
+- `lydekker1888a`: Lydekker, R. (1888). Catalogue of the Fossil Reptilia and Amphibia in the British Museum (Natural History). Part I. *British Museum (Natural History), London*: 1-309.
+- `norman2013a`: Norman, D. B. (2013). On the taxonomy and diversity of Wealden iguanodontian dinosaurs (Ornithischia: Ornithopoda). *Revue de Paléobiologie, Genève* 32(2): 385-404.
 - `norman2012a`: Norman, D. B. (2012). Iguanodontian taxa (Dinosauria: Ornithischia) from the Lower Cretaceous of England and Belgium. In *Bernissart Dinosaurs and Early Cretaceous Terrestrial Ecosystems (Godefroit, P., ed.)*, pp. 175-212. Indiana University Press, Bloomington.
+- `paul2008a`: Paul, G. S. (2008). A revised taxonomy of the iguanodont dinosaur genera and species. *Cretaceous Research* 29(2): 192-216. doi:10.1016/j.cretres.2007.04.009
+- `meyer1832a`: Meyer, C. E. H. (1832). Palaeologica zur Geschichte der Erde. Verlag von Siegmund Schmerber.
+- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
 - `norman1980a`: Norman, D. B. (1980). On the ornithischian dinosaur Iguanodon bernissartensis from the Lower Cretaceous of Bernissart (Belgium). *Mémoires de l'Institut Royal des Sciences Naturelles de Belgique* 178.
 - `vanbeneden1881a`: Van Beneden, P. J. (1881). Sur l'arc pelvien chez les dinosauriens de Bernissart [On the pelvic arch in the dinosaurs of Bernissart]. *Bulletins de l'Académie royale des Sciences, des Lettres et des Beaux-Arts de Belgique* 1: 600-608.
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
