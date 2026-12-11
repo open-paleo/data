@@ -150,8 +150,7 @@ reference id is.
 ## Superseded entries
 
 When a later entry overturns an earlier one, it says so in its first line
-("Supersedes the 2026-08-12 entry: …") and the earlier entry stays. The wrong
-turn is part of what a reader needs to see.
+("Supersedes the 2026-08-12 entry: …") and the earlier entry stays.
 
 A committed entry's conclusion, evidence and reasoning are never rewritten; a
 later entry supersedes them. Corrections that leave the substance alone are
@@ -165,6 +164,17 @@ made in place:
 Where the corrected words may change what the quotation says, re-read the
 original. If the reading changes, or the citation names the wrong paper or
 passage, write a superseding entry.
+
+**Replacing entries after a full re-evaluation.** When a record's age, placement
+or name is worked out again from its whole literature, the new entry replaces
+the earlier entries on that question, and they are removed. The new entry has to
+stand alone: it carries over every rejected reading that still holds, with its
+source, and every Evidence line that a conclusion still rests on. A reading the
+re-evaluation reverses is dropped, and the reading it replaced goes under
+**Ruled out** if it could be proposed again; that line is where a reader finds
+the wrong turn. Fix every link and every "Supersedes" sentence in other notes
+that points at a removed entry. This applies only to a re-evaluation of the
+whole question; a single new finding still adds an entry.
 
 ## Citing sources
 

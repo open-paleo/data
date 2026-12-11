@@ -101,7 +101,9 @@ and style guide are in [`research/README.md`](research/README.md).
   was not obvious, or rejects a candidate reading, add a dated entry to the
   record's research file, or to a topic note when several records share the
   reasoning. Never change the substance of a committed entry; a
-  later entry says what it supersedes. Corrections to locators, citation form
+  later entry says what it supersedes. The exception is a full re-evaluation,
+  which replaces the earlier entries on its question (see
+  `research/README.md`). Corrections to locators, citation form
   and transcription are made in place (see `research/README.md`).
 
 ## Build & Verify

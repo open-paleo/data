@@ -1,63 +1,59 @@
 # Kirtland
 
-## Does the Kirtland keep the Maastrichtian?
+## What is the age of the Kirtland, and is it disputed?
 
-*2026-11-27*
+*2026-12-10*
 
-**Conclusion.** Yes. Answers the 2026-11-25 entry. Hunt and Lucas (1992) give the pre-Naashoibito Kirtland "Edmontonian (early Maastrichtian)" from radiometric dates, palynology and its conformable position between Judithian and Lancian strata, a stage they name, which is carried over; the Naashoibito, which they place in the Kirtland and the registry files under the Ojo Alamo, is not needed for it. Dalman and colleagues (2025) give every Kirtland member as late Campanian. Governs `stages` on [Kirtland](../../../stratigraphy/k/kirtland.yml), unchanged.
-
-**Evidence.**
-- hunt1992a, p. 217: "the pre-Naashoibito Kirtland is of Edmontonian (early Maastrichtian) age and the Naashoibito is of Lancian (late Maastrichtian) age".
-
-**Ruled out.** Nothing.
-
-**Open.** Whether the Naashoibito belongs to the Kirtland or the Ojo Alamo; it changes no stage.
-
-## What do Baltz and colleagues (1966) give for the age of the Kirtland, and where do they put the Naashoibito?
-
-*2026-11-25*
-
-**Conclusion.** Montana, "Late, but not latest Cretaceous", with no stage; the Naashoibito is a member of the Kirtland. Baltz and colleagues (1966) name the Naashoibito from the lower conglomerate and medial shale of Bauer's Ojo Alamo Sandstone and place it in the Kirtland Shale "because of lithologic and faunal similarity to the Kirtland", restricting the Ojo Alamo to the beds above a channeled unconformity. They date the whole Kirtland, Naashoibito included, as of Montana age and older than the Lance, rejecting a Lance equivalence. Their dating adds no stage. The Maastrichtian stays on Hunt and Lucas's (1992) Lancian Naashoibito, a member of the Kirtland in their scheme as in Baltz's. Governs `stages: [Campanian, Maastrichtian]` on [Kirtland](../../../stratigraphy/k/kirtland.yml), unchanged; bears on the placement dispute on [Naashoibito](../../../stratigraphy/n/naashoibito.yml).
-
-**Evidence.**
-- baltz1966a, p. D1: "The dinosaur-bearing medial shale and the lower conglomerate of Bauer's Ojo Alamo Sandstone are here named the Naashoibito Member of the Kirtland Shale of Montana age, because of lithologic and faunal similarity to the Kirtland."
-- baltz1966a, p. D1: "The dinosaur faunas of the Kirtland Shale and of Bauer's Ojo Alamo Sandstone were considered to be of Montana (Late, but not latest Cretaceous) age by Barnum Brown and C. W. Gilmore."
-
-**Ruled out.**
-- *Dropping the Maastrichtian on Baltz and colleagues' Montana age.* A regional age with no stage conversion adds nothing and removes nothing; Hunt and Lucas's Lancian Naashoibito is a published reading.
-
-**Open.** The 2026-11-23 entry's Open line stands, now with Baltz and colleagues on the side of a Kirtland Naashoibito.
-
-## What do the cited works say about the age of the Kirtland?
-
-*2026-11-23*
-
-**Conclusion.** Hunt and Lucas (1992) divide the formation into the Bisti, Hunter Wash, Farmington, De-na-zin and Naashoibito Members, naming the Bisti, Hunter Wash and De-na-zin themselves, and date it by land-vertebrate biochrons: the members below the Naashoibito Edmontonian, the Naashoibito Lancian. The reading of each biochron as a stage is theirs, not a later conversion: they give the Aquilan, Judithian, Edmontonian and Lancian as early Campanian, late Campanian, early Maastrichtian and late Maastrichtian. They reject dating the whole Kirtland as late Campanian from the marine invertebrates that date the Fruitland below. Fassett and Steiner (1997) date a polarity reversal in the Farmington Member and doubt that the vertebrates near their section can fix its age, though they report Hunt and Lucas's Edmontonian, which those authors' figure 11 extends over all of the upper Kirtland Shale as Fassett and Steiner define it. Whether the Edmontonian of the lower members is Maastrichtian on the current chart is settled in [Maastrichtian in the lower Kirtland members](../../topics/lower-kirtland-maastrichtian.md). Governs `stages: [Campanian, Maastrichtian]` on [Kirtland](../../../stratigraphy/k/kirtland.yml).
+**Conclusion.** Campanian and Maastrichtian, with the age of the beds below the Naashoibito in dispute. The unit is taken without the Naashoibito, which Baltz and colleagues (1966) named as its top member and the registry places in the Ojo Alamo. The Campanian rests on dated ash beds inside the unit and on Sullivan and Lucas (2003). The Maastrichtian rests on Newman (1987), who places the stage boundary within the formation, and on Hunt and Lucas (1992), who date the members below the Naashoibito "Edmontonian (early Maastrichtian)" from radiometric dates, palynology and position. Hunt and Lucas convert each biochron to a stage themselves, so the stage they name is carried over, although the dates they cite are Campanian on the current chart. Hunt and Lucas date every bed below the Naashoibito as Maastrichtian and Sullivan and Lucas date the same beds as Campanian; neither names the other's age as wrong, so both stand. The late Maastrichtian that Butler and Lindsay (1985) drew from magnetic polarity is superseded: Hunt and Lucas (1992) and Sullivan and Lucas (2003) reject it by name, and Fassett and Steiner (1997) re-measure the same sections. Every date printed for the unit, on the original calibration, on those of Roberts and colleagues (2013) and Fowler (2017), and by U–Pb, lies between 75.2 and 72.66 Ma, Campanian on the ICS chart v2024/12. Ash bed 4 carries two dates because Fassett (2000) redated the 1997 sample. Governs `stages: [Campanian, Maastrichtian]` and `dispute` on [Kirtland](../../../stratigraphy/k/kirtland.yml); the members are treated in [Maastrichtian in the lower Kirtland members](../../topics/lower-kirtland-maastrichtian.md).
 
 **Evidence.**
 - hunt1992a, p. 217, Abstract: "The Kirtland consists, in ascending order, of the Bisti, Hunter Wash, Farmington, De-na-zin and Naashoibito Members"; "Diverse evidence indicates that the Fruitland is of Judithian (late Campanian) age, the pre-Naashoibito Kirtland is of Edmontonian (early Maastrichtian) age and the Naashoibito is of Lancian (late Maastrichtian) age."
-- hunt1992a, p. 217: "We formally propose adoption of the name Bisti Member"; p. 218: "We coin the name Hunter Wash Member"; p. 220: "We here name the upper shale member of Reeside (1924) the De-na-zin Member".
-- hunt1992a, p. 220: Reeside's upper shale member "included what is now termed the Naashoibito Member of the Kirtland Formation (Baltz et al., 1966)"; p. 221: "Baltz et al. (1966) named the Naashoibito Member of the Fruitland Formation for strata that were generally included in the lower part of the Ojo Alamo Sandstone".
 - hunt1992a, p. 232: the Aquilan, Judithian, Edmontonian and Lancian biochrons "are respectively of early Campanian, late Campanian, early Maastrictian and late Maastrichtian age".
+- hunt1992a, p. 234: "radiometric dates, palynology and the conformable position between Judithian and Lancian strata suggest that the lower Kirtland is Edmontonian (early Maastrichtian) in age"; Fig. 11, p. 233: the Bisti, Hunter Wash, Farmington and De-na-zin Members plotted opposite the Maastrichtian.
+- hunt1992a, p. 234: "Brookins and Rigby (1987) reviewed the age determinations from these ashes and concluded that they are all consistent with an age of 73.5 ± 2.2 Ma. The Campanian-Maastrichtian boundary is currently placed at 74.0 Ma (Harland et al., 1990)."
 - hunt1992a, p. 232: "it is reasonable to assume that the Fruitland can be approximately dated as late Campanian on the basis of the main invertebrates. However, it is not possible to further deduce that the marine invertebrates indicate that the entire Kirtland is also late Campanian in age".
-- fassett1997a, p. 239, Abstract: ash beds bracketing the C33n-C32r reversal at Hunter Wash, in "the Upper Cretaceous continental Farmington Sandstone Member of the Kirtland Shale", "establish its age as 73.50 ± 0.18 Ma".
-- fassett1997a, p. 244: the vertebrates' "value in fixing the biostratigraphic age of the rocks containing the polarity reversal (Kirtland Shale) is limited", because of "the endemic nature of taxa and uncertainties in differentiating between geographic and age differences in faunal assemblages"; "Hunt and Lucas (1992, p. 234) concluded that '... the lower Kirtland is Edmontonian (early Maestrichtian) in age'; moreover, their figure 11 shows *all* of the upper Kirtland Shale (of this report) to be Edmontonian."
+- hunt1992a, p. 234: "these polarity chrons are of late Maastrichtian age and thus, Lindsay and Butler are suggesting that all of the Fruitland and Kirtland are of this age"; "This contradicts all lines of evidence".
+- newman1987a, p. 159: "The Campanian-Maastrichtian boundary, therefore, must lie within the Kirtland Formation, just as at Durango".
+- sullivan2003c, p. 373: "Radioisotopic ages and biostratigraphy securely place the Fruitland-Kirtland interval in the Campanian, so Maastrichtian age assignments based on magnetic-polarity stratigraphy (e.g. Lindsay et al., 1981) are untenable."
+- fassett1997a, p. 239, Abstract: ash beds bracketing the C33n-C32r reversal at Hunter Wash, in "the Upper Cretaceous continental Farmington Sandstone Member of the Kirtland Shale", "establish its age as 73.50 ± 0.18 Ma"; p. 246: "Our present study conclusively demonstrates that the polarity reversal in the upper Kirtland Shale in Hunter Wash and Alamo Wash is C33n-C32r".
+- fassett1997a, p. 243: "ash 4, 181 m, 74.11 ± 0.62 Ma"; p. 244: "ash H, 359 m, 73.37 ± 0.18 Ma, and ash J, 384 m, 73.04 ± 0.25 Ma".
+- fassett1997a, p. 244: the vertebrates' "value in fixing the biostratigraphic age of the rocks containing the polarity reversal (Kirtland Shale) is limited"; "Hunt and Lucas (1992, p. 234) concluded that '... the lower Kirtland is Edmontonian (early Maestrichtian) in age'".
+- fassett2000a, p. Q27: "ash bed 4, which had been first dated using multicrystal methodology was redated using single-crystal procedures, and its age has changed from 74.11±0.64 Ma to 74.55±0.29 Ma".
+- ramezani2022a, p. 10: "Ash J from the uppermost Kirtland Fm. produced a weighted mean 206Pb/238U date of 73.496±0.039 Ma".
+- baltz1966a, p. D1: "The dinosaur-bearing medial shale and the lower conglomerate of Bauer's Ojo Alamo Sandstone are here named the Naashoibito Member of the Kirtland Shale of Montana age, because of lithologic and faunal similarity to the Kirtland."
+- fassett1971a, p. 26: "samples collected by the authors from the undivided Kirtland Shale and Fruitland Formation on Mesa Portales indicates that there the uppermost part of the Kirtland is Paleocene in age".
 
 **Ruled out.**
 - *The whole Kirtland late Campanian, from the marine invertebrates.* Hunt and Lucas (1992, p. 232) accept the invertebrates as dating the Fruitland, but the Kirtland lies above it and was laid down in a different setting, so they do not carry that age up into it.
-- *Maastrichtian for the members below the Naashoibito, from the Edmontonian.* Ruled out in [Maastrichtian in the lower Kirtland members](../../topics/lower-kirtland-maastrichtian.md).
+- *Placing Hunt and Lucas's stage by the boundary age of their chart.* They name the stage from dates, palynology and position together, so the named stage is carried over; the same holds for Newman's (see the topic note).
+- *Dropping the Maastrichtian on Baltz and colleagues' Montana age.* A regional age with no stage conversion adds no stage and removes none.
+- *Late Maastrichtian from magnetic polarity.* Superseded, as above. Flynn (1986) relays it. Fassett and Steiner doubt that the vertebrates can fix the age but report Hunt and Lucas's early Maastrichtian without calling it wrong, which is not a rejection.
+- *Maastrichtian from Lucas and Schoch (1982), Lehman (1987), Lehman (1998) and Kirkland and colleagues (1998).* The first cites others and does not identify its "upper part"; the second is a label; the third is one range for a species across two formations; the fourth is a compiled chart.
+- *Maastrichtian from the Naashoibito, from* Alamosaurus *or from Ford (2000).* The registry places the member in the Ojo Alamo, and Ford gives a locality in the formation as Maastrichtian without naming a member.
 
-**Open.** The Maastrichtian of the formation as a whole. With the lower members Campanian on the current chart, it rests on Hunt and Lucas's Lancian Naashoibito, which the registry places in the Ojo Alamo under a dispute (see [Naashoibito](../../../stratigraphy/n/naashoibito.yml)), and on Ford (2000), who gives a locality in the formation as Maastrichtian.
+**Open.** Whether the top of the formation is Paleocene on Mesa Portales, as Fassett and Hinds (1971) conclude from their own pollen samples in rocks they map undivided with the Fruitland. No stage is added for it. Fassett's later papers on Paleocene beds in the basin, not read, would show whether those beds stay in the Kirtland. No dated bed supports the Maastrichtian: the highest date, 4.9 m below the top at Hunter Wash, is Campanian. Whether the Naashoibito belongs to the Kirtland or the Ojo Alamo is a dispute on [Naashoibito](../../../stratigraphy/n/naashoibito.yml).
 
 ## References
 
 - `hunt1992a`: Hunt, A. P.; Lucas, S. G. (1992). Stratigraphy, paleontology and age of the Fruitland and Kirtland formations (Upper Cretaceous), San Juan Basin, New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 217-239.
-- `baltz1966a`: Baltz, E. H.; Ash, S. R.; Anderson, R. Y. (1966). History of nomenclature and stratigraphy of rocks adjacent to the Cretaceous-Tertiary boundary, western San Juan Basin, New Mexico. *U.S. Geological Survey Professional Paper* 524-D: 1-23. doi:10.3133/pp524d
+- `newman1987a`: Newman, K. R. (1987). Biostratigraphic correlation of Cretaceous-Tertiary boundary rocks, Colorado to San Juan Basin, New Mexico. In *The Cretaceous-Tertiary Boundary in the San Juan and Raton Basins, New Mexico and Colorado*, pp. 151-164. doi:10.1130/SPE209-P151
+- `sullivan2003c`: Sullivan, R. M.; Lucas, S. G. (2003). The Kirtlandian, a new land-vertebrate "age" for the Late Cretaceous of western North America. In *Geology of the Zuni Plateau (Lucas, S. G.; Semken, S. C.; Berglof, W.; Ulmer-Scholle, D., eds.)*, pp. 369-377. doi:10.56577/FFC-54.369
 - `fassett1997a`: Fassett, J. E.; Steiner, M. B. (1997). Precise age of C33N-C32R magnetic-polarity reversal, San Juan Basin, New Mexico and Colorado. In *Mesozoic Geology and Paleontology of the Four Corners Region (Anderson, O. J.; Kues, B. S.; Lucas, S. G., eds.)*, pp. 239-247.
+- `fassett2000a`: Fassett, J. E. (2000). Geology and coal resources of the Upper Cretaceous Fruitland Formation, San Juan Basin, New Mexico and Colorado. In *Geologic Assessment of Coal in the Colorado Plateau: Arizona, Colorado, New Mexico, and Utah (Kirschbaum, M. A.; Roberts, L. N. R.; Biewick, L. R. H., eds.)*, pp. Q1-Q132.
+- `ramezani2022a`: Ramezani, J.; Beveridge, T. L.; Rogers, R. R.; Eberth, D. A.; Roberts, E. M. (2022). Calibrating the zenith of dinosaur diversity in the Campanian of the Western Interior Basin by CA-ID-TIMS U-Pb geochronology. *Scientific Reports* 12(1): 16026. doi:10.1038/s41598-022-19896-w
+- `baltz1966a`: Baltz, E. H.; Ash, S. R.; Anderson, R. Y. (1966). History of nomenclature and stratigraphy of rocks adjacent to the Cretaceous-Tertiary boundary, western San Juan Basin, New Mexico. *U.S. Geological Survey Professional Paper* 524-D: 1-23. doi:10.3133/pp524d
+- `fassett1971a`: Fassett, J. E.; Hinds, J. S. (1971). Geology and fuel resources of the Fruitland Formation and Kirtland Shale of the San Juan Basin, New Mexico and Colorado.
 
 ## Other references
 
-- `bauer1916a`: Bauer, C. M. (1916). Contributions to the geology and paleontology of San Juan County, New Mexico. 1. Stratigraphy of a part of the Chaco River Valley.
-- `reeside1924a`: Reeside, J. B., Jr. (1924). Upper Cretaceous and Tertiary formations of the western part of the San Juan basin of Colorado and New Mexico.
+- `butler1985a`: Butler, R. F.; Lindsay, E. H. (1985). Mineralogy of magnetic minerals and revised magnetic polarity stratigraphy of continental sediments, San Juan Basin, New Mexico. *Journal of Geology* 93(5): 535-554.
+- `flynn1986a`: Flynn, L. J. (1986). Late Cretaceous mammal horizons from the San Juan Basin, New Mexico. *American Museum Novitates* 2845: 1-30.
+- `lucas1982a`: Lucas, S. G.; Schoch, R. M. (1982). Magnetic polarity zonation and biostratigraphy of Late Cretaceous and Paleocene continental deposits, San Juan Basin, New Mexico: discussion. *American Journal of Science* 282: 920-927.
+- `lehman1987a`: Lehman, T. M. (1987). Late Maastrichtian paleoenvironments and dinosaur biogeography in the Western Interior of North America. *Palaeogeography, Palaeoclimatology, Palaeoecology* 60: 189-217. doi:10.1016/0031-0182(87)90032-0
+- `lehman1998a`: Lehman, T. M. (1998). A gigantic skull and skeleton of the horned dinosaur Pentaceratops sternbergi from New Mexico. *Journal of Paleontology* 72(5): 894-906. doi:10.1017/S0022336000027220
+- `kirkland1998e`: Kirkland, J. I.; Lucas, S. G.; Estep, J. W. (1998). Cretaceous dinosaurs of the Colorado Plateau. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 79-89.
+- `roberts2013a`: Roberts, E. M.; Sampson, S. D.; Deino, A. L.; Bowring, S. A.; Buchwaldt, R. (2013). The Kaiparowits Formation: a remarkable record of Late Cretaceous terrestrial environments, ecosystems, and evolution in western North America. In *At the Top of the Grand Staircase: The Late Cretaceous of Southern Utah*, pp. 85-106. Indiana University Press, Bloomington.
+- `fowler2017a`: Fowler, D. W. (2017). Revised geochronology, correlation, and dinosaur stratigraphic ranges of the Santonian-Maastrichtian (Late Cretaceous) formations of the Western Interior of North America. *PLoS ONE* 12(11): e0188426. doi:10.1371/journal.pone.0188426
 - `ford2000a`: Ford, T. L. (2000). A review of ankylosaur osteoderms from New Mexico and a preliminary review of ankylosaur armor. In *Dinosaurs of New Mexico*, pp. 157-176.
-- `dalman2025a`: Dalman, S. G.; Jasinski, S. E.; Malinzak, D. E.; Lucas, S. G.; Kundrát, M.; Fiorillo, A. R. (2025). A new saurolophine hadrosaurid (Ornithischia: Hadrosauridae) from the Upper Cretaceous (Campanian) Hunter Wash Member, Kirtland Formation, San Juan Basin, New Mexico. In *Fossil Record 11*, pp. 73-114. New Mexico Museum of Natural History and Science.
+- `brookins1987a`: Brookins, D. G.; Rigby, J. K., Jr. (1987). Geochronologic and geochemical study of volcanic ashes from the Kirtland Shale (Cretaceous), San Juan Basin, New Mexico. In *The Cretaceous-Tertiary Boundary in the San Juan and Raton Basins, New Mexico and Colorado*, pp. 105-110. doi:10.1130/SPE209-P105
+- `harland1990a`: Harland, W. B.; Armstrong, R. L.; Cox, A. V.; Craig, L. E.; Smith, A. G.; Smith, D. G. (1990). A Geologic Time Scale 1989. Cambridge University Press, Cambridge.
