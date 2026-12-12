@@ -226,6 +226,13 @@ A limit is the oldest or the youngest age that a unit can have. It isn't the age
   - If the unit already has international stages and the regional term is only quoted, add a conversion only when it changes the result.
 - **A name that once covered a different interval.** A stage name with an international meaning may have been used for a different interval, as "Kimmeridgian" is in the British sense.
   - Convert the stage if the paper or GTS2020 states that the usage differs. Otherwise take the name in today's sense.
+- **A correlation that has since moved.** Before stage boundaries were tied to dates, a stage name used outside Europe recorded a correlation with European rock, and some of those correlations have moved. The name hasn't changed its meaning, so no paper notes a difference in usage.
+  - A paper shows that its correlation differs from today's where its own chart or text places in the same stage another unit that a source you've read dates, from evidence it sets out, to a different stage.
+  - Both halves have to come from sources. The paper places the other unit, and a source dates it. Don't date the other unit yourself.
+  - Convert the stage with a published correlation if there is one. If there's none, the stage adds nothing. Quote what the paper printed in the research entry, and name the unit that shows the difference.
+  - A regional age that the paper gives in its text still counts, and is converted like any other regional stage.
+  - A stage that the paper gives with nothing to test it against is taken in today's sense.
+  - Example: Reeside (1924) draws the [Fruitland](../research/stratigraphy/f/fruitland.md) opposite the "Maestrichtian" on a chart that also puts the Pictured Cliffs Sandstone and the upper Lewis Shale there. Newman (1987) dates those two late Campanian from ammonite and pollen zones, so the chart adds no stage.
 - **Land-vertebrate faunachrons.** Convert a faunachron with the calibration that the paper itself gives. Where the paper gives none, use the calibration of the scheme the paper follows:
   - GTS2020, for papers that use Lucas's faunachrons.
   - Martz and Parker (2017), for papers that use the faunachrons as Martz and Parker revised them.

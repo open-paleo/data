@@ -33,6 +33,29 @@
 
 **Open.** Whether the top of the formation is Paleocene on Mesa Portales, as Fassett and Hinds (1971) conclude from their own pollen samples in rocks they map undivided with the Fruitland. No stage is added for it. Fassett's later papers on Paleocene beds in the basin, not read, would show whether those beds stay in the Kirtland. No dated bed supports the Maastrichtian: the highest date, 4.9 m below the top at Hunter Wash, is Campanian. Whether the Naashoibito belongs to the Kirtland or the Ojo Alamo is a dispute on [Naashoibito](../../../stratigraphy/n/naashoibito.yml).
 
+## Do Fassett's later papers and Baltz (1967) place Paleocene rock in the Kirtland?
+
+*2026-12-11*
+
+**Conclusion.** They add no stage, and the age of 2026-12-10 stands. This entry supersedes that entry's Open line, which awaited these papers. On Mesa Portales the Paleocene beds stay unassigned. Fassett (2009) still gives them to an undivided "Fruitland-Kirtland Formation", and holds that along the east side of the basin the Kirtland is cut out, so that the unit under the Ojo Alamo there "is more properly named the Fruitland Formation". Baltz (1967) puts the Mesa Portales beds in his unit B of the undivided Fruitland and Kirtland and dates the two formations "Late, but not latest, Cretaceous". At Barrel Spring, in the type area, Fassett and colleagues (2002) do place Paleocene rock in the Kirtland by name: from one pollen sample in a coaly bed less than a metre below the Ojo Alamo, they put the end of the Cretaceous within the formation's uppermost bed. Sullivan and colleagues (2005), who place the bed in the upper De-na-zin Member, sampled the same bed, found species that span the boundary, and date the whole member late Campanian; that re-examination supersedes the claim. Fassett (2009) restates it from a new analysis of a split of the same sample, and Sullivan and colleagues (2011) name that paper's argument from "key palynomorphs" as rejected. They write this of the Naashoibito's age, and that it covers this bed is our reading, since the palynomorphs in question are this sample's. Reeside (1924) draws the Kirtland opposite the Maestrichtian on the chart treated under the [Fruitland](../f/fruitland.md), a correlation that has since moved. The Kirtland's Maastrichtian rests on Newman (1987) and on Hunt and Lucas (1992), so the age was not worked through again when that rule was added. Governs no field; `stages` and `dispute` on [Kirtland](../../../stratigraphy/k/kirtland.yml) are unchanged.
+
+**Evidence.**
+- fassett2009a, p. 53: "At Mesa Portales, palynologic data show that not only is the Ojo Alamo Sandstone Paleocene in its entirety, but about 14 m of the underlying Fruitland-Kirtland Formation is Paleocene as well."
+- fassett2009a, p. 81: "Fassett and Hinds (1971, figure 9, plate 2), however, show that the Fruitland-Kirtland interval is beveled at the top from northwest to southeast across the San Juan Basin, resulting in the Kirtland being absent along the east side of the basin"; "Thus, the rock unit underlying the Ojo Alamo Sandstone at Anderson's localities is more properly named the Fruitland Formation."
+- baltz1967a, p. 24: "the upper 143 feet of beds assigned to the Kirtland Shale by Dane is correlated with unit B. … Unit B is overlain with erosional unconformity by the persistent Ojo Alamo Sandstone, which is more than 50 feet thick and caps Mesa Portales."; p. 30: "The Fruitland and Kirtland, then, are Late, but not latest, Cretaceous age."
+- fassett2002a, p. 318: "A second sample analyzed by Nichols from a coaly, carbonaceous mudstone bed, <1 m beneath the base of the Ojo Alamo (Fig. 15), yielded abundant palynomorphs, including Paleocene and Cretaceous forms (sample 24-5, Table 2)."; p. 319: "the K-T boundary at Barrel Spring is located within the uppermost bed of the rock-stratigraphic Kirtland Formation and not precisely at the Kirtland-Ojo Alamo contact; thus the Kirtland there is both Cretaceous and Tertiary in age."
+- sullivan2005a, p. 401: "pollen from the uppermost De-na-zin Member of the Kirtland Formation at Barrel Springs … that Fassett et al. (2002) claim indicates a Paleocene age for the uppermost De-na-zin Member."; "the palynomorphs we obtained from this same lignite bed (Table 1) are an assemblage mostly made up of species that span the K/T boundary".
+- sullivan2005a, p. 402: "The age of the entire De-na-zin Member is late Campanian, about 73 Ma, as demonstrated by radioisotopic dates, which are consistent with magnetostratigraphy, vertebrate biostratigraphy and palynostratigraphy".
+- fassett2009a, p. 105: "the Paleocene rocks in the uppermost Kirtland Formation in the Barrel Spring area (Figure 63) represent sedimentation in an isolated bog or pond present on the Paleocene erosion surface just before deposition of the overlying Ojo Alamo Sandstone conglomerates began."; "because these authors did not carefully trench the interval in the uppermost Kirtland up to the base of the Ojo Alamo Sandstone in the Barrel Spring area, they did not observe the subtle lithologic changes".
+- sullivan2011a, p. 425: "Fassett (2005, 2009) and Fassett et al. (2000, 2002) have argued for a Paleocene age based on some key palynomorphs, an argument that has been rejected by many".
+- reeside1924a, Fig. 5, p. 49: the Kirtland shale drawn wholly opposite the "Maestrichtian", with the Pictured Cliffs sandstone.
+
+**Ruled out.**
+- *The Danian, from the Barrel Spring bed.* Superseded, as above.
+- *The Paleocene of Mesa Portales as the Kirtland's.* No source places those beds in the Kirtland; Fassett's own account removes the Kirtland from that side of the basin.
+
+**Open.** Which formation the Paleocene beds on Mesa Portales belong to. Lucas and colleagues (2009), the fullest reply to Fassett (2009), and Fassett's response to it aren't held.
+
 ## References
 
 - `hunt1992a`: Hunt, A. P.; Lucas, S. G. (1992). Stratigraphy, paleontology and age of the Fruitland and Kirtland formations (Upper Cretaceous), San Juan Basin, New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 217-239.
@@ -43,6 +66,12 @@
 - `ramezani2022a`: Ramezani, J.; Beveridge, T. L.; Rogers, R. R.; Eberth, D. A.; Roberts, E. M. (2022). Calibrating the zenith of dinosaur diversity in the Campanian of the Western Interior Basin by CA-ID-TIMS U-Pb geochronology. *Scientific Reports* 12(1): 16026. doi:10.1038/s41598-022-19896-w
 - `baltz1966a`: Baltz, E. H.; Ash, S. R.; Anderson, R. Y. (1966). History of nomenclature and stratigraphy of rocks adjacent to the Cretaceous-Tertiary boundary, western San Juan Basin, New Mexico. *U.S. Geological Survey Professional Paper* 524-D: 1-23. doi:10.3133/pp524d
 - `fassett1971a`: Fassett, J. E.; Hinds, J. S. (1971). Geology and fuel resources of the Fruitland Formation and Kirtland Shale of the San Juan Basin, New Mexico and Colorado.
+- `fassett2009a`: Fassett, J. E. (2009). New geochronologic and stratigraphic evidence confirms the Paleocene age of the dinosaur-bearing Ojo Alamo Sandstone and Animas Formation in the San Juan Basin, New Mexico and Colorado. *Palaeontologia Electronica* 12(1): 3A.
+- `baltz1967a`: Baltz, E. H. (1967). Stratigraphy and regional tectonic implications of part of Upper Cretaceous and Tertiary rocks, east-central San Juan Basin, New Mexico.
+- `fassett2002a`: Fassett, J. E.; Zielinski, R. A.; Budahn, J. R. (2002). Dinosaurs that did not die: Evidence for Paleocene dinosaurs in the Ojo Alamo Sandstone, San Juan Basin, New Mexico. In *Catastrophic Events and Mass Extinctions: Impacts and Beyond (Koeberl, C.; MacLeod, K. G., eds.)*, pp. 307-336. doi:10.1130/0-8137-2356-6.307
+- `sullivan2005a`: Sullivan, R. M.; Lucas, S. G.; Braman, D. R. (2005). Dinosaurs, pollen, and the Cretaceous-Tertiary boundary in the San Juan Basin. In *Geology of the Chama Basin (Lucas, S. G.; Zeigler, K. E.; Lueth, V. W.; Owen, D. E., eds.)*, pp. 395-407. doi:10.56577/FFC-56.395
+- `sullivan2011a`: Sullivan, R. M.; Jasinski, S. E.; Van Tomme, M. P. A. (2011). A new caenagnathid Ojoraptorsaurus boerei, n. gen., n. sp. (Dinosauria, Oviraptorosauria), from the Upper Cretaceous Ojo Alamo Formation (Naashoibito Member), San Juan Basin, New Mexico. In *Fossil Record 3*, pp. 418-428. New Mexico Museum of Natural History and Science.
+- `reeside1924a`: Reeside, J. B., Jr. (1924). Upper Cretaceous and Tertiary formations of the western part of the San Juan basin of Colorado and New Mexico.
 
 ## Other references
 
