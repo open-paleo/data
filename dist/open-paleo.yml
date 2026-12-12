@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-12T05:01:03.091Z
+  built_at: 2026-12-12T20:24:09.083Z
   clade_count: 187
-  commit: 51539dfd47aeb87b17eebfd49ccdcded7eb58bbd
+  commit: b67c949b6d844b9810014aee0d83fac2326cdf31
   genus_count: 1432
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.10
-  version: 2026.12.12
+  version: 2026.12.12.2
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -25289,10 +25289,10 @@ genera:
     synonyms:
       - name: Amphisaurus
         type: preoccupied
-        reason: Name preoccupied by Amphisaurus (Reptilia).
+        reason: Coined by Marsh (1877) and preoccupied by Amphisaurus Barkas, 1870; Marsh (1885) replaced it with Anchisaurus.
       - name: Megadactylus
         type: preoccupied
-        reason: Name preoccupied by Megadactylus (Coleoptera).
+        reason: Erected by Hitchcock (1865) for Megadactylus polyzelus. Galton (2012) notes that it was preoccupied by Megadactylus Fitzinger, 1843.
       - name: Yaleosaurus
         type: junior objective
         reason: Erected by Huene (1932) for Anchisaurus colurus Marsh, 1891. The Commission's Opinion 2361 (2015) made the holotype of that species, YPM 1883, the neotype of Anchisaurus polyzelus, so both genera rest on the same specimen.
@@ -25464,6 +25464,13 @@ genera:
         issue: 1-2
         pages: 1-361
         notes: Erected Yaleosaurus for Anchisaurus colurus.
+      - id: marsh1877e
+        authors: Marsh, O. C.
+        year: 1877
+        title: Introduction and succession of vertebrate life in America
+        journal: American Journal of Science
+        volume: s3-14
+        pages: 337-378
     taxonomy:
       - Life
       - Animalia
@@ -32935,7 +32942,7 @@ genera:
     synonyms:
       - name: Titanosaurus
         type: preoccupied
-        reason: Name preoccupied by Titanosaurus Lydekker, 1877.
+        reason: Marsh (1877) named the species Titanosaurus montanus, and replaced the genus name with Atlantosaurus later that year as preoccupied; the earlier name is Titanosaurus Lydekker, 1877.
     erected_in: marsh1877c
     species:
       - name: Atlantosaurus montanus
@@ -46434,7 +46441,7 @@ genera:
     synonyms:
       - name: Calamospondylus
         type: preoccupied
-        reason: Name preoccupied by Calamospondylus oweni Fox, 1866.
+        reason: Erected by Lydekker (1889) for Calamospondylus foxi. Lydekker (1891) replaced it with Calamosaurus, as preoccupied by Calamospondylus Fox, 1866.
     erected_in: lydekker1891a
     species:
       - name: Calamosaurus foxi
@@ -48031,7 +48038,7 @@ genera:
     synonyms:
       - name: Camptonotus
         type: preoccupied
-        reason: Name preoccupied by Camptonotus (Orthoptera).
+        reason: Erected by Marsh (1879) for Camptonotus dispar. Marsh (1885) replaced it with Camptosaurus; McDonald (2011) gives the earlier name as Camptonotus Uhler, 1864.
       - name: Symphyrophus
         type: junior subjective
         reason: Material is now generally considered indistinguishable from Camptosaurus.
@@ -48188,7 +48195,7 @@ genera:
     synonyms:
       - name: Campylodon
         type: preoccupied
-        reason: Name preoccupied by Campylodon (Pisces).
+        reason: Erected by von Huene (1929) for Campylodon ameghinoi. The name is preoccupied.
     erected_in: kuhn1961a
     species:
       - name: Campylodoniscus ameghinoi
@@ -57267,7 +57274,7 @@ genera:
     synonyms:
       - name: Coloradia
         type: preoccupied
-        reason: Name preoccupied by Coloradia (Lepidoptera).
+        reason: Erected by Bonaparte (1978) for Coloradia brevis and preoccupied by Coloradia Blake, 1863. Lambert (1983) printed Coloradisaurus in its place, and Galton (1990) credits the replacement name to him.
     species:
       - name: Coloradisaurus brevis
         etymology: From Latin 'brevis' meaning 'short', likely assigned by José F. Bonaparte to describe the relatively short skull compared to other dinosaurs from the same locality.
@@ -57335,6 +57342,25 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25023-6
         notes: Source of the hip height estimate.
+      - id: lambert1983a
+        authors: Lambert, D.
+        year: 1983
+        title: A Field Guide to Dinosaurs
+        publisher: Avon, New York
+      - id: galton1990a
+        authors: Galton, P. M.
+        year: 1990
+        title: Basal Sauropodomorpha-Prosauropoda
+        book: The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 320-344
+      - id: olshevsky1991a
+        authors: Olshevsky, G.
+        year: 1991
+        title: A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia
+        journal: Mesozoic Meanderings
+        volume: "2"
+        pages: 1-196
     taxonomy:
       - Life
       - Animalia
@@ -60608,7 +60634,7 @@ genera:
     synonyms:
       - name: Omosaurus
         type: preoccupied
-        reason: Name preoccupied by Omosaurus (Crocodilia).
+        reason: Erected by Owen (1875) for Omosaurus armatus. Lucas (1902) replaced it with Dacentrurus, as preoccupied by Omosaurus Leidy, 1856.
     erected_in: lucas1902a
     species:
       - name: Dacentrurus armatus
@@ -66434,7 +66460,7 @@ genera:
     synonyms:
       - name: Tomodon
         type: preoccupied
-        reason: Name preoccupied by Tomodon (Serpentes).
+        reason: Erected by Leidy (1865) for Tomodon horrificus. Leidy (1868) replaced it with Diplotomodon, as preoccupied by Tomodon Duméril.
     erected_in: leidy1868a
     species:
       - name: Diplotomodon horrificus
@@ -69011,7 +69037,7 @@ genera:
     synonyms:
       - name: Laelaps
         type: preoccupied
-        reason: Name preoccupied by Laelaps (Acari).
+        reason: Erected by Cope (1866) for Laelaps aquilunguis. Marsh (1877) replaced it with Dryptosaurus, as preoccupied by Laelaps Koch, 1835.
     erected_in: marsh1877b
     species:
       - name: Dryptosaurus aquilunguis
@@ -77148,7 +77174,7 @@ genera:
     synonyms:
       - name: Helopus
         type: preoccupied
-        reason: Name preoccupied by Helopus (Aves).
+        reason: Erected by Wiman (1929) for Helopus zdanskyi. Romer (1956) replaced it with Euhelopus as preoccupied; Wilson and Upchurch (2009) give the earlier name as Helopus Wagler, 1832.
     erected_in: romer1956a
     species:
       - name: Euhelopus zdanskyi
@@ -77324,7 +77350,7 @@ genera:
     synonyms:
       - name: Stereocephalus
         type: preoccupied
-        reason: Name preoccupied by Stereocephalus (Insecta).
+        reason: Erected by Lambe (1902) for Stereocephalus tutus. Lambe (1910) replaced it with Euoplocephalus as preoccupied.
     erected_in: lambe1910a
     species:
       - name: Euoplocephalus tutus
@@ -90170,7 +90196,7 @@ genera:
     synonyms:
       - name: Haplocanthus
         type: preoccupied
-        reason: Name preoccupied by Haplocanthus (Pisces).
+        reason: Erected by Hatcher (1903) for Haplocanthus priscus. Later the same year Hatcher replaced it as preoccupied by Haplacanthus Agassiz, which McIntosh and Williams (1988) date to 1844.
     erected_in: hatcher1903b
     species:
       - name: Haplocanthosaurus priscus
@@ -92696,7 +92722,7 @@ genera:
     synonyms:
       - name: Ingenia
         type: preoccupied
-        reason: Name preoccupied by Ingenia (Nematoda).
+        reason: Erected by Barsbold (1981) for Ingenia yanshini. Easter (2013) replaced it with Ajancingenia, as preoccupied by Ingenia Gerlach, 1957.
       - name: Ajancingenia
         type: boycotted
         reason: Replacement name for Ingenia, rejected by most authors due to ethical concerns over the description (including alleged plagiarism).
@@ -96673,7 +96699,7 @@ genera:
     synonyms:
       - name: Neosaurus
         type: preoccupied
-        reason: Name preoccupied by Neosaurus (Reptilia).
+        reason: Erected by Gilmore (1945) for Neosaurus missouriensis. Later the same year Gilmore replaced it with Parrosaurus, as preoccupied by Neosaurus Nopcsa, 1923.
       - name: Parrosaurus
         type: reassigned
         reason: Coined by Gilmore (1945) as a replacement for the preoccupied Neosaurus; its type species was referred to Hypsibema by Baird and Horner (1979). Brownstein (2018) uses Parrosaurus missouriensis.
@@ -104554,7 +104580,7 @@ genera:
     synonyms:
       - name: Jingia
         type: preoccupied
-        reason: Name preoccupied by Jingia (Lepidoptera).
+        reason: Erected by Ren and colleagues (2024) for Jingia dongxingensis. They replaced it with Jingiella later the same year, as preoccupied by Jingia Chen, 1983.
     erected_in: ren2024b
     species:
       - name: Jingiella dongxingensis
@@ -110390,7 +110416,7 @@ genera:
     synonyms:
       - name: Nectosaurus
         type: preoccupied
-        reason: Name preoccupied by Nectosaurus (Reptilia).
+        reason: Versluys (1910) printed Nectosaurus navajovius, credited to Brown, for a hadrosaur skull at the American Museum of Natural History. Brown (1910) described the species as Kritosaurus navajovius.
     species:
       - name: Kritosaurus navajovius
         etymology: Named for the Navajo people and their territory in the American Southwest, where the type specimen was collected in San Juan County, New Mexico.
@@ -110459,6 +110485,13 @@ genera:
         pages: 133-175
         doi: 10.1080/14772019.2013.770417
         notes: Detailed redescription and rediagnosis of the holotype AMNH 5799; places Kritosaurus within Kritosaurini and proposes Anasazisaurus as a junior synonym.
+      - id: versluys1910a
+        authors: Versluys, J.
+        year: 1910
+        title: Streptostylie bei Dinosauriern, nebst Bemerkungen über die Verwandtschaft der Vögel und Dinosaurier [Streptostyly in dinosaurs, with remarks on the relationship of birds and dinosaurs]
+        journal: Zoologische Jahrbücher, Abteilung für Anatomie und Ontogenie der Tiere
+        volume: "30"
+        pages: 175-260
     taxonomy:
       - Life
       - Animalia
@@ -128361,7 +128394,7 @@ genera:
     synonyms:
       - name: Microceratops
         type: preoccupied
-        reason: Name preoccupied by Microceratops (Hymenoptera).
+        reason: Erected by Bohlin (1953) for Microceratops gobiensis. Mateus (2008) replaced it with Microceratus, as preoccupied by Microceratops Seyrig, 1952.
     erected_in: mateus2008a
     species:
       - name: Microceratus gobiensis
@@ -131629,7 +131662,7 @@ genera:
     synonyms:
       - name: Mononychus
         type: preoccupied
-        reason: Name preoccupied by Mononychus (Coleoptera).
+        reason: Erected by Perle and colleagues (1993) for Mononychus olecranus. They replaced it with Mononykus later the same year, as preoccupied by Mononychus Schueppel, 1824.
     species:
       - name: Mononykus olecranus
         etymology: From Greek 'olekranon' meaning 'elbow head', referring to the large olecranon process of the ulna.
@@ -136247,7 +136280,7 @@ genera:
     synonyms:
       - name: Nemegtia
         type: preoccupied
-        reason: Name preoccupied by Nemegtia (Bivalvia).
+        reason: Erected by Lü and colleagues (2004) for Nemegtia barsboldi. Lü and colleagues (2005) replaced it with Nemegtomaia, as preoccupied by Nemegtia Szczechura, 1978.
     species:
       - name: Nemegtomaia barsboldi
         etymology: Named for Rinchen Barsbold, the Mongolian paleontologist who led the team that found the holotype specimen.
@@ -154237,7 +154270,7 @@ genera:
     synonyms:
       - name: Pachysaurus
         type: preoccupied
-        reason: Name preoccupied by another lizard genus; replaced by Pachysauriscus in 1959, and the underlying material is now considered referable to Plateosaurus.
+        reason: Erected by von Huene (1905) for Pachysaurus magnus. Regalado Fernández and colleagues (2023) report that Kuhn (1959) considered it preoccupied by a name listed in Fitzinger (1843).
       - name: Pachysaurops
         type: junior objective
         reason: Coined in 1961 as a replacement name for the preoccupied Pachysaurus; junior to Pachysauriscus (1959, also a Pachysaurus replacement) and ultimately referable to Plateosaurus.
@@ -154561,6 +154594,19 @@ genera:
         journal: Verhandlungen der Schweizerischen Naturforschenden Gesellschaft
         volume: "41"
         pages: 62-64
+      - id: kuhn1959a
+        authors: Kuhn, O.
+        year: 1959
+        title: Ein neuer Microsaurier aus dem deutschen Rotliegenden
+        journal: Neues Jahrbuch für Geologie und Paläontologie - Monatshefte
+        volume: "1959"
+        pages: 424-426
+      - id: fitzinger1843a
+        authors: Fitzinger, L.
+        year: 1843
+        title: Systema Reptilium. Fasciculus Primus. Amblyglossae
+        publisher: Braumüller und Seidel
+        pages: 106 pp
     taxonomy:
       - Life
       - Animalia
@@ -158695,7 +158741,7 @@ genera:
     synonyms:
       - name: Protognathus
         type: preoccupied
-        reason: Name preoccupied by Protognathus (Insecta).
+        reason: Erected by Zhang (1988) for Protognathus oxyodon. Olshevsky (1991) replaced it with Protognathosaurus, as preoccupied by Protognathus Basilewsky, 1950.
     erected_in: olshevsky1991a
     species:
       - name: Protognathosaurus oxyodon
@@ -163128,7 +163174,7 @@ genera:
     synonyms:
       - name: Rahona
         type: preoccupied
-        reason: Name preoccupied by Rahona (Lepidoptera).
+        reason: Erected by Forster and colleagues (1998) for Rahona ostromi. They replaced it with Rahonavis later the same year, as preoccupied by Rahona Griveaud.
     species:
       - name: Rahonavis ostromi
         etymology: Named for John Ostrom, the American paleontologist renowned for work on dromaeosaurids and the theropod origin of birds.
@@ -169706,7 +169752,7 @@ genera:
     synonyms:
       - name: Peltosaurus
         type: preoccupied
-        reason: Name preoccupied by Peltosaurus (Squamata).
+        reason: Glut (1972) records Peltosaurus as a name temporarily given to an armored skeleton at the American Museum of Natural History. Olshevsky (1991) lists it under Sauropelta, as preoccupied by Peltosaurus Cope, 1873.
     species:
       - name: Sauropelta edwardsorum
         etymology: Named in honor of the Edwards family; originally published as "edwardsi" by Ostrom in 1970, corrected to "edwardsorum" by Olshevsky in 1991 to adhere to Latin grammatical conventions for naming a species after multiple people.
@@ -169819,6 +169865,11 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25025-0
         notes: Source of the hip height estimate, and the appearance features.
+      - id: glut1972a
+        authors: Glut, D. F.
+        year: 1972
+        title: The Dinosaur Dictionary
+        publisher: Citadel Press
     taxonomy:
       - Life
       - Animalia
@@ -169870,7 +169921,7 @@ genera:
     synonyms:
       - name: Saurophagus
         type: preoccupied
-        reason: Name preoccupied by Saurophagus (Aves).
+        reason: Ray (1941) printed Saurophagus maximus in a popular magazine article. Camp and colleagues (1953) credit the name to Stovall and list it as a nomen nudum, preoccupied by Saurophagus Swainson, 1832; Chure (1995) replaced it with Saurophaganax.
     species:
       - name: Saurophaganax maximus
         etymology: From Latin 'maximus' meaning 'the largest' or 'greatest', reflecting the exceptional size of this large allosaurid theropod.
@@ -169968,6 +170019,21 @@ genera:
         pages: 126-142
         doi: 10.1080/02724634.1998.10011039
         notes: Treated the Saurophaganax material as Allosaurus (Saurophaganax) maximus in a morphometric study.
+      - id: ray1941a
+        authors: Ray, G. E.
+        year: 1941
+        title: Big for his Day
+        journal: Natural History
+        volume: "48"
+        issue: "1"
+        pages: 36-39
+      - id: camp1953a
+        authors: Camp, C. L.; Welles, S. P.; Green, M.
+        year: 1953
+        title: Bibliography of fossil vertebrates 1944-1948
+        journal: Geological Society of America Memoir
+        volume: "57"
+        pages: 1-465
     taxonomy:
       - Life
       - Animalia
@@ -189471,7 +189537,7 @@ genera:
     synonyms:
       - name: Limnosaurus
         type: preoccupied
-        reason: Name preoccupied by Limnosaurus (Crocodilia).
+        reason: Erected by Nopcsa (1900) for Limnosaurus transsylvanicus. Nopcsa (1903) replaced it with Telmatosaurus, as preoccupied by Limnosaurus Marsh, 1872.
       - name: Hecatasaurus
         type: junior objective
         reason: Proposed by Brown (1910) to replace the preoccupied Limnosaurus, overlooking Telmatosaurus, the replacement name Nopcsa (1903) had already given it.
@@ -194810,7 +194876,7 @@ genera:
     synonyms:
       - name: Gigantosaurus
         type: preoccupied
-        reason: Name preoccupied by Gigantosaurus (Reptilia).
+        reason: Erected by Fraas (1908) for his Tendaguru sauropods. Sternfeld (1911) replaced it with Tornieria, as preoccupied by Gigantosaurus Seeley, 1869.
       - name: Mohammadisaurus
         type: nomen nudum
         reason: Informal name used for material now considered referable to Tornieria.
