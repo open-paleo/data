@@ -1,5 +1,28 @@
 # Phonetic respellings
 
+## How are "-titan", "-pelta" and a final "-ia" spelled?
+
+*2026-12-11*
+
+**Conclusion.** `TIE-tuhn`, `PEL-tuh`, and a final `uh` for "-ia". These three endings were not reviewed with the others, and [the rules on names](../../rules/names.md) now give one spelling for each. No describing paper was read for any of these. Governs `pronunciation.phonetic` on the records listed below.
+
+"-titan": [*Angolatitan*](../../genera/A/Angolatitan.yml) (`an-GO-luh-TIE-tuhn`), [*Atacamatitan*](../../genera/A/Atacamatitan.yml) (`AT-uh-CAM-uh-TIE-tuhn`), [*Australotitan*](../../genera/A/Australotitan.yml) (`aw-STRAY-lo-TIE-tuhn`), [*Daxiatitan*](../../genera/D/Daxiatitan.yml) (`dah-SHYAH-TIE-tuhn`), [*Elaltitan*](../../genera/E/Elaltitan.yml) (`EE-lal-TIE-tuhn`), [*Garrigatitan*](../../genera/G/Garrigatitan.yml) (`GARR-ih-guh-TIE-tuhn`), [*Garumbatitan*](../../genera/G/Garumbatitan.yml) (`gah-ROOM-buh-TIE-tuhn`), [*Giraffatitan*](../../genera/G/Giraffatitan.yml) (`ji-RAF-a-TIE-tuhn`), [*Kaijutitan*](../../genera/K/Kaijutitan.yml) (`KIE-joo-TIE-tuhn`), [*Ninjatitan*](../../genera/N/Ninjatitan.yml) (`NIN-juh-TIE-tuhn`), [*Nullotitan*](../../genera/N/Nullotitan.yml) (`NOO-lo-TIE-tuhn`), [*Oceanotitan*](../../genera/O/Oceanotitan.yml) (`OH-see-AH-no-TIE-tuhn`), [*Paludititan*](../../genera/P/Paludititan.yml) (`puh-LOO-di-TIE-tuhn`), [*Patagotitan*](../../genera/P/Patagotitan.yml) (`PAT-ah-go-TIE-tuhn`), [*Petrustitan*](../../genera/P/Petrustitan.yml) (`PEE-trus-TIE-tuhn`), [*Sibirotitan*](../../genera/S/Sibirotitan.yml) (`si-BEER-o-TIE-tuhn`), [*Tyrannotitan*](../../genera/T/Tyrannotitan.yml) (`tie-RAN-o-TIE-tuhn`), [*Volgatitan*](../../genera/V/Volgatitan.yml) (`VOL-guh-TIE-tuhn`), [*Wintonotitan*](../../genera/W/Wintonotitan.yml) (`win-TON-o-TIE-tuhn`) and [*Xinjiangtitan*](../../genera/X/Xinjiangtitan.yml) (`SHEEN-JYAHNG-TIE-tuhn`).
+
+"-pelta": [*Ahshislepelta*](../../genera/A/Ahshislepelta.yml) (`AH-shi-sle-PEL-tuh`), [*Dracopelta*](../../genera/D/Dracopelta.yml) (`drak-o-PEL-tuh`) and [*Mymoorapelta*](../../genera/M/Mymoorapelta.yml) (`mie-MOHR-a-PEL-tuh`).
+
+"-ia": [*Barsboldia*](../../genera/B/Barsboldia.yml) (`bahrs-BOHL-dee-uh`), [*Borogovia*](../../genera/B/Borogovia.yml) (`bor-o-GOH-vee-uh`), [*Camelotia*](../../genera/C/Camelotia.yml) (`kam-e-LOH-tee-uh`), [*Edmontonia*](../../genera/E/Edmontonia.yml) (`ed-mon-TOHN-ee-uh`), [*Eolambia*](../../genera/E/Eolambia.yml) (`EE-o-LAM-bee-uh`), [*Foskeia*](../../genera/F/Foskeia.yml) (`fo-SKAY-uh`), [*Gastonia*](../../genera/G/Gastonia.yml) (`gas-TOH-nee-uh`), [*Heyuannia*](../../genera/H/Heyuannia.yml) (`hey-YOU-ARN-ee-uh`), [*Janenschia*](../../genera/J/Janenschia.yml) (`yah-NEN-shee-uh`), [*Labocania*](../../genera/L/Labocania.yml) (`lah-bo-KAHN-ee-uh`), [*Nedcolbertia*](../../genera/N/Nedcolbertia.yml) (`ned-kohl-BER-tee-uh`), [*Opisthocoelicaudia*](../../genera/O/Opisthocoelicaudia.yml) (`o-PIS-tho-SEEL-i-CAWD-ee-uh`), [*Richardoestesia*](../../genera/R/Richardoestesia.yml) (`ri-KARD-o-es-TEE-zee-uh`), [*Rinchenia*](../../genera/R/Rinchenia.yml) (`rin-CHEN-ee-uh`), [*Saichania*](../../genera/S/Saichania.yml) (`sie-KAHN-ee-uh`), [*Shuvuuia*](../../genera/S/Shuvuuia.yml) (`shu-VOO-ee-uh`), [*Tarchia*](../../genera/T/Tarchia.yml) (`TAHRK-ee-uh`), [*Tornieria*](../../genera/T/Tornieria.yml) (`tor-NEER-ee-uh`), [*Tsagantegia*](../../genera/T/Tsagantegia.yml) (`TSAH-gahn-TAY-gee-uh`), [*Unenlagia*](../../genera/U/Unenlagia.yml) (`oon-en-LAHG-ee-uh`) and [*Volkheimeria*](../../genera/V/Volkheimeria.yml) (`VOLK-hie-MEER-ee-uh`).
+
+Five values were respelled by hand, from no cited source: [*Lusotitan*](../../genera/L/Lusotitan.yml) (`LOO-so-TIE-tuhn`), whose ending was unstressed; [*Rukwatitan*](../../genera/R/Rukwatitan.yml) (`RUK-wah-TIE-tuhn`) and [*Duriatitan*](../../genera/D/Duriatitan.yml) (`doo-REE-uh-TIE-tuhn`), which had `TI` and `TY` and no stress on the stem; [*Duriavenator*](../../genera/D/Duriavenator.yml) (`doo-REE-uh-veh-NAY-tor`), for the stem it shares with *Duriatitan*; and [*Efraasia*](../../genera/E/Efraasia.yml) (`eh-FRAHS-ee-uh`), which had bare capital letters as syllables.
+
+**Evidence.**
+- On 2026-12-11, 30 "-titan" values ended `tuhn` and 21 `tan`; 18 "-pelta" values ended `tuh` and 3 `ta`; of the "-ia" values, 46 ended `uh`, 18 `a` and 3 `ah`.
+
+**Ruled out.**
+- *`TIE-tan`.* The spelling the earlier stress rule named, and the one given to *Xinjiangtitan* in the entry below on stems, which this supersedes for that record. Under the vowel key `a` is the vowel of "cat", and the last syllable of "titan" is reduced.
+- *A final `a` or `ah` for "-ia".* The vowel of "cat" or of "father", where the ending is reduced.
+
+**Open.** *Silutitan* has no value.
+
 ## Do the three rewritten `ipa` values stay?
 
 *2026-12-11*
