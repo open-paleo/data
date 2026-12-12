@@ -1,5 +1,20 @@
 # Phonetic respellings
 
+## Do the three rewritten `ipa` values stay?
+
+*2026-12-11*
+
+**Conclusion.** No. The `ipa` on [*Phuwiangvenator*](../../genera/P/Phuwiangvenator.yml), [*Variraptor*](../../genera/V/Variraptor.yml) and [*Kansaignathus*](../../genera/K/Kansaignathus.yml) is removed, and each record keeps its `phonetic`. This supersedes the `ipa` values given in the entries below on the genera with no value, on the stems of the "-raptor", "-venator" and "-ceratops" values, and on "-tholus", "Micro-" and "Caenagnath-". Governs `pronunciation.ipa` on the three records.
+
+**Evidence.**
+- Each of the three was written in this note to match the record's `phonetic`, from no source: /ˌpuːˌwjɑːŋvɛˈneɪtər/, /ˌværɪˈræptər/ and /ˌkænsaɪˈnæθəs/.
+
+**Ruled out.**
+- *Keeping them.* An `ipa` reads as a published transcription and, under the stress rule in [methods](../methods.md), decides the capitals of the `phonetic`. These three were derived from the `phonetic` they would then decide.
+- *Restoring the earlier values.* /fuˈwɛŋvɪnɑːtər/, /ˈværɪræptər/ and /ˌkɛnsɑːiˈnɛiθəs/ were ruled out in the entries named above, and no source for them was found.
+
+**Open.** Where the three earlier values came from is not known.
+
 ## How are the endings of species epithets spelled?
 
 *2026-12-11*
