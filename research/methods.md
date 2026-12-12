@@ -353,16 +353,6 @@
 
 **Exceptions.** A different number, not a different form of the same number, still needs the designating paper.
 
-## Stress in a `phonetic` value follows the `ipa`, then the name's ending
-
-*2026-12-09*
-
-**Rule.** Where a record has an `ipa`, the capitals in `pronunciation.phonetic` follow its stress marks, primary and secondary. Where it has none and the describing paper marks no stress, the last element of the name takes the stress that element has in the values that already mark one: `-SOR-us`, `-RAP-tor`, `-TIE-tan`, `-SEH-ruh-tops`, `-PEL-tuh`, the syllable before `-long`, the syllable before `-o-don`, and the third syllable from the end in `-ia`. A stem of two or more syllables ahead of that element takes one stress of its own, placed where English stresses the word or name the stem comes from. A pronunciation that the describing paper states decides the syllables; where the paper marks no stress, this rule adds it.
-
-**Why.** The pronunciation style in [CONTRIBUTING.md](../CONTRIBUTING.md) puts every stressed syllable in capitals, and describing papers seldom mark one. A text search of the describing papers of 131 genera whose value marked no stress found seven that state a pronunciation, and none of the seven marks stress: Funston and colleagues (2020) give *Oksoko* as "Oak-soak-oh" (funston2020a, p. 2, Results), and Xu and colleagues (2013) give *Wulatelong* as "Woo-la-tuh-long" (xu2013a, p. 86). The endings were counted in the values that marked stress on 2026-12-09: 502 of 504 `-saurus` values stress the syllable before the last, as do 44 of 45 in `-titan`, 45 of 48 in `-raptor` and all 19 in `-pelta`; 59 of 60 in `-ceratops` and 23 of 24 in `-odon` stress the third syllable from the end, as do 58 of 59 in `-ia`; 20 of 24 in `-long` stress the syllable before `-long`. The stress on the stem is a judgment about English usage and rests on no source.
-
-**Exceptions.** A one-syllable name takes no capitals. A stress that the describing paper marks is kept, also where the ending's usual stress differs.
-
 ## References
 
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
@@ -370,5 +360,3 @@
 - `benton2000c`: Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N. (2000). Mongolian place names and stratigraphic terms. In *The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)*, pp. xxii-xxviii. Cambridge University Press, Cambridge.
 - `jerzykiewicz1991a`: Jerzykiewicz, T.; Russell, D. A. (1991). Late Mesozoic stratigraphy and vertebrates of the Gobi Basin. *Cretaceous Research* 12(4): 345-377. doi:10.1016/0195-6671(91)90015-5
 - `averianov2000a`: Averianov, A. O.; Skutschas, P. P. (2000). A eutherian mammal from the Early Cretaceous of Russia and biostratigraphy of the Asian Early Cretaceous vertebrate assemblages. *Lethaia* 33: 330-340.
-- `funston2020a`: Funston, G. F.; Chinzorig, T.; Tsogtbaatar, K.; Kobayashi, Y.; Sullivan, C.; Currie, P. J. (2020). A new two-fingered dinosaur sheds light on the radiation of Oviraptorosauria. *Royal Society Open Science* 7(10): 201184. doi:10.1098/rsos.201184
-- `xu2013a`: Xu, X.; Tan, Q. W.; Wang, S.; Sullivan, C.; Hone, D. W. E.; Han, F. L.; Ma, Q. Y.; Tan, L.; Xiao, D. (2013). A new oviraptorid from the Upper Cretaceous of Nei Mongol, China, and its stratigraphic implications. *Vertebrata PalAsiatica* 51(2): 85-101.

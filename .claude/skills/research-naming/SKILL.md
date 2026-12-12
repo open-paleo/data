@@ -7,7 +7,7 @@ allowed-tools: Bash Read Write Agent AskUserQuestion
 
 # Research: a name
 
-This skill collects what the papers print about a name. It doesn't write the `etymology` or the `pronunciation`. That happens at step 7, and only after the user has seen the statements.
+This skill collects what the papers print about a name. It doesn't decide the `etymology` or the `pronunciation`. [`rules/names.md`](../../../rules/names.md) does that, and only after the user has seen the statements.
 
 Never establish what a paper contains by searching it. A search hit shows that a paper is worth reading. A reader, a model given the whole paper and one fixed question, establishes what the paper states.
 
@@ -61,8 +61,8 @@ It is asked without a context file.
 6. **Compare with the record.** List, for the genus and each species, what the record's `etymology` and `pronunciation` give that no statement supports, and what the statements give that the record lacks. A statement is what one paper prints; it doesn't show that no other source gives the same thing. To see the text around a statement, pipe its quote to `corpus quote check --key K --context`, which also gives the printed page.
 
 7. **Propose. Gate: show the proposed values before writing anything.**
-   - `etymology` gives what the naming paper states, in the style [`CONTRIBUTING.md`](../../../CONTRIBUTING.md) sets for editorial prose. Characters, a romanization or a meaning that no read paper prints is removed, or kept with the source it came from named to the user.
-   - A pronunciation the paper states decides the syllables of `pronunciation.phonetic`; the stress rule in [`research/methods.md`](../../../research/methods.md) and the vowel key in `CONTRIBUTING.md` decide the rest. Where no paper states one, the entries in [`research/topics/phonetic-respellings.md`](../../../research/topics/phonetic-respellings.md) apply.
+   - [`rules/names.md`](../../../rules/names.md) decides both fields: what an `etymology` may give, and how a `phonetic` value and an `ipa` are written. Work through it from the stored statements only.
+   - Where no paper states a pronunciation, write that in the research entry. The reasoning behind the spellings is in [`research/topics/phonetic-respellings.md`](../../../research/topics/phonetic-respellings.md).
    - Show the user each proposed value, what it rests on, and each place the statements leave open. Then show the research entry in full before writing it.
 
 8. **Ask about committing.** At a natural stopping point, ask the user whether to have the corpus session commit the new extractions. Don't run git in the corpus.

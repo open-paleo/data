@@ -10,7 +10,7 @@
 - Each of the three was written in this note to match the record's `phonetic`, from no source: /ˌpuːˌwjɑːŋvɛˈneɪtər/, /ˌværɪˈræptər/ and /ˌkænsaɪˈnæθəs/.
 
 **Ruled out.**
-- *Keeping them.* An `ipa` reads as a published transcription and, under the stress rule in [methods](../methods.md), decides the capitals of the `phonetic`. These three were derived from the `phonetic` they would then decide.
+- *Keeping them.* An `ipa` reads as a published transcription and, under the stress rule in [the rules on names](../../rules/names.md), decides the capitals of the `phonetic`. These three were derived from the `phonetic` they would then decide.
 - *Restoring the earlier values.* /fuˈwɛŋvɪnɑːtər/, /ˈværɪræptər/ and /ˌkɛnsɑːiˈnɛiθəs/ were ruled out in the entries named above, and no source for them was found.
 
 **Open.** Where the three earlier values came from is not known.
@@ -149,7 +149,7 @@ Greek, Latin and English: [*Acheroraptor*](../../genera/A/Acheroraptor.yml) (`AK
 
 *2026-12-11*
 
-**Conclusion.** Yes, `o`, except where the describing paper states the pronunciation. Governs `pronunciation.phonetic` on [*Ligabueino*](../../genera/L/Ligabueino.yml) (`LEE-gah-BOO-ay-EE-no`), [*Pantydraco*](../../genera/P/Pantydraco.yml) (`PANT-ee-DRAY-ko`) and [*Hippodraco*](../../genera/H/Hippodraco.yml) (`hip-o-DRAH-ko`), which also takes the `ko` the other "-draco" values have. [*Oksoko*](../../genera/O/Oksoko.yml) keeps `OAK-soak-oh`, the syllables its describing paper gives (see [methods](../methods.md)).
+**Conclusion.** Yes, `o`, except where the describing paper states the pronunciation. Governs `pronunciation.phonetic` on [*Ligabueino*](../../genera/L/Ligabueino.yml) (`LEE-gah-BOO-ay-EE-no`), [*Pantydraco*](../../genera/P/Pantydraco.yml) (`PANT-ee-DRAY-ko`) and [*Hippodraco*](../../genera/H/Hippodraco.yml) (`hip-o-DRAH-ko`), which also takes the `ko` the other "-draco" values have. [*Oksoko*](../../genera/O/Oksoko.yml) keeps `OAK-soak-oh`, the syllables its describing paper gives (see [the rules on names](../../rules/names.md)).
 
 **Evidence.**
 - Seven values ended in an unstressed "o" on 2026-12-11: four spelled `o` or `co` and three `oh`.
@@ -227,7 +227,7 @@ Greek, Latin and English: [*Acheroraptor*](../../genera/A/Acheroraptor.yml) (`AK
 **Evidence.**
 - Of the 314 "-osaurus" genera with a value on 2026-12-11, 224 spelled the vowel `o`, 51 `oh`, 22 `uh` and 10 another way.
 - Of the 79 that carry an `ipa`, 39 have /oʊ/ there and 37 have /ə/. Those with /oʊ/ were spelled `o` (21), `oh` (17) and `toe` (1); those with /ə/ were spelled `uh` (20), `o` (15) and `oh` (2). *Tyrannosaurus*, *Stegosaurus*, *Allosaurus* and *Spinosaurus* have /ə/ and `o`.
-- The 38 "-osaurus" values that ended `SOR-uhs` all carried an `ipa`; 273 ended `SOR-us`, the ending the [methods](../methods.md) rule on stress names.
+- The 38 "-osaurus" values that ended `SOR-uhs` all carried an `ipa`; 273 ended `SOR-us`, the ending the [the rules on names](../../rules/names.md) rule on stress names.
 
 **Ruled out.**
 - *`oh` throughout.* Exact by the vowel key as it stood, and the spelling in the key's own example. It would have changed about 260 values in place of about 85.
@@ -331,7 +331,7 @@ Greek, Latin and English: [*Acheroraptor*](../../genera/A/Acheroraptor.yml) (`AK
 - *`EE-jee` for* Igai*.* A soft "g", and the "a" is dropped.
 - *`EE-gy` for* Igai*.* Two syllables with "ai" as in "eye". "gy" invites the same soft "g".
 
-**Open.** No describing paper was read whole for a stated pronunciation; one that states it decides the syllables (see [methods](../methods.md)). The Egyptological writing of Igai's name was taken from an article on the god that the reference store does not hold. A recording of the authors saying *Pendraig*, *Alpkarakush* or *Maxakalisaurus* would test those three.
+**Open.** No describing paper was read whole for a stated pronunciation; one that states it decides the syllables (see [the rules on names](../../rules/names.md)). The Egyptological writing of Igai's name was taken from an article on the god that the reference store does not hold. A recording of the authors saying *Pendraig*, *Alpkarakush* or *Maxakalisaurus* would test those three.
 
 ## How is a pinyin syllable respelled?
 
@@ -390,7 +390,7 @@ Greek, Latin and English: [*Acheroraptor*](../../genera/A/Acheroraptor.yml) (`AK
 
 *2026-12-11*
 
-**Conclusion.** Yes. An ending takes the spelling the [methods](../methods.md) rule on stress names for it, and a stem shared by several genera takes one spelling. Governs `pronunciation.phonetic` on [*Albertaceratops*](../../genera/A/Albertaceratops.yml) (`al-BUHR-tuh-SEH-ruh-tops`), [*Liaoceratops*](../../genera/L/Liaoceratops.yml) (`LYOW-SEH-ruh-tops`) and the ending of [*Tachiraptor*](../../genera/T/Tachiraptor.yml) (`-RAP-tor`). `al-BUHR-tuh` is the spelling [*Albertadromeus*](../../genera/A/Albertadromeus.yml) has for the same stem.
+**Conclusion.** Yes. An ending takes the spelling the [the rules on names](../../rules/names.md) rule on stress names for it, and a stem shared by several genera takes one spelling. Governs `pronunciation.phonetic` on [*Albertaceratops*](../../genera/A/Albertaceratops.yml) (`al-BUHR-tuh-SEH-ruh-tops`), [*Liaoceratops*](../../genera/L/Liaoceratops.yml) (`LYOW-SEH-ruh-tops`) and the ending of [*Tachiraptor*](../../genera/T/Tachiraptor.yml) (`-RAP-tor`). `al-BUHR-tuh` is the spelling [*Albertadromeus*](../../genera/A/Albertadromeus.yml) has for the same stem.
 
 **Evidence.**
 - Of the 64 "-ceratops" values, 40 ended `SEH-ruh-tops` on 2026-12-11, 14 `SER-a-tops`, 7 `SERR-uh-tops`, 1 `SAYR-a-tops` and these two `SERRA-tops`.
