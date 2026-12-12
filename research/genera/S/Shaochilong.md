@@ -8,7 +8,7 @@
 
 **Evidence.**
 - brusatte2009a, p. 1052, Etymology: "Shaochi Chinese for "shark tooth," referring to the "sharktoothed" carcharodontosaurid theropods; long Chinese for dragon."
-- hu1964a, p. 53: "it can be regarded as a new species, named after its locality — Maortu — as *Chilantaisaurus maortuensis*."
+- hu1964a, p. 53 (translated): "it can be regarded as a new species, named after its locality — Maortu — as *Chilantaisaurus maortuensis*."
 
 **Ruled out.**
 - *The characters 鲨齿 and 龙 with the pinyin "shāchǐ" and "lóng".* The record gave them; the paper prints neither, on a read of the text and of the page image, and "shāchǐ" does not match the name's "Shao".
