@@ -1,5 +1,25 @@
 # Phonetic respellings
 
+## How are "-tholus", "Micro-" and "Caenagnath-" read?
+
+*2026-12-11*
+
+**Conclusion.** "-tholus" is `THOH-lus`, "Micro-" is `MIE-kro`, and "Caenagnath-" begins `SEE-nag`. No describing paper was read for any of these, and the stems rest on no cited source. Governs `pronunciation.phonetic` on [*Acrotholus*](../../genera/A/Acrotholus.yml) (`AK-ro-THOH-lus`), [*Brontotholus*](../../genera/B/Brontotholus.yml) (`BRON-to-THOH-lus`), [*Platytholus*](../../genera/P/Platytholus.yml) (`PLAT-ee-THOH-lus`), [*Sphaerotholus*](../../genera/S/Sphaerotholus.yml) (`SFEE-ro-THOH-lus`), [*Microceratus*](../../genera/M/Microceratus.yml) (`MIE-kro-SEH-ruh-tus`), [*Microvenator*](../../genera/M/Microvenator.yml) (`MIE-kro-veh-NAY-tor`), [*Brontomerus*](../../genera/B/Brontomerus.yml) (`BRON-to-MEE-rus`), [*Caenagnathus*](../../genera/C/Caenagnathus.yml) (`SEE-nag-NATH-us`), [*Caenagnathasia*](../../genera/C/Caenagnathasia.yml) (`SEE-nag-nath-AY-zhuh`), [*Adelolophus*](../../genera/A/Adelolophus.yml) (`uh-DEL-o-LOH-fus`), [*Aoniraptor*](../../genera/A/Aoniraptor.yml) (`ah-OH-nee-RAP-tor`) and [*Kansaignathus*](../../genera/K/Kansaignathus.yml) (`KAN-sie-NATH-us`), and `pronunciation.ipa` on *Kansaignathus* (/ˌkænsaɪˈnæθəs/).
+
+- "Cae-" is read as in "Cenozoic", from the same Greek root. *Caenagnathasia* keeps the stem of *Caenagnathus* and ends as [*Asiaceratops*](../../genera/A/Asiaceratops.yml) begins.
+- *Kansaignathus* had no value. Its `ipa` had the `NAY-thus` reading ruled out in the entry below on "-gnathus" and is rewritten to match the value; it has no source.
+
+**Evidence.**
+- Sibling values as they stood on 2026-12-11: `MIE-kro` on *Microraptor*, `AK-ro` on *Acrocanthosaurus*, `AY-zhuh` on *Asiaceratops*.
+
+**Ruled out.**
+- *`THO-lus` and `thole-lus`.* Under the vowel key `o` is the vowel of "hot", and "thole" is an English word standing in for a syllable.
+- *`MIKE-ro-KER-ah-tus` for* Microceratus*.* An English word for the first syllable, and a hard "c" where "-ceratops" has `SEH`.
+- *`KAY-nag` and `see-NAG` for "Caenagnath-".* Two readings of one stem.
+- *`ay-OH-nee` for* Aoniraptor*.* An English reading of the letter "a" in a Tehuelche word.
+
+**Open.** No source was found for how Tehuelche "aoni" is said. *Caenagnathasia* changed its stress from "NAG" to "AY" by judgment. Species epithets carry `phonetic` values of their own, and none has been reviewed against the entries in this note.
+
 ## Which vowel does `ow` stand for?
 
 *2026-12-11*
