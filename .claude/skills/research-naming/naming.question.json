@@ -1,0 +1,164 @@
+{
+  "name": "naming",
+  "version": 2,
+  "system": "You read one scientific paper, supplied in full as the user message, and report what it prints. You have no tools. Answer only from the text supplied. Never use outside knowledge about the name, and never judge whether an explanation is right.",
+  "prompt": "The text after the line of equals signs is one complete paper, converted from PDF. Conversion leaves defects: words hyphenated across lines, running heads, misread letters, and sometimes parts of neighboring articles. A marker of the form {{page_marker}} starts PDF page N.\n\nName: {{subject.name}}\nOther forms it may be printed under: {{subject.variants}}\nWhere one of those forms combines a species name with a different genus name, only the species name is asked about. The other genus name is another taxon's name.\n{{context}}\nReport every sentence, clause or caption in the paper that explains this name or any species name combined with it: what the name or its parts mean, the language and words it is built from, any characters or romanization given for those words, who or what it is named for, and how it is said (a stated pronunciation, a respelling, stress marks, or phonetic symbols). Include the etymology paragraph of the systematic section, the abstract, footnotes, acknowledgments and passing mentions. Read to the end of the paper before answering.\n\nDo not report:\n- a sentence that only uses the name without explaining it;\n- the explanation of another taxon's name, including a genus name under which a species was first named or to which it was once referred.\n\nFor each statement give:\n- quote: the sentence or clause, copied exactly as printed in the text supplied, with no ellipsis and no corrections. Copy characters of other scripts and accented letters as they stand. The paper may be supplied as an English translation followed by its original-language text. Then take every quote from the original-language text and never from the translation, and put the English in quote_in_english.\n- quote_in_english: an English translation if the quote is not in English, otherwise null.\n- pdf_page: the N of the page marker that precedes the quote, or null if there is none.\n- section: where it appears (abstract, systematic paleontology, etymology, footnote, ...).\n- name_explained: the name the statement explains, as printed (the genus name, or a species epithet).\n- kind: \"meaning\" (what the name or a part of it means or is built from), \"eponym\" (who or what it is named for), \"pronunciation\" (how it is said), or \"other\".\n- elements: each word the name is said to be built from, as printed, with the language and meaning the paper gives it. Empty if the statement gives none. For each give element_as_printed, language_as_printed (or null), meaning_as_printed (or null), and script_or_romanization_as_printed (characters of another script, or a romanization, printed for it inside the quote, or null). Never fill this from another sentence, a heading or a caption: where characters for the name are printed elsewhere, report that place as a statement of its own.\n- read_from_image: true only when the statement describes a page image attached after the text; then put a description of what is printed in quote, beginning with \"FIGURE:\". Otherwise false.\n\nAlso give:\n- etymology_section_present: true if the paper has a paragraph or line headed Etymology, Derivation of name, or the like, for this name.\n- pronunciation_stated: true if the paper states anywhere how this name is said.\n- naming_in_figures_not_in_text: explanations of the name that appear only in a figure you cannot read from the text.\n- attached_images: one item for each page image attached after the text, and empty when none is attached. Give pdf_page and, in note, what the page shows.\n- defects_in_copy: defects that may have hidden or damaged a statement, such as characters of another script lost in conversion.\n\nIf the paper never prints the name, set name_mentioned to false and return no statements.\n\n====================\n{{paper}}",
+  "context_intro": "What other papers print about this name. Report what this paper prints, whether or not it agrees:",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "paper_subject": {
+        "type": "string"
+      },
+      "name_mentioned": {
+        "type": "boolean"
+      },
+      "etymology_section_present": {
+        "type": "boolean"
+      },
+      "pronunciation_stated": {
+        "type": "boolean"
+      },
+      "statements": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "quote": {
+              "type": "string"
+            },
+            "quote_in_english": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "pdf_page": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "section": {
+              "type": "string"
+            },
+            "name_explained": {
+              "type": "string"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "meaning",
+                "eponym",
+                "pronunciation",
+                "other"
+              ]
+            },
+            "elements": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "element_as_printed",
+                  "language_as_printed",
+                  "meaning_as_printed",
+                  "script_or_romanization_as_printed"
+                ],
+                "properties": {
+                  "element_as_printed": {
+                    "type": "string"
+                  },
+                  "language_as_printed": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "meaning_as_printed": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "script_or_romanization_as_printed": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            },
+            "read_from_image": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "quote",
+            "quote_in_english",
+            "pdf_page",
+            "section",
+            "name_explained",
+            "kind",
+            "elements",
+            "read_from_image"
+          ]
+        }
+      },
+      "naming_in_figures_not_in_text": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "defects_in_copy": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "attached_images": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pdf_page",
+            "note"
+          ],
+          "properties": {
+            "pdf_page": {
+              "type": "integer"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "required": [
+      "paper_subject",
+      "name_mentioned",
+      "etymology_section_present",
+      "pronunciation_stated",
+      "statements",
+      "naming_in_figures_not_in_text",
+      "defects_in_copy",
+      "attached_images"
+    ]
+  },
+  "quote_fields": [
+    "statements[].quote"
+  ],
+  "page_field": "pdf_page",
+  "image_field": "read_from_image",
+  "union_fields": [
+    "elements"
+  ],
+  "figure_field": "naming_in_figures_not_in_text",
+  "reference_fields": [],
+  "citation_fields": [],
+  "image_note_field": "attached_images"
+}
