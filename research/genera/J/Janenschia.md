@@ -1,5 +1,20 @@
 # *Janenschia*
 
+## Which stages does the *Janenschia* holotype take now that the member is re-dated?
+
+*2026-12-17*
+
+**Conclusion.** Tithonian and Berriasian, Late Jurassic and Early Cretaceous, the member's range. Supersedes the 2026-11-26 entry on the stages; the rule of the 2026-10-07 entry (the holotype takes the member's range) stands. The member loses the Kimmeridgian and regains the Berriasian (see [Upper Dinosaur](../../stratigraphy/u/upper-dinosaur.md)). Wild's (1991) upper Kimmeridgian for the type stratum is relayed from a page of Janensch (1961) that gives no age, and no other source dates Quarry B. Governs `stage: [Tithonian, Berriasian]`, `name: [Late Jurassic, Early Cretaceous]` and `resolution: unit` on [*Janenschia robusta*](../../../genera/J/Janenschia.yml).
+
+**Evidence.**
+- wild1991a, p. 3: "Stratum typicum: Oberer Sauriermergel, oberes Kimmeridge (Janensch 1961: 188)." ["Type stratum: Upper Saurian Marl, upper Kimmeridgian (Janensch 1961: 188).", translated].
+- janensch1961a, p. 188: the page holds humerus descriptions and a table of measurements by horizon, with no age for any bed.
+
+**Ruled out.**
+- *Kimmeridgian.* Relayed from a page that does not give it.
+
+**Open.** Nothing dates Quarry B itself.
+
 ## Does the *Janenschia* holotype keep the Berriasian?
 
 *2026-11-26*
@@ -48,8 +63,9 @@
 
 ## References
 
-- `schrank2005a`: Schrank, E. (2005). Dinoflagellate cysts and associated aquatic palynomorphs from the Tendaguru Beds (Upper Jurassic–Lower Cretaceous) of southeast Tanzania. *Palynology* 29(1): 49-85. doi:10.1080/01916122.2005.9989604
 - `wild1991a`: Wild, R. (1991). Janenschia n. g. robusta (E. Fraas 1908) pro Tornieria robusta (E. Fraas 1908) (Reptilia, Saurischia, Sauropodomorpha) [Janenschia n. g. robusta (E. Fraas 1908) for Tornieria robusta (E. Fraas 1908) (Reptilia, Saurischia, Sauropodomorpha)]. *Stuttgarter Beiträge zur Naturkunde, Serie B (Geologie und Paläontologie)* 173: 1-4.
+- `janensch1961a`: Janensch, W. (1961). Die Gliedmaßen und Gliedmaßengürtel der Sauropoden der Tendaguru-Schichten [The limbs and limb girdles of the sauropods of the Tendaguru Beds]. *Palaeontographica, Supplement 7* 1. Reihe, Teil 3: 177-235.
+- `schrank2005a`: Schrank, E. (2005). Dinoflagellate cysts and associated aquatic palynomorphs from the Tendaguru Beds (Upper Jurassic–Lower Cretaceous) of southeast Tanzania. *Palynology* 29(1): 49-85. doi:10.1080/01916122.2005.9989604
 - `mannion2019a`: Mannion, P. D.; Upchurch, P.; Schwarz, D.; Wings, O. (2019). Taxonomic affinities of the putative titanosaurs from the Late Jurassic Tendaguru Formation of Tanzania: phylogenetic and biogeographic implications for eusauropod dinosaur evolution. *Zoological Journal of the Linnean Society* 185(3): 784-909. doi:10.1093/zoolinnean/zly068
 - `bussert2009a`: Bussert, R.; Heinrich, W. D.; Aberhan, M. (2009). The Tendaguru Formation (Late Jurassic to Early Cretaceous, southern Tanzania): definition, palaeoenvironments, and sequence stratigraphy. *Fossil Record* 12(2): 141-174. doi:10.5194/fr-12-141-2009
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.

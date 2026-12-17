@@ -1,76 +1,41 @@
 # Tendaguru
 
-## Does Zwierzycki (1914) date the Trigonia schwarzi Bed himself?
+## What is the age of the Tendaguru Formation?
 
-*2026-11-28*
+*2026-12-17*
 
-**Conclusion.** Yes; the stages gain the Barremian. Answers the 2026-11-23 entry's Open line. Zwierzycki dates the bed from its own cephalopods: most of its forms occur "both in the upper Valanginian and the Hauterivian", and "only the *Crioceras* forms and the *Hamulina* species would seem to point to a higher level, perhaps Barremian"; his overview table spans the bed across the Valanginian, Hauterivian and Barremian. The Barremian is a hedged reading of part of the fauna, which counts. No genus record comes from the bed. Governs `stages` on [Tendaguru](../../../stratigraphy/t/tendaguru.yml).
+**Conclusion.** Oxfordian to Aptian, Late Jurassic and Early Cretaceous. Three works date the unit as a whole. Zwierzycki (1914) gives the beds a span from about the Oxfordian upward. Dietrich (1933) gives them the lowest Kimmeridgian to the Lower Aptian, and dates the top division, his Schwarzistufe, Hauterivian to Lower Aptian from its bivalves and from ammonites at Mikadi, Niongala and Ntandi. Bussert and colleagues (2009) give at least the middle Oxfordian to the Hauterivian. The union is Oxfordian to Aptian. Parkinson (1930) adds an Aptian ammonite locality near the Mbemkuru River. Kitchin's (1929) Lower Cretaceous age for most of the series is superseded: Dietrich (1933) names it and rejects it, and Schuchert (1934) rejects the derived ammonites it needs. Governs `period` and `stages` on [Tendaguru](../../../stratigraphy/t/tendaguru.yml).
 
 **Evidence.**
+- zwierzycki1914a, p. 96: "wir haben vielmehr in den Tendaguruschichten ein lückenloses Profil, das etwa vom Oxford bis zum Aptien sämtliche Jura- und Kreidehorizonte aufweist" ["we have rather in the Tendaguru beds an unbroken section that shows every Jurassic and Cretaceous horizon from about the Oxfordian to the Aptian", translated].
 - zwierzycki1914a, p. 83: "In der Mehrzahl sind es Formen, die in anderen Gebieten sowohl im oberen Valengin wie im Hauterive heimisch sind. Nur die Crioceraten und die Hamulinen dürften für ein höheres Niveau, etwa Barrême, sprechen." ["The majority are forms that occur in other regions in both the upper Valanginian and the Hauterivian. Only the *Crioceras* forms and the *Hamulina* species would seem to point to a higher level, perhaps Barremian.", translated].
-
-**Ruled out.** Nothing.
-
-**Open.** Nothing.
-
-## Does Bussert and colleagues' "possibly Aptian" add the Aptian?
-
-*2026-11-27*
-
-**Conclusion.** No; the stages stand, Oxfordian to Hauterivian. Bussert and colleagues (2009) commit to a range ending in the Hauterivian and name the Aptian only as a possible extension, which [ages](../../../rules/ages.md) excludes for stages as for epochs. Governs `stages` on [Tendaguru](../../../stratigraphy/t/tendaguru.yml), unchanged.
-
-**Evidence.**
-- bussert2009a, p. 170: "The age of the Tendaguru Formation ranges at least from the middle Oxfordian to the Hauterivian or possibly Aptian".
-
-**Ruled out.**
-- *Aptian.* A possibility beyond the committed range.
-
-**Open.** Nothing.
-
-## Which parts of the Tendaguru Formation carry its Oxfordian and its Early Cretaceous stages?
-
-*2026-11-23*
-
-**Conclusion.** Oxfordian through Hauterivian, as the 2026-09-30 entry gives it. Bussert and colleagues (2009) date the type area from the middle Oxfordian through the Tithonian for the Lower to Upper Dinosaur members, and from the Valanginian through the Hauterivian, or possibly the Aptian, for the Rutitrigonia bornhardti-schwarzi Member at the top, so the Valanginian and Hauterivian belong to the uppermost member. Schrank (2005) dates the Nerinea Bed Oxfordian–Kimmeridgian on dinoflagellate cysts, and a Muderongia–Oligosphaeridium assemblage late Valanginian–Hauterivian; that assemblage comes from the Namunda Plateau, 8 km south of Tendaguru, and only probably from the Trigonia schwarzi Bed. Mannion and colleagues (2019) call the formation Kimmeridgian–Tithonian, but they write only of its Late Jurassic, dinosaur-bearing part and place every sauropod they treat in the Upper Dinosaur Member. Governs `stages` (Oxfordian–Hauterivian) on [Tendaguru](../../../stratigraphy/t/tendaguru.yml).
-
-**Evidence.**
-- bussert2009a, p. 156: "the age of the Tendaguru Formation ranges in the type area from the middle Oxfordian through the Tithonian (Lower to Upper Dinosaur Member) and from the Valanginian through Hauterivian or possibly Aptian (Rutitrigonia bornhardti-schwarzi Member)".
-- bussert2009a, p. 157: for the Lower Dinosaur Member, "Previous opinions had tentatively suggested an Oxfordian ... or even a Callovian age (Dietrich 1927a)".
+- dietrich1933a, p. 78: "Die Tendaguruschichten (JANENSCH) umfassen einen Zeitraum vom untersten Kimmeridge bis zum Unterapt." ["The Tendaguru beds (Janensch) span a period from the lowest Kimmeridgian to the Lower Aptian.", translated].
+- dietrich1933a, p. 78: "so die Schwarzistufe vom Hauterive bis Unterapt, ohne weiter teilbar zu sein" ["so the Schwarzistufe from the Hauterivian to the Lower Aptian, without being further divisible", translated].
+- dietrich1933a, p. 49: "Unsere Ex. sprechen dafür, daß in Mikadi und Niongala die Schwarzistufe eher oberes als unteres Neokom enthält, ungefähr Barrème bis Unterapt, wie auch die Ammoniten lehren. Dasselbe gilt für Ntandi." ["Our specimens indicate that at Mikadi and Niongala the Schwarzistufe holds upper rather than lower Neocomian, roughly Barremian to Lower Aptian, as the ammonites also show. The same holds for Ntandi.", translated].
+- parkinson1930a, p. 12: "that to the east on slightly rising ground not far from the Mbemkuru River and of Aptian age (Spath) falls probably between the faults (many ammonites, rare trigonias)".
 - bussert2009a, p. 170: "The age of the Tendaguru Formation ranges at least from the middle Oxfordian to the Hauterivian or possibly Aptian, but the exact chronostratigraphy of its members still needs to be established."
-- schrank2005a, p. 49: the cysts come "from the dinosaur-bearing Tendaguru Beds (Upper Jurassic-Lower Cretaceous)"; "the Rigaudella aemula-Chlamydophorella wallala assemblage from the Nerinea Bed (Oxfordian to Kimmeridgian)"; "the Muderongia-Oligosphaeridium assemblage probably from the Trigonia schwarzi Bed at Namunda Plateau, 8 km south of Tendaguru".
-- schrank2005a, p. 78: "This indicates a late Valanginian to Hauterivian age for the Muderongia—Oligosphaeridium assemblage, which is supported by ammonite data from the Trigonia schwarzi Bed (Valanginian to Barremian; Zwierzycki, 1914)".
-- mannion2019a, p. 785: "The Late Jurassic section of the Tendaguru Formation of south-eastern Tanzania"; p. 862: "The Late Jurassic (Kimmeridgian–Tithonian) Tendaguru Formation has yielded evidence for at least seven sauropod genera".
-- mannion2019a, pp. 788, 812, 817, 822: "Upper Dinosaur Member (Upper Saurian Bed), Tendaguru Formation; Tithonian, Late Jurassic", the horizon line for each sauropod treated.
+- bussert2009a, p. 149: "The *schwarzi* Stage was considered to be late Valanginian to early Aptian in age (Dietrich 1933a, 1933b)."
+- kitchin1929a, p. 215: "It is clear that both the Middle and Upper Deinosaur Beds belong to a narrowly limited subdivision of Lower Cretaceous time, and in my opinion there is no evidence to suggest that they are older than Valanginian."
+- dietrich1933a, p. 7: Kitchin reads the evidence to mean "daß die ganzen Tendaguruschichten höchstens die Valendis-Stufe umfassen. Dies ist viel zu weit gegangen, wie sich zeigen wird." ["that the whole of the Tendaguru beds span at most the Valanginian. This goes much too far, as will be shown.", translated].
+- schuchert1934a, p. 464: "There were no coastal cliffs or highlands from which Jurassic boulders with ammonites could have come, and all of the rare conglomeratic material, with the exception of an occasional gneiss pebble, is of intraformational origin."
 
 **Ruled out.**
-- *Kimmeridgian–Tithonian as the formation's span.* Mannion and colleagues write of "The Late Jurassic section" and date the dinosaur-bearing interval, not the formation; the members that Bussert and colleagues and Schrank date run from the middle Oxfordian into the Early Cretaceous.
-- *Callovian.* Bussert and colleagues give it only as an earlier, tentative opinion of Dietrich (1927) for the Lower Dinosaur Member, which they do not adopt. The many Callovian records in Schrank (2005) are previous records of individual cyst species in Australia, Europe and elsewhere, not ages for these beds.
-- *Aptian.* Bussert and colleagues offer it as "possibly", a possibility beside their Valanginian through Hauterivian, not a reading of its own.
+- *Aptian from Zwierzycki (1914) or Hennig (1937).* Their tables place the Aptian in the Kiturika (Urgon) and Makonde facies above the *Trigonia schwarzi* bed, rocks outside the unit; hennig1937a, p. 294: "Apt | Makonde-Sandstein (kontinental) | Urgon (marin)". Zwierzycki's span counts only as far as his own age for the *Trigonia schwarzi* bed, the Barremian.
+- *Aptian from Bussert and colleagues (2009).* They give it as "possibly", beyond the range they commit to. The stage rests on Dietrich (1933).
+- *Callovian.* Bussert and colleagues' column gives the Lower Dinosaur Member "? Callovian to middle Oxfordian", and Zwierzycki's table sets the lowest dinosaur bed beside the Callovian. Both are ages for one member, set aside because other statements date the whole unit.
+- *Lower Cretaceous for most of the series.* Kitchin (1929), superseded as above.
+- *Kimmeridgian–Tithonian as the formation's span.* Mannion and colleagues (2019) write of "The Late Jurassic section of the Tendaguru Formation" (mannion2019a, p. 785) and date the dinosaur-bearing interval.
 
-**Open.** Schrank relays an ammonite age of "Valanginian to Barremian" for the Trigonia schwarzi Bed from Zwierzycki (1914). If Zwierzycki dates the bed himself, it is an own reading that would add the Barremian; it has not been read. The Early Cretaceous cyst age rests on the Namunda Plateau samples, off the type area, and on a probable bed assignment.
-
-## What is the age of the Tendaguru Formation, and of its dinosaurs?
-
-*2026-09-30*
-
-**Conclusion.** The formation runs from the middle Oxfordian into the Early Cretaceous (Valanginian–Hauterivian, possibly Aptian), the Cretaceous belonging at least to the top member; its dinosaurs are Kimmeridgian–Tithonian, with the Upper Dinosaur Member possibly reaching the Berriasian. Governs `stages` (Oxfordian–Hauterivian) on Tendaguru, the stages of the [Upper Dinosaur](../../../stratigraphy/u/upper-dinosaur.yml) and [Middle Dinosaur](../../../stratigraphy/m/middle-dinosaur.yml) members, and the Late Jurassic of taxa such as [*Giraffatitan brancai*](../../../genera/G/Giraffatitan.yml) and [*Kentrosaurus aethiopicus*](../../../genera/K/Kentrosaurus.yml).
-
-**Evidence.**
-- bussert2009a, p. 141: "we raise the Tendaguru Beds to formational rank and recognise six members", the top being the "Rutitrigonia bornhardti-schwarzi Member"; "The age of the whole formation apparently ranges at least from the middle Oxfordian to the Valanginian through Hauterivian or possibly Aptian." p. 149: the top member is Dietrich's "Early Cretaceous 'Schwarzistufe'".
-- schrank2005a, p. 49: assemblages from "the Middle Saurian Bed (late Kimmeridgian)", "the Trigonia smeei Bed (Tithonian)" and "probably from the Trigonia schwarzi Bed … (late Valanginian to Hauterivian)".
-
-**Ruled out.**
-- *An Early Cretaceous age for the dinosaur-bearing members as established.* No source read for this note puts a dinosaur horizon in the Cretaceous; the records keep all thirteen species Late Jurassic.
-
-**Open.** Where the Jurassic–Cretaceous boundary falls. "The placement of the Jurassic/Cretaceous boundary within the Tendaguru Formation is as yet uncertain" (bussert2009a, p. 170), and "More work is needed to decide unambiguously whether the Upper Dinosaur Member is wholly Late Jurassic or, in part, Early Cretaceous" (p. 165). Schrank (2005, p. 78) does not exclude an Early Cretaceous age, "probably not younger than Berriasian", for the upper Trigonia smeei Bed.
+**Open.** Where the Jurassic–Cretaceous boundary falls. Bussert and colleagues call its placement "as yet uncertain" (bussert2009a, p. 170), and Sames (2008) suggests it lies "in the Trigonia smeei member rather than in the Upper Saurian member" (sames2008a, p. 213). Bussert and colleagues report ages from two Tanganyika survey works and a 1937 monograph by Hennig that were not read. The Aptian rests on Dietrich's and Spath's identifications from the 1930s; a modern study of the top member's ammonites would test it.
 
 ## References
 
-- `zwierzycki1914a`: Zwierzycki, J. (1914). Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika. *Archiv für Biontologie* 3(4): 7-96.
+- `zwierzycki1914a`: Zwierzycki, J. (1914). Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika [The cephalopod fauna of the Tendaguru Beds in German East Africa]. *Archiv für Biontologie* 3(4): 7-96.
+- `dietrich1933a`: Dietrich, W. O. (1933). Zur Stratigraphie und Palaeontologie der Tendaguruschichten [On the stratigraphy and paleontology of the Tendaguru Beds]. *Palaeontographica, Supplement 7* 2. Reihe, Teil 2: 1-86.
+- `parkinson1930a`: Parkinson, J. (1930). A note on the geology of the country around Tendaguru, Lindi District.
 - `bussert2009a`: Bussert, R.; Heinrich, W. D.; Aberhan, M. (2009). The Tendaguru Formation (Late Jurassic to Early Cretaceous, southern Tanzania): definition, palaeoenvironments, and sequence stratigraphy. *Fossil Record* 12(2): 141-174. doi:10.5194/fr-12-141-2009
-- `schrank2005a`: Schrank, E. (2005). Dinoflagellate cysts and associated aquatic palynomorphs from the Tendaguru Beds (Upper Jurassic–Lower Cretaceous) of southeast Tanzania. *Palynology* 29(1): 49-85. doi:10.1080/01916122.2005.9989604
+- `kitchin1929a`: Kitchin, F. L. (1929). On the age of the Upper and Middle Deinosaur-deposits at Tendaguru, Tanganyika Territory. *Geological Magazine* 66(5): 193-220.
+- `schuchert1934a`: Schuchert, C. (1934). The Upper Jurassic age of the Tendaguru dinosaur beds. *American Journal of Science* 27: 463-466.
+- `hennig1937a`: Hennig, E. (1937). Die ostafrikanische Bruchtreppe [The East African step-fault system]. *Geologische Rundschau* 28: 292-295.
 - `mannion2019a`: Mannion, P. D.; Upchurch, P.; Schwarz, D.; Wings, O. (2019). Taxonomic affinities of the putative titanosaurs from the Late Jurassic Tendaguru Formation of Tanzania: phylogenetic and biogeographic implications for eusauropod dinosaur evolution. *Zoological Journal of the Linnean Society* 185(3): 784-909. doi:10.1093/zoolinnean/zly068
-
-## Other references
-
-- `dietrich1927a`: Dietrich, W. O. (1927). Das Alter der Trigonienschichten am Tendaguru. *Centralblatt für Mineralogie, Geologie und Paläontologie, Abteilung B* 1927(2): 59-64.
+- `sames2008a`: Sames, B. (2008). Application of Ostracoda and Charophyta from the Late Jurassic to Early Cretaceous Tendaguru formation at Tendaguru, Tanzania (East Africa) — Biostratigraphy, palaeobiogeography and palaeoecology. *Palaeogeography, Palaeoclimatology, Palaeoecology* 264(3-4): 213-229. doi:10.1016/j.palaeo.2007.03.053

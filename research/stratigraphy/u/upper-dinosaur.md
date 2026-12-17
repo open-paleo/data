@@ -1,49 +1,42 @@
 # Upper Dinosaur
 
-## Does the Upper Dinosaur keep the Berriasian?
+## What is the age of the Upper Dinosaur Member?
 
-*2026-11-26*
+*2026-12-17*
 
-**Conclusion.** No; the Berriasian is dropped, and with it the Early Cretaceous. Supersedes the 2026-11-23 entry on the stages. Every Berriasian or earliest Cretaceous statement in the cited works traces to Romer's (2001) U-Pb figure, which that entry finds to be a minimum and not a measured age. Schrank (2005) relays it as "a possible minimum age" with the stages converted after Haq and van Eysinga (1998); Rauhut (2011) relays "earliest Cretaceous" from Bussert and colleagues (2009), who leave the question open, and his own locality ages stop at the upper Tithonian. A limit is not an age, a possibility is not a reading, and a relayed date counts only at its original. Governs `period: [Late Jurassic]` and `stages: [Kimmeridgian, Tithonian]` on [Upper Dinosaur](../../../stratigraphy/u/upper-dinosaur.yml), and the stages and period of [*Janenschia robusta*](../../../genera/J/Janenschia.yml); the member's other genera, Tithonian or Kimmeridgian–Tithonian, and [Tendaguru](../../../stratigraphy/t/tendaguru.yml) are unaffected.
+**Conclusion.** Tithonian and Berriasian, Late Jurassic and Early Cretaceous. Schrank (2005) supports a Tithonian age from a sample in the member, and Rauhut (2011) gives his locality in it as upper Tithonian. Hennig (1937) sets the bed against "Wealden Purbeck Portland" in his own table, and Sames (2008) infers a Lower Cretaceous age for the member from his age for the beds below. Purbeck is converted with Gale and colleagues (2020), who find the equivalent of the Berriasian in the Purbeck beds; they give no conversion for Wealden, which adds no stage. A Kimmeridgian age rested on Wild (1991), who cites a page of Janensch (1961) that gives the bed no age. Romer's (2001) uranium–lead figure is a minimum age and adds no stage. Governs `period` and `stages` on [Upper Dinosaur](../../../stratigraphy/u/upper-dinosaur.yml).
 
 **Evidence.**
-- schrank2005a, p. 52: "Radiometric investigations of dinosaur bone material from the Upper Saurian Bed did not allow a precise age determination, but resulted in a possible minimum age of 140 to 150 Ma (Romer, 2001) that corresponds to Berriasian to Tithonian (Haq and Van Eysinga, 1998)."
-- rauhut2011a, p. 197: "late Tithonian – earliest Cretaceous (Upper Dinosaur Member; see Bussert et al. 2009)".
+- schrank2005a, p. 78: "A Tithonian age is also supported by the absence of *Cicatricosisporites* … in the *Trigonia smeei* Bed and in a productive sample from the Upper Saurian Bed (Dwa6/0, Dwanika Section, see Aberhan et al., 2002)."
 - rauhut2011a, p. 200: "Locality MW, c. 500 m north-east of Tendaguru. Upper Dinosaur Member of the Tendaguru Formation, upper Tithonian."
-- mannion2019a, p. 788: "Upper Dinosaur Member (Upper Saurian Bed), Tendaguru Formation; Tithonian, Late Jurassic".
+- hennig1937a, p. 294, table: "Wealden Purbeck Portland | obere Saurier-Schicht (kontinental)".
+- sames2008a, p. 221: "The Lower Cretaceous age of these members is indirectly inferred from references and the herein presumed age for the underlying T. smeei member."
+- sames2008a, p. 213: "the Jurassic/ Cretaceous boundary may be located lower in the section than supposed previously, i.e. in the Trigonia smeei member rather than in the Upper Saurian member".
+- gale2020a, p. 1051: "indirectly for the equivalent of the Berriasian Stage in the Purbeck beds of southern England".
+- bussert2009a, p. 165: "More work is needed to decide unambiguously whether the Upper Dinosaur Member is wholly Late Jurassic or, in part, Early Cretaceous."
+- wild1991a, p. 3: "Stratum typicum: Oberer Sauriermergel, oberes Kimmeridge (Janensch 1961: 188)." ["Type stratum: Upper Saurian Marl, upper Kimmeridgian (Janensch 1961: 188).", translated].
+- janensch1961a, p. 188: the page holds the end of the *Brachiosaurus* humerus comparison, the *Barosaurus africanus* humerus and a table of measurements by horizon, with no age for any bed.
+- romer2001a, p. 4201: "Diagenetic incorporation of uranium into bone material establishes a U-Pb system that provides a minimum age for the fossil"; "No precise age can be determined from the data, although the most consistent solution falls in the range of 140 to 150 Ma".
 
 **Ruled out.**
-- *Berriasian from Schrank (2005) or Rauhut (2011).* Both relay Romer's minimum age, directly or through Bussert and colleagues.
+- *Kimmeridgian.* Wild's age is relayed from a page that does not give it. Dietrich's (1933) "Kimmeridge und Unterportland" ["Kimmeridgian and Lower Portlandian", translated] is one age for every bed up to this one (dietrich1933b, p. 424).
+- *Wealden and lowest Neocomian from the 1914 descriptions.* Zwierzycki (1914) left the bed "etwa dem obersten Tithon und dem untersten Neokom" ["roughly the uppermost Tithonian and the lowest Neocomian", translated] (zwierzycki1914a, p. 86). Dietrich (1933) rejects the reading for the expedition's workers: "als die obere Saurierschicht nicht Weald, sondern Portland ist" ["as the upper saurian bed is not Wealden but Portlandian", translated] (dietrich1933a, p. 47). Hennig's 1937 table restates it, and that is the claim that counts.
+- *Valanginian.* Kitchin (1929), superseded (see [Tendaguru](../t/tendaguru.md)).
+- *A stage from the uranium–lead figure.* It is a minimum age, and Schrank (2005) and Bussert and colleagues (2009) relay it.
 
-**Open.** Unchanged: a dinoflagellate, ammonite or ash date from the member itself would show whether it reaches the Cretaceous.
-
-## What do the uranium-lead date and the palynology say about the age of the Upper Dinosaur Member?
-
-*2026-11-23*
-
-**Conclusion.** Neither fixes the member's stage, and Bussert and colleagues (2009) leave open whether it is wholly Late Jurassic or in part Early Cretaceous. Romer (2001) dated an ilium of *Brachiosaurus brancai* from the Upper Saurian Bed at Tendaguru Hill by U-Pb and found no unique solution: the method gives a minimum age for the fossil, the most consistent solution lies between 140 and 150 Ma, unrecognized additions of radiogenic lead make the age too old, and the solution was chosen to fit the biostratigraphic correlations. Bussert and colleagues place 140 to 150 Ma "approximately" in the Tithonian and the Berriasian on the time scale of Gradstein and colleagues (2004); on the ICS chart v2024/12 the span runs from the last 0.8 Myr of the Kimmeridgian (base Tithonian 149.2 Ma) through the Tithonian into the Berriasian (base 143.1 Ma). As a minimum and not a measured age, the figure permits a Berriasian without asserting one. Bussert and colleagues set against it Schrank's (2005) report that *Cicatricosisporites* is absent from the member, which "could indicate a Tithonian age". Governs `stages: [Kimmeridgian, Tithonian, Berriasian]` on [Upper Dinosaur](../../../stratigraphy/u/upper-dinosaur.yml), unchanged; the Berriasian is the possibility the 2026-09-30 entry on [Tendaguru](../t/tendaguru.md) gives.
-
-**Evidence.**
-- bussert2009a, p. 165, Age: "U-Pb dating of a pelvic bone from Brachiosaurus brancai of the Upper Dinosaur Member provided an age range from ca. 140 to 150 Ma (Romer 2001) that falls approximately into the Tithonian ... and the Berriasian"; the absence of *Cicatricosisporites* in the member and the one below "could indicate a Tithonian age of these units"; "More work is needed to decide unambiguously whether the Upper Dinosaur Member is wholly Late Jurassic or, in part, Early Cretaceous."
-- bussert2009a, p. 165, Age: earlier views "positioned the boundary at the base of ... or within the Upper Dinosaur Member", against most workers, who "considered the Upper Dinosaur Member as Late Jurassic".
-- romer2001a, p. 4202: "The dated material originates from the Upper Saurian Bed at Tendaguru Hill, Tanzania".
-- romer2001a, p. 4201, Abstract: "Diagenetic incorporation of uranium into bone material establishes a U-Pb system that provides a minimum age for the fossil"; "No precise age can be determined from the data, although the most consistent solution falls in the range of 140 to 150 Ma"; "The effect of unrecognized diagenetic additions of radiogenic Pb is an overestimation of the age".
-- romer2001a, p. 4209, 5.4 Age Constraints: "The best age estimate for the investigated bone (1) should be compatible with constraints from biostratigraphic correlations".
-
-**Ruled out.**
-- *A Berriasian age for the member from the U-Pb date.* The 140 to 150 Ma span reaches the Berriasian, but Romer gives it as the most consistent of several solutions and as a minimum age, warns that undetected radiogenic lead makes it too old, and fits it to the biostratigraphic correlations, so it is not an independent measured age. Bussert and colleagues, Schrank (2005) and Rauhut (2011) all trace their Berriasian or earliest Cretaceous to this one figure, which counts once.
-
-**Open.** Whether the member reaches the Cretaceous, as Bussert and colleagues leave it. A dinoflagellate, ammonite or ash date from the member itself would settle it; the Tendaguru entries leave the same question open for the formation's Jurassic–Cretaceous boundary.
+**Open.** Whether the member is wholly Early Cretaceous, as Sames infers, or Tithonian with at most a Berriasian top. A dinoflagellate, ammonite or ash date from the member would settle it. Hennig's "Wealden" has no conversion in Gale and colleagues (2020); a published correlation for the East African usage could add a stage.
 
 ## References
 
 - `schrank2005a`: Schrank, E. (2005). Dinoflagellate cysts and associated aquatic palynomorphs from the Tendaguru Beds (Upper Jurassic–Lower Cretaceous) of southeast Tanzania. *Palynology* 29(1): 49-85. doi:10.1080/01916122.2005.9989604
 - `rauhut2011a`: Rauhut, O. W. M. (2011). Theropod dinosaurs from the Late Jurassic of Tendaguru (Tanzania). *Special Papers in Palaeontology* 86: 195-239.
-- `mannion2019a`: Mannion, P. D.; Upchurch, P.; Schwarz, D.; Wings, O. (2019). Taxonomic affinities of the putative titanosaurs from the Late Jurassic Tendaguru Formation of Tanzania: phylogenetic and biogeographic implications for eusauropod dinosaur evolution. *Zoological Journal of the Linnean Society* 185(3): 784-909. doi:10.1093/zoolinnean/zly068
+- `hennig1937a`: Hennig, E. (1937). Die ostafrikanische Bruchtreppe [The East African step-fault system]. *Geologische Rundschau* 28: 292-295.
+- `sames2008a`: Sames, B. (2008). Application of Ostracoda and Charophyta from the Late Jurassic to Early Cretaceous Tendaguru formation at Tendaguru, Tanzania (East Africa) — Biostratigraphy, palaeobiogeography and palaeoecology. *Palaeogeography, Palaeoclimatology, Palaeoecology* 264(3-4): 213-229. doi:10.1016/j.palaeo.2007.03.053
+- `gale2020a`: Gale, A. S.; Mutterlose, J.; Batenburg, S.; Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Petrizzo, M. R. (2020). The Cretaceous Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 1023-1086. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00027-9
 - `bussert2009a`: Bussert, R.; Heinrich, W. D.; Aberhan, M. (2009). The Tendaguru Formation (Late Jurassic to Early Cretaceous, southern Tanzania): definition, palaeoenvironments, and sequence stratigraphy. *Fossil Record* 12(2): 141-174. doi:10.5194/fr-12-141-2009
+- `wild1991a`: Wild, R. (1991). Janenschia n. g. robusta (E. Fraas 1908) pro Tornieria robusta (E. Fraas 1908) (Reptilia, Saurischia, Sauropodomorpha) [Janenschia n. g. robusta (E. Fraas 1908) for Tornieria robusta (E. Fraas 1908) (Reptilia, Saurischia, Sauropodomorpha)]. *Stuttgarter Beiträge zur Naturkunde, Serie B (Geologie und Paläontologie)* 173: 1-4.
+- `janensch1961a`: Janensch, W. (1961). Die Gliedmaßen und Gliedmaßengürtel der Sauropoden der Tendaguru-Schichten [The limbs and limb girdles of the sauropods of the Tendaguru Beds]. *Palaeontographica, Supplement 7* 1. Reihe, Teil 3: 177-235.
 - `romer2001a`: Romer, R. L. (2001). Isotopically heterogeneous initial Pb and continuous 222Rn loss in fossils: The U-Pb systematics of Brachiosaurus brancai. *Geochimica et Cosmochimica Acta* 65(22): 4201-4213. doi:10.1016/S0016-7037(01)00716-5
-
-## Other references
-
-- `gradstein2004a`: Gradstein, F. M.; Ogg, J. G.; Smith, A. G. (eds.) (2004). A Geologic Time Scale 2004. Cambridge University Press, Cambridge. doi:10.1017/CBO9780511536045
-- `haq1998a`: Haq, B. U.; van Eysinga, F. W. B. (1998). Geological Time Table. Elsevier, Amsterdam.
+- `dietrich1933b`: Dietrich, W. O. (1933). Zur Stratigraphie der Tendaguruschichten in Deutschostafrika [On the stratigraphy of the Tendaguru Beds in German East Africa]. *Centralblatt für Mineralogie, Geologie und Paläontologie, Abteilung B* 1933: 423-428.
+- `zwierzycki1914a`: Zwierzycki, J. (1914). Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika [The cephalopod fauna of the Tendaguru Beds in German East Africa]. *Archiv für Biontologie* 3(4): 7-96.
+- `dietrich1933a`: Dietrich, W. O. (1933). Zur Stratigraphie und Palaeontologie der Tendaguruschichten [On the stratigraphy and paleontology of the Tendaguru Beds]. *Palaeontographica, Supplement 7* 2. Reihe, Teil 2: 1-86.
