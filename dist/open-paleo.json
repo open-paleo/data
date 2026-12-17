@@ -1,9 +1,9 @@
 {
   "_metadata": {
     "attribution": "Open Paleo contributors",
-    "built_at": "2026-12-15T05:01:16.951Z",
+    "built_at": "2026-12-17T21:25:51.026Z",
     "clade_count": 187,
-    "commit": "0f772e59acf36988bde8df5c39141149ea5db6b9",
+    "commit": "a197a3c4895aa5585bccba37d0f980416f00e63c",
     "genus_count": 1432,
     "license": "CC-BY-4.0",
     "paleogeography": {
@@ -12,7 +12,7 @@
       "license": "CC-BY-3.0-AU"
     },
     "schema_version": "0.4.10",
-    "version": "2026.12.15"
+    "version": "2026.12.17"
   },
   "timescale": {
     "chart": "ICS International Chronostratigraphic Chart v2024/12",
@@ -1653,7 +1653,7 @@
           "notes": "Provides the modern phylogenetic definition of Ankylopollexia."
         }
       ],
-      "description": "Ankylopollexia is a clade of dryomorph ornithopod dinosaurs named by Sereno in 1986. Its members lived from the Oxfordian stage of the Late Jurassic to the Maastrichtian stage of the Late Cretaceous in what is now the United States, China, Spain and 20 other countries. It includes the clade Styracosterna. It contains 148 genera, among them Edmontosaurus, Brachylophosaurus and Parasaurolophus. Its members were herbivores. Madzia and colleagues revised it in 2021."
+      "description": "Ankylopollexia is a clade of dryomorph ornithopod dinosaurs named by Sereno in 1986. Its members lived from the Oxfordian stage of the Late Jurassic to the Maastrichtian stage of the Late Cretaceous in what is now the United States, China, Canada and 20 other countries. It includes the clade Styracosterna. It contains 148 genera, among them Edmontosaurus, Brachylophosaurus and Parasaurolophus. Its members were herbivores. Madzia and colleagues revised it in 2021."
     },
     "Ankylosauria": {
       "rank": "unranked",
@@ -12077,7 +12077,7 @@
           "notes": "Comprehensive systematic analysis of pachycephalosaurid diversity."
         }
       ],
-      "description": "Pachycephalosauria is a clade of marginocephalian ornithischian dinosaurs named by Maryańska and Osmólska in 1974, with Pachycephalosaurus as its type genus. Its members lived from the Aptian stage of the Early Cretaceous to the Maastrichtian stage of the Late Cretaceous in what is now Canada, Mongolia, the United States and China. It includes the family Pachycephalosauridae. It contains 19 genera, among them Brontotholus, Stegoceras and Pachycephalosaurus. Its members were bipedal herbivores. Schott and Evans revised it in 2016."
+      "description": "Pachycephalosauria is a clade of marginocephalian ornithischian dinosaurs named by Maryańska and Osmólska in 1974, with Pachycephalosaurus as its type genus. Its members lived from the Aptian stage of the Early Cretaceous to the Maastrichtian stage of the Late Cretaceous in what is now the United States, Canada, Mongolia and China. It includes the family Pachycephalosauridae. It contains 19 genera, among them Stegoceras, Brontotholus and Pachycephalosaurus. Its members were bipedal herbivores. Schott and Evans revised it in 2016."
     },
     "Pachycephalosauridae": {
       "rank": "family",
@@ -12161,7 +12161,7 @@
           "notes": "Defined Pachycephalosaurinae as all pachycephalosaurids closer to Pachycephalosaurus than to Stegoceras."
         }
       ],
-      "description": "Pachycephalosauridae is a family of pachycephalosaur dinosaurs named by Sternberg in 1945, with Pachycephalosaurus as its type genus. Its members lived during the Turonian to Maastrichtian stages of the Late Cretaceous in what is now Canada, the United States, Mongolia and China. It includes the subfamily Pachycephalosaurinae. It contains 17 genera, among them Brontotholus, Stegoceras and Pachycephalosaurus. Its members were bipedal herbivores, from 0.7 to 4.5 meters long. Schott and Evans revised it in 2016."
+      "description": "Pachycephalosauridae is a family of pachycephalosaur dinosaurs named by Sternberg in 1945, with Pachycephalosaurus as its type genus. Its members lived during the Turonian to Maastrichtian stages of the Late Cretaceous in what is now the United States, Canada, Mongolia and China. It includes the subfamily Pachycephalosaurinae. It contains 17 genera, among them Stegoceras, Brontotholus and Pachycephalosaurus. Its members were bipedal herbivores, from 0.7 to 4.5 meters long. Schott and Evans revised it in 2016."
     },
     "Pachycephalosaurinae": {
       "rank": "subfamily",
@@ -15206,7 +15206,7 @@
           "notes": "Provides the modern phylogenetic definition of Styracosterna."
         }
       ],
-      "description": "Styracosterna is a clade of ankylopollexian ornithopod dinosaurs named by Sereno in 1986. Its members lived from the Berriasian stage of the Early Cretaceous to the Maastrichtian stage of the Late Cretaceous in what is now the United States, China, Spain and 20 other countries. It includes the clade Hadrosauriformes. It contains 145 genera, among them Edmontosaurus, Brachylophosaurus and Parasaurolophus. Its members were herbivores. Madzia and colleagues revised it in 2021."
+      "description": "Styracosterna is a clade of ankylopollexian ornithopod dinosaurs named by Sereno in 1986. Its members lived from the Berriasian stage of the Early Cretaceous to the Maastrichtian stage of the Late Cretaceous in what is now the United States, China, Canada and 20 other countries. It includes the clade Hadrosauriformes. It contains 145 genera, among them Edmontosaurus, Brachylophosaurus and Parasaurolophus. Its members were herbivores. Madzia and colleagues revised it in 2021."
     },
     "Tetanurae": {
       "rank": "unranked",
@@ -70267,6 +70267,63 @@
           "erected_in": "cope1874a",
           "authors": "Cope, E. D.",
           "described": 1874
+        },
+        {
+          "name": "Cionodon stenopsis",
+          "status": "nomen dubium",
+          "type_species": false,
+          "period": {
+            "name": [
+              "Late Cretaceous"
+            ],
+            "stage": [
+              "Campanian"
+            ],
+            "from_ma": 83.6,
+            "to_ma": 72.2
+          },
+          "location": {
+            "country": "CA",
+            "region": "Alberta",
+            "locality": "South of the Milk River, near the 49th parallel",
+            "group": "Belly River",
+            "notes": "Dawson, in the account Dowling (1917) reprints, places the site about six miles west of the South Branch of the Milk River, in beds he first took for the \"Lignite Tertiary\" and later assigned to the Belly River series. Cope (1875) gives the Fort Union beds of the Milk River region, and Lull and Wright (1942) list the site as near Wild Horse Lake, almost on the International Boundary.",
+            "region_code": "CA-AB",
+            "paleocoordinates": {
+              "latitude": 65.4719,
+              "longitude": -64.7325,
+              "latitude_present": 55.1671,
+              "longitude_present": -114.5097,
+              "age_ma": 77.9,
+              "model": "GOLONKA",
+              "model_plate_id": 101,
+              "approximate": true
+            }
+          },
+          "type_specimen": {
+            "specimen_type": "holotype",
+            "status": "unknown",
+            "institution": "American Museum of Natural History",
+            "material": "Fragments of maxillary bones with a few pieces of teeth.",
+            "completeness": "fragmentary",
+            "notes": "Lull and Wright (1942) report that the type is supposedly in the Cope collection at the American Museum but is not numbered in its catalog, and that they had not seen it."
+          },
+          "synonyms": [
+            {
+              "name": "Thespesius stenopsis",
+              "type": "reassigned",
+              "reason": "A combination under Thespesius listed by Olshevsky (1991), who gives no author or date for it."
+            },
+            {
+              "name": "Trachodon stenopsis",
+              "type": "reassigned",
+              "reason": "A combination under Trachodon listed by Olshevsky (1991), who gives no author or date for it."
+            }
+          ],
+          "erected_in": "cope1875b",
+          "described_in": "cope1875c",
+          "authors": "Cope, E. D.",
+          "described": 1875
         }
       ],
       "references": [
@@ -70321,7 +70378,8 @@
           "publisher": "Geological Society of America",
           "volume": "40",
           "pages": "1-272",
-          "doi": "10.1130/spe40-p1"
+          "doi": "10.1130/spe40-p1",
+          "notes": "Calls Cionodon stenopsis a nomen nudum on Cope's characters, reports its type uncataloged and unseen, and lists the site near Wild Horse Lake, Alberta."
         },
         {
           "id": "brett-surman1989a",
@@ -70332,6 +70390,58 @@
           "school": "The George Washington University",
           "pages": "1-272",
           "notes": "Finds that none of the type elements permits a diagnosis at any level, and calls Cionodon a nomen dubium."
+        },
+        {
+          "id": "cope1875b",
+          "authors": "Cope, E. D.",
+          "year": 1875,
+          "title": "On the transition beds of the Saskatchewan district",
+          "journal": "Proceedings of the Academy of Natural Sciences of Philadelphia",
+          "volume": "27",
+          "pages": "9-10",
+          "notes": "Names Cionodon stenopsis in a meeting report on fossils George M. Dawson collected near the Milk River, with a two-line diagnosis."
+        },
+        {
+          "id": "cope1875c",
+          "authors": "Cope, E. D.",
+          "year": 1875,
+          "title": "The Vertebrata of the Cretaceous formations of the West",
+          "book": "Report of the United States Geological Survey of the Territories, Volume II",
+          "publisher": "Government Printing Office, Washington",
+          "notes": "Redescribes the Cionodon stenopsis maxillary fragments and teeth against C. arctatus, placing them in the Fort Union beds of the Milk River region."
+        },
+        {
+          "id": "horner2004a",
+          "authors": "Horner, J. R.; Weishampel, D. B.; Forster, C. A.",
+          "year": 2004,
+          "title": "Hadrosauridae",
+          "book": "The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)",
+          "publisher": "University of California Press, Berkeley",
+          "isbn": "0-520-24209-2",
+          "pages": "438-463",
+          "notes": "Lists Cionodon stenopsis among the hadrosaurid nomina dubia, on a fragmentary maxilla."
+        },
+        {
+          "id": "olshevsky1991a",
+          "authors": "Olshevsky, G.",
+          "year": 1991,
+          "title": "A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia",
+          "journal": "Mesozoic Meanderings",
+          "volume": "2",
+          "pages": "1-196",
+          "notes": "Lists Cionodon stenopsis as a nomen dubium, with the combinations Thespesius stenopsis and Trachodon stenopsis."
+        },
+        {
+          "id": "dowling1917a",
+          "authors": "Dowling, D. B.",
+          "year": 1917,
+          "title": "The Southern Plains of Alberta",
+          "journal": "Geological Survey of Canada Memoir",
+          "publisher": "Government Printing Bureau, Ottawa",
+          "volume": "93",
+          "pages": "200 pp",
+          "doi": "10.4095/106740",
+          "notes": "Reprints Dawson's account of the Milk River site south of the river near the 49th parallel, where he assigns the beds to the Belly River series."
         }
       ],
       "taxonomy": [
@@ -70360,7 +70470,7 @@
       ],
       "authors": "Cope, E. D.",
       "described": 1874,
-      "description": "Cionodon is a genus of hadrosaurid ornithopod dinosaur of uncertain placement within Hadrosauridae, now considered a nomen dubium, named by Cope in 1874. It lived during the Maastrichtian stage of the Late Cretaceous in what is now the United States. Its only species is Cionodon arctatus. It was described from the portion of the right maxilla, two dorsal vertebrae, the distal end of metatarsal III, and the proximal and distal ends of an ulna. Cionodon was a facultatively bipedal herbivore."
+      "description": "Cionodon is a genus of hadrosaurid ornithopod dinosaur of uncertain placement within Hadrosauridae, now considered a nomen dubium, named by Cope in 1874. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now the United States and Canada, in the Belly River Group. It contains 2 species, of which Cionodon arctatus is the type species. It was described from the portion of the right maxilla, two dorsal vertebrae, the distal end of metatarsal III, and the proximal and distal ends of an ulna. Cionodon was a facultatively bipedal herbivore."
     },
     "Citipati": {
       "genus": "Citipati",
@@ -82354,14 +82464,16 @@
           "type_species": false,
           "period": {
             "name": [
-              "Late Jurassic"
+              "Late Jurassic",
+              "Early Cretaceous"
             ],
             "stage": [
-              "Kimmeridgian",
-              "Tithonian"
+              "Tithonian",
+              "Berriasian"
             ],
-            "from_ma": 154.8,
-            "to_ma": 143.1
+            "resolution": "unit",
+            "from_ma": 149.2,
+            "to_ma": 137.05
           },
           "location": {
             "country": "TZ",
@@ -82371,11 +82483,11 @@
             "member": "Upper Dinosaur",
             "region_code": "TZ-12",
             "paleocoordinates": {
-              "latitude": -38.3131,
-              "longitude": 30.3296,
+              "latitude": -38.8235,
+              "longitude": 28.3698,
               "latitude_present": -9.4642,
               "longitude_present": 38.388,
-              "age_ma": 148.95,
+              "age_ma": 143.125,
               "model": "GOLONKA",
               "model_plate_id": 701,
               "approximate": true
@@ -82465,7 +82577,7 @@
       ],
       "authors": "Janensch, W.",
       "described": 1914,
-      "description": "Dicraeosaurus is a genus of dicraeosaurid sauropod dinosaur named by Janensch in 1914. It lived during the Kimmeridgian to Tithonian stages of the Late Jurassic in what is now Tanzania, in the Tendaguru Formation. It contains 2 species, of which Dicraeosaurus hansemanni is the type species. It was described from a skeleton including cervical, trunk, and caudal vertebrae and a femur. Dicraeosaurus was a quadrupedal herbivore estimated at 14 to 15 meters long."
+      "description": "Dicraeosaurus is a genus of dicraeosaurid sauropod dinosaur named by Janensch in 1914. It lived during the Kimmeridgian to Berriasian stages of the Late Jurassic and the Early Cretaceous in what is now Tanzania, in the Tendaguru Formation. It contains 2 species, of which Dicraeosaurus hansemanni is the type species. It was described from a skeleton including cervical, trunk, and caudal vertebrae and a femur. Dicraeosaurus was a quadrupedal herbivore estimated at 14 to 15 meters long."
     },
     "Dilong": {
       "genus": "Dilong",
@@ -129909,14 +130021,16 @@
           "type_species": true,
           "period": {
             "name": [
-              "Late Jurassic"
+              "Late Jurassic",
+              "Early Cretaceous"
             ],
             "stage": [
-              "Kimmeridgian",
-              "Tithonian"
+              "Tithonian",
+              "Berriasian"
             ],
-            "from_ma": 154.8,
-            "to_ma": 143.1
+            "resolution": "unit",
+            "from_ma": 149.2,
+            "to_ma": 137.05
           },
           "location": {
             "country": "TZ",
@@ -129926,11 +130040,11 @@
             "member": "Upper Dinosaur",
             "region_code": "TZ-12",
             "paleocoordinates": {
-              "latitude": -38.3131,
-              "longitude": 30.3296,
+              "latitude": -38.8235,
+              "longitude": 28.3698,
               "latitude_present": -9.4642,
               "longitude_present": 38.388,
-              "age_ma": 148.95,
+              "age_ma": 143.125,
               "model": "GOLONKA",
               "model_plate_id": 701,
               "approximate": true
@@ -130072,7 +130186,7 @@
       ],
       "authors": "Wild, R.",
       "described": 1991,
-      "description": "Janenschia is a genus of eusauropod dinosaur of uncertain placement within Eusauropoda named by Wild in 1991. It lived during the Kimmeridgian to Tithonian stages of the Late Jurassic in what is now Tanzania, in the Tendaguru Formation. Its only species is Janenschia robusta, first named Gigantosaurus robustus. Janenschia was a quadrupedal herbivore estimated at about 20 meters long. Aspects of its classification are disputed."
+      "description": "Janenschia is a genus of eusauropod dinosaur of uncertain placement within Eusauropoda named by Wild in 1991. It lived during the Tithonian to Berriasian stages of the Late Jurassic and the Early Cretaceous in what is now Tanzania, in the Tendaguru Formation. Its only species is Janenschia robusta, first named Gigantosaurus robustus. Janenschia was a quadrupedal herbivore estimated at about 20 meters long. Aspects of its classification are disputed."
     },
     "Jaxartosaurus": {
       "genus": "Jaxartosaurus",
@@ -180367,6 +180481,61 @@
           "erected_in": "tang2001c",
           "authors": "Tang, F.; Jin, X.; Kang, X.; Zhang, G.",
           "described": 2001
+        },
+        {
+          "name": "Omeisaurus changshouensis",
+          "status": "nomen dubium",
+          "type_species": false,
+          "period": {
+            "name": [
+              "Middle Jurassic",
+              "Late Jurassic"
+            ],
+            "stage": [
+              "Bajocian",
+              "Bathonian",
+              "Callovian",
+              "Oxfordian",
+              "Kimmeridgian",
+              "Tithonian"
+            ],
+            "resolution": "unit",
+            "from_ma": 170.9,
+            "to_ma": 143.1
+          },
+          "location": {
+            "country": "CN",
+            "region": "Chongqing",
+            "locality": "Shizitan Reservoir, Changshou",
+            "formation": "Shaximiao",
+            "part": "upper",
+            "notes": "Young (1958) gives the site as Moutzenhan, Szetzetan, Changshouhsien, on the Yangtze about 111 km northeast of Chungking.",
+            "region_code": "CN-CQ",
+            "part_of": "formation",
+            "paleocoordinates": {
+              "latitude": 35.7824,
+              "longitude": 119.846,
+              "latitude_present": 30.0545,
+              "longitude_present": 107.8598,
+              "age_ma": 157,
+              "model": "GOLONKA",
+              "model_plate_id": 611,
+              "approximate": true
+            }
+          },
+          "type_specimen": {
+            "specimen_id": [
+              "IVPP V930"
+            ],
+            "specimen_type": "holotype",
+            "institution": "Institute of Vertebrate Paleontology and Paleoanthropology",
+            "material": "Eleven cervical and dorsal vertebrae, a possible distal right scapula, right coracoid, damaged left humerus, partly articulated hand bones, both ischia, right pubis, proximal left femur, nearly complete left tibia and fibula, and right astragalus.",
+            "completeness": "partial",
+            "notes": "Young (1958) named the species on the bones cataloged together as V 930 and noted that some fragments may not belong to the skeleton. Dong and colleagues (1983) treat the collection as the type and find that most of it belongs to one individual."
+          },
+          "erected_in": "young1958b",
+          "authors": "Young, C. C.",
+          "described": 1958
         }
       ],
       "references": [
@@ -180443,6 +180612,37 @@
           "title": "Omeisaurus maoianus: a complete Sauropoda from Jingyan, Sichuan",
           "publisher": "China Ocean Press, Beijing",
           "notes": "Monograph naming Omeisaurus maoianus on a skull and partial skeleton from the lower Upper Shaximiao at Jingyan, Sichuan."
+        },
+        {
+          "id": "young1958b",
+          "authors": "Young, C. C.",
+          "year": 1958,
+          "title": "New sauropods from China",
+          "journal": "Vertebrata PalAsiatica",
+          "volume": "2",
+          "issue": "1",
+          "pages": "1-28"
+        },
+        {
+          "id": "upchurch2004a",
+          "authors": "Upchurch, P.; Barrett, P. M.; Dodson, P.",
+          "year": 2004,
+          "title": "Sauropoda",
+          "book": "The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)",
+          "publisher": "University of California Press, Berkeley",
+          "pages": "259-322",
+          "notes": "Finds Omeisaurus changshouensis fragmentary and undiagnosable, after Wilson and Sereno (1998), and restricts the genus to O. junghsiensis and O. tianfuensis."
+        },
+        {
+          "id": "wilson1998a",
+          "authors": "Wilson, J. A.; Sereno, P. C.",
+          "year": 1998,
+          "title": "Early evolution and higher-level phylogeny of sauropod dinosaurs",
+          "journal": "Memoir (Society of Vertebrate Paleontology)",
+          "volume": "5",
+          "pages": "1-68",
+          "doi": "10.2307/3889325",
+          "notes": "Judges Omeisaurus changshouensis probably invalid, as its fragmentary material is difficult to compare with the type species."
         }
       ],
       "taxonomy": [
@@ -180468,7 +180668,7 @@
       ],
       "authors": "Young, C. C.",
       "described": 1939,
-      "description": "Omeisaurus (meaning \"Omei lizard\") is a genus of mamenchisaurid sauropod dinosaur named by Young in 1939. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. It contains 5 species, of which Omeisaurus junghsiensis is the type species. It was described from a skull, the most complete cranial element recovered from the Wujiaba quarry. Omeisaurus was a quadrupedal herbivore estimated at 14 to 20.2 meters long."
+      "description": "Omeisaurus (meaning \"Omei lizard\") is a genus of mamenchisaurid sauropod dinosaur named by Young in 1939. It lived during the Bajocian to Tithonian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. It contains 6 species, of which Omeisaurus junghsiensis is the type species. It was described from a skull, the most complete cranial element recovered from the Wujiaba quarry. Omeisaurus was a quadrupedal herbivore estimated at 14 to 20.2 meters long."
     },
     "Ondogurvel": {
       "genus": "Ondogurvel",
@@ -202509,6 +202709,56 @@
           "described_in": "averianov2006a",
           "authors": "Leshchinskiy, S. V.; Fayngertz, A. V.; Voronkevich, A. V.; Maschenko, E. N.; Averianov, A. O.",
           "described": 2000
+        },
+        {
+          "name": "Psittacosaurus mazongshanensis",
+          "status": "nomen dubium",
+          "type_species": false,
+          "period": {
+            "name": [
+              "Early Cretaceous"
+            ],
+            "stage": [
+              "Barremian",
+              "Aptian",
+              "Albian"
+            ],
+            "from_ma": 125.77,
+            "to_ma": 100.5
+          },
+          "location": {
+            "country": "CN",
+            "region": "Inner Mongolia",
+            "locality": "Suanjingzi Basin",
+            "group": "Xinminpu",
+            "part": "lower",
+            "notes": "Tang and colleagues (2001) place the type locality south of the Suanjingzi Basin, in the Lower Red Unit at the base of the group. Xu (1997) gives it as the Mazongshan area of Gansu Province, which takes in the Suanjingzi Basin across the border in Inner Mongolia.",
+            "region_code": "CN-NM",
+            "part_of": "group",
+            "paleocoordinates": {
+              "latitude": 41.3819,
+              "longitude": 125.8279,
+              "latitude_present": 44.0819,
+              "longitude_present": 113.9078,
+              "age_ma": 113.135,
+              "model": "GOLONKA",
+              "model_plate_id": 628,
+              "approximate": true
+            }
+          },
+          "type_specimen": {
+            "specimen_id": [
+              "IVPP V12165"
+            ],
+            "specimen_type": "holotype",
+            "institution": "Institute of Vertebrate Paleontology and Paleoanthropology",
+            "material": "A nearly complete skull with cervical, dorsal and sacral vertebrae and a forelimb.",
+            "completeness": "partial",
+            "notes": "Zhou and colleagues (2006) report that the holotype was broken after it was accessioned, and that fragments of the skull and jaws and all of the teeth were lost."
+          },
+          "erected_in": "xu1997a",
+          "authors": "Xu, X.",
+          "described": 1997
         }
       ],
       "references": [
@@ -202541,7 +202791,7 @@
           "book": "New Perspectives on Horned Dinosaurs: The Royal Tyrrell Museum Ceratopsian Symposium (Ryan, M. J.; Chinnery-Allgeier, B. J.; Eberth, D. A., eds.)",
           "publisher": "Indiana University Press, Bloomington",
           "pages": "21-58",
-          "notes": "Comprehensive modern review of the genus; recognizes nine valid species and sinks Hongshanosaurus into Psittacosaurus."
+          "notes": "Comprehensive modern review of the genus; recognizes nine valid species, sinks Hongshanosaurus into Psittacosaurus, and treats P. mazongshanensis as a nomen dubium."
         },
         {
           "id": "jones2026a",
@@ -202613,7 +202863,7 @@
           "issue": "1",
           "pages": "100-114",
           "doi": "10.1016/j.palwor.2005.11.001",
-          "notes": "Erects Psittacosaurus lujiatunensis on holotype ZMNH M8137 from the Lujiatun beds (lowermost Yixian Formation) of Liaoning."
+          "notes": "Erects Psittacosaurus lujiatunensis on holotype ZMNH M8137 from the Lujiatun beds (lowermost Yixian Formation) of Liaoning; also defends P. mazongshanensis and reports damage to its holotype."
         },
         {
           "id": "sereno2010b",
@@ -202661,7 +202911,7 @@
           "issue": "4",
           "pages": "359-395",
           "doi": "10.1017/S1477201906001933",
-          "notes": "Full redescription of Psittacosaurus sibiricus on holotype PM TGU 16/4-20 from the Ilek Formation (Shestakovo) of West Siberia."
+          "notes": "Full redescription of Psittacosaurus sibiricus on holotype PM TGU 16/4-20 from the Ilek Formation (Shestakovo) of West Siberia; also holds P. mazongshanensis to be a distinct species."
         },
         {
           "id": "andres2005a",
@@ -202771,6 +203021,51 @@
           "issue": "3",
           "pages": "259-266",
           "doi": "10.1111/j.1755-6724.1932.mp11003005.x"
+        },
+        {
+          "id": "xu1997a",
+          "authors": "Xu, X.",
+          "year": 1997,
+          "title": "A new psittacosaur (Psittacosaurus mazongshanensis sp. nov.) from Mazongshan area, Gansu Province, China",
+          "book": "Sino-Japanese Silk Road Dinosaur Expedition",
+          "publisher": "China Ocean Press, Beijing",
+          "pages": "48-67"
+        },
+        {
+          "id": "sereno2000a",
+          "authors": "Sereno, P. C.",
+          "year": 2000,
+          "title": "The fossil record, systematics and evolution of pachycephalosaurs and ceratopsians from Asia",
+          "book": "The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)",
+          "publisher": "Cambridge University Press, Cambridge",
+          "pages": "480-516",
+          "notes": "Treats Psittacosaurus mazongshanensis as a nomen dubium, finding no clear diagnostic features absent in other psittacosaur species."
+        },
+        {
+          "id": "tang2001b",
+          "authors": "Tang, F.; Luo, Z. X.; Zhou, Z. H.; You, H. L.; Georgi, J. A.; Tang, Z. L.; Wang, X. Z.",
+          "year": 2001,
+          "title": "Biostratigraphy and palaeoenvironment of the dinosaur-bearing sediments in Lower Cretaceous of Mazongshan area, Gansu Province, China",
+          "journal": "Cretaceous Research",
+          "publisher": "Elsevier BV",
+          "volume": "22",
+          "issue": "1",
+          "pages": "115-129",
+          "doi": "10.1006/cres.2000.0242",
+          "notes": "Places the P. mazongshanensis type locality in the Lower Red Unit of the Xinminbao (Xinminpu) Group, in the Suanjingzi Basin of Inner Mongolia, and dates the lower part of the group."
+        },
+        {
+          "id": "you2018a",
+          "authors": "You, H.; Morschhauser, E. M.; Li, D.; Dodson, P.",
+          "year": 2018,
+          "title": "Introducing the Mazongshan Dinosaur Fauna",
+          "journal": "Journal of Vertebrate Paleontology",
+          "publisher": "Taylor and Francis",
+          "volume": "38",
+          "issue": "sup1",
+          "pages": "1-11",
+          "doi": "10.1080/02724634.2017.1396995",
+          "notes": "Places the P. mazongshanensis type in the Suanjingzi Basin of Inner Mongolia, outside the Mazongshan Dinosaur Fauna."
         }
       ],
       "taxonomy": [
@@ -202792,7 +203087,7 @@
       ],
       "authors": "Osborn, H. F.",
       "described": 1923,
-      "description": "Psittacosaurus (meaning \"parrot lizard\") is a genus of ceratopsian dinosaur named by Osborn in 1923. It lived during the Berriasian to Albian stages of the Early Cretaceous in what is now Mongolia, China and Russia, in the Öösh Formation, Doushan Formation and Tugulu Group and 6 other units. It contains 9 species, of which Psittacosaurus mongoliensis is the type species. It was described from a nearly complete adult skull and jaws plus articulated partial postcranial skeleton. Psittacosaurus was a bipedal herbivore estimated at 1.5 to 2 meters long."
+      "description": "Psittacosaurus (meaning \"parrot lizard\") is a genus of ceratopsian dinosaur named by Osborn in 1923. It lived during the Berriasian to Albian stages of the Early Cretaceous in what is now Mongolia, China and Russia, in the Öösh Formation, Doushan Formation and Tugulu Group and 7 other units. It contains 10 species, of which Psittacosaurus mongoliensis is the type species. It was described from a nearly complete adult skull and jaws plus articulated partial postcranial skeleton. Psittacosaurus was a bipedal herbivore estimated at 1.5 to 2 meters long."
     },
     "Pterolestes": {
       "genus": "Pterolestes",
@@ -230519,6 +230814,54 @@
           "erected_in": "lambe1902a",
           "authors": "Lambe, L. M.",
           "described": 1902
+        },
+        {
+          "name": "Stegoceras novomexicanum",
+          "etymology": "From New Mexico, the state that yielded the holotype and paratypes.",
+          "status": "nomen dubium",
+          "type_species": false,
+          "period": {
+            "name": [
+              "Late Cretaceous"
+            ],
+            "stage": [
+              "Campanian"
+            ],
+            "from_ma": 83.6,
+            "to_ma": 72.2
+          },
+          "location": {
+            "country": "US",
+            "region": "New Mexico",
+            "locality": "NMMNH locality L-4716, San Juan Basin",
+            "formation": "Fruitland",
+            "member": "Fossil Forest",
+            "notes": "Jasinski and Sullivan (2016) place the holotype in the uppermost Fruitland, within 6 m of the mapped contact with the Kirtland. The describers keep the locality's coordinates at the NMMNH.",
+            "region_code": "US-NM",
+            "paleocoordinates": {
+              "latitude": 44.0793,
+              "longitude": -69.4121,
+              "latitude_present": 34.4216,
+              "longitude_present": -106.1104,
+              "age_ma": 77.9,
+              "model": "GOLONKA",
+              "model_plate_id": 101,
+              "approximate": true
+            }
+          },
+          "type_specimen": {
+            "specimen_id": [
+              "NMMNH P-33898"
+            ],
+            "specimen_type": "holotype",
+            "institution": "New Mexico Museum of Natural History and Science",
+            "material": "Nearly complete frontoparietal.",
+            "completeness": "fragmentary",
+            "notes": "The caption of fig. 3 in Jasinski and Sullivan (2011) and of fig. 1 in Jasinski and Sullivan (2016) misprint the number as P-33983. Williamson and Brusatte (2016) find the holotype and both paratypes immature and the paratypes not referable to the holotype's taxon; Jasinski and Sullivan (2016) accept that the holotype is a subadult and refer the paratypes to cf. S. novomexicanum."
+          },
+          "erected_in": "jasinski2011a",
+          "authors": "Jasinski, S. E.; Sullivan, R. M.",
+          "described": 2011
         }
       ],
       "notable_specimens": [
@@ -230633,7 +230976,7 @@
           "volume": "11",
           "pages": "1-33",
           "doi": "10.18435/vamp29388",
-          "notes": "Synchrotron microCT and morphometric re-examination of the Gravitholus holotype, sinking that genus and Hanssuesia into Stegoceras validum."
+          "notes": "Synchrotron microCT and morphometric re-examination of the Gravitholus holotype, sinking that genus and Hanssuesia into Stegoceras validum; finds S. novomexicanum not distinct enough to include."
         },
         {
           "id": "woodruff2025a",
@@ -230645,7 +230988,7 @@
           "volume": "205",
           "issue": "2",
           "doi": "10.1093/zoolinnean/zlaf087",
-          "notes": "Concurs with the synonymy of Gravitholus, and holds Hanssuesia pending a fuller ontogenetic assessment."
+          "notes": "Concurs with the synonymy of Gravitholus, holds Hanssuesia pending a fuller ontogenetic assessment, and treats S. novomexicanum as a probable growth stage of a known taxon."
         },
         {
           "id": "paul2024a",
@@ -230666,6 +231009,64 @@
           "issue": "6",
           "pages": "1176-1186",
           "doi": "10.1139/e79-104"
+        },
+        {
+          "id": "jasinski2011a",
+          "authors": "Jasinski, S. E.; Sullivan, R. M.",
+          "year": 2011,
+          "title": "Re-evaluation of pachycephalosaurids from the Fruitland-Kirtland transition (Kirtlandian, late Campanian), San Juan Basin, New Mexico, with a description of a new species of Stegoceras and a reassessment of Texacephale langstoni",
+          "journal": "New Mexico Museum of Natural History and Science Bulletin",
+          "publisher": "New Mexico Museum of Natural History and Science",
+          "volume": "53",
+          "pages": "202-215",
+          "notes": "Names Stegoceras novomexicanum on NMMNH P-33898, a frontoparietal from the Fossil Forest Member of the upper Fruitland Formation, New Mexico."
+        },
+        {
+          "id": "jasinski2016a",
+          "authors": "Jasinski, S. E.; Sullivan, R. M.",
+          "year": 2016,
+          "title": "The validity of the Late Cretaceous pachycephalosaurid Stegoceras novomexicanum (Dinosauria: Pachycephalosauridae)",
+          "journal": "New Mexico Museum of Natural History and Science Bulletin",
+          "volume": "74",
+          "pages": "107-115",
+          "notes": "Defends Stegoceras novomexicanum as valid, accepts its holotype as a subadult, and refers the paratypes to cf. S. novomexicanum."
+        },
+        {
+          "id": "williamson2016a",
+          "authors": "Williamson, T. E.; Brusatte, S. L.",
+          "year": 2016,
+          "title": "Pachycephalosaurs (Dinosauria: Ornithischia) from the Upper Cretaceous (upper Campanian) of New Mexico: A reassessment of Stegoceras novomexicanum",
+          "journal": "Cretaceous Research",
+          "publisher": "Elsevier BV",
+          "volume": "62",
+          "pages": "29-43",
+          "doi": "10.1016/j.cretres.2016.01.012",
+          "notes": "Finds the S. novomexicanum holotype and paratypes immature and leaves open whether the holotype is its own species or a juvenile of a known one."
+        },
+        {
+          "id": "evans2021a",
+          "authors": "Evans, D. C.; Brown, C. M.; You, H.; Campione, N. E.",
+          "year": 2021,
+          "title": "Description and revised diagnosis of Asia's first recorded pachycephalosaurid, Sinocephale bexelli gen. nov., from the Upper Cretaceous of Inner Mongolia, China",
+          "journal": "Canadian Journal of Earth Sciences",
+          "publisher": "Canadian Science Publishing",
+          "volume": "58",
+          "issue": "10",
+          "pages": "981-992",
+          "doi": "10.1139/cjes-2020-0190",
+          "notes": "Keeps S. novomexicanum in its matrix while finding its validity uncertain."
+        },
+        {
+          "id": "horner2022a",
+          "authors": "Horner, J. R.; Goodwin, M. B.; Evans, D. C.",
+          "year": 2022,
+          "title": "A new pachycephalosaurid from the Hell Creek Formation, Garfield County, Montana, U.S.A.",
+          "journal": "Journal of Vertebrate Paleontology",
+          "publisher": "Informa UK Limited",
+          "volume": "42",
+          "issue": "4",
+          "doi": "10.1080/02724634.2023.2190369",
+          "notes": "Treats Stegoceras novomexicanum as a nomen dubium and leaves it out of its analysis."
         }
       ],
       "taxonomy": [
@@ -230688,7 +231089,7 @@
       ],
       "authors": "Lambe, L. M.",
       "described": 1902,
-      "description": "Stegoceras (meaning \"horn roof\") is a genus of pachycephalosaurid pachycephalosaur dinosaur named by Lambe in 1902. It lived during the Campanian stage of the Late Cretaceous in what is now Canada, in the Dinosaur Park Formation. Its only species is Stegoceras validum. It was described from a nearly complete frontoparietal. Stegoceras lambei, first named in Stegoceras, is now Colepiocephale lambei. Stegoceras was a bipedal herbivore estimated at 2 to 2.5 meters long."
+      "description": "Stegoceras (meaning \"horn roof\") is a genus of pachycephalosaurid pachycephalosaur dinosaur named by Lambe in 1902. It lived during the Campanian stage of the Late Cretaceous in what is now Canada and the United States, in the Dinosaur Park and Fruitland formations. It contains 2 species, of which Stegoceras validum is the type species. It was described from a nearly complete frontoparietal. Stegoceras lambei, first named in Stegoceras, is now Colepiocephale lambei. Stegoceras was a bipedal herbivore estimated at 2 to 2.5 meters long."
     },
     "Stegopelta": {
       "genus": "Stegopelta",
@@ -279895,7 +280296,7 @@
     "Belly River": {
       "rank": "group",
       "lithology": "interbedded mudstone and very fine-grained sandstone, with coarser sandstone beds and minor bentonite, coal and concretions",
-      "description": "The Belly River Group is a group in Alberta, Canada, dated to the Campanian stage of the Late Cretaceous. It consists mainly of interbedded mudstone and very fine-grained sandstone, with coarser sandstone beds and minor bentonite, coal and concretions. It includes the Dinosaur Park Formation, the Foremost Formation and the Oldman Formation. Dinosaurs known from it include Brachylophosaurus, Daspletosaurus, Gorgosaurus, Styracosaurus and 42 other genera.",
+      "description": "The Belly River Group is a group in Alberta, Canada, dated to the Campanian stage of the Late Cretaceous. It consists mainly of interbedded mudstone and very fine-grained sandstone, with coarser sandstone beds and minor bentonite, coal and concretions. It includes the Dinosaur Park Formation, the Foremost Formation and the Oldman Formation. Dinosaurs known from it include Brachylophosaurus, Daspletosaurus, Gorgosaurus, Styracosaurus and 43 other genera.",
       "period": {
         "name": [
           "Late Cretaceous"
@@ -289002,6 +289403,79 @@
         }
       ]
     },
+    "Fossil Forest": {
+      "rank": "member",
+      "parent": "Fruitland",
+      "lithology": "sandstone and mudstone, with thin coal",
+      "description": "The Fossil Forest Member is a member of the Fruitland Formation in New Mexico, United States, dated to the Campanian stage of the Late Cretaceous. It consists mainly of sandstone and mudstone, with thin coal. The dinosaur Stegoceras is known from it.",
+      "period": {
+        "name": [
+          "Late Cretaceous"
+        ],
+        "stage": [
+          "Campanian"
+        ],
+        "from_ma": 83.6,
+        "to_ma": 72.2
+      },
+      "references": [
+        {
+          "id": "hunt2003a",
+          "authors": "Hunt, A. P.; Lucas, S. G.",
+          "year": 2003,
+          "title": "Origin and stratigraphy of historic dinosaur quarries in the Upper Cretaceous Fruitland Formation of the Fossil Forest Research Natural Area, northwestern New Mexico",
+          "book": "Geology of the Zuni Plateau (Lucas, S. G.; Semken, S. C.; Berglof, W.; Ulmer-Scholle, D., eds.)",
+          "series": "New Mexico Geological Society Guidebook",
+          "volume": "54",
+          "pages": "383-388",
+          "notes": "Names the member for the upper Fruitland, from \"the highest coal greater than 30 cm thick\" up to the Bisti Member of the Kirtland, with its type area in the Fossil Forest Research Natural Area.\n"
+        },
+        {
+          "id": "lucas2006c",
+          "authors": "Lucas, S. G.; Hunt, A. P.; Sullivan, R. M.",
+          "year": 2006,
+          "title": "Stratigraphy and age of the Upper Cretaceous Fruitland Formation, west-central San Juan Basin, New Mexico",
+          "book": "Late Cretaceous Vertebrates from the Western Interior",
+          "series": "New Mexico Museum of Natural History and Science Bulletin",
+          "volume": "35",
+          "pages": "1",
+          "notes": "Describes a reference section in Hunter Wash, picks the member's base at \"the first sandstone bed above the stratigraphically highest thick coal bed\", and puts the start of the Kirtlandian \"approximately at the base of the Fossil Forest Member\" in a Fruitland it dates late Campanian. Source of the lithology.\n"
+        },
+        {
+          "id": "jasinski2011a",
+          "authors": "Jasinski, S. E.; Sullivan, R. M.",
+          "year": 2011,
+          "title": "Re-evaluation of pachycephalosaurids from the Fruitland-Kirtland transition (Kirtlandian, late Campanian), San Juan Basin, New Mexico, with a description of a new species of Stegoceras and a reassessment of Texacephale langstoni",
+          "journal": "New Mexico Museum of Natural History and Science Bulletin",
+          "publisher": "New Mexico Museum of Natural History and Science",
+          "volume": "53",
+          "pages": "202-215",
+          "notes": "Gives a paratype locality of Stegoceras novomexicanum as \"upper Fruitland Formation (Fossil Forest Member), late Campanian (early Kirtlandian)\".\n"
+        },
+        {
+          "id": "sullivan2014b",
+          "authors": "Sullivan, R. M.; Lucas, S. G.",
+          "year": 2014,
+          "title": "Stratigraphic distribution of hadrosaurids in the Upper Cretaceous Fruitland, Kirtland, and Ojo Alamo formations, San Juan Basin, New Mexico",
+          "book": "Hadrosaurs",
+          "publisher": "Indiana University Press, Bloomington",
+          "pages": "361-384",
+          "notes": "Keeps the member, dates footprints from its lower part \"Late Campanian (early Kirtlandian)\", and places the historic quarries and the fossil stump field of the Fossil Forest in the lower Kirtland, which leaves the member's exposures there west of the mapped contact.\n"
+        },
+        {
+          "id": "fassett2010a",
+          "authors": "Fassett, J. E.",
+          "year": 2010,
+          "title": "Stratigraphic nomenclature of rock strata adjacent to the Cretaceous-Tertiary interface in the San Juan Basin",
+          "book": "Geology of the Four Corners Country (Fassett, J. E.; Zeigler, K. E.; Lueth, V. W., eds.)",
+          "series": "New Mexico Geological Society Guidebook",
+          "volume": "61",
+          "pages": "113-124",
+          "doi": "10.56577/FFC-61.113",
+          "notes": "Rejects the division of the Fruitland into two named members.\n"
+        }
+      ]
+    },
     "Frenchman": {
       "rank": "formation",
       "lithology": "olive-brown sandstone with interbedded gray claystone and siltstone",
@@ -289161,7 +289635,7 @@
     "Fruitland": {
       "rank": "formation",
       "lithology": "sandstone, siltstone and carbonaceous shale, with coal",
-      "description": "The Fruitland Formation is a formation in New Mexico, United States, dated to the Campanian to Maastrichtian stages of the Late Cretaceous. It consists mainly of sandstone, siltstone and carbonaceous shale, with coal. Dinosaurs known from it include Parasaurolophus, Pentaceratops and Titanoceratops.",
+      "description": "The Fruitland Formation is a formation in New Mexico, United States, dated to the Campanian to Maastrichtian stages of the Late Cretaceous. It consists mainly of sandstone, siltstone and carbonaceous shale, with coal. It includes the Fossil Forest Member. Dinosaurs known from it include Parasaurolophus, Stegoceras, Pentaceratops and Titanoceratops.",
       "period": {
         "name": [
           "Late Cretaceous"
@@ -289288,6 +289762,16 @@
           "pages": "16026",
           "doi": "10.1038/s41598-022-19896-w",
           "notes": "Source of the lithology.\n"
+        },
+        {
+          "id": "sullivan2014b",
+          "authors": "Sullivan, R. M.; Lucas, S. G.",
+          "year": 2014,
+          "title": "Stratigraphic distribution of hadrosaurids in the Upper Cretaceous Fruitland, Kirtland, and Ojo Alamo formations, San Juan Basin, New Mexico",
+          "book": "Hadrosaurs",
+          "publisher": "Indiana University Press, Bloomington",
+          "pages": "361-384",
+          "notes": "Places the historic quarries of the Fossil Forest and the Parasaurolophus cyrtocristatus holotype in the lower Kirtland, not the Fruitland, and quotes Ostrom's \"Maastrichtian? Fruitland Formation\" without rejecting it.\n"
         }
       ]
     },
@@ -301895,7 +302379,7 @@
           "issue": "2",
           "pages": "141-174",
           "doi": "10.5194/fr-12-141-2009",
-          "notes": "Says the member \"was tentatively identified as late Kimmeridgian or Tithonian\". Source of the lithology.\n"
+          "notes": "Reports that an earlier survey work, not read, tentatively identified the member \"as late Kimmeridgian or Tithonian\". Source of the lithology.\n"
         },
         {
           "id": "rauhut2011a",
@@ -301905,7 +302389,7 @@
           "journal": "Special Papers in Palaeontology",
           "volume": "86",
           "pages": "195-239",
-          "notes": "Carries it \"to late Tithonian\".\n"
+          "notes": "Gives the member as \"Kimmeridgian–earliest Tithonian\", citing Bussert and colleagues (2009), and its own localities in it as Kimmeridgian.\n"
         },
         {
           "id": "sobral2012a",
@@ -301942,6 +302426,75 @@
           "pages": "49-85",
           "doi": "10.1080/01916122.2005.9989604",
           "notes": "Its dinoflagellate cysts \"do not allow a precise age determination\", their combined ranges meeting only in an \"overlap in the Oxfordian to Kimmeridgian\"; the bed's position \"between a probably Oxfordian to Kimmeridgian unit below, and a Tithonian unit above suggests a late Kimmeridgian age\".\n"
+        },
+        {
+          "id": "schrank1999a",
+          "authors": "Schrank, E.",
+          "year": 1999,
+          "title": "Palynology of the dinosaur beds of Tendaguru (Tanzania) – preliminary results",
+          "journal": "Mitteilungen aus dem Museum für Naturkunde in Berlin, Geowissenschaftliche Reihe",
+          "volume": "2",
+          "pages": "171-183",
+          "notes": "Gives the bed's palynological assemblage, with that of the beds above, a \"Kimmeridgian to Tithonian age\". Source of the Tithonian.\n"
+        },
+        {
+          "id": "maidment2008a",
+          "authors": "Maidment, S. C. R.; Norman, D. B.; Barrett, P. M.; Upchurch, P.",
+          "year": 2008,
+          "title": "Systematics and phylogeny of Stegosauria (Dinosauria: Ornithischia)",
+          "journal": "Journal of Systematic Palaeontology",
+          "publisher": "Informa UK Limited",
+          "volume": "6",
+          "issue": "4",
+          "pages": "367-407",
+          "doi": "10.1017/S1477201908002459",
+          "notes": "Gives the \"Middle Reptile Bed (upper Kimmeridgian–Tithonian)\" as the source of the Kentrosaurus holotype, with no citation.\n"
+        },
+        {
+          "id": "schudack2002a",
+          "authors": "Schudack, M. E.; Schudack, U.",
+          "year": 2002,
+          "title": "Ostracods from the Middle Dinosaur Member of the Tendaguru Formation (Upper Jurassic of Tanzania)",
+          "journal": "Neues Jahrbuch für Geologie und Paläontologie - Monatshefte",
+          "volume": "2002",
+          "issue": "6",
+          "pages": "321-336",
+          "doi": "10.1127/njgpm/2002/2002/321",
+          "notes": "Its ostracod ranges \"point to a late Kimmeridgian age\".\n"
+        },
+        {
+          "id": "sames2008a",
+          "authors": "Sames, B.",
+          "year": 2008,
+          "title": "Application of Ostracoda and Charophyta from the Late Jurassic to Early Cretaceous Tendaguru formation at Tendaguru, Tanzania (East Africa) — Biostratigraphy, palaeobiogeography and palaeoecology",
+          "journal": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+          "volume": "264",
+          "issue": "3-4",
+          "pages": "213-229",
+          "doi": "10.1016/j.palaeo.2007.03.053",
+          "notes": "Holds that the member \"is of Kimmeridgian age\".\n"
+        },
+        {
+          "id": "dietrich1933a",
+          "authors": "Dietrich, W. O.",
+          "year": 1933,
+          "title": "Zur Stratigraphie und Palaeontologie der Tendaguruschichten [On the stratigraphy and paleontology of the Tendaguru Beds]",
+          "journal": "Palaeontographica, Supplement 7",
+          "volume": "2. Reihe, Teil 2",
+          "pages": "1-86",
+          "notes": "Holds that the middle saurian marl \"has already been shown to be Kimmeridgian\" (translated).\n"
+        },
+        {
+          "id": "zwierzycki1914a",
+          "authors": "Zwierzycki, J.",
+          "year": 1914,
+          "title": "Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika [The cephalopod fauna of the Tendaguru Beds in German East Africa]",
+          "journal": "Archiv für Biontologie",
+          "series": "Wissenschaftliche Ergebnisse der Tendaguru-Expedition 1909-1912, Dritter Teil",
+          "volume": "3",
+          "issue": "4",
+          "pages": "7-96",
+          "notes": "Gives the middle saurian horizon a Lower Kimmeridgian age from the cephalopods of the beds around it.\n"
         }
       ]
     },
@@ -313825,7 +314378,7 @@
     "Tendaguru": {
       "rank": "formation",
       "lithology": "siltstone and fine-grained sandstone, with bioclastic sandstone",
-      "description": "The Tendaguru Formation is a formation in Lindi, Tanzania, dated to the Oxfordian to Barremian stages of the Late Jurassic and the Early Cretaceous. It consists mainly of siltstone and fine-grained sandstone, with bioclastic sandstone. It includes the Middle Dinosaur Member and the Upper Dinosaur Member. Dinosaurs known from it include Dysalotosaurus, Giraffatitan, Dicraeosaurus, Australodocus and 8 other genera.",
+      "description": "The Tendaguru Formation is a formation in Lindi, Tanzania, dated to the Oxfordian to Aptian stages of the Late Jurassic and the Early Cretaceous. It consists mainly of siltstone and fine-grained sandstone, with bioclastic sandstone. It includes the Middle Dinosaur Member and the Upper Dinosaur Member. Dinosaurs known from it include Dysalotosaurus, Giraffatitan, Dicraeosaurus, Australodocus and 8 other genera.",
       "period": {
         "name": [
           "Late Jurassic",
@@ -313838,10 +314391,11 @@
           "Berriasian",
           "Valanginian",
           "Hauterivian",
-          "Barremian"
+          "Barremian",
+          "Aptian"
         ],
         "from_ma": 161.5,
-        "to_ma": 121.4
+        "to_ma": 113.2
       },
       "references": [
         {
@@ -313904,13 +314458,86 @@
           "id": "zwierzycki1914a",
           "authors": "Zwierzycki, J.",
           "year": 1914,
-          "title": "Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika",
+          "title": "Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika [The cephalopod fauna of the Tendaguru Beds in German East Africa]",
           "journal": "Archiv für Biontologie",
           "series": "Wissenschaftliche Ergebnisse der Tendaguru-Expedition 1909-1912, Dritter Teil",
           "volume": "3",
           "issue": "4",
           "pages": "7-96",
-          "notes": "Dates the Trigonia schwarzi Bed from its own cephalopods as upper Valanginian and Hauterivian, adding that its crioceratids and hamulinids \"would seem to point to a higher level, perhaps Barremian\" (translated).\n"
+          "notes": "Dates the Trigonia schwarzi Bed from its own cephalopods as upper Valanginian and Hauterivian, adding that its crioceratids and hamulinids \"would seem to point to a higher level, perhaps Barremian\" (translated). Gives the beds a span \"from about the Oxfordian to the Aptian\" (translated), but its Aptian lies in the Makonde facies above the bed.\n"
+        },
+        {
+          "id": "dietrich1933a",
+          "authors": "Dietrich, W. O.",
+          "year": 1933,
+          "title": "Zur Stratigraphie und Palaeontologie der Tendaguruschichten [On the stratigraphy and paleontology of the Tendaguru Beds]",
+          "journal": "Palaeontographica, Supplement 7",
+          "volume": "2. Reihe, Teil 2",
+          "pages": "1-86",
+          "notes": "Dates the beds as a whole \"from the lowest Kimmeridgian to the Lower Aptian\" (translated) and its top division Hauterivian to Lower Aptian. Source of the Aptian. Rejects Kitchin's (1929) Lower Cretaceous age for the whole series.\n"
+        },
+        {
+          "id": "dietrich1933b",
+          "authors": "Dietrich, W. O.",
+          "year": 1933,
+          "title": "Zur Stratigraphie der Tendaguruschichten in Deutschostafrika [On the stratigraphy of the Tendaguru Beds in German East Africa]",
+          "journal": "Centralblatt für Mineralogie, Geologie und Paläontologie, Abteilung B",
+          "volume": "1933",
+          "pages": "423-428",
+          "notes": "Gives the top division \"Hauterivian to Lower Aptian\" from its bivalves and \"upper Valanginian to Barremian\" from its cephalopods (translated).\n"
+        },
+        {
+          "id": "parkinson1930a",
+          "authors": "Parkinson, J.",
+          "year": 1930,
+          "title": "A note on the geology of the country around Tendaguru, Lindi District",
+          "series": "Geological Survey Department, Tanganyika Territory, Short Paper",
+          "volume": "6",
+          "pages": "7-16",
+          "notes": "Reports an ammonite locality in the formation \"of Aptian age (Spath)\".\n"
+        },
+        {
+          "id": "kitchin1929a",
+          "authors": "Kitchin, F. L.",
+          "year": 1929,
+          "title": "On the age of the Upper and Middle Deinosaur-deposits at Tendaguru, Tanganyika Territory",
+          "journal": "Geological Magazine",
+          "volume": "66",
+          "issue": "5",
+          "pages": "193-220",
+          "notes": "Holds that the Middle and Upper Dinosaur beds are Lower Cretaceous and no older than Valanginian, their Jurassic ammonites being derived. Superseded by Dietrich (1933) and Schuchert (1934).\n"
+        },
+        {
+          "id": "schuchert1934a",
+          "authors": "Schuchert, C.",
+          "year": 1934,
+          "title": "The Upper Jurassic age of the Tendaguru dinosaur beds",
+          "journal": "American Journal of Science",
+          "volume": "27",
+          "pages": "463-466",
+          "notes": "Rejects Kitchin's derived ammonites: the conglomeratic material \"is of intraformational origin\".\n"
+        },
+        {
+          "id": "hennig1937a",
+          "authors": "Hennig, E.",
+          "year": 1937,
+          "title": "Die ostafrikanische Bruchtreppe [The East African step-fault system]",
+          "journal": "Geologische Rundschau",
+          "volume": "28",
+          "pages": "292-295",
+          "notes": "Its table places the Aptian in the Makonde sandstone, above the Trigonia schwarzi bed.\n"
+        },
+        {
+          "id": "sames2008a",
+          "authors": "Sames, B.",
+          "year": 2008,
+          "title": "Application of Ostracoda and Charophyta from the Late Jurassic to Early Cretaceous Tendaguru formation at Tendaguru, Tanzania (East Africa) — Biostratigraphy, palaeobiogeography and palaeoecology",
+          "journal": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+          "volume": "264",
+          "issue": "3-4",
+          "pages": "213-229",
+          "doi": "10.1016/j.palaeo.2007.03.053",
+          "notes": "Suggests from ostracods and charophytes that the Jurassic–Cretaceous boundary \"may be located lower in the section than supposed previously\", below the Upper Saurian member.\n"
         }
       ]
     },
@@ -316204,17 +316831,18 @@
         "Upper Saurian Bed"
       ],
       "lithology": "fine-grained sandstone and siltstone, with claystone and isolated micritic carbonate layers",
-      "description": "The Upper Dinosaur Member is a member of the Tendaguru Formation in Lindi, Tanzania, dated to the Kimmeridgian to Tithonian stages of the Late Jurassic. It consists mainly of fine-grained sandstone and siltstone, with claystone and isolated micritic carbonate layers. It is also known as the Upper Saurian Bed. Dinosaurs known from it include Australodocus, Dicraeosaurus, Janenschia, Ostafrikasaurus and 3 other genera.",
+      "description": "The Upper Dinosaur Member is a member of the Tendaguru Formation in Lindi, Tanzania, dated to the Tithonian to Berriasian stages of the Late Jurassic and the Early Cretaceous. It consists mainly of fine-grained sandstone and siltstone, with claystone and isolated micritic carbonate layers. It is also known as the Upper Saurian Bed. Dinosaurs known from it include Australodocus, Dicraeosaurus, Janenschia, Ostafrikasaurus and 3 other genera.",
       "period": {
         "name": [
-          "Late Jurassic"
+          "Late Jurassic",
+          "Early Cretaceous"
         ],
         "stage": [
-          "Kimmeridgian",
-          "Tithonian"
+          "Tithonian",
+          "Berriasian"
         ],
-        "from_ma": 154.8,
-        "to_ma": 143.1
+        "from_ma": 149.2,
+        "to_ma": 137.05
       },
       "references": [
         {
@@ -316284,7 +316912,7 @@
           "journal": "Stuttgarter Beiträge zur Naturkunde, Serie B (Geologie und Paläontologie)",
           "volume": "173",
           "pages": "1-4",
-          "notes": "Gives the Janenschia robusta stratum typicum as \"Upper Saurian marl, upper Kimmeridgian\", following Janensch (1961).\n"
+          "notes": "Gives the Janenschia robusta stratum typicum as \"Upper Saurian marl, upper Kimmeridgian\", citing p. 188 of Janensch (1961), which gives the bed no age.\n"
         },
         {
           "id": "haq1998a",
@@ -316300,7 +316928,62 @@
           "title": "Die Gliedmaßen und Gliedmaßengürtel der Sauropoden der Tendaguru-Schichten [The limbs and limb girdles of the sauropods of the Tendaguru Beds]",
           "journal": "Palaeontographica, Supplement 7",
           "volume": "1. Reihe, Teil 3",
-          "pages": "177-235"
+          "pages": "177-235",
+          "notes": "Its p. 188, which Wild (1991) cites for an upper Kimmeridgian age, names the horizons of the humeri it measures and gives none an age.\n"
+        },
+        {
+          "id": "hennig1937a",
+          "authors": "Hennig, E.",
+          "year": 1937,
+          "title": "Die ostafrikanische Bruchtreppe [The East African step-fault system]",
+          "journal": "Geologische Rundschau",
+          "volume": "28",
+          "pages": "292-295",
+          "notes": "Sets the bed against \"Wealden Purbeck Portland\" in its table. Source of the Berriasian, the Purbeck converted after Gale and colleagues (2020).\n"
+        },
+        {
+          "id": "sames2008a",
+          "authors": "Sames, B.",
+          "year": 2008,
+          "title": "Application of Ostracoda and Charophyta from the Late Jurassic to Early Cretaceous Tendaguru formation at Tendaguru, Tanzania (East Africa) — Biostratigraphy, palaeobiogeography and palaeoecology",
+          "journal": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+          "volume": "264",
+          "issue": "3-4",
+          "pages": "213-229",
+          "doi": "10.1016/j.palaeo.2007.03.053",
+          "notes": "Infers a Lower Cretaceous age for the member from the age it presumes for the member below.\n"
+        },
+        {
+          "id": "dietrich1933a",
+          "authors": "Dietrich, W. O.",
+          "year": 1933,
+          "title": "Zur Stratigraphie und Palaeontologie der Tendaguruschichten [On the stratigraphy and paleontology of the Tendaguru Beds]",
+          "journal": "Palaeontographica, Supplement 7",
+          "volume": "2. Reihe, Teil 2",
+          "pages": "1-86",
+          "notes": "Holds that the bed \"is not Wealden but Portlandian\" (translated).\n"
+        },
+        {
+          "id": "dietrich1927a",
+          "authors": "Dietrich, W. O.",
+          "year": 1927,
+          "title": "Das Alter der Trigonienschichten am Tendaguru [The age of the Trigonia beds at Tendaguru]",
+          "journal": "Centralblatt für Mineralogie, Geologie und Paläontologie, Abteilung B",
+          "volume": "1927",
+          "issue": "2",
+          "pages": "59-64",
+          "notes": "Left the bed \"an age range of upper Portlandian, Purbeck and about the Boissieri Zone\" (translated), which Dietrich (1933) narrowed to Kimmeridgian and Lower Portlandian.\n"
+        },
+        {
+          "id": "gale2020a",
+          "authors": "Gale, A. S.; Mutterlose, J.; Batenburg, S.; Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Petrizzo, M. R.",
+          "year": 2020,
+          "title": "The Cretaceous Period",
+          "book": "Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)",
+          "publisher": "Elsevier, Amsterdam",
+          "pages": "1023-1086",
+          "doi": "10.1016/B978-0-12-824360-2.00027-9",
+          "notes": "Finds \"the equivalent of the Berriasian Stage in the Purbeck beds of southern England\"; gives no conversion for the Wealden.\n"
         }
       ]
     },
@@ -318977,7 +319660,7 @@
     "Xinminpu": {
       "rank": "group",
       "lithology": "clay shale alternating with conglomerate, sandstone and muddy shale",
-      "description": "The Xinminpu Group is a group in Gansu, China, dated to the Barremian to Albian stages of the Early Cretaceous. It consists mainly of clay shale alternating with conglomerate, sandstone and muddy shale. It includes the Xiagou Formation and the Zhonggou Formation. Dinosaurs known from it include Archaeoceratops, Auroraceratops, Beishanlong, Chiayusaurus and 13 other genera.",
+      "description": "The Xinminpu Group is a group in Gansu and Inner Mongolia, China, dated to the Barremian to Albian stages of the Early Cretaceous. It consists mainly of clay shale alternating with conglomerate, sandstone and muddy shale. It includes the Xiagou Formation and the Zhonggou Formation. Dinosaurs known from it include Archaeoceratops, Auroraceratops, Beishanlong, Chiayusaurus and 14 other genera.",
       "period": {
         "name": [
           "Early Cretaceous"
