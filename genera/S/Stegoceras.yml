@@ -72,6 +72,38 @@ species:
         min: 10
         max: 40
     erected_in: lambe1902a
+  - name: Stegoceras novomexicanum
+    etymology: From New Mexico, the state that yielded the holotype and
+      paratypes.
+    status: nomen dubium
+    type_species: false
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Campanian
+    location:
+      country: US
+      region: US-NM
+      locality: NMMNH locality L-4716, San Juan Basin
+      formation: Fruitland
+      member: Fossil Forest
+      notes: Jasinski and Sullivan (2016) place the holotype in the uppermost
+        Fruitland, within 6 m of the mapped contact with the Kirtland. The
+        describers keep the locality's coordinates at the NMMNH.
+    type_specimen:
+      specimen_id:
+        - NMMNH P-33898
+      specimen_type: holotype
+      institution: NMMNH
+      material: Nearly complete frontoparietal.
+      completeness: fragmentary
+      notes: The caption of fig. 3 in Jasinski and Sullivan (2011) and of fig. 1 in
+        Jasinski and Sullivan (2016) misprint the number as P-33983. Williamson and Brusatte (2016) find
+        the holotype and both paratypes immature and the paratypes not referable
+        to the holotype's taxon; Jasinski and Sullivan (2016) accept that the
+        holotype is a subadult and refer the paratypes to cf. S. novomexicanum.
+    erected_in: jasinski2011a
 notable_specimens:
   - specimen_id: [UALVP 2]
     institution: UALVP
@@ -101,10 +133,28 @@ references:
   - id: lambe1902a
   - id: dyer2023a
     notes: Synchrotron microCT and morphometric re-examination of the Gravitholus
-      holotype, sinking that genus and Hanssuesia into Stegoceras validum.
+      holotype, sinking that genus and Hanssuesia into Stegoceras validum; finds
+      S. novomexicanum not distinct enough to include.
   - id: woodruff2025a
-    notes: Concurs with the synonymy of Gravitholus, and holds Hanssuesia pending
-      a fuller ontogenetic assessment.
+    notes: Concurs with the synonymy of Gravitholus, holds Hanssuesia pending a
+      fuller ontogenetic assessment, and treats S. novomexicanum as a probable
+      growth stage of a known taxon.
   - id: paul2024a
     notes: Source of the appearance features.
   - id: wall1979a
+  - id: jasinski2011a
+    notes: Names Stegoceras novomexicanum on NMMNH P-33898, a frontoparietal from
+      the Fossil Forest Member of the upper Fruitland Formation, New Mexico.
+  - id: jasinski2016a
+    notes: Defends Stegoceras novomexicanum as valid, accepts its holotype as a
+      subadult, and refers the paratypes to cf. S. novomexicanum.
+  - id: williamson2016a
+    notes: Finds the S. novomexicanum holotype and paratypes immature and leaves
+      open whether the holotype is its own species or a juvenile of a known
+      one.
+  - id: evans2021a
+    notes: Keeps S. novomexicanum in its matrix while finding its validity
+      uncertain.
+  - id: horner2022a
+    notes: Treats Stegoceras novomexicanum as a nomen dubium and leaves it out
+      of its analysis.

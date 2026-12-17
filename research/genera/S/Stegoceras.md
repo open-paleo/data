@@ -48,6 +48,48 @@
 
 **Open.** Nothing.
 
+## Is *S. novomexicanum* a valid species?
+
+*2026-12-17*
+
+**Conclusion.** No; it is a nomen dubium. Jasinski and Sullivan (2011) named it on a small frontoparietal they took for an adult of a small-bodied species. Williamson and Brusatte (2016) find the holotype and both paratypes immature and the paratypes not referable to the holotype's taxon, and leave open whether the holotype is its own species or a juvenile of *S. validum*, *Sphaerotholus goodwini* or another taxon. Jasinski and Sullivan (2016) answer them: they accept the holotype as a subadult but hold it distinguishable, and refer the paratypes to cf. *S. novomexicanum*. Every later work read sides with Williamson and Brusatte. Evans and colleagues (2021) find its validity uncertain, Horner and colleagues (2022) treat it as a nomen dubium, Dyer and colleagues (2023) find it not distinct enough to include while noting the 2016 response, and Woodruff and colleagues (2025) treat it as a probable ontogimorph of a known taxon. Its only defenders are the authors who named it. Governs `status: nomen dubium` and the absent `diagnostic_features` on *Stegoceras novomexicanum* in [*Stegoceras*](../../../genera/S/Stegoceras.yml).
+
+**Evidence.**
+- jasinski2011a, p. 213: "The New Mexico specimens represent a new species, *Stegoceras novomexicanum*, that is distinct from *S*. *validum*".
+- williamson2016a, PDF p. 1, abstract: "We conclude that two purported paratype specimens of Stegoceras novomexicanum cannot be referred to the same taxon as the holotype"; p. 42: "it is currently unclear whether the holotype specimen does belong to its own valid species-level taxon (Stegoceras novomexicanum) or is a juvenile of Stegoceras validum, Sphaerotholus goodwini, or another taxon".
+- jasinski2016a, p. 114: "*Stegoceras novomexicanum* is a valid taxon that represents a small-bodied pachycephalosaurid. The type specimen (NMMNH P-33898) represents a sub-adult individual but is distinguishable from other known pachycephalosaurid taxa."
+- evans2021a, p. 6: "We chose to retain *Stegoceras novomexicanum*, although we concur with Williamson and Brusatte (2016) that its taxonomic validity is uncertain".
+- horner2022a, PDF p. 3: "we follow Williamson & Brusatte" … "in considering Stegoceras novomexicanum a nomen dubium and do not include it as an operational taxonomic unit (OTU) in this analysis".
+- dyer2023a, p. 75: "is not sufficiently morphologically distinct from other domed pachycephalosaurians".
+- woodruff2025a, p. 4: "probably represents an ontogimorph of a known taxon".
+
+**Ruled out.**
+- *Valid, after Jasinski and Sullivan (2011, 2016).* A defense by the describers alone, which no later work read adopts.
+- *Disputed.* Evans and colleagues (2021) and Woodruff and colleagues (2025) still score the holotype in their analyses, but each states the doubt; no worker other than the describers treats the species as valid.
+- *A synonym of S. validum.* Williamson and Brusatte's morphometrics point that way, but they leave the question open, and no work read sinks the species into a named one.
+
+**Open.** Nothing.
+
+## Where is the *S. novomexicanum* holotype from, and how is it dated?
+
+*2026-12-17*
+
+**Conclusion.** NMMNH locality L-4716 in the San Juan Basin, in the Fossil Forest Member of the Fruitland Formation, Campanian. Jasinski and Sullivan (2011) place the holotype in the member in their figure caption. Jasinski and Sullivan (2016) put it in the uppermost Fruitland, within 6 m of the mapped contact with the Kirtland. The member is dated to the Campanian alone (see [Fossil Forest](../../stratigraphy/f/fossil-forest.md)), and Williamson and Brusatte (2016) draw all the Fruitland and Kirtland pachycephalosaur specimens in an upper Campanian section. So the species takes the Campanian, with no `resolution`. The describers keep the locality's coordinates at the NMMNH, so none is recorded. Governs `locality`, `formation`, `member`, `stage`, the absent `coordinates` and `location.notes` on *Stegoceras novomexicanum* in [*Stegoceras*](../../../genera/S/Stegoceras.yml).
+
+**Evidence.**
+- jasinski2011a, PDF p. 1: "**Holotype** – NMMNH P-33898, nearly complete frontoparietal (Fig. 3A-C)."; "**Type Locality** – NMMNH locality 4716, San Juan Basin, New Mexico. Precise coordinates retained at the NMMNH and are available to qualified researchers."
+- jasinski2011a, p. 205, Fig. 3: "(NMMNH P-33983, holotype), nearly complete frontoparietal from the upper Fruitland Formation (Fossil Forest Member), San Juan Basin, New Mexico."
+- jasinski2016a, p. 108, Fig. 1: "*Stegoceras novomexicanum* (NMMNH P-33983, holotype), nearly complete frontoparietal from the upper Fruitland Formation (Fossil Forest Member), San Juan Basin, New Mexico."
+- jasinski2016a, p. 114: "The holotype is from the uppermost part of the Fruitland Formation within 6 meters of the Fruitland/Kirtland boundary as mapped by Scott et al. (1979b)."
+- williamson2016a, p. 40, Fig. 4: "Generalized stratigraphic section for upper Campanian, Upper Cretaceous strata of the Bisti/De-na-zin Wilderness area, San Juan Basin, New Mexico"; "showing the approximate stratigraphic position of all Fruitland and Kirtland Formation pachycephalosaur specimens".
+
+**Ruled out.**
+- *PBDB's coordinates.* The describers withhold the locality's coordinates, and no source read prints them.
+- *The lower Kirtland (Hunter Wash Member).* Jasinski and Sullivan (2011, p. 202) give the species as "known from, and restricted to, the upper Fruitland Formation (Fossil Forest Member) and lower Kirtland Formation (Hunter Wash Member)", but the Kirtland part of that range comes from specimens other than the holotype.
+- *P-33983.* A misprint in the figure captions of both Jasinski and Sullivan papers; their text gives P-33898.
+
+**Open.** Nothing.
+
 ## References
 
 - `lambe1902a`: Lambe, L. M. (1902). New genera and species from the Belly River Series (mid-Cretaceous). *Geological Survey of Canada Contributions to Canadian Palaeontology* 3(2): 25-81. doi:10.5281/zenodo.3233762
@@ -58,3 +100,9 @@
 - `ryan2005b`: Ryan, M. J.; Evans, D. C. (2005). Ornithischian dinosaurs. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 312-348. Indiana University Press, Bloomington.
 - `maryańska2004a`: Maryańska, T.; Chapman, R. E.; Weishampel, D. B. (2004). Pachycephalosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 464-477. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0024
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
+- `williamson2016a`: Williamson, T. E.; Brusatte, S. L. (2016). Pachycephalosaurs (Dinosauria: Ornithischia) from the Upper Cretaceous (upper Campanian) of New Mexico: A reassessment of Stegoceras novomexicanum. *Cretaceous Research* 62: 29-43. doi:10.1016/j.cretres.2016.01.012
+- `jasinski2016a`: Jasinski, S. E.; Sullivan, R. M. (2016). The validity of the Late Cretaceous pachycephalosaurid Stegoceras novomexicanum (Dinosauria: Pachycephalosauridae). *New Mexico Museum of Natural History and Science Bulletin* 74: 107-115.
+- `evans2021a`: Evans, D. C.; Brown, C. M.; You, H.; Campione, N. E. (2021). Description and revised diagnosis of Asia's first recorded pachycephalosaurid, Sinocephale bexelli gen. nov., from the Upper Cretaceous of Inner Mongolia, China. *Canadian Journal of Earth Sciences* 58(10): 981-992. doi:10.1139/cjes-2020-0190
+- `horner2022a`: Horner, J. R.; Goodwin, M. B.; Evans, D. C. (2022). A new pachycephalosaurid from the Hell Creek Formation, Garfield County, Montana, U.S.A. *Journal of Vertebrate Paleontology* 42(4). doi:10.1080/02724634.2023.2190369
+- `dyer2023a`: Dyer, A. D.; Powers, M. J.; Currie, P. J. (2023). Problematic putative pachycephalosaurids: synchrotron microCT imaging shines new light on the anatomy and taxonomic validity of Gravitholus albertae from the Belly River Group (Campanian) of Alberta, Canada. *Vertebrate Anatomy Morphology Palaeontology* 11: 1-33. doi:10.18435/vamp29388
+- `woodruff2025a`: Woodruff, D. C.; Horner, J. R.; Goodwin, M. B.; Evans, D. C. (2025). The first pachycephalosaurid from the Late Cretaceous Two Medicine Formation: effects of the Western Interior Seaway on North American pachycephalosaurid evolution. *Zoological Journal of the Linnean Society* 205(2). doi:10.1093/zoolinnean/zlaf087

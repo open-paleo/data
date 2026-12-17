@@ -35,6 +35,26 @@
 
 **Open.** Whether the Paleocene beds on Mesa Portales belong to the Fruitland or the Kirtland; no source divides them. Fassett (1987), on ammonite zones projected from the Lewis Shale, and Clemens (1973), on the vertebrates, are cited for the age by several of these papers and aren't held. Tschudy's (1973) account of the Gasbuggy core is known only through Newman and Fassett. Ostrom's "Maestrichtian?" is also a statement about the type horizon of *Parasaurolophus cyrtocristatus*, whose age hasn't been re-examined.
 
+## Do the Fruitland's members, and Sullivan and Lucas's (2014) placement of the Fossil Forest quarries, change its age?
+
+*2026-12-17*
+
+**Conclusion.** No; the formation stays Campanian and Maastrichtian, in dispute. This re-evaluation added the names of the two members that Hunt and Lucas (2003) gave the formation. It also read Sullivan and Lucas (2014), who move the historic quarries of the Fossil Forest out of the Fruitland into the lower Kirtland. The papers newly read give the formation and its members only Campanian ages. Sullivan and Lucas (2014) quote Ostrom's (1961) "Maastrichtian? Fruitland Formation" and list the *Parasaurolophus cyrtocristatus* holotype as lower Kirtland, late Campanian. They don't call Ostrom's age wrong, and giving a different age after mentioning an older one isn't a rejection, so his claim stands. Ostrom gives his age to the formation, as the 2026-12-11 entry reads it, so moving the type quarry to the Kirtland doesn't take his stage from the Fruitland. Sullivan and Lucas's "upper Campanian–lower Maastrichtian" is one age for all the hadrosaur-bearing strata of the basin, from the Fruitland up into the Ojo Alamo, and dates none of those units. Ramezani and colleagues' (2022) table S2 labels Ash 2 "Fruitland Formation", where Lucas and colleagues (2006) place it in the Kirtland; its single-grain dates, 75.15 to 75.22 Ma, are Campanian wherever the ash lies. Governs `stages` and `dispute`, both unchanged, and the sullivan2014b reference on [Fruitland](../../../stratigraphy/f/fruitland.yml).
+
+**Evidence.**
+- sullivan2014b, p. 372: "*Parasaurolophus cyrtocristatus* was first named and diagnosed in a brief note by Ostrom (1961), and the holotype specimen (FMNH P27393) … was cited by him as coming from the "Maastrichtian? Fruitland Formation.""; "Holotype: FMNH P27393 Formation: Kirtland Formation Member: lower Hunter Wash Member Age: Late Campanian (early Kirtlandian)"
+- sullivan2014b, p. 372: "Thus, they are in the lower part of the Kirtland Formation (Hunter Wash Member), not the Fruitland as interpreted by Hunt (1991) and Hunt and Lucas (2003b)."
+- sullivan2014b, p. 361: "Hadrosaurid dinosaurs have been known for more than 100 years from the Upper Cretaceous (upper Campanian–lower Maastrichtian) strata of the San Juan Basin, New Mexico"
+- ostrom1961a, p. 575: "*Occurrence.*—Fruitland formation (Maestrichtian?) near Coal Creek, eight miles southeast of Tsaya, McKinley County, New Mexico."
+- ramezani2022a, supplementary table S2, sheet 3: "SJB1802: Ash 2, Fruitland Formation"; 206Pb/238U dates from 75.154 ± 0.025 to 75.222 ± 0.035 Ma.
+
+**Ruled out.**
+- *Ostrom's Maastrichtian superseded by Sullivan and Lucas (2014).* They name his age and give the holotype another, without rejecting his.
+- *Ostrom's Maastrichtian moving to the Kirtland with the type quarry.* His stage is printed for the formation, not the quarry (our reading).
+- *A Maastrichtian from Sullivan and Lucas's abstract.* One age for several units.
+
+**Open.** Whether the *Parasaurolophus cyrtocristatus* record should follow Sullivan and Lucas (2014) into the Kirtland has not been examined.
+
 ## References
 
 - `lucas1982a`: Lucas, S. G.; Schoch, R. M. (1982). Magnetic polarity zonation and biostratigraphy of Late Cretaceous and Paleocene continental deposits, San Juan Basin, New Mexico: discussion. *American Journal of Science* 282: 920-927.
@@ -50,3 +70,5 @@
 - `fassett2010a`: Fassett, J. E. (2010). Stratigraphic nomenclature of rock strata adjacent to the Cretaceous-Tertiary interface in the San Juan Basin. In *Geology of the Four Corners Country (Fassett, J. E.; Zeigler, K. E.; Lueth, V. W., eds.)*, pp. 113-124. doi:10.56577/FFC-61.113
 - `butler1985a`: Butler, R. F.; Lindsay, E. H. (1985). Mineralogy of magnetic minerals and revised magnetic polarity stratigraphy of continental sediments, San Juan Basin, New Mexico. *Journal of Geology* 93(5): 535-554.
 - `fassett2009a`: Fassett, J. E. (2009). New geochronologic and stratigraphic evidence confirms the Paleocene age of the dinosaur-bearing Ojo Alamo Sandstone and Animas Formation in the San Juan Basin, New Mexico and Colorado. *Palaeontologia Electronica* 12(1): 3A.
+- `sullivan2014b`: Sullivan, R. M.; Lucas, S. G. (2014). Stratigraphic distribution of hadrosaurids in the Upper Cretaceous Fruitland, Kirtland, and Ojo Alamo formations, San Juan Basin, New Mexico. In *Hadrosaurs*, pp. 361-384. Indiana University Press, Bloomington.
+- `ramezani2022a`: Ramezani, J.; Beveridge, T. L.; Rogers, R. R.; Eberth, D. A.; Roberts, E. M. (2022). Calibrating the zenith of dinosaur diversity in the Campanian of the Western Interior Basin by CA-ID-TIMS U-Pb geochronology. *Scientific Reports* 12(1): 16026. doi:10.1038/s41598-022-19896-w
