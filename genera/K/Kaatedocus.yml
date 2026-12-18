@@ -71,14 +71,23 @@ species:
         max: 14.0
     erected_in: tschopp2012a
     type_specimen:
-      specimen_id: [SMA 0004]
+      specimen_id: [NMZ 1000004.a]
       nickname: HQ 2
       specimen_type: holotype
-      institution: SMA
+      institution: NMZ-CH
       material: Partial skull with both maxillae, both frontals, both postorbitals,
         both quadrates, both squamosals, complete braincase, both dentaries, and
         cervical series from proatlas to CV 14.
       completeness: partial
+      former_ids:
+        - from_id: SMA 0004
+          to_id: NMZ 1000004.a
+          from_institution: SMA
+          to_institution: NMZ-CH
+          reason: rehoused
+          source: dederichs2026a
+          notes: Donated by the Sauriermuseum Aathal to the Zurich museum, but
+            still housed and on display at Aathal.
 notable_specimens:
   - specimen_id: [AMNH FARB 7530]
     institution: AMNH
@@ -92,6 +101,8 @@ notable_specimens:
 references:
   - id: tschopp2012a
     notes: Source of the holotype's nickname, HQ 2.
+  - id: dederichs2026a
+    notes: Source of the holotype's Zurich number, NMZ 1000004.a.
   - id: jones2026b
     notes: Source of the mass and hip height estimates, and the appearance
       features.

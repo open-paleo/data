@@ -247,8 +247,15 @@ species:
 notable_specimens:
   - nickname: E.T.
     specimen_id:
-      - SMA 0002
-    institution: SMA
+      - NMZ 1000002
+    institution: NMZ-CH
+    former_ids:
+      - from_id: SMA 0002
+        to_id: NMZ 1000002
+        from_institution: SMA
+        to_institution: NMZ-CH
+        reason: rehoused
+        source: dederichs2026a
     category: exceptional-preservation
     significance: One of the best-known Camarasaurus skeletons, nearly every element
       articulated, with skin impressions showing hexagonal scales on the
@@ -261,6 +268,7 @@ notable_specimens:
     references:
       - tschopp2015b
       - wiersma2016a
+      - dederichs2026a
   - specimen_id:
       - CM 11338
     institution: CM
@@ -305,8 +313,11 @@ references:
   - id: ikejiri2005a
   - id: tschopp2015b
   - id: wiersma2016a
+    notes: Source of the nickname of NMZ 1000002, E.T.
   - id: jones2026b
     notes: Source of the hip height estimate.
+  - id: dederichs2026a
+    notes: Source of the Zurich number of E.T., NMZ 1000002.
   - id: marsh1877c
     notes: Erects the basionym Apatosaurus grandis, later recombined as
       Camarasaurus grandis.

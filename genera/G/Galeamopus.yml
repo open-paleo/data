@@ -87,9 +87,19 @@ species:
       locality: Howe-Scott Quarry
     type_specimen:
       specimen_id:
-        - SMA 0011
+        - NMZ 1000011
+      nickname: Max
       specimen_type: holotype
-      institution: SMA
+      institution: NMZ-CH
+      former_ids:
+        - from_id: SMA 0011
+          to_id: NMZ 1000011
+          from_institution: SMA
+          to_institution: NMZ-CH
+          reason: rehoused
+          source: dederichs2026a
+          notes: Donated by the Sauriermuseum Aathal to the Zurich museum, and
+            on permanent loan back to Aathal, where it is displayed.
       material: Partial skull; 13 cervical and 8 dorsal vertebrae; partial
         sacrum; ribs; both scapulae, coracoids, and humeri; left forearm and
         manus; right ilium and pubis; left ischium and hind limb with pes
@@ -131,3 +141,6 @@ references:
     notes: Source of the body length, mass, and hip height estimates, and the
       appearance features.
   - id: tschopp2017a
+  - id: dederichs2026a
+    notes: Source of the G. pabsti holotype's Zurich number, NMZ 1000011, and of
+      its nickname, Max.

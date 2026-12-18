@@ -89,12 +89,19 @@ notable_specimens:
       year: 1883
       by: "Marshall Parker Felch"
     references: [carpenter1998b]
-  - nickname: "Toni"
-    specimen_id: [SMA 0009]
-    institution: SMA
+  - nickname: Baby Toni
+    specimen_id: [NMZ 1000009]
+    institution: NMZ-CH
+    former_ids:
+      - from_id: SMA 0009
+        to_id: NMZ 1000009
+        from_institution: SMA
+        to_institution: NMZ-CH
+        reason: rehoused
+        source: dederichs2026a
     category: ontogeny
     significance: "Nearly complete postcranial skeleton of a roughly 2-meter juvenile from the Morrison Formation of the Bighorn Basin, Wyoming; used to reconstruct Brachiosaurus ontogeny, including neck lengthening and humerus changes. Probable referral to B. altithorax was later questioned."
-    references: [carballido2012b]
+    references: [carballido2012b, dederichs2026a]
 references:
   - id: riggs1904a
     notes: Captions the type in place at "Dinosaur Quarry No. 13 near Grand
@@ -108,6 +115,9 @@ references:
       (recombined as Giraffatitan brancai); provides the current revised
       diagnosis and shows the holotype is a subadult.
   - id: carballido2012b
+  - id: dederichs2026a
+    notes: Source of the nickname of NMZ 1000009, Baby Toni, and of its Zurich
+      number.
   - id: jones2026b
     notes: Source of the hip height estimate, and the appearance features.
   - id: janensch1914a

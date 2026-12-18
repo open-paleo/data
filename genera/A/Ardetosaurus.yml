@@ -59,15 +59,24 @@ species:
         max: 3.5
     erected_in: vanderlinden2024a
     type_specimen:
-      specimen_id: [MAB011899 (formerly SMA 0013)]
+      specimen_id: [MAB011899]
+      nickname: Brösmeli
       specimen_type: holotype
       institution: MAB
       material: Two cervical vertebrae, 10 dorsal vertebrae, sacrum, five caudal
         vertebrae, eight dorsal ribs, two chevrons, left coracoid, left ilium, both
         pubes, both ischia, left femur, left tibia, partial left fibula
       completeness: partial
+      former_ids:
+        - from_id: SMA 0013
+          to_id: MAB011899
+          from_institution: SMA
+          to_institution: MAB
+          reason: rehoused
+          source: vanderlinden2024a
 references:
   - id: vanderlinden2024a
+    notes: Source of the holotype's nickname, Brösmeli.
   - id: jones2026b
     notes: Source of the body length, mass, and hip height estimates, and the
       appearance features.
