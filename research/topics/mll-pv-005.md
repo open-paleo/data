@@ -8,7 +8,7 @@
 
 **Evidence.**
 - coria2019a, p. 35, §4.2, Holotype: "MLL-Pv-005, almost complete posterior dorsal vertebrae"; its Fig. 9 caption (p. 41) calls the same number a "paratype".
-- coria2020a, pre-proof, Systematic Paleontology: "Holotype: MLL-PV-005, an incomplete but partially articulated skeleton"; the abstract prints "MLL-PV-Pv-005" and the figures "MLL-Pv-005".
+- coria2020a, p. 2, Systematic paleontology: "Holotype: MLL-PV-005, an incomplete but partially articulated skeleton"; the abstract prints "MLL-PV-Pv-005" and the figures "MLL-Pv-005".
 - windholz2019a, p. 370: "the holotype specimen of Pilmatueia faundezi (Coria et al. 2019) consisting of an almost complete posterior dorsal vertebra (MLL‐Pv‐005)"; windholz2022a, p. 996, likewise.
 
 **Ruled out.**
@@ -23,8 +23,8 @@
 **Conclusion.** The *Lajasvenator* holotype. Coria and colleagues (2020) print GPS positions for their two theropod specimens; the *Pilmatueia* paper gives no position for its holotype and offers one on request. The shared catalog number does not carry the theropod's position over to the sauropod. Governs `location.coordinates` on [*Lajasvenator*](../../genera/L/Lajasvenator.yml) and the empty `location.coordinates` on [*Pilmatueia*](../../genera/P/Pilmatueia.yml).
 
 **Evidence.**
-- coria2020a, pre-proof, Systematic Paleontology, Locality and horizon: "GPS positions: MLL-PV-005, S38° 29' 59.5", W70° 15' 51.1", Elevation 732 masl; MLL-PV-007, S38° 29' 59.6", W70° 15' 48.0", same elevation as MLL-PV-005."
-- coria2020a, pre-proof, Introduction: "A second, less complete specimen (MLL-Pv-007) was recovered 50 meters southeast from the same stratigraphic level".
+- coria2020a, p. 2, Systematic paleontology, Locality and horizon: "GPS positions: MLL-PV-005, S38° 29′ 59.5″, W70° 15′ 51.1″, Elevation 732 masl; MLL-PV-007, S38° 29′ 59.6″, W70° 15′ 48.0″, same elevation as MLL-PV-005".
+- coria2020a, p. 2, Introduction: "A second, less complete specimen (MLL-Pv-007) was recovered 50 m southeast from the same stratigraphic level".
 - coria2019a, p. 37, §4.5, Type locality: "Pilmatué, 9 km northeast of Las Lajas, Neuquén Province, Argentina (GPS coordinates are available upon request from the senior author RAC)".
 
 **Ruled out.**
