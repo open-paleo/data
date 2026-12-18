@@ -1,9 +1,9 @@
 {
   "_metadata": {
     "attribution": "Open Paleo contributors",
-    "built_at": "2026-12-18T01:26:43.094Z",
+    "built_at": "2026-12-18T05:01:00.515Z",
     "clade_count": 187,
-    "commit": "9b2ede0b234e7d4a8888c41419645c1a31d055b5",
+    "commit": "a752652715d665d5d7b93da01378001330c64370",
     "genus_count": 1434,
     "license": "CC-BY-4.0",
     "paleogeography": {
@@ -12,7 +12,7 @@
       "license": "CC-BY-3.0-AU"
     },
     "schema_version": "0.4.10",
-    "version": "2026.12.18"
+    "version": "2026.12.18.2"
   },
   "timescale": {
     "chart": "ICS International Chronostratigraphic Chart v2024/12",
@@ -38640,12 +38640,23 @@
           "erected_in": "vanderlinden2024a",
           "type_specimen": {
             "specimen_id": [
-              "MAB011899 (formerly SMA 0013)"
+              "MAB011899"
             ],
+            "nickname": "Brösmeli",
             "specimen_type": "holotype",
-            "institution": "Oertijdmuseum",
+            "institution": "Het Nationaal Oertijdmuseum",
             "material": "Two cervical vertebrae, 10 dorsal vertebrae, sacrum, five caudal vertebrae, eight dorsal ribs, two chevrons, left coracoid, left ilium, both pubes, both ischia, left femur, left tibia, partial left fibula",
-            "completeness": "partial"
+            "completeness": "partial",
+            "former_ids": [
+              {
+                "from_id": "SMA 0013",
+                "to_id": "MAB011899",
+                "from_institution": "Sauriermuseum Aathal",
+                "to_institution": "Het Nationaal Oertijdmuseum",
+                "reason": "rehoused",
+                "source": "vanderlinden2024a"
+              }
+            ]
           },
           "authors": "van der Linden, T. T. P.; Tschopp, E.; Sookias, R. B.; Wallaard, J. J. W.; Holwerda, F. M.; Schulp, A. S.",
           "described": 2024
@@ -38659,7 +38670,8 @@
           "title": "A new diplodocine sauropod from the Morrison Formation, Wyoming, USA",
           "journal": "Palaeontologia Electronica",
           "publisher": "Coquina Press",
-          "doi": "10.26879/1380"
+          "doi": "10.26879/1380",
+          "notes": "Source of the holotype's nickname, Brösmeli."
         },
         {
           "id": "jones2026b",
@@ -38699,7 +38711,7 @@
       ],
       "authors": "van der Linden, T. T. P.; Tschopp, E.; Sookias, R. B.; Wallaard, J. J. W.; Holwerda, F. M.; Schulp, A. S.",
       "described": 2024,
-      "description": "Ardetosaurus is a genus of diplodocine sauropod dinosaur named by van der Linden and colleagues in 2024. It lived during the Kimmeridgian stage of the Late Jurassic in what is now the United States, in the Morrison Formation. Its only species is Ardetosaurus viator. Ardetosaurus was a quadrupedal herbivore estimated at about 19.4 meters long."
+      "description": "Ardetosaurus is a genus of diplodocine sauropod dinosaur named by van der Linden and colleagues in 2024. It lived during the Kimmeridgian stage of the Late Jurassic in what is now the United States, in the Morrison Formation. Its only species is Ardetosaurus viator. The type specimen was formerly cataloged as SMA 0013 at the Sauriermuseum Aathal. Ardetosaurus was a quadrupedal herbivore estimated at about 19.4 meters long."
     },
     "Arenysaurus": {
       "genus": "Arenysaurus",
@@ -54643,15 +54655,26 @@
           ]
         },
         {
-          "nickname": "Toni",
+          "nickname": "Baby Toni",
           "specimen_id": [
-            "SMA 0009"
+            "NMZ 1000009"
           ],
-          "institution": "Sauriermuseum Aathal",
+          "institution": "Naturhistorisches Museum der Universität Zürich",
+          "former_ids": [
+            {
+              "from_id": "SMA 0009",
+              "to_id": "NMZ 1000009",
+              "from_institution": "Sauriermuseum Aathal",
+              "to_institution": "Naturhistorisches Museum der Universität Zürich",
+              "reason": "rehoused",
+              "source": "dederichs2026a"
+            }
+          ],
           "category": "ontogeny",
           "significance": "Nearly complete postcranial skeleton of a roughly 2-meter juvenile from the Morrison Formation of the Bighorn Basin, Wyoming; used to reconstruct Brachiosaurus ontogeny, including neck lengthening and humerus changes. Probable referral to B. altithorax was later questioned.",
           "references": [
-            "carballido2012b"
+            "carballido2012b",
+            "dederichs2026a"
           ]
         }
       ],
@@ -54714,6 +54737,19 @@
           "doi": "10.1111/j.1475-4983.2012.01139.x"
         },
         {
+          "id": "dederichs2026a",
+          "authors": "Dederichs, R.; van der Linden, T. T. P.; Schicker-Siber, Y.; Hansen, D. M.; Tschopp, E.",
+          "year": 2026,
+          "title": "The journeys of the Morrison Formation diplodocoids excavated by the Sauriermuseum Aathal",
+          "journal": "Palaeontologia Electronica",
+          "volume": "29",
+          "issue": "3",
+          "pages": "a47",
+          "publisher": "Coquina Press",
+          "doi": "10.26879/1680",
+          "notes": "Source of the nickname of NMZ 1000009, Baby Toni, and of its Zurich number."
+        },
+        {
           "id": "jones2026b",
           "authors": "Jones, B.",
           "year": 2026,
@@ -54760,7 +54796,7 @@
       ],
       "authors": "Riggs, E. S.",
       "described": 1903,
-      "description": "Brachiosaurus (meaning \"arm lizard\") is a genus of brachiosaurid sauropod dinosaur named by Riggs in 1903. It lived during the Kimmeridgian to Tithonian stages of the Late Jurassic in what is now the United States, in the Morrison Formation. Its only species is Brachiosaurus altithorax. Brachiosaurus brancai, first named in Brachiosaurus, is now Giraffatitan brancai. Brachiosaurus was a quadrupedal herbivore estimated at 18 to 22 meters long. Well-known specimens include the Felch Quarry skull and \"Toni\"."
+      "description": "Brachiosaurus (meaning \"arm lizard\") is a genus of brachiosaurid sauropod dinosaur named by Riggs in 1903. It lived during the Kimmeridgian to Tithonian stages of the Late Jurassic in what is now the United States, in the Morrison Formation. Its only species is Brachiosaurus altithorax. Brachiosaurus brancai, first named in Brachiosaurus, is now Giraffatitan brancai. Brachiosaurus was a quadrupedal herbivore estimated at 18 to 22 meters long. Well-known specimens include the Felch Quarry skull and \"Baby Toni\"."
     },
     "Brachyceratops": {
       "genus": "Brachyceratops",
@@ -59900,9 +59936,19 @@
         {
           "nickname": "E.T.",
           "specimen_id": [
-            "SMA 0002"
+            "NMZ 1000002"
           ],
-          "institution": "Sauriermuseum Aathal",
+          "institution": "Naturhistorisches Museum der Universität Zürich",
+          "former_ids": [
+            {
+              "from_id": "SMA 0002",
+              "to_id": "NMZ 1000002",
+              "from_institution": "Sauriermuseum Aathal",
+              "to_institution": "Naturhistorisches Museum der Universität Zürich",
+              "reason": "rehoused",
+              "source": "dederichs2026a"
+            }
+          ],
           "category": "exceptional-preservation",
           "significance": "One of the best-known Camarasaurus skeletons, nearly every element articulated, with skin impressions showing hexagonal scales on the hindlimb and a patch of soft tissue interpreted as gums over the lower jaw and teeth. Among the oldest individuals identified, with five co-occurring pathologies.",
           "discovered": {
@@ -59911,7 +59957,8 @@
           },
           "references": [
             "tschopp2015b",
-            "wiersma2016a"
+            "wiersma2016a",
+            "dederichs2026a"
           ]
         },
         {
@@ -60038,7 +60085,8 @@
           "volume": "91",
           "issue": "1",
           "pages": "145-161",
-          "doi": "10.1007/s12542-016-0332-6"
+          "doi": "10.1007/s12542-016-0332-6",
+          "notes": "Source of the nickname of NMZ 1000002, E.T."
         },
         {
           "id": "jones2026b",
@@ -60048,6 +60096,19 @@
           "publisher": "Princeton University Press",
           "isbn": "978-0-691-25023-6",
           "notes": "Source of the hip height estimate."
+        },
+        {
+          "id": "dederichs2026a",
+          "authors": "Dederichs, R.; van der Linden, T. T. P.; Schicker-Siber, Y.; Hansen, D. M.; Tschopp, E.",
+          "year": 2026,
+          "title": "The journeys of the Morrison Formation diplodocoids excavated by the Sauriermuseum Aathal",
+          "journal": "Palaeontologia Electronica",
+          "volume": "29",
+          "issue": "3",
+          "pages": "a47",
+          "publisher": "Coquina Press",
+          "doi": "10.26879/1680",
+          "notes": "Source of the Zurich number of E.T., NMZ 1000002."
         },
         {
           "id": "marsh1877c",
@@ -103676,10 +103737,22 @@
           },
           "type_specimen": {
             "specimen_id": [
-              "SMA 0011"
+              "NMZ 1000011"
             ],
+            "nickname": "Max",
             "specimen_type": "holotype",
-            "institution": "Sauriermuseum Aathal",
+            "institution": "Naturhistorisches Museum der Universität Zürich",
+            "former_ids": [
+              {
+                "from_id": "SMA 0011",
+                "to_id": "NMZ 1000011",
+                "from_institution": "Sauriermuseum Aathal",
+                "to_institution": "Naturhistorisches Museum der Universität Zürich",
+                "reason": "rehoused",
+                "source": "dederichs2026a",
+                "notes": "Donated by the Sauriermuseum Aathal to the Zurich museum, and on permanent loan back to Aathal, where it is displayed."
+              }
+            ],
             "material": "Partial skull; 13 cervical and 8 dorsal vertebrae; partial sacrum; ribs; both scapulae, coracoids, and humeri; left forearm and manus; right ilium and pubis; left ischium and hind limb with pes"
           },
           "diagnostic_features": [
@@ -103744,6 +103817,19 @@
           "volume": "5",
           "pages": "e3179",
           "doi": "10.7717/peerj.3179"
+        },
+        {
+          "id": "dederichs2026a",
+          "authors": "Dederichs, R.; van der Linden, T. T. P.; Schicker-Siber, Y.; Hansen, D. M.; Tschopp, E.",
+          "year": 2026,
+          "title": "The journeys of the Morrison Formation diplodocoids excavated by the Sauriermuseum Aathal",
+          "journal": "Palaeontologia Electronica",
+          "volume": "29",
+          "issue": "3",
+          "pages": "a47",
+          "publisher": "Coquina Press",
+          "doi": "10.26879/1680",
+          "notes": "Source of the G. pabsti holotype's Zurich number, NMZ 1000011, and of its nickname, Max."
         }
       ],
       "taxonomy": [
@@ -134922,13 +135008,24 @@
           "erected_in": "tschopp2012a",
           "type_specimen": {
             "specimen_id": [
-              "SMA 0004"
+              "NMZ 1000004.a"
             ],
             "nickname": "HQ 2",
             "specimen_type": "holotype",
-            "institution": "Sauriermuseum Aathal",
+            "institution": "Naturhistorisches Museum der Universität Zürich",
             "material": "Partial skull with both maxillae, both frontals, both postorbitals, both quadrates, both squamosals, complete braincase, both dentaries, and cervical series from proatlas to CV 14.",
-            "completeness": "partial"
+            "completeness": "partial",
+            "former_ids": [
+              {
+                "from_id": "SMA 0004",
+                "to_id": "NMZ 1000004.a",
+                "from_institution": "Sauriermuseum Aathal",
+                "to_institution": "Naturhistorisches Museum der Universität Zürich",
+                "reason": "rehoused",
+                "source": "dederichs2026a",
+                "notes": "Donated by the Sauriermuseum Aathal to the Zurich museum, but still housed and on display at Aathal."
+              }
+            ]
           },
           "authors": "Tschopp, E.; Mateus, O.",
           "described": 2012
@@ -134965,6 +135062,19 @@
           "pages": "853-888",
           "doi": "10.1080/14772019.2012.746589",
           "notes": "Source of the holotype's nickname, HQ 2."
+        },
+        {
+          "id": "dederichs2026a",
+          "authors": "Dederichs, R.; van der Linden, T. T. P.; Schicker-Siber, Y.; Hansen, D. M.; Tschopp, E.",
+          "year": 2026,
+          "title": "The journeys of the Morrison Formation diplodocoids excavated by the Sauriermuseum Aathal",
+          "journal": "Palaeontologia Electronica",
+          "volume": "29",
+          "issue": "3",
+          "pages": "a47",
+          "publisher": "Coquina Press",
+          "doi": "10.26879/1680",
+          "notes": "Source of the holotype's Zurich number, NMZ 1000004.a."
         },
         {
           "id": "jones2026b",
@@ -135026,7 +135136,7 @@
       ],
       "authors": "Tschopp, E.; Mateus, O.",
       "described": 2012,
-      "description": "Kaatedocus is a genus of flagellicaudatan sauropod dinosaur named by Tschopp and Mateus in 2012. It lived during the Kimmeridgian stage of the Late Jurassic in what is now the United States, in the Morrison Formation. Its only species is Kaatedocus siberi. Kaatedocus was a quadrupedal herbivore estimated at about 14 meters long. Aspects of its classification are disputed."
+      "description": "Kaatedocus is a genus of flagellicaudatan sauropod dinosaur named by Tschopp and Mateus in 2012. It lived during the Kimmeridgian stage of the Late Jurassic in what is now the United States, in the Morrison Formation. Its only species is Kaatedocus siberi. The type specimen was formerly cataloged as SMA 0004 at the Sauriermuseum Aathal. Kaatedocus was a quadrupedal herbivore estimated at about 14 meters long. Aspects of its classification are disputed."
     },
     "Kaijiangosaurus": {
       "genus": "Kaijiangosaurus",
@@ -287222,16 +287332,21 @@
         "Bayanzag"
       ],
       "lithology": "red sandstone, siltstone and conglomerate",
-      "description": "The Djadokhta Formation is a formation in Ömnögovi, Mongolia, dated to the Campanian stage of the Late Cretaceous. It consists mainly of red sandstone, siltstone and conglomerate. It is also known as the Djadochta, Djadohta, Bayan Dzak or Bayanzag. It includes the Bayn Dzak Member and the Tugrugyin Member. Dinosaurs known from it include Protoceratops, Velociraptor, Citipati, Khaan and 17 other genera.",
+      "description": "The Djadokhta Formation is a formation in Ömnögovi, Mongolia, dated to the Coniacian to Campanian stages of the Late Cretaceous. It consists mainly of red sandstone, siltstone and conglomerate. It is also known as the Djadochta, Djadohta, Bayan Dzak or Bayanzag. It includes the Bayn Dzak Member and the Tugrugyin Member. Dinosaurs known from it include Protoceratops, Velociraptor, Citipati, Khaan and 17 other genera.",
       "period": {
         "name": [
           "Late Cretaceous"
         ],
         "stage": [
+          "Coniacian",
+          "Santonian",
           "Campanian"
         ],
-        "from_ma": 83.6,
+        "from_ma": 89.8,
         "to_ma": 72.2
+      },
+      "dispute": {
+        "summary": "Dashzeveg and colleagues (2005) find from magnetostratigraphy that the beds \"must be younger than Chron 34n\", the boundary between the Santonian and the Campanian, and place them \"most likely\" in the late Campanian. Karczewska and Ziembińska-Tworzydło (1983), from charophytes, hold that the formation \"must be older than the Lower Campanian\" and draw it in the Santonian, and Khand and colleagues (2000) set it against the Coniacian and Santonian in their table of fossil assemblages while describing it as Campanian in their text.\n"
       },
       "references": [
         {
@@ -287253,7 +287368,18 @@
           "publisher": "Elsevier, Amsterdam",
           "volume": "17",
           "pages": "49-79",
-          "notes": "Dates the formation as Campanian on \"fossil criteria\", and gives Bayan Dzak Formation as Barsbold's (1972) name for it.\n"
+          "notes": "Dates the formation as Campanian on \"fossil criteria\" in its description, and sets it against the Santonian and Coniacian in the authors' table of fossil assemblages. Gives Bayan Dzak Formation as Barsbold's (1972) name for it.\n"
+        },
+        {
+          "id": "karczewska1983a",
+          "authors": "Karczewska, J.; Ziembińska-Tworzydło, M.",
+          "year": 1983,
+          "title": "Age of the Upper Cretaceous Nemegt Formation (Mongolia) on charophytan evidence",
+          "journal": "Acta Palaeontologica Polonica",
+          "volume": "28",
+          "issue": "1-2",
+          "pages": "137-146",
+          "notes": "From charophytes, concludes that the Djadokhta \"must be older than the Lower Campanian\" and draws it in the Santonian of the authors' chart.\n"
         },
         {
           "id": "tsogtbaatar2014a",
@@ -287311,7 +287437,41 @@
           "volume": "3498",
           "pages": "1-31",
           "doi": "10.1206/0003-0082(2005)498[0001:NSSDEA]2.0.CO;2",
-          "notes": "Divides the formation into the Bayn Dzak and Tugrugyin Members and, on the magnetostratigraphy of the Flaming Cliffs section, places it in \"the late part of the Campanian\".\n"
+          "notes": "Divides the formation into the Bayn Dzak and Tugrugyin Members and, on the magnetostratigraphy of the Flaming Cliffs section, places it in \"the late part of the Campanian\". Cites the Coniacian to Santonian ages of the Polish authors and McKenna's (1969) Cenomanian, and finds that the beds \"must be younger than Chron 34n\", the top of the Santonian.\n"
+        },
+        {
+          "id": "penkalski2026a",
+          "authors": "Penkalski, P.",
+          "year": 2026,
+          "title": "The morphology and systematics of Pinacosaurus",
+          "journal": "Historical Biology",
+          "pages": "1-42",
+          "doi": "10.1080/08912963.2026.2633178",
+          "notes": "Gives the Djadokhta at Bayn Dzak \"ca. 74.6–73.8 Ma in the Upper Campanian\" from magnetic correlations.\n"
+        },
+        {
+          "id": "jerzykiewicz1991a",
+          "authors": "Jerzykiewicz, T.; Russell, D. A.",
+          "year": 1991,
+          "title": "Late Mesozoic stratigraphy and vertebrates of the Gobi Basin",
+          "journal": "Cretaceous Research",
+          "publisher": "Elsevier",
+          "volume": "12",
+          "issue": "4",
+          "pages": "345-377",
+          "doi": "10.1016/0195-6671(91)90015-5",
+          "notes": "Begins Djadokhta sedimentation \"with middle Campanian time\".\n"
+        },
+        {
+          "id": "jerzykiewicz1993a",
+          "authors": "Jerzykiewicz, T.; Currie, P. J.; Eberth, D. A.; Johnston, P. A.; Koster, E. H.; Zheng, J. J.",
+          "year": 1993,
+          "title": "Djadokhta Formation correlative strata in Chinese Inner Mongolia: an overview of the stratigraphy, sedimentary geology, and paleontology and comparisons with the type locality in the pre-Altai Gobi",
+          "journal": "Canadian Journal of Earth Sciences",
+          "volume": "30",
+          "pages": "2180-2195",
+          "doi": "10.1139/e93-190",
+          "notes": "Accepts \"a middle to late Campanian age\" for the Djadokhta and the Bayan Mandahu redbeds.\n"
         },
         {
           "id": "barsbold1983a",
@@ -287321,7 +287481,7 @@
           "journal": "Trudy - Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya",
           "volume": "19",
           "pages": "5-119",
-          "notes": "Dates the Djadokhtaskaya Svita \"within the Coniacian-Santonian interval\" by correlating its primitive mammal fauna with North America.\n"
+          "notes": "Gives the Djadokhta Svita as \"within the Coniacian–Santonian interval\", citing Kielan-Jaworowska's correlation of its mammal fauna with North America, and as lower Senonian.\n"
         },
         {
           "id": "berkey1927a",
@@ -287341,7 +287501,76 @@
           "journal": "Acta Geologica Polonica",
           "volume": "27",
           "issue": "3",
-          "pages": "281-318"
+          "pages": "281-318",
+          "notes": "Estimates the age of the formation as \"?upper Santonian and/or ?lower Campanian\".\n"
+        },
+        {
+          "id": "kielan-jaworowska1969b",
+          "authors": "Kielan-Jaworowska, Z.",
+          "year": 1969,
+          "also_cited_as": [
+            {
+              "year": 1968
+            }
+          ],
+          "title": "Preliminary data on the Upper Cretaceous eutherian mammals from Bayn Dzak, Gobi Desert",
+          "journal": "Palaeontologia Polonica",
+          "volume": "19",
+          "pages": "171-191",
+          "notes": "Proposes that the formation \"would correspond to the lower part of the Upper Cretaceous (Coniacian-Santonian)\" from its mammals.\n"
+        },
+        {
+          "id": "mckenna1969a",
+          "authors": "McKenna, M. C.",
+          "year": 1969,
+          "title": "The origin and early differentiation of therian mammals",
+          "journal": "Annals of the New York Academy of Sciences",
+          "volume": "167",
+          "pages": "217-240",
+          "notes": "Gives the mammals of Bayn Dzak as Cenomanian.\n"
+        },
+        {
+          "id": "maleev1954b",
+          "authors": "Maleev, E. A.",
+          "year": 1954,
+          "title": "Pantsyrnye dinozavry verkhnego mela Mongolii [Armored dinosaurs of the Upper Cretaceous of Mongolia]",
+          "journal": "Trudy Paleontologicheskogo Instituta Akademii Nauk SSSR",
+          "volume": "48",
+          "pages": "142-170",
+          "notes": "Places Bayn Dzak in the Cenomanian in its table of ankylosaur localities.\n"
+        },
+        {
+          "id": "maryańska1977a",
+          "authors": "Maryańska, T.",
+          "year": 1977,
+          "title": "Ankylosauridae (Dinosauria) from Mongolia",
+          "journal": "Palaeontologia Polonica",
+          "volume": "37",
+          "pages": "85-151",
+          "notes": "Re-examines the ankylosaurs and finds the Djadokhta younger than the Bayn Shireh beds.\n"
+        },
+        {
+          "id": "morris1936a",
+          "authors": "Morris, F. K.",
+          "year": 1936,
+          "title": "Central Asia in Cretaceous time",
+          "journal": "Bulletin of the Geological Society of America",
+          "volume": "47",
+          "pages": "1477-1534",
+          "doi": "10.1130/gsab-47-1477",
+          "notes": "Prefers an early Late Cretaceous age, \"say, Cenomanian\", on the argument that Protoceratops is ancestral to later ceratopsians.\n"
+        },
+        {
+          "id": "brown1940a",
+          "authors": "Brown, B.; Schlaikjer, E. M.",
+          "year": 1940,
+          "title": "The structure and relationships of Protoceratops",
+          "journal": "Annals of the New York Academy of Sciences",
+          "volume": "40",
+          "issue": "3",
+          "pages": "133-266",
+          "doi": "10.1111/j.2164-0947.1940.tb00068.x",
+          "notes": "Re-examines Protoceratops and finds that the fauna \"favors unmistakably an assignment to the Upper Cretaceous\".\n"
         },
         {
           "id": "barsbold1972a",
@@ -287423,7 +287652,7 @@
           "journal": "Acta Palaeontologica Polonica",
           "volume": "42",
           "pages": "243-256",
-          "notes": "Cited by Dingus and colleagues (2008) for a Campanian to early Maastrichtian age for Djadokhta faunas.\n"
+          "notes": "Suggests \"an early Campanian age\" for the Djadokhta. Dingus and colleagues (2008) cite it for a Campanian to early Maastrichtian age.\n"
         },
         {
           "id": "khand1974a",
