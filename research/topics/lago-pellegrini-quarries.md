@@ -13,7 +13,7 @@
 - santucci2022a, p. 364: *Pellegrinisaurus* from "Lago Pellegrini… Anacleto Formation (lower-middle Campanian)".
 - cerda2021a, p. 3: "Given that this last change… has not been to date formally proposed in a publication, we follow… Heredia and Salgado (1999)", declining a 2017 conference abstract that returns the quarry beds to the Allen; the Allen is given as "upper Campanian–lower Maastrichtian".
 - gianechini2015a, pp. 1–2: *Abelisaurus* "has been considered as belonging to the Anacleto Formation after the inclusion of all dinosaur bearing deposits of the Lago Pellegrini to that unit", but "it is locally known that the specimen actually comes from the Allen Formation at the Sr. Fernandez field, close to Salitral Moreno"; "Since no witnesses are alive and no field notes were taken, more information is necessary".
-- aranciagarolando2020a, p. 5 of the pre-proof: "a recent communication referred *Abelisaurus* to the lower member of the Allen Formation".
+- aranciagarolando2020a, p. 2: "a recent communication referred *Abelisaurus* to the lower member of the Allen Formation".
 - dingus2000a, p. 8: palynology reported by Heredia and Salgado (1999) gives a "middle Campanian age… for strata from near the middle of the Allen Formation".
 
 **Ruled out.**

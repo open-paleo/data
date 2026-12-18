@@ -17,7 +17,7 @@
   - filippi2016a, p. 215: "Eoabelisaurus resulted as the basalmost abelisauroid".
   - delcourt2017a, p. 15, Fig. 12: the strict consensus shows Eoabelisaurus as the first branch of the node labeled Abelisauroidea. The text does not name it.
   - cerroni2020a, Fig. 6: the strict consensus shows Eoabelisaurus as the sister taxon of the node labeled Abelisauroidea. The text does not name it.
-  - aranciagarolando2020a, Discussion, "Phylogenetic position of Niebla antiqua": "Eoabelisaurus as the sister taxa of the clade comprising Ligabueino + Abelisauroidea".
+  - aranciagarolando2020a, p. 12, Discussion, "Phylogenetic position of Niebla antiqua": "Eoabelisaurus as the sister taxa of the clade comprising Ligabueino + Abelisauroidea".
 - *Wang and colleagues (2016).* wang2016b, p. 147, Fig. 4A: Eoabelisaurus is the basalmost member of the node colored as Ceratosauridae, which the figure nests within the node colored as Abelisauridae. In Fig. 4B (juvenile scorings) it falls in Abelisauridae outside Ceratosauridae. The text does not name it.
 - *Hendrickx and colleagues (2024).*
   - hendrickx2024a, p. 27, revised Agnolín dataset: "a few basal taxa in a ladder-like position, namely Berberosaurus, Eoabelisaurus, and Ligabueino, the latter being the sister-taxon of the clade Berthasauridae + Abelisauroidea".
