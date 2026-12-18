@@ -41,7 +41,7 @@
 
 **Evidence.**
 - dai2026a, p. 3, Diagnosis: "a low pubis: ischium length ratio\* (Table 1, CIP V0004-01)".
-- dai2026a, p. 4: "the ischium: pubis length ratio is 0.84 in the holotype, which is the lowest among the records of Asian metriacanthosaurids, as a contrast to 0.88 in "Szechuanosaurus" zigongensis, ~0.88 in Gasosaurus, ~0.92 in Sinraptor, ~0.97 in Shidaisaurus, 0.91 in CV 214, 0.93 in Y. hepingensis and 1.02 in Y. shangyuensis".
+- dai2026a, p. 4, Description: "the ischium: pubis length ratio is 0.84 in the holotype, which is the lowest among the records of Asian metriacanthosaurids, as a contrast to 0.88 in "Szechuanosaurus" zigongensis, ~0.88 in Gasosaurus, ~0.92 in Sinraptor, ~0.97 in Shidaisaurus, 0.91 in CV 214, 0.93 in Y. hepingensis and 1.02 in Y. shangyuensis".
 
 **Ruled out.**
 - *A high ischium: pubis ratio, the diagnosis read literally.* Contradicted by the paper's own measurement.
