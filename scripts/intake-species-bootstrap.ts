@@ -5,8 +5,8 @@
 // PBDB/Wikipedia), this script:
 //
 //   1. Verifies the genus YAML already exists under genera/<Letter>/
-//   2. Snapshots the current genus YAML so the eventual apply diff
-//      shows just the species + reference additions
+//   2. Snapshots the current genus YAML so the eventual diff shows
+//      just the species + reference additions
 //   3. Queries PBDB at the species rank for holotype, locality, age,
 //      and authority — the same fields the genus bootstrap seeds for
 //      type species
@@ -21,8 +21,9 @@
 //   ├── genus-current.yml        Snapshot of the current genus YAML
 //   └── papers-needed.md         Checklist of papers to fetch
 //
-// The genus YAML itself is NOT touched here. The apply step writes a
-// merged genus-proposed.yml; promote.sh then replaces the live file.
+// The genus YAML itself is NOT touched here. The intake-species skill
+// writes a merged genus-proposed.yml from the papers read; promote.sh
+// then replaces the live file.
 //
 // Usage:
 //   npm run intake-species-bootstrap -- Pinacosaurus hilwitnorum
@@ -157,8 +158,7 @@ function findGenusYaml(genus: string): string | null
 
 /**
  * Best-effort species seed block derived from PBDB. Each field is
- * optional — the apply step is the source of truth for what actually
- * lands in the YAML.
+ * optional — the papers read decide what actually lands in the YAML.
  */
 type SpeciesSeed = {
     /**
@@ -280,21 +280,10 @@ function buildPapersNeededBody(
     }
 
     lines.push("");
-    lines.push("For each paper:");
-    lines.push("");
-    lines.push(
-        "1. Fetch the paper markdown into `$OPEN_PALEO_CORPUS/markdown/{citation_key}.md`",
-    );
-    lines.push("   (defaults to a sibling `../corpus/markdown/` next to this repo).");
-    lines.push("2. Tick the checkbox `- [x]` and paste a citation string");
-    lines.push("   on the same line, after a `— ` separator. The parser is");
-    lines.push("   permissive but does best with a parenthesized year, a");
-    lines.push("   quoted title, and a DOI when available.");
-    lines.push("3. Run `npm run intake-species-resume -- " + genus + " " + species + "`.");
-    lines.push("");
-    lines.push(
-        "(Updating `dist/references.bib` is NOT required — apply will parse the citation directly from this file.)",
-    );
+    lines.push("Add each paper to the corpus, tick its checkbox `- [x]`, and say");
+    lines.push("\"resume\" to the intake session. The corpus may file a paper that has no");
+    lines.push("store entry yet under a key ending in z, y or x; the session finds it by");
+    lines.push("its DOI or its reference.");
     lines.push("");
     lines.push("## Describing paper (REQUIRED)");
     lines.push("");
@@ -302,8 +291,8 @@ function buildPapersNeededBody(
     if (describingKey)
     {
         const status = alreadyInStore
-            ? "Already in the reference store — confirm the markdown is fetched."
-            : "Not yet in the store; will be added when this paper lands.";
+            ? "Already in the reference store — confirm the corpus holds it."
+            : "Not yet in the store; its entry is written from the paper.";
 
         lines.push(`- [ ] **${describingKey}**`);
         lines.push(`  ${status}`);
@@ -354,7 +343,7 @@ function buildPapersNeededBody(
         lines.push("## Fields left unseeded");
         lines.push("");
         lines.push("The bootstrap declined to write these rather than guess. Fill them in");
-        lines.push("from the paper during the apply-step polish.");
+        lines.push("from the papers before the record is written.");
         lines.push("");
 
         for (const warning of warnings)
@@ -599,8 +588,7 @@ async function main(): Promise<void>
             if (resolution.collided)
             {
                 describingKey = resolution.resolvedKey;
-                keyNote = `Note: key disambiguated — ${resolution.reason}. `
-                    + `Save the corpus markdown as ${describingKey}.md.`;
+                keyNote = `Note: key disambiguated — ${resolution.reason}.`;
             }
         }
     }

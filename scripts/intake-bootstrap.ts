@@ -1,7 +1,7 @@
 // Bootstrap step of the per-genus intake pipeline. Fetches data
 // from PBDB, Wikipedia, and Wikidata to produce a best-effort stub
-// `bootstrap.yml` plus a `papers-needed.md` checklist that the user
-// then satisfies (manually) before invoking `intake-resume`.
+// `bootstrap.yml` plus a `papers-needed.md` checklist of the papers to
+// add to the corpus before they are read (see the intake-genus skill).
 //
 // Output layout:
 //
@@ -139,20 +139,10 @@ function buildPapersNeededBody(
 
     lines.push(`# ${genus} — Papers Needed`);
     lines.push("");
-    lines.push("For each paper:");
-    lines.push("");
-    lines.push("1. Fetch the paper markdown into `$OPEN_PALEO_CORPUS/markdown/{citation_key}.md`");
-    lines.push("   (defaults to a sibling `../corpus/markdown/` next to this repo).");
-    lines.push("2. Tick the checkbox `- [x]` and paste a citation string");
-    lines.push("   on the same line, after a `— ` separator. Common formats");
-    lines.push("   work — the parser is permissive but does best with a");
-    lines.push("   parenthesized year, a quoted title, and a DOI when available.");
-    lines.push("   Example:");
-    lines.push("   `- [x] **smith2024** — Smith, J. (2024). \"Title here\". Journal Name 12 (3): 100-110. doi:10.xxxx/yyyy`");
-    lines.push("3. Run `npm run intake-resume -- " + genus + "`.");
-    lines.push("");
-    lines.push("(Updating `dist/references.bib` is NOT required — apply will");
-    lines.push("parse the citation directly from this file.)");
+    lines.push("Add each paper to the corpus, tick its checkbox `- [x]`, and say");
+    lines.push("\"resume\" to the intake session. The corpus may file a paper that has no");
+    lines.push("store entry yet under a key ending in z, y or x; the session finds it by");
+    lines.push("its DOI or its reference.");
     lines.push("");
     lines.push("## Describing paper (REQUIRED)");
     lines.push("");
@@ -161,13 +151,11 @@ function buildPapersNeededBody(
     {
         lines.push(`- [ ] **${describingKey}** — proposed key (PBDB had no linked reference)`);
         lines.push("  PBDB returned the genus authority (authors + year) but not a");
-        lines.push("  reference_no, so DOI/title/journal/volume/pages must be");
-        lines.push("  supplied manually when adding this paper to the corpus.");
+        lines.push("  reference_no, so the store entry is written from the paper itself.");
 
         if (disambiguationReason)
         {
             lines.push(`  Note: key disambiguated — ${disambiguationReason}.`);
-            lines.push(`  Save the corpus markdown as ${describingKey}.md.`);
         }
         else if (alreadyInStore)
         {
@@ -179,14 +167,14 @@ function buildPapersNeededBody(
         {
             lines.push("  Note: the year comes from PBDB's authority string with no DOI to");
             lines.push("  check it against, and PBDB carries the wrong year often enough to");
-            lines.push("  be worth confirming against the paper before the markdown is saved.");
+            lines.push("  be worth confirming against the paper before the store entry is written.");
         }
     }
     else if (describingKey)
     {
         const status = alreadyInStore
-            ? "Already in the reference store; confirm the markdown is fetched."
-            : "Not yet in the store; will be added when this paper lands.";
+            ? "Already in the reference store; confirm the corpus holds it."
+            : "Not yet in the store; its staged entry joins the store at promotion.";
 
         lines.push(`- [ ] **${describingKey}**`);
 
@@ -214,7 +202,6 @@ function buildPapersNeededBody(
         else if (disambiguationReason)
         {
             lines.push(`  Note: key disambiguated — ${disambiguationReason}.`);
-            lines.push(`  Save the corpus markdown as ${describingKey}.md.`);
         }
 
         lines.push(`  ${status}`);
@@ -260,7 +247,7 @@ function buildPapersNeededBody(
         lines.push("## Fields left unseeded");
         lines.push("");
         lines.push("The bootstrap declined to write these rather than guess. Fill them in");
-        lines.push("from the paper during the apply-step polish.");
+        lines.push("from the papers before the record is written.");
         lines.push("");
 
         for (const warning of warnings)
@@ -306,7 +293,7 @@ async function main(): Promise<void>
     if (fs.existsSync(targetDir))
     {
         process.stderr.write(
-            `staging/intake/${genus}/ already exists. Remove it first or run intake-resume.\n`,
+            `staging/intake/${genus}/ already exists. Remove it first, or carry on from it.\n`,
         );
         process.exit(1);
     }

@@ -62,7 +62,7 @@ adequate, uncontested material is added on its own merits, even if
 recent. This keeps the dataset stable and reliable for downstream
 consumers — lagging the cutting edge on contested rearrangements by a
 few years, while still recording genuinely new animals promptly. See
-[CONTRIBUTING.md](CONTRIBUTING.md#taxonomic-disputes-and-consensus)
+[rules/taxa.md](rules/taxa.md#adding-a-new-taxon)
 for the full policy.
 
 In short: if you need occurrence data for quantitative research, use

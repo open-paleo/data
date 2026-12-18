@@ -57,8 +57,8 @@ Run each script with `npm run <command>`; pass arguments after `--`. Scripts tha
 
 | Script                                | Command                                        | Purpose |
 | ------------------------------------- | ---------------------------------------------- | ------- |
-| `intake-bootstrap.ts`, `intake-resume.ts`, `intake-apply.ts` | `intake-bootstrap`, `intake-resume`, `intake-apply` | Per-genus intake: seed a stub, build extraction prompts, merge the extractions |
-| `intake-species-bootstrap.ts`, `intake-species-resume.ts`, `intake-species-apply.ts` | `intake-species-bootstrap`, `intake-species-resume`, `intake-species-apply` | The same steps for a non-type species added to an existing genus |
+| `intake-bootstrap.ts` | `intake-bootstrap` | Per-genus intake: seed a stub from PBDB, Wikipedia and Wikidata, and list the papers to read |
+| `intake-species-bootstrap.ts` | `intake-species-bootstrap` | The same step for a non-type species added to an existing genus |
 | `build-extraction-prompts.ts`         | `build-extraction-prompts`                     | Build the work queue and extraction prompts for the paper-field backfill |
 | `normalize-extractions.ts`            | `normalize-extractions`                        | Normalize characters in backfill extraction JSON |
 | `strip-specimen-ids-from-material.ts` | `strip-specimen-ids`                           | Strip catalog numbers from extracted material text; dry run unless `--apply` |
@@ -73,7 +73,7 @@ Run each script with `npm run <command>`; pass arguments after `--`. Scripts tha
 | `utilities.ts`                           | Shared helper functions imported by scripts |
 | `types.ts`                               | Shared type definitions for the YAML data |
 | `corpus-path.ts`                         | Resolve the paper corpus and working directory |
-| `intake-shared.ts`, `intake-types.ts`, `genus-enrichment.ts` | Steps, extraction types and PBDB/Wikipedia/Wikidata fetching shared by the intake scripts |
+| `intake-types.ts`, `genus-enrichment.ts` | The update-genus extraction type, and PBDB/Wikipedia/Wikidata fetching shared by the bootstrap scripts |
 
 ## Code Style
 

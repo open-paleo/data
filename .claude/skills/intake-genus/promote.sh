@@ -13,7 +13,7 @@ staging_dir="staging/intake/$genus"
 final_yml="$staging_dir/final.yml"
 
 if [ ! -f "$final_yml" ]; then
-    echo "Missing $final_yml — run intake-apply first." >&2
+    echo "Missing $final_yml — write it from the papers first (intake-genus skill, Step 5)." >&2
     exit 1
 fi
 

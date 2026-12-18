@@ -15,7 +15,7 @@ staging_dir="staging/intake-species/${genus}-${species}"
 proposed_yml="$staging_dir/genus-proposed.yml"
 
 if [ ! -f "$proposed_yml" ]; then
-    echo "Missing $proposed_yml — run intake-species-apply first." >&2
+    echo "Missing $proposed_yml — write it from the papers first (intake-species skill, Step 5)." >&2
     exit 1
 fi
 

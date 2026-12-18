@@ -1,0 +1,230 @@
+{
+  "name": "taxon",
+  "version": 1,
+  "system": "You read one scientific paper, supplied in full below between <paper> and </paper>, and report what it prints. You have no tools. Answer only from the text supplied. Never use outside knowledge about the taxon, and never judge whether a statement is right.\n\n<paper>\n{{paper}}\n</paper>",
+  "prompt": "The text between <paper> and </paper> in the system prompt is one complete paper, converted from PDF. Conversion leaves defects: words hyphenated across lines, running heads, misread letters, and sometimes parts of neighboring articles. A marker of the form {{page_marker}} starts PDF page N.\n\nTaxon: {{subject.name}}\nOther names it may be printed under: {{subject.variants}}\nA genus may also be printed as its species, a species as its genus initial and epithet (\"T. rex\"), or under an earlier combination.\n{{context}}\nReport every sentence, clause, table row or caption in the paper that states one of the following about this taxon. Include the abstract, the systematic section, the description, the discussion, tables, captions and passing mentions. Read to the end of the paper before answering.\n\n- naming: the paper names the taxon as new, gives it a new combination or a replacement name, or states who named it and when.\n- type: the taxon's type species, or its type specimen (holotype, lectotype, neotype or syntypes): the catalog number and the institution that holds it.\n- type material: what the type specimen consists of.\n- other specimen: a paratype, referred specimen or other specimen assigned to the taxon, and what it consists of.\n- locality: where the type specimen was found.\n- horizon: the rock unit, member, bed or level the type specimen came from.\n- age: an age the paper gives for the type specimen, its horizon or its locality.\n- diagnosis: one character of a diagnosis or differential diagnosis of the taxon, from a passage the paper heads or introduces as a diagnosis. Give each character as its own statement, quoting only the clause that states it.\n- placement: a statement that places the taxon in a clade, or gives its position in a phylogenetic analysis or classification.\n- validity: whether the taxon is valid, diagnosable, a nomen dubium, a nomen nudum, or a synonym of another taxon, including statements that report what earlier workers concluded.\n- synonymy: another name that the paper treats as the same taxon as this one.\n- size: an estimate of the taxon's body length, mass or height.\n- environment: the environment in which the rocks of the type locality were deposited.\n- integument: skin, scales, feathers, osteoderms or other body covering preserved with or reported for this taxon.\n- diet or locomotion: what the paper concludes the taxon ate or how it moved.\n\nDo not report:\n- what the name means, how it is formed or how it is said (another question collects these);\n- a statement about another taxon, unless it states this taxon's relationship to that taxon;\n- a comparison with another taxon in the description or discussion, which is not a diagnosis character unless it stands in the diagnosis itself;\n- a remark that a feature is found \"as in\" or \"similar to\" a clade, which is not a placement;\n- a measurement from a table.\n\nFor each statement give:\n- quote: the sentence, clause or table row, copied exactly as printed in the text supplied, with no ellipsis and no corrections. Include the citation if one is printed with it. If the paper is supplied as a translation followed by its original-language text, quote the original-language text.\n- quote_in_english: an English translation if the quote is not in English, otherwise null.\n- pdf_page: the N of the page marker that precedes the quote, or null if there is none.\n- section: where it appears (abstract, systematic paleontology, holotype, diagnosis, description, discussion, table, figure caption, ...).\n- kind: one of \"naming\", \"type\", \"type material\", \"other specimen\", \"locality\", \"horizon\", \"age\", \"diagnosis\", \"placement\", \"validity\", \"synonymy\", \"size\", \"environment\", \"integument\", \"diet or locomotion\".\n- taxon_as_printed: the name the statement is about, as printed.\n- specimens_as_printed: every catalog number printed in the quote, copied exactly. Empty if none.\n- value_as_printed: the value the statement gives, in the paper's words: the catalog number, the elements, the place, the unit, the age, the character, the clade, the verdict, the size with its unit.\n- diagnosis_heading_as_printed: for a diagnosis character, the heading of the diagnosis it belongs to, copied as printed (\"Diagnosis\", \"Emended diagnosis\", \"Differential diagnosis\", \"Revised diagnosis\"). Put the specimen numbers given with the character in specimens_as_printed, not here. Otherwise null.\n- character_marking: for a diagnosis character, one of\n  - \"autapomorphy\": the paper marks this character as an autapomorphy, with the word or with a symbol the paper explains;\n  - \"combination\": the paper presents the diagnosis as a unique combination of characters and does not mark this character as an autapomorphy;\n  - \"unmarked\": neither.\n  Otherwise null.\n- hedge_words: words such as probably, possibly, may, ?, tentatively, cf., printed with the value.\n- evidence_kind: one of\n  - \"own\": the paper itself sets out evidence for the statement (its own specimens, measurements, analysis or argument).\n  - \"reports another work\": the statement gives what an earlier worker concluded or thought.\n  - \"cites only\": the paper gives the statement as its own and supports it only by citing other works.\n  - \"none\": the paper gives the statement with no evidence and no citation.\n- cited_works: every work cited inside the quoted sentence, and every work cited in the sentence before or after when that sentence is about the same point. Empty if none. For each give:\n  - citation_as_printed: the citation as it stands in the text.\n  - position: \"in sentence\" or \"adjacent sentence\".\n  - reference_entry: that work's entry in the paper's reference list, copied exactly as printed, or null if the list has no entry for it. Do not compose an entry from memory.\n- read_from_image: true only when the statement describes a page image attached after the text; then put a description of what is drawn or printed in quote, beginning with \"FIGURE:\". Otherwise false.\n\nAlso give:\n- names_used_for_taxon: every form under which the paper prints this taxon.\n- names_taxon_as_new: true if the paper names this taxon as new (gen. nov., sp. nov., comb. nov., nom. nov., or the like).\n- diagnosis_present: true if the paper gives a diagnosis or differential diagnosis of this taxon.\n- taxon_in_figures_or_tables_not_in_text: statements about this taxon that appear only in a figure or table you cannot read from the text, such as a specimen list or a phylogeny.\n- attached_images: one item for each page image attached after the text, and empty when none is attached. Give pdf_page and, in note, what the page shows. Fill this even when the image gives no statement.\n- defects_in_copy: defects that may have hidden or damaged a statement, such as a catalog number broken by conversion.\n\nIf the paper never mentions the taxon, set taxon_mentioned to false and return no statements.\n\nThe paper may be followed by a block headed ENTRIES FROM THE REFERENCE LIST OF THE BOOK THIS CHAPTER IS PART OF. Those entries are not part of the paper's pages: never quote a statement from them. Use them for reference_entry.",
+  "context_intro": "What other papers print about this taxon. Report what this paper prints, whether or not it agrees:",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "paper_subject": {
+        "type": "string"
+      },
+      "taxon_mentioned": {
+        "type": "boolean"
+      },
+      "names_used_for_taxon": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "names_taxon_as_new": {
+        "type": "boolean"
+      },
+      "diagnosis_present": {
+        "type": "boolean"
+      },
+      "statements": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "quote": {
+              "type": "string"
+            },
+            "quote_in_english": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "pdf_page": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "section": {
+              "type": "string"
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "naming",
+                "type",
+                "type material",
+                "other specimen",
+                "locality",
+                "horizon",
+                "age",
+                "diagnosis",
+                "placement",
+                "validity",
+                "synonymy",
+                "size",
+                "environment",
+                "integument",
+                "diet or locomotion"
+              ]
+            },
+            "taxon_as_printed": {
+              "type": "string"
+            },
+            "specimens_as_printed": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "value_as_printed": {
+              "type": "string"
+            },
+            "diagnosis_heading_as_printed": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "character_marking": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "autapomorphy",
+                "combination",
+                "unmarked",
+                null
+              ]
+            },
+            "hedge_words": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "evidence_kind": {
+              "type": "string",
+              "enum": [
+                "own",
+                "reports another work",
+                "cites only",
+                "none"
+              ]
+            },
+            "cited_works": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "citation_as_printed",
+                  "position",
+                  "reference_entry"
+                ],
+                "properties": {
+                  "citation_as_printed": {
+                    "type": "string"
+                  },
+                  "position": {
+                    "type": "string",
+                    "enum": [
+                      "in sentence",
+                      "adjacent sentence"
+                    ]
+                  },
+                  "reference_entry": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            },
+            "read_from_image": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "quote",
+            "quote_in_english",
+            "pdf_page",
+            "section",
+            "kind",
+            "taxon_as_printed",
+            "specimens_as_printed",
+            "value_as_printed",
+            "diagnosis_heading_as_printed",
+            "character_marking",
+            "hedge_words",
+            "evidence_kind",
+            "cited_works",
+            "read_from_image"
+          ]
+        }
+      },
+      "taxon_in_figures_or_tables_not_in_text": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "defects_in_copy": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "attached_images": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pdf_page",
+            "note"
+          ],
+          "properties": {
+            "pdf_page": {
+              "type": "integer"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "required": [
+      "paper_subject",
+      "taxon_mentioned",
+      "names_used_for_taxon",
+      "names_taxon_as_new",
+      "diagnosis_present",
+      "statements",
+      "taxon_in_figures_or_tables_not_in_text",
+      "defects_in_copy",
+      "attached_images"
+    ]
+  },
+  "quote_fields": [
+    "statements[].quote"
+  ],
+  "page_field": "pdf_page",
+  "image_field": "read_from_image",
+  "union_fields": [
+    "cited_works",
+    "hedge_words",
+    "specimens_as_printed"
+  ],
+  "figure_field": "taxon_in_figures_or_tables_not_in_text",
+  "reference_fields": [
+    "statements[].cited_works[].reference_entry"
+  ],
+  "citation_fields": [
+    "statements[].cited_works[].citation_as_printed"
+  ],
+  "image_note_field": "attached_images"
+}

@@ -12,7 +12,7 @@ This is a scientific dataset. All taxonomic data must meet the following standar
 
 - **All data must be backed by published scientific literature.** Every addition or change to taxonomy, species status, or clade definitions must include at least one reference to a peer-reviewed paper, monograph, or established scientific database. Personal opinions, blog posts, social media, and an LLM's recall of the literature are not acceptable sources; see [AI and LLM Use](README.md#ai-and-llm-use).
 - **Follow broad consensus, not the latest paper.** A placement or revision is adopted once the field has taken it up, not when a single new analysis proposes it. See [Taxonomic Disputes and Consensus](#taxonomic-disputes-and-consensus) and [How genera are placed in the tree](#how-genera-are-placed-in-the-tree).
-- **Record live debates honestly.** A disagreement that is still live in the literature, over a taxon's validity, placement or age, goes in the record's `dispute:` block with the sources on each side. Use `status: disputed` only when the taxon's own validity lacks consensus; a contested placement alone does not make a taxon disputed. Do not present one side of an active debate as settled fact. A superseded synonymy, a replacement name or a verdict later work repeats is history: it goes in the reference notes. Open the summary on the first position and who holds it, and keep any account of the placement to a clause.
+- **Record live debates honestly.** A disagreement that is still live in the literature, over a taxon's validity, placement or age, goes in the record's `dispute:` block with the sources on each side. When a taxon's `status` is `disputed` is set out in [`rules/taxa.md`](rules/taxa.md#status). Do not present one side of an active debate as settled fact. A superseded synonymy, a replacement name or a verdict later work repeats is history: it goes in the reference notes. Open the summary on the first position and who holds it, and keep any account of the placement to a clause.
 
 ## Flagged Publication Sources
 
@@ -24,75 +24,11 @@ Flagged sources are **not banned**. When a reference cites a flagged publisher o
 
 ## Taxonomic Disputes and Consensus
 
-Open Paleo maintains a single phylogenetic tree. We do not maintain
-competing trees or alternative placements within the data itself.
+Open Paleo maintains a single phylogenetic tree. We do not maintain competing trees or alternative placements within the data itself.
 
-The consensus policy governs **taxonomic revisions** — changes to
-taxa that already exist in the literature. It is **not** a barrier to
-adding newly described taxa. The two cases are handled differently.
+When a newly described taxon is added, and when a revision of a named one is adopted, are set out in [`rules/taxa.md`](rules/taxa.md#adding-a-new-taxon). The consensus policy governs revisions; it is not a barrier to adding newly described taxa.
 
-### Adding a newly described taxon
-
-A validly published new genus or species is added on its own merits,
-**even if it was named very recently**, provided both of the following
-hold:
-
-- **The material is adequate — not fragmentary.** A reasonably complete
-  or otherwise diagnosable specimen qualifies. An isolated tooth, a
-  single indeterminate element, or a scrappy holotype does not; such
-  taxa are held until better material or corroboration appears.
-- **It is not already contested.** If the describing paper has drawn a
-  published rebuttal — a nomen-dubium call, or an argument that the taxon
-  is a synonym, a juvenile, or a misidentified specimen of a known
-  form — we hold it until that dispute resolves.
-
-Recency by itself is never a reason to wait. A well-founded new species
-on a good specimen is included even if it was described this year. Not yet
-having its paper is no reason to wait either.
-
-### Adopting a taxonomic revision
-
-Changes to already-named taxa — reclassifications, species splits,
-synonymizations, **recombinations** (moving a species into another
-genus), genus merges, and resurrections from synonymy — are adopted
-only once there is **broad consensus in the paleontological community**
-that the change is well-supported. Until then the existing arrangement
-stands.
-
-In practice this means:
-
-- **A single paper is not enough.** One study proposing a revision does
-  not trigger a change. We look for the proposal to be accepted, cited
-  approvingly, or adopted by subsequent analyses before updating.
-- **Active debates are documented, not resolved.** When a revision is
-  genuinely controversial — with credible researchers on both sides —
-  we retain the existing arrangement and document the competing views in
-  the record's `dispute:` block, with `status: disputed` where the taxon's
-  own validity is in question. The data should describe the state of the
-  field, not pick a winner.
-- **`status` follows the weight of opinion.** A taxon most workers treat as
-  valid stays `valid` despite a dissenting minority, and a nomen dubium stays
-  one despite a lone defense. Disputes over age or referred material do not
-  make a taxon `disputed`. When the question is whether two names are one
-  taxon, the senior name stays `valid`, since it survives either way, and only
-  the junior is `disputed`.
-- **A nomen dubium carries no `diagnostic_features`,** because the status says
-  its type material cannot be diagnosed.
-- **Corrections to clear errors are fast-tracked.** If a taxon is
-  demonstrably misplaced due to a data-entry mistake or an outdated
-  classification the field has long since moved past, that can be
-  corrected without waiting for new publications.
-
-This policy exists because Open Paleo is a reference dataset, not a
-journal. Consumers depend on it being stable and reliable. A tree whose
-*revisions* change with every new preprint is less useful than one that
-tracks the settled understanding of the field, even if that
-understanding lags the cutting edge by a few years — while still
-recording genuinely new animals as they are described.
-
-If you believe a **revision** has reached consensus and should be
-reflected in Open Paleo, [open an issue](../../issues/new) with
-references showing community adoption — not just the original proposal.
+If you believe a **revision** has reached consensus and should be reflected in Open Paleo, [open an issue](../../issues/new) with references showing community adoption — not just the original proposal.
 
 ## How genera are placed in the tree
 
@@ -131,7 +67,7 @@ and any future placement change.
   recency, taxon and character sampling, and dedicated-versus-incidental scope
   all matter. A single new study is *reflected* in a dispute, but only *adopted*
   as the parent once it has stood unchallenged and been taken up by later work
-  (see the consensus policy above).
+  (see [revisions](rules/taxa.md#revisions)).
 - **A reference work is not a side of a dispute.** An encyclopedia, field guide
   or edited compendium reports a position rather than testing it, and may
   predate the papers that matter. Cite primary works for every position, above
@@ -189,55 +125,7 @@ taken from the literature rather than from a taxobox.
   first printed, peer-reviewed paper that publishes it (Brusatte and Sereno
   2008 for Carcharodontosauridae).
 
-Species authorities follow the ICZN: a species keeps the author and year of the
-paper that named it, whichever genus it now sits in.
-
-- **A species' `erected_in` is the paper that named the species.** When the
-  species was named in another genus, that binomial goes in
-  `erected_as`, and the authority is cited in parentheses:
-  *Dromiceiomimus brevitertius* (Parks, 1926), named as *Struthiomimus
-  brevetertius*. A name that the paper credits to only some of its authors, or
-  to someone else, still takes that paper, and the reference note gives the
-  credit (*Psittacosaurus sibiricus*, credited to Voronkevich and Averianov
-  within Leshchinskiy and colleagues 2000).
-- **A species' `described_in` is a later work that redescribes or rediagnoses
-  it.** It points to a paper, published after the one that named the species,
-  that redescribes its type material or gives it an updated diagnosis. The
-  naming paper does not qualify, nor does an account of the specimen published
-  before it was named, or a paper that only mentions, compares or scores the
-  species. Without one, leave `described_in` out.
-- **An epithet changed within its genus keeps the original authority.** A
-  corrected patronym ending or a change to agree with the genus's gender does
-  not change who named the species (ICZN Art. 33.2.2, 34.2.1). Record the
-  spelling the naming paper printed as a species synonym typed `emended
-  spelling`, with the emending work in its `reason`. `erected_as` is only for a
-  species named in another genus; when that species's epithet was also
-  changed, `erected_as` gives it as printed.
-- **A genus erected for an existing species takes its own `erected_in`.** When
-  the type species was named in another genus, the genus-level `erected_in` is
-  the paper that erected the genus (Russell 1972 for *Dromiceiomimus*). That is
-  usually a later paper, but it is the type species' own paper when that paper
-  names the species in one genus and also proposes the current one, as Owen
-  (1874) does for *Bothriospondylus robustus* and *Marmarospondylus*; the
-  field is still set, so the record says the genus was erected there.
-  Otherwise the genus authority is the type species' `erected_in`, and the
-  genus-level field is left out.
-
-Synonyms are listed on the taxon they sink into:
-
-- **A genus name goes in the genus's `synonyms`; a species name goes in its
-  species' `synonyms`.** *Sterrholophus* is listed for the genus *Triceratops*,
-  and *Telmatosaurus dolloi* for the species *Orthomerus dolloi*, even if the
-  genus has only one species. A synonym's `name` is the name alone; the author
-  and year go in `reason`.
-- **`synonyms` lists names that sink into this taxon, never the reverse.** A
-  paper that sinks this taxon into another is evidence for its `status` and
-  `dispute`.
-- **The original combination goes in `erected_as`, not in `synonyms`.** A
-  species named in another genus records that binomial once, in `erected_as`.
-  Any other combination the species has carried is a species synonym typed
-  `reassigned`: *Hanssuesia sternbergi*, named as *Troodon sternbergi*, lists
-  only *Stegoceras sternbergi*.
+Genus and species authorities (`erected_in`, `erected_as` and `described_in`), and the taxon a synonym is listed on, are set out in [`rules/taxa.md`](rules/taxa.md#authorities).
 
 ## Neutrality and Good Faith
 
@@ -524,11 +412,7 @@ glosses.
 
 ## Type Specimens and Notable Specimens
 
-A species' type specimen lives in its `type_specimen` block. `notable_specimens` is a short, curated list of other material, such as a famous referred skeleton, the most complete individual known, or a specimen with gut contents, and it never repeats a type specimen: every type specimen is notable for being one, so that alone is no reason to list it. Validation rejects a notable specimen whose catalog numbers all belong to a type specimen in the same record. An entry may share a number with the type when it also lists other specimens, as when bones once catalogued with the type were later separated from it as referred material.
-
-A type specimen known by a nickname, such as "Happy" for the holotype of *Haplocanthosaurus delfsi*, takes it in `type_specimen.nickname`, as a notable specimen takes its `nickname`: the bare name, without quotation marks. Cite the source of the nickname in the genus `references`, with a note saying so.
-
-Where the literature gives a specimen a catalog number it never carried, `specimen_id` holds the number the specimen carries, and `former_ids` lists the cited number with `reason: miscited` so that it can still be looked up. Use it only where the wrong number prevails in print or stands in a type designation; a single misprint goes in the research note. The test is whether a search for the number alone would find the specimen. The right number under the wrong register letter, or with a suffix the catalog lacks, is found by its digits and is not miscited: the *Hylaeosaurus* holotype `NHMUK PV OR 3775` is often printed as R3775, and a search for 3775 finds it. A number with other digits is never found, as 3741 never finds the Maidstone *Mantellisaurus*, `NHMUK PV OR 3791`. `from_id` is the number as cited, in the house form; `to_id` is one of the block's `specimen_id` values; `source` is the work that documents the right number.
+What a `type_specimen` block holds, when a catalog number is recorded as miscited, and what `notable_specimens` lists are set out in [`rules/taxa.md`](rules/taxa.md#specimens). How a specimen number is written is in [`research/methods.md`](research/methods.md).
 
 ## Institution Registry
 
@@ -621,7 +505,7 @@ The [Development](README.md#development) section of the README gives the setup s
 
 ### Paper corpus and working directory
 
-The maintainer-facing intake, backfill and audit scripts (the `intake-*` and `intake-species-*` scripts, `build-extraction-prompts`, `audit-cited-papers`, `audit-quotations` and `diagnostic-corpus-candidates`) and the Claude Code skills under `.claude/skills/` read from a local paper corpus that is **not** stored in this repo. By default
+The maintainer-facing backfill and audit scripts (`build-extraction-prompts`, `audit-cited-papers`, `audit-quotations` and `diagnostic-corpus-candidates`) and the Claude Code skills under `.claude/skills/` read from a local paper corpus that is **not** stored in this repo. By default
 they assume two sibling directories next to your `data/` checkout:
 
 ```

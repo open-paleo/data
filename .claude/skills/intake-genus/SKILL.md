@@ -1,659 +1,143 @@
 ---
 name: intake-genus
-description: Run the per-genus intake pipeline for an explicit genus name. Bootstraps a stub from PBDB/Wikipedia/Wikidata, pauses for the user to fetch describing/supplementary papers into the local corpus, dispatches Sonnet extraction agents, applies the results, then promotes/commits/closes. Use when adding a new genus that is ready (its paper / ICZN ruling exists). Requires the genus name (and its GitHub intake issue number for closing).
+description: Run the per-genus intake pipeline for an explicit genus name. Bootstraps a stub from PBDB/Wikipedia/Wikidata, waits for the papers to reach the corpus, has them read whole with research-taxon and research-naming, writes the record under rules/taxa.md, then promotes, commits and closes. Use when adding a new genus that is ready (its paper or ICZN ruling exists). Requires the genus name, and its GitHub intake issue number for closing.
 user-invocable: true
-argument-hint: "[Genus]"
-allowed-tools: Bash Read Write Edit Glob Grep Agent AskUserQuestion
+argument-hint: "<Genus> [issue]"
+allowed-tools: Bash Read Write Edit Agent AskUserQuestion Skill
 ---
 
 # Intake Genus
 
-Run the per-genus intake pipeline end-to-end with hard stops between
-each stage so the user retains review control.
+Add one new genus, with hard stops between stages so the user keeps review control. The rules that decide the record's values are in [`rules/`](../../../rules/README.md): [`taxa.md`](../../../rules/taxa.md) for status, diagnosis, type material and the values set by convention, [`ages.md`](../../../rules/ages.md#species) for the species' age, [`names.md`](../../../rules/names.md) for etymology and pronunciation, and [`research/methods.md`](../../../research/methods.md) for location and specimen numbers. This skill is the procedure; where it and a rule seem to differ, the rule governs.
 
-Bulk intake from a triage table has been retired — the dataset is
-essentially complete, with only a handful of genera left that await
-external prerequisites (a describing paper, an ICZN ruling, etc.). This
-skill now runs **one explicit genus at a time**, when that genus is
-ready. Bucket C (iconic legacy) remains more complex and out of scope.
-
----
-
-## Outcomes
-
-An intake does not always end in a valid genus record. The genera left
-in the queue are disproportionately live taxonomic arguments rather than
-clerical gaps, so name the expected outcome early and confirm it at the
-apply gate. The set is:
-
-- **valid** — diagnosable, and current work treats it as its own genus.
-- **disputed** — a genuine no-consensus about the taxon's **own**
-  validity. Not placement, age, monophyly, or referred-material
-  disagreements, and not a single unadopted reassessment. See
-  CONTRIBUTING.md, "Taxonomic Disputes and Consensus".
-- **nomen dubium** — validly published, but the type material cannot
-  currently diagnose it.
-- **nomen nudum** — the name never met the ICZN's publication
-  requirements.
-- **junior synonym carried on another genus** — no file here. The name
-  goes in the senior genus's `synonyms:` block at the matching rank,
-  and the intake becomes an edit to that genus instead. Say so and
-  stop rather than promoting a stub.
-- **excluded** — an `excluded.yml` entry, and **only** for the two
-  categories that file carries: `non-dinosaurian` (published work
-  concludes the type material cannot be diagnosed to Dinosauria) and
-  `nomen-nudum`.
-
-**A validly published dinosaur name that is merely undiagnosable stays
-in `genera/` with `status: nomen dubium`.** Well over a hundred genera already do. Do
-not route one to `excluded.yml`: that file's category vocabulary has no
-term for it, and dropping the record loses the name from the dataset
-entirely. Ostafrikasaurus is the worked example — a nomen dubium at
-Theropoda incertae sedis, kept.
-
-### Where the call gets made
-
-Twice, because for a contested taxon you often cannot judge validity
-until you have read the papers:
-
-1. **Provisionally, at Step 2**, before the user goes and fetches
-   anything. State which outcome you expect and what would change it.
-   If you expect "junior synonym carried on another genus" or
-   "excluded", say so **then** — that redirects the whole job and there
-   is no point fetching papers for a file that will not exist.
-2. **For real, at the Step 4 apply gate**, from
-   `staging/intake/<Genus>/status-evidence.md` — see "Settle `status`".
-
----
+Never establish what a paper contains by searching it. Papers are read whole through the `research-taxon` and `research-naming` skills, and every check of a paper's text goes through a `corpus` command. Run those as `"${OPEN_PALEO_CORPUS:-../corpus}/.runtime/venv/bin/corpus"`. Don't read, grep or cat files in the corpus.
 
 ## Step 1 — Identify the genus
 
-The genus name must be supplied in `$ARGUMENTS`. If it is empty, ask
-the user which genus to intake and stop until they answer.
+The genus name and the issue number come from the arguments. If the genus is missing, ask for it and stop. Read the issue with `gh issue view <N>`: its body usually gives the describing paper's citation and DOI.
 
-Also ask the user for the genus's **GitHub intake issue number** (used
-at close-out in Step 7) and any notes they want carried into the stub,
-unless they have already provided them.
-
-Tell the user which genus we are about to process before continuing.
-
-Create a worktree as the Git Workflow in `CLAUDE.md` describes, and run every
-command in this skill from it. `staging/` is gitignored and not linked, so the
-staged files live in that worktree; give the user their full paths.
+Tell the user which genus is about to be processed, then create a worktree as the Git Workflow in `CLAUDE.md` describes, and run every command in this skill from it. `staging/` is gitignored and not linked, so the staged files live in that worktree; give the user their full paths.
 
 ## Step 2 — Bootstrap
 
-Run the bootstrap script:
-
 ```
-npm run intake-bootstrap -- <Genus>
+npm run intake-bootstrap -- <Genus> --notes "<the issue body's citation>"
 ```
 
-This writes:
+This writes `staging/intake/<Genus>/bootstrap.yml` (seeds from PBDB, Wikipedia and Wikidata), `papers-needed.md` (the describing paper's proposed key, any sibling entries, and the fields it left unseeded) and `notes.md`. Where PBDB or Crossref resolved the describing paper, it also stages the paper's store entry under `staging/intake/<Genus>/references/`, which `promote.sh` copies into the store with the genus.
 
-- `staging/intake/<Genus>/bootstrap.yml` — best-effort stub from
-  external sources
-- `staging/intake/<Genus>/papers-needed.md` — describing-paper
-  citation key, plus a checklist for any supplementary papers
-- `staging/intake/<Genus>/notes.md` — verbatim `--notes` context (when
-  you passed `--notes`)
+Read both files and tell the user:
 
-After the script returns, **read both files yourself** and summarize
-to the user:
+- how many fields the bootstrap seeded, and the "Fields left unseeded" list;
+- the proposed key, and whether it already names a store entry.
 
-- How many fields the bootstrap populated
-- The proposed describing-paper citation key
-- Whether that key already names a reference-store entry
-- Any supplementary papers your notes mention (e.g. the 2024
-  Słowiak reassessment paper for Bagaraatan)
+### Verify the proposed key
 
-If your notes explicitly call out a supplementary paper, edit
-`papers-needed.md` to add a stub entry under
-"Additional papers (optional)" with the citation key and DOI, marked
-`- [ ]`. The user will mark `[x]` once they have it.
+The bootstrap reuses a store key whose DOI matches, and keeps whole surnames. Check the rest yourself:
 
-### Verify the bootstrap-proposed key
+1. Compare the key with the issue's author and year. PBDB sometimes tracks a homonym, not the type: it gave Marsh as the authority for *Titanosaurus*, which is Lydekker's.
+2. Read the sibling entries the checklist lists. For a paper with no DOI, one of them is often the paper being sought: *Wuerhosaurus* proposed `dong1973b` beside `dong1973a`, which is the paper wanted.
+3. A year that only PBDB gives may be wrong, and the literature may be split, as for *Ostafrikasaurus* (2012 and 2013). Confirm it against the paper.
+4. A nineteenth- or early twentieth-century name may first appear in a short notice a year or more before the full paper: Huxley's 1866 note, not his 1867 paper, named *Euskelosaurus*.
 
-The bootstrap derives a citation key from the DOI-resolved reference
-when PBDB links one, and otherwise from PBDB's reported genus authority.
-It now settles two of the three failure modes on its own: a DOI already
-in the reference store reuses that key rather than minting a duplicate,
-and the whole surname is kept (`vanderreest2017a`, not `van2017`). What
-it cannot settle is still yours:
-
-- **PBDB tracks a homonym, not the type.** Ex: Titanosaurus Lydekker
-  1877 (Indian, valid) vs. Titanosaurus Marsh 1877 (preoccupied
-  American name → renamed Atlantosaurus). PBDB returned Marsh as
-  authority; the notes and Wikipedia both said Lydekker.
-- **No DOI, so no way to match.** For pre-DOI papers the bootstrap
-  cannot tell a genuinely new paper from one already filed. It prints
-  the existing sibling entries with their titles instead — Wuerhosaurus
-  proposes `dong1973b` while listing `dong1973a — [Dinosaurs from
-  Wuerho]`, which is the paper actually wanted.
-- **A PBDB-only year may be wrong.** With no DOI to check against, the
-  checklist flags the year as unverified. The literature itself can be
-  split — Ostafrikasaurus is cited as both 2012 and 2013 — so confirm
-  against the paper.
-- **An earlier short notice.** A 19th- or early 20th-century author
-  often published a brief notice in a magazine a year or more before
-  the full paper read to a society. If any source dates the name
-  earlier than the proposed paper, look for that notice: Huxley's 1866
-  note, not his 1867 paper, named *Euskelosaurus*.
-
-Before reporting the proposed key to the user, **always**:
-
-1. Compare the proposed key against your notes' author + year.
-   If they disagree, the bootstrap is wrong; flag it and propose the
-   notes-aligned key.
-2. Read any sibling list the checklist printed and say explicitly
-   whether one of them is the paper being sought. This is the check
-   that catches the pre-DOI collisions.
-3. If the key already names a store entry, confirm that entry's title
-   matches the paper your notes describe. If it is a different paper,
-   treat it as a citation-key disambiguation case (see below).
-
-If the bootstrap is wrong, edit `papers-needed.md` to point at the
-correct key and explain the glitch in the line above the checkbox so
-the user understands why the bootstrap-proposed key was overridden.
-
-The bootstrap now prints a **"Fields left unseeded"** list (also written into `papers-needed.md`) for anything it declined to guess at and anything it seeded from a weaker source: a region it could not resolve to an ISO 3166-2 code, a PBDB parent absent from `tree.yml`, a type species PBDB does not name (taken from Wikipedia's taxobox or Wikidata when one of them has it, with PBDB's species in the genus listed beside it), a PBDB type specimen with a second number or a remark after the first, a type collection dated to an interval that is not a stage, a mass implausible against the seeded length. Relay that list — those are the fields you must fill or confirm from the paper at Step 4.
+If the key is wrong, correct it in `papers-needed.md` and give the reason on the line above its checkbox. A key that names a different paper by the same author and year takes the next free letter (see Citation keys below).
 
 ### State the provisional outcome
 
-Before the hard stop, tell the user which outcome from the list above
-you expect and why (one or two sentences), plus what evidence would
-change it. If you expect the taxon to end as a synonym carried on
-another genus, or in `excluded.yml`, raise it **now**: those outcomes do
-not produce a file here, so fetching papers for them is wasted work.
+Tell the user which outcome in [`rules/taxa.md`](../../../rules/taxa.md#status) you expect, and what would change it. If you expect a junior synonym carried on another genus, or an `excluded.yml` entry, raise it now: neither produces a file here, so reading papers for one is wasted work.
 
-**Hard stop.** Tell the user:
+## Step 3 — The papers
 
-> Bootstrap complete. Fetch the listed papers into
-> `$OPEN_PALEO_CORPUS/markdown/` (defaults to a sibling
-> `../corpus/markdown/` next to this repo), then for each fetched
-> paper, tick `[x]` in `staging/intake/<Genus>/papers-needed.md` and
-> paste a citation string on the same line after a `— ` separator.
-> Updating `dist/references.bib` is not required — the apply step
-> parses the citation directly from `papers-needed.md`. When done,
-> say "resume" so I can build the extraction prompts.
+1. **Find the describing paper in the corpus.** Run `corpus lookup --doi <DOI>`, or `corpus lookup --reference "<citation>"` for a paper with no DOI. A held paper with no store entry yet has a corpus key ending in z, y or x. It is read under that key and cited under the store key (see Citation keys).
+2. **Check it is the paper.** Run `corpus find --names names.json --keys keys.txt --only-cited`, with the genus and type species in `names.json` and the corpus key in `keys.txt`. A paper that never prints the name has landed under the wrong key: stop and ask. Confirm the holotype number with `corpus quote check --key <corpus key>`.
+3. **Find the other papers.** Run `corpus find --names names.json` without `--keys`. It lists every held paper that prints the name, which is how a paper that comments on a new taxon's validity turns up. Run `corpus supplements --key <corpus key>` for the paper's supplements.
+4. **Gate: the papers not held.** List for the user the papers the corpus doesn't hold, with the full reference and why each matters, and ask whether they can be obtained. When any is to be added, wait until the user says intake is done. The bootstrap's `papers-needed.md` is the checklist for this.
 
-Wait for the user to respond.
+### When the describing paper can't be obtained
 
-### When the describing paper is not obtainable
+If the describing paper is in a hard-to-reach venue, such as a Soviet-era journal, a pre-digital Comptes Rendus or a lost conference abstract, raise it before going further. The user decides for each paper, every time:
 
-If the describing paper is in a hard-to-access venue (Soviet-era
-Russian journals, French Comptes Rendus before digitization, Korean
-geological-society papers from the 1970s-80s, predatory venues, lost
-conference abstracts, etc.), surface the problem to the user **before**
-moving on. Do NOT silently build a stub without it. The user decides
-per paper, every time:
+1. try to obtain it;
+2. build a record without it: each value from a published work that was read and is cited, `diagnostic_features` empty unless such a work gives a diagnosis, `type_specimen` left out unless one identifies it, and the gap noted in the intake issue;
+3. defer the genus.
 
-> The describing paper `<key>` is not in the corpus and looks
-> hard to obtain (`<reason>`). Options:
-> 1. Try to fetch it
-> 2. Build a fallback stub without the paper (no narrative;
->    type_specimen omitted unless another work identifies it; reference
->    cited with metadata from secondary literature; gap logged in the
->    genus's intake issue)
-> 3. Defer this genus
+Never invent a specimen number, a character or a claim to fill the gap. An earlier answer doesn't carry over to a different paper.
 
-If the user picks the stub, take each value from a published work that
-was read, and cite that work. Leave `diagnostic_features` empty unless
-such a work gives a diagnosis, and `type_specimen` out unless it
-identifies the specimen. Wikipedia and the PBDB seed are leads, never
-the source of a value. The reference note states the paper's role and
-nothing about whether it could be obtained. Never invent specimen IDs,
-autapomorphies, or paper-specific claims to paper over the gap.
+## Step 4 — Read
 
-Do NOT assume an earlier answer applies to a different paper — every
-paper is a fresh decision.
+1. Run the `research-taxon` skill for the genus. It reads the papers whole, follows the works they cite for validity, diagnosis and type, and stops to show the user the statements.
+2. Run the `research-naming` skill for the genus. It stops to show the user what the papers print about the names.
+3. If the type horizon is a unit that `stratigraphy/` doesn't hold, or holds with no `stages`, ask the user whether to run `research-unit` for it before the record is dated.
 
-## Step 3 — Resume (build extraction prompts)
+A work cited about the taxon that the corpus doesn't hold is a lead. If one would decide validity or carries the current diagnosis, list the leads for the user and offer a second round of papers. **Hard stop** when you offer one.
 
-### First, verify each fetched paper is the paper
+## Step 5 — Write the record
 
-Before running resume, for every key the user ticked, grep its markdown
-in `$OPEN_PALEO_CORPUS/markdown/<key>.md` for the taxon name and, when
-you have one, the holotype number:
+1. **Read the research notes.** Run `npm run research -- <path>` for every unit the record will name in `location` and every store entry it will cite. Don't adopt a value that contradicts a note's Conclusion or repeats one of its Ruled out readings: show it to the user with the note.
+2. **Write `staging/intake/<Genus>/final.yml`** from `bootstrap.yml` and the stored statements, value by value, under the rules listed at the top. Every seeded value is replaced or confirmed from a statement; delete one that no statement supports. Fill `diet`, `locomotion` and `appearance` by [the conventions in `rules/taxa.md`](../../../rules/taxa.md#values-set-by-convention) unless a statement decides them.
+3. **Store entries.** For each paper the record cites with no store entry, write `references/<letter>/<key>.yml` with the fields in this order: `id`, `authors`, `year`, `title`, `journal`, `volume`, `issue`, `pages`, `publisher`, `doi`. Take them from the paper and Crossref. Add no `url` that only repeats the DOI. A store entry's own `notes` hold facts about the work itself and are not published; what the paper contributes to this genus goes in the `notes` of the genus's pointer.
+4. **Research entries.** Where the intake settled a question that wasn't obvious, or rejected a candidate reading, draft an entry for `research/genera/<Letter>/<Genus>.md` in the form `research/README.md` gives. Generate its `## References` section with `npm run research -- --references <file>`; never type it.
+5. **Gate.** Show the user `final.yml`, each store entry, and each research entry in full. For `status`, quote the verdict that decided it. Name every seed you replaced, every value set by convention, and every supplementary paper dropped because it reports nothing about the genus. **Hard stop.**
 
-```
-grep -ic "<Genus>" "$OPEN_PALEO_CORPUS/markdown/<key>.md"
-```
-
-**A paper whose markdown never names the target taxon is the signature
-of a key collision** — the fetch landed the wrong paper under the right
-key, or the right paper under a key that already meant something else.
-Stop and ask; do not extract from it.
-
-Two cautions on reading a zero:
-
-- Check the abbreviated binomial and the genus separately. A paper may
-  use "*S. brevicollis*" throughout after one full mention.
-- A zero on a 19th-century or OCR'd source proves nothing — ligatures
-  and scanning noise defeat a literal grep. Read a few lines instead.
-
-### Then build the prompts
-
-Once the papers check out, run:
-
-```
-npm run intake-resume -- <Genus>
-```
-
-If the script exits non-zero, surface the error verbatim — most
-commonly it means the markdown for one of the ticked papers is not
-actually in the corpus, or the user has not ticked any boxes yet.
-Stop and ask the user to fix.
-
-On success the script writes
-`staging/intake/<Genus>/prompts.jsonl` — one JSON object per line,
-each with a fully-formed `prompt` field.
-
-For each line in the JSONL, dispatch a Sonnet sub-agent via the
-Agent tool with `subagent_type: "general-purpose"` and explicit
-`model: "sonnet"`, passing the prompt verbatim and an explicit
-instruction to write its JSON output to the `output_path` named in
-the entry. Run the dispatches in parallel (one Agent invocation per
-paper, all in a single message) when there are multiple papers.
-
-(Sonnet is the right default here even though the task is well-scoped:
-diagnostic-feature filtering and holotype-vs-referred-material
-discipline both reward stronger prompt-following than Haiku tends
-to give.)
-
-After the agents return, verify each
-`staging/intake/<Genus>/extractions/<key>.json` exists. Read each
-back and check for sentinel-failure markers (`empty: true`). If any
-agent failed, surface that to the user and ask how to proceed.
-
-### Step 3b — Chase the citations the extractions surfaced
-
-**Older genera routinely need literature that cannot be enumerated in
-advance.** PBDB does not know it, the bootstrap cannot propose it, and
-it may not appear in any corpus bibliography — the load-bearing validity
-source for *Delapparentia* was a dedicated redescription that surfaced
-only from reading in-text citations in the supplementary papers.
-
-So make it a step rather than an accident. Read the extractions' `notes`
-and `status_quote` fields for papers cited **about this taxon** that are
-not in the corpus. For each candidate:
-
-1. Resolve it through Crossref or the reference store to a real
-   citation — never from recall. PaleoDB is the backup for pre-DOI
-   work.
-2. Confirm it is not already filed under a different key.
-3. Add it to `papers-needed.md` under "Additional papers" as `- [ ]`
-   with the resolved DOI and one line on why it matters.
-
-If any candidate is load-bearing — it decides validity, or carries the
-current emended diagnosis — surface the list and offer a **second fetch
-round** before applying. Otherwise note them and continue.
-
-**Hard stop when you offer a second round.** Wait for the user.
-
-### Read the research notes before applying
-
-Run `npm run research -- <path>` for each record the new genus will name (its formation, member and group in `stratigraphy/`) and each reference-store entry it will cite (`references/<letter>/<key>.yml`), and read `rules/` and `research/methods.md`. The extraction agents read only the paper, by design; this is where their output meets what is already known. Do not apply a value that contradicts a note's **Conclusion** or repeats one of its **Ruled out** readings: present it to the user with the note, since it either supersedes the note (with new evidence) or is the error the note exists to prevent. If this intake settles a question that was not obvious or rejects a reading, add a dated entry to the record's research file (format in `research/README.md`).
-
-## Step 4 — Apply
-
-Run the apply script:
-
-```
-npm run intake-apply -- <Genus>
-```
-
-This merges the extraction JSON files into `bootstrap.yml` and writes
-`staging/intake/<Genus>/final.yml`. Bibliographic data lives in the
-**reference store** (`references/<letter>/<key>.yml`, one file per
-reference); the genus file cites each paper with an `{id, notes?}`
-pointer. The script resolves each citation against the store directly:
-when the store file `references/<letter>/<key>.yml` exists, it adds the
-pointer; when it does **not** exist, the script **skips** that citation
-and emits a warning rather than writing an unresolved pointer — a pointer
-must resolve to a complete store entry. (When PBDB/Crossref supplied the
-describing paper's metadata, the bootstrap stages its store file under
-`staging/intake/<Genus>/references/`; apply counts a staged entry as
-present, and `promote.sh` copies it into `references/` with the genus. A
-paper the bootstrap could not resolve is handled in 4b.)
-
-### Step 4b — Add missing reference-store entries
-
-For every apply warning of the form `Reference <key>: no reference-store
-entry yet; citation skipped`, read the citation string from
-`staging/intake/<Genus>/papers-needed.md` (the line beginning
-`- [x] **<key>** — ...`) and create `references/<letter>/<key>.yml`
-(`<letter>` = the ASCII-folded lowercase first character of the key)
-using the canonical field order:
-
-```yaml
-id: <key>
-authors: ...
-year: ...
-title: ...
-journal: ...
-volume: "..."
-issue: "..."
-pages: ...
-publisher: ...
-doi: ...
-```
-
-Do **not** add a `url:` that just points at the DOI. What the paper
-contributes to this genus goes in `notes:` on the pointer in the genus
-file, which is published. A store entry's own `notes:` is only for facts
-about the work itself (its language, editions, the forms it is cited in);
-it is not published, and it never mentions our copy of the paper. Then **re-run** `npm run intake-apply --
-<Genus>`; the re-run finds the new store entry and adds the pointer
-(carrying the agent's notes for supplementary papers).
-
-For supplementary papers (when the agent's extraction set `is_describing:
-false`), the paper's role is recorded as `notes:` on the genus file's
-pointer — the apply step copies it from the agent's `notes`. The prompt
-caps that at 200 characters, the validator's warning threshold, and
-apply warns when an agent overshoots anyway; trim any it flags down to
-the paper's role in one sentence rather than letting it reach the
-validator. If the citation was skipped, the agent's notes are stashed at
-`staging/intake/<Genus>/pending-notes/<key>.txt`; once the store entry
-exists and you re-run apply, the pointer notes are restored from the
-extraction automatically.
-
-Editorial polish at this stage:
-
-- **Settle `status`.** Read
-  `staging/intake/<Genus>/status-evidence.md`, which apply writes when
-  any paper ruled on validity. It carries each paper's verdict **quoted
-  verbatim**, because paraphrase flattens exactly the nuance that
-  decides this: `varricchio2025a` reads as endorsing the
-  *Latenivenatrix* synonymy in summary, but actually adopts it "for
-  working purposes" while stating the status "remains in question".
-  Weigh the quotes against each other, pick the outcome from the
-  **Outcomes** list at the top of this skill, and set `status` by hand —
-  apply never writes it. State which quote decided it when you show the
-  user `final.yml`. A lone recent reassessment that nobody has adopted
-  is not `disputed`.
-
-- **No copied description.** The build writes every genus's published
-  description from its fields, so the record needs none. An optional
-  `narrative` adds context no field holds (naming history, how the genus
-  relates to others, notable preservation), written in our own words from
-  the papers read for this intake. Never copy or closely paraphrase
-  Wikipedia or another source: Wikipedia's text is CC BY-SA 4.0 and cannot
-  be published under the dataset's CC BY 4.0. The cached article at
-  `$OPEN_PALEO_WD_DIR/wikipedia/<Genus>.json` is still useful for leads
-  (which papers to fetch, the pronunciation), never as text to keep.
-
-- **Which diagnosis the record carries.** When more than one published
-  diagnosis exists, use the most recent **emended** one, then:
-  - **Drop** characters the retain-side source itself rejects. Uteodon
-    lost its occipital-condyle character because the braincase carrying
-    it was reassigned to *Dryosaurus*.
-  - **Keep** characters that only the *sinking* source rejects.
-    Adopting a sinker's character verdicts wholesale while marking the
-    taxon `disputed` is incoherent — rejecting the characters *is* its
-    case for sinking. Oxalaia keeps the two characters Smyth rejects
-    but Sales retains, and drops the one Sales rejects.
-  - **Keep** a character the sinking source merely could not evaluate.
-    Latenivenatrix keeps all three pubic characters because Cullen's own
-    verdict records that he could not assess them.
-
-- **Drop supplementary papers that turned out to say nothing.** If an
-  extraction came back empty of anything about this taxon — or the paper
-  never names it — remove it from the `references` block rather than
-  citing it. Citing a paper that does not mention the taxon is padding,
-  and it reads downstream as corroboration that does not exist. Six
-  papers were dropped this way across the eight bucket-A genera. Tell
-  the user which ones you dropped and why.
-- **PBDB seed corrections are routine.** The bootstrap asks PBDB for the genus's type taxon, and then for that species' own type specimen and type-locality collection; `period.stage`, `location` and `type_specimen` come from those (#2385). They are still PBDB's reading, not the paper's, so inspect each one against the corpus paper and your notes and don't promote until you've corrected them. What a comparison with 80 records showed: the catalog number often carries an older or different institution code (GIN or SPS for MPC-D, BMNH for NHMUK) or the number the specimen had before it was renumbered or rehoused; a series or a range of numbers is seeded as its first number only; the type collection's stages often differ from the ones the papers support, and a collection PBDB dates loosely seeds a long run of stages; coordinates can be given to the nearest degree. PBDB names no type taxon for most genera, and the species then comes from Wikipedia or Wikidata. A seeded size can be wrong by a large factor.
-- **Verify every paper-attributed claim.** If the description prose,
-  reference notes, or synonym `reason:` attributes a specific claim
-  to a specific author-year (e.g. "synonymised by Smith 1999"),
-  that claim must trace back to (a) corpus content actually read, or
-  (b) your notes.
-  Never invent citations from general/Wikipedia recall when the
-  paper exists in the corpus.
-- Etymology values from the agent are sometimes terse. Polish them to
-  match the project's house style: source language, source word(s) in
-  quotes, gloss in parens, full sentence ending with a period (e.g.
-  "From Greek 'mikros' (small) and 'keras' (horn); meaning
-  'small-horned'."). Introduce the whole name's meaning with "meaning"
-  and put it in quotes, because the build quotes it in the published
-  description.
-- If the papers do not state the etymology, as is common before the
-  twentieth century, write it in house style from the roots. The
-  bootstrap's "Fields left unseeded" list quotes Wikipedia's etymology
-  section as a lead to which roots the name is built from and what they
-  mean; write the sentence yourself and never copy its wording, which is
-  CC BY-SA.
-- Species etymology should match the same pattern when applicable.
-- Authority abbreviations such as "Dr." can be dropped.
-
-Show the user the final content of `final.yml` (or a diff if the
-bootstrap is large), and ask whether to proceed with promotion.
-
-**Hard stop.** Wait for the user to respond.
-
-## Step 5 — Promote and validate
-
-Once the user approves:
+## Step 6 — Promote and validate
 
 ```
 bash .claude/skills/intake-genus/promote.sh <Genus>
 ```
 
-This copies `final.yml` to `genera/<Letter>/<Genus>.yml`, along with
-any store entries the bootstrap staged under
-`staging/intake/<Genus>/references/`. It refuses
-to overwrite an existing file — if the user expected a re-intake
-(stub replacement) they must remove the existing YAML first.
-
-Then run validation and build:
+This copies `final.yml` to `genera/<Letter>/<Genus>.yml`, with any store entry the bootstrap staged. It refuses to overwrite an existing file. Write the approved research entries and store entries, and add each source word an etymology quotes to `dictionaries/etymology-roots.txt`. Then:
 
 ```
 npm run validate
 npm run build
-```
-
-If validation produces errors, surface them and ask whether to fix
-them in-place or revert. If validation produces only warnings, list
-them and ask whether to proceed.
-
-Run `npm run audit-quotations` on the files touched, and settle any
-quotation it can't find before the commit step. Show any change that
-makes to the approved record.
-
-If `npm run build` modifies `dist/`, restore it:
-
-```
 git restore dist/
+npm run generate-dictionary && npm run spellcheck
+git restore dictionaries/taxonomy.txt
 ```
 
-(per `CLAUDE.md`; the Build workflow publishes them).
+Validation must report 0 errors and 0 warnings, and the spellcheck no unknown words. If either doesn't, show the output and ask whether to fix in place or revert.
 
-## Step 6 — Commit
+Check every quotation the new files hold. `npm run audit-quotations -- <files>` finds a paper only under its store key, so for a paper the corpus still holds under a z, y or x key, pipe the quotations to `corpus quote check --key <corpus key>` instead. Settle any quotation not found before committing, and show any change that makes to the approved record.
 
-Stage the new genus file **and every reference-store file created for
-it**: the entries `promote.sh` copied from
-`staging/intake/<Genus>/references/` and any
-`references/<letter>/<key>.yml` you authored in step 4b. The pointers
-must land in the same commit as the store entries they resolve to, or
-validation fails on push:
+## Step 7 — Commit
+
+Stage the genus file, every store entry created for it, the research file and any dictionary change, by explicit path. Confirm with `git status` that nothing else is staged and `dist/` isn't. Show the staged diff and the message:
 
 ```
-git add genera/<Letter>/<Genus>.yml
-git add references/<letter>/<key>.yml   # one per new store entry
+<Genus>: intake from <describing key>
+
+<A short paragraph in narrative citation form: who named the genus and
+species on which specimen, from which unit and region, the age it takes,
+and its placement.>
+
+Part of #<issue>.
 ```
 
-Run `git status` and confirm the staged set is exactly the genus file
-plus its new store entries, from both sources (no `dist/`).
+End it with the co-author line the session's commit instructions give. **Hard stop.** Commit only after the user approves.
 
-Draft a commit message of the form:
+## Step 8 — Push and close
 
-```
-<Genus>: full-fat intake from PBDB/Wikipedia + <citation_keys>
+1. When the user says to push, follow the Git Workflow in `CLAUDE.md` up to the push: rebase on `origin/main`, then validate and spellcheck again.
+2. `commit_sha=$(git rev-parse --short HEAD)`, then `git push origin HEAD:main` and `git -C ../data merge --ff-only origin/main`.
+3. `bash .claude/skills/intake-genus/close-issue.sh <Genus> <issue> <commit_sha>`. It comments, removes the intake sub-label and closes the issue.
+4. Send the corpus session the outcome: the commit, the store key minted for any paper it holds under a z, y or x key, and anything noticed about its copy. Ask the user whether to have the corpus session commit the new extractions.
+5. Ask whether to publish now. The Build workflow publishes once a day at 05:00 UTC. On a yes, run `gh workflow run build.yml --ref main`. If more intakes are queued, one build after the last publishes them all.
 
-<one or two sentences from your notes — what the genus is,
-its describing paper, and any resolution paper applied>.
-```
+## Step 9 — Clean up
 
-Show the user the staged diff and the proposed commit message.
+`rm -rf staging/intake/<Genus>`. Give the user the commit SHA and the issue URL, and ask whether to remove the worktree.
 
-**Hard stop.** Wait for the user to approve before committing.
+## Citation keys
 
-After approval:
+Keys are `<author><year><letter>`, and append-only: a collision gives the **new** paper the next free letter, and nothing existing is renamed. When a key collides, correct it in `papers-needed.md`, and check that the new store entry and the record's `references` and `erected_in` use it.
 
-```
-git commit -m "<message>"
-```
+A paper the corpus holds under a key ending in z, y or x has no store entry. Cite it under a new store key with the next free letter, and keep reading it under its corpus key until the corpus renames it.
 
-Append the canonical co-author line per the project's commit-message
-template.
-
-## Step 7 — Push, then close issue
-
-Sequence:
-
-1. Wait for the user to say to push, then follow the Git Workflow in
-   `CLAUDE.md` up to the push, so the genus commit's final SHA is stable
-   before we record it anywhere. The rebase may reassign that SHA if
-   origin advanced while we were working.
-
-2. Capture the (now-stable) genus commit SHA:
-
-   ```
-   commit_sha=$(git rev-parse --short HEAD)
-   ```
-
-3. Push the genus commit and fast-forward the main checkout:
-
-   ```
-   git push origin HEAD:main
-   git -C ../data merge --ff-only origin/main
-   ```
-
-4. Run the GitHub-side close helper with the issue number the user
-   gave in Step 1 and the SHA from step 2:
-
-   ```
-   bash .claude/skills/intake-genus/close-issue.sh <Genus> <issue_number> <commit_sha>
-   ```
-
-   This adds the completion comment, removes the `Intake: ...`
-   sub-label, and closes the issue. It does NOT touch any in-repo
-   files.
-
-5. Ask the user whether to publish now. The Build workflow publishes
-   `dist/` once a day at 05:00 UTC, so without a manual run the new
-   genus reaches the website only after the next scheduled build. A new
-   genus is timely news, so offer an out-of-schedule build, and wait for
-   the answer. Only on a yes, run:
-
-   ```
-   gh workflow run build.yml --ref main
-   ```
-
-   If more intakes are queued in this session, say so: one build after
-   the last of them publishes them all under a single version.
-
-## Step 8 — Clean up staging
-
-```
-rm -rf staging/intake/<Genus>
-```
-
-Tell the user the genus is fully intaken, give them the final commit
-SHA and issue URL, and ask whether to remove the worktree.
-
----
-
-## Citation key disambiguation
-
-Keys are uniformly `<author><year><letter>` — a fresh describing paper is
-keyed `<author><year>a`. The bootstrap compares the resolved DOI against
-every existing `<author><year>*` store entry and reuses the matching key,
-so a same-author same-year collision is caught **whenever both papers
-carry a DOI**. When one does not — most pre-DOI literature — the scripts
-still disambiguate by key name alone, and the collision is invisible to
-them; the checklist's sibling list is what surfaces it for you.
-
-Because keys are **append-only** (every key already carries a
-disambiguation letter), a collision means only the **new** paper needs the
-next free letter — nothing existing is renamed or retagged. When the user
-flags one (e.g. "the existing `averianov2024a` is the rspb noasaurid, not
-the JVP ornithomimid"):
-
-1. Give the new paper the next free letter (`<author><year>b`, or `c`…).
-   Edit `staging/intake/<Genus>/bootstrap.yml` and
-   `staging/intake/<Genus>/papers-needed.md` to use it, then re-run the
-   apply step.
-2. Confirm the new store file `references/<letter>/<author><year>b.yml`
-   was written and the new genus's `references[].id` / `erected_in` point
-   at it. Commit the new store file and genus YAML together.
-
-**Do NOT rename markdown files in the paper corpus**
-(`$OPEN_PALEO_CORPUS/markdown/`, defaults to
-`../corpus/markdown/`). The papers repo has its
-own workflow that the user runs after this repo's `dist/references.bib`
-regenerates; that workflow detects the split and renames the
-markdown files. If you rename them yourself, you'll desync that
-workflow's view of what changed.
-
-It is fine to *create* a new markdown file in the corpus when the
-user fetches a brand-new paper — the no-rename rule only applies to
-files that already exist.
+Never rename files in the corpus. The corpus session renames them when it picks up the rebuilt `references.bib`.
 
 ## Failure handling
 
-- **Bootstrap fails** (network down, PBDB unavailable): retry once,
-  then surface the error. Do not proceed to step 3.
-- **No papers fetched** (resume reports "No papers marked as fetched"):
-  reread `papers-needed.md` aloud, remind the user to tick `[x]`
-  boxes, and stop.
-- **Agent dispatch returns sentinel JSON** for the describing paper:
-  the apply step will refuse to set scalar fields. Surface this and
-  ask the user whether to retry the dispatch or abandon and fall
-  back to a stub-only entry.
-- **Validation fails after promote**: leave the file in place,
-  surface the validation error, and ask whether to fix-in-place or
-  revert via `git restore genera/<Letter>/<Genus>.yml` followed by
-  `rm` of the file (since it was new).
-- **Push rejected** (someone else pushed in the meantime): rebase on
-  `origin/main`, validate and push again. If the rebase has conflicts,
-  stop and ask the user.
-
-## Rules at every gate
-
-Follow the project's persistent rules at every gate:
-
-- Never commit `dist/` — `CLAUDE.md`.
-- Treat each "Wait for the user" as a hard stop.
-- No markdown formatting in `notes:` reference fields.
-- A `synonyms:` array records names that sink INTO this taxon, never
-  the reverse. If a paper sinks this genus into another, that belongs
-  in the status verdict and the dispute prose, not in `synonyms:`.
-- If you see misspelled words in the agent output, fix the JSON
-  before running apply.
-- Verify every paper-attributed claim against the corpus when the
-  paper exists in `$OPEN_PALEO_CORPUS/markdown/` — never cite
-  from general/Wikipedia recall.
-- The PBDB-seeded species block, period, and location in
-  `bootstrap.yml` are routinely wrong; replace them during step 4
-  polish.
-- A validly published, undiagnosable dinosaur name is a `genera/`
-  record with `status: nomen dubium`, never an `excluded.yml` entry —
-  see **Outcomes**.
-- `status` is set by hand at the apply gate from the verbatim quotes in
-  `status-evidence.md`; apply never writes it.
-- A narrative, if written, is our own prose and follows the American
-  English policy in `CONTRIBUTING.md`.
-- The bootstrap reuses a key whose store DOI matches, and lists the
-  existing sibling entries with their titles when it mints a fresh
-  suffix. Read that list: for a pre-DOI paper there is no DOI to match
-  on, so a sibling is often the paper being sought.
-- Wikipedia article cache lives at
-  `$OPEN_PALEO_WD_DIR/wikipedia/<Genus>.json` — read it before
-  falling back to WebFetch.
-- Hard stop before building a stub without an unobtainable describing
-  paper; every paper is a fresh decision for the user.
-- American English in prose fields (center, not centre); proper-
-  noun institution names stay as-is — `CONTRIBUTING.md`.
+- **Bootstrap fails** (network down, PBDB unavailable): retry once, then show the error. Don't go on to Step 3.
+- **A reader fails**: `corpus extract run` reports it in its JSON. Show the error and ask whether to run it again.
+- **Validation fails after promote**: leave the file in place, show the errors, and ask whether to fix in place or revert (`git restore` and `rm` of the new files).
+- **Push rejected**: rebase on `origin/main`, validate and push again. If the rebase conflicts, stop and ask.
