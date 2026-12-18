@@ -257,7 +257,10 @@ A limit is the oldest or the youngest age that a unit can have. It isn't the age
   - A relayed rejection.
   - The claim being older, or resting on a weaker kind of evidence.
   - "Now regarded as…", unless the work names the claim or its author.
+  - Reporting that the claim hasn't been accepted, without calling it wrong.
+  - Preferring another age on data that the work doesn't present.
 - Example: Fassett and Steiner (1997) doubt that the vertebrates can fix the age of the [Kirtland](../research/stratigraphy/k/kirtland.md), but they report Hunt and Lucas's early Maastrichtian without calling it wrong. That isn't a rejection.
+- Example: Dai and colleagues (2020) write that Wang and colleagues' (2018) Oxfordian for the lower [Shaximiao](../research/stratigraphy/s/shaximiao.md) "has not been widely accepted", and prefer a Middle Jurassic age on dates they haven't published. That isn't a rejection either.
 - **What to write.** Quote the sentence that supersedes the claim in the research entry. Keep the superseded claim in its own paper's `notes:`.
   - Examples: the [Iren Dabasu](../research/stratigraphy/i/iren-dabasu.md) keeps a claim that no source supersedes. Hicks and colleagues (1999) reject the [Bayanshiree](../research/stratigraphy/b/bayanshiree.md)'s early Campanian, which came from Jerzykiewicz and Russell (1991).
 - **Volcanic dates from below.** Where a dated ash or lava at the base of the unit, or at the top of the unit beneath it, shows that the unit can be no older than a given age, a stage that ends before that age doesn't count. This holds even when a claim from fossils or palynology includes the stage.
@@ -278,6 +281,8 @@ A limit is the oldest or the youngest age that a unit can have. It isn't the age
   - Ages for different parts of a unit.
   - Claims that overlap.
   - A difference finer than a stage.
+- Where claims for the same fauna or the same beds differ between localities, and a paper proposes that the unit is older in one place than in another without testing it, the claims are still a `dispute`. Record the proposal under **Open** in the research entry.
+  - Example: Wang and colleagues (2018) give the lower [Shaximiao](../research/stratigraphy/s/shaximiao.md) and its fauna as Oxfordian at Zigong, and Dai and colleagues (2022) give it as Bajocian at Yunyang and suggest that the formation "may be laterally diachronous".
 - The same test applies where a source names an epoch that doesn't contain the epochs of the unit's stages. Don't resolve the conflict by choosing a side.
 - Where a limit rules out a stage that another source gives, record the disagreement as a `dispute`, unless step 6 removes the stage.
 - A relayed age or a relayed limit makes no `dispute` until you've read the original. Mention it in the research entry.
