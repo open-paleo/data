@@ -1,4 +1,4 @@
-import { countryProse, describeTimeSpan, formatAuthors, formCladeAdjective, formatLength, formatPlace, joinWords, majorGroups } from "./description-text.ts";
+import { countryProse, describeTimeSpan, formatAuthors, formCladeAdjective, formatLength, findNounGroup, formatPlace, joinWords, majorGroups } from "./description-text.ts";
 import { formatUnitName } from "./unit-description.ts";
 
 /**
@@ -257,8 +257,9 @@ function describeIcznAction(caseType: string, genus: string, typeSpecies: string
 export function composeGenusSummary(facts: GenusFacts): string
 {
     const group = majorGroups.find(([clade]) => facts.taxonomy.includes(clade) || facts.parent === clade);
+    const [nounClade, noun] = findNounGroup([ ...facts.taxonomy, facts.parent ]);
     const parentAdjective = formCladeAdjective(facts.parent);
-    const kind = group && group[0] !== facts.parent && parentAdjective !== group[1]
+    const kind = facts.parent === nounClade ? "" : group && group[0] !== facts.parent && parentAdjective !== group[1]
         ? (parentAdjective.endsWith(group[1]) ? parentAdjective : `${parentAdjective} ${group[1]}`)
         : group?.[1] ?? parentAdjective;
     const typeSpecies = facts.species.find((species) => species.typeSpecies) ?? facts.species[0];
@@ -266,7 +267,7 @@ export function composeGenusSummary(facts: GenusFacts): string
     const uncertain = facts.placement === "incertae sedis" ? ` of uncertain placement${group?.[0] === facts.parent ? "" : ` within ${facts.parent}`}` : "";
     const dubious = typeSpecies?.status === "nomen dubium" ? ", now considered a nomen dubium," : "";
     const namedBy = facts.authors && facts.described ? ` named by ${formatAuthors(facts.authors)} in ${facts.described}` : "";
-    const sentences = [ `${facts.name}${meaning ? ` (meaning "${meaning}")` : ""} is a genus of ${kind} dinosaur${uncertain}${dubious}${namedBy}.` ];
+    const sentences = [ `${facts.name}${meaning ? ` (meaning "${meaning}")` : ""} is a genus of ${kind ? `${kind} ` : ""}${noun}${uncertain}${dubious}${namedBy}.` ];
 
     const stages = facts.stageOrder.filter((stage) => facts.species.some((species) => species.stages.includes(stage)));
     const periods = facts.periodOrder.filter((period) => facts.species.some((species) => species.periods.includes(period)));

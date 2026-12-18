@@ -79,6 +79,30 @@ export const majorGroups: Array<[string, string]> = [
 ];
 
 /**
+ * Groups whose common name a summary ends on, most specific first: "a genus
+ * of theropod dinosaur", "a genus of silesaurid archosaur".
+ */
+const nounGroups: Array<[string, string]> = [
+    ["Dinosauria", "dinosaur"], ["Pterosauria", "pterosaur"], ["Crocodylomorpha", "crocodylomorph"],
+    ["Ichthyosauria", "ichthyosaur"], ["Plesiosauria", "plesiosaur"], ["Archosauria", "archosaur"],
+    ["Reptilia", "reptile"], ["Synapsida", "synapsid"], ["Tetrapoda", "tetrapod"],
+    ["Vertebrata", "vertebrate"], ["Animalia", "animal"],
+];
+
+/**
+ * Finds the group whose common name a summary ends on: the first of the
+ * noun groups among a taxon's ancestors.
+ *
+ * @param taxonomy - The taxon's ancestors.
+ * @returns The group's clade name and common name, or "organism" when no
+ * noun group is an ancestor.
+ */
+export function findNounGroup(taxonomy: Array<string>): [string, string]
+{
+    return nounGroups.find(([clade]) => taxonomy.includes(clade)) ?? [ "Life", "organism" ];
+}
+
+/**
  * Endings of clade names and the adjective each forms
  * ("Tyrannosaurinae" -> "tyrannosaurine").
  */

@@ -1,4 +1,4 @@
-import { countryProse, describeTimeSpan, formatAuthors, formCladeAdjective, formatLength, formatPlace, joinWords, majorGroups } from "./description-text.ts";
+import { countryProse, describeTimeSpan, formatAuthors, formCladeAdjective, formatLength, findNounGroup, formatPlace, joinWords, majorGroups } from "./description-text.ts";
 
 /**
  * The facts a clade's generated summary is written from, all drawn from the
@@ -194,8 +194,9 @@ export function composeCladeSummary(facts: CladeFacts): string
 {
     const parent = facts.taxonomy[facts.taxonomy.length - 1] ?? "";
     const group = majorGroups.find(([clade]) => clade !== facts.name && facts.taxonomy.includes(clade));
+    const [nounClade, noun] = findNounGroup(facts.taxonomy);
     const parentAdjective = formCladeAdjective(parent);
-    const kind = parent === "Dinosauria" ? "" : group && group[0] !== parent && parentAdjective !== group[1]
+    const kind = parent === nounClade ? "" : group && group[0] !== parent && parentAdjective !== group[1]
         ? (parentAdjective.endsWith(group[1]) ? parentAdjective : `${parentAdjective} ${group[1]}`)
         : group?.[1] ?? parentAdjective;
     const rank = facts.rank === "unranked" ? "clade" : facts.rank;
@@ -203,7 +204,7 @@ export function composeCladeSummary(facts: CladeFacts): string
     const typeGenus = facts.typeGenus ? `, with ${facts.typeGenus} as its type genus` : "";
     const sentences = facts.name === "Dinosauria"
         ? [ `Dinosauria is the clade of all dinosaurs${namedBy ? `,${namedBy}` : ""}.` ]
-        : [ `${facts.name} is ${/^[aeiou]/.test(rank) ? "an" : "a"} ${rank} of ${kind ? `${kind} ` : ""}dinosaurs${namedBy}${typeGenus}.` ];
+        : [ `${facts.name} is ${/^[aeiou]/.test(rank) ? "an" : "a"} ${rank} of ${kind ? `${kind} ` : ""}${noun}s${namedBy}${typeGenus}.` ];
 
     const stages = facts.stageOrder.filter((stage) => facts.genera.some((genus) => genus.stages.includes(stage)));
     const periods = facts.periodOrder.filter((period) => facts.genera.some((genus) => genus.periods.includes(period)));

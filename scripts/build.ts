@@ -17,6 +17,7 @@ import {
 } from "./utilities.ts";
 
 import { composeCladeSummary } from "./clade-summary.ts";
+import { findNounGroup } from "./description-text.ts";
 import { composeGenusSummary } from "./genus-summary.ts";
 import { composeUnitDescription, type UnitFacts } from "./unit-description.ts";
 
@@ -1202,7 +1203,12 @@ function collectUnitFacts(units: Record<string, StratigraphicUnit>): Map<string,
     for (const [name, unitFacts] of facts)
     {
         unitFacts.genera = [ ...(generaOf.get(name) ?? new Map<string, number>()) ]
-            .map(([genusName, species]) => ({ name: genusName, species, notable: genera[genusName]?.notable_specimens?.length ?? 0 }));
+            .map(([genusName, species]) => ({
+                name: genusName,
+                species,
+                notable: genera[genusName]?.notable_specimens?.length ?? 0,
+                noun: findNounGroup(genera[genusName]?.taxonomy ?? [ ])[1],
+            }));
 
         const total = (regions: Map<string, number>): number => [ ...regions.values() ].reduce((sum, count) => sum + count, 0) || 1;
 

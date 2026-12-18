@@ -147,6 +147,8 @@ Where the literature gives a specimen a catalog number it never carried, `specim
 
 `diet`, `locomotion` and `appearance.integument` describe the living animal, and most papers don't state them. Where no paper read for the genus states one, we fill it from the genus's place in the tree. Use the first row that matches the genus's `parent` or one of the clades above it in `tree.yml`. A paper that states the value for this genus, or for a family that includes it, overrides the table, and is cited for it in the genus's `references`.
 
+A genus outside Dinosauria matches no row in these tables. Its `diet`, `locomotion` and `appearance.integument` are recorded only from a paper that states them, and are left out otherwise.
+
 ### `appearance.integument`
 
 | If the genus is in | `integument` | `evidence` |

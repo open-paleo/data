@@ -735,12 +735,14 @@ async function fetchJson(fetchUrl: string, options?: RequestInit): Promise<unkno
 }
 
 /**
- * Walks the PBDB parent_no chain from a taxon up to Dinosauria,
- * returning the full list of intermediate clade names. Uses a cache
- * to avoid redundant API calls for shared ancestors.
+ * Walks the PBDB parent_no chain from a taxon up to its nearest ancestor
+ * that is a tree.yml node, which is as far as intake reads it, returning
+ * the clade names on the way. Uses a cache to avoid redundant API calls
+ * for shared ancestors.
  *
  * @param parentNo - The parent_no of the starting taxon.
- * @returns An array of clade names from immediate parent to Dinosauria.
+ * @returns An array of clade names from immediate parent to the nearest
+ * tree.yml node, or to PBDB's root when no ancestor is one.
  */
 export async function walkParentChain(parentNo: number): Promise<Array<string>>
 {
@@ -776,7 +778,7 @@ export async function walkParentChain(parentNo: number): Promise<Array<string>>
         chain.push(record.taxon_name);
         taxonNos.push(currentParentNo);
 
-        if (record.taxon_name === "Dinosauria")
+        if (loadEnrichmentContext().treeCladeNames.has(record.taxon_name))
         {
             break;
         }
@@ -1170,13 +1172,20 @@ export async function fetchDoiReference(doi: string): Promise<Record<string, str
 }
 
 /**
+ * Words Wikipedia puts in brackets after a fossil genus's title when another
+ * article has the bare name, tried in order when the bare title has no
+ * taxobox.
+ */
+const wikipediaQualifiers = [ "dinosaur", "pterosaur", "reptile", "archosaur", "genus" ];
+
+/**
  * Checks whether a Wikipedia page is a disambiguation page and, if so,
- * attempts to find the dinosaur-related target article by searching
- * the wikitext for links containing dinosaur-related keywords.
+ * attempts to find the fossil genus's article by searching the wikitext
+ * for links beside words such as "genus", "dinosaur" or "extinct".
  *
  * @param wikitext - The raw wikitext of the page.
  * @param extract - The plain-text extract from the Wikipedia API.
- * @returns The target page title if a dinosaur link is found, or null.
+ * @returns The target page title if such a link is found, or null.
  */
 function findDisambiguationTarget(wikitext: string, extract: string): string | null
 {
@@ -1189,7 +1198,7 @@ function findDisambiguationTarget(wikitext: string, extract: string): string | n
         return null;
     }
 
-    const linkPattern = /\[\[([^\]|]+)(?:\|[^\]]+)?\]\].*?(?:dinosaur|genus|theropod|sauropod|ornithopod|ceratops|ankylosaur|hadrosaur|pterosaur)/gi;
+    const linkPattern = /\[\[([^\]|]+)(?:\|[^\]]+)?\]\].*?(?:dinosaur|genus|theropod|sauropod|ornithopod|ceratops|ankylosaur|hadrosaur|pterosaur|archosaur|reptile|fossil|extinct)/gi;
     const match = wikitext.match(linkPattern);
 
     if (match)
@@ -1202,7 +1211,7 @@ function findDisambiguationTarget(wikitext: string, extract: string): string | n
         }
     }
 
-    const reverseLinkPattern = /(?:dinosaur|genus|theropod|sauropod|ornithopod|ceratops|ankylosaur|hadrosaur|pterosaur).*?\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/gi;
+    const reverseLinkPattern = /(?:dinosaur|genus|theropod|sauropod|ornithopod|ceratops|ankylosaur|hadrosaur|pterosaur|archosaur|reptile|fossil|extinct).*?\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/gi;
     const reverseMatch = wikitext.match(reverseLinkPattern);
 
     if (reverseMatch)
@@ -1287,11 +1296,14 @@ export async function parseWikitext(
 
     if (!taxobox && !title.includes("("))
     {
-        const dinosaurPage = await parseWikitext(title + " (dinosaur)", genus);
-
-        if (dinosaurPage)
+        for (const qualifier of wikipediaQualifiers)
         {
-            return dinosaurPage;
+            const qualifiedPage = await parseWikitext(`${title} (${qualifier})`, genus);
+
+            if (qualifiedPage)
+            {
+                return qualifiedPage;
+            }
         }
     }
 

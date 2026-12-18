@@ -48,9 +48,10 @@ export type UnitFacts = {
 
     /**
      * Genera recorded from the unit or its subdivisions, with how many of
-     * their species are and how many notable specimens the genus has.
+     * their species are, how many notable specimens the genus has, and the
+     * common name of its group ("dinosaur", "pterosaur").
      */
-    genera: Array<{ name: string; species: number; notable: number }>;
+    genera: Array<{ name: string; species: number; notable: number; noun: string }>;
 
     /**
      * Other names the literature gives the unit.
@@ -146,7 +147,7 @@ function describePlace(places: UnitFacts["places"]): string
 /**
  * Writes a stratigraphic unit's description from its facts: what and where
  * it is and its age, then any other names, the units within it, and the
- * dinosaurs recorded from it. Every clause restates a fact the record
+ * genera recorded from it. Every clause restates a fact the record
  * holds, so the description changes whenever the record does.
  *
  * @param facts - The unit's facts.
@@ -183,18 +184,19 @@ export function composeUnitDescription(facts: UnitFacts): string
     const genera = [ ...facts.genera ]
         .sort((first, second) => second.notable - first.notable || second.species - first.species || first.name.localeCompare(second.name))
         .map((genus) => genus.name);
+    const known = facts.genera.every((genus) => genus.noun === "dinosaur") ? "Dinosaurs" : "Genera";
 
     if (genera.length === 1)
     {
-        sentences.push(`The dinosaur ${genera[0]} is known from it.`);
+        sentences.push(`The ${facts.genera[0].noun} ${genera[0]} is known from it.`);
     }
     else if (genera.length > 1 && genera.length <= 4)
     {
-        sentences.push(`Dinosaurs known from it include ${joinWords(genera)}.`);
+        sentences.push(`${known} known from it include ${joinWords(genera)}.`);
     }
     else if (genera.length > 4)
     {
-        sentences.push(`Dinosaurs known from it include ${genera.slice(0, 4).join(", ")} and ${genera.length - 4} other genera.`);
+        sentences.push(`${known} known from it include ${genera.slice(0, 4).join(", ")} and ${genera.length - 4} other genera.`);
     }
 
     return sentences.join(" ");
