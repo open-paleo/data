@@ -190,11 +190,11 @@ export function composeUnitDescription(facts: UnitFacts): string
     {
         sentences.push(`The ${facts.genera[0].noun} ${genera[0]} is known from it.`);
     }
-    else if (genera.length > 1 && genera.length <= 4)
+    else if (genera.length > 1 && genera.length <= 5)
     {
         sentences.push(`${known} known from it include ${joinWords(genera)}.`);
     }
-    else if (genera.length > 4)
+    else if (genera.length > 5)
     {
         sentences.push(`${known} known from it include ${genera.slice(0, 4).join(", ")} and ${genera.length - 4} other genera.`);
     }

@@ -141,7 +141,9 @@ function extractMeaning(etymology?: string): string | undefined
     const phrases = [ ...(etymology ?? "").matchAll(/(?:meaning|hence|translat(?:es|ing|ed) as|literally)\s+["'“‘]([^"'”’]+)["'”’]/g) ];
     const last = phrases[phrases.length - 1]?.[1];
 
-    return last && /\s/.test(last.trim()) ? last.trim() : undefined;
+    const meaning = last?.trim().replace(/[.,;:]+$/, "");
+
+    return meaning && /\s/.test(meaning) ? meaning : undefined;
 }
 
 /**
@@ -153,8 +155,8 @@ function extractMeaning(etymology?: string): string | undefined
  */
 function describeUnits(units: Array<{ name: string; rank?: string }>): string
 {
-    const shown = units.slice(0, 3).map((unit) => formatUnitName(unit.name, unit.rank));
-    const rest = units.length > 3 ? ` and ${units.length - 3} other units` : "";
+    const shown = units.slice(0, units.length > 4 ? 3 : 4).map((unit) => formatUnitName(unit.name, unit.rank));
+    const rest = units.length > 4 ? ` and ${units.length - 3} other units` : "";
     const rankWord = units[0].rank ? `${units[0].rank.charAt(0).toUpperCase()}${units[0].rank.slice(1)}` : undefined;
 
     if (shown.length > 1 && !rest && rankWord && shown.every((name) => name.endsWith(` ${rankWord}`)))
@@ -185,7 +187,7 @@ function describeMaterial(material: string): string | undefined
         return undefined;
     }
 
-    const lowered = /^[A-Z][a-z]/.test(text) ? `${text.charAt(0).toLowerCase()}${text.slice(1)}` : text;
+    const lowered = /^[A-Z](?![A-Z0-9])/.test(text) ? `${text.charAt(0).toLowerCase()}${text.slice(1)}` : text;
     const firstWord = lowered.split(/[\s,]/)[0];
     const takesNoArticle = /^(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|several|multiple|various|numerous|many|some|both|all|parts|most|much|the|a|an|isolated|associated|fragments|remains|elements|bones|teeth|vertebrae|\d.*)$/.test(firstWord)
         || /(?<![uis])s$|ae$/.test(firstWord);
