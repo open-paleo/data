@@ -44,7 +44,7 @@ If the key is wrong, correct it in `papers-needed.md` and give the reason on the
 
 ### State the provisional outcome
 
-Tell the user which outcome in [`rules/taxa.md`](../../../rules/taxa.md#status) you expect, and what would change it. If you expect a junior synonym carried on another genus, or an `excluded.yml` entry, raise it now: neither produces a file here, so reading papers for one is wasted work.
+Tell the user which outcome in [`rules/taxa.md`](../../../rules/taxa.md#status) you expect, and what would change it. If you expect a junior synonym or a nomen nudum carried on another genus, or a name that gets no record, raise it now: none of them produces a file here, so reading papers for one is wasted work.
 
 ## Step 3 — The papers
 

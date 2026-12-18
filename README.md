@@ -99,7 +99,6 @@ open-paleo/
   tree.yml                  # Clade hierarchy — single source of truth for phylogenetic structure
   institutions.yaml         # Registry of museums and institutions housing type specimens
   regions.yaml              # ISO 3166-2 subdivision codes and their English names
-  excluded.yml              # Genera ruled out of the dataset, with the reason for each
   flagged-sources.yml       # Publishers and journals requiring reviewer verification
   flagged-signoffs.yml      # Maintainer sign-offs on individual references from flagged sources
   cspell.json               # Spell-check configuration
@@ -156,10 +155,6 @@ A structured registry of museums, universities, and other institutions that hold
 ### `regions.yaml`
 
 Every ISO 3166-2 subdivision code with its English name. A record's `location.region` stores the code, and the build publishes both the code (`region_code`) and the name (`region`).
-
-### `excluded.yml`
-
-Genera deliberately left out of the dataset — for example, names never validly published, or taxa whose material cannot be shown to be dinosaurian — each with the reason and the supporting references, so the same candidate is not re-proposed without new evidence.
 
 ### `flagged-sources.yml`
 

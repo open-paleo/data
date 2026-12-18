@@ -862,7 +862,6 @@ export function checkCurlyQuotes(context: ValidationContext): void
         ...referenceStoreFiles,
         ...stratigraphyFiles.values(),
         path.join(root, "institutions.yaml"),
-        path.join(root, "excluded.yml"),
     ];
 
     for (const filePath of curlyQuoteCheckedFiles)

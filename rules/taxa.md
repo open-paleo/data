@@ -65,7 +65,7 @@ The `status` of a genus or species is one of `valid`, `disputed`, `nomen dubium`
 Two outcomes produce no record of their own:
 
 - **A junior synonym** is listed in the senior taxon's `synonyms` (see [Synonyms](#synonyms)).
-- **An excluded name** goes in `excluded.yml`, and only for the two categories that file holds: `non-dinosaurian`, where published work concludes the type material can't be diagnosed to Dinosauria, and `nomen-nudum`. A dinosaur name that is only undiagnosable is a nomen dubium and stays in `genera/`, because `excluded.yml` has no category for it and the name would be lost from the dataset.
+- **A nomen nudum** is listed in the `synonyms` of the taxon its material was later published as, typed `nomen nudum`, `nomen ex dissertatione` or `nomen manuscriptum`. A nomen nudum whose material no published taxon holds gets no record.
 
 ## Authorities
 

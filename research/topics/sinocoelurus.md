@@ -4,7 +4,7 @@
 
 *2026-10-17*
 
-**Conclusion.** Not demonstrably; the genus record is removed and *Sinocoelurus* is listed in [excluded.yml](../../excluded.yml) as non-dinosaurian. Wu and colleagues (2009) examined the four teeth and found them most probably plesiosaurian, and Rozhdestvensky (1975) had earlier proposed a crocodilian affinity; no later work defends a dinosaurian identity. The earlier treatments call it a theropod nomen dubium on general tooth form. The entry below governed the removed record's type specimen and now governs nothing.
+**Conclusion.** Not demonstrably; the genus record is removed. Wu and colleagues (2009) examined the four teeth and found them most probably plesiosaurian, and Rozhdestvensky (1975) had earlier proposed a crocodilian affinity; no later work defends a dinosaurian identity. The earlier treatments call it a theropod nomen dubium on general tooth form. The entry below governed the removed record's type specimen and now governs nothing.
 
 **Evidence.**
 - wu2009a: "*Sinocoelurus fragilis* is represented by four isolated teeth (IVPP V232-235) … Our examination shows that the vertically-striated teeth are slender and curved, and most probably belong to a plesiosaur."

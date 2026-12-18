@@ -605,7 +605,7 @@ export function checkUncitedStoreEntries(context: ValidationContext): void
         ...referenceStoreFiles,
         ...findMarkdownFiles(path.join(root, "research")),
         ...findYamlFiles(path.join(root, ".claude", "skills")),
-        ...["excluded.yml", "flagged-signoffs.yml", "flagged-sources.yml", "institutions.yaml", "tree.yml"]
+        ...["flagged-signoffs.yml", "flagged-sources.yml", "institutions.yaml", "tree.yml"]
             .map((fileName) => path.join(root, fileName)),
     ];
 
