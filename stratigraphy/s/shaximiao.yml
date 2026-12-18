@@ -1,33 +1,86 @@
 name: Shaximiao
 rank: formation
 period: [Middle Jurassic, Late Jurassic]
-stages: [Bajocian, Bathonian, Callovian, Oxfordian, Kimmeridgian, Tithonian]
-variants: [Dashanpu]
+stages: [Bajocian, Bathonian, Callovian, Oxfordian]
 lithology: purplish-red mudstone, sandy mudstone and siltstone, with yellow-gray
   sandstone interbeds
 dispute:
   summary: >
-    The age is in flux and the lower and upper parts are dated separately.
-    Mannion and colleagues (2019) record that "Wang et al. (2018) recently
-    dated the Shaximiao (=Dashanpu) Formation as Oxfordian, rather than the
-    late Middle Jurassic (Bathonian-Callovian) age that has been the consensus
-    for some time", and say outright that "the ages of several Jurassic
-    stratigraphic units from China are in a state of flux". Sánchez-Fenollosa
-    and colleagues (2025) split it, giving the lower Shaximiao as
-    "Bathonian-early Oxfordian" and the upper as "?Kimmeridgian-?Tithonian".
-    Xiashaximiao and Shangshaximiao are the lower and upper parts rather than
-    spellings: xia and shang are Chinese for lower and upper.
+    The age of the lower part is disputed. Wang and colleagues (2018) take a
+    youngest detrital zircon of 159 ± 2 Ma at Zigong as its maximum
+    depositional age and assign it "to the Oxfordian stage of the Late
+    Jurassic, rather than the Middle Jurassic as previously proposed". Later
+    zircon studies place it in the Middle Jurassic: Dai and colleagues (2022)
+    find "a Middle Jurassic (Bajocian) age" at Yunyang, Zhou and colleagues
+    (2022) a late Middle Jurassic age from a 166.0 ± 1.5 Ma tuffaceous bed
+    there, and Ren and colleagues (2023) an early Bajocian age for the base
+    at Dashanpu, in Zigong. Dai and colleagues suggest that the formation
+    "may be laterally diachronous".
 references:
+  - id: wang2018a
+    notes: >
+      Takes a youngest detrital zircon of 159 ± 2 Ma from the lower part at
+      Zigong as its maximum depositional age and assigns the lower part to
+      the Oxfordian.
+  - id: dai2022b
+    notes: >
+      Dates zircons below and above the Yunyang quarry in the lower part to
+      169 Ma, which "indicate a Middle Jurassic (Bajocian) age", and suggests
+      that the formation "may be laterally diachronous".
+  - id: zhou2022b
+    notes: >
+      Dates a tuffaceous bed below the Yunyang bone beds to 166.0 ± 1.5 Ma
+      and concludes a late Middle Jurassic age for the fauna of the lower
+      part.
+  - id: ren2023a
+    notes: >
+      Dates the base of the lower part at Dashanpu to 169.9 ± 0.63 Ma and
+      places Dashanpusaurus "in the early Middle Jurassic (early Bajocian)".
+  - id: lucas2001b
+    notes: >
+      Gives the lower part as "Middle Jurassic (probably Bajocian)" from
+      invertebrates, and the upper part as Kimmeridgian or late Middle
+      Jurassic from comparison with the Morrison and Tendaguru dinosaurs.
+  - id: averianov2005a
+    notes: >
+      Finds a Callovian age for the upper part "more acceptable".
+  - id: marjanović2021a
+    notes: >
+      Holds that the upper part "should be about Oxfordian to Callovian in
+      age" from the formations below and above it.
+  - id: moore2020a
+    notes: >
+      Follows Wang and colleagues (2018) and adds that taxa from the upper
+      part "could be as young as Tithonian".
+  - id: wang2019c
+    notes: >
+      Holds that the upper part is "no earlier than the Oxfordian stage", from
+      the date of the part below.
+  - id: li2010e
+    notes: >
+      Gives a youngest detrital zircon of 163 Ma as the lower limit of
+      deposition of the upper part.
+  - id: luo2014a
+    notes: >
+      Finds deposition of the formation "later than" 160 ± 4 Ma from detrital
+      zircons.
+  - id: qian2016a
+    notes: >
+      Finds deposition of the formation "later than" 158 ± 7 Ma from detrital
+      zircons.
+  - id: dai2020a
+    notes: >
+      Records that the Oxfordian date "has not been widely accepted" and that
+      unpublished dates support a Middle Jurassic lower part.
   - id: mannion2019a
     notes: >
       Records Wang and colleagues' (2018) Oxfordian redating and the consensus
       it displaces, "the late Middle Jurassic (Bathonian-Callovian) age that
-      has been the consensus for some time", and gives Dashanpu as an
-      equivalent name.
+      has been the consensus for some time".
   - id: sánchez-fenollosa2025a
     notes: >
-      Dates the two parts separately, lower "Bathonian-early Oxfordian" and
-      upper "?Kimmeridgian-?Tithonian", both hedged in the source.
+      Labels taxa of the lower part "Bathonian-early Oxfordian" and of the
+      upper part "?Kimmeridgian-?Tithonian".
   - id: sadleir2008a
     notes: >
       Uses "Lower Shaximiao Formation (Bajocian or Bathonian-Callovian)", the
@@ -35,7 +88,8 @@ references:
   - id: li2011a
     notes: >
       Argues that "the entire Shaximiao Formation is of Bajocian–Callovian age",
-      against earlier vertebrate evidence for a Late Jurassic upper member.
+      and re-examines the vertebrate evidence for a Late Jurassic upper member,
+      finding its fauna less derived than the Morrison and Tendaguru faunas.
       Source of the lithology.
   - id: buffetaut1999a
     notes: >
@@ -43,7 +97,3 @@ references:
       ages, contrasting the Sao Khua sauropods with "the increasingly well
       known sauropods from the Middle Jurassic Xiashaximiao Formation and the
       Late Jurassic Shanshaximiao Formation of China".
-  - id: wang2018a
-    notes: >
-      Cited by Mannion and colleagues (2019) for redating the Shaximiao
-      Formation as Oxfordian.
