@@ -7,13 +7,13 @@
  * Papers" in CLAUDE.md.
  *
  * In "warn" mode the call goes through the normal permission flow and the
- * model is given a message. In "deny" mode the call is refused. The mode
- * moves to "deny" once no skill reads corpus files directly.
+ * model is given a message. In "deny" mode the call is refused. No skill
+ * reads corpus files directly, so the hook denies.
  */
 
 const process = require("node:process");
 
-const mode = "warn";
+const mode = "deny";
 
 const directReadPatterns = [
     /corpus\/markdown(\/|\b)/,
@@ -28,7 +28,6 @@ const message = [
     "Don't establish what a paper contains by searching or skimming it (CLAUDE.md, \"Reading Papers\").",
     "Use `corpus find` for a reading list, `corpus extract run` to have a paper read whole,",
     "`corpus extract show` for a stored extraction, and `corpus quote check --context` for the text around a statement.",
-    "The intake-genus, intake-species, update-genus and triage-papers skills are exempt until they are converted.",
 ].join(" ");
 
 /**

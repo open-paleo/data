@@ -72,6 +72,7 @@ Two outcomes produce no record of their own:
 Species authorities follow the zoological code: a species keeps the author and year of the paper that named it, whichever genus it now sits in.
 
 - **A species' `erected_in` is the paper that named the species.** When the species was named in another genus, that binomial goes in `erected_as`, and the authority is cited in parentheses: *Dromiceiomimus brevitertius* (Parks, 1926), named as *Struthiomimus brevetertius*.
+  - A later paper that describes the species never becomes its `erected_in`. That paper is its `described_in`.
   - A name that the paper credits to only some of its authors, or to someone else, still takes that paper, and the reference note gives the credit (*Psittacosaurus sibiricus*, credited to Voronkevich and Averianov within Leshchinskiy and colleagues 2000).
 - **A species' `described_in` is a later work that redescribes or rediagnoses it.** It points to a paper, published after the one that named the species, that redescribes its type material or gives it an updated diagnosis.
   - The naming paper doesn't qualify, nor does an account of the specimen published before it was named, or a paper that only mentions, compares or scores the species. Without one, leave `described_in` out.
@@ -97,6 +98,7 @@ Synonyms are listed on the taxon they sink into.
 ### Which diagnosis
 
 - Start from the most recent emended diagnosis.
+- An existing `diagnostic_features` is replaced only when a paper publishes an emended diagnosis.
 - Where one paper retains the taxon and another sinks it:
   - Drop a character that the paper retaining the taxon itself rejects. Example: [*Uteodon*](../genera/U/Uteodon.yml) lost its occipital-condyle character, because the braincase that carried it was reassigned to *Dryosaurus*.
   - Keep a character that only the sinking paper rejects. Rejecting the characters is the sinking paper's case, so adopting its rejections while keeping the taxon contradicts itself. Example: [*Oxalaia*](../genera/O/Oxalaia.yml) keeps the two characters that Smyth and colleagues (2020) reject and Sales and Schultz (2017) retain, and drops the one that Sales and Schultz reject.
@@ -109,6 +111,7 @@ Synonyms are listed on the taxon they sink into.
 - Give the combination characters together as one entry, beginning with the phrase "Unique combination of". A combination character listed on its own reads as an autapomorphy, which the paper doesn't claim.
   - Example: [*Jiangzhousaurus*](../genera/J/Jiangzhousaurus.yml) has two autapomorphies and one combination entry with the other four characters.
 - Each entry has to stand on its own. A reader who doesn't know the other taxa should be able to picture the feature.
+- Don't begin an entry with a rank or a species name in brackets. Where an entry's scope needs stating, give it in words: "In the type species, …".
   - On a genus, don't compare with another taxon ("differs from X in", "unlike Y", "as in Z").
   - On a species, the field gives what sets the species apart from the rest of its genus, and the comparison is with the type species unless the entry names another. Add a contrast in parentheses only where the entry would otherwise be ambiguous: "Fused parietals (paired in the type species)". Don't compare with species of other genera.
 - Leave out characters that the whole clade shares.
@@ -120,6 +123,10 @@ Synonyms are listed on the taxon they sink into.
 ### Type specimen
 
 - `type_specimen.material` lists what the type specimen preserves, and nothing from a paratype or a referred specimen.
+  - It describes the bones in words. It holds no catalog numbers, no locality and no collector, and a bare specimen number is never a `material`.
+  - Where a later paper redescribes the type specimen, `material` follows the more specific account. Otherwise it follows the naming paper.
+  - An existing `material` is replaced only by a more specific account of the same specimen, or to correct an error.
+- A redescription based on referred material can change the diagnosis, but never `material`. Its new specimen may belong in `notable_specimens`, for a reason given under [Notable specimens](#notable-specimens).
 - A type specimen known by a nickname, such as "Happy" for the holotype of *Haplocanthosaurus delfsi*, takes it in `type_specimen.nickname`, as a notable specimen takes its `nickname`: the bare name, without quotation marks. Cite the source of the nickname in the genus's `references`, with a note that gives it as the source.
 
 ### Miscited numbers

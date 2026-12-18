@@ -50,21 +50,14 @@ Run each script with `npm run <command>`; pass arguments after `--`. Scripts tha
 | `audit-dois.ts`                  | `audit-dois`                   | Check reference DOIs against Crossref |
 | `audit-cited-papers.ts`          | `audit-cited-papers`           | Check that the corpus paper filed under each cited key is the paper the store describes |
 | `audit-quotations.ts`            | `audit-quotations`             | Check quotations in reference notes and research notes against the corpus papers they cite |
-| `diagnostic-corpus-candidates.ts`| `diagnostic-corpus-candidates` | List the corpus papers that could carry a genus's erecting or describing paper |
 | `paper-watch.ts`                 | `paper-watch`                  | Find newly published papers on OpenAlex for the daily Paper Watch issue |
 
-### Intake and backfill
+### Intake
 
 | Script                                | Command                                        | Purpose |
 | ------------------------------------- | ---------------------------------------------- | ------- |
 | `intake-bootstrap.ts` | `intake-bootstrap` | Per-genus intake: seed a stub from PBDB, Wikipedia and Wikidata, and list the papers to read |
 | `intake-species-bootstrap.ts` | `intake-species-bootstrap` | The same step for a non-type species added to an existing genus |
-| `build-extraction-prompts.ts`         | `build-extraction-prompts`                     | Build the work queue and extraction prompts for the paper-field backfill |
-| `normalize-extractions.ts`            | `normalize-extractions`                        | Normalize characters in backfill extraction JSON |
-| `strip-specimen-ids-from-material.ts` | `strip-specimen-ids`                           | Strip catalog numbers from extracted material text; dry run unless `--apply` |
-| `spellcheck-extractions.ts`           | `spellcheck-extractions`                       | Spell-check extracted text before it is applied |
-| `apply-paper-field-extractions.ts`    | `apply-paper-fields`                           | Write extracted material and diagnoses into genus files; dry run unless `--apply` |
-| `normalize-genera-text.ts`            | `normalize-genera-text`                        | Replace cosmetic non-ASCII characters in genus files |
 
 ### Shared modules
 
@@ -73,7 +66,7 @@ Run each script with `npm run <command>`; pass arguments after `--`. Scripts tha
 | `utilities.ts`                           | Shared helper functions imported by scripts |
 | `types.ts`                               | Shared type definitions for the YAML data |
 | `corpus-path.ts`                         | Resolve the paper corpus and working directory |
-| `intake-types.ts`, `genus-enrichment.ts` | The update-genus extraction type, and PBDB/Wikipedia/Wikidata fetching shared by the bootstrap scripts |
+| `genus-enrichment.ts`                    | PBDB/Wikipedia/Wikidata fetching shared by the bootstrap scripts |
 
 ## Code Style
 

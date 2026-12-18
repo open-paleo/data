@@ -34,8 +34,8 @@ function buildIssueBody(hits, items, date, mention)
         `Automated digest from OpenAlex for **${date}** — ${hits.length} new paper(s) `
             + `across ${distinctGenera} genus/genera.`,
         "",
-        "Tick a box once the paper has been triaged (`/update-genus`, "
-            + "`/intake-genus`, or a `notable_specimens` entry). Short-name "
+        "Tick a box once the paper has been triaged (`/update-taxon`, "
+            + "`/intake-genus`, `/intake-species`, or a `notable_specimens` entry). Short-name "
             + "homonyms and duplicate DOIs are already filtered.",
         "",
         items,

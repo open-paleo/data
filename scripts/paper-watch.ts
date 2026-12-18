@@ -792,8 +792,8 @@ function formatHit(hit: WatchHit): string
     const link = hit.doi ? `https://doi.org/${hit.doi}` : `https://openalex.org/${hit.openAlexId}`;
     const venueLine = hit.venue ? `\n  **${hit.venue}**` : "";
     const access = hit.isOpenAccess ? " 🔓" : "";
-    // Hidden per-item anchor (invisible when rendered) so the triage skill can
-    // locate an item's checkbox by DOI to tick it.
+    // Hidden per-item anchor (invisible when rendered), so an item's checkbox
+    // can be found by DOI to tick it.
     const anchor = ` <!-- doi:${hit.doi ?? hit.openAlexId} -->`;
 
     const date = hit.publicationDate ? `${hit.publicationDate} — ` : "";

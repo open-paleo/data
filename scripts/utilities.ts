@@ -4,12 +4,10 @@ import { parse as parseYamlContent, stringify as stringifyYaml } from "yaml";
 import type {
     FlaggedSignoffs,
     FlaggedSources,
-    GenusData,
     InstitutionEntry,
     Period,
     Reference,
     Schema,
-    Species,
     StageInfo,
     StratigraphicBed,
     StratigraphicUnit,
@@ -1404,52 +1402,6 @@ export function loadStratigraphyRegistry(
         entries: registryEntries,
         layoutProblems: stratigraphyLayout,
     };
-}
-
-/**
- * Determines whether a value counts as "present" (non-null, non-empty).
- *
- * @param value - Candidate value from a parsed YAML document.
- * @returns True when the value is populated.
- */
-export function isPopulated(value: unknown): boolean
-{
-    if (value === undefined || value === null)
-    {
-        return false;
-    }
-    else if (typeof value === "string")
-    {
-        return value.trim().length > 0;
-    }
-    else if (Array.isArray(value))
-    {
-        return value.length > 0;
-    }
-    else if (typeof value === "object")
-    {
-        return Object.keys(value as Record<string, unknown>).length > 0;
-    }
-
-    return true;
-}
-
-/**
- * Picks the representative species for a genus: the type species when one
- * is marked, otherwise the first listed species.
- *
- * @param genus - Parsed genus YAML document.
- * @returns The representative species, or null when the genus has none.
- */
-export function pickRepresentativeSpecies(genus: GenusData): Species | null
-{
-    if (!Array.isArray(genus.species) || genus.species.length === 0)
-    {
-        return null;
-    }
-
-    const typeSpecies = genus.species.find((entry) => entry?.type_species === true);
-    return typeSpecies ?? genus.species[0];
 }
 
 /**

@@ -137,7 +137,7 @@ Genus and species authorities (`erected_in`, `erected_as` and `described_in`), a
 
 - **One change per issue/PR.** Add one genus, correct one taxonomy. This keeps review manageable and git history clean. Batch contributions (e.g., "add 50 genera") should be discussed in an issue first.
 - **Fill in as much as you can.** The more complete a contribution (location, formation, references, a narrative), the more useful it is. Partial contributions are accepted — someone else can fill in the gaps later — but do not submit empty shells.
-- **Write narratives in your own words.** The build writes each genus's and unit's published description from its fields; a `narrative` adds context no field holds. Never copy or closely paraphrase another source: Wikipedia's text, for instance, is CC BY-SA 4.0 and cannot be published under this dataset's CC BY 4.0.
+- **Write narratives in your own words.** The build writes each genus's and unit's published description from its fields; a `narrative` adds context no field holds. Never copy or closely paraphrase another source: Wikipedia's text, for instance, is CC BY-SA 4.0 and cannot be published under this dataset's CC BY 4.0. Change a narrative only where a later paper contradicts it, not to mention that the paper exists.
 - **Notes are published prose.** Every `notes` field in a genus, clade or stratigraphy record is in the published dataset, and consumers may show it beside the value it annotates: a citation, a location, a specimen number, a ruling. Hold it to the narrative standard (your own words, the citation rules, American English) and write it for a reader who sees only that value. Say what the cited work contributes, or why the value is what it is, in terms of the value itself ("the formation", "the holotype"), never "the record", a field name, or how we worked. Scope a claim that something is missing to the works cited ("none of the works cited dates the transfer"). A reference note may open on its verb, with the work as its subject ("Named the family."). A pointer that is there because the work is the authority needs a note only when something wants explaining: the name was printed at another rank or spelling, the work named the genus but not the species, or there is a nomenclatural complication. Every note ends with a period. Record text is plain: no markdown, HTML or wiki markup, so a name is never italicized. Validation enforces the ending and rejects talk of the record, of what was read, and of workflow outside quoted text. A reference-store entry's own `notes` are not published: they hold facts about the work itself (its language, its editions, the forms it is cited in) for maintainers, never what it contributes to a record, and the same rules apply to them.
 - **Write for a general audience.** Narratives should be accessible to an interested non-specialist. Avoid unexplained jargon. Technical diagnostic features belong in the `diagnostic_features` field, not the description.
 - **American English.** All editorial prose — `narrative`, `etymology`,
@@ -505,7 +505,7 @@ The [Development](README.md#development) section of the README gives the setup s
 
 ### Paper corpus and working directory
 
-The maintainer-facing backfill and audit scripts (`build-extraction-prompts`, `audit-cited-papers`, `audit-quotations` and `diagnostic-corpus-candidates`) and the Claude Code skills under `.claude/skills/` read from a local paper corpus that is **not** stored in this repo. By default
+The maintainer-facing audit scripts (`audit-cited-papers` and `audit-quotations`) and the Claude Code skills under `.claude/skills/` read from a local paper corpus that is **not** stored in this repo. By default
 they assume two sibling directories next to your `data/` checkout:
 
 ```
@@ -528,7 +528,7 @@ export OPEN_PALEO_WD_DIR=/path/to/your/working-dir
 The corpus variable's older name, `OPEN_PALEO_PAPERS_DIR`, is still accepted.
 
 Most contributors will never need the corpus — it is only required
-for the maintainer-driven intake and backfill flows.
+for the maintainer-driven intake and update flows.
 
 ## Recognition
 
