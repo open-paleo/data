@@ -7,7 +7,7 @@
 **Conclusion.** Pp. 151–172 of San Juan Basin IV, the New Mexico Geological Society's guidebook for its 43rd field conference. Governs `pages`, `book`, `series` and `volume` on this entry.
 
 **Evidence.**
-- lucas1992a, cover sheet: "Spencer G. Lucas and Adrian P. Hunt / 1992, pp. 151-172"; "in: San Juan Basin IV, Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P.; [eds.], New Mexico Geological Society 43rd Annual Fall Field Conference Guidebook".
+- lucas1992a, cover sheet: "Spencer G. Lucas and Adrian P. Hunt"; "1992, pp. 151-172"; "in: San Juan Basin IV, Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P.; [eds.], New Mexico Geological Society 43rd Annual Fall Field Conference Guidebook".
 - cather2013a, reference list: pp. 151–172.
 
 **Ruled out.**

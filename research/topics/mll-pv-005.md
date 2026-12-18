@@ -7,7 +7,7 @@
 **Conclusion.** Both: the number is printed as the holotype of the sauropod *Pilmatueia faundezi* (2019) and of the theropod *Lajasvenator ascheriae* (2020), from the same locality, and no correction has been published. The records keep both with a qualifier naming the paper. Governs `type_specimen.specimen_id` on [*Pilmatueia*](../../genera/P/Pilmatueia.yml) and [*Lajasvenator*](../../genera/L/Lajasvenator.yml).
 
 **Evidence.**
-- coria2019a, accepted manuscript, §4.2: "Holotype: MLL-Pv-005, almost complete posterior dorsal vertebrae"; its Fig. 9 caption calls the same number a "paratype".
+- coria2019a, p. 35, §4.2, Holotype: "MLL-Pv-005, almost complete posterior dorsal vertebrae"; its Fig. 9 caption (p. 41) calls the same number a "paratype".
 - coria2020a, pre-proof, Systematic Paleontology: "Holotype: MLL-PV-005, an incomplete but partially articulated skeleton"; the abstract prints "MLL-PV-Pv-005" and the figures "MLL-Pv-005".
 - windholz2019a, p. 370: "the holotype specimen of Pilmatueia faundezi (Coria et al. 2019) consisting of an almost complete posterior dorsal vertebra (MLL‐Pv‐005)"; windholz2022a, p. 996, likewise.
 
@@ -25,7 +25,7 @@
 **Evidence.**
 - coria2020a, pre-proof, Systematic Paleontology, Locality and horizon: "GPS positions: MLL-PV-005, S38° 29' 59.5", W70° 15' 51.1", Elevation 732 masl; MLL-PV-007, S38° 29' 59.6", W70° 15' 48.0", same elevation as MLL-PV-005."
 - coria2020a, pre-proof, Introduction: "A second, less complete specimen (MLL-Pv-007) was recovered 50 meters southeast from the same stratigraphic level".
-- coria2019a, accepted manuscript, §4.5: "Type Locality: Pilmatué, 9 km northeast of Las Lajas, Neuquén Province, Argentina (GPS coordinates are available upon request from the senior author RAC)".
+- coria2019a, p. 37, §4.5, Type locality: "Pilmatué, 9 km northeast of Las Lajas, Neuquén Province, Argentina (GPS coordinates are available upon request from the senior author RAC)".
 
 **Ruled out.**
 - *The MLL-PV-007 position for* Lajasvenator. It belongs to the referred specimen, printed 3.1″ of longitude east of the holotype.

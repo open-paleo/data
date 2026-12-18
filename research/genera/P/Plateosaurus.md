@@ -32,7 +32,7 @@
 
 **Evidence.**
 - regaladofernández2023a, p. 1: "This revised taxonomy of *Plateosaurus* narrows the genus to three species: *Pl. trossingensis*, *Pl. longiceps*, and *Pl. gracilis* (as a metataxon)".
-- regaladofernández2023a, p. 62: under the genus, "Other species. *Plateosaurus gracilis* (von Huene, 1905). *Plateosaurus longiceps* Jaekel, 1913.", with no account of *P. longiceps* following.
+- regaladofernández2023a, p. 62: under the genus, "Other species … *Plateosaurus gracilis* (von Huene, 1905). *Plateosaurus longiceps* Jaekel, 1913.", with no account of *P. longiceps* following.
 - regaladofernández2023a, p. 68: "we propose the recognition of only two valid species: *Plateosaurus trossingensis* and *Plateosaurus gracilis*"; the names "*Plateosaurus* '*poligniensis*' in France and *Plateosaurus* '*longiceps*' in Germany should not be considered as representatives of *Plateosaurus trossingensis* either, as these designations require further work."
 
 **Ruled out.**

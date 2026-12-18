@@ -9,7 +9,7 @@
 **Evidence.**
 - owen1841b, p. 287: "*Crocodilus cultridens* of the Wealden strata (Pl. 62 A, fig. 10)".
 - owen1841b, explanation of Pl. 62 A: "Fig. 10. a, b, *Crocodilus* (*Suchosaurus*) *cultridens*."
-- owen1842a, pp. 67–68: "I have described this form of tooth (Odontography, pl. lxii. A, figs. 9 and 10) … under the name of *Crocodilus cultridens*", followed by the proposal of *Suchosaurus* as a sub-genus.
+- owen1842a, pp. 67–68: "I have described this form of tooth … under the name of *Crocodilus cultridens*", with a footnote to "tooth" citing "Odontography, pl. lxii. A, figs. 9 and 10", followed by the proposal of *Suchosaurus* as a sub-genus.
 
 **Ruled out.**
 - *Owen (1842) as the species' authority.* Owen cites his own earlier naming in the *Odontography* and erects only the sub-genus.

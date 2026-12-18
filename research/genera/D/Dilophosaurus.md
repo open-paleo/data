@@ -7,7 +7,7 @@
 **Conclusion.** Welles (1954), as *Megalosaurus wetherilli*. Welles (1970) erected *Dilophosaurus* for the same species and type, so the species is credited to 1954 and the genus to 1970. Governs `erected_as: Megalosaurus wetherilli` and `erected_in: welles1954a` on [*Dilophosaurus wetherilli*](../../../genera/D/Dilophosaurus.yml), and the genus-level `erected_in: welles1970a`.
 
 **Evidence.**
-- welles1954a, p. 595: "*Megalosaurus wetherilli*, n. sp. *Type.*—A nearly complete skeleton, U.C.M.P. no. 37302."
+- welles1954a, p. 595: "*Megalosaurus wetherilli*, n. sp. … *Type.*—A nearly complete skeleton, U.C.M.P. no. 37302."
 - welles1970a, p. 989: "In 1954 I briefly described a carnivorous dinosaur from the Kayenta Formation near Tuba City, Arizona, under the name Megalosaurus wetherilli Welles"; "our reptile does not belong in the genus Megalosaurus and must be given a new name."
 
 **Ruled out.**

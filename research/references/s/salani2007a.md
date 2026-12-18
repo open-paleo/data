@@ -7,7 +7,7 @@
 **Conclusion.** The printing in the abstracts supplement of Ameghiniana 44(4), pp. 65R–66R, which is the copy held. The same abstract also appeared in the symposium's own abstract volume, the III Simposio Argentino del Jurásico (Mendoza, 2007), at p. 71. Governs `journal`, `volume`, `issue` and `pages` on this entry.
 
 **Evidence.**
-- salani2007a, pp. 65R–66R: "AMEGHINIANA 44 (4) Suplemento, 2007-RESÚMENES", under the heading "III SIMPOSIO ARGENTINO DEL JURÁSICO / Mendoza, 2-5 de mayo de 2007".
+- salani2007a, pp. 65R–66R: "AMEGHINIANA 44 (4) Suplemento, 2007-RESÚMENES", under the heading "III SIMPOSIO ARGENTINO DEL JURÁSICO", "Mendoza, 2-5 de mayo de 2007".
 - carballido2011a, reference list: Ameghiniana 44: 65R–66R.
 - cúneo2013a and pol2011a, reference lists: the symposium's abstract volume, p. 71.
 

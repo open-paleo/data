@@ -39,7 +39,7 @@
 **Conclusion.** The Oldman Formation, near Jenner Ferry, as Wall and Galton (1979) give it and Sullivan (2003) and Ryan and Evans (2005) repeat. *Gravitholus* is now a synonym of *Stegoceras validum*, and the record's location is the lectotype's, so this entry governs no field. It records that the dome is an Oldman specimen, so it is not counted as Dinosaur Park material for [*Stegoceras validum*](../../../genera/S/Stegoceras.yml).
 
 **Evidence.**
-- wall1979a, p. 1181: "Holotype—PMA 72.27.1"; "Horizon and Locality. Oldman Formation, near Jenner Ferry, Alberta."
+- wall1979a, p. 1181: "Holotype—PMA 72.27.1"; "Horizon and Locality … Oldman Formation, near Jenner Ferry, Alberta."
 - sullivan2003b, p. 184: *Gravitholus albertae* is "based on a strange frontoparietal dome from the Oldman Formation of Alberta".
 - ryan2005b, p. 318: "The specimen was collected from the Oldman Formation near the Park (Sullivan 2003)."
 

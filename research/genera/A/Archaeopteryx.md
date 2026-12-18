@@ -8,7 +8,7 @@
 
 **Evidence.**
 - senter2007a, p. 432: "'*Jurapteryx recurva*,' '*Archaeopteryx siemensi*' and '*A. bavarica*' are considered junior synonyms of *Archaeopteryx lithographica*. The proportional and dental differences cited as reasons for taxonomic separation of '*J. recurva*' and '*A. siemensi*' (Howgate 1984; Elzanowski 2001) can be explained as ontogenetic effects".
-- olshevsky1991a, p. 123: "Genus: *Jurapteryx* Howgate, 1985 / *J. recurva* (Howgate, 1984) (Type) / = *Archaeopteryx recurva* Howgate, 1984".
+- olshevsky1991a, p. 123: "Genus: *Jurapteryx* Howgate, 1985 … *J. recurva* (Howgate, 1984) (Type) = *Archaeopteryx recurva* Howgate, 1984".
 - wellnhofer1993a, p. 23: Howgate "(1984; 1985) separated the Eichstätt specimen as an independent taxon, *Jurapteryx recurva*" (translated).
 - padian2004a, p. 211, Table 11.1: *Archaeopteryx* "(= *Archaeornis* …; *Griphosaurus* Wagner, 1861; *Jurapteryx* Howgate, 1985)".
 

@@ -36,7 +36,7 @@
 
 **Evidence.**
 - sues2025a, p. 463: "Type locality. Grosser Gleichberg near Römhild, southwest of Hildburghausen, Hildburghausen district, Thuringia. Type horizon. Top of Arnstadt Formation, Middle Keuper Subgroup."
-- galton2004a, p. 235, Table 12.1: *Ruehleia*, "Knollenmergel (Thüringen), Norian".
+- galton2004a, p. 235, Table 12.1: "*R. bedheimensis* Galton, 2001a | Knollenmergel (Thüringen), Germany | Norian".
 
 **Ruled out.**
 - *Trossingen Formation.* Galton and Upchurch's text lists German prosauropods as "Trossingen Formation ?into Rhaetic, *Plateosaurus* [...]; *Ruehleia* [Galton 2001a, 2001b]" (galton2004a, p. 232), which can be read as putting *Ruehleia* in the Trossingen; their own table gives the Thuringian Knollenmergel. Sues and Schoch use the Trossingen Formation for *Tuebingosaurus*, from Obere Mühle at Trossingen in Baden-Württemberg ("'Untere Saurierschicht,' Trossingen Formation", sues2025a, p. 463), not for the Thuringian site.

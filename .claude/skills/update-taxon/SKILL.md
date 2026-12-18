@@ -66,7 +66,7 @@ git restore dictionaries/taxonomy.txt
 
 Validation must report 0 errors and 0 warnings, and the spellcheck no unknown words. If either doesn't, show the output and ask whether to fix in place or revert.
 
-Check every quotation the changed files hold, with `npm run audit-quotations -- <files>`, or with `corpus quote check --key <corpus key>` for a paper the corpus still holds under a z, y or x key. Settle any quotation not found before committing, and show any change that makes to the approved record.
+Check every quotation the changed files hold with `npm run audit-quotations -- <files>`. It finds a paper the corpus still holds under a z, y or x key from the store entry's DOI. For a paper it reports as not in the corpus that the corpus does hold, pipe the quotations to `corpus quote check --key <corpus key>`. Settle any quotation not found before committing, and show any change that makes to the approved record.
 
 ## Step 6 — Commit
 
