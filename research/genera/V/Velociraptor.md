@@ -1,5 +1,24 @@
 # *Velociraptor*
 
+## Is *Ovoraptor* a synonym of *Velociraptor*?
+
+*2026-12-18*
+
+**Conclusion.** Yes, as a nomen nudum at both ranks: *Ovoraptor* is listed in the genus's `synonyms` and *Ovoraptor djadochtari* in those of *V. mongoliensis*, both typed `nomen nudum`. Osborn (1924) printed the names in a popular article on the Third Asiatic Expedition, in a table of new dinosaurs from the Djadokhta beds, without a specimen, a citation or the name *Velociraptor*. The tie to *Velociraptor* rests on Olshevsky (1991), who lists both names as nomina nuda under *Velociraptor* and *V. mongoliensis*, on Napoli and colleagues (2026), who call the binomial the original intended name for *V. mongoliensis*, and on Lambert's (1983) index. Governs `synonyms` on [*Velociraptor*](../../../genera/V/Velociraptor.yml) and on *Velociraptor mongoliensis*.
+
+**Evidence.**
+- osborn1924c, p. 141, table, under "Beginning of Upper Cretaceous Time": "*Ovoraptor djadochtari*: A wonderfully alert little egg-snatcher, hence Ovoraptor of the Djadochta formation. Swift-moving, carnivorous dinosaur."
+- osborn1924c, p. 145: "some new marauder (such as we named *Ovoraptor*) of the dinosaur nests".
+- olshevsky1991a, p. 124: "Genus: *Velociraptor* Osborn, 1924 = *Ovoraptor* Osborn, 1924 [*nomen nudum*]", and under "V. *mongoliensis* Osborn, 1924 (Type)", "= *Ovoraptor djadochtari* Osborn, 1924 [*nomen nudum*]".
+- napoli2026a, p. 4, etymology of *V. djadokhtari*: "the original intended name for *V. mongoliensis*, "*Ovoraptor djadochtari*," which was published as a *nomen nudum* in a popular magazine article".
+- lambert1983a, p. 254, index: "*Ovoraptor*=*Velociraptor*".
+
+**Ruled out.**
+- *A junior subjective synonym.* No work read describes material under either name, and every work that gives a status treats them as nomina nuda.
+- *Osborn's "thus far described" (osborn1924c, p. 140) as a description under the name.* The article cites no description, and Osborn's (1924) description of the holotype AMNH 6515 names *Velociraptor mongoliensis*, never *Ovoraptor*.
+
+**Open.** Nothing.
+
 ## What do Napoli and colleagues' (2026) diagnoses change on *Velociraptor*?
 
 *2026-12-07*
@@ -95,7 +114,10 @@
 
 ## References
 
+- `osborn1924c`: Osborn, H. F. (1924). The Discovery of an Unknown Continent. *Natural History* 24(2): 133-149.
+- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
 - `napoli2026a`: Napoli, J. G.; Powers, M. J.; Ruebenstahl, A. A.; Voris, J. T.; Forcellati, M. R.; Chinzorig, T.; Bhullar, B. A. S.; Makovicky, P. J.; Turner, A. H.; Currie, P. J.; Flynn, J. J.; Norell, M. A. (2026). Cryptic species in the dinosaur fossil record. *Proceedings of the National Academy of Sciences* 123(51): e2614968123. doi:10.1073/pnas.2614968123
+- `lambert1983a`: Lambert, D. (1983). A Field Guide to Dinosaurs. Avon, New York.
 - `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. Simon & Schuster, New York.
 - `campione2014a`: Campione, N. E.; Evans, D. C.; Brown, C. M.; Carrano, M. T. (2014). Body mass estimation in non-avian bipeds using a theoretical conversion to quadruped stylopodial proportions. *Methods in Ecology and Evolution* 5(9): 913-923. doi:10.1111/2041-210X.12226
 - `turner2007c`: Turner, A. H.; Makovicky, P. J.; Norell, M. A. (2007). Feather quill knobs in the dinosaur Velociraptor. *Science* 317(5845): 1721. doi:10.1126/science.1145076
