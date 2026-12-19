@@ -1,5 +1,36 @@
 # Belly River
 
+## What is the age of the Belly River?
+
+*2026-12-18*
+
+**Conclusion.** Campanian, with no dispute. Eberth (2024) gives the group as deposited "from ~81 Ma to ~74 Ma during the mid-to-late Campanian", Eberth (2005) dates the whole group at Dinosaur Provincial Park from 80.0 to 74.2 Ma, and Hamblin (1997) gives a "middle-to-late Late Campanian age". The measured dates agree: Ramezani and colleagues (2022) date five bentonites at the Park by U–Pb on zircon, from 76.718 ± 0.020 Ma in the Oldman to 74.289 ± 0.014 Ma in the basal Bearpaw. On ICS chart v2024/12 the Campanian runs from 83.6 to 72.2 Ma, so every one of these numbers falls inside it. The papers differ on how to divide the group between the middle and late Campanian and on the ages of single beds; those differences are finer than a stage. The ages that fall outside the Campanian are each given for other rock, for a wider interval, or without evidence, and are listed under Ruled out. Governs `stages: [Campanian]` on [Belly River](../../../stratigraphy/b/belly-river.yml).
+
+**Evidence.**
+- eberth2024a, p. 2: "The Belly River Group is an eastward-thinning paralic-to-nonmarine clastic wedge (Fig 2A) that was deposited as part of a 3rd order regressive-transgressive cycle in the Western Interior Basin (WIB) from ~81 Ma to ~74 Ma during the mid-to-late Campanian".
+- eberth2005a, p. 65: "Thus, in the Park the entire Belly River Group (outcrop and subsurface) ranges in age from 80.0 to 74.2 Ma, and the exposed part of the section represents approximately 2.5 my."
+- hamblin1997a, p. 159: "The Belly River Group is of middle-to-late Late Campanian age (Braman and Sweet, 1990) and deposition may have spanned approximately 5 Ma (75-80 Ma) (Thomas *et al.*, 1990; Rogers *et al.*, 1991, 1993)."
+- eberth1993b, p. 175: "The Judith River (Belly River) clastic wedge reflects a major phase of tectonic uplift in the Canadian Cordillera and subsequent sedimentation in the north–south-trending Alberta foreland basin throughout the Campanian (Cant and Stockmal 1989)."
+- ramezani2022a, p. 8: "The ages (Table 1) range from 76.718±0.020 Ma (Fieldstation tuff, Oldman Fm.) to 74.289±0.014 Ma (Bearpaw tuff, Bearpaw Fm.), spanning 89 m of strata."
+- stott1963a, p. 151: "The major retreat of the shoreline eastward began after the time of *S. montanensis*. This trend continued during the deposition of the Hanson and Chungo members with several reversals. The precise time that the retreat started is not known, but it is believed to be late Santonian."
+- jerzykiewicz1994a, p. 393: "The Lees Lake and Burmis Formations contain the record of the initiation of the Laramide Orogeny in the earliest Campanian (at approximately 83 Ma)".
+- lerbekmo1989a, p. 46: "In south-central and southern Alberta, the total thickness of polarity zone 33 is about 500 m. This is made up of 145 m of lower Horseshoe Canyon Formation", "about 175 m of Bearpaw Formation", "and about 180 m of Belly River"; "The thickness of 500 m for 8 Ma yields an average sedimentation rate of near 60 m/Ma for the upper Campanian and lower Maastrichtian of this area."
+- lillegraven1986a, p. 14: "Because of the proximity of the various Oldman, Judith River, and "Mesaverde" mammalian assemblages to the Campanian-Maastrichtian boundary as now recognized, we can no longer blithely consider them to be Campanian in age. They could represent the late Campanian, early Maastrichtian, or both."
+- maleev1954b, p. 25 of the file (translated): "The Shiregin Gashun horizon corresponds to the middle Cenomanian period and the Belly River Formation in the USA that contain trachodonts and armored dinosaurs."
+- riabinin1930a, p. 7 of the file: "но не ниже Belly River, т е верхов сенона" ("though not lower than Belly River, that is, the top of the Senonian", translated).
+- cspg2010a, p. ?: "Age Interval: Santonian - Campanian (85.8 - 70.6 ma)".
+- rozhdestvensky1968a, p. ?: remains "were found in the Belly River Formation which has been dated to the Campanian and Upper Santonian".
+
+**Ruled out.**
+- *Santonian from Stott (1963).* His late Santonian is for the Hanson and Chungo members, which he counted in the Belly River formation of the Foothills. Jerzykiewicz and Norris (1994) place the Chungo, as their Lees Lake Formation, in the Alberta Group below the Pakowki, outside the group, and give it the earliest Campanian.
+- *Santonian from the lexicon or Rozhdestvensky (1968).* Neither names a source, and the lexicon's unit takes in Milk River equivalents.
+- *Maastrichtian from Lerbekmo (1989).* "Upper Campanian and lower Maastrichtian" is given for 500 m of strata of which the Belly River is the lowest 180 m, under the Bearpaw and the lower Horseshoe Canyon; the age of the whole interval is not given to the part.
+- *Maastrichtian from Lillegraven and McKenna (1986).* "Could represent" is a possibility, and it is given to the Oldman, Judith River and "Mesaverde" assemblages at once.
+- *Middle Cenomanian.* Maleev (1954) sets the Belly River beside the Cenomanian in a correlation of Mongolian beds and gives no evidence for the Belly River's age.
+- *Upper Senonian.* Riabinin (1930) takes it from a correlation table by Matthew.
+
+**Open.** Nothing.
+
 ## What does Dawson's Report B print in place of the pamphlet?
 
 *2026-12-01*
@@ -29,38 +60,6 @@
 
 **Open.** Nothing.
 
-## Does the Belly River keep the Santonian?
-
-*2026-11-26*
-
-**Conclusion.** No; the Santonian is dropped. Supersedes the 2026-11-25 entry on the stages. Its only sources are the CSPG lexicon, whose header field gives "Santonian - Campanian (85.8 - 70.6 ma)" and names no source, for a foothills unit that takes in Milk River equivalents, and Rozhdestvensky (1968), whose "has been dated to the Campanian and Upper Santonian" names none either; a reference work does not carry a value alone, and an unsourced relay adds nothing. Eberth (2005) and Brown and colleagues (2013) give the group wholly in the Campanian. Governs `stages: [Campanian]` and the note on cspg2010a on [Belly River](../../../stratigraphy/b/belly-river.yml); its genera, all Campanian, are unaffected.
-
-**Evidence.**
-- cspg2010a, p. ?: "Age Interval: Santonian - Campanian (85.8 - 70.6 ma)".
-- rozhdestvensky1968a, p. ?: remains "were found in the Belly River Formation which has been dated to the Campanian and Upper Santonian".
-- eberth2005a, p. 65: "Thus, in the Park the entire Belly River Group (outcrop and subsurface) ranges in age from 80.0 to 74.2 Ma".
-
-**Ruled out.**
-- *Santonian from the lexicon or Rozhdestvensky (1968).* Neither names a source.
-
-**Open.** Nothing.
-
-## What is the CSPG lexicon's 85.8 Ma, and does the Santonian stand?
-
-*2026-11-25*
-
-**Conclusion.** The lexicon's numbers are stage limits, and the Santonian stands. The lexicon gives the Belly River Formation "Santonian - Campanian (85.8 - 70.6 ma)"; 85.8 and 70.6 Ma are GTS2004's bases of the Santonian and Maastrichtian, so they restate the stages and date nothing. The lexicon's Belly River is the foothills unit running from the Wapiabi to the Bearpaw and taking in Milk River equivalents, and Rozhdestvensky (1968) dates the formation "to the Campanian and Upper Santonian"; both are published readings. Eberth (2005) and Brown and colleagues (2013) date the group in Dinosaur Provincial Park and the Red Deer valley to the Campanian only, which adds no stage and removes none. Governs `stages: [Santonian, Campanian]` and the note on cspg2010a on [Belly River](../../../stratigraphy/b/belly-river.yml), unchanged.
-
-**Evidence.**
-- cspg2010a, p. ?: "Age Interval: Santonian - Campanian (85.8 - 70.6 ma)"; "The name Belly River Formation has been applied in the southern Alberta Foothills to the undivided sequence from the Wapiabi Formation to the Bearpaw Formation, including Judith River, Pakowki and Milk River equivalents."
-- ogg2004a, Table 19.4, p. 382: "Base of Santonian", 85.8; "Base of Maastrichtian", 70.6.
-- rozhdestvensky1968a, p. ?: "the Belly River Formation which has been dated to the Campanian and Upper Santonian".
-
-**Ruled out.**
-- *85.8 Ma as a date for the base of the unit.* It is the GTS2004 base of the Santonian.
-
-**Open.** Nothing.
-
 ## What do the cited works say about the rank, contents and age of the Belly River?
 
 *2026-11-23*
@@ -85,13 +84,21 @@
 
 ## References
 
-- `dawson1883a`: Dawson, G. M. (1883). Preliminary report on the geology of the Bow and Belly River region, N. W. Territory, with special reference to the coal deposits. *Geological and Natural History Survey of Canada, Report of Progress for 1880-81-82*: 1-23.
+- `eberth2024a`: Eberth, D. A. (2024). Stratigraphic architecture of the Belly River Group (Campanian, Cretaceous) in the plains of southern Alberta: Revisions and updates to an existing model and implications for correlating dinosaur-rich strata. *PLOS ONE* 19(1): e0292318. doi:10.1371/journal.pone.0292318
+- `eberth2005a`: Eberth, D. A. (2005). The geology. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 54-82. Indiana University Press, Bloomington.
+- `hamblin1997a`: Hamblin, A. P. (1997). Stratigraphic architecture of the Oldman Formation, Belly River Group, surface and subsurface of southern Alberta. *Bulletin of Canadian Petroleum Geology* 45(2): 155-177. doi:10.35767/gscpgbull.45.2.155
+- `eberth1993b`: Eberth, D. A.; Hamblin, A. P. (1993). Tectonic, stratigraphic, and sedimentologic significance of a regional discontinuity in the upper Judith River Group (Belly River wedge) of southern Alberta, Saskatchewan, and northern Montana. *Canadian Journal of Earth Sciences* 30(1): 174-200. doi:10.1139/e93-016
+- `ramezani2022a`: Ramezani, J.; Beveridge, T. L.; Rogers, R. R.; Eberth, D. A.; Roberts, E. M. (2022). Calibrating the zenith of dinosaur diversity in the Campanian of the Western Interior Basin by CA-ID-TIMS U-Pb geochronology. *Scientific Reports* 12(1): 16026. doi:10.1038/s41598-022-19896-w
+- `stott1963a`: Stott, D. F. (1963). The Cretaceous Alberta Group and equivalent rocks, Rocky Mountain Foothills, Alberta. Queen's Printer and Controller of Stationery, Ottawa.
 - `jerzykiewicz1994a`: Jerzykiewicz, T.; Norris, D. K. (1994). Stratigraphy, structure and syntectonic sedimentation of the Campanian 'Belly River' clastic wedge in the southern Canadian Cordillera. *Cretaceous Research* 15(4): 367-399. doi:10.1006/cres.1994.1022
-- `rogers2016a`: Rogers, R. R.; Kidwell, S. M.; Deino, A. L.; Mitchell, J. P.; Nelson, K.; Thole, J. T. (2016). Age, correlation, and lithostratigraphic revision of the Upper Cretaceous (Campanian) Judith River Formation in its type area (north-central Montana), with a comparison of low- and high-accommodation alluvial records. *Journal of Geology* 124: 99-135. doi:10.1086/684289
+- `lerbekmo1989a`: Lerbekmo, J. F. (1989). The stratigraphic position of the 33-33r (Campanian) polarity chron boundary in southeastern Alberta. *Bulletin of Canadian Petroleum Geology* 37(1): 43-47.
+- `lillegraven1986a`: Lillegraven, J. A.; McKenna, M. C. (1986). Fossil mammals from the "Mesaverde" Formation (Late Cretaceous, Judithian) of the Bighorn and Wind River Basins, Wyoming, with definitions of Late Cretaceous North American land-mammal "ages". *American Museum Novitates* 2840: 1-68.
+- `maleev1954b`: Maleev, E. A. (1954). Pantsyrnye dinozavry verkhnego mela Mongolii [Armored dinosaurs of the Upper Cretaceous of Mongolia]. *Trudy Paleontologicheskogo Instituta Akademii Nauk SSSR* 48: 142-170.
+- `riabinin1930a`: Riabinin, A. N. (1930). Mandschurosaurus amurensis nov. gen. nov. sp., verkhnemelovoy dinozavr s. r. Amura [Mandschurosaurus amurensis nov. gen, nov. sp., a hadrosaurian dinosaur from the Upper Cretaceous of the Amur River]. *Monografii Russkogo Paleontologicheskogo Obshchestva* 2: 1-36.
 - `cspg2010a`: Canadian Society of Petroleum Geologists (2010). Belly River Formation. Canadian Society of Petroleum Geologists.
 - `rozhdestvensky1968a`: Rozhdestvensky, A. K. (1968). Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]. In *[Upper Paleozoic and Mesozoic Amphibians and Reptiles] (Tatarinov, L. P. et al., eds.)*, pp. 97-141. Akademia Nauk SSSR, Moscow.
-- `eberth2005a`: Eberth, D. A. (2005). The geology. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 54-82. Indiana University Press, Bloomington.
-- `ogg2004a`: Ogg, J. G.; Agterberg, F. P.; Gradstein, F. M. (2004). The Cretaceous Period. In *A Geologic Time Scale 2004 (Gradstein, F. M.; Ogg, J. G.; Smith, A. G., eds)*, pp. 344-383. Cambridge University Press, Cambridge. doi:10.1017/CBO9780511536045.020
+- `dawson1883a`: Dawson, G. M. (1883). Preliminary report on the geology of the Bow and Belly River region, N. W. Territory, with special reference to the coal deposits. *Geological and Natural History Survey of Canada, Report of Progress for 1880-81-82*: 1-23.
+- `rogers2016a`: Rogers, R. R.; Kidwell, S. M.; Deino, A. L.; Mitchell, J. P.; Nelson, K.; Thole, J. T. (2016). Age, correlation, and lithostratigraphic revision of the Upper Cretaceous (Campanian) Judith River Formation in its type area (north-central Montana), with a comparison of low- and high-accommodation alluvial records. *Journal of Geology* 124: 99-135. doi:10.1086/684289
 
 ## Other references
 
