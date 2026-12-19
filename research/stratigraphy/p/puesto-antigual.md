@@ -46,7 +46,7 @@
 - leanza1995a, p. 31, unnumbered "[Cuadro] estratigráfico propuesto para la región analizada" ("proposed stratigraphic chart for the region analyzed", translated): the Puesto Antigual, Bañados de Caichigüe and Piedra Parada members all sit in the Barremian row, and a hiatus fills the base of the Aptian below the Puesto Quiroga Member of the Lohan Cura Formation. This is the paper that names the three members.
 - leanza2003a, p. 20, Edad y correlaciones: the unconformity at the base of the Puesto Antigual is "Intra-Barremiano", and the Bañados de Caichigüe Member above it "se adjudica al Barremiano" ("is assigned to the Barremian", translated). That brackets the member within the Barremian.
 - leanza2004a, p. 63, Fig. 2: all three members drawn in the Barremian row.
-- gallina2016a, Locality and horizon (accepted manuscript): "the Puesto Antigual Member of the La Amarga Formation, Barremian, Lower Cretaceous".
+- gallina2016a, p. 80, Locality and horizon: "the Puesto Antigual Member of the La Amarga Formation, Barremian, Lower Cretaceous".
 - salgado2006b, p. 703: "Amargasaurus cazaui (Barremiano inferior, Puesto Antigual, Formación La Amarga)" ("lower Barremian", translated).
 
 **Ruled out.**
@@ -62,5 +62,5 @@
 - `leanza1997a`: Leanza, H. A.; Hugo, C. A. (1997). Hoja Geológica 3969-III, Picún Leufú, provincias del Neuquén y Río Negro [Geological Sheet 3969-III, Picún Leufú, Neuquén and Río Negro provinces]. *Boletín del Instituto de Geología y Recursos Minerales, Servicio Geológico Minero Argentino* 218: 1-135.
 - `leanza2004a`: Leanza, H. A.; Apesteguía, S.; Novas, F. E.; de la Fuente, M. S. (2004). Cretaceous terrestrial beds from the Neuquén Basin (Argentina) and their tetrapod assemblages. *Cretaceous Research* 25(1): 61-87.
 - `pereda-suberbiola2012a`: Pereda-Suberbiola, X.; Galton, P. M.; Mallison, H.; Novas, F. (2012). A plated dinosaur (Ornithischia, Stegosauria) from the Early Cretaceous of Argentina, South America: an evaluation. *Alcheringa: An Australasian Journal of Palaeontology* 37(1): 65-78. doi:10.1080/03115518.2012.702531
-- `gallina2016a`: Gallina, P. A. (2016). Reappraisal of the Early Cretaceous sauropod dinosaur Amargatitanis macni (Apesteguía, 2007), from northwestern Patagonia, Argentina. *Cretaceous Research*. doi:10.1016/j.cretres.2016.04.002
+- `gallina2016a`: Gallina, P. A. (2016). Reappraisal of the Early Cretaceous sauropod dinosaur Amargatitanis macni (Apesteguía, 2007), from northwestern Patagonia, Argentina. *Cretaceous Research* 64: 79-87. doi:10.1016/j.cretres.2016.04.002
 - `salgado2006b`: Salgado, L.; Carvalho, I. de S.; Garrido, A. C. (2006). Zapalasaurus bonapartei, un nuevo dinosaurio saurópodo de La Formación La Amarga (Cretácico Inferior), noroeste de Patagonia, Provincia de Neuquén, Argentina. *Geobios* 39(5): 695-707. doi:10.1016/j.geobios.2005.06.001

@@ -14,7 +14,7 @@
 - ludvigson2010b, p. 960: "In the lower Poison Strip Sandstone, at the position of samples RRR-7 to RRR-8 (Fig. 8), is a 1.1-meter-thick brecciated laminar and chalcedony-replaced micritic limestone"; p. 961: "The radiogenic U-Pb isotopes in this rock indicate that it formed in the early Aptian Stage at about 119.4"; p. 968: the two dates "show conclusively that the basal sampled strata at Ruby Ranch Road are early Aptian in age".
 - kirkland2016a, p. 142: "Overall, an early to middle Aptian age assignment seems most likely for these strata"; p. 150: "Instead of this faunal change occurring at the end of the Barremian, as previously thought, it apparently occurred sometime during the Aptian".
 - eberth2006a, p. 222: palynomorphs from the base of the member "indicate an age range of latest Neocomian (Hauterivian) to Aptian, and probably Barremian (G. Waanders, pers. com., 2003)".
-- joeckel2019a, p. ?, Discussion: "That detrital zircon population was produced from a sandstone bed overlying a carbonate bed that produced a U-Pb age of 119.4±2.6 Ma, and thus those zircons were recycled from older Mesozoic strata".
+- joeckel2019a, p. 83, Discussion: "That detrital zircon population was produced from a sandstone bed overlying a carbonate bed that produced a U-Pb age of 119.4±2.6 Ma, and thus those zircons were recycled from older Mesozoic strata".
 - kirkland2007a, p. 6, Fig. 4: the chart plots "Poison Strip SS" in the upper Aptian; p. 25, Fig. 19: the column plots "Poison Strip Ss." at about the Barremian–Aptian boundary.
 
 **Ruled out.**

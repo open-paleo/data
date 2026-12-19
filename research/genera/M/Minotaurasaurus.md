@@ -22,11 +22,11 @@
 
 **Evidence.**
 - miles2009a, p. 65: "The skull was originally purchased by V. S. Ramachandran"; the matrix "indicates a location in the Gobi Desert of either Mongolia or China".
-- penkalski2017a, accepted manuscript, p. 19: "Type locality and horizon: Djadokhta Formation, Nemegt Basin"; p. 20: "MAE 98 179, a skull, axis, and first cervical half-ring, from the Djadokhta Formation at Ukhaa Tolgod, Mongolia".
+- penkalski2017a, p. 126: "Type locality and horizon. Djadokhta Formation, Nemegt Basin"; "MAE 98 179, a skull, axis, and first cervical half-ring, from the Djadokhta Formation at Ukhaa Tolgod, Mongolia".
 - arbour2014b, p. 648: the referral to *Tarchia kielanae*, "the holotype of which was collected from the Baruungoyot Formation at Khulsan, strongly suggests that this specimen derives from the Baruungoyot Formation of the Mongolian Gobi".
 
 **Ruled out.**
-- *A documented Djadokhta horizon.* Penkalski and Tumanova's horizon line reads as a type-locality statement, but it rests on the referred skull, as their own discussion shows: "Assuming that MAE 98 179 is indeed from the Djadokhta, that formation hosted at least two ankylosaurids" (penkalski2017a, accepted manuscript, p. 15).
+- *A documented Djadokhta horizon.* Penkalski and Tumanova's horizon line reads as a type-locality statement, but it rests on the referred skull, as their own discussion shows: "Assuming that MAE 98 179 is indeed from the Djadokhta, that formation hosted at least two ankylosaurids" (penkalski2017a, p. 124).
 
 **Open.** Where the skull came from; China stays possible on the describing paper's evidence. Alicea and Loewen's (2013) abstract on new *Minotaurasaurus* material from the Djadokhta, which both later papers cite, has not been read.
 

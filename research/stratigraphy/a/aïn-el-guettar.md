@@ -19,7 +19,7 @@
 
 **Evidence.**
 - ibrahim2020a, p. 183: "We regard the Aptian-Albian age as most likely, given the recent discovery of diagnostic remains of the giant crocodyliform Sarcosuchus (Dridi 2018) and the smaller notosuchian Araripesuchus."
-- fanti2014a, accepted manuscript, p. 26: "The deposition of the Chenini fluvial unit marks a major variation in the environmental condition in southern Tunisia during the late Aptian."
+- fanti2014a, p. 54: "The deposition of the Chenini fluvial unit marks a major variation in the environmental condition in southern Tunisia during the late Aptian."
 - fanti2012b, p. 6: "The sole direct evidence to constrain the age of this interval are represented by palynomoprhs reported in Ben Ismaïl (1991) and Barale et al. (1998) that suggest an upper Aptian–lower Albian age for the Aïn El Guettar Formation."
 
 **Ruled out.**

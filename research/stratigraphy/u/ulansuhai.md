@@ -20,7 +20,7 @@
 
 **Evidence.**
 - hao2024a, p. 2: "Sedimentology outcrops of the Ulansuhai Formation appear north of the Maortu locality, which emerges in Bayan Mandahu (Tan, 2016) and Suhongtu (Kobayashi and Lü, 2003)".
-- evans2021a: "Based on proximity and lithology, one could hypothesise a correlation with the red beds exposed at Bayan Mandahu (Ulansuhai Formation)".
+- evans2021a, p. 989: "Based on proximity and lithology, one could hypothesise a correlation with the red beds exposed at Bayan Mandahu (Ulansuhai Formation)".
 
 **Ruled out.**
 - *Bayan Mandahu as the Ulansuhai's eastern outcrop, stated as fact.* The two statements above are the only ones linking the beds to this unit, one resting on an unpublished thesis and the other a hypothesis.

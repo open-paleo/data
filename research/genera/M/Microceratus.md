@@ -24,11 +24,11 @@
 
 **Evidence.**
 - bohlin1953a, p. 34: "Microceratops gobiensis nov. gen., nov. sp.", from Tsondolein-khuduk (locality, p. 31).
-- evans2021a, accepted manuscript, p. 20: "it seems likely that fossils from Tsondolien-Khuduk are from the lower part of the Ulansuhai Formation and below the Bayan Mandahu fossil horizon"; p. 10: "Tsondolien-Khuduk is located North of the Yellow River, and in the Nei Mongol".
-- evans2021a, accepted manuscript, p. 20: "similar in age to either Baynshirenian or Barungoyotian (i.e., Santonian–Campanian), based on 'Microceratops'", relaying Lucas and Estep (1998).
+- evans2021a, p. 989: "it seems likely that fossils from Tsondolien-Khuduk are from the lower part of the Ulansuhai Formation and below the Bayan Mandahu fossil horizon"; p. 986: "Tsondolien-Khuduk is located north of the Yellow River and in the Nei Mongol".
+- evans2021a, p. 989: "similar in age to either Baynshirenian or Barungoyotian (i.e., Santonian–Campanian), based on 'Microceratops'", relaying Lucas and Estep (1998).
 
 **Ruled out.**
-- *Minhe Formation, Gansu.* The locality was "first assigned to the Minhe Formation by Weishampel (1990, who cited a personal communication from N. J. Mateer)" (evans2021a, accepted manuscript, pp. 18–19); Weishampel and colleagues (2004) repeat "Minhe Formation (Bohlin 1953; Maryánska 1977; Mateer, pers. comm.)" (weishampel2004b, p. 598). The same compilation also lists *Microceratops gobiensis* under the Xinminbao Group, "Age: Barremian-Albian" (weishampel2004b, p. 567), contradicting itself.
+- *Minhe Formation, Gansu.* The locality was "first assigned to the Minhe Formation by Weishampel (1990, who cited a personal communication from N. J. Mateer)" (evans2021a, p. 989); Weishampel and colleagues (2004) repeat "Minhe Formation (Bohlin 1953; Maryánska 1977; Mateer, pers. comm.)" (weishampel2004b, p. 598). The same compilation also lists *Microceratops gobiensis* under the Xinminbao Group, "Age: Barremian-Albian" (weishampel2004b, p. 567), contradicting itself.
 - *Maastrichtian.* The only Maastrichtian is "Campanian-Maastrichtian (Mateer, pers. comm.)" with the Minhe assignment (weishampel2004b, p. 598).
 
 **Open.** Evans and colleagues' assignment is hedged ("seems likely") and concerns the locality, not *Microceratus* by name.

@@ -22,7 +22,7 @@
 **Evidence.**
 - allain2000a, p. 404: "Locality—The material was collected in La Boucharde, two kilometres to the south-east of Trets, Bouches-du-Rhône, France. Horizon—Fluvio-lacustrine sandstones, Begudian (Upper Campanian to Lower Maastrichtian)."
 - catzigras1969a, pp. 6–7: the Aix sheet maps "C8a. Argiles et grès inférieurs à Reptiles" at the base of the Rognacian, and "in the eastern part of the Arc basin from Trets … the Bégudien–Rognacian boundary becomes imprecise" (translated).
-- díezdíaz2018a, accepted manuscript, p. 4: "the Argiles et Grès à Reptiles Formation (Aix-en-Provence Basin), which is upper Campanian".
+- díezdíaz2018a, p. 430: "the Argiles et Grès à Reptiles Formation (Aix-en-Provence Basin), which is upper Campanian".
 
 **Ruled out.**
 - *The bare "Grès à Reptiles".* Jones (2026) tabulates "Grès à Reptiles Fm., France" (jones2026c, Dromaeosauridae systematics table). That name belongs to the Var (Fox-Amphoux) succession and the Hérault beds, not to the Arc Basin.
@@ -35,6 +35,6 @@
 
 - `allain2000a`: Allain, R.; Taquet, P. (2000). A new genus of Dromaeosauridae (Dinosauria, Theropoda) from the Upper Cretaceous of France. *Journal of Vertebrate Paleontology* 20(2): 404-407. doi:10.1671/0272-4634(2000)020[0404:angodd]2.0.co;2
 - `catzigras1969a`: Catzigras, F.; Colomb, E.; Durand, J. P.; et al. (1969). Carte géologique de la France à 1/50 000, feuille Aix-en-Provence (XXXII-44, n° 1021), notice explicative [Geological map of France at 1:50,000, Aix-en-Provence sheet, explanatory notice]. Bureau de Recherches Géologiques et Minières (BRGM).
-- `díezdíaz2018a`: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X. (2018). The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France. New material, phylogenetic affinities, and palaeobiogeographical implications. *Cretaceous Research* 91: 429-456. doi:10.1016/j.cretres.2018.06.015
+- `díezdíaz2018a`: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X. (2018). The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France: New material, phylogenetic affinities, and palaeobiogeographical implications. *Cretaceous Research* 91: 429-456. doi:10.1016/j.cretres.2018.06.015
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `allain2003a`: Allain, R.; Pereda-Suberbiola, X. (2003). Dinosaurs of France. *Comptes Rendus Palevol* 2(1): 27-44. doi:10.1016/S1631-0683(03)00002-2

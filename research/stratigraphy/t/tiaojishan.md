@@ -51,4 +51,4 @@
 
 - `zhang2008b`: Zhang, H.; Wang, M. X.; Liu, X. M. (2008). Constraints on the upper boundary age of the Tiaojishan Formation volcanic rocks in West Liaoning-North Hebei by LA-ICP-MS dating. *Chinese Science Bulletin* 53(22): 3574-3584. doi:10.1007/s11434-008-0287-4
 - `chang2009b`: Chang, S. C.; Zhang, H. C.; Renne, P. R.; Fang, Y. (2009). High-precision 40Ar/39Ar age constraints on the basal Lanqi Formation and its implications for the origin of angiosperm plants. *Earth and Planetary Science Letters* 279(3-4): 212-221. doi:10.1016/j.epsl.2008.12.045
-- `davis2005a`: Davis, G. A. (2005). The Late Jurassic "Tuchengzi/Hongcheng" formation of the Yanshan fold thrust belt: an analysis. *Earth Science Frontiers* 12: 331-345.
+- `davis2005a`: Davis, G. A. (2005). The Late Jurassic "Tuchengzi/Houcheng" Formation of the Yanshan fold-thrust belt: an analysis. *Earth Science Frontiers* 12(4): 331-345.

@@ -37,7 +37,7 @@
 - fowler2017a, supplement S1: "the ash date for the lowermost Neh-nah-ne-zad Mbr of the Fruitland Fm (76.03 Ma"
 - sullivan2014b, p. 375, Fig. 20.3, read as an image: "DEP 75.5" at the base of the column, in the Ne-nah-ne-zad Member; Ash 2 (74.5) and Ash 4 (74.1) above the Bisti Bed.
 - roberts2013a, p. 90: ash DEP, "Lower FR", recalculated to "75.16 ± 0.41 Ma".
-- evans2014a, p. 11: "the late Campanian Fossil Forest Member of the Fruitland Formation (~75.16 Ma; Roberts et al. 2013)"
+- evans2014a, p. 733: "the late Campanian Fossil Forest Member of the Fruitland Formation (~75.16 Ma; Roberts et al. 2013)"
 - dalman2025a, p. 104: "the stratigraphically older Fossil Forest Member of the Fruitland Formation (~75.6 Ma)"
 
 **Ruled out.**

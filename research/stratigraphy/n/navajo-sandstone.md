@@ -51,7 +51,7 @@
 
 ## References
 
-- `irmis2005a`: Irmis, R. B. (2005). A review of the vertebrate fauna of the lower Jurassic Navajo Sandstone in Arizona. In *Vertebrate Paleontology of Arizona (McCord, R. D., ed.)*, pp. 55-71.
+- `irmis2005a`: Irmis, R. B. (2005). A review of the vertebrate fauna of the Lower Jurassic Navajo Sandstone in Arizona. In *Vertebrate Paleontology of Arizona (McCord, R. D., ed.)*, pp. 55-71.
 - `baird1980a`: Baird, D. (1980). A prosauropod dinosaur trackway from the Navajo Sandstone (Lower Jurassic) of Arizona. In *Aspects of Vertebrate History: Essays in Honor of Edwin Harris Colbert (Jacobs, L. L., ed.)*, pp. 219-230. Museum of Northern Arizona Press.
 - `sertich2010a`: Sertich, J. J. W.; Loewen, M. A. (2010). A New Basal Sauropodomorph Dinosaur from the Lower Jurassic Navajo Sandstone of Southern Utah. *PLoS ONE* 5(3): e9789. doi:10.1371/journal.pone.0009789
 - `tykoski2004a`: Tykoski, R. S.; Rowe, T. (2004). Ceratosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 47-70. University of California Press, Berkeley.

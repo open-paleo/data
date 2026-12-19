@@ -9,7 +9,7 @@
 **Evidence.**
 - sprinkel1999a, p. 9: "The Cedar Mountain Formation in the Gunnison Plateau is interpreted as Barremian(?) to middle Albian."
 - sprinkel1999a, p. 8: "Its age (including the age of the correlative Burro Canyon Formation) in the San Rafael Swell is Barremian(?) to late Albian (Early Cretaceous) (Katich, 1951; 1956; Craig, 1981; Tschudy and others, 1984)."
-- joeckel2019a, p. ?, introduction: "Together, these advances firmly assign Berriasian-Hauterivian ages to strata in the lower Cedar Mountain Formation"; Abstract: the palynoflora "is assigned to the middle Berriasian to early Hauterivian stages".
+- joeckel2019a, p. 76, introduction: "Together, these advances firmly assign Berriasian-Hauterivian ages to strata in the lower Cedar Mountain Formation"; p. 75, Abstract: the palynoflora "is assigned to the middle Berriasian to early Hauterivian stages".
 - tschudy1984a, p. 11: "Thus, this assemblage is clearly of late or latest Albian age."
 - cifelli1997a, p. 11164: "The best age of this ash horizon is taken as the weighted mean age of all four samples, yielding 98.39 ± 0.07 Ma".
 - sprinkel2012a, p. 13: "The age of the Cedar Mountain Formation in northeastern Utah is early to late Albian from a radiometric age (detrital U-Pb zircons) of 104.46 ± 0.95 Ma associated with a well-preserved sauropod skull, chemostratigraphic analysis, and palynology in the overlying Dakota Formation."

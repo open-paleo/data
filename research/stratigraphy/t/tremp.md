@@ -61,7 +61,7 @@
 
 **Evidence.**
 - fondevilla2019a, p. 170: the unit was "later defined as Tremp Formation (Fm) by Mey et al. (1968)"; "Cuevas (1992) and Pujalte and Schmitz (2005) redefined the Tremp Fm as Tremp Group"; "the La Posa Fm represents the 'Grey Garumnian'; the Conques and Talarn formations are equivalent to the 'Lower Red Garumnian'"; "the terms 'Garumnian', 'Garumnian facies' and Tremp Fm were widely used by researchers until recently".
-- serrano2021a, pre-proof, p. 9: the Talarn units "correspond to the upper Maastrichtian C29r chron (Fondevilla et al., 2019)".
+- serrano2021a, p. 2: the Talarn units "correspond to the upper Maastrichtian C29r chron (Fondevilla et al., 2019)".
 - prieto-márquez2013a, p. 2: "the Paleogene portion of the Talarn Formation"; dallavecchia2014a, p. 300: "the Cretaceous portion of the Talarn Formation of Cuevas, 1992".
 
 **Ruled out.**

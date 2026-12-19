@@ -8,7 +8,7 @@
 
 **Evidence.**
 - arbour2013a, p. 31: "Dinosaur Provincial Park, Quarry Q080, 12U, 5,622,321.978 N, 471,365.051 E; there is uncertainty over whether this is the correct quarry or whether it is from several hundred meters farther north"; "Lower part of the Dinosaur Park Formation (or possibly Oldman Formation if mapped quarry position is wrong)".
-- penkalski2013b, accepted manuscript, p. 5: "An exact location including latitude, longitude, and elevation were given in Currie and Russell (2005) but Darren Tanke (pers. comm., 2010) believes this is not the *Scolosaurus* quarry which may actually be a different quarry lying near the base of the Dinosaur Park Formation."
+- penkalski2013b, p. 172: "An exact location including latitude, longitude, and elevation were given in Currie and Russell (2005), but Darren Tanke (personal communication, 2010) believes this is not the *Scolosaurus* quarry which may actually be a different quarry lying near the base of the Dinosaur Park Formation."
 - penkalski2018a, p. 265: "Type locality: Sternberg (1950) quarry № 105, just southeast of Happy Jack's Ferry"; "Horizon: Base of DPF or Upper Oldman Fm."
 - nopcsa1928a, p. 52, relaying Levi Sternberg: "about one half mile below «Happy Jack» ferry on the Red Deer River. This would make the location in Dead Lodge Canyon … the skeleton was found about halfway up".
 

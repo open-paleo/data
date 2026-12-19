@@ -4,7 +4,7 @@
 
 *2026-11-27*
 
-**Conclusion.** No; the formation keeps the Early Jurassic only. Supersedes the 2026-11-23 entry. Pol and colleagues (2021) date tuffaceous siltstones in the *Mussaurus* interval, in the middle of the formation, at 192.78 ± 0.14 and 192.74 ± 0.14 Ma, and their methods interpret each as "the maximum age of deposition for the corresponding strata"; their "Sinemurian" labels that maximum on the 2013 chart. A maximum depositional age is a limit, not an age, so the 2026-11-23 entry's "that age or younger" read a limit as a stage. Bandeira and colleagues' (2024) "Sinemurian" is a table entry beside a citation of Baez and Marsicano (2001), whose title gives the Upper Triassic. Pol and colleagues give the formation as deposited "during the Early Jurassic", which keeps the epoch. [*Mussaurus patagonicus*](../../../genera/M/Mussaurus.yml) takes the formation's range. Governs the absent `stages` and the notes on pol2021a and bandeira2024a on [Laguna Colorada](../../../stratigraphy/l/laguna-colorada.yml).
+**Conclusion.** No; the formation keeps the Early Jurassic only. Supersedes the 2026-11-23 entry. Pol and colleagues (2021) date tuffaceous siltstones in the *Mussaurus* interval, in the middle of the formation, at 192.78 ± 0.14 and 192.74 ± 0.14 Ma, and their methods interpret each as "the maximum age of deposition for the corresponding strata"; their "Sinemurian" labels that maximum on the 2013 chart. A maximum depositional age is a limit, not an age, so the 2026-11-23 entry's "that age or younger" read a limit as a stage. Bandeira and colleagues' (2024) "Sinemurian" is a table entry beside a citation of Báez and Marsicano (2001), whose title gives the Upper Triassic. Pol and colleagues give the formation as deposited "during the Early Jurassic", which keeps the epoch. [*Mussaurus patagonicus*](../../../genera/M/Mussaurus.yml) takes the formation's range. Governs the absent `stages` and the notes on pol2021a and bandeira2024a on [Laguna Colorada](../../../stratigraphy/l/laguna-colorada.yml).
 
 **Evidence.**
 - pol2021a, p. 2: "These dates are younger than previously thought and now assign an Early Jurassic (Sinemurian8) maximum age for the Mussaurus bearing sediments."
@@ -45,4 +45,4 @@
 ## Other references
 
 - `cohen2013a`: Cohen, K. M.; Finney, S. C.; Gibbard, P. L.; Fan, J. X. (2013). The ICS International Chronostratigraphic Chart. *Episodes* 36(3): 199-204. doi:10.18814/epiiugs/2013/v36i3/002
-- `baez2001a`: Baez, A.; Marsicano, C. (2001). A heterodontosaur ornithischian dinosaur from the Upper Triassic of Patagonia. *Ameghiniana* 38: 271-279.
+- `báez2001a`: Báez, A. M.; Marsicano, C. A. (2001). A heterodontosaurid ornithischian dinosaur from the Upper Triassic of Patagonia. *Ameghiniana* 38(3): 271-279.

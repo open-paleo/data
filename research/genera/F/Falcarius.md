@@ -8,7 +8,7 @@
 
 **Evidence.**
 - kirkland2005a, p. 84, Horizon and locality: "The basal Yellow Cat Member is estimated to be Barremian in age on the basis of the preserved dinosaur fauna … charophytes and palynomorphs (D. Eberth and B. Britt, personal communication 2004)".
-- joeckel2019a, accepted manuscript, p. 11, U-Pb geochronology: the dated sections "range through the Berriasian, Valanginian, and Hauterivian stages", while "earlier studies documented the presence of Barremian–Aptian strata in other parts of the Yellow Cat Member", so "the stratigraphic architecture of the Yellow Cat Member is probably more complex than earlier conceptions based on lithostratigraphic perspectives".
+- joeckel2019a, p. 89, Discussion: the dated sections "range through the Berriasian, Valanginian and Hauterivian stages", while "earlier studies documented the presence of Barremian–Aptian strata in other parts of the Yellow Cat Member", so "the stratigraphic architecture of the Yellow Cat Member is probably more complex than earlier conceptions based on lithostratigraphic perspectives".
 - jones2026c, Therizinosauria table: "Cedar Mt. Fm., Utah, USA *Early Cretaceous, Barremian*".
 
 **Ruled out.**

@@ -40,7 +40,7 @@
 **Conclusion.** Yes: "Erlian Formation" is the name the Chinese literature gives this formation, printed beside "Iren Dabasu" as its equivalent, and not only the name of the basin and the city. "Elian" and "Erliandabusu" are spellings or romanizations of the two names, not further variants. Governs `variants: [Erlian]` on [Iren Dabasu](../../../stratigraphy/i/iren-dabasu.yml).
 
 **Evidence.**
-- bonnetti2014a: "the late Cretaceous Erlian (Erendabusu or Irendabasu) Formation (K2e)".
+- bonnetti2014a, p. 179: "the late Cretaceous Erlian (Erendabusu or Irendabasu) Formation (K2e)".
 - pittman2020c: "the Campanian-Maastrichtian Erlian (Iren Dabasu) Formation of Nei Mongol".
 - zhang2001a and xu2002c: Chinese titles "二连组" [Erlian Formation], English titles "Iren Dabasu Formation".
 - xi2021a, p. 382: "二连组(有些文献中称之为二连达布苏组)" [the Erlian Formation (called the Erlian Dabusu Formation in some literature)].
@@ -93,7 +93,7 @@
 **Evidence.**
 - currie1993d, p. 140: "younger than Cenomanian and is best considered early Senonian in age. Preliminary data suggest that it may ultimately prove to be as young as Campanian"; abstract, p. 127: "the generally accepted Cenomanian designation may be too old".
 - vanitterbeeck2005b, p. 714: "the age of the Iren Dabasu Formation can probably be refined to the latest Campanian–Early Maastrichtian", from charophytes and ostracods; the narrower range rests on correlation with the Nemegt.
-- bonnetti2014a, accepted manuscript, Biostratigraphic information: "we propose a post-late Campanian age which is consistent with ages proposed in Van Itterbeeck (2005, 2007)", from palynology of Erlian Formation drill cores, not the Iren Nor outcrops.
+- bonnetti2014a, p. 190: "we propose a post-late Campanian age which is consistent with ages proposed in Van Itterbeeck (2005, 2007)", from palynology of Erlian Formation drill cores, not the Iren Nor outcrops.
 
 **Ruled out.**
 - *Cenomanian.* The pre-1993 view that Currie and Eberth (1993) overturned. Jones (2026) still gives "Late Cretaceous, Cenomanian" for *Erliansaurus* in a specimen table (jones2026c, p. 505), while giving Campanian or Maastrichtian for the other Iren Dabasu taxa.

@@ -58,7 +58,7 @@
 - jasinski2011a, p. 213: "The New Mexico specimens represent a new species, *Stegoceras novomexicanum*, that is distinct from *S*. *validum*".
 - williamson2016a, PDF p. 1, abstract: "We conclude that two purported paratype specimens of Stegoceras novomexicanum cannot be referred to the same taxon as the holotype"; p. 42: "it is currently unclear whether the holotype specimen does belong to its own valid species-level taxon (Stegoceras novomexicanum) or is a juvenile of Stegoceras validum, Sphaerotholus goodwini, or another taxon".
 - jasinski2016a, p. 114: "*Stegoceras novomexicanum* is a valid taxon that represents a small-bodied pachycephalosaurid. The type specimen (NMMNH P-33898) represents a sub-adult individual but is distinguishable from other known pachycephalosaurid taxa."
-- evans2021a, p. 6: "We chose to retain *Stegoceras novomexicanum*, although we concur with Williamson and Brusatte (2016) that its taxonomic validity is uncertain".
+- evans2021a, p. 982: "We chose to retain *Stegoceras novomexicanum*, although we concur with Williamson and Brusatte (2016) that its taxonomic validity is uncertain".
 - horner2022a, PDF p. 3: "we follow Williamson & Brusatte" … "in considering Stegoceras novomexicanum a nomen dubium and do not include it as an operational taxonomic unit (OTU) in this analysis".
 - dyer2023a, p. 75: "is not sufficiently morphologically distinct from other domed pachycephalosaurians".
 - woodruff2025a, p. 4: "probably represents an ontogimorph of a known taxon".

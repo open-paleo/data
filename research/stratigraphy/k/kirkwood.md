@@ -109,7 +109,7 @@
 ## Other references
 
 - `mcmillan2010a`: McMillan, I. K. (2010). The Foraminifera of the Portlandian (Late Jurassic) Bethelsdorp Formation of the onshore Algoa Basin, Eastern Cape Province. Les Rosalines Press, Clovelly.
-- `mcphee2016b`: McPhee, B. W.; Mannion, P. D.; de Klerk, W. J.; Choiniere, J. N. (2016). High diversity in the sauropod dinosaur fauna of the Lower Cretaceous Kirkwood Formation of South Africa: implications for the Jurassic-Cretaceous transition. *Cretaceous Research* 59: 228-248.
+- `mcphee2016b`: McPhee, B. W.; Mannion, P. D.; de Klerk, W. J.; Choiniere, J. N. (2016). High diversity in the sauropod dinosaur fauna of the Lower Cretaceous Kirkwood Formation of South Africa: implications for the Jurassic-Cretaceous transition. *Cretaceous Research* 59: 228-248. doi:10.1016/j.cretres.2015.11.006
 - `dingle1983a`: Dingle, R. V.; Siesser, W. G.; Newton, A. R. (1983). Mesozoic and Tertiary Geology of Southern Africa. Balkema, Rotterdam.
 - `galton1981a`: Galton, P. M.; Coombs, W. P. Jr. (1981). Paranthodon africanus (Broom) a stegosaurian dinosaur from the Lower Cretaceous of South Africa. *Geobios* 14(3): 299-309. doi:10.1016/S0016-6995(81)80177-5
 - `mcmillan1980a`: McMillan, I. K. (1980). The foraminifera of the latest Jurassic (Portlandian) Colchester Shale Member of the Uitenhage Trough, onshore Algoa Basin, South Africa. SOEKOR unpublished report.

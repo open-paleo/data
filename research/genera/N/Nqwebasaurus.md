@@ -22,7 +22,7 @@
 
 **Evidence.**
 - deklerk2000a, p. 325: "unnamed uppermost member (coarse red-brown mudstone paleosol facies) of the Lower Cretaceous Kirkwood Formation (Berriasian–Valanginian), Uitenhage Group".
-- mcphee2016b, accepted manuscript, section 1.1: in the Swartkops and Colchester members "No vertebrate fossils have been discovered", and "The remaining, stratigraphically higher sediments of the Kirkwood Formation have not been formally named, but they contain all of the vertebrate fossil material so far discovered."
+- mcphee2016b, p. 230, section 1.1: in the Swartkops and Colchester members "No vertebrate fossils have been discovered", and "The remaining, stratigraphically higher sediments of the Kirkwood Formation have not been formally named, but they contain all of the vertebrate fossil material so far discovered."
 - forster2023a, p. 1764: "The Kirkwood Fm is divided into the Bethelsdorp, Colchester, and Swartkops Members"; p. 1773, for *Iyuku*: "Kirkwood Formation, uppermost member, paleosol facies".
 
 **Ruled out.**
@@ -34,5 +34,5 @@
 
 - `deklerk2000a`: de Klerk, W. J.; Forster, C. A.; Sampson, S. D.; Chinsamy, A.; Ross, C. F. (2000). A new coelurosaurian dinosaur from the Early Cretaceous of South Africa. *Journal of Vertebrate Paleontology* 20(2): 324-332. doi:10.1671/0272-4634(2000)020[0324:ancdft]2.0.co;2
 - `choiniere2012a`: Choiniere, J.; Forster, C.; De Klerk, W. (2012). New information on Nqwebasaurus thwazi, a coelurosaurian theropod from the Early Cretaceous Kirkwood Formation in South Africa. *Journal of African Earth Sciences* 71-72: 1-17. doi:10.1016/j.jafrearsci.2012.05.005
-- `mcphee2016b`: McPhee, B. W.; Mannion, P. D.; de Klerk, W. J.; Choiniere, J. N. (2016). High diversity in the sauropod dinosaur fauna of the Lower Cretaceous Kirkwood Formation of South Africa: implications for the Jurassic-Cretaceous transition. *Cretaceous Research* 59: 228-248.
+- `mcphee2016b`: McPhee, B. W.; Mannion, P. D.; de Klerk, W. J.; Choiniere, J. N. (2016). High diversity in the sauropod dinosaur fauna of the Lower Cretaceous Kirkwood Formation of South Africa: implications for the Jurassic-Cretaceous transition. *Cretaceous Research* 59: 228-248. doi:10.1016/j.cretres.2015.11.006
 - `forster2023a`: Forster, C. A.; de Klerk, W. J.; Poole, K. E.; Chinsamy-Turan, A.; Roberts, E. M.; Ross, C. F. (2023). Iyuku raathi, a new iguanodontian dinosaur from the Early Cretaceous Kirkwood Formation, South Africa. *The Anatomical Record* 306(7): 1762-1803. doi:10.1002/ar.25038
