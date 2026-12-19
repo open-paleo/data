@@ -125,7 +125,7 @@ taken from the literature rather than from a taxobox.
   first printed, peer-reviewed paper that publishes it (Brusatte and Sereno
   2008 for Carcharodontosauridae).
 
-Genus and species authorities (`erected_in`, `erected_as` and `described_in`), and the taxon a synonym is listed on, are set out in [`rules/taxa.md`](rules/taxa.md#authorities).
+Genus and species authorities (`erected_in`, `erected_as` and `described_in`) are set out in [`rules/taxa.md`](rules/taxa.md#authorities), and the taxon a synonym is listed on in its [Synonyms](rules/taxa.md#synonyms) section.
 
 ## Neutrality and Good Faith
 

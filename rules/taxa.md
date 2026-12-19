@@ -88,10 +88,27 @@ Species authorities follow the zoological code: a species keeps the author and y
 
 Synonyms are listed on the taxon they sink into.
 
-- **A genus name goes in the genus's `synonyms`; a species name goes in its species' `synonyms`.** *Sterrholophus* is listed for the genus *Triceratops*, and *Telmatosaurus dolloi* for the species *Orthomerus dolloi*, even if the genus has only one species.
-  - A synonym's `name` is the name alone; the author and year go in `reason`.
+- **A genus name goes in the genus's `synonyms`; a species name goes in its species' `synonyms`.** This holds even if the genus has only one species.
+  - For example, *Sterrholophus* is listed for the genus *Triceratops*, and *Telmatosaurus dolloi* for the species *Orthomerus dolloi*.
+  - A species name never goes in a genus's `synonyms`, even when the genus it was named in is sunk. The rules below decide where it goes.
+- **A synonym's `name` is the name alone.** Its `reason` names who erected the name and who sank or replaced it, each with a year.
+  - For example, *Stygimoloch* on *Pachycephalosaurus*: "Erected by Galton and Sues (1983) for Stygimoloch spinifer. Horner and Goodwin (2009) treat its specimens as subadults of Pachycephalosaurus."
+- **A sunk genus brings its type species.** When a genus is listed in another genus's `synonyms`, its type species is listed in the `synonyms` of the species it sinks into.
+  - For example, *Becklespinax* on *Altispinax* brings *Acrocanthosaurus altispinax* on *A. dunkeri*, and *Ammosaurus* on *Anchisaurus* brings *Anchisaurus major* on *A. polyzelus*.
+  - When the sunk genus was erected for the valid species itself, its type species is another combination of that species, typed `reassigned`. For example, *Torilion dawsoni* on *Barilium dawsoni*.
+- **A doubted sinking is listed, typed `possible subjective`.** This applies when a species name is sunk into a species the record holds, other work doubts the referral, and the weight of opinion doesn't keep the name as a valid taxon of its own (see [Status](#status)). The name is listed under that species, with both readings in its `reason`.
+  - For example, *Teyuwasu barberenai* on *Staurikosaurus pricei*, *Hongshanosaurus houi* on *Psittacosaurus lujiatunensis* and *Diracodon laticeps* on *Stegosaurus stenops*.
+- **A species that the weight of opinion doesn't sink into a held species is not a synonym.** It gets a species block of its own in the genus it was named in, as a nomen dubium, or a genus record of its own when that genus isn't held. A nomen nudum follows [Status](#status) instead.
+  - For example, *Euskelosaurus africanus* and *Hypsirhophus seeleyanus* have species blocks, and *Rhodanosaurus* and *Longosaurus* have records, each with its type species a nomen dubium.
+  - A referral to a genus doesn't place a species in one of its species. For example, van Heerden (1979) refers *Orosaurus capensis* to *Euskelosaurus* without sinking it into *E. browni*.
+  - A synonym entry listed in the wrong place is removed in the same commit that adds the block or record, so the name is never missing from the dataset.
+- **A type species replaced by an ICZN Opinion stays a species of its genus.** Unless the Opinion suppresses the name, it keeps a species block of its own and is not a synonym of the new type species. A name the Commission suppresses is listed as `nomen rejectum`.
+  - For example, Opinions 1947 and 2320 set aside the type fixations of *Iguanodon* and *Stegosaurus* without suppressing *I. anglicus* or *S. armatus*. *Tylosteus*, which the Commission rejected, is listed on *Pachycephalosaurus*.
 - **`synonyms` lists names that sink into this taxon, never the reverse.** A paper that sinks this taxon into another is evidence for its `status` and `dispute`.
-- **The original combination goes in `erected_as`, not in `synonyms`.** A species named in another genus records that binomial once, in `erected_as`. Any other combination the species has carried is a species synonym typed `reassigned`: *Hanssuesia sternbergi*, named as *Troodon sternbergi*, lists only *Stegoceras sternbergi*.
+- **The original combination goes in `erected_as`, not in `synonyms`.** A species named in another genus records that binomial once, in `erected_as`. Any other combination the species has carried is a species synonym typed `reassigned`.
+  - For example, *Hanssuesia sternbergi*, named as *Troodon sternbergi*, lists only *Stegoceras sternbergi*.
+  - A sunk species' other combinations in use are listed beside it under the valid species, typed `reassigned`. For example, *Gryposaurus incurvimanus* is listed beside *Kritosaurus incurvimanus* on *Gryposaurus notabilis*, and *Ammosaurus major* beside *Anchisaurus major* on *A. polyzelus*.
+  - A combination of a species held elsewhere is listed on that species. For example, *Euskelosaurus capensis* is listed on *Orosaurus capensis*, not on *Euskelosaurus*.
 
 ## Diagnosis
 
