@@ -7,7 +7,7 @@
 **Conclusion.** A non-hadrosauroid member of Styracosterna, as its describers identify it. No phylogenetic analysis has included it; the placement rests on comparison of the hind limb and the astragalus. No later work has disputed it. Governs `parent: Styracosterna` on [*Riabininohadros weberae*](../../../genera/R/Riabininohadros.yml).
 
 **Evidence.**
-- lopatin2018a: "its phylogenetic position is determined as Styracosterna indet."; "a non-hadrosauroid representative of the clade Styracosterna".
+- lopatin2018a, p. 206: the holotype "is referred to as Styracosterna indet."; p. 208: "a non-hadrosauroid representative of the clade Styracosterna".
 - averianov2019a, p. 398: "its phylogenetic position can be defined as Styracosterna indet."; in the metatarsals "Riabininohadros is closest to the iguanodontid Hypselospinus fittoni".
 - lopatin2020a, p. 321: "Riabininohadros is interpreted as a non-hadrosauroid representative of the clade Styracosterna, which is included in Ankylopollexia (Averianov and Lopatin, 2019)".
 
