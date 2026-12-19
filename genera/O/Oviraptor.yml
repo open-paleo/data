@@ -39,10 +39,10 @@ identifiers:
     id: "47458589"
 synonyms:
   - name: Fenestrosaurus
-    type: junior subjective
-    reason: Osborn previously reported the taxon as 'Fenestrosaurus philoceratops';
-      the designation was later discredited and the specimen is referable to
-      Oviraptor.
+    type: nomen nudum
+    reason: Printed by Osborn (1924) in a popular magazine article on the Third
+      Asiatic Expedition, for remains found on a nest of dinosaur eggs.
+      Olshevsky (1991) lists it as a nomen nudum in the synonymy of Oviraptor.
 species:
   - name: Oviraptor philoceratops
     etymology: "From Ancient Greek 'philos' meaning 'lover of' and 'keratops'
@@ -84,6 +84,12 @@ species:
         partial frontals and parietals, braincase, quadrates, pterygoids, and
         jugals.
       completeness: partial
+    synonyms:
+      - name: Fenestrosaurus philoceratops
+        type: nomen nudum
+        reason: Printed by Osborn (1924) in a popular magazine article, for a
+          small birdlike dinosaur found on a nest of dinosaur eggs. Olshevsky
+          (1991) lists it as a nomen nudum under O. philoceratops.
     erected_in: osborn1924b
     described_in: clark2002a
 notable_specimens:
@@ -111,3 +117,9 @@ references:
   - id: barsbold1981a
   - id: norell2018a
     notes: Source of the hip height estimate, and the appearance features.
+  - id: osborn1924c
+    notes: Prints Fenestrosaurus and Fenestrosaurus philoceratops in a popular
+      account of the Third Asiatic Expedition's finds.
+  - id: olshevsky1991a
+    notes: Lists Fenestrosaurus and Fenestrosaurus philoceratops as nomina nuda
+      under Oviraptor and O. philoceratops.
