@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-19T04:53:40.910Z
+  built_at: 2026-12-19T10:27:50.631Z
   clade_count: 187
-  commit: 9aea6f199e978dafb0665c618e914b02e3e92605
+  commit: 542c068da3824bcdcc34dea35dd89f43738e50d9
   genus_count: 1436
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.10
-  version: 2026.12.19
+  version: 2026.12.19.2
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -7122,7 +7122,7 @@ clades:
       - id: díezdíaz2018a
         authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
         year: 2018
-        title: The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France. New material, phylogenetic affinities, and palaeobiogeographical implications
+        title: "The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France: New material, phylogenetic affinities, and palaeobiogeographical implications"
         journal: Cretaceous Research
         volume: "91"
         pages: 429-456
@@ -18929,16 +18929,17 @@ genera:
           institution: Muséum d'Histoire Naturelle de Marrakech
           material: Partial left maxilla with teeth, fragments of right maxilla, partial left dentary
           completeness: fragmentary
-        authors: Longrich, N. R.; Suberbiola, X. P.; Pyron, R. A.; Jalil, N. E.
+        authors: Longrich, N. R.; Pereda-Suberbiola, X.; Pyron, R. A.; Jalil, N. E.
         described: 2021
     references:
       - id: longrich2021a
-        authors: Longrich, N. R.; Suberbiola, X. P.; Pyron, R. A.; Jalil, N. E.
+        authors: Longrich, N. R.; Pereda-Suberbiola, X.; Pyron, R. A.; Jalil, N. E.
         year: 2021
         title: "The first duckbill dinosaur (Hadrosauridae: Lambeosaurinae) from Africa and the role of oceanic dispersal in dinosaur biogeography"
         journal: Cretaceous Research
         publisher: Elsevier BV
         volume: "120"
+        article_number: "104678"
         doi: 10.1016/j.cretres.2020.104678
       - id: jones2026a
         authors: Jones, B.
@@ -18971,7 +18972,7 @@ genera:
       - Hadrosauromorpha
       - Hadrosauridae
       - Lambeosaurinae
-    authors: Longrich, N. R.; Suberbiola, X. P.; Pyron, R. A.; Jalil, N. E.
+    authors: Longrich, N. R.; Pereda-Suberbiola, X.; Pyron, R. A.; Jalil, N. E.
     described: 2021
     description: Ajnabia is a genus of lambeosaurine ornithopod dinosaur named by Longrich and colleagues in 2021. It lived during the Maastrichtian stage of the Late Cretaceous in what is now Morocco, in the Phosphates of the Oulad Abdoun Basin. Its only species is Ajnabia odysseus. It was described from a partial left maxilla with teeth, fragments of right maxilla, partial left dentary. Ajnabia was a facultatively bipedal herbivore estimated at about 3.5 meters long.
   Akainacephalus:
@@ -21050,6 +21051,7 @@ genera:
         publisher: Elsevier BV
         volume: "59"
         pages: 228-248
+        doi: 10.1016/j.cretres.2015.11.006
         notes: Assigns the holotype to the Kirkwood Formation, which Broom (1904) names only as Cretaceous beds.
     taxonomy:
       - Life
@@ -23255,6 +23257,8 @@ genera:
         title: Reappraisal of the Early Cretaceous sauropod dinosaur Amargatitanis macni (Apesteguía, 2007), from northwestern Patagonia, Argentina
         journal: Cretaceous Research
         publisher: Elsevier BV
+        volume: "64"
+        pages: 79-87
         doi: 10.1016/j.cretres.2016.04.002
         notes: Redefines the holotype as MACN PV N53 and places it in the Puesto Antigual Member.
       - id: jones2026b
@@ -28447,13 +28451,13 @@ genera:
           hip_height_m:
             min: 1.6
             max: 1.6
-        erected_in: prieto-márquez2020a
+        erected_in: prieto-márquez2019b
         authors: Prieto-Márquez, A.; Wagner, J. R.; Lehman, T.
-        described: 2020
+        described: 2019
     references:
-      - id: prieto-márquez2020a
+      - id: prieto-márquez2019b
         authors: Prieto-Márquez, A.; Wagner, J. R.; Lehman, T.
-        year: 2020
+        year: 2019
         title: An unusual 'shovel-billed' dinosaur with trophic specializations from the early Campanian of Trans-Pecos Texas, and the ancestral hadrosaurian crest
         journal: Journal of Systematic Palaeontology
         publisher: Informa UK Limited
@@ -28492,8 +28496,8 @@ genera:
       - Hadrosauromorpha
       - Hadrosauridae
     authors: Prieto-Márquez, A.; Wagner, J. R.; Lehman, T.
-    described: 2020
-    description: Aquilarhinus (meaning "eagle snout") is a genus of hadrosaurid ornithopod dinosaur named by Prieto-Márquez and colleagues in 2020. It lived during the Campanian stage of the Late Cretaceous in what is now the United States, in the Aguja Formation. Its only species is Aquilarhinus palimentus. Aquilarhinus was a facultatively bipedal herbivore estimated at about 4.9 meters long.
+    described: 2019
+    description: Aquilarhinus (meaning "eagle snout") is a genus of hadrosaurid ornithopod dinosaur named by Prieto-Márquez and colleagues in 2019. It lived during the Campanian stage of the Late Cretaceous in what is now the United States, in the Aguja Formation. Its only species is Aquilarhinus palimentus. Aquilarhinus was a facultatively bipedal herbivore estimated at about 4.9 meters long.
   Aquilops:
     genus: Aquilops
     parent: Neoceratopsia
@@ -33625,7 +33629,7 @@ genera:
       - id: díezdíaz2018a
         authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
         year: 2018
-        title: The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France. New material, phylogenetic affinities, and palaeobiogeographical implications
+        title: "The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France: New material, phylogenetic affinities, and palaeobiogeographical implications"
         journal: Cretaceous Research
         volume: "91"
         pages: 429-456
@@ -55597,7 +55601,7 @@ genera:
         authors: Dowling, D. B.
         year: 1917
         title: The Southern Plains of Alberta
-        journal: Geological Survey of Canada Memoir
+        series: Geological Survey of Canada Memoir
         publisher: Government Printing Bureau, Ottawa
         volume: "93"
         pages: 200 pp
@@ -82954,7 +82958,7 @@ genera:
       - id: díezdíaz2018a
         authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
         year: 2018
-        title: The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France. New material, phylogenetic affinities, and palaeobiogeographical implications
+        title: "The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France: New material, phylogenetic affinities, and palaeobiogeographical implications"
         journal: Cretaceous Research
         volume: "91"
         pages: 429-456
@@ -99810,6 +99814,8 @@ genera:
         year: 2026
         title: Fruit-eating adaptations in a Late Cretaceous oviraptorosaur (Theropoda)
         journal: Nature Communications
+        volume: "17"
+        article_number: "11549"
         doi: 10.1038/s41467-026-78343-w
     taxonomy:
       - Life
@@ -104601,6 +104607,7 @@ genera:
         journal: Cretaceous Research
         publisher: Elsevier BV
         volume: "108"
+        article_number: "104357"
         doi: 10.1016/j.cretres.2019.104357
     taxonomy:
       - Life
@@ -114156,9 +114163,9 @@ genera:
         pages: 607-619
         doi: 10.1080/08912963.2012.671311
         notes: Source of the holotype's nickname, Isauria.
-      - id: prieto-márquez2020a
+      - id: prieto-márquez2019b
         authors: Prieto-Márquez, A.; Wagner, J. R.; Lehman, T.
-        year: 2020
+        year: 2019
         title: An unusual 'shovel-billed' dinosaur with trophic specializations from the early Campanian of Trans-Pecos Texas, and the ancestral hadrosaurian crest
         journal: Journal of Systematic Palaeontology
         publisher: Informa UK Limited
@@ -118813,7 +118820,7 @@ genera:
       - id: díezdíaz2018a
         authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
         year: 2018
-        title: The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France. New material, phylogenetic affinities, and palaeobiogeographical implications
+        title: "The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France: New material, phylogenetic affinities, and palaeobiogeographical implications"
         journal: Cretaceous Research
         volume: "91"
         pages: 429-456
@@ -126553,7 +126560,7 @@ genera:
       - id: díezdíaz2018a
         authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
         year: 2018
-        title: The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France. New material, phylogenetic affinities, and palaeobiogeographical implications
+        title: "The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France: New material, phylogenetic affinities, and palaeobiogeographical implications"
         journal: Cretaceous Research
         volume: "91"
         pages: 429-456
@@ -147527,7 +147534,7 @@ genera:
       - id: díezdíaz2018a
         authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
         year: 2018
-        title: The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France. New material, phylogenetic affinities, and palaeobiogeographical implications
+        title: "The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France: New material, phylogenetic affinities, and palaeobiogeographical implications"
         journal: Cretaceous Research
         volume: "91"
         pages: 429-456
@@ -161800,7 +161807,7 @@ genera:
       - id: díezdíaz2018a
         authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
         year: 2018
-        title: The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France. New material, phylogenetic affinities, and palaeobiogeographical implications
+        title: "The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France: New material, phylogenetic affinities, and palaeobiogeographical implications"
         journal: Cretaceous Research
         volume: "91"
         pages: 429-456
@@ -180415,11 +180422,11 @@ genera:
           material: One tooth, three dorsal vertebrae with ribs, three sacral fragments, five caudal centra, two caudal vertebral spines, one chevron, humerus, radius, ulna, two ilia, two ischia, pubis fragment, femur
           completeness: partial
           notes: The teeth belong to the holotype but were never given a sub-number; the describing paper cites them under the bare accession lot MNS 2001/122, which also covers material of other taxa from the same quarry, so they have no individual numbers of their own.
-        authors: Royo-Torres, R.; Fuentes, C.; Meijide, M.; Meijide Fuentes, F.; Meijide Fuentes, M.
+        authors: Royo-Torres, R.; Fuentes, C.; Meijide, M.; Meijide-Fuentes, F.; Meijide-Fuentes, M.
         described: 2017
     references:
       - id: royo-torres2017a
-        authors: Royo-Torres, R.; Fuentes, C.; Meijide, M.; Meijide Fuentes, F.; Meijide Fuentes, M.
+        authors: Royo-Torres, R.; Fuentes, C.; Meijide, M.; Meijide-Fuentes, F.; Meijide-Fuentes, M.
         year: 2017
         title: A new Brachiosauridae Sauropod dinosaur from the lower Cretaceous of Europe (Soria Province, Spain)
         journal: Cretaceous Research
@@ -180458,7 +180465,7 @@ genera:
       - Camarasauromorpha
       - Titanosauriformes
       - Brachiosauridae
-    authors: Royo-Torres, R.; Fuentes, C.; Meijide, M.; Meijide Fuentes, F.; Meijide Fuentes, M.
+    authors: Royo-Torres, R.; Fuentes, C.; Meijide, M.; Meijide-Fuentes, F.; Meijide-Fuentes, M.
     described: 2017
     description: Soriatitan is a genus of brachiosaurid sauropod dinosaur named by Royo-Torres and colleagues in 2017. It lived during the Hauterivian to Barremian stages of the Early Cretaceous in what is now Spain, in the Golmayo Formation. Its only species is Soriatitan golmayensis. Soriatitan was a quadrupedal herbivore estimated at 13 to 14 meters long.
   Spectrovenator:
@@ -184423,7 +184430,7 @@ genera:
           country: FR
           region: Hérault
           locality: L'Olivet Quarry, Villeveyrac
-          notes: No lithostratigraphic unit has been published for this species. Garcia and Pereda Suberbiola (2003) give the type horizon as lignite-bearing gray clays of the lower Campanian, using the Provencal continental stage name Fuvelian in scare quotes; that is a chronostratigraphic label borrowed from a basin some 200 km east.
+          notes: No lithostratigraphic unit has been published for this species. Garcia and Pereda-Suberbiola (2003) give the type horizon as lignite-bearing gray clays of the lower Campanian, using the Provencal continental stage name Fuvelian in scare quotes; that is a chronostratigraphic label borrowed from a basin some 200 km east.
           region_code: FR-34
           paleocoordinates:
             latitude: 32.5357
@@ -210922,6 +210929,7 @@ genera:
         journal: Cretaceous Research
         publisher: Elsevier BV
         volume: "108"
+        article_number: "104345"
         doi: 10.1016/j.cretres.2019.104345
       - id: jones2026b
         authors: Jones, B.
@@ -218006,9 +218014,9 @@ stratigraphy:
         doi: 10.1016/j.palaeo.2022.110876
         notes: |
           Dates the member under its earlier informal name, comparing the Last Chance Creek Member fauna of the Wahweap Formation with that of the "early Campanian Lower Shale Member of the Aguja Formation".
-      - id: prieto-márquez2020a
+      - id: prieto-márquez2019b
         authors: Prieto-Márquez, A.; Wagner, J. R.; Lehman, T.
-        year: 2020
+        year: 2019
         title: An unusual 'shovel-billed' dinosaur with trophic specializations from the early Campanian of Trans-Pecos Texas, and the ancestral hadrosaurian crest
         journal: Journal of Systematic Palaeontology
         publisher: Informa UK Limited
@@ -218363,9 +218371,9 @@ stratigraphy:
         doi: 10.1130/GES02662.1
         notes: |
           The formation preserves deposits that "accumulated along the western shoreline of the Cretaceous Western Interior Seaway in the Big Bend region of Texas during Campanian time", but the post-pyroclastic interval in the uppermost Alto Shale, recording "renewed sedimentation at the end of Aguja deposition", "likely extends into early Maastrichtian time".
-      - id: prieto-márquez2020a
+      - id: prieto-márquez2019b
         authors: Prieto-Márquez, A.; Wagner, J. R.; Lehman, T.
-        year: 2020
+        year: 2019
         title: An unusual 'shovel-billed' dinosaur with trophic specializations from the early Campanian of Trans-Pecos Texas, and the ancestral hadrosaurian crest
         journal: Journal of Systematic Palaeontology
         publisher: Informa UK Limited
@@ -219156,9 +219164,9 @@ stratigraphy:
         publisher: Cambridge University Press, Cambridge
         pages: 344-383
         doi: 10.1017/CBO9780511536045.020
-      - id: prieto-márquez2020a
+      - id: prieto-márquez2019b
         authors: Prieto-Márquez, A.; Wagner, J. R.; Lehman, T.
-        year: 2020
+        year: 2019
         title: An unusual 'shovel-billed' dinosaur with trophic specializations from the early Campanian of Trans-Pecos Texas, and the ancestral hadrosaurian crest
         journal: Journal of Systematic Palaeontology
         publisher: Informa UK Limited
@@ -219905,7 +219913,7 @@ stratigraphy:
       - id: díezdíaz2018a
         authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
         year: 2018
-        title: The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France. New material, phylogenetic affinities, and palaeobiogeographical implications
+        title: "The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France: New material, phylogenetic affinities, and palaeobiogeographical implications"
         journal: Cretaceous Research
         volume: "91"
         pages: 429-456
@@ -221730,6 +221738,78 @@ stratigraphy:
         doi: 10.1006/cres.1994.1022
         notes: |
           Raises the Belly River to group rank in the southern Alberta Foothills, between the Pakowki and the Bearpaw, and divides it into the Connelly Creek, Lundbreck and Drywood Creek formations; dates the clastic wedge between about 83 and 75 Ma, Campanian.
+      - id: eberth2024a
+        authors: Eberth, D. A.
+        year: 2024
+        title: "Stratigraphic architecture of the Belly River Group (Campanian, Cretaceous) in the plains of southern Alberta: Revisions and updates to an existing model and implications for correlating dinosaur-rich strata"
+        journal: PLOS ONE
+        volume: "19"
+        issue: "1"
+        pages: e0292318
+        doi: 10.1371/journal.pone.0292318
+        notes: |
+          Gives the group as deposited "from ~81 Ma to ~74 Ma during the mid-to-late Campanian".
+      - id: hamblin1997a
+        authors: Hamblin, A. P.
+        year: 1997
+        title: Stratigraphic architecture of the Oldman Formation, Belly River Group, surface and subsurface of southern Alberta
+        journal: Bulletin of Canadian Petroleum Geology
+        volume: "45"
+        issue: "2"
+        pages: 155-177
+        doi: 10.35767/gscpgbull.45.2.155
+        notes: |
+          Gives the group a "middle-to-late Late Campanian age", with deposition over about 5 Ma, 75 to 80 Ma, citing others for both.
+      - id: ramezani2022a
+        authors: Ramezani, J.; Beveridge, T. L.; Rogers, R. R.; Eberth, D. A.; Roberts, E. M.
+        year: 2022
+        title: Calibrating the zenith of dinosaur diversity in the Campanian of the Western Interior Basin by CA-ID-TIMS U-Pb geochronology
+        journal: Scientific Reports
+        publisher: Springer Science and Business Media LLC
+        volume: "12"
+        issue: "1"
+        pages: "16026"
+        doi: 10.1038/s41598-022-19896-w
+        notes: |
+          Dates five bentonites through the exposed upper part of the group at Dinosaur Provincial Park by U–Pb on zircon, from 76.718 ± 0.020 Ma in the Oldman to 74.289 ± 0.014 Ma in the basal Bearpaw.
+      - id: stott1963a
+        authors: Stott, D. F.
+        year: 1963
+        title: The Cretaceous Alberta Group and equivalent rocks, Rocky Mountain Foothills, Alberta
+        series: Geological Survey of Canada Memoir
+        publisher: Queen's Printer and Controller of Stationery, Ottawa
+        volume: "317"
+        pages: 306 pp.
+        notes: |
+          Counts the Chungo beds in the Belly River formation of the Foothills and gives the retreat recorded by the Hanson and Chungo members a late Santonian start. Jerzykiewicz and Norris (1994) place the Chungo in the Alberta Group, so the Santonian adds no stage.
+      - id: lerbekmo1989a
+        authors: Lerbekmo, J. F.
+        year: 1989
+        title: The stratigraphic position of the 33-33r (Campanian) polarity chron boundary in southeastern Alberta
+        journal: Bulletin of Canadian Petroleum Geology
+        volume: "37"
+        issue: "1"
+        pages: 43-47
+        notes: |
+          Gives "upper Campanian and lower Maastrichtian" for 500 m of polarity zone 33, of which about 180 m of Belly River is the lowest part, under the Bearpaw and the lower Horseshoe Canyon. The Maastrichtian is not given to the group.
+      - id: maleev1954b
+        authors: Maleev, E. A.
+        year: 1954
+        title: Pantsyrnye dinozavry verkhnego mela Mongolii [Armored dinosaurs of the Upper Cretaceous of Mongolia]
+        journal: Trudy Paleontologicheskogo Instituta Akademii Nauk SSSR
+        volume: "48"
+        pages: 142-170
+        notes: |
+          Sets "the Belly River Formation in the USA" beside the middle Cenomanian in a correlation of the Shiregin Gashun horizon of Mongolia, with no evidence for the Belly River's age.
+      - id: riabinin1930a
+        authors: Riabinin, A. N.
+        year: 1930
+        title: Mandschurosaurus amurensis nov. gen. nov. sp., verkhnemelovoy dinozavr s. r. Amura [Mandschurosaurus amurensis nov. gen, nov. sp., a hadrosaurian dinosaur from the Upper Cretaceous of the Amur River]
+        journal: Monografii Russkogo Paleontologicheskogo Obshchestva
+        volume: "2"
+        pages: 1-36
+        notes: |
+          Takes from a correlation table by Matthew that the Belly River is "the top of the Senonian".
   Bisbee:
     rank: group
     description: The Bisbee Group is a group in Arizona, United States, dated to the Kimmeridgian to Cenomanian stages of the Late Jurassic, the Early Cretaceous and the Late Cretaceous. It includes the Turney Ranch Formation. The dinosaur Sonorasaurus is known from it.
@@ -225994,12 +226074,13 @@ stratigraphy:
         notes: |
           Dates the upper part to the final million years of the Maastrichtian and the lower part, from its shark fauna, to the late but not latest Maastrichtian, separated by "≥1 Ma".
       - id: longrich2021a
-        authors: Longrich, N. R.; Suberbiola, X. P.; Pyron, R. A.; Jalil, N. E.
+        authors: Longrich, N. R.; Pereda-Suberbiola, X.; Pyron, R. A.; Jalil, N. E.
         year: 2021
         title: "The first duckbill dinosaur (Hadrosauridae: Lambeosaurinae) from Africa and the role of oceanic dispersal in dinosaur biogeography"
         journal: Cretaceous Research
         publisher: Elsevier BV
         volume: "120"
+        article_number: "104678"
         doi: 10.1016/j.cretres.2020.104678
         notes: |
           Dates the upper part: "Upper Couche III is late Maastrichtian based on selachian biostratigraphy (Noubhani and Cappetta, 1997); carbon and oxygen isotope chemostratigraphy constrain it to the final ~1 Ma of the Cretaceous (Kocsis et al., 2014)."
@@ -227386,6 +227467,40 @@ stratigraphy:
         doi: 10.1080/02724634.2013.746229
         notes: |
           The uppermost formation of the Belly River Group, transgressive and overlain by the Bearpaw. Its lower part at Dinosaur Provincial Park is time-equivalent to the upper Oldman at Milk River, across a disconformity that is "time transgressive from north to south". Measures no date on the formation.
+      - id: ramezani2022a
+        authors: Ramezani, J.; Beveridge, T. L.; Rogers, R. R.; Eberth, D. A.; Roberts, E. M.
+        year: 2022
+        title: Calibrating the zenith of dinosaur diversity in the Campanian of the Western Interior Basin by CA-ID-TIMS U-Pb geochronology
+        journal: Scientific Reports
+        publisher: Springer Science and Business Media LLC
+        volume: "12"
+        issue: "1"
+        pages: "16026"
+        doi: 10.1038/s41598-022-19896-w
+        notes: |
+          Dates three bentonites in the formation at Dinosaur Provincial Park by U–Pb on zircon, at 76.354 ± 0.057, 75.639 ± 0.025 and 75.017 ± 0.020 Ma; the age model places its base at 76.470 Ma and its top at 74.44 Ma.
+      - id: eberth2023a
+        authors: Eberth, D. A.; Evans, D. C.; Ramezani, J.; Kamo, S. L.; Brown, C. M.; Currie, P. J.; Braman, D. R.
+        year: 2023
+        title: Calibrating geologic strata, dinosaurs, and other fossils at Dinosaur Provincial Park (Alberta, Canada) using a new CA-ID-TIMS U–Pb geochronology
+        journal: Canadian Journal of Earth Sciences
+        publisher: Canadian Science Publishing
+        volume: "60"
+        issue: "12"
+        pages: 1627-1646
+        doi: 10.1139/cjes-2023-0037
+        notes: |
+          Adds a second U–Pb age for the Plateau Tuff, 75.666 ± 0.026 Ma, and reports from a personal communication that the base of the formation near Onefour is younger than at the Park.
+      - id: thomas1990a
+        authors: Thomas, R. G.; Eberth, D. A.; Deino, A. L.; Robinson, D.
+        year: 1990
+        title: Composition, radioisotopic ages, and potential significance of an altered volcanic ash (bentonite) from the Upper Cretaceous Judith River Formation, Dinosaur Provincial Park, southern Alberta, Canada
+        journal: Cretaceous Research
+        volume: "11"
+        pages: 125-162
+        doi: 10.1016/S0195-6671(05)80030-8
+        notes: |
+          Dates the Plateau Tuff at the Park to 76.11 ± 0.22 Ma by ⁴⁰Ar/³⁹Ar on sanidine, in beds it calls Judith River Formation, before the Dinosaur Park was named.
   Djadokhta:
     rank: formation
     variants:
@@ -229253,21 +229368,28 @@ stratigraphy:
         pages: 174-200
         doi: 10.1139/e93-016
         notes: |
-          Dates it with the Milk River as "the early to middle Campanian Milk River and Foremost formations", citing Leckie (1989) and Ogunyomi and Hills (1977) for northeastward sediment transport in their nonmarine portions.
-      - id: leckie1989a
-        authors: Leckie, D. A.
+          Dates it with the Milk River as "the early to middle Campanian Milk River and Foremost formations".
+      - id: lerbekmo1989a
+        authors: Lerbekmo, J. F.
         year: 1989
-        title: "Upper Zuni Sequence: Upper Cretaceous to Lower Tertiary"
-        book: Western Canada sedimentary basin
-        publisher: Canadian Society of Petroleum Geologists, Calgary
-        pages: 269-284
-      - id: ogunyomi1977a
-        authors: Ogunyomi, O.; Hills, L. V.
-        year: 1977
-        title: Depositional environments, Foremost Formation (Late Cretaceous), Milk River area, southern Alberta
+        title: The stratigraphic position of the 33-33r (Campanian) polarity chron boundary in southeastern Alberta
         journal: Bulletin of Canadian Petroleum Geology
-        volume: "25"
-        pages: 929-968
+        volume: "37"
+        issue: "1"
+        pages: 43-47
+        notes: |
+          Finds the boundary between polarity chrons 33r and 33 about 7 m above the base of the formation at Miners Coulee, and calls the Foremost and Pakowki strata studied middle to lower Campanian.
+      - id: thompson2021a
+        authors: Thompson, M. G. W.; Bedek, F. V.; Schröder-Adams, C.; Evans, D. C.; Ryan, M. J.
+        year: 2021
+        title: The oldest occurrence of brachylophosaurin hadrosaurids in Canada
+        journal: Canadian Journal of Earth Sciences
+        publisher: Canadian Science Publishing
+        volume: "58"
+        pages: 993-1004
+        doi: 10.1139/cjes-2020-0007
+        notes: |
+          Gives the formation as early Campanian in one place and as middle Campanian, about 79.5 Ma after Eberth (2005), in another.
   Forest Marble:
     rank: formation
     parent: Great Oolite
@@ -230371,7 +230493,7 @@ stratigraphy:
       to_ma: 121.4
     references:
       - id: royo-torres2017a
-        authors: Royo-Torres, R.; Fuentes, C.; Meijide, M.; Meijide Fuentes, F.; Meijide Fuentes, M.
+        authors: Royo-Torres, R.; Fuentes, C.; Meijide, M.; Meijide-Fuentes, F.; Meijide-Fuentes, M.
         year: 2017
         title: A new Brachiosauridae Sauropod dinosaur from the lower Cretaceous of Europe (Soria Province, Spain)
         journal: Cretaceous Research
@@ -235406,6 +235528,7 @@ stratigraphy:
         publisher: Elsevier BV
         volume: "59"
         pages: 228-248
+        doi: 10.1016/j.cretres.2015.11.006
         notes: |
           Gives "Kirkwood Formation (lowermost Cretaceous, ?Berriasian–Hauterivian)", hedging the older end, and concludes that the fossiliferous sections "most reasonably date" to "the early Early Cretaceous". Reports that "Early research suggested that the basal-most deposits of the Kirkwood Formation were perhaps Late Jurassic in age".
       - id: galton1981a
@@ -236523,7 +236646,7 @@ stratigraphy:
         pages: 548-589
         doi: 10.1080/08912963.2024.2318406
         notes: |
-          Tabulates "cf. Heterodontosaurus sp. | Argentina | Laguna Colorada Formation | Sinemurian" beside a citation of Baez and Marsicano (2001), whose title places that find in the Upper Triassic.
+          Tabulates "cf. Heterodontosaurus sp. | Argentina | Laguna Colorada Formation | Sinemurian" beside a citation of Báez and Marsicano (2001), whose title places that find in the Upper Triassic.
       - id: pol2021a
         authors: Pol, D.; Mancuso, A. C.; Smith, R. M. H.; Marsicano, C. A.; Ramezani, J.; Cerda, I. A.; Otero, A.; Fernandez, V.
         year: 2021
@@ -236546,12 +236669,13 @@ stratigraphy:
         doi: 10.1016/B978-0-12-824360-2.00026-7
         notes: |
           Puts the base of the Pliensbachian at 192.9 Ma, against 190.8 Ma in GTS2012.
-      - id: baez2001a
-        authors: Baez, A.; Marsicano, C.
+      - id: báez2001a
+        authors: Báez, A. M.; Marsicano, C. A.
         year: 2001
-        title: A heterodontosaur ornithischian dinosaur from the Upper Triassic of Patagonia
+        title: A heterodontosaurid ornithischian dinosaur from the Upper Triassic of Patagonia
         journal: Ameghiniana
         volume: "38"
+        issue: "3"
         pages: 271-279
   Lakota:
     rank: formation
@@ -242441,9 +242565,9 @@ stratigraphy:
         doi: 10.1371/journal.pone.0079420
         notes: |
           Cites the same work for the formation, placing it in the Mesaverde Group of Utah at upper Campanian.
-      - id: prieto-márquez2020a
+      - id: prieto-márquez2019b
         authors: Prieto-Márquez, A.; Wagner, J. R.; Lehman, T.
-        year: 2020
+        year: 2019
         title: An unusual 'shovel-billed' dinosaur with trophic specializations from the early Campanian of Trans-Pecos Texas, and the ancestral hadrosaurian crest
         journal: Journal of Systematic Palaeontology
         publisher: Informa UK Limited
@@ -242986,7 +243110,7 @@ stratigraphy:
         authors: Dowling, D. B.
         year: 1917
         title: The Southern Plains of Alberta
-        journal: Geological Survey of Canada Memoir
+        series: Geological Survey of Canada Memoir
         publisher: Government Printing Bureau, Ottawa
         volume: "93"
         pages: 200 pp
@@ -243016,6 +243140,105 @@ stratigraphy:
         doi: 10.1139/e93-016
         notes: |
           Source of the lithology.
+      - id: russell1940a
+        authors: Russell, L. S.; Landes, R. W.
+        year: 1940
+        title: Geology of the southern Alberta plains
+        series: Geological Survey of Canada Memoir
+        publisher: J. O. Patenaude, Printer to the King's Most Excellent Majesty, Ottawa
+        volume: "221"
+        pages: 223 pp.
+        notes: |
+          Proposes the name Oldman formation in place of "Pale beds" for the upper division of Dawson's Belly River series, with the type section on the Oldman River.
+      - id: ramezani2022a
+        authors: Ramezani, J.; Beveridge, T. L.; Rogers, R. R.; Eberth, D. A.; Roberts, E. M.
+        year: 2022
+        title: Calibrating the zenith of dinosaur diversity in the Campanian of the Western Interior Basin by CA-ID-TIMS U-Pb geochronology
+        journal: Scientific Reports
+        publisher: Springer Science and Business Media LLC
+        volume: "12"
+        issue: "1"
+        pages: "16026"
+        doi: 10.1038/s41598-022-19896-w
+        notes: |
+          Dates the Fieldstation tuff, 5.5 m below the top of the formation at Dinosaur Provincial Park, to 76.718 ± 0.020 Ma by U–Pb on zircon; the age model puts the contact with the Dinosaur Park at 76.470 Ma.
+      - id: eberth2023a
+        authors: Eberth, D. A.; Evans, D. C.; Ramezani, J.; Kamo, S. L.; Brown, C. M.; Currie, P. J.; Braman, D. R.
+        year: 2023
+        title: Calibrating geologic strata, dinosaurs, and other fossils at Dinosaur Provincial Park (Alberta, Canada) using a new CA-ID-TIMS U–Pb geochronology
+        journal: Canadian Journal of Earth Sciences
+        publisher: Canadian Science Publishing
+        volume: "60"
+        issue: "12"
+        pages: 1627-1646
+        doi: 10.1139/cjes-2023-0037
+        notes: |
+          Places the Oldman–Dinosaur Park contact at the Park at 76.470 Ma, and reports from a personal communication that the base of the Dinosaur Park near Onefour is younger than at the Park.
+      - id: evans2015a
+        authors: Evans, D. C.; Ryan, M. J.
+        year: 2015
+        title: "Cranial Anatomy of Wendiceratops pinhornensis gen. et sp. nov., a Centrosaurine Ceratopsid (Dinosauria: Ornithischia) from the Oldman Formation (Campanian), Alberta, Canada, and the Evolution of Ceratopsid Nasal Ornamentation"
+        journal: PLOS ONE
+        publisher: Public Library of Science (PLoS)
+        volume: "10"
+        issue: "7"
+        pages: e0130007
+        doi: 10.1371/journal.pone.0130007
+        notes: |
+          Gives the lower part of the formation as "middle Campanian, approximately 78-79 Ma".
+      - id: hamblin1997a
+        authors: Hamblin, A. P.
+        year: 1997
+        title: Stratigraphic architecture of the Oldman Formation, Belly River Group, surface and subsurface of southern Alberta
+        journal: Bulletin of Canadian Petroleum Geology
+        volume: "45"
+        issue: "2"
+        pages: 155-177
+        doi: 10.35767/gscpgbull.45.2.155
+        notes: |
+          Deposition "may have spanned about 1-2 M.Y. during the latest Campanian".
+      - id: thompson2021a
+        authors: Thompson, M. G. W.; Bedek, F. V.; Schröder-Adams, C.; Evans, D. C.; Ryan, M. J.
+        year: 2021
+        title: The oldest occurrence of brachylophosaurin hadrosaurids in Canada
+        journal: Canadian Journal of Earth Sciences
+        publisher: Canadian Science Publishing
+        volume: "58"
+        pages: 993-1004
+        doi: 10.1139/cjes-2020-0007
+        notes: |
+          Calls the Oldman and Foremost "lower Campanian terrestrial deposits".
+      - id: rogers2023a
+        authors: Rogers, R. R.; Eberth, D. A.; Ramezani, J.
+        year: 2023
+        title: 'The "Judith River–Belly River problem" revisited (Montana-Alberta-Saskatchewan): New perspectives on the correlation of Campanian dinosaur-bearing strata based on a revised stratigraphic model updated with CA-ID-TIMS U-Pb geochronology'
+        journal: Geological Society of America Bulletin
+        volume: "136"
+        issue: 3-4
+        pages: 1221-1237
+        doi: 10.1130/b36999.1
+        notes: |
+          Finds the discontinuity at the top of the formation "far less diachronous than previously surmised".
+      - id: eberth2024a
+        authors: Eberth, D. A.
+        year: 2024
+        title: "Stratigraphic architecture of the Belly River Group (Campanian, Cretaceous) in the plains of southern Alberta: Revisions and updates to an existing model and implications for correlating dinosaur-rich strata"
+        journal: PLOS ONE
+        volume: "19"
+        issue: "1"
+        pages: e0292318
+        doi: 10.1371/journal.pone.0292318
+        notes: |
+          Finds the Oldman–Dinosaur Park contact south of Township 12 "neither continuous nor isochronous" with the discontinuity mapped farther north.
+      - id: lillegraven1986a
+        authors: Lillegraven, J. A.; McKenna, M. C.
+        year: 1986
+        title: Fossil mammals from the "Mesaverde" Formation (Late Cretaceous, Judithian) of the Bighorn and Wind River Basins, Wyoming, with definitions of Late Cretaceous North American land-mammal "ages"
+        journal: American Museum Novitates
+        volume: "2840"
+        pages: 1-68
+        notes: |
+          The Oldman, Judith River and "Mesaverde" mammal assemblages "could represent the late Campanian, early Maastrichtian, or both"; a possibility for three units at once, written before the Dinosaur Park was separated from the Oldman, so it adds no stage.
   On Gong:
     rank: formation
     lithology: deep red sandstone and claystone, with lenses of coarse gravel
@@ -245907,6 +246130,8 @@ stratigraphy:
         title: Reappraisal of the Early Cretaceous sauropod dinosaur Amargatitanis macni (Apesteguía, 2007), from northwestern Patagonia, Argentina
         journal: Cretaceous Research
         publisher: Elsevier BV
+        volume: "64"
+        pages: 79-87
         doi: 10.1016/j.cretres.2016.04.002
         notes: |
           Gives "Puesto Antigual Member of the La Amarga Formation, Barremian, Lower Cretaceous".
@@ -247253,6 +247478,7 @@ stratigraphy:
         journal: Cretaceous Research
         publisher: Elsevier BV
         volume: "108"
+        article_number: "104345"
         doi: 10.1016/j.cretres.2019.104345
         notes: |
           Describes Yamanasaurus from "rocks of the Río Playas Formation, which is regarded as Campanian-Maastrichtian in age", in the Alamor-Lancones Basin of southern Ecuador.
@@ -251753,9 +251979,10 @@ stratigraphy:
       - id: davis2005a
         authors: Davis, G. A.
         year: 2005
-        title: 'The Late Jurassic "Tuchengzi/Hongcheng" formation of the Yanshan fold thrust belt: an analysis'
+        title: 'The Late Jurassic "Tuchengzi/Houcheng" Formation of the Yanshan fold-thrust belt: an analysis'
         journal: Earth Science Frontiers
         volume: "12"
+        issue: "4"
         pages: 331-345
   Tidwell:
     rank: member
