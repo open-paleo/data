@@ -1,5 +1,24 @@
 # *Stegosaurus*
 
+## Is *Stegotitanus* a synonym of *Stegosaurus*, and of what kind?
+
+*2026-12-18*
+
+**Conclusion.** An informal name. Paul (2024) prints the species entry as "*"stegotitanus" ungulatus*", the genus in quotation marks and lower case, with the note "Was in *Stegosaurus*", and gives no diagnosis of a genus. The book presents most of its taxonomy as not a formal proposal and its species characteristics as not technical diagnoses. No work read adopts the genus, so *S. ungulatus* stays in *Stegosaurus*. *Stegotitanus* is listed in the genus's `synonyms` and *Stegotitanus ungulatus* in those of *S. ungulatus*, both typed `informal`. Governs `synonyms` on [*Stegosaurus*](../../../genera/S/Stegosaurus.yml) and on *Stegosaurus ungulatus*.
+
+**Evidence.**
+- paul2024a, p. 274: "*"stegotitanus" ungulatus*"; "**NOTES** Was in *Stegosaurus*. Earlier species of genus may have been present in middle Morrison."
+- paul2024a, p. 62, figure: "*Stegotitanus*, 4 t".
+- paul2024a, p. 76: "Most of the phylogeny and taxonomy offered here is not a formal proposal, but a few new group labels were found necessary and are coined and defined here for future use by others if it proves efficacious."
+- paul2024a, p. 78: "The particular anatomical characteristics that distinguish the species are listed, but these too are for purposes of general identification by putative dinosaur watchers, not for technical species diagnoses."
+
+**Ruled out.**
+- *S. ungulatus in a genus of its own.* A single field-guide entry that no work read adopts.
+- *A nomen nudum.* No work read gives the name that status.
+- *Stegotitanus ungulatus as a `reassigned` combination.* The genus is printed as a label in quotation marks, not as a name the species was moved into.
+
+**Open.** Nothing.
+
 ## Why does *Stegosaurus armatus* have its own species block, and what does it carry?
 
 *2026-12-10*
@@ -81,6 +100,7 @@
 
 ## References
 
+- `paul2024a`: Paul, G. S. (2024). The Princeton Field Guide to Dinosaurs (3rd ed.). Princeton University Press.
 - `marsh1877a`: Marsh, O. C. (1877). A new order of extinct Reptilia (Stegosauria) from the Jurassic of the Rocky Mountains. *American Journal of Science* s3-14(84): 513-514. doi:10.2475/ajs.s3-14.84.513
 - `gilmore1914b`: Gilmore, C. W. (1914). Osteology of the armored Dinosauria in the United States National Museum, with special reference to the genus Stegosaurus. *United States National Museum Bulletin* 89: 1-143.
 - `galton2010a`: Galton, P. M. (2010). Species of plated dinosaur Stegosaurus (Morrison Formation, Late Jurassic) of western USA: new type species designation needed. *Swiss Journal of Geosciences* 103(2): 187-198. doi:10.1007/s00015-010-0022-4
