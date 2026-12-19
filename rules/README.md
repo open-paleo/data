@@ -7,6 +7,7 @@ The files in this folder outline the rules we use to make sure we always arrive 
 | The age of a rock unit or a species | [ages.md](ages.md) |
 | The etymology or pronunciation of a genus or species | [names.md](names.md) |
 | When a genus or species is added or revised; its status, authority, synonyms, diagnosis, specimens, references, diet, locomotion or integument | [taxa.md](taxa.md) |
+| An entry in the reference store, its key and year, or a citation in prose | [references.md](references.md) |
 | How far you can rely on a thesis, a personal communication, a reference work, an edited book or a misprint | [evidence.md](evidence.md) |
 | Anything else | [CONTRIBUTING.md](../CONTRIBUTING.md) and [research/methods.md](../research/methods.md). We're moving those rules here one subject at a time. |
 

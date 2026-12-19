@@ -1,5 +1,20 @@
 # *Jingiella*
 
+## Do ZooBank identifiers for the names, with none for the work, make the addendum's online release count?
+
+*2026-12-18*
+
+**Conclusion.** Yes. This settles the question the 2026-12-04 entry left open. Article 8.5.3 of the Code requires a work issued electronically to "contain evidence in the work itself that such registration has occurred", and the examples under that article accept "the registration number assigned to the work or to a new name or nomenclatural act introduced in the work". The addendum prints an identifier for the genus name, so the name dates from the online release of April 2024 and not from the issue labeled 2025. The Code was read in its online edition, in the text as amended in 2012. Governs the genus-level `erected_in: ren2024b` on [*Jingiella dongxingensis*](../../../genera/J/Jingiella.yml), and the year of the [addendum](../../../references/r/ren2024b.yml).
+
+**Evidence.**
+- ren2024b, p. 153: "The LSID for the genus is urn:lsid:zoobank.org:act:23360967-7D16-4A16-ABB1-E8D18D47948B".
+- ren2024b, p. 153: "Published online 15 Apr 2024".
+
+**Ruled out.**
+- *2025, on the ground that the addendum prints no identifier for the work and no sentence that the work is registered.* The examples under Article 8.5.3 accept an identifier for a new name or act as well as one for the work.
+
+**Open.** The registrations were not confirmed in ZooBank's own records.
+
 ## Which paper is the authority for the species, and which for the genus?
 
 *2026-12-04*
@@ -21,5 +36,5 @@
 
 ## References
 
-- `ren2024a`: Ren, X. X.; Wang, X. R.; Ji, Y. N.; Guo, Z.; Ji, Q. (2024). The first mamenchisaurid from the Upper Jurassic Dongxing Formation of Guangxi, southernmost China. *Historical Biology* 37(3): 465-478. doi:10.1080/08912963.2024.2309287
 - `ren2024b`: Ren, X. X.; Wang, X. R.; Ji, Y. N.; Guo, Z.; Ji, Q. (2024). Addendum. *Historical Biology* 37(1): 153. doi:10.1080/08912963.2024.2325806
+- `ren2024a`: Ren, X. X.; Wang, X. R.; Ji, Y. N.; Guo, Z.; Ji, Q. (2024). The first mamenchisaurid from the Upper Jurassic Dongxing Formation of Guangxi, southernmost China. *Historical Biology* 37(3): 465-478. doi:10.1080/08912963.2024.2309287

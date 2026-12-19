@@ -34,7 +34,7 @@ It is asked without a context file.
 
 ## Corpus keys and store keys
 
-The corpus files a paper under the key it had when it was added. A paper with no store entry yet is filed under a key ending in z, y or x, which the store never uses. To find the corpus key for a store key, or for a paper not yet in the store, run `corpus lookup --doi` with its DOI, or `corpus lookup --reference` with its reference as printed. Read the paper under its corpus key. Cite it under its store key, minting a store entry under the next free letter where there is none (CONTRIBUTING, "Reference Keys and Years"). Never rename a corpus file: the corpus session renames its files when it picks up the rebuilt `references.bib`.
+The corpus files a paper under the key it had when it was added. A paper with no store entry yet is filed under a key ending in z, y or x, which the store never uses. To find the corpus key for a store key, or for a paper not yet in the store, run `corpus lookup --doi` with its DOI, or `corpus lookup --reference` with its reference as printed. Read the paper under its corpus key. Cite it under its store key, minting a store entry under the next free letter where there is none (`rules/references.md`, "Keys"). Never rename a corpus file: the corpus session renames its files when it picks up the rebuilt `references.bib`.
 
 ## Steps
 

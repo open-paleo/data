@@ -138,7 +138,7 @@ Defines all controlled vocabularies used across the dataset: taxonomic status va
 
 ### Reference store (`references/`)
 
-One YAML file per cited work, at `references/<letter>/<key>.yml`, holding its full bibliographic details. Records cite works by key with an `{id, notes?}` pointer, and the build inflates each pointer into a full reference block in the output. See [CONTRIBUTING.md](CONTRIBUTING.md#reference-keys-and-years) for how keys and years are assigned.
+One YAML file per cited work, at `references/<letter>/<key>.yml`, holding its full bibliographic details. Records cite works by key with an `{id, notes?}` pointer, and the build inflates each pointer into a full reference block in the output. See [rules/references.md](rules/references.md) for how keys and years are assigned.
 
 ### Stratigraphic registry (`stratigraphy/`)
 

@@ -27,7 +27,7 @@ An `etymology` gives what the naming paper prints about the name. It isn't our o
 - **Leave a gap where the paper leaves one.** If the paper doesn't explain part of the name, don't explain it for them.
   - Example: the paper doesn't explain why *Shaochilong* has "Shao" where the Mandarin word for shark is *shā*, so the record is silent on it.
 - **If the naming paper gives no etymology,** you can give one from a later published work, and cite that work. If no published work gives one, leave the field out.
-- An `etymology` is editorial prose, so the style rules in [CONTRIBUTING.md](../CONTRIBUTING.md) apply to it: American English, and the citation form for a paper named in prose.
+- An `etymology` is editorial prose, so the style rules for prose apply to it: American English ([CONTRIBUTING.md](../CONTRIBUTING.md#contribution-quality-standards)), and the citation form for a paper named in prose ([references.md](references.md#citations-in-editorial-prose)).
 - Add each source word you quote to `dictionaries/etymology-roots.txt`, spelled as the paper spells it, so the spellcheck accepts it. Remove a word from that file when no record quotes it any longer.
 
 ## Pronunciation

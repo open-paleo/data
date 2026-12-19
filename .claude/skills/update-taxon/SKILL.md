@@ -27,7 +27,7 @@ Tell the user what the paper is, from its title and abstract, and which values i
 
 ## Step 2 — The paper
 
-1. **Find it in the corpus.** Run `corpus lookup --doi <DOI>`, or `corpus lookup --reference "<citation>"` for a paper with no DOI. A paper with no store entry yet has a corpus key ending in z, y or x. It is read under that key and cited under a new store key with the next free letter (CONTRIBUTING, "Reference Keys and Years").
+1. **Find it in the corpus.** Run `corpus lookup --doi <DOI>`, or `corpus lookup --reference "<citation>"` for a paper with no DOI. A paper with no store entry yet has a corpus key ending in z, y or x. It is read under that key and cited under a new store key with the next free letter (`rules/references.md`, "Keys").
 2. **Check it is the paper.** Run `corpus find --names names.json --keys keys.txt --only-cited`, with the genus, the species and any earlier combination in `names.json`. A paper that never prints the name has landed under the wrong key: stop and ask.
 3. **Supplements.** Run `corpus supplements --key <corpus key>`. A redescription often gives its measurements or specimen list in a supplement.
 4. **Gate.** If the corpus doesn't hold the paper, or a supplement the paper relies on, give the user the full reference and ask whether it can be obtained. Wait until the user says intake is done.

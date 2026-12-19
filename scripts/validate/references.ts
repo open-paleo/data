@@ -822,7 +822,7 @@ export function checkReferenceKeyDisambiguation(context: ValidationContext): voi
  *
  * Reference key year — an entry carries one year, the year the work
  * first became available, and its key and `year` field both give it
- * (CONTRIBUTING, "Reference Keys and Years").
+ * (rules/references.md, "Years").
  *
  * @param context - The loaded data the checks read.
  */
@@ -852,7 +852,7 @@ export function checkReferenceKeyYear(context: ValidationContext): void
  *
  * Chapter without a journal — a chapter names its volume in `book`; a
  * numbered series the volume belongs to goes in `series`, never `journal`
- * (CONTRIBUTING, "Books, Chapters and Series").
+ * (rules/references.md, "Books, chapters and series").
  *
  * @param context - The loaded data the checks read.
  */
