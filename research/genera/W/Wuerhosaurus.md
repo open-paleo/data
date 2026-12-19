@@ -34,7 +34,7 @@
 
 ## References
 
-- `dong1973a`: Dong, Z. (1973). [Dinosaurs from Wuerho]. *Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang.  Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica* 11: 45-52.
+- `dong1973a`: Dong, Z. (1973). [Dinosaurs from Wuerho]. In *Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang*, pp. 45-52. *Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica* 11.
 - `maidment2008a`: Maidment, S. C. R.; Norman, D. B.; Barrett, P. M.; Upchurch, P. (2008). Systematics and phylogeny of Stegosauria (Dinosauria: Ornithischia). *Journal of Systematic Palaeontology* 6(4): 367-407. doi:10.1017/S1477201908002459
 - `sánchez-fenollosa2025a`: Sánchez-Fenollosa, S.; Cobos, A. (2025). New insights into the phylogeny and skull evolution of stegosaurian dinosaurs: an extraordinary cranium from the European Late Jurassic (Dinosauria: Stegosauria). *Vertebrate Zoology* 75: 165-189. doi:10.3897/vz.75.e146618
 - `tong2021a`: Tong, H.; Chanthasit, P.; Naksri, W.; Ditbanjong, P.; Suteethorn, S.; Buffetaut, E.; Suteethorn, V.; Wongko, K.; Deesri, U.; Claude, J. (2021). Yakemys multiporcata n. g. n. sp., a large macrobaenid turtle from the basal Cretaceous of Thailand, with a review of the turtle fauna from the Phu Kradung Formation and its stratigraphical implications. *Diversity* 13(12): 630. doi:10.3390/d13120630
