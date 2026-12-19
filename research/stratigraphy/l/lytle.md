@@ -28,6 +28,6 @@
 
 ## Other references
 
-- `finlay1916a`: Finlay, G. L. (1916). Description of the Colorado Springs Quadrangle, Colorado.
+- `finlay1916a`: Finlay, G. L. (1916). Description of the Colorado Springs Quadrangle, Colorado. *U.S. Geological Survey Geologic Atlas, Folio* 203: 1-17.
 - `gustason1985a`: Gustason, E. R.; Kauffman, E. G. (1985). The Dakota Group and the Kiowa-Skull Creek cyclothem in the Cañon City-Pueblo area, Colorado. In *SEPM Field Trip Guidebook 4, 1985 Midyear Meeting, Golden, Colorado*, pp. 72-89.
 - `tschudy1984a`: Tschudy, R. H.; Tschudy, B. D.; Craig, L. C. (1984). Palynological evaluation of Cedar Mountain and Burro Canyon formations, Colorado Plateau. *United States Geological Survey Professional Paper* 1281.

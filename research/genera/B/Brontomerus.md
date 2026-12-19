@@ -21,5 +21,5 @@
 
 - `taylor2011a`: Taylor, M. P.; Wedel, M. J.; Cifelli, R. L. (2011). A New Sauropod Dinosaur from the Lower Cretaceous Cedar Mountain Formation, Utah, USA. *Acta Palaeontologica Polonica* 56(1): 75-98. doi:10.4202/app.2010.0073
 - `kirkland2016a`: Kirkland, J. I.; Suarez, M.; Suarez, C.; Hunt-Foster, R. (2016). The Lower Cretaceous in east-central Utah — the Cedar Mountain Formation and its bounding strata. *Geology of the Intermountain West* 3: 101-228. doi:10.31711/giw.v3.pp101-228
-- `kirkland2007a`: Kirkland, J. I.; Madsen, S. K. (2007). The Lower Cretaceous Cedar Mountain Formation, eastern Utah: the view up an always interesting learning curve. In *Field Guide to Geological Excursions in Southern Utah (Geological Society of America Rocky Mountain Section 2007 Annual Meeting)*, pp. 1-108.
+- `kirkland2007a`: Kirkland, J. I.; Madsen, S. K. (2007). The Lower Cretaceous Cedar Mountain Formation, eastern Utah: the view up an always interesting learning curve. In *Field Guide to Geological Excursions in Southern Utah (Geological Society of America Rocky Mountain Section 2007 Annual Meeting)*, pp. 1-108. *Utah Geological Association Publication* 35.
 - `d'emic2012b`: D'Emic, M. D. (2012). The early evolution of titanosauriform sauropod dinosaurs. *Zoological Journal of the Linnean Society* 166: 624-671. doi:10.1111/j.1096-3642.2012.00853.x

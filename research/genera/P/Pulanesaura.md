@@ -51,12 +51,12 @@
 
 ## References
 
-- `mcphee2015a`: McPhee, B. W.; Bonnan, M. F.; Yates, A. M.; Neveling, J.; Choiniere, J. N. (2015). A new basal sauropod from the pre-Toarcian Jurassic of South Africa: evidence of niche-partitioning at the sauropodomorph-sauropod boundary?. *Scientific Reports* 5(1). doi:10.1038/srep13224
+- `mcphee2015a`: McPhee, B. W.; Bonnan, M. F.; Yates, A. M.; Neveling, J.; Choiniere, J. N. (2015). A new basal sauropod from the pre-Toarcian Jurassic of South Africa: evidence of niche-partitioning at the sauropodomorph-sauropod boundary? *Scientific Reports* 5(1). doi:10.1038/srep13224
 - `yates2007a`: Yates, A. M. (2007). Solving a dinosaurian puzzle: the identity of Aliwalia rex Galton. *Historical Biology* 19(1): 93-123. doi:10.1080/08912960600866953
 - `mcphee2017a`: McPhee, B. W.; Choiniere, J. N. (2017). The osteology of Pulanesaura eocollum: implications for the inclusivity of Sauropoda (Dinosauria). *Zoological Journal of the Linnean Society*. doi:10.1093/zoolinnean/zlx074
 - `rauhut2020a`: Rauhut, O. W. M.; Holwerda, F. M.; Furrer, H. (2020). A derived sauropodiform dinosaur and other sauropodomorph material from the Late Triassic of Canton Schaffhausen, Switzerland. *Swiss Journal of Geosciences* 113(1). doi:10.1186/s00015-020-00360-8
 - `barrett2024b`: Barrett, P. M.; Choiniere, J. N. (2024). Melanorosaurus readi Haughton, 1924 (Dinosauria, Sauropodomorpha) from the Late Triassic of South Africa: osteology and designation of a lectotype. *Journal of Vertebrate Paleontology* 44(1): e2337802. doi:10.1080/02724634.2024.2337802
-- `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4
+- `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4
 - `rincón2022a`: Rincón, A. F.; Raad Pájaro, D. A.; Jiménez Velandia, H. F.; Ezcurra, M. D.; Wilson Mantilla, J. A. (2022). A sauropod from the Lower Jurassic La Quinta Formation (Dept. Cesar, Colombia) and the initial diversification of eusauropods at low latitudes. *Journal of Vertebrate Paleontology* 42(1). doi:10.1080/02724634.2021.2077112
 - `yates2011a`: Yates, A. M.; Bonnan, M. F.; Neveling, J. (2011). A new basal sauropodomorph dinosaur from the Early Jurassic of South Africa. *Journal of Vertebrate Paleontology* 31(3): 610-625. doi:10.1080/02724634.2011.560626
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.

@@ -21,4 +21,4 @@
 ## References
 
 - `martill2016a`: Martill, D. M.; Vidovic, S. U.; Howells, C.; Nudds, J. R. (2016). The Oldest Jurassic Dinosaur: A Basal Neotheropod from the Hettangian of Great Britain. *PLOS ONE* 11(1): e0145713. doi:10.1371/journal.pone.0145713
-- `simms2004d`: Simms, M. J. (2004). The Mendip and South Wales massifs. In *British Lower Jurassic Stratigraphy*, pp. 111-156. Joint Nature Conservation Committee, Peterborough.
+- `simms2004d`: Simms, M. J. (2004). The Mendip and South Wales massifs. In *British Lower Jurassic Stratigraphy*, pp. 111-156. *Geological Conservation Review Series* 30. Joint Nature Conservation Committee, Peterborough.

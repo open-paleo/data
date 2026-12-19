@@ -73,7 +73,7 @@
 ## References
 
 - `chen1983a`: Chen, P. J. (1983). A survey of the non-marine Cretaceous in China. *Cretaceous Research* 4: 123-143.
-- `zhang1996a`: Zhang, Z. Q.; Liu, M. W. (eds.) (1996). 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]. China University of Geosciences Press, Wuhan.
+- `zhang1996a`: Zhang, Z. Q.; Liu, M. W. (eds.) (1996). 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]. *全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]* 37. China University of Geosciences Press, Wuhan.
 - `xi2021a`: Xi, D. P.; Sun, L. X.; Qin, Z. H.; Li, G. B.; Li, G.; Wan, X. Q. (2021). Lithostratigraphic subdivision and correlation of the Cretaceous in China. *Journal of Stratigraphy* 45(3): 375-401. doi:10.19839/j.cnki.dcxzz.2021.0030
 - `xu2019a`: Xu, K. M.; Li, G.; Ning, Z. G.; Wang, Y. P.; Qin, J.; Zhang, F. Z.; Li, X. Z.; Zhu, X. Q. (2019). Field excursion introduction for IGCP 679 1st International Symposium: progress in Cretaceous geology in Shandong Province, China. *Open Journal of Geology* 9: 722-725. doi:10.4236/ojg.2019.910085
 - `hu2001a`: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S. (2001). Shantungosaurus giganteus. Geological Publishing House, Beijing.

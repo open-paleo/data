@@ -51,9 +51,9 @@
 ## References
 
 - `leanza1997a`: Leanza, H. A.; Hugo, C. A. (1997). Hoja Geológica 3969-III, Picún Leufú, provincias del Neuquén y Río Negro [Geological Sheet 3969-III, Picún Leufú, Neuquén and Río Negro provinces]. *Boletín del Instituto de Geología y Recursos Minerales, Servicio Geológico Minero Argentino* 218: 1-135.
-- `leanza2001a`: Leanza, H. A.; Hugo, C. A. (2001). Cretaceous red beds from southern Neuquén Basin (Argentina): age, distribution and stratigraphic discontinuities. In *VII International Symposium on Mesozoic Terrestrial Ecosystems*, pp. 117-122.
+- `leanza2001a`: Leanza, H. A.; Hugo, C. A. (2001). Cretaceous red beds from southern Neuquén Basin (Argentina): age, distribution and stratigraphic discontinuities. In *VII International Symposium on Mesozoic Terrestrial Ecosystems*, pp. 117-122. *Asociación Paleontológica Argentina, Publicación Especial* 7.
 - `salgado2004a`: Salgado, L.; Garrido, A.; Cocca, S. E.; Cocca, J. R. (2004). Lower Cretaceous rebbachisaurid sauropods from Cerro Aguada del León (Lohan Cura Formation), Neuquén Province, northwestern Patagonia, Argentina. *Journal of Vertebrate Paleontology* 24(4): 903-912. doi:10.1671/0272-4634(2004)024[0903:lcrsfc]2.0.co;2
-- `bonaparte1999c`: Bonaparte, J. F. (1999). An armoured sauropod from the Aptian of northern Patagonia, Argentina. In *Proceedings of the Second Gondwanan Dinosaur Symposium (Tomida, Y.; Rich, T. H.; Vickers-Rich, P., eds.)*, pp. 1-12.
+- `bonaparte1999c`: Bonaparte, J. F. (1999). An armoured sauropod from the Aptian of northern Patagonia, Argentina. In *Proceedings of the Second Gondwanan Dinosaur Symposium (Tomida, Y.; Rich, T. H.; Vickers-Rich, P., eds.)*, pp. 1-12. *National Science Museum Monographs* 15.
 - `martinelli2007b`: Martinelli, A. G.; Garrido, A. C.; Forasiepi, A. M.; Paz, E. R.; Gurovich, Y. (2007). Notes on fossil remains from the Early Cretaceous Lohan Cura Formation, Neuquén Province, Argentina. *Gondwana Research* 11(4): 537-552.
 
 ## Other references

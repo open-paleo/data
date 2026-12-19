@@ -40,7 +40,7 @@
 
 ## References
 
-- `norman2014b`: Norman, D. B. (2014). Iguanodonts from the Wealden of England: do they contribute to the discussion concerning hadrosaur origins?. In *Hadrosaurs*, pp. 10-43. Indiana University Press, Bloomington.
+- `norman2014b`: Norman, D. B. (2014). Iguanodonts from the Wealden of England: do they contribute to the discussion concerning hadrosaur origins? In *Hadrosaurs*, pp. 10-43. Indiana University Press, Bloomington.
 - `norman2004a`: Norman, D. B. (2004). Basal Iguanodontia. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 413-437. University of California Press, Berkeley.
 - `prieto-márquez2010c`: Prieto-Márquez, A. (2010). Global phylogeny of Hadrosauridae (Dinosauria: Ornithopoda) using parsimony and Bayesian methods. *Zoological Journal of the Linnean Society* 159(2): 435-502. doi:10.1111/j.1096-3642.2009.00617.x
 - `xing2014a`: Xing, H.; Wang, D.; Han, F.; Sullivan, C.; Ma, Q.; He, Y.; Hone, D. W. E.; Yan, R.; Du, F.; Xu, X. (2014). A New Basal Hadrosauroid Dinosaur (Dinosauria: Ornithopoda) with Transitional Features from the Late Cretaceous of Henan Province, China. *PLoS ONE* 9(6): e98821. doi:10.1371/journal.pone.0098821

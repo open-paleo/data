@@ -36,7 +36,7 @@
 
 ## References
 
-- `motta2016a`: Motta, M. J.; Aranciaga Rolando, A. M.; Rozadilla, S.; Agnolín, F. L.; Chimento, N. R.; Brissón Egli, F.; Novas, F. E. (2016). New theropod fauna from the Upper Cretaceous (Huincul Formation) of northwestern Patagonia, Argentina. In *Cretaceous Period: Biotic Diversity and Biogeography*, pp. 231-253. New Mexico Museum of Natural History and Science.
+- `motta2016a`: Motta, M. J.; Aranciaga Rolando, A. M.; Rozadilla, S.; Agnolín, F. L.; Chimento, N. R.; Brissón Egli, F.; Novas, F. E. (2016). New theropod fauna from the Upper Cretaceous (Huincul Formation) of northwestern Patagonia, Argentina. In *Cretaceous Period: Biotic Diversity and Biogeography*, pp. 231-253. *New Mexico Museum of Natural History and Science Bulletin* 71. New Mexico Museum of Natural History and Science.
 - `motta2020a`: Motta, M. J.; Agnolín, F. L.; Brissón Egli, F.; Novas, F. E. (2020). New theropod dinosaur from the Upper Cretaceous of Patagonia sheds light on the paravian radiation in Gondwana. *The Science of Nature* 107(3). doi:10.1007/s00114-020-01682-1
 - `apesteguía2016a`: Apesteguía, S.; Smith, N. D.; Juárez Valieri, R. D.; Makovicky, P. J. (2016). An Unusual New Theropod with a Didactyl Manus from the Upper Cretaceous of Patagonia, Argentina. *PLOS ONE* 11(7): e0157793. doi:10.1371/journal.pone.0157793
 - `cerroni2020a`: Cerroni, M. A.; Motta, M. J.; Agnolín, F. L.; Aranciaga Rolando, A. M.; Brissón Egli, F.; Novas, F. E. (2020). A new abelisaurid from the Huincul Formation (Cenomanian-Turonian; Upper Cretaceous) of Río Negro province, Argentina. *Journal of South American Earth Sciences* 98. doi:10.1016/j.jsames.2019.102445

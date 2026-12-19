@@ -35,7 +35,7 @@
 
 ## References
 
-- `czerkas2002a`: Czerkas, S. A.; Yuan, C. (2002). An arboreal maniraptoran from northeastern China. In *Feathered Dinosaurs and the Origin of Flight*, pp. 63-95. The Dinosaur Museum, Blanding, UT.
+- `czerkas2002a`: Czerkas, S. A.; Yuan, C. (2002). An arboreal maniraptoran from northeastern China. In *Feathered Dinosaurs and the Origin of Flight*, pp. 63-95. *The Dinosaur Museum Journal* 1. The Dinosaur Museum, Blanding, UT.
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.
 - `zhang2002a`: Zhang, F.; Zhou, Z.; Xu, X.; Wang, X. (2002). A juvenile coelurosaurian theropod from China indicates arboreal habits. *Naturwissenschaften* 89(9): 394-398. doi:10.1007/s00114-002-0353-8
 - `agnolín2019a`: Agnolín, F. L.; Motta, M. J.; Brissón Egli, F.; Lo Coco, G.; Novas, F. E. (2019). Paravian Phylogeny and the Dinosaur-Bird Transition: An Overview. *Frontiers in Earth Science* 6: 252. doi:10.3389/feart.2018.00252

@@ -16,4 +16,4 @@
 
 ## References
 
-- `hunt1992a`: Hunt, A. P.; Lucas, S. G. (1992). Stratigraphy, paleontology and age of the Fruitland and Kirtland formations (Upper Cretaceous), San Juan Basin, New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 217-239.
+- `hunt1992a`: Hunt, A. P.; Lucas, S. G. (1992). Stratigraphy, paleontology and age of the Fruitland and Kirtland formations (Upper Cretaceous), San Juan Basin, New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 217-239. *New Mexico Geological Society Guidebook* 43.

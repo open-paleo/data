@@ -20,7 +20,7 @@
 ## References
 
 - `huene1929a`: Huene, F. V. (1929). Los saurisquios y ornitisquios del Cretáceo Argentino [The Saurischians and Ornithischians of the Argentine Cretaceous]. *Anales del Museo de La Plata, series 2* 3: 1-196.
-- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum* 111: 1-173.
+- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum*, new series, 111: 1-173.
 - `bonaparte1979c`: Bonaparte, J. F.; Gasparini, Z. (1979). Los saurópodos de los grupos Neuquén y Chubut, y sus relaciones cronológicas [The Sauropods of the Neuquén and Chubut Groups and their Chronological Relations]. *Actas del VII Congreso Geológico Argentino* 2: 393-406.
 - `martínez2016a`: Martínez, R. D. F.; Lamanna, M. C.; Novas, F. E.; Ridgely, R. C.; Casal, G. A.; Martínez, J. E.; Vita, J. R.; Witmer, L. M. (2016). A Basal Lithostrotian Titanosaur (Dinosauria: Sauropoda) with a Complete Skull: Implications for the Evolution and Paleobiology of Titanosauria. *PLOS ONE* 11(4): e0151661. doi:10.1371/journal.pone.0151661
 - `casal2015a`: Casal, G. A.; Allard, J. O.; Foix, N. (2015). Análisis estratigráfico y paleontológico del Cretácico Superior en la Cuenca del Golfo San Jorge: nueva unidad litoestratigráfica para el Grupo Chubut. *Revista de la Asociación Geológica Argentina* 72(1): 77-95.

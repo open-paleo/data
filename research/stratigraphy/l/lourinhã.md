@@ -56,7 +56,7 @@
 - `penadosreis1996a`: Pena dos Reis, R. P. B.; Dinis, J. L.; Proença Cunha, P.; Trincão, P. R. (1996). Upper Jurassic sedimentary infill and tectonics of the Lusitanian Basin (Western Portugal). *GeoResearch Forum* 1-2: 377-386.
 - `mateus2009b`: Mateus, O.; Milàn, J. (2009). A diverse Upper Jurassic dinosaur ichnofauna from central-west Portugal. *Lethaia* 43: 245-257. doi:10.1111/j.1502-3931.2009.00190.x
 - `mateus2017a`: Mateus, O.; Dinis, J.; Cunha, P. P. (2017). The Lourinhã Formation: the Upper Jurassic to lowermost Cretaceous of the Lusitanian Basin, Portugal - landscapes where dinosaurs walked. *Ciências da Terra - Earth Sciences Journal* 19(1): 75-97. doi:10.21695/cterra/esj.v19i1.355
-- `salminen2014a`: Salminen, J.; Dinis, J.; Mateus, O. (2014). Preliminary magnetostratigraphy for the Jurassic–Cretaceous transition in Porto da Calada, Portugal. In *STRATI 2013: First International Congress on Stratigraphy — At the Cutting Edge of Stratigraphy (Rocha, R.; Pais, J.; Kullberg, J. C.; Finney, S., eds.)*, pp. 873-877. doi:10.1007/978-3-319-04364-7_165
+- `salminen2014a`: Salminen, J.; Dinis, J.; Mateus, O. (2014). Preliminary magnetostratigraphy for the Jurassic–Cretaceous transition in Porto da Calada, Portugal. In *STRATI 2013: First International Congress on Stratigraphy — At the Cutting Edge of Stratigraphy (Rocha, R.; Pais, J.; Kullberg, J. C.; Finney, S., eds.)*, pp. 873-877. *Springer Geology*. doi:10.1007/978-3-319-04364-7_165
 
 ## Other references
 

@@ -48,8 +48,8 @@ Nothing.
 
 ## References
 
-- `forbes1966a`: Forbes, B. G. (1966). The geology of the Marree 1:250,000 map area. Geological Survey of South Australia, Adelaide.
-- `forbes1982a`: Forbes, B. G. (1982). Margin of the Eromanga Basin South Australia: a review. Department of Mines and Energy, South Australia.
+- `forbes1966a`: Forbes, B. G. (1966). The geology of the Marree 1:250,000 map area. *Geological Survey of South Australia Report of Investigations* 28, 47 pp. Geological Survey of South Australia, Adelaide.
+- `forbes1982a`: Forbes, B. G. (1982). Margin of the Eromanga Basin South Australia: a review. *Department of Mines and Energy South Australia Report Book* 82/92, 10 pp. Department of Mines and Energy, South Australia.
 - `alexander2007a`: Alexander, E. M.; Sansome, A.; Cotton, T. B. (2007). Lithostratigraphy and environments of deposition. In *Petroleum Geology of South Australia. Volume 2: Eromanga Basin, 2nd edition (Cotton, T. B.; Scardigno, M. F.; Hibburt, J. E., eds)*. Primary Industries and Resources South Australia.
 - `barrett2010b`: Barrett, P. M.; Kear, B. P.; Benson, R. B. J. (2010). Opalized archosaur remains from the Bulldog Shale (Aptian: Lower Cretaceous) of South Australia. *Alcheringa: An Australasian Journal of Palaeontology* 34(3): 293-301. doi:10.1080/03115511003664440
 - `burger1980a`: Burger, D. (1980). Palynological studies in the Lower Cretaceous of the Surat Basin, Australia. *Bureau of Mineral Resources, Geology and Geophysics, Australia, Bulletin* 189.

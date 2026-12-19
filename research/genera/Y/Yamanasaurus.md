@@ -34,5 +34,5 @@
 ## References
 
 - `apesteguía2020a`: Apesteguía, S.; Soto Luzuriaga, J. E.; Gallina, P. A.; Granda, J. T.; Guamán Jaramillo, G. A. (2020). The first dinosaur remains from the Cretaceous of Ecuador. *Cretaceous Research* 108: 104345. doi:10.1016/j.cretres.2019.104345
-- `santucci2022a`: Santucci, R. M.; Filippi, L. S. (2022). Last titans: Titanosaurs from the Campanian–Maastrichtian age. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 341-391. Springer International Publishing. doi:10.1007/978-3-030-95959-3_10
+- `santucci2022a`: Santucci, R. M.; Filippi, L. S. (2022). Last titans: Titanosaurs from the Campanian–Maastrichtian age. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 341-391. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_10
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.

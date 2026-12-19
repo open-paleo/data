@@ -20,7 +20,7 @@
 
 ## References
 
-- `watabe2011a`: Watabe, M.; Tsogtbaatar, K.; Sullivan, R. M. (2011). A new pachycephalosaurid from the Baynshire Formation (Cenomanian-late Santonian), Gobi Desert, Mongolia. In *Fossil Record 3*, pp. 489-497. New Mexico Museum of Natural History and Science.
+- `watabe2011a`: Watabe, M.; Tsogtbaatar, K.; Sullivan, R. M. (2011). A new pachycephalosaurid from the Baynshire Formation (Cenomanian-late Santonian), Gobi Desert, Mongolia. In *Fossil Record 3*, pp. 489-497. *New Mexico Museum of Natural History and Science Bulletin* 53. New Mexico Museum of Natural History and Science.
 - `schott2016a`: Schott, R. K.; Evans, D. C. (2016). Cranial variation and systematics of Foraminacephale brevis gen. nov. and the diversity of pachycephalosaurid dinosaurs (Ornithischia: Cerapoda) in the Belly River Group of Alberta, Canada. *Zoological Journal of the Linnean Society*. doi:10.1111/zoj.12465
 - `dyer2023a`: Dyer, A. D.; Powers, M. J.; Currie, P. J. (2023). Problematic putative pachycephalosaurids: synchrotron microCT imaging shines new light on the anatomy and taxonomic validity of Gravitholus albertae from the Belly River Group (Campanian) of Alberta, Canada. *Vertebrate Anatomy Morphology Palaeontology* 11: 1-33. doi:10.18435/vamp29388
 - `chinzorig2025a`: Chinzorig, T.; Takasaki, R.; Yoshida, J.; Tucker, R. T.; Buyantegsh, B.; Mainbayar, B.; Tsogtbaatar, K.; Zanno, L. E. (2025). A domed pachycephalosaur from the early Cretaceous of Mongolia. *Nature* 646(8087): 1138-1145. doi:10.1038/s41586-025-09213-6

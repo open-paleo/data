@@ -43,7 +43,7 @@
 - `martz2017a`: Martz, J. W.; Parker, W. G. (2017). Revised Formulation of the Late Triassic Land Vertebrate "Faunachrons" of Western North America: Recommendations for Codifying Nascent Systems of Vertebrate Biochronology. In *Terrestrial Depositional Systems*, pp. 39-125. doi:10.1016/B978-0-12-803243-5.00002-9
 - `ogg2020a`: Ogg, J. G.; Chen, Z. Q.; Orchard, M. J.; Jiang, H. S. (2020). The Triassic Period. In *Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)*, pp. 903-953. Elsevier, Amsterdam. doi:10.1016/B978-0-12-824360-2.00025-5
 - `hunt1998a`: Hunt, A. P.; Lucas, S. G.; Heckert, A. B.; Sullivan, R. M.; Lockley, M. G. (1998). Late Triassic dinosaurs from the western United States. *Geobios* 31(4): 511-531. doi:10.1016/s0016-6995(98)80123-x
-- `lucas1992a`: Lucas, S. G.; Hunt, A. P. (1992). Triassic stratigraphy and paleontology, Chama Basin and adjacent areas, north-central New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 151-172.
+- `lucas1992a`: Lucas, S. G.; Hunt, A. P. (1992). Triassic stratigraphy and paleontology, Chama Basin and adjacent areas, north-central New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 151-172. *New Mexico Geological Society Guidebook* 43.
 - `cather2013a`: Cather, S. M.; Zeigler, K. E.; Mack, G. H.; Kelley, S. A. (2013). Toward standardization of Phanerozoic stratigraphic nomenclature in New Mexico. *Rocky Mountain Geology* 48(2): 101-124. doi:10.2113/gsrocky.48.2.101
 
 ## Other references

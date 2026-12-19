@@ -34,5 +34,5 @@
 ## References
 
 - `chure2000a`: Chure, D. J. (2000). A new species of Allosaurus from the Morrison Formation of Dinosaur National Monument (UT-CO) and a revision of the theropod family Allosauridae. Doctoral thesis, Columbia University.
-- `yadagiri1982a`: Yadagiri, P. (1982). Osteological studies of a carnosaurian dinosaur from Lower Jurassic Kota Formation: Andhra Pradesh. Geological Survey of India, Regional Palaeontological Laboratories, Southern Region.
+- `yadagiri1982a`: Yadagiri, P. (1982). Osteological studies of a carnosaurian dinosaur from Lower Jurassic Kota Formation: Andhra Pradesh. *Progress Report for Field Season Programme 1981-82*: 1-6. Geological Survey of India, Regional Palaeontological Laboratories, Southern Region.
 - `ezcurra2020a`: Ezcurra, M. D.; Butler, R. J.; Maidment, S. C. R.; Sansom, I. J.; Meade, L. E.; Radley, J. D. (2020). A revision of the early neotheropod genus Sarcosaurus from the Early Jurassic (Hettangian-Sinemurian) of central England. *Zoological Journal of the Linnean Society* 191: 113-149. doi:10.1093/zoolinnean/zlaa054

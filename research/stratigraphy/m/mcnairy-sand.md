@@ -52,4 +52,4 @@
 
 - `stephenson1914a`: Stephenson, L. W. (1914). Cretaceous deposits of the eastern Gulf region and species of Exogyra from the eastern Gulf region and the Carolinas. *United States Geological Survey Professional Paper* 81. doi:10.3133/pp81
 - `stephenson1955a`: Stephenson, L. W. (1955). Owl Creek (Upper Cretaceous) fossils from Crowleys Ridge, southeastern Missouri. *United States Geological Survey Professional Paper* 274-E. doi:10.3133/pp274E
-- `grohskopf1955a`: Grohskopf, J. G. (1955). Subsurface geology of the Mississippi embayment of southeast Missouri.
+- `grohskopf1955a`: Grohskopf, J. G. (1955). Subsurface geology of the Mississippi embayment of southeast Missouri. *Missouri Geological Survey and Water Resources, 2nd series* 37, 133 pp.

@@ -18,5 +18,5 @@
 
 ## References
 
-- `yadagiri1987a`: Yadagiri, P.; Ayyasami, K. (1987). A carnosaurian dinosaur from the Kallamedu Formation (Maestrichtian horizon), Tamilnadu. In *Symposium on Three Decades of Development in Palaeontology and Stratigraphy in India. Volume 1: Precambrian to Mesozoic (Sastry, M. V. A.; Sastry, V. V.; Ramanujam, C. G. K.; Kapoor, H. M.; Jagannatha Rao, B. R.; Satsangi, P. P.; Mathur, U. B., eds.)*, pp. 523-528. Geological Society of India.
+- `yadagiri1987a`: Yadagiri, P.; Ayyasami, K. (1987). A carnosaurian dinosaur from the Kallamedu Formation (Maestrichtian horizon), Tamilnadu. In *Symposium on Three Decades of Development in Palaeontology and Stratigraphy in India. Volume 1: Precambrian to Mesozoic (Sastry, M. V. A.; Sastry, V. V.; Ramanujam, C. G. K.; Kapoor, H. M.; Jagannatha Rao, B. R.; Satsangi, P. P.; Mathur, U. B., eds.)*, pp. 523-528. *Geological Society of India Special Publication* 11(1). Geological Society of India.
 - `galton2017a`: Galton, P. M.; Ayyasami, K. (2017). Purported latest bone of a plated dinosaur (Ornithischia: Stegosauria), a "dermal plate" from the Maastrichtian (Upper Cretaceous) of southern India. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 285(1): 91-96. doi:10.1127/njgpa/2017/0671

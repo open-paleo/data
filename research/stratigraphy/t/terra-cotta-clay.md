@@ -68,14 +68,14 @@
 
 ## References
 
-- `weimer1984a`: Weimer, R. J. (1984). Relation of unconformities, tectonics, and sea-level changes, Cretaceous of Western Interior, U.S.A. In *Interregional Unconformities and Hydrocarbon Accumulation (Schlee, J. S., ed.)*, pp. 7-35. doi:10.1306/M36440C2
-- `hamilton1994a`: Hamilton, V. (1994). Sequence stratigraphy of Cretaceous Albian and Cenomanian strata in Kansas. In *Perspectives on the Eastern Margin of the Cretaceous Western Interior Basin (Shurr, G. W.; Ludvigson, G. A.; Hammond, R. H., eds.)*, pp. 79-96. doi:10.1130/SPE287-p79
+- `weimer1984a`: Weimer, R. J. (1984). Relation of unconformities, tectonics, and sea-level changes, Cretaceous of Western Interior, U.S.A. In *Interregional Unconformities and Hydrocarbon Accumulation (Schlee, J. S., ed.)*, pp. 7-35. *AAPG Memoir* 36. doi:10.1306/M36440C2
+- `hamilton1994a`: Hamilton, V. (1994). Sequence stratigraphy of Cretaceous Albian and Cenomanian strata in Kansas. In *Perspectives on the Eastern Margin of the Cretaceous Western Interior Basin (Shurr, G. W.; Ludvigson, G. A.; Hammond, R. H., eds.)*, pp. 79-96. *Geological Society of America Special Paper* 287. doi:10.1130/SPE287-p79
 - `ludvigson2010a`: Ludvigson, G. A.; Witzke, B. J.; Joeckel, R. M.; Ravn, R. L.; Phillips, P. L.; González, L. A.; Brenner, R. L. (2010). New insights on the sequence stratigraphic architecture of the Dakota Formation in Kansas–Nebraska–Iowa from a decade of sponsored research activity. *Current Research in Earth Sciences, Kansas Geological Survey Bulletin* 258(2): 1-35.
 - `brenner2000a`: Brenner, R. L.; Ludvigson, G. A.; Witzke, B. J.; Zawistoski, A. N.; Kvale, E. P.; Ravn, R. L.; Joeckel, R. M. (2000). Late Albian Kiowa–Skull Creek marine transgression, lower Dakota Formation, eastern margin of Western Interior Seaway, U.S.A. *Journal of Sedimentary Research* 70(4): 868-878.
-- `weimer1986a`: Weimer, R. J. (1986). Relationship of unconformities, tectonics, and sea level changes in the Cretaceous of the Western Interior, United States. In *Paleotectonics and Sedimentation in the Rocky Mountain Region, United States*, pp. 397-422. doi:10.1306/M41456C19
+- `weimer1986a`: Weimer, R. J. (1986). Relationship of unconformities, tectonics, and sea level changes in the Cretaceous of the Western Interior, United States. In *Paleotectonics and Sedimentation in the Rocky Mountain Region, United States*, pp. 397-422. *AAPG Memoir* 41. doi:10.1306/M41456C19
 - `eaton1960a`: Eaton, T. H., Jr. (1960). A new armored dinosaur from the Cretaceous of Kansas. *The University of Kansas Paleontological Contributions: Vertebrata* 8: 1-24.
-- `carpenter1998c`: Carpenter, K.; Kirkland, J. I. (1998). Review of Lower and Middle Cretaceous ankylosaurs from North America. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 249-270.
-- `carpenter1999a`: Carpenter, K.; Kirkland, J. I.; Burge, D.; Bird, J. (1999). Ankylosaurs (Dinosauria: Ornithischia) of the Cedar Mountain Formation, Utah, and their stratigraphic distribution. In *Vertebrate Paleontology in Utah (Gillette, D. D., ed.)*, pp. 243-251.
+- `carpenter1998c`: Carpenter, K.; Kirkland, J. I. (1998). Review of Lower and Middle Cretaceous ankylosaurs from North America. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 249-270. *New Mexico Museum of Natural History and Science Bulletin* 14.
+- `carpenter1999a`: Carpenter, K.; Kirkland, J. I.; Burge, D.; Bird, J. (1999). Ankylosaurs (Dinosauria: Ornithischia) of the Cedar Mountain Formation, Utah, and their stratigraphic distribution. In *Vertebrate Paleontology in Utah (Gillette, D. D., ed.)*, pp. 243-251. *Utah Geological Survey Miscellaneous Publication* 99-1.
 
 ## Other references
 

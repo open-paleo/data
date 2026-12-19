@@ -53,7 +53,7 @@
 ## References
 
 - `hendrickx2024a`: Hendrickx, C.; Cerroni, M. A.; Agnolín, F. L.; Catalano, S.; Ribeiro, C. F.; Delcourt, R. (2024). Osteology, relationship, and feeding ecology of the theropod dinosaur Noasaurus leali, from the Late Cretaceous of North-Western Argentina. *Zoological Journal of the Linnean Society* 202(4): zlae150. doi:10.1093/zoolinnean/zlae150
-- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum* 111: 1-173.
+- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum*, new series, 111: 1-173.
 - `marquillas2005a`: Marquillas, R. A.; del Papa, C.; Sabino, I. F. (2005). Sedimentary aspects and paleoenvironmental evolution of a rift basin: Salta Group (Cretaceous–Paleogene), northwestern Argentina. *International Journal of Earth Sciences* 94: 94-113. doi:10.1007/s00531-004-0443-2
 - `montano2022a`: Montano, D.; Gasparrini, M.; Rohais, S.; Albert, R.; Gerdes, A. (2022). Depositional age models in lacustrine systems from zircon and carbonate U-Pb geochronology. *Sedimentology* 69: 2507-2534. doi:10.1111/sed.13000
 

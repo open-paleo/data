@@ -93,7 +93,7 @@
 
 ## References
 
-- `kowallis2007a`: Kowallis, B. J.; Britt, B. B.; Greenhalgh, B. W.; Sprinkel, D. A. (2007). New U-Pb zircon ages from an ash bed in the Brushy Basin Member of the Morrison Formation near Hanksville, Utah. In *Central Utah: diverse geology of a dynamic landscape (Willis, G. C.; Hylland, M. D.; Clark, D. L.; Chidsey, T. C., Jr., eds.)*, pp. 75-80.
+- `kowallis2007a`: Kowallis, B. J.; Britt, B. B.; Greenhalgh, B. W.; Sprinkel, D. A. (2007). New U-Pb zircon ages from an ash bed in the Brushy Basin Member of the Morrison Formation near Hanksville, Utah. In *Central Utah: diverse geology of a dynamic landscape (Willis, G. C.; Hylland, M. D.; Clark, D. L.; Chidsey, T. C., Jr., eds.)*, pp. 75-80. *Utah Geological Association Publication* 36.
 - `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `stovall1938a`: Stovall, J. W. (1938). The Morrison of Oklahoma and its dinosaurs. *Journal of Geology* 46: 583-600. doi:10.1086/624660
 - `richmond2020a`: Richmond, D. R.; Hunt, T. C.; Cifelli, R. L. (2020). Stratigraphy and sedimentology of the Morrison Formation in the western panhandle of Oklahoma with reference to the historical Stovall dinosaur quarries. *The Journal of Geology* 128: 477-515. doi:10.1086/712368

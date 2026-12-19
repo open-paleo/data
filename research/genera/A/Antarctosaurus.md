@@ -34,7 +34,7 @@
 
 ## References
 
-- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum* 111: 1-173.
+- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum*, new series, 111: 1-173.
 - `wilson2003b`: Wilson, J. A.; Upchurch, P. (2003). A revision of Titanosaurus Lydekker (Dinosauria - Sauropoda), the first dinosaur genus with a 'Gondwanan' distribution. *Journal of Systematic Palaeontology* 1(3): 125-160. doi:10.1017/S1477201903001044
 - `curryrogers2014a`: Curry Rogers, K.; Wilson, J. A. (2014). Vahiny depereti, gen. et sp. nov., a new titanosaur (Dinosauria, Sauropoda) from the Upper Cretaceous Maevarano Formation, Madagascar. *Journal of Vertebrate Paleontology* 34(3): 606-617. doi:10.1080/02724634.2013.822874
 - `mannion2019b`: Mannion, P. D.; Upchurch, P.; Jin, X.; Zheng, W. (2019). New information on the Cretaceous sauropod dinosaurs of Zhejiang Province, China: impact on Laurasian titanosauriform phylogeny and biogeography. *Royal Society Open Science* 6(8): 191057. doi:10.1098/rsos.191057

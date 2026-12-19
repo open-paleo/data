@@ -20,7 +20,7 @@
 ## References
 
 - `butler2009b`: Butler, R. J.; Zhao, Q. (2009). The small-bodied ornithischian dinosaurs Micropachycephalosaurus hongtuyanensis and Wannanosaurus yansiensis from the Late Cretaceous of China. *Cretaceous Research* 30(1): 63-77. doi:10.1016/j.cretres.2008.03.002
-- `sullivan2006a`: Sullivan, R. M. (2006). A taxonomic review of the Pachycephalosauridae (Dinosauria: Ornithischia). In *Late Cretaceous Vertebrates from the Western Interior*, pp. 348-365.
+- `sullivan2006a`: Sullivan, R. M. (2006). A taxonomic review of the Pachycephalosauridae (Dinosauria: Ornithischia). In *Late Cretaceous Vertebrates from the Western Interior*, pp. 348-365. *New Mexico Museum of Natural History and Science Bulletin* 35.
 - `chinzorig2025a`: Chinzorig, T.; Takasaki, R.; Yoshida, J.; Tucker, R. T.; Buyantegsh, B.; Mainbayar, B.; Tsogtbaatar, K.; Zanno, L. E. (2025). A domed pachycephalosaur from the early Cretaceous of Mongolia. *Nature* 646(8087): 1138-1145. doi:10.1038/s41586-025-09213-6
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
 - `hou1977a`: Hou, L. H. (1977). A new primitive Pachycephalosauria from Anhui, China. *Vertebrata PalAsiatica* 15(3): 198-202.

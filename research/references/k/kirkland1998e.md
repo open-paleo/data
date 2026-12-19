@@ -19,12 +19,12 @@
 
 ## References
 
-- `kirkland1998e`: Kirkland, J. I.; Lucas, S. G.; Estep, J. W. (1998). Cretaceous dinosaurs of the Colorado Plateau. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 79-89.
+- `kirkland1998e`: Kirkland, J. I.; Lucas, S. G.; Estep, J. W. (1998). Cretaceous dinosaurs of the Colorado Plateau. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 79-89. *New Mexico Museum of Natural History and Science Bulletin* 14.
 
 ## Other references
 
 - `kirkland2001a`: Kirkland, J. I.; Wolfe, D. G. (2001). First definitive therizinosaurid (Dinosauria; Theropoda) from North America. *Journal of Vertebrate Paleontology* 21(3): 410-414. doi:10.1671/0272-4634(2001)021[0410:fdtdtf]2.0.co;2
-- `kirkland2007a`: Kirkland, J. I.; Madsen, S. K. (2007). The Lower Cretaceous Cedar Mountain Formation, eastern Utah: the view up an always interesting learning curve. In *Field Guide to Geological Excursions in Southern Utah (Geological Society of America Rocky Mountain Section 2007 Annual Meeting)*, pp. 1-108.
+- `kirkland2007a`: Kirkland, J. I.; Madsen, S. K. (2007). The Lower Cretaceous Cedar Mountain Formation, eastern Utah: the view up an always interesting learning curve. In *Field Guide to Geological Excursions in Southern Utah (Geological Society of America Rocky Mountain Section 2007 Annual Meeting)*, pp. 1-108. *Utah Geological Association Publication* 35.
 - `kirkland2013a`: Kirkland, J. I.; Alcalá, L.; Loewen, M. A.; Espílez, E.; Mampel, L.; Wiersma, J. P. (2013). The Basal Nodosaurid Ankylosaur Europelta carbonensis n. gen., n. sp. from the Lower Cretaceous (Lower Albian) Escucha Formation of Northeastern Spain. *PLoS ONE* 8(12): e80405. doi:10.1371/journal.pone.0080405
 - `kirkland2016a`: Kirkland, J. I.; Suarez, M.; Suarez, C.; Hunt-Foster, R. (2016). The Lower Cretaceous in east-central Utah — the Cedar Mountain Formation and its bounding strata. *Geology of the Intermountain West* 3: 101-228. doi:10.31711/giw.v3.pp101-228
 - `zanno2010a`: Zanno, L. E. (2010). A taxonomic and phylogenetic re-evaluation of Therizinosauria (Dinosauria: Maniraptora). *Journal of Systematic Palaeontology* 8(4): 503-543. doi:10.1080/14772019.2010.488045

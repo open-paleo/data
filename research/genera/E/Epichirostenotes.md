@@ -17,6 +17,6 @@
 
 ## References
 
-- `sullivan2011a`: Sullivan, R. M.; Jasinski, S. E.; Van Tomme, M. P. A. (2011). A new caenagnathid Ojoraptorsaurus boerei, n. gen., n. sp. (Dinosauria, Oviraptorosauria), from the Upper Cretaceous Ojo Alamo Formation (Naashoibito Member), San Juan Basin, New Mexico. In *Fossil Record 3*, pp. 418-428. New Mexico Museum of Natural History and Science.
+- `sullivan2011a`: Sullivan, R. M.; Jasinski, S. E.; Van Tomme, M. P. A. (2011). A new caenagnathid Ojoraptorsaurus boerei, n. gen., n. sp. (Dinosauria, Oviraptorosauria), from the Upper Cretaceous Ojo Alamo Formation (Naashoibito Member), San Juan Basin, New Mexico. In *Fossil Record 3*, pp. 418-428. *New Mexico Museum of Natural History and Science Bulletin* 53. New Mexico Museum of Natural History and Science.
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `sues1997a`: Sues, H. D. (1997). On Chirostenotes, a Late Cretaceous oviraptorosaur (Dinosauria: Theropoda) from western North America. *Journal of Vertebrate Paleontology* 17(4): 698-716.

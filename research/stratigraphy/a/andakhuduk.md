@@ -98,7 +98,7 @@
 
 - `krassilov1982a`: Krassilov, V. (1982). Early Cretaceous flora of Mongolia. *Palaeontographica Abteilung B* 181(1-3): 1-43.
 - `jerzykiewicz1991a`: Jerzykiewicz, T.; Russell, D. A. (1991). Late Mesozoic stratigraphy and vertebrates of the Gobi Basin. *Cretaceous Research* 12(4): 345-377. doi:10.1016/0195-6671(91)90015-5
-- `berkey1927a`: Berkey, C. P.; Morris, F. K. (1927). Geology of Mongolia. American Museum of Natural History, New York.
+- `berkey1927a`: Berkey, C. P.; Morris, F. K. (1927). Geology of Mongolia. *Natural History of Central Asia* II: i-xxxi, 1-475. American Museum of Natural History, New York.
 - `sinitsa1993a`: Sinitsa, S. M. (1993). Jurassic and Lower Cretaceous of Central Mongolia. *Trudy Sovmestnaya Rossiisko-Mongol'skaya Paleontologicheskaya Ekspeditsiya* 42: 1-236.
 - `khand2000a`: Khand, Y.; Badamgarav, D.; Ariunchimeg, Y.; Barsbold, R. (2000). Cretaceous System in Mongolia and its depositional environments. In *Cretaceous Environments of Asia (Okada, H.; Mateer, N. J., eds). Developments in Palaeontology and Stratigraphy 17*, pp. 49-79. Elsevier, Amsterdam.
 - `napoli2019a`: Napoli, J. G.; Hunt, T.; Erickson, G. M.; Norell, M. A. (2019). Psittacosaurus amitabha, a new species of ceratopsian dinosaur from the Ondai Sayr Locality, Central Mongolia. *American Museum Novitates* 3932: 1-36. doi:10.1206/3932.1
@@ -106,5 +106,5 @@
 ## Other references
 
 - `vasil'ev1959a`: Vasil'ev, V. G.; Volkhonin, V. S.; Grishin, G. L.; Ivanov, A. Kh.; Marinov, I. A.; Mokshantsev, K. B. (1959). Geologicheskoye stroyenie Mongolskoy Narodnoy Republiki (stratigrafia i tektonika) [Geological structure of the People's Republic of Mongolia (stratigraphy and tectonics)]. Gostoptekhizdat, Leningrad.
-- `shuvalov1975a`: Shuvalov, V. F. (1975). Stratigrafia mezozoya tsentralnoy Mongolii [Mesozoic stratigraphy of central Mongolia]. In *Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)*, pp. 50-112.
+- `shuvalov1975a`: Shuvalov, V. F. (1975). Stratigrafia mezozoya tsentralnoy Mongolii [Mesozoic stratigraphy of central Mongolia]. In *Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)*, pp. 50-112. *Sovmestnaya Sovetsko–Mongolskaya Nauchno-Issledovatelskaya Geologicheskaya Ekspeditsia* 13.
 - `shuvalov1980a`: Shuvalov, V. F. (1980). The Jurassic and Lower Cretaceous lacustrine deposits of the East Gobi and distribution of associated fossil fauna and flora. In *The Limnobiosis of the Ancient Lake Basins of Eurasia (Martinson, G. G., ed.)*, pp. 91-118. Nauka, Leningrad.

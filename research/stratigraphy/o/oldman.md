@@ -27,7 +27,7 @@
 
 ## References
 
-- `russell1940a`: Russell, L. S.; Landes, R. W. (1940). Geology of the southern Alberta plains. J. O. Patenaude, Printer to the King's Most Excellent Majesty, Ottawa.
+- `russell1940a`: Russell, L. S.; Landes, R. W. (1940). Geology of the southern Alberta plains. *Geological Survey of Canada Memoir* 221, 223 pp. J. O. Patenaude, Printer to the King's Most Excellent Majesty, Ottawa.
 - `eberth2005a`: Eberth, D. A. (2005). The geology. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 54-82. Indiana University Press, Bloomington.
 - `ramezani2022a`: Ramezani, J.; Beveridge, T. L.; Rogers, R. R.; Eberth, D. A.; Roberts, E. M. (2022). Calibrating the zenith of dinosaur diversity in the Campanian of the Western Interior Basin by CA-ID-TIMS U-Pb geochronology. *Scientific Reports* 12(1): 16026. doi:10.1038/s41598-022-19896-w
 - `eberth2023a`: Eberth, D. A.; Evans, D. C.; Ramezani, J.; Kamo, S. L.; Brown, C. M.; Currie, P. J.; Braman, D. R. (2023). Calibrating geologic strata, dinosaurs, and other fossils at Dinosaur Provincial Park (Alberta, Canada) using a new CA-ID-TIMS U–Pb geochronology. *Canadian Journal of Earth Sciences* 60(12): 1627-1646. doi:10.1139/cjes-2023-0037
@@ -42,4 +42,4 @@
 ## Other references
 
 - `dowling1916a`: Dowling, D. B. (1916). Water supply, southeastern Alberta. *Geological Survey of Canada, Summary Report* 1915: 102-110. doi:10.4095/104411
-- `dowling1917a`: Dowling, D. B. (1917). The Southern Plains of Alberta. Government Printing Bureau, Ottawa. doi:10.4095/106740
+- `dowling1917a`: Dowling, D. B. (1917). The Southern Plains of Alberta. *Geological Survey of Canada Memoir* 93, 200 pp. Government Printing Bureau, Ottawa. doi:10.4095/106740

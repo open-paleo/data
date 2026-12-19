@@ -19,5 +19,5 @@
 ## References
 
 - `gangloff2005a`: Gangloff, R. A.; Fiorillo, A. R.; Norton, D. W. (2005). The first pachycephalosaurine (Dinosauria) from the Paleo-Arctic of Alaska and its paleogeographic implications. *Journal of Paleontology* 79(5): 997-1001. doi:10.1666/0022-3360(2005)079[0997:tfpdft]2.0.co;2
-- `sullivan2006a`: Sullivan, R. M. (2006). A taxonomic review of the Pachycephalosauridae (Dinosauria: Ornithischia). In *Late Cretaceous Vertebrates from the Western Interior*, pp. 348-365.
+- `sullivan2006a`: Sullivan, R. M. (2006). A taxonomic review of the Pachycephalosauridae (Dinosauria: Ornithischia). In *Late Cretaceous Vertebrates from the Western Interior*, pp. 348-365. *New Mexico Museum of Natural History and Science Bulletin* 35.
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.

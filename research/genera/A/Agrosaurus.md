@@ -52,7 +52,7 @@
 
 ## References
 
-- `vickers-rich1999a`: Vickers-Rich, P.; Rich, T. H.; McNamara, G. C.; Milner, A. (1999). Is Agrosaurus macgillivrayi Australia's oldest dinosaur?. *Records of the Western Australian Museum*: 191-200.
+- `vickers-rich1999a`: Vickers-Rich, P.; Rich, T. H.; McNamara, G. C.; Milner, A. (1999). Is Agrosaurus macgillivrayi Australia's oldest dinosaur? *Records of the Western Australian Museum*, Supplement 57: 191-200.
 - `galton2007a`: Galton, P. M. (2007). Notes on the remains of archosaurian reptiles, mostly basal sauropodomorph dinosaurs, from the 1834 fissure fill (Rhaetian, Upper Triassic) at Clifton in Bristol, southwest England. *Revue de Paléobiologie* 26(2): 505-591.
 - `seeley1891a`: Seeley, H. G. (1891). On Agrosaurus Macgillivrayi (Seeley), a Saurischian Reptile from the N.E. Coast of Australia. *Quarterly Journal of the Geological Society of London* 47(1-4): 164-165. doi:10.1144/gsl.jgs.1891.047.01-04.14
 - `white1973a`: White, T. E. (1973). Catalogue of the genera of dinosaurs. *Annals of Carnegie Museum* 44: 117-155. doi:10.5962/p.243870

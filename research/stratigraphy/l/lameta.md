@@ -129,7 +129,7 @@ Supersedes the Maastrichtian the Sauropod Bed carried until 2026-10-06.
 
 ## Other references
 
-- `depéret1896a`: Depéret, C. (1896). Note sur les dinosauriens sauropodes et théropodes du Crétacé supérieur de Madagascar [Note on the sauropod and theropod dinosaurs from the Upper Cretaceous of Madagascar]. *Bulletin de la Société Géologique de France* 24: 176-194.
+- `depéret1896a`: Depéret, C. (1896). Note sur les dinosauriens sauropodes et théropodes du Crétacé supérieur de Madagascar [Note on the sauropod and theropod dinosaurs from the Upper Cretaceous of Madagascar]. *Bulletin de la Société Géologique de France*, série 3, 24: 176-194.
 - `mohabey1993a`: Mohabey, D. M.; Udhoji, S. G.; Verma, K. K. (1993). Palaeontological and sedimentological observations on non-marine Lameta Formation (Upper Cretaceous) of Maharashtra, India: their palaeoecological and palaeoenvironmental significance. *Palaeogeography, Palaeoclimatology, Palaeoecology* 105(1-2): 83-94. doi:10.1016/0031-0182(93)90108-U
 - `dogra1988a`: Dogra, M. N.; Singh, R. Y.; Kulshreshtha, S. K. (1988). Palynological evidence on the age of Jabalpur and Lameta Formation in the type area. *Current Science* 57: 954-956.
 - `udhoji1991a`: Udhoji, S. G.; Mohabey, D. M. (1991). Cretaceous-Eocene biohistory of sedimentary formation associated with Deccan Trap volcanic episode. *Records of the Geological Survey of India* 124: 228-229.

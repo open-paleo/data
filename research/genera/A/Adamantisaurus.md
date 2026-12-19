@@ -18,5 +18,5 @@
 ## References
 
 - `santucci2006a`: Santucci, R. M.; Bertini, R. J. (2006). A new titanosaur from western São Paulo State, Upper Cretaceous Bauru Group, south-east Brazil. *Palaeontology* 49(1): 59-66. doi:10.1111/j.1475-4983.2005.00527.x
-- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum* 111: 1-173.
+- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum*, new series, 111: 1-173.
 - `santucci2001a`: Santucci, R. M.; Bertini, R. J. (2001). Distribuição paleogeográfica e biocronológica dos titanossauros (Saurischia, Sauropoda) do Grupo Bauru, Cretáceo Superior do Sudeste Brasileiro [Paleogeographical and biochronological distributions of the Bauru Group titanosaurids (Saurischia, Sauropoda), Upper Cretaceous of southeastern Brazil]. *Revista Brasileira de Geociências* 31(3): 307-314. doi:10.25249/0375-7536.2001313307314

@@ -17,5 +17,5 @@
 
 ## References
 
-- `carpenter1999a`: Carpenter, K.; Kirkland, J. I.; Burge, D.; Bird, J. (1999). Ankylosaurs (Dinosauria: Ornithischia) of the Cedar Mountain Formation, Utah, and their stratigraphic distribution. In *Vertebrate Paleontology in Utah (Gillette, D. D., ed.)*, pp. 243-251.
+- `carpenter1999a`: Carpenter, K.; Kirkland, J. I.; Burge, D.; Bird, J. (1999). Ankylosaurs (Dinosauria: Ornithischia) of the Cedar Mountain Formation, Utah, and their stratigraphic distribution. In *Vertebrate Paleontology in Utah (Gillette, D. D., ed.)*, pp. 243-251. *Utah Geological Survey Miscellaneous Publication* 99-1.
 - `chure2010a`: Chure, D.; Britt, B. B.; Whitlock, J. A.; Wilson, J. A. (2010). First complete sauropod dinosaur skull from the Cretaceous of the Americas and the evolution of sauropod dentition. *Naturwissenschaften* 97(4): 379-391. doi:10.1007/s00114-010-0650-6

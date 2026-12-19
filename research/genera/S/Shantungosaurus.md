@@ -62,7 +62,7 @@
 - `xing2020b`: Xing, L.; Niu, K.; Wang, D.; Prieto-Márquez, A. (2020). A partial articulated hadrosaurid skeleton from the Maastrichtian (Upper Cretaceous) of the Ganzhou area, Jiangxi Province, China. *Historical Biology* 33(10): 2256-2259. doi:10.1080/08912963.2020.1782397
 - `paul2024a`: Paul, G. S. (2024). The Princeton Field Guide to Dinosaurs (3rd ed.). Princeton University Press.
 - `hu2001a`: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S. (2001). Shantungosaurus giganteus. Geological Publishing House, Beijing.
-- `zhang1996a`: Zhang, Z. Q.; Liu, M. W. (eds.) (1996). 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]. China University of Geosciences Press, Wuhan.
+- `zhang1996a`: Zhang, Z. Q.; Liu, M. W. (eds.) (1996). 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]. *全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]* 37. China University of Geosciences Press, Wuhan.
 - `an2015a`: An, W.; Kuang, H. W.; Liu, Y. Q.; Peng, N.; Xu, K. M.; Xu, H.; Zhang, P.; Wang, K. B.; Chen, S. Q.; Zhang, Y. X. (2015). Detrital zircon dating and tracing the provenance of dinosaur bone beds from the Late Cretaceous Wangshi Group in Zhucheng, Shandong, East China. *Journal of Palaeogeography* 5(1): 72-99. doi:10.1016/j.jop.2015.11.002
 - `hu1973a`: Hu, C. C. (1973). [A new hadrosaur from the Cretaceous of Chucheng, Shantung]. *Acta Geologica Sinica* 1973(2): 179-206.
 - `horner2004a`: Horner, J. R.; Weishampel, D. B.; Forster, C. A. (2004). Hadrosauridae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 438-463. University of California Press, Berkeley.

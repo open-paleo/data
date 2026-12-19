@@ -55,7 +55,7 @@
 
 ## References
 
-- `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4
+- `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4
 - `riccardi1992a`: Riccardi, A. C.; Gulisano, C. A.; Mojica, J.; Palacios, O.; Schubert, C.; Thomson, M. R. A. (1992). Western South America and Antarctica. In *The Jurassic of the Circum-Pacific (Westermann, G. E. G., ed.)*, pp. 122-161. Cambridge University Press, Cambridge. doi:10.1017/cbo9780511529375.008
 - `rauhut2003c`: Rauhut, O. W. M. (2003). Revision of Amygdalodon patagonicus Cabrera, 1947 (Dinosauria, Sauropoda). *Fossil Record* 6: 173-181. doi:10.1002/mmng.20030060110
 - `page1999a`: Page, R.; Ardolino, A.; de Barrio, R. E.; Franchi, M.; Lizuain, A.; Page, S.; Silva Nieto, D. (1999). Estratigrafía del Jurásico y Cretácico del Macizo de Somún Curá, provincias de Río Negro y Chubut [Jurassic and Cretaceous stratigraphy of the Somún Curá Massif, Río Negro and Chubut provinces]. In *Geología Argentina*, pp. 460-488. Subsecretaría de Minería de la Nación.

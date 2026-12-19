@@ -36,6 +36,6 @@
 
 ## References
 
-- `hunt1992a`: Hunt, A. P.; Lucas, S. G. (1992). Stratigraphy, paleontology and age of the Fruitland and Kirtland formations (Upper Cretaceous), San Juan Basin, New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 217-239.
-- `reeside1924a`: Reeside, J. B., Jr. (1924). Upper Cretaceous and Tertiary formations of the western part of the San Juan basin of Colorado and New Mexico.
-- `bauer1916a`: Bauer, C. M. (1916). Contributions to the geology and paleontology of San Juan County, New Mexico. 1. Stratigraphy of a part of the Chaco River Valley.
+- `hunt1992a`: Hunt, A. P.; Lucas, S. G. (1992). Stratigraphy, paleontology and age of the Fruitland and Kirtland formations (Upper Cretaceous), San Juan Basin, New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 217-239. *New Mexico Geological Society Guidebook* 43.
+- `reeside1924a`: Reeside, J. B., Jr. (1924). Upper Cretaceous and Tertiary formations of the western part of the San Juan basin of Colorado and New Mexico. *U.S. Geological Survey Professional Paper* 134: 1-70.
+- `bauer1916a`: Bauer, C. M. (1916). Contributions to the geology and paleontology of San Juan County, New Mexico. 1. Stratigraphy of a part of the Chaco River Valley. *U.S. Geological Survey Professional Paper* 98-P: 271-278.

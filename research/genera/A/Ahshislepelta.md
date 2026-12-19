@@ -22,7 +22,7 @@
 
 ## References
 
-- `burns2011a`: Burns, M. E.; Sullivan, R. M. (2011). A new ankylosaurid from the Upper Cretaceous Kirtland Formation, San Juan Basin, with comments on the diversity of ankylosaurids in New Mexico. In *Fossil Record 3*, pp. 169-178. New Mexico Museum of Natural History and Science.
+- `burns2011a`: Burns, M. E.; Sullivan, R. M. (2011). A new ankylosaurid from the Upper Cretaceous Kirtland Formation, San Juan Basin, with comments on the diversity of ankylosaurids in New Mexico. In *Fossil Record 3*, pp. 169-178. *New Mexico Museum of Natural History and Science Bulletin* 53. New Mexico Museum of Natural History and Science.
 - `arbour2015a`: Arbour, V. M.; Currie, P. J. (2015). Systematics, phylogeny and palaeobiogeography of the ankylosaurid dinosaurs. *Journal of Systematic Palaeontology* 14(5): 385-444. doi:10.1080/14772019.2015.1059985
 - `kuzmin2020a`: Kuzmin, I.; Petrov, I.; Averianov, A. O.; Boitsova, E.; Skutschas, P.; Sues, H. D. (2020). The braincase of Bissektipelta archibaldi — new insights into endocranial osteology, vasculature, and paleoneurobiology of ankylosaurian dinosaurs. *Biological Communications* 65(2): 85-156. doi:10.21638/spbu03.2020.201
 - `rivera-sylva2018a`: Rivera-Sylva, H. E.; Frey, E.; Stinnesbeck, W.; Carbot-Chanona, G.; Sánchez-Uribe, I. E.; Guzmán-Gutiérrez, J. R. (2018). Paleodiversity of Late Cretaceous Ankylosauria from Mexico and their phylogenetic significance. *Swiss Journal of Palaeontology* 137(1): 83-93. doi:10.1007/s13358-018-0153-1

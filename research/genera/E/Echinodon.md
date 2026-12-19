@@ -37,7 +37,7 @@
 
 - `norman2002a`: Norman, D. B.; Barrett, P. M. (2002). Ornithischian dinosaurs from the Lower Cretaceous (Berriasian) of England. *Special Papers in Palaeontology* 68: 161-189.
 - `sereno2012a`: Sereno, P. C. (2012). Taxonomy, morphology, masticatory function and phylogeny of heterodontosaurid dinosaurs. *ZooKeys* 226: 1-225. doi:10.3897/zookeys.226.2840
-- `thulborn1973a`: Thulborn, R. A. (1973). Teeth of ornithischian dinosaurs from the Upper Jurassic of Portugal, with description of a hypsilophodontid (Phyllodon henkeli gen. et sp. nov.) from the Guimarota lignite. *Memórias dos Serviços Geológicos de Portugal* 22: 89-134.
+- `thulborn1973a`: Thulborn, R. A. (1973). Teeth of ornithischian dinosaurs from the Upper Jurassic of Portugal, with description of a hypsilophodontid (Phyllodon henkeli gen. et sp. nov.) from the Guimarota lignite. *Memórias dos Serviços Geológicos de Portugal*, Nova Série, 22: 89-134.
 - `clements1993a`: Clements, R. G. (1993). Type-section of the Purbeck Limestone Group, Durlston Bay, Swanage, Dorset. *Proceedings of the Dorset Natural History and Archaeological Society* 114: 181-206.
 
 ## Other references

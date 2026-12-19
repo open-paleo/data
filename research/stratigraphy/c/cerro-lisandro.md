@@ -43,4 +43,4 @@
 
 ## Other references
 
-- `legarreta1989a`: Legarreta, L.; Gulisano, C. A. (1989). Análisis estratigráfico secuencial de la Cuenca Neuquina (Triásico superior - Terciario inferior) [Sequential stratigraphic analysis of the Neuquén Basin (Upper Triassic - Lower Tertiary)]. In *Cuencas Sedimentarias Argentinas (Chebli, G.; Spalletti, L., eds.)*, pp. 221-243. Universidad Nacional de Tucumán, Tucumán.
+- `legarreta1989a`: Legarreta, L.; Gulisano, C. A. (1989). Análisis estratigráfico secuencial de la Cuenca Neuquina (Triásico superior - Terciario inferior) [Sequential stratigraphic analysis of the Neuquén Basin (Upper Triassic - Lower Tertiary)]. In *Cuencas Sedimentarias Argentinas (Chebli, G.; Spalletti, L., eds.)*, pp. 221-243. *Serie Correlación Geológica* 6. Universidad Nacional de Tucumán, Tucumán.

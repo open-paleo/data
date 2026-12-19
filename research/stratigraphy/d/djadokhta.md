@@ -108,7 +108,7 @@
 - `tucker2025a`: Tucker, R. T.; Venter, K. E.; Lana, C.; Roberts, E. M.; Chinzorig, T.; Tsogtbaatar, K.; Zanno, L. E. (2025). U-Pb calcite age dating of fossil eggshell as an accurate deep time geochronometer. *Communications Earth & Environment* 6: 872. doi:10.1038/s43247-025-02895-w
 - `benton2000c`: Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N. (2000). Mongolian place names and stratigraphic terms. In *The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)*, pp. xxii-xxviii. Cambridge University Press, Cambridge.
 - `granger1923a`: Granger, W.; Gregory, W. K. (1923). Protoceratops andrewsi, a pre-ceratopsian dinosaur from Mongolia. *American Museum Novitates* 72: 1-9.
-- `berkey1927a`: Berkey, C. P.; Morris, F. K. (1927). Geology of Mongolia. American Museum of Natural History, New York.
+- `berkey1927a`: Berkey, C. P.; Morris, F. K. (1927). Geology of Mongolia. *Natural History of Central Asia* II: i-xxxi, 1-475. American Museum of Natural History, New York.
 
 ## Other references
 
@@ -116,7 +116,7 @@
 - `loope1998a`: Loope, D. B.; Dingus, L.; Swisher, C. C.; Minjin, C. (1998). Life and death in a Late Cretaceous dune field, Nemegt basin, Mongolia. *Geology* 26(1): 27-30. doi:10.1130/0091-7613(1998)026<0027:LADIAL>2.3.CO;2
 - `khand1974a`: Khand, E. (1974). The Late Cretaceous genus Gobiocypris gen. nov. in Mongolia. *Trudy Sovmestnoi Sovetsko-Mongol'skoi Paleontologicheskoi Ekspeditsii* 1: 265-267.
 - `barsbold1972a`: Barsbold, R. (1972). Biostratigraphy and freshwater molluscs of the Upper Cretaceous of the Gobi part of the Mongolian People's Republic. Nauka, Moscow.
-- `fox1978a`: Fox, R. C. (1978). Upper Cretaceous terrestrial vertebrate stratigraphy of the Gobi Desert (Mongolian People's Republic) and western North America. In *Western and Arctic Canadian Biostratigraphy (Stelck, C. R.; Chatterton, B. D. E., eds.)*, pp. 577-594.
-- `sochava1975a`: Sochava, A. V. (1975). Стратиграфия и литология верхнемеловых отложений Южной Монголии [Stratigraphy and lithology of the Upper Cretaceous deposits of southern Mongolia]. In *Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)*, pp. 113-182.
-- `shuvalov1975a`: Shuvalov, V. F. (1975). Stratigrafia mezozoya tsentralnoy Mongolii [Mesozoic stratigraphy of central Mongolia]. In *Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)*, pp. 50-112.
+- `fox1978a`: Fox, R. C. (1978). Upper Cretaceous terrestrial vertebrate stratigraphy of the Gobi Desert (Mongolian People's Republic) and western North America. In *Western and Arctic Canadian Biostratigraphy (Stelck, C. R.; Chatterton, B. D. E., eds.)*, pp. 577-594. *Geological Association of Canada, Special Paper* 18.
+- `sochava1975a`: Sochava, A. V. (1975). Стратиграфия и литология верхнемеловых отложений Южной Монголии [Stratigraphy and lithology of the Upper Cretaceous deposits of southern Mongolia]. In *Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)*, pp. 113-182. *Sovmestnaya Sovetsko–Mongolskaya Nauchno-Issledovatelskaya Geologicheskaya Ekspeditsia* 13.
+- `shuvalov1975a`: Shuvalov, V. F. (1975). Stratigrafia mezozoya tsentralnoy Mongolii [Mesozoic stratigraphy of central Mongolia]. In *Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)*, pp. 50-112. *Sovmestnaya Sovetsko–Mongolskaya Nauchno-Issledovatelskaya Geologicheskaya Ekspeditsia* 13.
 - `dingus2008a`: Dingus, L.; Loope, D. B.; Dashzeveg, D.; Swisher, C. C.; Minjin, C.; Novacek, M. J.; Norell, M. A. (2008). The Geology of Ukhaa Tolgod (Djadokhta Formation, Upper Cretaceous, Nemegt Basin, Mongolia). *American Museum Novitates* 3616(1): 1-40. doi:10.1206/442.1

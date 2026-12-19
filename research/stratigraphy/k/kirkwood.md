@@ -97,7 +97,7 @@
 
 ## References
 
-- `mcmillan1997a`: McMillan, I. K.; Brink, G. J.; Broad, D. S.; Maier, J. J. (1997). Late Mesozoic sedimentary basins off the south coast of South Africa. In *African Basins (Selley, R. C., ed.)*, pp. 319-376. Elsevier. doi:10.1016/s1874-5997(97)80016-0
+- `mcmillan1997a`: McMillan, I. K.; Brink, G. J.; Broad, D. S.; Maier, J. J. (1997). Late Mesozoic sedimentary basins off the south coast of South Africa. In *African Basins (Selley, R. C., ed.)*, pp. 319-376. *Sedimentary Basins of the World* 3. Elsevier. doi:10.1016/s1874-5997(97)80016-0
 - `mclachlan1976a`: McLachlan, I. R.; McMillan, I. K. (1976). Review and stratigraphic significance of southern Cape Mesozoic palaeontology. *Transactions of the Geological Society of South Africa* 79(2): 197-212.
 - `mcmillan2003a`: McMillan, I. K. (2003). The Foraminifera of the Late Valanginian to Hauterivian (Early Cretaceous) Sundays River Formation of the Algoa Basin, Eastern Cape Province, South Africa. *Annals of the South African Museum* 106: 1-274.
 - `forster2023a`: Forster, C. A.; de Klerk, W. J.; Poole, K. E.; Chinsamy-Turan, A.; Roberts, E. M.; Ross, C. F. (2023). Iyuku raathi, a new iguanodontian dinosaur from the Early Cretaceous Kirkwood Formation, South Africa. *The Anatomical Record* 306(7): 1762-1803. doi:10.1002/ar.25038

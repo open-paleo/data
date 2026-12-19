@@ -73,7 +73,7 @@
 - `galton1990a`: Galton, P. M. (1990). Basal Sauropodomorpha-Prosauropoda. In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 320-344. University of California Press, Berkeley.
 - `peyredefabrègues2015a`: Peyre de Fabrègues, C.; Allain, R.; Barriel, V. (2015). Root causes of phylogenetic incongruence observed within basal sauropodomorph interrelationships. *Zoological Journal of the Linnean Society* 175(3): 569-586. doi:10.1111/zoj.12290
 - `benton2000b`: Benton, M. J.; Juul, L.; Storrs, G. W.; Galton, P. M. (2000). Anatomy and systematics of the prosauropod dinosaur Thecodontosaurus antiquus from the Upper Triassic of southwest England. *Journal of Vertebrate Paleontology* 20(1): 77-108. doi:10.1671/0272-4634(2000)020[0077:AASOTP]2.0.CO;2
-- `vickers-rich1999a`: Vickers-Rich, P.; Rich, T. H.; McNamara, G. C.; Milner, A. (1999). Is Agrosaurus macgillivrayi Australia's oldest dinosaur?. *Records of the Western Australian Museum*: 191-200.
+- `vickers-rich1999a`: Vickers-Rich, P.; Rich, T. H.; McNamara, G. C.; Milner, A. (1999). Is Agrosaurus macgillivrayi Australia's oldest dinosaur? *Records of the Western Australian Museum*, Supplement 57: 191-200.
 
 ## Other references
 

@@ -36,6 +36,6 @@
 ## References
 
 - `martill2016a`: Martill, D. M.; Vidovic, S. U.; Howells, C.; Nudds, J. R. (2016). The Oldest Jurassic Dinosaur: A Basal Neotheropod from the Hettangian of Great Britain. *PLOS ONE* 11(1): e0145713. doi:10.1371/journal.pone.0145713
-- `simms2004d`: Simms, M. J. (2004). The Mendip and South Wales massifs. In *British Lower Jurassic Stratigraphy*, pp. 111-156. Joint Nature Conservation Committee, Peterborough.
-- `simms2004b`: Simms, M. J.; Page, K. N.; Hodges, P. (2004). British Lower Jurassic stratigraphy: an introduction. In *British Lower Jurassic Stratigraphy*, pp. 1-51. Joint Nature Conservation Committee, Peterborough.
+- `simms2004d`: Simms, M. J. (2004). The Mendip and South Wales massifs. In *British Lower Jurassic Stratigraphy*, pp. 111-156. *Geological Conservation Review Series* 30. Joint Nature Conservation Committee, Peterborough.
+- `simms2004b`: Simms, M. J.; Page, K. N.; Hodges, P. (2004). British Lower Jurassic stratigraphy: an introduction. In *British Lower Jurassic Stratigraphy*, pp. 1-51. *Geological Conservation Review Series* 30. Joint Nature Conservation Committee, Peterborough.
 - `hillebrandt2013a`: Hillebrandt, A. von; Krystyn, L.; Kürschner, W. M.; Bonis, N. R.; Ruhl, M.; Richoz, S.; Schobben, M. A. N.; Urlichs, M.; Bown, P. R.; Kment, K.; McRoberts, C. A.; Simms, M.; Tomašových, A. (2013). The Global Stratotype Sections and Point (GSSP) for the base of the Jurassic System at Kuhjoch (Karwendel Mountains, Northern Calcareous Alps, Tyrol, Austria). *Episodes* 36(3): 162-198. doi:10.18814/epiiugs/2013/v36i3/001

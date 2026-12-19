@@ -32,9 +32,9 @@
 ## References
 
 - `leloeuff2005a`: Le Loeuff, J. (2005). Osteology of Ampelosaurus atacis (Titanosauria) from southern France. In *Thunder-Lizards: The Sauropodomorph Dinosaurs*, pp. 115-137. Indiana University Press, Bloomington.
-- `bilotte1985a`: Bilotte, M. (1985). Le Crétacé supérieur des plates-formes est-pyrénéennes [The Upper Cretaceous of the eastern Pyrenean platforms]. *Strata* 5: 1-438.
+- `bilotte1985a`: Bilotte, M. (1985). Le Crétacé supérieur des plates-formes est-pyrénéennes [The Upper Cretaceous of the eastern Pyrenean platforms]. *Strata*, série 2, 5: 1-438.
 
 ## Other references
 
 - `leloeuff1995a`: Le Loeuff, J. (1995). Ampelosaurus atacis (nov, gen., nov. sp.), un nouveau Titanosauridae (Dinosauria, Sauropoda) du Crétacé supérieur de la Haute Vallée de l'Aude (France) [Ampelosaurus atacis (nov, gen., nov. sp.), a new titanosaurid (Dinosauria, Sauropoda) from the Upper Cretaceous of the Upper Aude Valley (France)]. *Comptes Rendus de l'Académie des Sciences à Paris, Série IIa* 321: 693-699.
-- `bessière1989a`: Bessière, G.; Bilotte, M.; Crochet, B.; Tambareau, J.; Villatte, J.; Berger, G.; Marchal, M. P.; Vautrelle, C.; Viallard, P. (1989). Notice feuille Quillan [Explanatory notice, Quillan sheet].
+- `bessière1989a`: Bessière, G.; Bilotte, M.; Crochet, B.; Tambareau, J.; Villatte, J.; Berger, G.; Marchal, M. P.; Vautrelle, C.; Viallard, P. (1989). Notice feuille Quillan [Explanatory notice, Quillan sheet]. *Carte Géologique de la France à 1/50 000* 1077: 1-98.

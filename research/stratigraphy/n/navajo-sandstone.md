@@ -51,7 +51,7 @@
 
 ## References
 
-- `irmis2005a`: Irmis, R. B. (2005). A review of the vertebrate fauna of the Lower Jurassic Navajo Sandstone in Arizona. In *Vertebrate Paleontology of Arizona (McCord, R. D., ed.)*, pp. 55-71.
+- `irmis2005a`: Irmis, R. B. (2005). A review of the vertebrate fauna of the Lower Jurassic Navajo Sandstone in Arizona. In *Vertebrate Paleontology of Arizona (McCord, R. D., ed.)*, pp. 55-71. *Mesa Southwest Museum Bulletin* 11.
 - `baird1980a`: Baird, D. (1980). A prosauropod dinosaur trackway from the Navajo Sandstone (Lower Jurassic) of Arizona. In *Aspects of Vertebrate History: Essays in Honor of Edwin Harris Colbert (Jacobs, L. L., ed.)*, pp. 219-230. Museum of Northern Arizona Press.
 - `sertich2010a`: Sertich, J. J. W.; Loewen, M. A. (2010). A New Basal Sauropodomorph Dinosaur from the Lower Jurassic Navajo Sandstone of Southern Utah. *PLoS ONE* 5(3): e9789. doi:10.1371/journal.pone.0009789
 - `tykoski2004a`: Tykoski, R. S.; Rowe, T. (2004). Ceratosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 47-70. University of California Press, Berkeley.
@@ -59,5 +59,5 @@
 ## Other references
 
 - `galton1971a`: Galton, P. M. (1971). The prosauropod dinosaur Ammosaurus, the crocodile Protosuchus, and their bearing on the age of the Navajo Sandstone of northeastern Arizona. *Journal of Paleontology* 45(5): 781-795.
-- `olsen1977a`: Olsen, P. E.; Galton, P. M. (1977). Triassic-Jurassic tetrapod extinctions: are they real?. *Science* 197(4307): 983-986. doi:10.1126/science.197.4307.983
+- `olsen1977a`: Olsen, P. E.; Galton, P. M. (1977). Triassic-Jurassic tetrapod extinctions: are they real? *Science* 197(4307): 983-986. doi:10.1126/science.197.4307.983
 - `cornet1973a`: Cornet, B.; Traverse, A.; McDonald, N. G. (1973). Fossil spores, pollen, and fishes from Connecticut indicate Early Jurassic age for part of the Newark Group. *Science* 182: 1243-1247. doi:10.1126/science.182.4118.1243

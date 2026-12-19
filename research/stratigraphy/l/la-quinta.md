@@ -63,7 +63,7 @@
 
 ## References
 
-- `maze1984a`: Maze, W. B. (1984). Jurassic La Quinta Formation in the Sierra de Perijá, northwestern Venezuela: geology and tectonic environment of red beds and volcanic rocks. In *The Caribbean-South American Plate Boundary and Regional Tectonics*, pp. 263-282. doi:10.1130/MEM162-p263
+- `maze1984a`: Maze, W. B. (1984). Jurassic La Quinta Formation in the Sierra de Perijá, northwestern Venezuela: geology and tectonic environment of red beds and volcanic rocks. In *The Caribbean-South American Plate Boundary and Regional Tectonics*, pp. 263-282. *Geological Society of America Memoir* 162. doi:10.1130/MEM162-p263
 - `langer2014a`: Langer, M. C.; Rincón, A. D.; Ramezani, J.; Solórzano, A.; Rauhut, O. W. M. (2014). New dinosaur (Theropoda, stem-Averostra) from the earliest Jurassic of the La Quinta formation, Venezuelan Andes. *Royal Society Open Science* 1(2). doi:10.1098/rsos.140184
 - `barrett2014a`: Barrett, P. M.; Butler, R. J.; Mundil, R.; Scheyer, T. M.; Irmis, R. B.; Sánchez-Villagra, M. R. (2014). A palaeoequatorial ornithischian and new constraints on early dinosaur diversification. *Proceedings of the Royal Society B: Biological Sciences* 281(1791): 20141147. doi:10.1098/rspb.2014.1147
 - `rincón2022a`: Rincón, A. F.; Raad Pájaro, D. A.; Jiménez Velandia, H. F.; Ezcurra, M. D.; Wilson Mantilla, J. A. (2022). A sauropod from the Lower Jurassic La Quinta Formation (Dept. Cesar, Colombia) and the initial diversification of eusauropods at low latitudes. *Journal of Vertebrate Paleontology* 42(1). doi:10.1080/02724634.2021.2077112

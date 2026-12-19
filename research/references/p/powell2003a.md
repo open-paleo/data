@@ -18,5 +18,5 @@
 
 ## References
 
-- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum* 111: 1-173.
+- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum*, new series, 111: 1-173.
 - `powell1986a`: Powell, J. E. (1986). Revisión de los titanosáuridos de América del Sur. Doctoral thesis, Universidad Nacional de Tucumán, Tucumán, Argentina.

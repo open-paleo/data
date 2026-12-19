@@ -32,8 +32,8 @@
 
 ## References
 
-- `lebrun2013a`: Lebrun, P.; Courville, P. (2013). Le Jurassique des falaises des Vaches-Noires [The Jurassic of the Vaches-Noires cliffs]. *Fossiles*: 16-33.
-- `douvillé1881a`: Douvillé, H. (1881). Note sur la partie moyenne du terrain jurassique dans le bassin de Paris et sur le terrain corallien en particulier [Note on the middle part of the Jurassic in the Paris Basin, and on the Corallian in particular]. *Bulletin de la Société géologique de France* 9: 439-474.
+- `lebrun2013a`: Lebrun, P.; Courville, P. (2013). Le Jurassique des falaises des Vaches-Noires [The Jurassic of the Vaches-Noires cliffs]. *Fossiles*, hors-série IV: 16-33.
+- `douvillé1881a`: Douvillé, H. (1881). Note sur la partie moyenne du terrain jurassique dans le bassin de Paris et sur le terrain corallien en particulier [Note on the middle part of the Jurassic in the Paris Basin, and on the Corallian in particular]. *Bulletin de la Société géologique de France*, série 3, 9: 439-474.
 
 ## Other references
 

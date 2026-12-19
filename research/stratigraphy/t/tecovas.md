@@ -41,11 +41,11 @@
 ## References
 
 - `chatterjee1986a`: Chatterjee, S. (1986). The Late Triassic Dockum vertebrates: their stratigraphic and paleobiogeographic significance. In *The Beginning of the Age of Dinosaurs: Faunal Change across the Triassic–Jurassic Boundary (Padian, K., ed.)*, pp. 139-150. Cambridge University Press, Cambridge.
-- `cornet1993a`: Cornet, B. (1993). Applications and limitations of palynology in age, climate, and paleoenvironmental analysis of Triassic sequences in North America.
+- `cornet1993a`: Cornet, B. (1993). Applications and limitations of palynology in age, climate, and paleoenvironmental analysis of Triassic sequences in North America. *New Mexico Museum of Natural History and Science Bulletin* 3: 75-93.
 - `chatterjee1985a`: Chatterjee, S. (1985). Postosuchus, a new thecodontian reptile from the Triassic of Texas and the origin of tyrannosaurs. *Philosophical Transactions of the Royal Society of London B* 309(1139): 395-460. doi:10.1098/rstb.1985.0092
 - `lehman2005a`: Lehman, T.; Chatterjee, S. (2005). Depositional setting and vertebrate biostratigraphy of the Triassic Dockum Group of Texas. *Journal of Earth System Science* 114(3): 325-351.
 - `martz2013a`: Martz, J. W.; Mueller, B.; Nesbitt, S. J.; Stocker, M. R.; Parker, W. G.; Atanassov, M.; Fraser, N.; Weinbaum, J.; Lehane, J. R. (2013). A taxonomic and biostratigraphic re-evaluation of the Post Quarry vertebrate assemblage from the Cooper Canyon Formation (Dockum Group, Upper Triassic) of southern Garza County, western Texas. *Earth and Environmental Science Transactions of the Royal Society of Edinburgh* 103(3-4): 339-364. doi:10.1017/s1755691013000376
 
 ## Other references
 
-- `gould1907a`: Gould, C. N. (1907). The geology and water resources of the western portion of the Panhandle of Texas.
+- `gould1907a`: Gould, C. N. (1907). The geology and water resources of the western portion of the Panhandle of Texas. *U.S. Geological Survey Water-Supply Paper* 91: 1-70.

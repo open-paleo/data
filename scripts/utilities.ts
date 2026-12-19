@@ -1076,7 +1076,47 @@ export function buildReferenceIdentity(entry: Reference): string | null
 }
 
 /**
+ * Formats a store entry's volume and issue for a reference line: "9", "3(4)",
+ * or an empty string when the entry has no volume.
+ *
+ * @param entry - The store reference.
+ * @returns The volume, with the issue in parentheses when there is one.
+ */
+function formatVolumeAndIssue(entry: Reference): string
+{
+    return entry.volume ? `${entry.volume}${entry.issue ? `(${entry.issue})` : ""}` : "";
+}
+
+/**
+ * Formats the pages of a monograph in a numbered series, to follow the series
+ * and its number: a page count after a comma (", 200 pp"), and anything else,
+ * such as a page range, after a colon (": 1-101").
+ *
+ * @param pages - The entry's `pages` value.
+ * @returns The pages with their leading punctuation and without a final
+ *     period, or an empty string when there are none.
+ */
+function formatSeriesPages(pages: string | undefined): string
+{
+    const trimmedPages = (pages ?? "").replace(/\.$/, "");
+
+    if (trimmedPages === "")
+    {
+        return "";
+    }
+    else if (/^\d+\s*pp$/.test(trimmedPages))
+    {
+        return `, ${trimmedPages}`;
+    }
+
+    return `: ${trimmedPages}`;
+}
+
+/**
  * Formats one store entry as a line of a research note's References section.
+ * A numbered series is printed with its number wherever the entry has one:
+ * after the journal for an article, after the book for a chapter, and in
+ * place of a venue for a monograph.
  *
  * @param entry - The store reference.
  * @returns The Markdown list item, without a trailing newline.
@@ -1084,22 +1124,36 @@ export function buildReferenceIdentity(entry: Reference): string | null
 export function formatResearchReference(entry: Reference): string
 {
     const title = (entry.title ?? "").replace(/\s+/g, " ").trim().replace(/\.$/, "");
-    const parts = [`- \`${entry.id}\`: ${entry.authors ?? ""} (${entry.year ?? "n.d."}). ${title}.`];
+    const titleEnding = /[?!]$/.test(title) ? "" : ".";
+    const parts = [`- \`${entry.id}\`: ${entry.authors ?? ""} (${entry.year ?? "n.d."}). ${title}${titleEnding}`];
+    const number = formatVolumeAndIssue(entry);
+    const series = entry.series ? `*${entry.series}*${number ? ` ${number}` : ""}` : "";
 
     if (entry.journal)
     {
-        const volume = entry.volume ? ` ${entry.volume}${entry.issue ? `(${entry.issue})` : ""}` : "";
         const locator = entry.pages ?? entry.article_number;
+        const venue = entry.series
+            ? [`*${entry.journal}*`, entry.series, number].filter((part) => part !== "").join(", ")
+            : `*${entry.journal}*${number ? ` ${number}` : ""}`;
 
-        parts.push(`*${entry.journal}*${volume}${locator ? `: ${locator}` : ""}.`);
+        parts.push(`${venue}${locator ? `: ${locator}` : ""}.`);
     }
     else if (entry.book)
     {
         parts.push(`In *${entry.book}*${entry.pages ? `, pp. ${entry.pages}` : ""}.`);
+
+        if (series)
+        {
+            parts.push(`${series}.`);
+        }
     }
     else if (entry.school)
     {
         parts.push(`${entry.thesis ? `${entry.thesis[0].toUpperCase()}${entry.thesis.slice(1)} thesis` : "Thesis"}, ${entry.school}.`);
+    }
+    else if (series)
+    {
+        parts.push(`${series}${formatSeriesPages(entry.pages)}.`);
     }
 
     if (entry.publisher && !entry.journal)

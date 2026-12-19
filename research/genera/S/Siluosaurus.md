@@ -36,7 +36,7 @@
 ## References
 
 - `tang2001b`: Tang, F.; Luo, Z. X.; Zhou, Z. H.; You, H. L.; Georgi, J. A.; Tang, Z. L.; Wang, X. Z. (2001). Biostratigraphy and palaeoenvironment of the dinosaur-bearing sediments in Lower Cretaceous of Mazongshan area, Gansu Province, China. *Cretaceous Research* 22(1): 115-129. doi:10.1006/cres.2000.0242
-- `lucas1998a`: Lucas, S. G.; Estep, J. W. (1998). Vertebrate biostratigraphy and biochronology of the Cretaceous of China. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 1-20.
+- `lucas1998a`: Lucas, S. G.; Estep, J. W. (1998). Vertebrate biostratigraphy and biochronology of the Cretaceous of China. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 1-20. *New Mexico Museum of Natural History and Science Bulletin* 14.
 - `makovicky2011a`: Makovicky, P. J.; Kilbourne, B. M.; Sadleir, R. W.; Norell, M. A. (2011). A new basal ornithopod (Dinosauria, Ornithischia) from the Late Cretaceous of Mongolia. *Journal of Vertebrate Paleontology* 31(3): 626-640. doi:10.1080/02724634.2011.557114
 - `butler2008b`: Butler, R. J.; Upchurch, P.; Norman, D. B. (2008). The phylogeny of the ornithischian dinosaurs. *Journal of Systematic Palaeontology* 6(1): 1-40. doi:10.1017/S1477201907002271
 - `you2018a`: You, H.; Morschhauser, E. M.; Li, D.; Dodson, P. (2018). Introducing the Mazongshan Dinosaur Fauna. *Journal of Vertebrate Paleontology* 38(sup1): 1-11. doi:10.1080/02724634.2017.1396995

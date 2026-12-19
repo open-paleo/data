@@ -51,7 +51,7 @@
 ## References
 
 - `farke2013a`: Farke, A. A.; Sertich, J. J. W. (2013). An Abelisauroid Theropod Dinosaur from the Turonian of Madagascar. *PLoS ONE* 8(4): e62047. doi:10.1371/journal.pone.0062047
-- `randrianasolo1989a`: Randrianasolo, A.; Philip, J. (1989). Le Turonien du nord de Madagascar dans son cadre géodynamique [The Turonian of northern Madagascar in its geodynamic context]. *Geobios* 11: 119-129.
+- `randrianasolo1989a`: Randrianasolo, A.; Philip, J. (1989). Le Turonien du nord de Madagascar dans son cadre géodynamique [The Turonian of northern Madagascar in its geodynamic context]. *Geobios*, Mémoire spécial, 11: 119-129.
 
 ## Other references
 

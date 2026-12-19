@@ -63,7 +63,7 @@
 
 ## References
 
-- `lehman1986a`: Lehman, T. M. (1986). Late Cretaceous sedimentation in Trans-Pecos Texas. In *Geology of the Big Bend Area and Solitario Dome, Texas (Pausé, P. H.; Spears, R. G., eds.)*, pp. 105-110.
+- `lehman1986a`: Lehman, T. M. (1986). Late Cretaceous sedimentation in Trans-Pecos Texas. In *Geology of the Big Bend Area and Solitario Dome, Texas (Pausé, P. H.; Spears, R. G., eds.)*, pp. 105-110. *West Texas Geological Society Publication* 86-82.
 - `breyer2007a`: Breyer, J. A.; Busbey, A. B.; Hanson, R. E.; Befus, K. E.; Griffin, W. R.; Hargrove, U. S.; Bergman, S. C. (2007). Evidence for Late Cretaceous volcanism in Trans-Pecos Texas. *The Journal of Geology* 115: 243-251. doi:10.1086/510640
 - `lehman1989b`: Lehman, T. M. (1989). Upper Cretaceous (Maastrichtian) paleosols in Trans-Pecos Texas. *Geological Society of America Bulletin* 101(2): 188-203. doi:10.1130/0016-7606(1989)101<0188:UCMPIT>2.3.CO;2
 - `lehman1991a`: Lehman, T. M. (1991). Sedimentation and tectonism in the Laramide Tornillo Basin of West Texas. *Sedimentary Geology* 75(1-2): 9-28. doi:10.1016/0037-0738(91)90047-H

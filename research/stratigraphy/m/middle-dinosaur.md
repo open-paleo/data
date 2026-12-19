@@ -24,7 +24,7 @@
 
 ## References
 
-- `zwierzycki1914a`: Zwierzycki, J. (1914). Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika [The cephalopod fauna of the Tendaguru Beds in German East Africa]. *Archiv für Biontologie* 3(4): 7-96.
+- `zwierzycki1914a`: Zwierzycki, J. (1914). Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika [The cephalopod fauna of the Tendaguru Beds in German East Africa]. *Archiv für Biontologie*, Wissenschaftliche Ergebnisse der Tendaguru-Expedition 1909-1912, Dritter Teil, 3(4): 7-96.
 - `dietrich1933a`: Dietrich, W. O. (1933). Zur Stratigraphie und Palaeontologie der Tendaguruschichten [On the stratigraphy and paleontology of the Tendaguru Beds]. *Palaeontographica, Supplement 7* 2. Reihe, Teil 2: 1-86.
 - `schudack2002a`: Schudack, M. E.; Schudack, U. (2002). Ostracods from the Middle Dinosaur Member of the Tendaguru Formation (Upper Jurassic of Tanzania). *Neues Jahrbuch für Geologie und Paläontologie - Monatshefte* 2002(6): 321-336. doi:10.1127/njgpm/2002/2002/321
 - `schrank2005a`: Schrank, E. (2005). Dinoflagellate cysts and associated aquatic palynomorphs from the Tendaguru Beds (Upper Jurassic–Lower Cretaceous) of southeast Tanzania. *Palynology* 29(1): 49-85. doi:10.1080/01916122.2005.9989604

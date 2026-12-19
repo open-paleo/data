@@ -152,7 +152,7 @@ Supersedes the Barremian these three beds carried until 2026-10-06.
 - `robinson2004a`: Robinson, S. A.; Hesselbo, S. P. (2004). Fossil-wood carbon-isotope stratigraphy of the non-marine Wealden Group (Lower Cretaceous, southern England). *Journal of the Geological Society* 161(1): 133-145. doi:10.1144/0016-764903-004
 - `kerth1988a`: Kerth, M.; Hailwood, E. A. (1988). Magnetostratigraphy of the Lower Cretaceous Vectis Formation (Wealden Group) on the Isle of Wight, southern England. *Journal of the Geological Society* 145(2): 351-360. doi:10.1144/gsjgs.145.2.0351
 - `hughes1958a`: Hughes, N. F. (1958). Palaeontological evidence for the age of the English Wealden. *Geological Magazine* 95: 41-49. doi:10.1017/s0016756800062518
-- `pittman2020c`: Pittman, M.; O'Connor, J.; Tse, E.; Makovicky, P.; Field, D. J.; Ma, W.; Turner, A. H.; Norell, M. A.; Pei, R.; Xu, X. (2020). The fossil record of Mesozoic and Paleocene pennaraptorans. In *Pennaraptoran Theropod Dinosaurs: Past Progress and New Frontiers (Pittman, M.; Xu, X., eds.)*, pp. 37-95. American Museum of Natural History, New York.
+- `pittman2020c`: Pittman, M.; O'Connor, J.; Tse, E.; Makovicky, P.; Field, D. J.; Ma, W.; Turner, A. H.; Norell, M. A.; Pei, R.; Xu, X. (2020). The fossil record of Mesozoic and Paleocene pennaraptorans. In *Pennaraptoran Theropod Dinosaurs: Past Progress and New Frontiers (Pittman, M.; Xu, X., eds.)*, pp. 37-95. *Bulletin of the American Museum of Natural History* 440. American Museum of Natural History, New York.
 - `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 
 ## Other references

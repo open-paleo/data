@@ -30,9 +30,9 @@
 
 ## References
 
-- `zwierzycki1914a`: Zwierzycki, J. (1914). Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika [The cephalopod fauna of the Tendaguru Beds in German East Africa]. *Archiv für Biontologie* 3(4): 7-96.
+- `zwierzycki1914a`: Zwierzycki, J. (1914). Die Cephalopodenfauna der Tendaguru-Schichten in Deutsch-Ostafrika [The cephalopod fauna of the Tendaguru Beds in German East Africa]. *Archiv für Biontologie*, Wissenschaftliche Ergebnisse der Tendaguru-Expedition 1909-1912, Dritter Teil, 3(4): 7-96.
 - `dietrich1933a`: Dietrich, W. O. (1933). Zur Stratigraphie und Palaeontologie der Tendaguruschichten [On the stratigraphy and paleontology of the Tendaguru Beds]. *Palaeontographica, Supplement 7* 2. Reihe, Teil 2: 1-86.
-- `parkinson1930a`: Parkinson, J. (1930). A note on the geology of the country around Tendaguru, Lindi District.
+- `parkinson1930a`: Parkinson, J. (1930). A note on the geology of the country around Tendaguru, Lindi District. *Geological Survey Department, Tanganyika Territory, Short Paper* 6: 7-16.
 - `bussert2009a`: Bussert, R.; Heinrich, W. D.; Aberhan, M. (2009). The Tendaguru Formation (Late Jurassic to Early Cretaceous, southern Tanzania): definition, palaeoenvironments, and sequence stratigraphy. *Fossil Record* 12(2): 141-174. doi:10.5194/fr-12-141-2009
 - `kitchin1929a`: Kitchin, F. L. (1929). On the age of the Upper and Middle Deinosaur-deposits at Tendaguru, Tanganyika Territory. *Geological Magazine* 66(5): 193-220.
 - `schuchert1934a`: Schuchert, C. (1934). The Upper Jurassic age of the Tendaguru dinosaur beds. *American Journal of Science* 27: 463-466.

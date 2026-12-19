@@ -40,7 +40,7 @@
 - `tapia1919a`: Tapia, A. (1919). Una mandibula de Dinosaurioa procedente de Patagonia [A dinosaur mandible from Patagonia]. *Physis, Revista de la Sociedad Argentina de Ciencias Naturales* 4: 369-370.
 - `bonaparte1984a`: Bonaparte, J. F. (1984). I dinosauri dell'Argentina [. *Sulle Orme dei Dinosauri*: 125-143.
 - `brett-surman1989a`: Brett-Surman, M. K. (1989). A revision of the Hadrosauridae (Reptilia: Ornithischia) and their evolution during the Campanian and Maastrichtian. Doctoral thesis, The George Washington University.
-- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum* 111: 1-173.
+- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum*, new series, 111: 1-173.
 - `ibiricu2019a`: Ibiricu, L. M.; Casal, G. A.; Martínez, R. D.; Luna, M.; Canale, J. I.; Álvarez, B. N.; González Riga, B. (2019). A new ornithopod dinosaur (Dinosauria: Ornithischia) from the Late Cretaceous of central Patagonia. *Cretaceous Research* 98: 276-291. doi:10.1016/j.cretres.2019.02.001
 - `bandeira2024a`: Bandeira, K. L. N.; Navarro, B. A.; Pêgas, R. V.; Brilhante, N. S.; Brum, A. S.; de Souza, L. G.; da Silva, R. C.; Gallo, V. (2024). A reassessment of the historical fossil findings from Bahia State (Northeast Brazil) reveals a diversified dinosaur fauna in the Lower Cretaceous of South America. *Historical Biology* 37(3): 548-589. doi:10.1080/08912963.2024.2318406
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.

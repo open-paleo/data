@@ -18,5 +18,5 @@
 
 ## References
 
-- `thulborn1973a`: Thulborn, R. A. (1973). Teeth of ornithischian dinosaurs from the Upper Jurassic of Portugal, with description of a hypsilophodontid (Phyllodon henkeli gen. et sp. nov.) from the Guimarota lignite. *Memórias dos Serviços Geológicos de Portugal* 22: 89-134.
+- `thulborn1973a`: Thulborn, R. A. (1973). Teeth of ornithischian dinosaurs from the Upper Jurassic of Portugal, with description of a hypsilophodontid (Phyllodon henkeli gen. et sp. nov.) from the Guimarota lignite. *Memórias dos Serviços Geológicos de Portugal*, Nova Série, 22: 89-134.
 - `mateus2022b`: Mateus, O.; Estraviz-López, D.; Mateus, S. (2022). Type specimens alone have a strong correlation with taxa record by geological epoch: the case study of the fossil vertebrates named from Portuguese types. *Comunicações Geológicas* 109(1): 57-64.

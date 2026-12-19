@@ -46,9 +46,9 @@
 
 ## References
 
-- `brookins1987a`: Brookins, D. G.; Rigby, J. K., Jr. (1987). Geochronologic and geochemical study of volcanic ashes from the Kirtland Shale (Cretaceous), San Juan Basin, New Mexico. In *The Cretaceous-Tertiary Boundary in the San Juan and Raton Basins, New Mexico and Colorado*, pp. 105-110. doi:10.1130/SPE209-P105
-- `hunt1992a`: Hunt, A. P.; Lucas, S. G. (1992). Stratigraphy, paleontology and age of the Fruitland and Kirtland formations (Upper Cretaceous), San Juan Basin, New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 217-239.
+- `brookins1987a`: Brookins, D. G.; Rigby, J. K., Jr. (1987). Geochronologic and geochemical study of volcanic ashes from the Kirtland Shale (Cretaceous), San Juan Basin, New Mexico. In *The Cretaceous-Tertiary Boundary in the San Juan and Raton Basins, New Mexico and Colorado*, pp. 105-110. *Geological Society of America Special Paper* 209. doi:10.1130/SPE209-P105
+- `hunt1992a`: Hunt, A. P.; Lucas, S. G. (1992). Stratigraphy, paleontology and age of the Fruitland and Kirtland formations (Upper Cretaceous), San Juan Basin, New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 217-239. *New Mexico Geological Society Guidebook* 43.
 
 ## Other references
 
-- `reeside1924a`: Reeside, J. B., Jr. (1924). Upper Cretaceous and Tertiary formations of the western part of the San Juan basin of Colorado and New Mexico.
+- `reeside1924a`: Reeside, J. B., Jr. (1924). Upper Cretaceous and Tertiary formations of the western part of the San Juan basin of Colorado and New Mexico. *U.S. Geological Survey Professional Paper* 134: 1-70.

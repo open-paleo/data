@@ -36,7 +36,7 @@
 ## References
 
 - `bonaparte1985b`: Bonaparte, J. F.; Novas, F. E. (1985). Abelisaurus comahuensis, n.g., n.sp., Carnosauria del Crétacico Tardio de Patagonia [Abelisaurus comahuensis, n.g., n.sp., Carnosauria from the Late Cretaceous of Patagonia]. *Ameghiniana* 21: 259-265.
-- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum* 111: 1-173.
+- `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum*, new series, 111: 1-173.
 - `cerda2021a`: Cerda, I.; Zurriaguz, V. L.; Carballido, J. L.; González, R.; Salgado, L. (2021). Osteology, paleohistology and phylogenetic relationships of Pellegrinisaurus powelli (Dinosauria: Sauropoda) from the Upper Cretaceous of Argentinean Patagonia. *Cretaceous Research* 128. doi:10.1016/j.cretres.2021.104957
 - `sabaj2020a`: Sabaj, M. H. (2020). Codes for natural history collections in ichthyology and herpetology. *Copeia* 108(3): 593-669. doi:10.1643/ASIHCODONS2020
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.

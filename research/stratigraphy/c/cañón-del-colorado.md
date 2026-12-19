@@ -29,4 +29,4 @@
 
 ## Other references
 
-- `casamiquela1983a`: Casamiquela, R. M.; Miolano, A. O. (1983). Hallazgo de vertebrados en la Sierra de los Morados en Talacasto, San Juan [Discovery of vertebrates in the Sierra de los Morados at Talacasto, San Juan]. Universidad Nacional de San Juan, Facultad de Filosofía, Humanidades y Artes.
+- `casamiquela1983a`: Casamiquela, R. M.; Miolano, A. O. (1983). Hallazgo de vertebrados en la Sierra de los Morados en Talacasto, San Juan [Discovery of vertebrates in the Sierra de los Morados at Talacasto, San Juan]. *Publicación Interna*, 20 pp. Universidad Nacional de San Juan, Facultad de Filosofía, Humanidades y Artes.

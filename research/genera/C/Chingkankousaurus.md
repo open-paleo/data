@@ -30,7 +30,7 @@
 
 ## References
 
-- `zhang1996a`: Zhang, Z. Q.; Liu, M. W. (eds.) (1996). 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]. China University of Geosciences Press, Wuhan.
+- `zhang1996a`: Zhang, Z. Q.; Liu, M. W. (eds.) (1996). 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]. *全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]* 37. China University of Geosciences Press, Wuhan.
 - `brusatte2013a`: Brusatte, S. L.; Hone, D. W. E.; Xu, X. (2013). Phylogenetic revision of Chingkankousaurus fragilis, a forgotten tyrannosauroid specimen from the Late Cretaceous of China. In *Tyrannosaurid Paleobiology*. Indiana University Press, Bloomington.
 - `buffetaut1995a`: Buffetaut, E. (1995). An ankylosaurid dinosaur from the Upper Cretaceous of Shandong (China). *Geological Magazine* 132(6): 683-692. doi:10.1017/S0016756800018914
 - `zhang2019a`: Zhang, J.; Wang, X.; Wang, Q.; Jiang, S.; Cheng, X.; Li, N.; Qiu, R. (2019). A new saurolophine hadrosaurid (Dinosauria: Ornithopoda) from the Upper Cretaceous of Shandong, China. *Anais da Academia Brasileira de Ciências* 91(suppl 2). doi:10.1590/0001-3765201720160920

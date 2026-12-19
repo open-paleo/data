@@ -18,6 +18,6 @@
 
 ## References
 
-- `bonaparte1999c`: Bonaparte, J. F. (1999). An armoured sauropod from the Aptian of northern Patagonia, Argentina. In *Proceedings of the Second Gondwanan Dinosaur Symposium (Tomida, Y.; Rich, T. H.; Vickers-Rich, P., eds.)*, pp. 1-12.
+- `bonaparte1999c`: Bonaparte, J. F. (1999). An armoured sauropod from the Aptian of northern Patagonia, Argentina. In *Proceedings of the Second Gondwanan Dinosaur Symposium (Tomida, Y.; Rich, T. H.; Vickers-Rich, P., eds.)*, pp. 1-12. *National Science Museum Monographs* 15.
 - `martinelli2007b`: Martinelli, A. G.; Garrido, A. C.; Forasiepi, A. M.; Paz, E. R.; Gurovich, Y. (2007). Notes on fossil remains from the Early Cretaceous Lohan Cura Formation, Neuquén Province, Argentina. *Gondwana Research* 11(4): 537-552.
 - `bellardini2022b`: Bellardini, F.; Coria, R. A.; Windholz, G. J.; Martinelli, A. G.; Baiano, M. A. (2022). Revisiting the Early Cretaceous sauropod Agustinia ligabuei (Dinosauria: Diplodocoidea) from southern Neuquén Basin (Patagonia, Argentina), with implications on the early evolution of rebbachisaurids. *Historical Biology* 35(12). doi:10.1080/08912963.2022.2142911

@@ -49,7 +49,7 @@
 
 ## References
 
-- `santucci2022a`: Santucci, R. M.; Filippi, L. S. (2022). Last titans: Titanosaurs from the Campanian–Maastrichtian age. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 341-391. Springer International Publishing. doi:10.1007/978-3-030-95959-3_10
+- `santucci2022a`: Santucci, R. M.; Filippi, L. S. (2022). Last titans: Titanosaurs from the Campanian–Maastrichtian age. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 341-391. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_10
 - `fernandes2000a`: Fernandes, L. A.; Coimbra, A. M. (2000). Revisão estratigráfica da parte oriental da Bacia Bauru (Neocretáceo) [Stratigraphic review of the eastern portion of the Bauru Basin (Neocretaceous)]. *Revista Brasileira de Geociências* 30(4): 717-728. doi:10.25249/0375-7536.2000304717728
 - `santucci2001a`: Santucci, R. M.; Bertini, R. J. (2001). Distribuição paleogeográfica e biocronológica dos titanossauros (Saurischia, Sauropoda) do Grupo Bauru, Cretáceo Superior do Sudeste Brasileiro [Paleogeographical and biochronological distributions of the Bauru Group titanosaurids (Saurischia, Sauropoda), Upper Cretaceous of southeastern Brazil]. *Revista Brasileira de Geociências* 31(3): 307-314. doi:10.25249/0375-7536.2001313307314
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.

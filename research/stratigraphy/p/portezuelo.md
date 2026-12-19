@@ -60,7 +60,7 @@
 ## References
 
 - `leanza1999a`: Leanza, H. A. (1999). The Jurassic and Cretaceous terrestrial beds from southern Neuquén Basin, Argentina. *Instituto Superior de Correlación Geológica (INSUGEO), Serie Miscelánea* 4: 1-30.
-- `leanza2001a`: Leanza, H. A.; Hugo, C. A. (2001). Cretaceous red beds from southern Neuquén Basin (Argentina): age, distribution and stratigraphic discontinuities. In *VII International Symposium on Mesozoic Terrestrial Ecosystems*, pp. 117-122.
+- `leanza2001a`: Leanza, H. A.; Hugo, C. A. (2001). Cretaceous red beds from southern Neuquén Basin (Argentina): age, distribution and stratigraphic discontinuities. In *VII International Symposium on Mesozoic Terrestrial Ecosystems*, pp. 117-122. *Asociación Paleontológica Argentina, Publicación Especial* 7.
 - `leanza2004a`: Leanza, H. A.; Apesteguía, S.; Novas, F. E.; de la Fuente, M. S. (2004). Cretaceous terrestrial beds from the Neuquén Basin (Argentina) and their tetrapod assemblages. *Cretaceous Research* 25(1): 61-87.
 - `hugo2001a`: Hugo, C. A.; Leanza, H. A. (2001). Hoja Geológica 3969-IV, General Roca, provincias de Río Negro y Neuquén [Geological Sheet 3969-IV, General Roca, Río Negro and Neuquén provinces]. *Boletín del Instituto de Geología y Recursos Minerales, Servicio Geológico Minero Argentino* 308: 1-65.
 - `garrido2010a`: Garrido, A. C. (2010). Estratigrafía del Grupo Neuquén, Cretácico Superior de la Cuenca Neuquina (Argentina): nueva propuesta de ordenamiento litoestratigráfico [Stratigraphy of the Neuquén Group, Upper Cretaceous of the Neuquén Basin (Argentina): a new proposal for lithostratigraphic arrangement]. *Revista del Museo Argentino de Ciencias Naturales, Nueva Serie* 12(2): 121-177. doi:10.22179/REVMACN.12.239
@@ -71,7 +71,7 @@
 
 ## Other references
 
-- `legarreta1989a`: Legarreta, L.; Gulisano, C. A. (1989). Análisis estratigráfico secuencial de la Cuenca Neuquina (Triásico superior - Terciario inferior) [Sequential stratigraphic analysis of the Neuquén Basin (Upper Triassic - Lower Tertiary)]. In *Cuencas Sedimentarias Argentinas (Chebli, G.; Spalletti, L., eds.)*, pp. 221-243. Universidad Nacional de Tucumán, Tucumán.
+- `legarreta1989a`: Legarreta, L.; Gulisano, C. A. (1989). Análisis estratigráfico secuencial de la Cuenca Neuquina (Triásico superior - Terciario inferior) [Sequential stratigraphic analysis of the Neuquén Basin (Upper Triassic - Lower Tertiary)]. In *Cuencas Sedimentarias Argentinas (Chebli, G.; Spalletti, L., eds.)*, pp. 221-243. *Serie Correlación Geológica* 6. Universidad Nacional de Tucumán, Tucumán.
 - `cazau1973a`: Cazau, L. B.; Uliana, M. A. (1973). El Cretácico superior continental de la Cuenca Neuquina [The continental Upper Cretaceous of the Neuquén Basin]. In *Actas del V Congreso Geológico Argentino*, pp. 131-163.
 - `herreroducloux1938a`: Herrero Ducloux, A. (1938). Reconocimiento de la zona situada entre la vía férrea, el río Neuquén y el meridiano de Plaza Huincul [Reconnaissance of the zone between the railway, the Neuquén River and the meridian of Plaza Huincul]. Yacimientos Petrolíferos Fiscales.
 - `herreroducloux1939a`: Herrero Ducloux, A. (1939). Estratigrafía tectónica de los Estratos con Dinosaurios del Neuquén [Tectonic stratigraphy of the Dinosaur Beds of Neuquén]. *Boletín de Informaciones Petroleras* 16(180): 16-17.

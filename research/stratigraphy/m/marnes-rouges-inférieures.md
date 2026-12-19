@@ -17,7 +17,7 @@
 
 ## References
 
-- `bilotte1985a`: Bilotte, M. (1985). Le Crétacé supérieur des plates-formes est-pyrénéennes [The Upper Cretaceous of the eastern Pyrenean platforms]. *Strata* 5: 1-438.
+- `bilotte1985a`: Bilotte, M. (1985). Le Crétacé supérieur des plates-formes est-pyrénéennes [The Upper Cretaceous of the eastern Pyrenean platforms]. *Strata*, série 2, 5: 1-438.
 
 ## Other references
 

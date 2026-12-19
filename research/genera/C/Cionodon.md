@@ -82,7 +82,7 @@
 - `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
 - `horner2004a`: Horner, J. R.; Weishampel, D. B.; Forster, C. A. (2004). Hadrosauridae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 438-463. University of California Press, Berkeley.
 - `brett-surman1989a`: Brett-Surman, M. K. (1989). A revision of the Hadrosauridae (Reptilia: Ornithischia) and their evolution during the Campanian and Maastrichtian. Doctoral thesis, The George Washington University.
-- `dowling1917a`: Dowling, D. B. (1917). The Southern Plains of Alberta. Government Printing Bureau, Ottawa. doi:10.4095/106740
+- `dowling1917a`: Dowling, D. B. (1917). The Southern Plains of Alberta. *Geological Survey of Canada Memoir* 93, 200 pp. Government Printing Bureau, Ottawa. doi:10.4095/106740
 - `carpenter2002a`: Carpenter, K.; Young, D. B. (2002). Late Cretaceous dinosaurs from the Denver Basin, Colorado. *Rocky Mountain Geology* 37(2): 237-254.
 - `cope1874a`: Cope, E. D. (1874). Report on the stratigraphy and Pliocene vertebrate paleontology of northern Colorado. *Bulletin of the United States Geological and Geographical Survey of the Territories* 1(1): 9-22.
 - `white1973a`: White, T. E. (1973). Catalogue of the genera of dinosaurs. *Annals of Carnegie Museum* 44: 117-155. doi:10.5962/p.243870

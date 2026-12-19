@@ -67,7 +67,7 @@
 ## References
 
 - `stanford2011a`: Stanford, R.; Weishampel, D. B.; Deleon, V. B. (2011). The First Hatchling Dinosaur Reported from the Eastern United States: Propanoplosaurus marylandicus (Dinosauria: Ankylosauria) from the Early Cretaceous of Maryland, U.S.A. *Journal of Paleontology* 85(5): 916-924. doi:10.1666/10-113.1
-- `zarra1989a`: Zarra, L. (1989). Sequence stratigraphy and foraminiferal biostratigraphy for selected wells in the Albemarle Embayment, North Carolina. North Carolina Geological Survey, Raleigh.
+- `zarra1989a`: Zarra, L. (1989). Sequence stratigraphy and foraminiferal biostratigraphy for selected wells in the Albemarle Embayment, North Carolina. *North Carolina Geological Survey Open-File Report* 89-5. North Carolina Geological Survey, Raleigh.
 - `doyle1992a`: Doyle, J. A. (1992). Revised palynological correlations of the lower Potomac Group (USA) and the Cocobeach sequence of Gabon (Barremian-Aptian). *Cretaceous Research* 13(4): 337-349. doi:10.1016/0195-6671(92)90039-S
 - `d'emic2012a`: D'Emic, M. D.; Melstrom, K. M.; Eddy, D. R. (2012). Paleobiology and geographic range of the large-bodied Cretaceous theropod dinosaur Acrocanthosaurus atokensis. *Palaeogeography, Palaeoclimatology, Palaeoecology* 333-334: 13-23. doi:10.1016/j.palaeo.2012.03.003
 - `oreska2013a`: Oreska, M. P. J.; Carrano, M. T.; Dzikiewicz, K. M. (2013). Vertebrate paleontology of the Cloverly Formation (Lower Cretaceous), I: faunal composition, biogeographic relationships, and sampling. *Journal of Vertebrate Paleontology* 33(2): 264-292. doi:10.1080/02724634.2012.717567

@@ -17,4 +17,4 @@
 ## References
 
 - `racey2009a`: Racey, A. (2009). Mesozoic red bed sequences from SE Asia and the significance of the Khorat Group of NE Thailand. *Geological Society, London, Special Publications* 315(1): 41-67. doi:10.1144/SP315.5
-- `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4
+- `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4

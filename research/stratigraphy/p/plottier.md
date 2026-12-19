@@ -65,7 +65,7 @@
 
 ## References
 
-- `musacchio2007a`: Musacchio, E. A.; Vallati, P. (2007). Late Cretaceous non-marine microfossils of the Plottier Formation (Cretaceous) at Zampal, Argentina. In *4th European Meeting on the Palaeontology and Stratigraphy of Latin America (Díaz-Martínez, E.; Rábano, I., eds.)*, pp. 273-278. Instituto Geológico y Minero de España, Madrid.
+- `musacchio2007a`: Musacchio, E. A.; Vallati, P. (2007). Late Cretaceous non-marine microfossils of the Plottier Formation (Cretaceous) at Zampal, Argentina. In *4th European Meeting on the Palaeontology and Stratigraphy of Latin America (Díaz-Martínez, E.; Rábano, I., eds.)*, pp. 273-278. *Cuadernos del Museo Geominero* 8. Instituto Geológico y Minero de España, Madrid.
 - `musacchio2006a`: Musacchio, E. A. (2006). Charophyta del Cretácico Tardío y el Paleoceno del centro oeste de Argentina [Late Cretaceous and Paleocene Charophyta from west central Argentina]. *Revista Brasileira de Paleontologia* 9(1): 93-100. doi:10.4072/rbp.2006.1.10
 - `gonzálezriga2016a`: González Riga, B. J.; Lamanna, M. C.; Ortiz David, L. D.; Calvo, J. O.; Coria, J. P. (2016). A gigantic new dinosaur from Argentina and the evolution of the sauropod hind foot. *Scientific Reports* 6(1). doi:10.1038/srep19165
 - `garrido2010a`: Garrido, A. C. (2010). Estratigrafía del Grupo Neuquén, Cretácico Superior de la Cuenca Neuquina (Argentina): nueva propuesta de ordenamiento litoestratigráfico [Stratigraphy of the Neuquén Group, Upper Cretaceous of the Neuquén Basin (Argentina): a new proposal for lithostratigraphic arrangement]. *Revista del Museo Argentino de Ciencias Naturales, Nueva Serie* 12(2): 121-177. doi:10.22179/REVMACN.12.239

@@ -35,7 +35,7 @@
 
 ## References
 
-- `berkey1927a`: Berkey, C. P.; Morris, F. K. (1927). Geology of Mongolia. American Museum of Natural History, New York.
+- `berkey1927a`: Berkey, C. P.; Morris, F. K. (1927). Geology of Mongolia. *Natural History of Central Asia* II: i-xxxi, 1-475. American Museum of Natural History, New York.
 - `andres2005a`: Andres, B.; Norell, M. A. (2005). The first record of a pterosaur from the Early Cretaceous strata of Öösh (Övörkhangai; Mongolia). *American Museum Novitates* 3472: 1-6.
 - `rougier2001a`: Rougier, G. W.; Novacek, M. J.; McKenna, M. C.; Wible, J. R. (2001). Gobiconodonts from the Early Cretaceous of Oshih (Ashile), Mongolia. *American Museum Novitates* 3348: 1-30.
 - `sereno2010a`: Sereno, P. C. (2010). Taxonomy, cranial morphology, and relationships of parrot-beaked dinosaurs (Ceratopsia: Psittacosaurus). In *New Perspectives on Horned Dinosaurs: The Royal Tyrrell Museum Ceratopsian Symposium (Ryan, M. J.; Chinnery-Allgeier, B. J.; Eberth, D. A., eds.)*, pp. 21-58. Indiana University Press, Bloomington.

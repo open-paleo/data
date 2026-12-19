@@ -37,4 +37,4 @@
 ## Other references
 
 - `benson2010b`: Benson, R. B. J. (2010). The osteology of Magnosaurus nethercombensis (Dinosauria, Theropoda) from the Bajocian (Middle Jurassic) of the United Kingdom and a re-examination of the oldest records of tetanurans. *Journal of Systematic Palaeontology* 8(1): 131-146. doi:10.1080/14772011003603515
-- `barrett1969a`: Barrett, P. J. (1969). Stratigraphy and petrology of the mainly fluviatile Permian and Triassic Beacon rocks, Beardmore Glacier area, Antarctica.
+- `barrett1969a`: Barrett, P. J. (1969). Stratigraphy and petrology of the mainly fluviatile Permian and Triassic Beacon rocks, Beardmore Glacier area, Antarctica. *Institute of Polar Studies, Ohio State University, Report* 34: 1-132.

@@ -67,7 +67,7 @@
 - `batezelli2015a`: Batezelli, A. (2015). Continental systems tracts of the Brazilian Cretaceous Bauru Basin and their relationship with the tectonic and climatic evolution of South America. *Basin Research* 29(S1): 1-25. doi:10.1111/bre.12128
 - `cavalcanti2026a`: Cavalcanti, J. A. D.; da Silva, M. S.; Schobbenhaus, C.; Seer, H. J.; de Moraes, L. C.; Baptista, M. C. (2026). Assessment of paleontological geosites of Uberaba UNESCO Global Geopark (Minas Gerais, Brazil). *International Journal of Geoheritage and Parks* 14(2): 100280. doi:10.1016/j.ijgeop.2026.100280
 - `fernandes2000a`: Fernandes, L. A.; Coimbra, A. M. (2000). Revisão estratigráfica da parte oriental da Bacia Bauru (Neocretáceo) [Stratigraphic review of the eastern portion of the Bauru Basin (Neocretaceous)]. *Revista Brasileira de Geociências* 30(4): 717-728. doi:10.25249/0375-7536.2000304717728
-- `santucci2022a`: Santucci, R. M.; Filippi, L. S. (2022). Last titans: Titanosaurs from the Campanian–Maastrichtian age. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 341-391. Springer International Publishing. doi:10.1007/978-3-030-95959-3_10
+- `santucci2022a`: Santucci, R. M.; Filippi, L. S. (2022). Last titans: Titanosaurs from the Campanian–Maastrichtian age. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 341-391. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_10
 
 ## Other references
 

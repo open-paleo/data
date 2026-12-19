@@ -23,4 +23,4 @@
 ## Other references
 
 - `rogers1993a`: Rogers, R. R.; Swisher, C. C., III; Sereno, P. C.; Monetta, A. M.; Forster, C. A.; Martínez, R. N. (1993). The Ischigualasto tetrapod assemblage (Late Triassic, Argentina) and 40Ar/39Ar dating of dinosaur origins. *Science* 260(5109): 794-797. doi:10.1126/science.260.5109.794
-- `gradstein1995a`: Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Hardenbol, J.; van Veen, P.; Thierry, J.; Huang, Z. (1995). A Triassic, Jurassic and Cretaceous time scale. In *Geochronology, Time Scales and Global Stratigraphic Correlation (Berggren, W. A.; Kent, D. V.; Aubry, M. P.; Hardenbol, J., eds.)*, pp. 95-126. SEPM (Society for Sedimentary Geology). doi:10.2110/pec.95.04.0095
+- `gradstein1995a`: Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Hardenbol, J.; van Veen, P.; Thierry, J.; Huang, Z. (1995). A Triassic, Jurassic and Cretaceous time scale. In *Geochronology, Time Scales and Global Stratigraphic Correlation (Berggren, W. A.; Kent, D. V.; Aubry, M. P.; Hardenbol, J., eds.)*, pp. 95-126. *SEPM Special Publication* 54. SEPM (Society for Sedimentary Geology). doi:10.2110/pec.95.04.0095

@@ -106,8 +106,8 @@
 ## References
 
 - `carter1985a`: Carter, L. D.; Galloway, J. P. (1985). Engineering-geologic maps of northern Alaska, Harrison Bay quadrangle. *United States Geological Survey Open-File Report* 85-256. doi:10.3133/ofr85256
-- `frederiksen2000a`: Frederiksen, N. O.; McIntyre, D. J. (2000). Palynomorph biostratigraphy of mid(?)-Campanian to upper Maastrichtian strata along the Colville River, North Slope of Alaska.
-- `frederiksen1996a`: Frederiksen, N. O.; Sheehan, T. P.; Ager, T. A.; Collett, T. S.; Fouch, T. D.; Franczyk, K. J.; Johnsson, M. (1996). Palynomorph biostratigraphy of Upper Cretaceous to Eocene samples from the Sagavanirktok Formation in its type region, North Slope of Alaska.
+- `frederiksen2000a`: Frederiksen, N. O.; McIntyre, D. J. (2000). Palynomorph biostratigraphy of mid(?)-Campanian to upper Maastrichtian strata along the Colville River, North Slope of Alaska. *U.S. Geological Survey Open-File Report* 00-493, 36 pp.
+- `frederiksen1996a`: Frederiksen, N. O.; Sheehan, T. P.; Ager, T. A.; Collett, T. S.; Fouch, T. D.; Franczyk, K. J.; Johnsson, M. (1996). Palynomorph biostratigraphy of Upper Cretaceous to Eocene samples from the Sagavanirktok Formation in its type region, North Slope of Alaska. *U.S. Geological Survey Open-File Report* 96-84, 44 pp.
 - `mull2003a`: Mull, C. G.; Houseknecht, D. W.; Bird, K. J. (2003). Revised Cretaceous and Tertiary stratigraphic nomenclature in the Colville Basin, northern Alaska. *United States Geological Survey Professional Paper* 1673. doi:10.3133/pp1673
 - `frederiksen1991a`: Frederiksen, N. O. (1991). Pollen zonation and correlation of Maastrichtian marine beds and associated strata, Ocean Point dinosaur locality, North Slope, Alaska. *U.S. Geological Survey Bulletin* 1990-E: 1-24. doi:10.3133/b1990E
 - `frederiksen1988a`: Frederiksen, N. O.; Ager, T. A.; Edwards, L. E. (1988). Palynology of Maastrichtian and Paleocene rocks, lower Colville River region, North Slope of Alaska. *Canadian Journal of Earth Sciences* 25(4): 512-527. doi:10.1139/e88-051

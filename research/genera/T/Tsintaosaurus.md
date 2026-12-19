@@ -62,7 +62,7 @@
 
 ## References
 
-- `zhang1996a`: Zhang, Z. Q.; Liu, M. W. (eds.) (1996). 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]. China University of Geosciences Press, Wuhan.
+- `zhang1996a`: Zhang, Z. Q.; Liu, M. W. (eds.) (1996). 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]. *全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]* 37. China University of Geosciences Press, Wuhan.
 - `an2015a`: An, W.; Kuang, H. W.; Liu, Y. Q.; Peng, N.; Xu, K. M.; Xu, H.; Zhang, P.; Wang, K. B.; Chen, S. Q.; Zhang, Y. X. (2015). Detrital zircon dating and tracing the provenance of dinosaur bone beds from the Late Cretaceous Wangshi Group in Zhucheng, Shandong, East China. *Journal of Palaeogeography* 5(1): 72-99. doi:10.1016/j.jop.2015.11.002
 - `prieto-márquez2013b`: Prieto-Márquez, A.; Wagner, J. R. (2013). The "unicorn" dinosaur that wasn't: a new reconstruction of the crest of Tsintaosaurus and the early evolution of the lambeosaurine crest and rostrum. *PLOS ONE* 8(11): e82268. doi:10.1371/journal.pone.0082268
 - `chure2000a`: Chure, D. J. (2000). A new species of Allosaurus from the Morrison Formation of Dinosaur National Monument (UT-CO) and a revision of the theropod family Allosauridae. Doctoral thesis, Columbia University.

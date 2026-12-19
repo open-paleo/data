@@ -17,5 +17,5 @@
 
 ## References
 
-- `lucas1992a`: Lucas, S. G.; Hunt, A. P. (1992). Triassic stratigraphy and paleontology, Chama Basin and adjacent areas, north-central New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 151-172.
+- `lucas1992a`: Lucas, S. G.; Hunt, A. P. (1992). Triassic stratigraphy and paleontology, Chama Basin and adjacent areas, north-central New Mexico. In *San Juan Basin IV (Lucas, S. G.; Kues, B. S.; Williamson, T. E.; Hunt, A. P., eds.)*, pp. 151-172. *New Mexico Geological Society Guidebook* 43.
 - `cather2013a`: Cather, S. M.; Zeigler, K. E.; Mack, G. H.; Kelley, S. A. (2013). Toward standardization of Phanerozoic stratigraphic nomenclature in New Mexico. *Rocky Mountain Geology* 48(2): 101-124. doi:10.2113/gsrocky.48.2.101

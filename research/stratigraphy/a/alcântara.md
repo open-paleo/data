@@ -38,5 +38,5 @@
 ## Other references
 
 - `novas2009b`: Novas, F. E. (2009). The Age of Dinosaurs in South America. Indiana University Press, Bloomington.
-- `rossetti2001a`: Rossetti, D. F. (2001). Arquitetura deposicional da Bacia de São Luís-Grajaú [Depositional architecture of the São Luís-Grajaú Basin]. In *O Cretáceo na Bacia de São Luís-Grajaú (Rossetti, D. F.; Góes, A. M.; Truckenbrodt, W., eds.)*, pp. 31-46. Museu Paraense Emílio Goeldi.
-- `góes2001a`: Góes, A. M.; Rossetti, D. F. (2001). Gênese da Bacia de São Luís-Grajaú, meio norte do Brasil [Genesis of the São Luís-Grajaú Basin, mid-northern Brazil]. In *O Cretáceo na Bacia de São Luís-Grajaú (Rossetti, D. F.; Góes, A. M.; Truckenbrodt, W., eds.)*, pp. 15-30. Museu Paraense Emílio Goeldi.
+- `rossetti2001a`: Rossetti, D. F. (2001). Arquitetura deposicional da Bacia de São Luís-Grajaú [Depositional architecture of the São Luís-Grajaú Basin]. In *O Cretáceo na Bacia de São Luís-Grajaú (Rossetti, D. F.; Góes, A. M.; Truckenbrodt, W., eds.)*, pp. 31-46. *Coleção Friedrich Katzer*. Museu Paraense Emílio Goeldi.
+- `góes2001a`: Góes, A. M.; Rossetti, D. F. (2001). Gênese da Bacia de São Luís-Grajaú, meio norte do Brasil [Genesis of the São Luís-Grajaú Basin, mid-northern Brazil]. In *O Cretáceo na Bacia de São Luís-Grajaú (Rossetti, D. F.; Góes, A. M.; Truckenbrodt, W., eds.)*, pp. 15-30. *Coleção Friedrich Katzer*. Museu Paraense Emílio Goeldi.

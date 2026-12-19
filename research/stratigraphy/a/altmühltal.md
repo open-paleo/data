@@ -57,7 +57,7 @@
 
 - `niebuhr2014a`: Niebuhr, B.; Pürner, T. (2014). Plattenkalk und Frankendolomit – Lithostratigraphie der Weißjura-Gruppe der Frankenalb (außeralpiner Oberjura, Bayern) [Plattenkalk and Franconian dolomite: lithostratigraphy of the White Jura Group of the Franconian Alb (extra-Alpine Upper Jurassic, Bavaria)]. *Schriftenreihe der Deutschen Gesellschaft für Geowissenschaften* 83: 5-72. doi:10.1127/sdgg/83/2014/5
 - `foth2025a`: Foth, C.; van de Kamp, T.; Tischlinger, H.; Kantelis, T.; Carney, R. M.; Zuber, M.; Hamann, E.; Wallaard, J. J. W.; Lenz, N.; Rauhut, O. W. M.; Frey, E. (2025). A new Archaeopteryx from the lower Tithonian Mörnsheim Formation at Mühlheim (Late Jurassic). *Fossil Record* 28(1): 17-43. doi:10.3897/fr.28.131671
-- `ding2020a`: Ding, A.; Pittman, M.; Upchurch, P.; O'Connor, J.; Field, D. J.; Xu, X. (2020). The biogeography of coelurosaurian theropods and its impact on their evolutionary history. In *Pennaraptoran Theropod Dinosaurs: Past Progress and New Frontiers (Pittman, M.; Xu, X., eds.)*, pp. 117-157. American Museum of Natural History, New York.
+- `ding2020a`: Ding, A.; Pittman, M.; Upchurch, P.; O'Connor, J.; Field, D. J.; Xu, X. (2020). The biogeography of coelurosaurian theropods and its impact on their evolutionary history. In *Pennaraptoran Theropod Dinosaurs: Past Progress and New Frontiers (Pittman, M.; Xu, X., eds.)*, pp. 117-157. *Bulletin of the American Museum of Natural History* 440. American Museum of Natural History, New York.
 - `holtz2004a`: Holtz, T. R.; Molnar, R. E.; Currie, P. J. (2004). Basal Tetanurae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 71-110. University of California Press, Berkeley.
 
 ## Other references
