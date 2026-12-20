@@ -1,9 +1,9 @@
 {
   "_metadata": {
     "attribution": "Open Paleo contributors",
-    "built_at": "2026-12-19T10:27:50.631Z",
+    "built_at": "2026-12-20T05:01:34.283Z",
     "clade_count": 187,
-    "commit": "542c068da3824bcdcc34dea35dd89f43738e50d9",
+    "commit": "bb69dce104f4440b751cf85a5488d6966d4b6347",
     "genus_count": 1436,
     "license": "CC-BY-4.0",
     "paleogeography": {
@@ -12,7 +12,7 @@
       "license": "CC-BY-3.0-AU"
     },
     "schema_version": "0.4.10",
-    "version": "2026.12.19.2"
+    "version": "2026.12.20"
   },
   "timescale": {
     "chart": "ICS International Chronostratigraphic Chart v2024/12",
@@ -16232,7 +16232,7 @@
           "notes": "First proposed the name at subfamily rank and supplied its diagnosis and phylogenetic definition."
         }
       ],
-      "description": "Troodontinae is a subfamily of troodontid theropod dinosaurs named by Gilmore in 1924, with Troodon as its type genus. Its members lived from the Albian stage of the Early Cretaceous to the Maastrichtian stage of the Late Cretaceous in what is now Mongolia, Canada, the United States and 4 other countries. It contains 16 genera, among them Byronosaurus, Saurornithoides and Stenonychosaurus. Its members were bipedal carnivores, from 0.8 to 3.5 meters long. van der Reest and Currie revised it in 2017."
+      "description": "Troodontinae is a subfamily of troodontid theropod dinosaurs named by Gilmore in 1924, with Troodon as its type genus. Its members lived from the Albian stage of the Early Cretaceous to the Maastrichtian stage of the Late Cretaceous in what is now Mongolia, Canada, China and 4 other countries. It contains 16 genera, among them Byronosaurus, Saurornithoides and Stenonychosaurus. Its members were bipedal carnivores, from 0.8 to 3.5 meters long. van der Reest and Currie revised it in 2017."
     },
     "Turiasauria": {
       "rank": "unranked",
@@ -112539,6 +112539,60 @@
           "described_in": "prieto-márquez2012c",
           "authors": "Horner, J. R.",
           "described": 1992
+        },
+        {
+          "name": "Gryposaurus alsatei",
+          "etymology": "Honors Alsate, the legendary last chief of the Chisos Apaches, and alludes to this hadrosaur being the last known to inhabit Texas before the end-Cretaceous extinction.",
+          "pronunciation": {
+            "phonetic": "al-SAH-tay-ie"
+          },
+          "status": "valid",
+          "type_species": false,
+          "period": {
+            "name": [
+              "Late Cretaceous"
+            ],
+            "stage": [
+              "Maastrichtian"
+            ],
+            "from_ma": 72.2,
+            "to_ma": 66
+          },
+          "location": {
+            "country": "US",
+            "region": "Texas",
+            "formation": "Javelina",
+            "part": "upper",
+            "locality": "Rough Run Amphitheater",
+            "region_code": "US-TX",
+            "part_of": "formation",
+            "paleocoordinates": {
+              "latitude": 41.4079,
+              "longitude": -66.2181,
+              "latitude_present": 31.5003,
+              "longitude_present": -99.3554,
+              "age_ma": 69.1,
+              "model": "GOLONKA",
+              "model_plate_id": 101,
+              "approximate": true
+            }
+          },
+          "type_specimen": {
+            "specimen_id": [
+              "TMM 46033-1"
+            ],
+            "specimen_type": "holotype",
+            "institution": "Texas Memorial Museum, Austin, Texas, USA (used for collections now housed in the Vertebrate Paleontology Collections at the Jackson School Museum of Earth History, Austin, Texas, USA), now called the Texas Science and Natural History Museum",
+            "material": "Fragmentary skull with parts of the basioccipital, left palatine, both frontals, left prefrontal, right postorbital, laterosphenoid, right premaxilla, left maxilla, right jugal and left quadrate, both dentaries, the left splenial and part of the right surangular; the axis centrum, the neural arch of a posterior cervical, a sacral centrum, proximal and distal caudal vertebrae and two dorsal ribs; the right humerus, tibia and pubis, right metatarsals II and III and the ungual of pedal digit II; and skin impressions.",
+            "completeness": "partial"
+          },
+          "diagnostic_features": [
+            "Quadrate with the dorsal margin of the quadratojugal notch expanded anteriorly into a distinct process that projects into the infratemporal fenestra.",
+            "Unique combination of a broad frontal with a flat dorsal surface, lacking marked emargination for the nasal or prefrontal and forming a small part of the orbital rim; a narrow prefrontal with a dorsally convex nasal process; a premaxilla with four large conical denticles along the oral margin and a pronounced angular inflection along its ventrolateral border; and a pubis with a long prepubic blade but only a slightly constricted neck."
+          ],
+          "erected_in": "lehman2016a",
+          "authors": "Lehman, T. M.; Wick, S. L.; Wagner, J. R.",
+          "described": 2016
         }
       ],
       "references": [
@@ -112638,6 +112692,43 @@
           "journal": "Transactions of the Royal Society of Canada, series 3",
           "volume": "13",
           "pages": "51-59"
+        },
+        {
+          "id": "lehman2016a",
+          "authors": "Lehman, T. M.; Wick, S. L.; Wagner, J. R.",
+          "year": 2016,
+          "title": "Hadrosaurian dinosaurs from the Maastrichtian Javelina Formation, Big Bend National Park, Texas",
+          "journal": "Journal of Paleontology",
+          "publisher": "Cambridge University Press",
+          "volume": "90",
+          "issue": "2",
+          "pages": "333-356",
+          "doi": "10.1017/jpa.2016.48",
+          "notes": "Names ?Gryposaurus alsatei on partial skeleton TMM 46033-1 from the upper Javelina Formation of Big Bend National Park, Texas, and queries its referral to the genus as resting on tenuous grounds."
+        },
+        {
+          "id": "longrich2024b",
+          "authors": "Longrich, N. R.; Ramírez-Velasco, A. A.; Kirkland, J.; Bermúdez Torres, A. E.; Serrano-Brañas, C. I.",
+          "year": 2024,
+          "title": "Coahuilasaurus lipani, a New Kritosaurin Hadrosaurid from the Upper Campanian Cerro Del Pueblo Formation, Northern Mexico",
+          "journal": "Diversity",
+          "publisher": "MDPI AG",
+          "volume": "16",
+          "issue": "9",
+          "doi": "10.3390/d16090531",
+          "notes": "Suggests that G. alsatei and G. latidens may require genera of their own, and recovers G. alsatei with the South American kritosaurins."
+        },
+        {
+          "id": "dalman2025a",
+          "authors": "Dalman, S. G.; Jasinski, S. E.; Malinzak, D. E.; Lucas, S. G.; Kundrát, M.; Fiorillo, A. R.",
+          "year": 2025,
+          "title": "A new saurolophine hadrosaurid (Ornithischia: Hadrosauridae) from the Upper Cretaceous (Campanian) Hunter Wash Member, Kirtland Formation, San Juan Basin, New Mexico",
+          "book": "Fossil Record 11",
+          "series": "New Mexico Museum of Natural History and Science Bulletin",
+          "publisher": "New Mexico Museum of Natural History and Science",
+          "volume": "101",
+          "pages": "73-114",
+          "notes": "Recovers G. alsatei with Ahshislesaurus and Naashoibitosaurus under parsimony, and outside the Gryposaurus and Rhinorex clade in a Bayesian analysis."
         }
       ],
       "taxonomy": [
@@ -112667,7 +112758,7 @@
       ],
       "authors": "Lambe, L. M.",
       "described": 1914,
-      "description": "Gryposaurus (meaning \"hooked-nosed lizard\") is a genus of saurolophine ornithopod dinosaur named by Lambe in 1914. It lived during the Campanian stage of the Late Cretaceous in what is now Canada and the United States, in the Dinosaur Park, Kaiparowits and Two Medicine formations. It contains 3 species, of which Gryposaurus notabilis is the type species. Gryposaurus was a facultatively bipedal herbivore estimated at 7.5 to 8.2 meters long."
+      "description": "Gryposaurus (meaning \"hooked-nosed lizard\") is a genus of saurolophine ornithopod dinosaur named by Lambe in 1914. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Canada and the United States, in the Dinosaur Park, Kaiparowits, Two Medicine and Javelina formations. It contains 4 species, of which Gryposaurus notabilis is the type species. Gryposaurus was a facultatively bipedal herbivore estimated at 7.5 to 8.2 meters long."
     },
     "Guaibasaurus": {
       "genus": "Guaibasaurus",
@@ -137273,7 +137364,8 @@
           "authors": "Dong, Z.",
           "year": 1973,
           "title": "[Dinosaurs from Wuerho]",
-          "journal": "Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang.  Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica",
+          "book": "Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang",
+          "series": "Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica",
           "volume": "11",
           "pages": "45-52"
         },
@@ -194171,7 +194263,8 @@
           "authors": "Dong, Z.",
           "year": 1973,
           "title": "[Dinosaurs from Wuerho]",
-          "journal": "Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang.  Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica",
+          "book": "Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang",
+          "series": "Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica",
           "volume": "11",
           "pages": "45-52"
         },
@@ -252475,7 +252568,8 @@
           "authors": "Dong, Z.",
           "year": 1973,
           "title": "[Dinosaurs from Wuerho]",
-          "journal": "Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang.  Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica",
+          "book": "Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang",
+          "series": "Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica",
           "volume": "11",
           "pages": "45-52"
         },
@@ -255803,11 +255897,7 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Unserrated mesial and distal carinae on all teeth, absence of serrations on teeth carinae",
-        "Dentary with 32 teeth arranged with diastema in posterior tooth row, more plesiomorphic than Troodon and Saurornithoides",
-        "Fewer neurovascular foramina in lateral groove and more bulbous anterior dentary crowns than Byronosaurus",
-        "Much larger size than Mei, distinguished by overall skeletal proportions",
-        "Distinct paradental groove structure unique among troodontids: deep cleft lingual to tooth row with narrow dorsal groove along dentary surface"
+        "Unique combination of a strap-like, lightly built dentary with a medially curved anterior end; symphyseal foramina; a rugose symphysis facet; and incrassate dentary teeth."
       ],
       "appearance": {
         "integument": "feathered",
@@ -255886,6 +255976,61 @@
           "erected_in": "averianov2007a",
           "authors": "Averianov, A. O.; Sues, H. D.",
           "described": 2007
+        },
+        {
+          "name": "Urbacodon norelli",
+          "etymology": "Honors the American vertebrate paleontologist Mark A. Norell, for his leadership of and contributions to expeditions and fossil discoveries in the Gobi Desert since the early 1990s.",
+          "pronunciation": {
+            "phonetic": "no-REL-ie"
+          },
+          "status": "valid",
+          "type_species": false,
+          "period": {
+            "name": [
+              "Late Cretaceous"
+            ],
+            "stage": [
+              "Coniacian",
+              "Santonian",
+              "Campanian",
+              "Maastrichtian"
+            ],
+            "resolution": "unit",
+            "from_ma": 89.8,
+            "to_ma": 66
+          },
+          "location": {
+            "country": "CN",
+            "region": "Inner Mongolia",
+            "formation": "Iren Dabasu",
+            "locality": "China-Soviet Union joint expedition locality east of Iren Nor, about 25 km northeast of Erenhot",
+            "region_code": "CN-NM",
+            "paleocoordinates": {
+              "latitude": 41.2265,
+              "longitude": 108.2835,
+              "latitude_present": 44.0819,
+              "longitude_present": 113.9078,
+              "age_ma": 77.9,
+              "model": "GOLONKA",
+              "model_plate_id": 628,
+              "approximate": true
+            }
+          },
+          "type_specimen": {
+            "specimen_id": [
+              "LH PV38"
+            ],
+            "specimen_type": "holotype",
+            "institution": "Long Hao Institute of Geology and Palaeontology",
+            "material": "Right dentary, 65 mm long as preserved and missing its posterior half, with 20 alveoli, 11 replacement teeth in place and one that fell out after collection.",
+            "completeness": "fragmentary"
+          },
+          "diagnostic_features": [
+            "Unique combination of two dentary symphyseal foramina; anterior and ventral margins of the dentary meeting below the second dentary alveolus; no dentary chin; a common groove holding the anterior 12 closely packed dentary teeth; and dentary teeth larger than in the type species."
+          ],
+          "erected_in": "wang2024a",
+          "authors": "Wang, S.; Ding, N.; Tan, Q.; Yang, R.; Zhang, Q.; Tan, L.",
+          "described": 2024
         }
       ],
       "pronunciation": {
@@ -255926,7 +256071,7 @@
           "issue": "1",
           "pages": "104-134",
           "doi": "10.1111/cla.12592",
-          "notes": "Described a new Urbacodon specimen from the Upper Cretaceous Iren Dabasu Formation."
+          "notes": "Names U. norelli on right dentary LH PV38 from the Iren Dabasu Formation of Inner Mongolia, revises the diagnosis of the genus, and recovers the two species as sister taxa beside Zanabazar."
         },
         {
           "id": "jones2026c",
@@ -255976,7 +256121,7 @@
       ],
       "authors": "Averianov, A. O.; Sues, H. D.",
       "described": 2007,
-      "description": "Urbacodon is a genus of troodontine theropod dinosaur named by Averianov and Sues in 2007. It lived during the Cenomanian stage of the Late Cretaceous in what is now Uzbekistan, in the Dzharakuduk Formation. Its only species is Urbacodon itemirensis. It was described from a left dentary, 79.2 mm long, with 32 tooth alveoli in two series separated by a diastema. Urbacodon was a bipedal carnivore estimated at about 1 meter long. Aspects of its classification are disputed."
+      "description": "Urbacodon is a genus of troodontine theropod dinosaur named by Averianov and Sues in 2007. It lived during the Cenomanian to Maastrichtian stages of the Late Cretaceous in what is now Uzbekistan and China, in the Dzharakuduk and Iren Dabasu formations. It contains 2 species, of which Urbacodon itemirensis is the type species. It was described from a left dentary, 79.2 mm long, with 32 tooth alveoli in two series separated by a diastema. Urbacodon was a bipedal carnivore estimated at about 1 meter long. Aspects of its classification are disputed."
     },
     "Uriash": {
       "genus": "Uriash",
@@ -262917,7 +263062,8 @@
           "authors": "Dong, Z.",
           "year": 1973,
           "title": "[Dinosaurs from Wuerho]",
-          "journal": "Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang.  Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica",
+          "book": "Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang",
+          "series": "Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica",
           "volume": "11",
           "pages": "45-52",
           "notes": "Erects the genus and type species on an incomplete skeleton from the Wuerho locality."
@@ -265621,7 +265767,8 @@
           "authors": "Dong, Z.",
           "year": 1973,
           "title": "[Dinosaurs from Wuerho]",
-          "journal": "Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang.  Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica",
+          "book": "Reports of Paleontological Expedition to Sinkiang (II): Pterosaurian Fauna from Wuerho, Sinkiang",
+          "series": "Memoirs of the Institute of Vertebrate Paleontology and Paleoanthropology, Academia Sinica",
           "volume": "11",
           "pages": "45-52",
           "notes": "Catalogs the hind limb, now the holotype, as V. 4024-2 from field locality 64041-9 at Wuerho, under Phaedrolosaurus."
@@ -294469,7 +294616,7 @@
         "Erlian"
       ],
       "lithology": "conglomerate and sandstone in the lower part, siltstone and mudstone above",
-      "description": "The Iren Dabasu Formation is a formation in Inner Mongolia, China, dated to the Coniacian to Maastrichtian stages of the Late Cretaceous. It consists mainly of conglomerate and sandstone in the lower part, siltstone and mudstone above. It is also known as the Erlian. Dinosaurs known from it include Alectrosaurus, Archaeornithomimus, Bactrosaurus, Erliansaurus and 4 other genera.",
+      "description": "The Iren Dabasu Formation is a formation in Inner Mongolia, China, dated to the Coniacian to Maastrichtian stages of the Late Cretaceous. It consists mainly of conglomerate and sandstone in the lower part, siltstone and mudstone above. It is also known as the Erlian. Dinosaurs known from it include Alectrosaurus, Archaeornithomimus, Bactrosaurus, Erliansaurus and 5 other genera.",
       "period": {
         "name": [
           "Late Cretaceous"
@@ -295271,7 +295418,7 @@
     "Javelina": {
       "rank": "formation",
       "lithology": "mudstone and sandstone",
-      "description": "The Javelina Formation is a formation in Texas, United States, dated to the Campanian to Maastrichtian stages of the Late Cretaceous. It consists mainly of mudstone and sandstone. The dinosaur Bravoceratops is known from it.",
+      "description": "The Javelina Formation is a formation in Texas, United States, dated to the Campanian to Maastrichtian stages of the Late Cretaceous. It consists mainly of mudstone and sandstone. Dinosaurs known from it include Bravoceratops and Gryposaurus.",
       "period": {
         "name": [
           "Late Cretaceous"
@@ -305157,7 +305304,8 @@
           "volume": "12",
           "issue": "4",
           "pages": "345-377",
-          "doi": "10.1016/0195-6671(91)90015-5"
+          "doi": "10.1016/0195-6671(91)90015-5",
+          "notes": "Argues from Saurolophus that the formation was \"probably deposited sometime during the 8 Ma span of Maastrichtian time, most likely near the middle of the age, at approximately 71 Ma\".\n"
         },
         {
           "id": "karczewska1983a",
@@ -305188,7 +305336,8 @@
           "journal": "Acta Geologica Polonica",
           "volume": "27",
           "issue": "3",
-          "pages": "281-318"
+          "pages": "281-318",
+          "notes": "Describes the formation formally and estimates its age as \"?upper Campanian and ?lower Maastrichtian\".\n"
         },
         {
           "id": "khand1987a",
@@ -305197,15 +305346,6 @@
           "title": "Late Cretaceous and Early Paleogene ostracods of Mongolia and their stratigraphic significance",
           "thesis": "dissertation-abstract",
           "school": "Akademiya Nauk SSSR, Paleontologicheskii Institut, Moscow"
-        },
-        {
-          "id": "shuvalov1974a",
-          "authors": "Shuvalov, V. F.",
-          "year": 1974,
-          "title": "O geologicheskom stroenii i vozraste mestonakhozhdenii Khobur i Khuren-Dukh [On the geological structure and age of the Khobur and Khuren-Dukh localities]",
-          "journal": "Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya",
-          "volume": "1",
-          "pages": "296-304"
         },
         {
           "id": "gradziński1974a",
@@ -305226,7 +305366,86 @@
           "volume": "26",
           "issue": "4",
           "pages": "699-725",
-          "doi": "10.1016/j.cretres.2005.03.004"
+          "doi": "10.1016/j.cretres.2005.03.004",
+          "notes": "Rejects the Lower Campanian limit of Karczewska and Ziembińska-Tworzydło (1983) as \"incorrect\", since the Nemegt overlies the Barun Goyot.\n"
+        },
+        {
+          "id": "gradziński1969a",
+          "authors": "Gradziński, R.; Kaźmierczak, J.; Lefeld, J.",
+          "year": 1969,
+          "title": "Geographical and geological data from the Polish-Mongolian Palaeontological Expeditions",
+          "journal": "Palaeontologia Polonica",
+          "publisher": "Polska Akademia Nauk, Instytut Paleobiologii",
+          "volume": "19",
+          "pages": "33-82",
+          "notes": "Names the Upper Nemegt Beds, later the Nemegt Formation, and finds that their fauna \"indicates that they are of Campanian or Maastrichtian age\".\n"
+        },
+        {
+          "id": "sochava1975a",
+          "authors": "Sochava, A. V.",
+          "year": 1975,
+          "title": "Стратиграфия и литология верхнемеловых отложений Южной Монголии [Stratigraphy and lithology of the Upper Cretaceous deposits of southern Mongolia]",
+          "book": "Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)",
+          "series": "Sovmestnaya Sovetsko–Mongolskaya Nauchno-Issledovatelskaya Geologicheskaya Ekspeditsia",
+          "volume": "13",
+          "pages": "113-182",
+          "notes": "Draws the boundary between the Lower and Upper Senonian at the base of the formation. The Upper Senonian is read as the Campanian and Maastrichtian, after Gale and colleagues (2020).\n"
+        },
+        {
+          "id": "gale2020a",
+          "authors": "Gale, A. S.; Mutterlose, J.; Batenburg, S.; Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Petrizzo, M. R.",
+          "year": 2020,
+          "title": "The Cretaceous Period",
+          "book": "Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)",
+          "publisher": "Elsevier, Amsterdam",
+          "pages": "1023-1086",
+          "doi": "10.1016/B978-0-12-824360-2.00027-9",
+          "notes": "The Senonian was replaced by the Coniacian, Santonian, Campanian and Maastrichtian.\n"
+        },
+        {
+          "id": "penkalski2026a",
+          "authors": "Penkalski, P.",
+          "year": 2026,
+          "title": "The morphology and systematics of Pinacosaurus",
+          "journal": "Historical Biology",
+          "pages": "1-42",
+          "doi": "10.1080/08912963.2026.2633178",
+          "notes": "\"The Nemegt spans the Campanian-Maastrichtian boundary, extending from perhaps 73–70 Ma\".\n"
+        },
+        {
+          "id": "lucas1998a",
+          "authors": "Lucas, S. G.; Estep, J. W.",
+          "year": 1998,
+          "title": "Vertebrate biostratigraphy and biochronology of the Cretaceous of China",
+          "book": "Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)",
+          "series": "New Mexico Museum of Natural History and Science Bulletin",
+          "volume": "14",
+          "pages": "1-20",
+          "notes": "Argues from Saurolophus for \"an early Maastrichtian age for the type fauna of the Nemegtian\".\n"
+        },
+        {
+          "id": "hicks1999a",
+          "authors": "Hicks, J. F.; Brinkman, D. L.; Nichols, D. J.; Watabe, M.",
+          "year": 1999,
+          "title": "Paleomagnetic and palynologic analyses of Albian to Santonian strata at Bayn Shireh, Burkhant, and Khuren Dukh, eastern Gobi Desert, Mongolia",
+          "journal": "Cretaceous Research",
+          "publisher": "Elsevier BV",
+          "volume": "20",
+          "issue": "6",
+          "pages": "829-850",
+          "doi": "10.1006/cres.1999.0188",
+          "notes": "Gives the lower Edmonton Formation of Alberta, which shares Saurolophus with the Nemegt, as \"very latest Campanian and earliest Maastrichtian, from between 71.5 and 69.5 Ma\"; an age for another unit, so it adds no stage.\n"
+        },
+        {
+          "id": "fanti2024a",
+          "authors": "Fanti, F.; Cantelli, L.; Currie, P. J.; Funston, G. F.; Cenni, N.; Catellani, S.; Chinzorig, T.; Tsogtbaatar, K. H.; Barsbold, R.",
+          "year": 2024,
+          "title": "High-resolution UAV maps of the Gobi Desert provide new insights into the Upper Cretaceous of Mongolia",
+          "journal": "Cretaceous Research",
+          "volume": "161",
+          "pages": "105916",
+          "doi": "10.1016/j.cretres.2024.105916",
+          "notes": "The early Maastrichtian age is conventional, and \"direct evidence (biostratigraphic or radioisotopic data) to support this claim has never been provided\".\n"
         }
       ]
     },
