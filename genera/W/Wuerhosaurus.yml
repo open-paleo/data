@@ -89,6 +89,44 @@ species:
         bony plates.
       completeness: partial
     erected_in: dong1973a
+  - name: Wuerhosaurus ordosensis
+    pronunciation:
+      phonetic: OR-do-SEN-sis
+    status: nomen dubium
+    type_species: false
+    period:
+      name:
+        - Early Cretaceous
+      stage:
+        - Barremian
+        - Aptian
+        - Albian
+      resolution: unit
+    location:
+      country: CN
+      locality: Yangpo Village, Bojianghaizi Town, Dongsheng District
+      region: CN-NM
+      formation: Ejinhoro
+      notes: Hou and Ji (2017) give the holotype's horizon as the Luohandong
+        Formation of the Zhidan Group, citing Dong (1993), who names the
+        Ejinhoro Formation.
+    size:
+      length_m:
+        min: 5
+        max: 5
+      weight_kg:
+        min: 1500
+        max: 1500
+    type_specimen:
+      specimen_id:
+        - IVPP V6877
+      specimen_type: holotype
+      institution: IVPP
+      material: An articulated series of three cervical, 11 dorsal, five sacral
+        and five caudal vertebrae, with cervical, dorsal and sacral ribs, and a
+        right ilium.
+      completeness: partial
+    erected_in: dong1993b
 references:
   - id: dong1973a
     notes: Erects the genus and type species on an incomplete skeleton from the
@@ -96,15 +134,27 @@ references:
   - id: dong1990b
     notes: Reviews the Asian stegosaurs and gives a fuller account of the
       holotype material and diagnosis.
+  - id: dong1993b
+    notes: Erects Wuerhosaurus ordosensis on holotype IVPP V6877, a partial
+      skeleton from the Ejinhoro Formation near Yangpo (printed Yang-paul),
+      Ordos Basin.
   - id: maidment2008a
     notes: Recombines the type species as Stegosaurus homheni, treating the genus
       as invalid, and regards Wuerhosaurus ordosensis as a nomen dubium.
+  - id: maidment2010a
+    notes: Reports Maidment and colleagues (2008) as referring the
+      Wuerhosaurus ordosensis material to Stegosaurus homheni.
+  - id: hou2017a
+    notes: Refers a sacrum with ilia, IG13928, to Wuerhosaurus ordosensis and
+      keeps the species apart from W. homheni on the ilium. Source of the type
+      locality.
   - id: raven2023a
     notes: Reinstates the genus, recognizing Hesperosaurus, Stegosaurus and
       Wuerhosaurus as distinct given their labile positions.
   - id: jia2024a
     notes: Counts the genus among the few valid Cretaceous stegosaurs in the
-      description of Yanbeilong.
+      description of Yanbeilong, listing both W. homheni and W. ordosensis as
+      valid.
   - id: sánchez-fenollosa2025a
     notes: Reports topologies that challenge the synonymization with Stegosaurus,
       while undermining the candidate autapomorphy.
@@ -115,4 +165,6 @@ references:
     notes: Compares the genus with Hesperosaurus in the description of that
       taxon.
   - id: paul2024a
-    notes: Source of the length and mass estimates.
+    notes: Source of the length and mass estimates of both species. Prints the
+      second as Wuerhosaurus? ordosensis, uncertain whether it is W. homheni or
+      another genus.
