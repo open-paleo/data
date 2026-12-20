@@ -1,5 +1,25 @@
 # *Urbacodon*
 
+## Does *Urbacodon itemirensis* take a diagnosis of its own?
+
+*2026-12-19*
+
+**Conclusion.** No. The diagnosis Averianov and Sues (2007) give under the species sets it apart only from other genera: from *Troodon* and four other troodontids by teeth without serrations, from *Byronosaurus* by fewer neurovascular foramina and more bulbous anterior dentary crowns, and from *Mei* by much larger size. The revised diagnosis of the genus by Wang and colleagues (2024) now does that work, and no paper read diagnoses *U. itemirensis* against *U. norelli*. Governs the absence of `diagnostic_features` on [*Urbacodon itemirensis*](../../../genera/U/Urbacodon.yml).
+
+**Evidence.**
+- averianov2007a, p. 88: "Distinguished from *Troodon* Leidy, 1856" and four other troodontids "by the absence of serrations on the teeth, from *Byronosaurus* Norell et al., 2000 by the presence of fewer neurovascular foramina in the lateral groove on the dentary and by more bulbous anterior dentary crowns, and from *Mei* Xu and Norell, 2004 by much larger size".
+- averianov2007a, p. 88: a diastema in the tooth row "might prove diagnostic for the new taxon unless it merely represents an individual variation".
+- wang2024a, p. 108: "A troodontid distinguished from Urbacodon itemirensis in having a unique combination of features".
+- wang2024a, p. 109: "it is impossible to determine whether a diastema is present or absent in the same position in U. norelli".
+- wang2024a, p. 107: the genus has "strap-like and lightly-built dentary with a medially curved anterior end (character 68:1)".
+- averianov2016a, p. 109: "Urbacodon temirensis differs from other Late Cretaceous troodontids in having a straight dentary that does not curve medially at its symphyseal end."
+
+**Ruled out.**
+- *The 2007 diagnosis as the species' `diagnostic_features`.* Three of its characters are stated only against *Byronosaurus* and *Mei*, and a species entry is not compared with other genera. The fourth, teeth without serrations, separates the species from other genera; no paper read sets it against *U. norelli*.
+- *The diastema.* Averianov and Sues (2007) leave open whether it is individual variation, and the *U. norelli* holotype lacks the part of the tooth row where it would lie.
+
+**Open.** A diagnosis of *U. itemirensis* against *U. norelli*, and whether the anterior end of its dentary curves medially, as the genus diagnosis of Wang and colleagues (2024) has it, or is straight, as Averianov and Sues (2016) write of it. A redescription of ZIN PH 944/16 would settle both.
+
 ## Is *Urbacodon norelli* founded on adequate material?
 
 *2026-12-19*
@@ -61,7 +81,9 @@
 
 ## References
 
+- `averianov2007a`: Averianov, A. O.; Sues, H. D. (2007). A new troodontid (Dinosauria: Theropoda) from the Cenomanian of Uzbekistan, with a review of troodontid records from the territories of the former Soviet Union. *Journal of Vertebrate Paleontology* 27(1): 87-98. doi:10.1671/0272-4634(2007)27[87:antdtf]2.0.co;2
 - `wang2024a`: Wang, S.; Ding, N.; Tan, Q.; Yang, R.; Zhang, Q.; Tan, L. (2024). A new Urbacodon (Theropoda, Troodontidae) from the Upper Cretaceous Iren Dabasu Formation, China: Implications for troodontid phylogeny and tooth biology. *Cladistics* 41(1): 104-134. doi:10.1111/cla.12592
+- `averianov2016a`: Averianov, A. O.; Sues, H. D. (2016). Troodontidae (Dinosauria: Theropoda) from the Upper Cretaceous of Uzbekistan. *Cretaceous Research* 59: 98-110. doi:10.1016/j.cretres.2015.11.005
 - `rivera-sylva2026a`: Rivera-Sylva, H. E.; Aguillón-Martínez, M. C.; Flores-Ventura, J.; Sánchez-Uribe, I. E.; Guzmán-Gutiérrez, J. R.; Longrich, N. R. (2026). A Thick-Skulled Troodontid Theropod from the Late Cretaceous of Mexico. *Diversity* 18(1). doi:10.3390/d18010038
 
 ## Other references
