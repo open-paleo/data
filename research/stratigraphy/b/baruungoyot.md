@@ -1,78 +1,57 @@
 # Baruungoyot
 
-## Does Shuvalov's svita age date the Baruungoyot?
+## What is the age of the Baruungoyot?
 
-*2026-11-27*
+*2026-12-20*
 
-**Conclusion.** No, not alone; the Santonian stands on other readings, and the dispute is reworded. Shuvalov's (2000) Baruungoyot Svita "unites" the red beds of the Djadokhta Formation, the Djadokhta and Bayanzag svitas and others, so his Santonian–Campanian is an age for several units together. Karczewska and Ziembińska-Tworzydło's (1983) "?Late Santonian" follows from the bound their charophytes set on the Nemegt above. The Santonian keeps Alifanov and Barsbold's (2009) queried "?Lower Santonian" for the *Ceratonykus* horizon, a query on a stage they commit to. Governs the `dispute` and the note on shuvalov2000a on [Baruungoyot](../../../stratigraphy/b/baruungoyot.yml); `stages` unchanged.
-
-**Evidence.**
-- shuvalov2000a, p. 268: "The Baruungoyot Svita unites the red sediments of the Djadokhta Formation (Berkey and Morris, 1927; Kielan-Jaworowska, 1968, 1970, 1975; Kaie and Devyatkin, 1969), the Djadokhta Svita (Barsbold, 1972, 1983), or the Bayanzag Svita (Khand, 1974)".
-
-**Ruled out.**
-- *Santonian from Shuvalov.* An age for several units together.
-
-**Open.** Unchanged.
-
-## Do the Baruungoyot's Santonian and Maastrichtian survive?
-
-*2026-11-26*
-
-**Conclusion.** Yes, both. The Santonian rests on Shuvalov's (2000) own Santonian–Campanian from the unit's molluscs, ostracods and turtles, and on Alifanov's (2009) queried "?Lower Santonian" for the Ceratonykus horizon. The Maastrichtian rests on Fanti and colleagues (2012), who give the upper beds "Campanian-Maastrichtian" and, from their own sections, find the upper Baruungoyot interfingering with the Nemegt and the two in partial overlap in time. Fowler's (2020) "lower Maastrichtian" is a passing label and adds nothing. Governs `stages` on [Baruungoyot](../../../stratigraphy/b/baruungoyot.yml), unchanged.
+**Conclusion.** Santonian to Maastrichtian, with the older limit in dispute. The Campanian is the conclusion of the authors who collected the formation's fauna and described it: Kielan-Jaworowska and Barsbold (1972), from its mammals; Kielan-Jaworowska (1974), from its multituberculates; Gradziński, Kielan-Jaworowska and Maryańska (1977), whose "?middle Campanian" is a queried stage and counts; and Martinson (1982), from its dinosaurs and its position between the Bayanshiree and the Nemegt. The Santonian stands on two claims. Alifanov (2008) and Alifanov and Barsbold (2009) give the horizons of their holotypes, in the formation at Khermeen Tsav, as "?Lower Santonian", a single queried stage in papers that give no other age. Khand and colleagues (2000) call the formation's deposits at Altan Uul "Santonian–Campanian" in their text and set it against the Campanian alone in their table; the paper contradicts itself, so both count. The Maastrichtian stands on Gradziński and Jerzykiewicz (1974), who defined the formation and give it as "? Campanian—Maastrichtian" in the abstract of their paper in Sedimentary Geology, and on Napoli and colleagues (2021), for whom the strata at Khulsan "are Campanian to Maastrichtian in age". The record carries a `dispute`: the "?Lower Santonian" of the Khermeen Tsav beds cannot stand together with the "?Middle Campanian" that Kielan-Jaworowska (1974) gives the same beds; neither is rejected in the papers read. Karczewska and Ziembińska-Tworzydło's (1983) "?Late Santonian", drawn from the limit their charophytes set on the Nemegt above, is superseded: Van Itterbeeck and colleagues (2005) name it and set a Campanian against it. Governs `period: [Late Cretaceous]`, `stages: [Santonian, Campanian, Maastrichtian]` and `dispute` on [Baruungoyot](../../../stratigraphy/b/baruungoyot.yml).
 
 **Evidence.**
-- fanti2012a, p. 1: "Specimen MPC-D 107/15 was collected from the upper beds of the Baruungoyot Formation (Campanian-Maastrichtian)"; "data presented here indicate partial overlap across the Baruungoyot-Nemegt transition".
-
-**Ruled out.**
-- *Maastrichtian from Fowler (2020).* A passing label.
-
-**Open.** Nothing.
-
-## Do Shuvalov's basalt dates of 78–80 Myr belong to the svita?
-
-*2026-11-25*
-
-**Conclusion.** Only as his text states them. Shuvalov (2000) gives K–Ar dates of 78–80 Myr from basalts "in the middle and upper parts of the svita", but his Table 14.2 lists two other figures under the Baruungoyot Svita: 75 ± 7 Myr from an upper-svita basalt at Chuluut Uul, and 80 Myr from a North Mongolian "basaltic sheet on the Lower Cretaceous" that the row does not place in the svita. All three are Campanian on the ICS chart v2024/12, so the stages are unaffected; the dispute summary now says what the table shows. Governs the `dispute` and the note on shuvalov2000a on [Baruungoyot](../../../stratigraphy/b/baruungoyot.yml); `stages` unchanged.
-
-**Evidence.**
-- shuvalov2000a, pp. 269–270: "K–Ar dates from basalts in the middle and upper parts of the svita (in the gorge Borzongiin Gobi and others) are 78–80 Myr (Campanian)."
-- shuvalov2000a, Table 14.2, p. 261: under "Baruungoyot Svita", "1. South Gobi, Chuluut Uul mountain, upper part of svita, basalt", "75 ± 7 (IGEM)"; "2. North Mongolia, Tsagaan Nuur depression, basaltic sheet on the Lower Cretaceous", "80 (IG)".
-
-**Ruled out.**
-- *78–80 Myr as table dates from within the svita.* The table has neither figure for a sample placed in the svita.
-
-**Open.** Nothing.
-
-## What do the cited works say about the age of the Baruungoyot?
-
-*2026-11-23*
-
-**Conclusion.** Santonian to Maastrichtian, with the older limit disputed. The Campanian is the reading of Gradziński and Jerzykiewicz (1974), who redefined the formation, of Kielan-Jaworowska (1974) and of Van Itterbeeck and colleagues (2005); Khand and colleagues (2000) give it in their table and mollusc scheme while calling the deposits Santonian–Campanian in their text, and concede that the formation's position remains unclear. The Santonian rests on Shuvalov's (2000) own dating of the svita and on Karczewska and Ziembińska-Tworzydło's (1983) charophytes. The Maastrichtian comes from the top of the formation, which interfingers with the Nemegt Formation: Fanti and colleagues (2012) give the upper beds at Nemegt as Campanian to Maastrichtian, which matches the gradual passage Gradziński and Jerzykiewicz (1974) describe. Governs `stages: [Santonian, Campanian, Maastrichtian]` and `dispute` on [Baruungoyot](../../../stratigraphy/b/baruungoyot.yml).
-
-**Evidence.**
-- gradziński1974a, p. 111, Abstract: "The Barun Goyot Formation (previously termed Lower Nemegt Beds) is composed of clastic continental sediments of red-beds type; it is probably of Campanian age. The thickness of the formation exceeds 110 m. It is overlain by the Nemegt Formation (previously termed Upper Nemegt Beds), probably of Maastrichtian age; the passage between the two formations is gradual."
-- kielan-jaworowska1974a, p. 234: "In the younger Asiatic Barun Goyot Formation, which is of Campanian age, the multituberculate fauna so far described consists of three genera"; "The post-Campanian multituberculate records are very scanty in Asia".
-- kielan-jaworowska1974a, p. 233: the gap in the record depends "on whether the Djadokhta Formation of Asia is of Coniacian or Santonian age. In this discussion let us assume that the Djadokhta Formation is of Coniacian age".
-- karczewska1983a, pp. 144–145: the charophytes indicate "that the Nemegt Formation is not younger than Lower Campanian. Accordingly, underlying Barun Goyot Formation and Djadokhta Formations must be older than the Lower Campanian"; "The Barun Goyot Formation (and its stratigraphic equivalent red beds of Khermeen Tsav) is probably of ?Late Santonian age. This agrees in general with the opinion of Kielan-Jaworowska (1974) based on the development of the multituberculates."
-- shuvalov2000a, p. 268: the section heading "Baruungoyot Svita (Santonian–Campanian)"; "The Baruungoyot Svita unites the red sediments of the Djadokhta Formation" with the red and multicolored beds of many other Gobi localities.
-- shuvalov2000a, pp. 269–270: "most researchers give a Senonian, most likely Campanian, age. Kielan-Jaworowska (1968, 1970) lowered the age of the Djadokhta to Coniacian–Santonian on the basis of mammal remains"; "molluscs, ostracods, and turtles do not allow an age greater than Santonian. In addition, K–Ar dates from basalts in the middle and upper parts of the svita (in the gorge Borzongiin Gobi and others) are 78–80 Myr (Campanian). Hence, we date the Baruungoyot Svita as Santonian–Campanian".
-- shuvalov2000a, p. 261, Table 14.2: under the Baruungoyot Svita, "South Gobi, Chuluut Uul mountain, upper part of svita, basalt", "75 ± 7", and "North Mongolia, Tsagaan Nuur depression, basaltic sheet on the Lower Cretaceous", "80".
-- vanitterbeeck2005b, p. 714: "Karczewska and Ziembinska-Tworzydlo (1983) proposed a Santonian age for the Barun Goyot Formation; however, radiometric calibrations (Shuvalov, 2000) have provided a Campanian age for this formation", and on that basis they "regard the age estimation for the Nemegt Formation as proposed by Karczewska and Ziembinska-Tworzydlo (1983) as incorrect".
-- vanitterbeeck2005b, p. 701: "the Djadokhta and Barun Goyot formations are considered the equivalents of the Judithian Stage of North America, in which case they are respectively mid- and Late Campanian in age. This age estimation is supported by the radiometric ages of the volcanic layers within the Barun Goyot Formation".
-- khand2000a, pp. 68–69: "The Santonian–Campanian deposits of the Baruungoyot Formation in the Altan uul-4 yield the prints of leaves of *Ginkgo, Platanus, Trochodendroides, Nelumbo* and *Quereuxia*."
+- kielan-jaworowska1972a, p. 9: "A preliminary investigation of the mammals collected, studied by the first author, indicates that the Lower Nemegt Beds are somewhat younger than the Djadokhta Formation, being probably of Campanian age."
+- kielan-jaworowska1974b, p. 23, Abstract: "The degree of anatomical differentiation of multituberculates indicates Campanian as the age of the Barun Goyot Formation."
+- kielan-jaworowska1974b, p. 28: "On the basis of the above data I estimate the age of the Barun Goyot Formation as ?Campanian, possibly Middle Campanian (see Text-fig. 2)."
+- kielan-jaworowska1974b, p. 34: "*Type horizon and locality:* ?Middle Campanian, Barun Goyot Formation, locality Khermeen Tsav II, Gobi Desert, Mongolia."; p. 40: "*Type horizon and locality:* ?Middle Campanian, Barun Goyot Formation, Khermeen Tsav I, Gobi Desert, Mongolia."
+- gradziński1977a, p. 309: "It follows from the foregoing discussion that as „best guesses" the estimated stages are: Djadokhta Formation — ?upper Santonian and/or ?lower Campanian; Barun Goyot Formation — ?middle Campanian; Nemegt Formation — ?upper Campanian and ?lower Maastrichtian."
+- martinson1982a, p. 28: "Поэтому барунгойотский комплекс мы относим к кампану." ("We therefore assign the Barungoyot assemblage to the Campanian", translated); the sentence before it rests the age on "finds of armoured and horned dinosaurs" and on "the position of the formation between the Santonian sequences of the Bainshirein Formation and the Maastrichtian deposits of the Nemegt Formation" (translated).
+- alifanov2008a, p. 623: "Mongolia, Southern Gobi Aimak, Nemegt Basin, Khermin Tsav locality; Upper Cretaceous, ?Lower Santonian, Baruungoyot Formation."
+- alifanov2009a, p. 97: "Mongolia, South Gobi Aimag, Nemegt Depression, Khermiin Tsav locality; Upper Cretaceous, ?Lower Santonian, Baruungoyot Formation."
+- khand2000a, p. 68: "The Santonian–Campanian deposits of the Baruungoyot Formation in the Altan uul-4 yield the prints of leaves of *Ginkgo, Platanus, Trochodendroides, Nelumbo* and *Quereuxia.*"
 - khand2000a, Table 2: the Baruungoyot is set against the Campanian row alone.
-- khand2000a, p. 69: the mollusc assemblages of Martinson (1982) include "Baruungoyotian (Campanian) and Nemegtian (Maastrichtian)".
-- khand2000a, p. 63: "The Javkhlant Formation (Baruungoyot Formation by Shuvalov and Stankevich [21])" of the eastern Gobi; "The fossil horizon of the Javkhlant Formation is correlative with the Santonian-Campanian Stage".
-- khand2000a, p. 76: "The position of some stratigraphic divisions, for example, Bayanshiree, Baruungoyot and others, more lower divisions remain to be quite unclear."
-- fanti2012a, p. 1, Abstract: the nest "was collected from the upper beds of the Baruungoyot Formation (Campanian-Maastrichtian)".
-- fanti2012a, p. 2, Geology and Stratigraphy: the cuts at Nemegt "provide some of the best exposures of the upper Campanian - lower Maastrichtian Baruungoyot and Nemegt formations".
-- fanti2012a, p. 13, Discussion: *Nemegtomaia* "is found in the typical upper Baruungoyot Formation facies, in the Baruungoyot-Nemegt interfingering interval, and also in the Nemegt Formation".
+- gradziński1974b, p. 249, Abstract: "The Barun Goyot Formation (? Campanian—Maastrichtian) consists of continental red-bed type sandstones."
+- gradziński1974b, p. 250: "The Upper Cretaceous (? Campanian—Maastrichtian) deposits are exposed in the northern and central parts of the Nemegt Basin."; "They consist of two formations, the younger called the Nemegt Formation, and the older the Barun Goyot Formation."
+- gradziński1974a, p. 111, Abstract: "The Barun Goyot Formation (previously termed Lower Nemegt Beds) is composed of clastic continental sediments of red-beds type; it is probably of Campanian age."
+- napoli2021a, p. 3: "All that can be said with certainty is that the Barun Goyot strata at Khulsan are Campanian to Maastrichtian in age."
+- karczewska1983a, pp. 144–145: "Accordingly, underlying Barun Goyot Formation and Djadokhta Formations must be older than the Lower Campanian (Table 2)"; "The Barun Goyot Formation (and its stratigraphic equivalent red beds of Khermeen Tsav) is probably of ?Late Santonian age."
+- vanitterbeeck2005b, p. 714: "Karczewska and Ziembinska-Tworzydlo (1983) proposed a Santonian age for the Barun Goyot Formation; however, radiometric calibrations (Shuvalov, 2000) have provided a Campanian age for this formation."
+- sochava1975a, p. 135: "Учитывая альб-сеноманский возраст саиншандинской свиты в стратотипе Восточной Гоби, мы датируем барунгойотскую свиту в пределах сеномана — нижнего сенона." ("Taking into account the Albian–Cenomanian age of the Sainshand Formation in its stratotype in the Eastern Gobi, we date the Barungoyot Formation within the Cenomanian – Lower Senonian", translated).
+- sochava1975a, Fig. 32: the stage "Турон – нижний сенон" (Turonian – Lower Senonian) is set against the Barungoyot Formation, which takes in beds 1–4 of the Bain-Dzak–Khashiatu section.
+- shuvalov2000a, p. 268: "The Baruungoyot Svita unites the red sediments of the Djadokhta Formation (Berkey and Morris, 1927; Kielan-Jaworowska, 1968, 1970, 1975; Kaie and Devyatkin, 1969), the Djadokhta Svita (Barsbold, 1972, 1983), or the Bayanzag Svita (Khand, 1974)".
+- shuvalov2000a, pp. 269–270: "molluscs, ostracods, and turtles do not allow an age greater than Santonian. In addition, K–Ar dates from basalts in the middle and upper parts of the svita (in the gorge Borzongiin Gobi and others) are 78–80 Myr (Campanian). Hence, we date the Baruungoyot Svita as Santonian–Campanian".
+- shuvalov2000a, Table 14.2, p. 261: under "Baruungoyot Svita", "1. South Gobi, Chuluut Uul mountain, upper part of svita, basalt", "75 ± 7 (IGEM)".
+- carpenter2011a, p. 4: "This date is probably from Djadokhta or Djadokhta equivalent strata because Barun Goyot Formation (sensu stricto) has not been identified so far east (GRADZIŃSKI & JERZYKIEWICZ 1974a, b)."
+- shuvalov1977a, p. 4 of the file: "Возраст барунгойотской свиты по фауне моллюсков, динозавров и других ископаемых датируется поздним сантоном-кампаном." ("The age of the Barungoyot Formation, from the fauna of mollusks, dinosaurs and other fossils, is dated as late Santonian–Campanian", translated), for the svita of the Baishin Tsav region in the eastern Gobi.
+- fanti2012a, p. 2: "The cuts are up to 45 meters deep and provide some of the best exposures of the upper Campanian - lower Maastrichtian Baruungoyot and Nemegt formations, which have been largely discussed in the literature [25–33]."
+- fanti2012a, p. 1, Abstract: "Specimen MPC-D 107/15 was collected from the upper beds of the Baruungoyot Formation (Campanian-Maastrichtian)"; "data presented here indicate partial overlap across the Baruungoyot-Nemegt transition".
+- hicks2001a, p. 1: "The sections can be quite reliably correlated to the Geomagnetic Reversal Time Scale (GRTS) and clearly lie in the Campanian/Maastrichtian interval that extends from the uppermost part of subchron C33n, through chron 32 into the lower half of chron 31."
+- carpenter2011a, p. 4: "HICKS et al. (2001) reported that the magnetostratigraphy of the Barun Goyot and Nemegt Formations in the Nemegt Basin span the uppermost part of subchron C33n to the lower half of Chron 31, i.e., late Campanian-earliest Maastrichtian."; p. 36: "The *Saichania* specimens all come from the upper Campanian-earliest Maastrichtian Barun Goyot Formation at Khulsan in southern Mongolia."
+- kielan-jaworowska1984a, p. 174: "It follows that the Barun Goyot Formation may belong to the ?upper part of the Santonian Stage and the Djadokhta Formation to the ?lower part of the Santonian or ?upper part of the Coniacian Stage."
+- chinzorig2017a, p. 1: the Djadokhta "is disconformably overlain by the Baruungoyot Formation (Santonian-Campanian)", with citations 12 to 15.
+- turner2012a, p. 87: "Barsbold et al. (1987) discussed, but did not name, a somewhat plesiomorphic troodontid (IGM 100/44) from the late Albian to early Cenomanian Baruungoyot Svita, Mongolia."
+- lillegraven1986a, p. 54: "Stankevitch and Khand (1976, p. 361, abstract in English) dated the Barun Goyot Formation as Santonian-Maastrichtian on the basis of ostracodes".
+- eberth2017a, p. 49: "Most of the 152 m thick composite section exposed at Hermiin Tsav is dominated by alluvial facies assignable to the Baruungoyot Formation (a total of 135 m), representing the oldest exposures of that formation in the field area."
+- penkalski2026a, Fig. 1: the Barun Goyot is drawn in the Campanian, from about 74.5 to 73 Ma, with the interval where it interfingers with the Nemegt from about 73 to 72.6 Ma; the caption gives the horizons and correlations as best estimates.
 
 **Ruled out.**
-- *Van Itterbeeck and colleagues' (2005) rejection of the Santonian.* They credit the Campanian to radiometric calibrations by Shuvalov (2000), but Shuvalov dates the svita Santonian–Campanian in his own voice, after weighing those same K–Ar dates against molluscs, ostracods and turtles. The source does not support the rejection, so it does not close the question.
-- *Kielan-Jaworowska (1974) as support for a Santonian.* Karczewska and Ziembińska-Tworzydło (1983) write that their "?Late Santonian" agrees with Kielan-Jaworowska (1974), and the work they list under that year is this paper. It gives the Barun Goyot Formation as "of Campanian age"; its only Santonian is an alternative for the Djadokhta, which it sets aside for the Coniacian. Kielan-Jaworowska (1974) counts for the Campanian only.
+- *A stage from Sochava (1975).* His Barungoyot Formation takes in the lower beds at Bayn Dzak, which are Djadokhta rock, and his Cenomanian to Lower Senonian follows from the formations above and below it, so it is one age for several units together.
+- *A stage from the svita of Shuvalov (1975, 2000), Martinson (1975) or Shuvalov and Stankevich (1977).* The svita takes in the Djadokhta red beds, or beds of the eastern Gobi, with the formation; each age is for several units together. Shuvalov's K–Ar dates come from basalts of that svita, and Carpenter and colleagues (2011) judge the one at Chuluut Uul to be probably from Djadokhta or equivalent strata.
+- *Karczewska and Ziembińska-Tworzydło's (1983) "?Late Santonian" as a standing claim.* Van Itterbeeck and colleagues (2005) reject it by name. The Shuvalov dates they rely on are those of the wider svita; a rejection supersedes a claim whatever its grounds.
+- *Kielan-Jaworowska (1984) as a source for the Santonian.* She gives it as what "may" follow from the charophyte result, a possibility.
+- *The Maastrichtian from Fanti and colleagues (2012), Hicks and colleagues (2001) or Carpenter and colleagues (2011).* Fanti and colleagues give one age to the Baruungoyot and Nemegt together, with citations, and repeat it in the abstract; their own finding, that the two overlap in time, names no stage. Hicks and colleagues give one span to sections of both formations, and Carpenter and colleagues take their age from them.
+- *The Santonian from Chinzorig and colleagues (2017).* They give it with citations, so it is relayed.
+- *A late Albian to early Cenomanian age.* Turner, Makovicky and Norell (2012) give it to a "Baruungoyot Svita" in the eastern Gobi and credit the specimen to Barsbold, Osmólska and Kurzanov (1987), which was not read.
+- *A stage from Penkalski's (2026) chart.* The figure compiles other works' correlations, and his text gives the formation no age; the chart lies in the Campanian in any case.
 
-**Open.** Whether Shuvalov's Santonian dates the formation in the narrower sense of Gradziński and Jerzykiewicz (1974): his svita unites the Djadokhta Formation with red beds across the Gobi, and his evidence against an age greater than Santonian is not tied to a locality. Shuvalov's text gives the K–Ar dates as 78–80 Myr from the middle and upper svita, while his Table 14.2 lists 75 ± 7 from the upper svita at Chuluut Uul and 80 from a basaltic sheet in North Mongolia. A dated section within the formation in its type area would settle the older limit.
+**Open.** Whether the Khermeen Tsav beds are the same age as the formation in the Nemegt Basin: Eberth (2017) finds most of the section there older than the exposures in the basin, which would let both ages stand, but no paper read dates the two apart. No radiometric date comes from a bed that any paper read places in the formation. Martinson, Sochava and Barsbold (1969), Martinson (1973), Barsbold (1970), Fox (1978) and Stankevich and Khand (1976) were not read; Lillegraven and McKenna (1986) report the last as dating the formation Santonian to Maastrichtian from ostracods.
 
 ## What stages do the other Baruungoyot taxa take?
 
@@ -140,28 +119,48 @@
 
 ## References
 
-- `shuvalov2000a`: Shuvalov, V. F. (2000). The Cretaceous stratigraphy and palaeobiogeography of Mongolia. In *The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)*, pp. 256-278. Cambridge University Press, Cambridge.
-- `fanti2012a`: Fanti, F.; Currie, P. J.; Badamgarav, D.; Lalueza-Fox, C. (2012). New specimens of Nemegtomaia from the Baruungoyot and Nemegt Formations (Late Cretaceous) of Mongolia. *PLOS ONE* 7(2): e31330. doi:10.1371/journal.pone.0031330
+- `kielan-jaworowska1972a`: Kielan-Jaworowska, Z.; Barsbold, R. (1972). Narrative of the Polish-Mongolian Palaeontological Expeditions 1967-1971. *Palaeontologia Polonica* 27: 5-13.
+- `kielan-jaworowska1974b`: Kielan-Jaworowska, Z. (1974). Multituberculate succession in the Late Cretaceous of the Gobi Desert (Mongolia). *Palaeontologia Polonica* 30: 23-44.
+- `gradziński1977a`: Gradziński, R.; Kielan-Jaworowska, Z.; Maryańska, T. (1977). Upper Cretaceous Djadokhta, Barun Goyot and Nemegt formations of Mongolia, including remarks on previous subdivisions. *Acta Geologica Polonica* 27(3): 281-318.
+- `martinson1982a`: Martinson, G. G. (1982). Molluscs from the Upper Cretaceous of Mongolia: taxonomy, stratigraphy and taphonomy. *Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya* 17: 5-25.
+- `alifanov2008a`: Alifanov, V. R. (2008). The tiny horned dinosaur Gobiceratops minutus gen. et sp. nov. (Bagaceratopidae, Neoceratopsia) from the Upper Cretaceous of Mongolia. *Paleontological Journal* 42: 621-633.
+- `alifanov2009a`: Alifanov, V. R.; Barsbold, R. (2009). Ceratonykus oculatus gen. et sp. nov., a new dinosaur (?Theropoda, Alvarezsauria) from the Late Cretaceous of Mongolia. *Paleontological Journal* 43(1): 94-106. doi:10.1134/s0031030109010109
+- `khand2000a`: Khand, Y.; Badamgarav, D.; Ariunchimeg, Y.; Barsbold, R. (2000). Cretaceous System in Mongolia and its depositional environments. In *Cretaceous Environments of Asia (Okada, H.; Mateer, N. J., eds). Developments in Palaeontology and Stratigraphy 17*, pp. 49-79. Elsevier, Amsterdam.
+- `gradziński1974b`: Gradziński, R.; Jerzykiewicz, T. (1974). Dinosaur- and mammal-bearing aeolian and associated deposits of the Upper Cretaceous in the Gobi Desert (Mongolia). *Sedimentary Geology* 12: 249-278.
 - `gradziński1974a`: Gradziński, R.; Jerzykiewicz, T. (1974). Sedimentation of the Barun Goyot Formation. *Palaeontologia Polonica* 30: 111-146.
-- `kielan-jaworowska1974a`: Kielan-Jaworowska, Z. (1974). Migrations of the Multituberculata and the Late Cretaceous connections between Asia and North America. *Annals of the South African Museum* 64: 231-243.
+- `napoli2021a`: Napoli, J. G.; Ruebenstahl, A. A.; Bhullar, B. A. S.; Turner, A. H.; Norell, M. A. (2021). A New Dromaeosaurid (Dinosauria: Coelurosauria) from Khulsan, Central Mongolia. *American Museum Novitates* 2021(3982). doi:10.1206/3982.1
 - `karczewska1983a`: Karczewska, J.; Ziembińska-Tworzydło, M. (1983). Age of the Upper Cretaceous Nemegt Formation (Mongolia) on charophytan evidence. *Acta Palaeontologica Polonica* 28(1-2): 137-146.
 - `vanitterbeeck2005b`: Van Itterbeeck, J.; Horne, D. J.; Bultynck, P.; Vandenberghe, N. (2005). Stratigraphy and palaeoenvironment of the dinosaur-bearing Upper Cretaceous Iren Dabasu Formation, Inner Mongolia, People's Republic of China. *Cretaceous Research* 26(4): 699-725. doi:10.1016/j.cretres.2005.03.004
-- `khand2000a`: Khand, Y.; Badamgarav, D.; Ariunchimeg, Y.; Barsbold, R. (2000). Cretaceous System in Mongolia and its depositional environments. In *Cretaceous Environments of Asia (Okada, H.; Mateer, N. J., eds). Developments in Palaeontology and Stratigraphy 17*, pp. 49-79. Elsevier, Amsterdam.
-- `napoli2021a`: Napoli, J. G.; Ruebenstahl, A. A.; Bhullar, B. A. S.; Turner, A. H.; Norell, M. A. (2021). A New Dromaeosaurid (Dinosauria: Coelurosauria) from Khulsan, Central Mongolia. *American Museum Novitates* 2021(3982). doi:10.1206/3982.1
+- `sochava1975a`: Sochava, A. V. (1975). Стратиграфия и литология верхнемеловых отложений Южной Монголии [Stratigraphy and lithology of the Upper Cretaceous deposits of southern Mongolia]. In *Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)*, pp. 113-182. *Sovmestnaya Sovetsko–Mongolskaya Nauchno-Issledovatelskaya Geologicheskaya Ekspeditsia* 13.
+- `shuvalov2000a`: Shuvalov, V. F. (2000). The Cretaceous stratigraphy and palaeobiogeography of Mongolia. In *The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)*, pp. 256-278. Cambridge University Press, Cambridge.
+- `carpenter2011a`: Carpenter, K.; Hayashi, S.; Kobayashi, Y.; Maryańska, T.; Barsbold, R.; Sato, K.; Obata, I. (2011). Saichania chulsanensis (Ornithischia, Ankylosauridae) from the Upper Cretaceous of Mongolia. *Palaeontographica Abteilung A* 294(1-3): 1-61.
+- `shuvalov1977a`: Shuvalov, V. F.; Stankevich, E. S. (1977). Late Cretaceous ostracods and stratigraphy of the Baishin Tsav region, southeast Mongolia. *Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya* 4: 112-126.
+- `fanti2012a`: Fanti, F.; Currie, P. J.; Badamgarav, D.; Lalueza-Fox, C. (2012). New specimens of Nemegtomaia from the Baruungoyot and Nemegt Formations (Late Cretaceous) of Mongolia. *PLOS ONE* 7(2): e31330. doi:10.1371/journal.pone.0031330
+- `hicks2001a`: Hicks, J. F.; Fastovsky, D.; Nichols, D. J.; Watabe, M. (2001). Magnetostratigraphic correlation of Late Cretaceous dinosaur-bearing localities in the Nemegt and Ulan Nuur basins, Gobi Desert, Mongolia. *Geological Society of America Abstracts with Programs* 33(6): 1920.
+- `kielan-jaworowska1984a`: Kielan-Jaworowska, Z. (1984). Evolution of the therian mammals in the Late Cretaceous of Asia. Part VII. Synopsis. *Palaeontologia Polonica* 46: 173-183.
+- `chinzorig2017a`: Chinzorig, T.; Kobayashi, Y.; Tsogtbaatar, K.; Currie, P. J.; Watabe, M.; Barsbold, R. (2017). First Ornithomimid (Theropoda, Ornithomimosauria) from the Upper Cretaceous Djadokhta Formation of Tögrögiin Shiree, Mongolia. *Scientific Reports* 7(1). doi:10.1038/s41598-017-05272-6
+- `turner2012a`: Turner, A. H.; Makovicky, P. J.; Norell, M. A. (2012). A Review of Dromaeosaurid Systematics and Paravian Phylogeny. *Bulletin of the American Museum of Natural History* 371: 1-206. doi:10.1206/748.1
+- `lillegraven1986a`: Lillegraven, J. A.; McKenna, M. C. (1986). Fossil mammals from the "Mesaverde" Formation (Late Cretaceous, Judithian) of the Bighorn and Wind River Basins, Wyoming, with definitions of Late Cretaceous North American land-mammal "ages". *American Museum Novitates* 2840: 1-68.
+- `eberth2017a`: Eberth, D. A. (2017). Stratigraphy and paleoenvironmental evolution of the dinosaur-rich Baruungoyot-Nemegt succession (Upper Cretaceous), Nemegt Basin, southern Mongolia. *Palaeogeography, Palaeoclimatology, Palaeoecology* 494: 29-50. doi:10.1016/j.palaeo.2017.11.018
+- `penkalski2026a`: Penkalski, P. (2026). The morphology and systematics of Pinacosaurus. *Historical Biology*: 1-42. doi:10.1080/08912963.2026.2633178
 - `lee2022a`: Lee, S.; Lee, Y. N.; Currie, P. J.; Sissons, R.; Park, J. Y.; Kim, S. H.; Barsbold, R.; Tsogtbaatar, K. (2022). A non-avian dinosaur with a streamlined body exhibits potential adaptations for swimming. *Communications Biology* 5(1). doi:10.1038/s42003-022-04119-9
 - `turner2021a`: Turner, A. H.; Montanari, S.; Norell, M. A. (2021). A New Dromaeosaurid from the Late Cretaceous Khulsan Locality of Mongolia. *American Museum Novitates* 2020(3965): 1-46. doi:10.1206/3965.1
 - `averianov2022a`: Averianov, A. O.; Lopatin, A. V. (2022). A new alvarezsaurid theropod dinosaur from the Upper Cretaceous of Gobi Desert, Mongolia. *Cretaceous Research* 135. doi:10.1016/j.cretres.2022.105168
-- `alifanov2009a`: Alifanov, V. R.; Barsbold, R. (2009). Ceratonykus oculatus gen. et sp. nov., a new dinosaur (?Theropoda, Alvarezsauria) from the Late Cretaceous of Mongolia. *Paleontological Journal* 43(1): 94-106. doi:10.1134/s0031030109010109
 - `czepiński2019a`: Czepiński, Ł. (2019). Ontogeny and variation of a protoceratopsid dinosaur Bagaceratops rozhdestvenskyi from the Late Cretaceous of the Gobi Desert. *Historical Biology* 32: 1394-1421. doi:10.1080/08912963.2019.1593404
 - `benton2000c`: Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N. (2000). Mongolian place names and stratigraphic terms. In *The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)*, pp. xxii-xxviii. Cambridge University Press, Cambridge.
 - `maryańska1975a`: Maryańska, T.; Osmólska, H. (1975). Protoceratopsidae (Dinosauria) of Asia. *Palaeontologia Polonica* 33: 133-182.
-- `gradziński1977a`: Gradziński, R.; Kielan-Jaworowska, Z.; Maryańska, T. (1977). Upper Cretaceous Djadokhta, Barun Goyot and Nemegt formations of Mongolia, including remarks on previous subdivisions. *Acta Geologica Polonica* 27(3): 281-318.
 - `jerzykiewicz1991a`: Jerzykiewicz, T.; Russell, D. A. (1991). Late Mesozoic stratigraphy and vertebrates of the Gobi Basin. *Cretaceous Research* 12(4): 345-377. doi:10.1016/0195-6671(91)90015-5
-- `penkalski2026a`: Penkalski, P. (2026). The morphology and systematics of Pinacosaurus. *Historical Biology*: 1-42. doi:10.1080/08912963.2026.2633178
 - `averianov2021d`: Averianov, A. O.; Lopatin, A. V. (2021). A re-appraisal of Parvicursor remotus from the Late Cretaceous of Mongolia: implications for the phylogeny and taxonomy of alvarezsaurid theropod dinosaurs. *Journal of Systematic Palaeontology* 19(16): 1097-1128. doi:10.1080/14772019.2021.2013965
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `fowler2020b`: Fowler, D. W.; Wilson, J. P.; Freedman Fowler, E. A.; Noto, C. R.; Anduza, D.; Horner, J. R. (2020). Trierarchuncus prairiensis gen. et sp. nov., the last alvarezsaurid: Hell Creek Formation (uppermost Maastrichtian), Montana. *Cretaceous Research* 116. doi:10.1016/j.cretres.2020.104560
 
 ## Other references
 
-- `martinson1982a`: Martinson, G. G. (1982). Molluscs from the Upper Cretaceous of Mongolia: taxonomy, stratigraphy and taphonomy. *Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya* 17: 5-25.
+- `barsbold1987a`: Barsbold, R.; Osmólska, H.; Kurzanov, S. M. (1987). On a new troodontid (Dinosauria, Theropoda) from the Early Cretaceous of Mongolia. *Acta Palaeontologica Polonica* 32: 121-132.
+- `stankevich1976a`: Stankevich, E. S.; Khand, E. (1976). Ostrakody barungoyotskoi svity verkhnego mela Zaaltaiskoi Gobi (MNR) [Ostracods of the Barungoyot Svita, Upper Cretaceous of the Transaltai Gobi (Mongolian People's Republic)]. *Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya* 3: 159-161.
+- `martinson1973a`: Martinson, G. G. (1973). O stratigrafii yurskikh i melovykh otlozhenii Mongolii [On the stratigraphy of the Jurassic and Cretaceous deposits of Mongolia]. *Izvestiya Akademii Nauk SSSR, Seriya Geologicheskaya*.
+- `barsbold1970a`: Barsbold, R. (1970). О стратиграфическом расчленении и корреляции верхнемеловых отложений МНР [On the stratigraphic subdivision and correlation of the Upper Cretaceous deposits of the Mongolian People's Republic]. *Trudy Geologicheskogo Instituta Akademii Nauk MNR*: 30-38.
+- `fox1978a`: Fox, R. C. (1978). Upper Cretaceous terrestrial vertebrate stratigraphy of the Gobi Desert (Mongolian People's Republic) and western North America. In *Western and Arctic Canadian Biostratigraphy (Stelck, C. R.; Chatterton, B. D. E., eds.)*, pp. 577-594. *Geological Association of Canada, Special Paper* 18.
+- `martinson1975a`: Martinson, G. G. (1975). K voprosu o printsipakh stratigrafii i korrelyatsii mezozoiskikh kontinental'nykh obrazovanii Mongolii [On the principles of stratigraphy and correlation of the Mesozoic continental formations of Mongolia]. *Trudy Sovmestnoi Sovetsko-Mongol'skoi Nauchno-Issledovatel'skoi Geologicheskoi Ekspeditsii* 13: 7-24.
+- `shuvalov1975a`: Shuvalov, V. F. (1975). Stratigrafia mezozoya tsentralnoy Mongolii [Mesozoic stratigraphy of central Mongolia]. In *Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)*, pp. 50-112. *Sovmestnaya Sovetsko–Mongolskaya Nauchno-Issledovatelskaya Geologicheskaya Ekspeditsia* 13.
+- `martinson1969a`: Martinson, G. G.; Sochava, A. V.; Barsbold, R. (1969). O stratigraficheskom raschlenenii verkhnemelovykh otlozhenii Mongolii [On the stratigraphic subdivision of the Upper Cretaceous deposits of Mongolia]. *Doklady Akademii Nauk SSSR* 189(5): 1081-1084.
