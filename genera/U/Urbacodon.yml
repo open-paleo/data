@@ -14,15 +14,9 @@ locomotion: bipedal
 paleoenvironment:
   - fluvial
 diagnostic_features:
-  - Unserrated mesial and distal carinae on all teeth, absence of serrations on
-    teeth carinae
-  - Dentary with 32 teeth arranged with diastema in posterior tooth row, more
-    plesiomorphic than Troodon and Saurornithoides
-  - Fewer neurovascular foramina in lateral groove and more bulbous anterior
-    dentary crowns than Byronosaurus
-  - Much larger size than Mei, distinguished by overall skeletal proportions
-  - "Distinct paradental groove structure unique among troodontids: deep cleft
-    lingual to tooth row with narrow dorsal groove along dentary surface"
+  - Unique combination of a strap-like, lightly built dentary with a medially
+    curved anterior end; symphyseal foramina; a rugose symphysis facet; and
+    incrassate dentary teeth.
 appearance:
   integument: feathered
   evidence: direct
@@ -66,6 +60,45 @@ species:
         min: 1
         max: 1
     erected_in: averianov2007a
+  - name: Urbacodon norelli
+    etymology: Honors the American vertebrate paleontologist Mark A. Norell, for
+      his leadership of and contributions to expeditions and fossil discoveries
+      in the Gobi Desert since the early 1990s.
+    pronunciation:
+      phonetic: no-REL-ie
+    status: valid
+    type_species: false
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Coniacian
+        - Santonian
+        - Campanian
+        - Maastrichtian
+      resolution: unit
+    location:
+      country: CN
+      region: CN-NM
+      formation: Iren Dabasu
+      locality: China-Soviet Union joint expedition locality east of Iren Nor,
+        about 25 km northeast of Erenhot
+    type_specimen:
+      specimen_id:
+        - LH PV38
+      specimen_type: holotype
+      institution: LH
+      material: Right dentary, 65 mm long as preserved and missing its posterior
+        half, with 20 alveoli, 11 replacement teeth in place and one that fell
+        out after collection.
+      completeness: fragmentary
+    diagnostic_features:
+      - Unique combination of two dentary symphyseal foramina; anterior and
+        ventral margins of the dentary meeting below the second dentary
+        alveolus; no dentary chin; a common groove holding the anterior 12
+        closely packed dentary teeth; and dentary teeth larger than in the type
+        species.
+    erected_in: wang2024a
 pronunciation:
   phonetic: urb-AH-ko-don
 references:
@@ -73,7 +106,9 @@ references:
   - id: hartman2019a
     notes: New paravian phylogenetic analysis recovered Urbacodon as a derived troodontine near Zanabazar.
   - id: wang2024a
-    notes: Described a new Urbacodon specimen from the Upper Cretaceous Iren Dabasu Formation.
+    notes: Names U. norelli on right dentary LH PV38 from the Iren Dabasu Formation
+      of Inner Mongolia, revises the diagnosis of the genus, and recovers the two
+      species as sister taxa beside Zanabazar.
   - id: jones2026c
     notes: Treats Urbacodon's placement as indeterminate.
   - id: cau2021a
