@@ -2,9 +2,9 @@ genus: Sinosauropteryx
 parent: Compsognathidae
 pronunciation:
   phonetic: SIEN-o-saw-ROP-te-riks
-etymology: "From Latin/Greek 'Sino-' meaning 'Chinese', Greek 'sauros' meaning
-  'reptile' or 'lizard', and 'pteryx' meaning 'wing'; meaning 'Chinese reptilian
-  wing.'"
+etymology: From Latin 'Sino-', denoting China, Greek 'sauro-', referring to
+  reptilian, and Greek 'pteryx', wing, indicating that the specimen has
+  transitional characters between small Theropoda and Aves.
 diet: carnivore
 locomotion: bipedal
 paleoenvironment:
@@ -73,6 +73,43 @@ species:
         min: 1
         max: 1
     erected_in: ji1996a
+  - name: Sinosauropteryx lingyuanensis
+    etymology: Named for Lingyuan, the county-level city in China where the
+      holotype was found.
+    pronunciation:
+      phonetic: ling-YWEN-EN-sis
+    status: valid
+    type_species: false
+    period:
+      name:
+        - Early Cretaceous
+      stage:
+        - Barremian
+    location:
+      country: CN
+      locality: Dawangzhangzi, Lingyuan
+      region: CN-LN
+      formation: Yixian
+      member: Dawangzhangzi
+    type_specimen:
+      specimen_id: [IVPP V12415]
+      specimen_type: holotype
+      institution: IVPP
+      material: Almost complete skeleton with the skull and both feet, missing
+        the posterior caudal vertebrae. A juvenile, with the neural arches of the
+        dorsal vertebrae separate from their centra.
+      completeness: complete
+    size:
+      length_m:
+        min: 1.2
+        max: 1.2
+    diagnostic_features:
+      - Jugal ramus of the maxilla subequal in length to the snout
+      - Maxilla low and elongate (length about 2.75 times its depth, against
+        2.01 in the type species)
+      - Large maxillary fenestra, subequal in size to the external naris
+      - No boot at the distal end of the ischium
+    erected_in: qiu2025a
 notable_specimens:
   - specimen_id: [NIGP 127587]
     institution: NIGP
@@ -82,9 +119,19 @@ notable_specimens:
     references: [chen1998a]
 references:
   - id: chen1998a
+  - id: hendrickx2025b
+    notes: Suggests that the S. lingyuanensis holotype may be an immature
+      individual of an already-known species, possibly a juvenile tyrannosauroid
+      such as Sinotyrannus or Yutyrannus.
   - id: ji1996a
   - id: jones2026c
     notes: Source of the hip height estimate, and the appearance features.
+  - id: qiu2025a
+    notes: Names S. lingyuanensis on a juvenile skeleton from the Dawangzhangzi
+      bed, and gives its total length of about 120 cm.
   - id: wang2016a
-    notes: Raises the Jianshangou bed to member rank and places the holotype in its
-      Anjiagou Bed.
+    notes: Raises the Jianshangou bed to member rank and places the S. prima
+      holotype in its Anjiagou Bed.
+  - id: xu2009b
+    notes: Figures the tail filaments of IVPP V12415, later the holotype of S.
+      lingyuanensis, as those of S. prima.
