@@ -2,7 +2,8 @@ genus: Torosaurus
 parent: Chasmosaurinae
 pronunciation:
   phonetic: TOR-o-SOR-us
-etymology: From Greek toros, "perforated" or "full of holes", combined with Greek sauros, "lizard" — means "perforated lizard", in reference to the large openings in its frill
+etymology: Named for the open perforations in the parietal, which Marsh (1896)
+  gives as the reason for the name.
 dispute:
   summary: >
     Scannella and Horner (2010) argued from frill ontogeny and bone histology
@@ -45,7 +46,6 @@ identifiers:
     id: "4531570"
 species:
   - name: Torosaurus latus
-    etymology: "From Latin 'latus' meaning 'wide', in reference to the broad frill of the skull."
     pronunciation:
       phonetic: LAT-us
     status: disputed
@@ -80,6 +80,43 @@ species:
         min: 2.8
         max: 3.0
     erected_in: marsh1891a
+  - name: Torosaurus utahensis
+    pronunciation:
+      phonetic: YOO-tah-EN-sis
+    status: valid
+    type_species: false
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Maastrichtian
+    location:
+      country: US
+      locality: west side of North Horn Mountain, Manti National Forest
+      region: US-UT
+      formation: North Horn
+      part: lower
+      notes: Lawson (1976) referred a parietal from the Javelina Formation of
+        Texas to the species, and Lehman (1996) referred material from the
+        Javelina and from the Naashoibito Member of New Mexico. Hunt and Lehman
+        (2008) refer Javelina material to T. cf. utahensis. Sullivan and
+        colleagues (2005) reject the New Mexico and Texas referrals as based on
+        very fragmentary material.
+    type_specimen:
+      specimen_id: [USNM 15583]
+      specimen_type: holotype
+      institution: USNM
+      material: Right side of a skull, with the squamosal, postorbital horncore,
+        jugal, quadratojugal, lacrimal, epijugal and quadrate.
+      completeness: partial
+    diagnostic_features:
+      - Squamosal without a thickened bar along the parietal suture (present in
+        the type species)
+      - An epiparietal on the midline of the parietal (absent in the type
+        species)
+    erected_as: Arrhinoceratops utahensis
+    erected_in: gilmore1946b
+    described_in: sullivan2005b
 notable_specimens:
   - nickname: Adam
     specimen_id: [EMK-0001]
@@ -97,9 +134,12 @@ references:
   - id: jones2026a
     notes: Source of the hip height estimate, and the appearance features.
   - id: dalman2022a
-    notes: Phylogenetic analysis recovers Torosaurus latus within Triceratopsini, outside the clade containing the Triceratops species.
+    notes: Phylogenetic analysis recovers Torosaurus latus within Triceratopsini,
+      outside the clade containing the Triceratops species, Ojoceratops fowleri
+      and Torosaurus? utahensis.
   - id: scannella2010a
-    notes: Argued Torosaurus skulls are senescent Triceratops, synonymizing the two.
+    notes: Argued Torosaurus skulls are senescent Triceratops, synonymizing the
+      two, and favored treating T. utahensis as a species of Triceratops.
   - id: longrich2011a
     notes: Argued Torosaurus is distinct from Triceratops.
   - id: longrich2012b
@@ -109,3 +149,27 @@ references:
   - id: maiorino2013a
     notes: Rejected the Torosaurus-Triceratops synonymy on morphometric grounds.
   - id: mallon2022a
+  - id: marsh1896a
+    notes: "Source of the etymology: the open perforations in the parietal
+      suggested the name."
+  - id: gilmore1946b
+    notes: Names Arrhinoceratops? utahensis, with the genus queried, on USNM 15583
+      from the west side of North Horn Mountain, Utah.
+  - id: lawson1976a
+    notes: Moves Arrhinoceratops? utahensis to Torosaurus.
+  - id: lehman1996a
+    notes: Finds the characters separating T. utahensis from T. latus
+      inadequate, but retains it as a separate species for its geographic
+      separation.
+  - id: dodson2004a
+    notes: Lists Arrhinoceratops utahensis under Torosaurus latus.
+  - id: sullivan2005b
+    notes: Redescribes the T. utahensis holotype, restricting it to the right side
+      of the skull without the parietal and epoccipitals, and dates its horizon
+      early Maastrichtian.
+  - id: farke2007a
+    notes: Leaves T. utahensis out of its analysis for missing data, and calls
+      its type material scrappy.
+  - id: hunt2008a
+    notes: Source of the T. utahensis diagnostic features. Reports general
+      agreement that the species is valid.

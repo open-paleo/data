@@ -1,5 +1,20 @@
 # Phonetic respellings
 
+## How is the stem taken from Utah respelled?
+
+*2026-12-20*
+
+**Conclusion.** `YOO-tah`, with the stress on its first syllable, in every name built on it. Governs `pronunciation.phonetic` on [*Utahceratops*](../../genera/U/Utahceratops.yml) (`YOO-tah-SEH-ruh-tops`), [*Utahraptor*](../../genera/U/Utahraptor.yml) (`YOO-tah-RAP-tor`), and the epithets of [*Falcarius utahensis*](../../genera/F/Falcarius.yml), [*Moabosaurus utahensis*](../../genera/M/Moabosaurus.yml) and [*Torosaurus utahensis*](../../genera/T/Torosaurus.yml) (each `YOO-tah-EN-sis`). No paper read for these names states a pronunciation, so the values rest on [the rules on names](../../rules/names.md) and on how English speakers say the state's name.
+
+**Evidence.**
+- On 2026-12-20 the stem was spelled `YOO-tah` in the two genera and `yoo-taw` in the two epithets that had a value.
+
+**Ruled out.**
+- *`yoo-taw`, unstressed, in the epithets.* A stem of two syllables takes a stress of its own, and a shared stem takes one spelling.
+- *`YOO-taw`.* The vowel of "saw", which some American speakers use in the state's name. `tah` was kept as the spelling the two genera already had.
+
+**Open.** No dictionary was consulted for the state's name.
+
 ## How are "-titan", "-pelta" and a final "-ia" spelled?
 
 *2026-12-11*
