@@ -1,9 +1,9 @@
 {
   "_metadata": {
     "attribution": "Open Paleo contributors",
-    "built_at": "2026-12-20T05:01:34.283Z",
+    "built_at": "2026-12-21T05:01:12.957Z",
     "clade_count": 187,
-    "commit": "bb69dce104f4440b751cf85a5488d6966d4b6347",
+    "commit": "e1ad21ac2fbdd14d7582cee631e9ec0bc399f8e1",
     "genus_count": 1436,
     "license": "CC-BY-4.0",
     "paleogeography": {
@@ -12,7 +12,7 @@
       "license": "CC-BY-3.0-AU"
     },
     "schema_version": "0.4.10",
-    "version": "2026.12.20"
+    "version": "2026.12.21"
   },
   "timescale": {
     "chart": "ICS International Chronostratigraphic Chart v2024/12",
@@ -15064,7 +15064,7 @@
           "notes": "Revised stegosaurian phylogeny, applying Madzia and colleagues' definition of Stegosauridae."
         }
       ],
-      "description": "Stegosauridae is a family of stegosaur dinosaurs named by Marsh in 1880, with Stegosaurus as its type genus. Its members lived from the Bajocian stage of the Middle Jurassic to the Albian stage of the Early Cretaceous in what is now China, the United Kingdom, the United States and 4 other countries. It includes the subfamilies Dacentrurinae and Stegosaurinae. It contains 15 genera, among them Stegosaurus, Hesperosaurus and Adratiklit. Its members were quadrupedal herbivores, from 4 to 9 meters long. Madzia and colleagues revised it in 2021."
+      "description": "Stegosauridae is a family of stegosaur dinosaurs named by Marsh in 1880, with Stegosaurus as its type genus. Its members lived from the Bajocian stage of the Middle Jurassic to the Albian stage of the Early Cretaceous in what is now China, the United Kingdom, the United States and 4 other countries. It includes the subfamilies Dacentrurinae and Stegosaurinae. It contains 15 genera, among them Stegosaurus, Hesperosaurus and Wuerhosaurus. Its members were quadrupedal herbivores, from 4 to 9 meters long. Madzia and colleagues revised it in 2021."
     },
     "Stegosaurinae": {
       "rank": "subfamily",
@@ -15133,7 +15133,7 @@
           "notes": "Provided a modern phylogenetic definition of Stegosaurinae."
         }
       ],
-      "description": "Stegosaurinae is a subfamily of stegosaurid stegosaur dinosaurs named by Marsh in 1880, with Stegosaurus as its type genus. Its members lived from the Callovian stage of the Middle Jurassic to the Albian stage of the Early Cretaceous in what is now China, the United States and the United Kingdom. It contains 6 genera, among them Stegosaurus, Hesperosaurus and Jiangjunosaurus. Its members were quadrupedal herbivores, from 6 to 9 meters long. Sánchez-Fenollosa and Cobos revised it in 2025."
+      "description": "Stegosaurinae is a subfamily of stegosaurid stegosaur dinosaurs named by Marsh in 1880, with Stegosaurus as its type genus. Its members lived from the Callovian stage of the Middle Jurassic to the Albian stage of the Early Cretaceous in what is now China, the United States and the United Kingdom. It contains 6 genera, among them Stegosaurus, Hesperosaurus and Wuerhosaurus. Its members were quadrupedal herbivores, from 6 to 9 meters long. Sánchez-Fenollosa and Cobos revised it in 2025."
     },
     "Styracosterna": {
       "rank": "unranked",
@@ -263054,6 +263054,67 @@
           "erected_in": "dong1973a",
           "authors": "Dong, Z.",
           "described": 1973
+        },
+        {
+          "name": "Wuerhosaurus ordosensis",
+          "pronunciation": {
+            "phonetic": "OR-do-SEN-sis"
+          },
+          "status": "nomen dubium",
+          "type_species": false,
+          "period": {
+            "name": [
+              "Early Cretaceous"
+            ],
+            "stage": [
+              "Barremian",
+              "Aptian",
+              "Albian"
+            ],
+            "resolution": "unit",
+            "from_ma": 125.77,
+            "to_ma": 100.5
+          },
+          "location": {
+            "country": "CN",
+            "locality": "Yangpo Village, Bojianghaizi Town, Dongsheng District",
+            "region": "Inner Mongolia",
+            "formation": "Ejinhoro",
+            "notes": "Hou and Ji (2017) give the holotype's horizon as the Luohandong Formation of the Zhidan Group, citing Dong (1993), who names the Ejinhoro Formation.",
+            "region_code": "CN-NM",
+            "paleocoordinates": {
+              "latitude": 41.3819,
+              "longitude": 125.8279,
+              "latitude_present": 44.0819,
+              "longitude_present": 113.9078,
+              "age_ma": 113.135,
+              "model": "GOLONKA",
+              "model_plate_id": 628,
+              "approximate": true
+            }
+          },
+          "size": {
+            "length_m": {
+              "min": 5,
+              "max": 5
+            },
+            "weight_kg": {
+              "min": 1500,
+              "max": 1500
+            }
+          },
+          "type_specimen": {
+            "specimen_id": [
+              "IVPP V6877"
+            ],
+            "specimen_type": "holotype",
+            "institution": "Institute of Vertebrate Paleontology and Paleoanthropology",
+            "material": "An articulated series of three cervical, 11 dorsal, five sacral and five caudal vertebrae, with cervical, dorsal and sacral ribs, and a right ilium.",
+            "completeness": "partial"
+          },
+          "erected_in": "dong1993b",
+          "authors": "Dong, Z. M.",
+          "described": 1993
         }
       ],
       "references": [
@@ -263079,6 +263140,18 @@
           "notes": "Reviews the Asian stegosaurs and gives a fuller account of the holotype material and diagnosis."
         },
         {
+          "id": "dong1993b",
+          "authors": "Dong, Z. M.",
+          "year": 1993,
+          "title": "A new species of stegosaur (Dinosauria) from the Ordos Basin, Inner Mongolia, People's Republic of China",
+          "journal": "Canadian Journal of Earth Sciences",
+          "volume": "30",
+          "issue": "10",
+          "pages": "2174-2176",
+          "doi": "10.1139/e93-188",
+          "notes": "Erects Wuerhosaurus ordosensis on holotype IVPP V6877, a partial skeleton from the Ejinhoro Formation near Yangpo (printed Yang-paul), Ordos Basin."
+        },
+        {
           "id": "maidment2008a",
           "authors": "Maidment, S. C. R.; Norman, D. B.; Barrett, P. M.; Upchurch, P.",
           "year": 2008,
@@ -263090,6 +263163,29 @@
           "pages": "367-407",
           "doi": "10.1017/S1477201908002459",
           "notes": "Recombines the type species as Stegosaurus homheni, treating the genus as invalid, and regards Wuerhosaurus ordosensis as a nomen dubium."
+        },
+        {
+          "id": "maidment2010a",
+          "authors": "Maidment, S. C. R.",
+          "year": 2010,
+          "title": "Stegosauria: a historical review of the body fossil record and phylogenetic relationships",
+          "journal": "Swiss Journal of Geosciences",
+          "volume": "103",
+          "issue": "2",
+          "pages": "199-210",
+          "doi": "10.1007/s00015-010-0023-3",
+          "notes": "Reports Maidment and colleagues (2008) as referring the Wuerhosaurus ordosensis material to Stegosaurus homheni."
+        },
+        {
+          "id": "hou2017a",
+          "authors": "Hou, Y. D.; Ji, S. A.",
+          "year": 2017,
+          "title": "New findings of stegosaurs from the Lower Cretaceous Luohandong Formation in the Ordos Basin, Inner Mongolia",
+          "journal": "Geological Bulletin of China",
+          "volume": "36",
+          "issue": "7",
+          "pages": "1097-1103",
+          "notes": "Refers a sacrum with ilia, IG13928, to Wuerhosaurus ordosensis and keeps the species apart from W. homheni on the ilium. Source of the type locality."
         },
         {
           "id": "raven2023a",
@@ -263114,7 +263210,7 @@
           "issue": "2",
           "pages": "420-429",
           "doi": "10.1080/08912963.2024.2308214",
-          "notes": "Counts the genus among the few valid Cretaceous stegosaurs in the description of Yanbeilong."
+          "notes": "Counts the genus among the few valid Cretaceous stegosaurs in the description of Yanbeilong, listing both W. homheni and W. ordosensis as valid."
         },
         {
           "id": "sánchez-fenollosa2025a",
@@ -263155,7 +263251,7 @@
           "year": 2024,
           "title": "The Princeton Field Guide to Dinosaurs (3rd ed.)",
           "publisher": "Princeton University Press",
-          "notes": "Source of the length and mass estimates."
+          "notes": "Source of the length and mass estimates of both species. Prints the second as Wuerhosaurus? ordosensis, uncertain whether it is W. homheni or another genus."
         }
       ],
       "taxonomy": [
@@ -263177,7 +263273,7 @@
       ],
       "authors": "Dong, Z.",
       "described": 1973,
-      "description": "Wuerhosaurus (meaning \"Wuerho lizard\") is a genus of stegosaurine stegosaur dinosaur named by Dong in 1973. It lived during the Barremian to Aptian stages of the Early Cretaceous in what is now China, in the Lianmuqin Formation. Its only species is Wuerhosaurus homheni. Wuerhosaurus was a quadrupedal herbivore estimated at about 7 meters long. Aspects of its classification are disputed."
+      "description": "Wuerhosaurus (meaning \"Wuerho lizard\") is a genus of stegosaurine stegosaur dinosaur named by Dong in 1973. It lived during the Barremian to Albian stages of the Early Cretaceous in what is now China, in the Lianmuqin and Ejinhoro formations. It contains 2 species, of which Wuerhosaurus homheni is the type species. Wuerhosaurus was a quadrupedal herbivore estimated at about 7 meters long. Aspects of its classification are disputed."
     },
     "Wulagasaurus": {
       "genus": "Wulagasaurus",
@@ -280189,7 +280285,7 @@
         "to_ma": 66
       },
       "dispute": {
-        "summary": "The older limit is contested and both readings are current. Gradzinski and colleagues (1977) confine the formation to the \"?middle Campanian\", and Kielan-Jaworowska (1974) and Averianov and Lopatin (2022) likewise give it as Campanian. Alifanov and Barsbold (2009) give the Ceratonykus horizon as \"?Lower Santonian\", and Chinzorig and colleagues (2017) still apply the Santonian to the formation. Shuvalov's (2000) Santonian–Campanian is for a Baruungoyot Svita that also takes in the Djadokhta Formation and other red beds, and Karczewska and Ziembińska-Tworzydło's (1983) \"?Late Santonian\" follows from the bound their charophytes set on the Nemegt above. Van Itterbeeck and colleagues (2005) treat the question as closed against the Santonian, but the source they rely on does not support them.\n"
+        "summary": "The older, Santonian, limit is disputed. Alifanov (2008) and Alifanov and Barsbold (2009) give the horizons of their holotypes in the red beds of Khermeen Tsav as \"?Lower Santonian\", where Kielan-Jaworowska (1974) gives the type horizons of her mammals as \"?Middle Campanian\". In the Nemegt Basin, Kielan-Jaworowska and Barsbold (1972), Gradziński and colleagues (1977) and Martinson (1982) make the formation Campanian. Karczewska and Ziembińska-Tworzydło (1983) made it \"?Late Santonian\" from charophytes in the Nemegt Formation above, an age that Van Itterbeeck and colleagues (2005) reject.\n"
       },
       "references": [
         {
@@ -280201,7 +280297,90 @@
           "volume": "27",
           "issue": "3",
           "pages": "281-318",
-          "notes": "Assigns the Gobi formations as \"best guesses\": the Djadokhta \"?upper Santonian and/or ?lower Campanian\", this formation \"?middle Campanian\", and the Nemegt \"?upper Campanian and ?lower Maastrichtian\". This is the assignment Karczewska and Ziembińska-Tworzydło (1983) relay when they date the unit.\n"
+          "notes": "Assigns the Gobi formations as \"best guesses\": the Djadokhta \"?upper Santonian and/or ?lower Campanian\", this formation \"?middle Campanian\", and the Nemegt \"?upper Campanian and ?lower Maastrichtian\".\n"
+        },
+        {
+          "id": "kielan-jaworowska1972a",
+          "authors": "Kielan-Jaworowska, Z.; Barsbold, R.",
+          "year": 1972,
+          "title": "Narrative of the Polish-Mongolian Palaeontological Expeditions 1967-1971",
+          "journal": "Palaeontologia Polonica",
+          "volume": "27",
+          "pages": "5-13",
+          "notes": "Reports the first fauna from the Lower Nemegt Beds and concludes from its mammals that the beds are \"probably of Campanian age\".\n"
+        },
+        {
+          "id": "kielan-jaworowska1974b",
+          "authors": "Kielan-Jaworowska, Z.",
+          "year": 1974,
+          "title": "Multituberculate succession in the Late Cretaceous of the Gobi Desert (Mongolia)",
+          "journal": "Palaeontologia Polonica",
+          "volume": "30",
+          "pages": "23-44",
+          "notes": "Estimates the formation as \"?Campanian, possibly Middle Campanian\" from its multituberculates, and gives the type horizons at Khermeen Tsav I and II as \"?Middle Campanian, Barun Goyot Formation\".\n"
+        },
+        {
+          "id": "kielan-jaworowska1974a",
+          "authors": "Kielan-Jaworowska, Z.",
+          "year": 1974,
+          "title": "Migrations of the Multituberculata and the Late Cretaceous connections between Asia and North America",
+          "journal": "Annals of the South African Museum",
+          "volume": "64",
+          "pages": "231-243",
+          "notes": "Gives the formation as Campanian in its own voice: \"the younger Asiatic Barun Goyot Formation, which is of Campanian age\".\n"
+        },
+        {
+          "id": "gradziński1974a",
+          "authors": "Gradziński, R.; Jerzykiewicz, T.",
+          "year": 1974,
+          "title": "Sedimentation of the Barun Goyot Formation",
+          "journal": "Palaeontologia Polonica",
+          "volume": "30",
+          "pages": "111-146",
+          "notes": "Redefines the formation, \"previously termed Lower Nemegt Beds\", as \"probably of Campanian age\" and over 110 m thick, passing gradually into the Nemegt Formation above. Source of the lithology.\n"
+        },
+        {
+          "id": "gradziński1974b",
+          "authors": "Gradziński, R.; Jerzykiewicz, T.",
+          "year": 1974,
+          "title": "Dinosaur- and mammal-bearing aeolian and associated deposits of the Upper Cretaceous in the Gobi Desert (Mongolia)",
+          "journal": "Sedimentary Geology",
+          "volume": "12",
+          "pages": "249-278",
+          "notes": "Gives the formation as \"? Campanian—Maastrichtian\" in its abstract, and the Upper Cretaceous deposits of the Nemegt Basin, both formations together, the same range in its text. Source of the Maastrichtian.\n"
+        },
+        {
+          "id": "martinson1982a",
+          "authors": "Martinson, G. G.",
+          "year": 1982,
+          "title": "Molluscs from the Upper Cretaceous of Mongolia: taxonomy, stratigraphy and taphonomy",
+          "journal": "Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya",
+          "volume": "17",
+          "pages": "5-25",
+          "notes": "Assigns the Barungoyot mollusc assemblage to the Campanian, from the armored and horned dinosaurs found with it and the svita's position between the Santonian Bayanshiree and the Maastrichtian Nemegt.\n"
+        },
+        {
+          "id": "alifanov2008a",
+          "authors": "Alifanov, V. R.",
+          "year": 2008,
+          "title": "The tiny horned dinosaur Gobiceratops minutus gen. et sp. nov. (Bagaceratopidae, Neoceratopsia) from the Upper Cretaceous of Mongolia",
+          "journal": "Paleontological Journal",
+          "volume": "42",
+          "pages": "621-633",
+          "notes": "Gives the Gobiceratops minutus holotype horizon at Khermeen Tsav as \"Upper Cretaceous, ?Lower Santonian, Baruungoyot Formation\".\n"
+        },
+        {
+          "id": "alifanov2009a",
+          "authors": "Alifanov, V. R.; Barsbold, R.",
+          "year": 2009,
+          "title": "Ceratonykus oculatus gen. et sp. nov., a new dinosaur (?Theropoda, Alvarezsauria) from the Late Cretaceous of Mongolia",
+          "journal": "Paleontological Journal",
+          "publisher": "Pleiades Publishing Ltd",
+          "volume": "43",
+          "issue": "1",
+          "pages": "94-106",
+          "doi": "10.1134/s0031030109010109",
+          "notes": "Gives the Ceratonykus oculatus holotype horizon at Khermiin Tsav in the Nemegt Depression as \"Upper Cretaceous, ?Lower Santonian, Baruungoyot Formation\".\n"
         },
         {
           "id": "khand2000a",
@@ -280215,14 +280394,95 @@
           "notes": "Reviews the Cretaceous of Mongolia, calling the formation Santonian–Campanian in its text but setting it against the Campanian alone in its table of fossil assemblages and its mollusc scheme.\n"
         },
         {
-          "id": "gradziński1974a",
-          "authors": "Gradziński, R.; Jerzykiewicz, T.",
-          "year": 1974,
-          "title": "Sedimentation of the Barun Goyot Formation",
-          "journal": "Palaeontologia Polonica",
-          "volume": "30",
-          "pages": "111-146",
-          "notes": "Redefines the formation, \"previously termed Lower Nemegt Beds\", as \"probably of Campanian age\" and over 110 m thick, passing gradually into the Nemegt Formation above. Source of the lithology.\n"
+          "id": "napoli2021a",
+          "authors": "Napoli, J. G.; Ruebenstahl, A. A.; Bhullar, B. A. S.; Turner, A. H.; Norell, M. A.",
+          "year": 2021,
+          "title": "A New Dromaeosaurid (Dinosauria: Coelurosauria) from Khulsan, Central Mongolia",
+          "journal": "American Museum Novitates",
+          "publisher": "American Museum of Natural History (BioOne sponsored)",
+          "volume": "2021",
+          "issue": "3982",
+          "doi": "10.1206/3982.1",
+          "notes": "Describes Kuru kulla from Khulsan and concludes that \"all that can be said with certainty is that the Barun Goyot strata at Khulsan are Campanian to Maastrichtian in age\".\n"
+        },
+        {
+          "id": "karczewska1983a",
+          "authors": "Karczewska, J.; Ziembińska-Tworzydło, M.",
+          "year": 1983,
+          "title": "Age of the Upper Cretaceous Nemegt Formation (Mongolia) on charophytan evidence",
+          "journal": "Acta Palaeontologica Polonica",
+          "volume": "28",
+          "issue": "1-2",
+          "pages": "137-146",
+          "notes": "Dates the formation \"probably of ?Late Santonian age\" from charophytes, which put the overlying Nemegt Formation no younger than the Lower Campanian. Van Itterbeeck and colleagues (2005) reject the age.\n"
+        },
+        {
+          "id": "vanitterbeeck2005b",
+          "authors": "Van Itterbeeck, J.; Horne, D. J.; Bultynck, P.; Vandenberghe, N.",
+          "year": 2005,
+          "title": "Stratigraphy and palaeoenvironment of the dinosaur-bearing Upper Cretaceous Iren Dabasu Formation, Inner Mongolia, People's Republic of China",
+          "journal": "Cretaceous Research",
+          "volume": "26",
+          "issue": "4",
+          "pages": "699-725",
+          "doi": "10.1016/j.cretres.2005.03.004",
+          "notes": "Rejects the Santonian of Karczewska and Ziembińska-Tworzydło (1983) for the formation, setting against it the Campanian of Shuvalov's (2000) radiometric dates, and treats the formation as Late Campanian.\n"
+        },
+        {
+          "id": "shuvalov2000a",
+          "authors": "Shuvalov, V. F.",
+          "year": 2000,
+          "title": "The Cretaceous stratigraphy and palaeobiogeography of Mongolia",
+          "book": "The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)",
+          "publisher": "Cambridge University Press, Cambridge",
+          "pages": "256-278",
+          "notes": "Dates the Baruungoyot Svita \"Santonian–Campanian\" in its own voice, from its molluscs, ostracods and turtles. Its text gives K–Ar basalt dates of 78–80 Myr in the middle and upper svita, but its Table 14.2 lists 75 ± 7 Myr from the upper svita and 80 Myr from a North Mongolian basalt sheet it does not place in the svita. The svita also takes in the Djadokhta Formation and Svita, the Bayanzag Svita and other red beds, so its age covers them together.\n"
+        },
+        {
+          "id": "carpenter2011a",
+          "authors": "Carpenter, K.; Hayashi, S.; Kobayashi, Y.; Maryańska, T.; Barsbold, R.; Sato, K.; Obata, I.",
+          "year": 2011,
+          "title": "Saichania chulsanensis (Ornithischia, Ankylosauridae) from the Upper Cretaceous of Mongolia",
+          "journal": "Palaeontographica Abteilung A",
+          "volume": "294",
+          "issue": "1-3",
+          "pages": "1-61",
+          "notes": "Judges the 75 Ma basalt of Shuvalov (2000) to be \"probably from Djadokhta or Djadokhta equivalent strata\", since the formation in the strict sense is not known so far east. Its \"upper Campanian-earliest Maastrichtian\" for the formation at Khulsan follows a magnetic polarity study of the Barun Goyot and Nemegt sections together.\n"
+        },
+        {
+          "id": "sochava1975a",
+          "authors": "Sochava, A. V.",
+          "year": 1975,
+          "title": "Стратиграфия и литология верхнемеловых отложений Южной Монголии [Stratigraphy and lithology of the Upper Cretaceous deposits of southern Mongolia]",
+          "book": "Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)",
+          "series": "Sovmestnaya Sovetsko–Mongolskaya Nauchno-Issledovatelskaya Geologicheskaya Ekspeditsia",
+          "volume": "13",
+          "pages": "113-182",
+          "notes": "Dates a Barungoyot Formation that takes in the lower beds at Bayn Dzak \"within the Cenomanian – Lower Senonian\" (translated), from the formations above and below it; the age covers several units together.\n"
+        },
+        {
+          "id": "fanti2012a",
+          "authors": "Fanti, F.; Currie, P. J.; Badamgarav, D.; Lalueza-Fox, C.",
+          "year": 2012,
+          "title": "New specimens of Nemegtomaia from the Baruungoyot and Nemegt Formations (Late Cretaceous) of Mongolia",
+          "journal": "PLOS ONE",
+          "volume": "7",
+          "issue": "2",
+          "pages": "e31330",
+          "doi": "10.1371/journal.pone.0031330",
+          "notes": "Collects the Nemegtomaia barsboldi nest \"from the upper beds of the Baruungoyot Formation (Campanian-Maastrichtian)\" along the Northern Sayr at Nemegt, an age its text gives to the Baruungoyot and Nemegt together with citations. Finds from its own sections that the two formations overlap in time.\n"
+        },
+        {
+          "id": "chinzorig2017a",
+          "authors": "Chinzorig, T.; Kobayashi, Y.; Tsogtbaatar, K.; Currie, P. J.; Watabe, M.; Barsbold, R.",
+          "year": 2017,
+          "title": "First Ornithomimid (Theropoda, Ornithomimosauria) from the Upper Cretaceous Djadokhta Formation of Tögrögiin Shiree, Mongolia",
+          "journal": "Scientific Reports",
+          "publisher": "Springer Science and Business Media LLC",
+          "volume": "7",
+          "issue": "1",
+          "doi": "10.1038/s41598-017-05272-6",
+          "notes": "Sets the formation above the Djadokhta and gives it as \"Santonian-Campanian\", with citations.\n"
         },
         {
           "id": "averianov2022a",
@@ -280248,65 +280508,6 @@
           "notes": "Pairs the \"Campanian Djadokhta Formation (and the similar Wulansuhai (Bayan Mandahu) Formation in China)\" with the \"Campanian-Maastrichtian Barun Goyot\".\n"
         },
         {
-          "id": "vanitterbeeck2005b",
-          "authors": "Van Itterbeeck, J.; Horne, D. J.; Bultynck, P.; Vandenberghe, N.",
-          "year": 2005,
-          "title": "Stratigraphy and palaeoenvironment of the dinosaur-bearing Upper Cretaceous Iren Dabasu Formation, Inner Mongolia, People's Republic of China",
-          "journal": "Cretaceous Research",
-          "volume": "26",
-          "issue": "4",
-          "pages": "699-725",
-          "doi": "10.1016/j.cretres.2005.03.004",
-          "notes": "Treats the formation as Campanian, \"mid- and Late Campanian\" as an equivalent of the North American Judithian, and rejects a Santonian age for it on radiometric grounds.\n"
-        },
-        {
-          "id": "shuvalov2000a",
-          "authors": "Shuvalov, V. F.",
-          "year": 2000,
-          "title": "The Cretaceous stratigraphy and palaeobiogeography of Mongolia",
-          "book": "The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)",
-          "publisher": "Cambridge University Press, Cambridge",
-          "pages": "256-278",
-          "notes": "Dates the Baruungoyot Svita \"Santonian–Campanian\" in its own voice, from its molluscs, ostracods and turtles. Its text gives K–Ar basalt dates of 78–80 Myr in the middle and upper svita, but its Table 14.2 lists 75 ± 7 Myr from the upper svita and 80 Myr from a North Mongolian basalt sheet it does not place in the svita. The svita also takes in the Djadokhta Formation and Svita, the Bayanzag Svita and other red beds, so its age covers them together.\n"
-        },
-        {
-          "id": "alifanov2009a",
-          "authors": "Alifanov, V. R.; Barsbold, R.",
-          "year": 2009,
-          "title": "Ceratonykus oculatus gen. et sp. nov., a new dinosaur (?Theropoda, Alvarezsauria) from the Late Cretaceous of Mongolia",
-          "journal": "Paleontological Journal",
-          "publisher": "Pleiades Publishing Ltd",
-          "volume": "43",
-          "issue": "1",
-          "pages": "94-106",
-          "doi": "10.1134/s0031030109010109",
-          "notes": "Gives the Ceratonykus oculatus holotype horizon at Khermiin Tsav in the Nemegt Depression as \"Upper Cretaceous, ?Lower Santonian, Baruungoyot Formation\".\n"
-        },
-        {
-          "id": "chinzorig2017a",
-          "authors": "Chinzorig, T.; Kobayashi, Y.; Tsogtbaatar, K.; Currie, P. J.; Watabe, M.; Barsbold, R.",
-          "year": 2017,
-          "title": "First Ornithomimid (Theropoda, Ornithomimosauria) from the Upper Cretaceous Djadokhta Formation of Tögrögiin Shiree, Mongolia",
-          "journal": "Scientific Reports",
-          "publisher": "Springer Science and Business Media LLC",
-          "volume": "7",
-          "issue": "1",
-          "doi": "10.1038/s41598-017-05272-6",
-          "notes": "Sets the formation above the Djadokhta and gives it as \"Santonian-Campanian\", the Djadokhta in turn unconformably overlying the \"Bayanshiree Formation (Cenomanian-Turonian)\".\n"
-        },
-        {
-          "id": "fanti2012a",
-          "authors": "Fanti, F.; Currie, P. J.; Badamgarav, D.; Lalueza-Fox, C.",
-          "year": 2012,
-          "title": "New specimens of Nemegtomaia from the Baruungoyot and Nemegt Formations (Late Cretaceous) of Mongolia",
-          "journal": "PLOS ONE",
-          "volume": "7",
-          "issue": "2",
-          "pages": "e31330",
-          "doi": "10.1371/journal.pone.0031330",
-          "notes": "Collects the Nemegtomaia barsboldi nest \"from the upper beds of the Baruungoyot Formation (Campanian-Maastrichtian)\" along the Northern Sayr at Nemegt.\n"
-        },
-        {
           "id": "fowler2020b",
           "authors": "Fowler, D. W.; Wilson, J. P.; Freedman Fowler, E. A.; Noto, C. R.; Anduza, D.; Horner, J. R.",
           "year": 2020,
@@ -280316,36 +280517,6 @@
           "volume": "116",
           "doi": "10.1016/j.cretres.2020.104560",
           "notes": "Gives Parvicursor and Ceratonykus as from the \"Barun Goyot Formation (lower Maastrichtian)\", beside the \"Nemegt Formation (~upper Campanian to ~lower Maastrichtian)\".\n"
-        },
-        {
-          "id": "karczewska1983a",
-          "authors": "Karczewska, J.; Ziembińska-Tworzydło, M.",
-          "year": 1983,
-          "title": "Age of the Upper Cretaceous Nemegt Formation (Mongolia) on charophytan evidence",
-          "journal": "Acta Palaeontologica Polonica",
-          "volume": "28",
-          "issue": "1-2",
-          "pages": "137-146",
-          "notes": "Dates the formation \"probably of ?Late Santonian age\" from charophytes, which put the overlying Nemegt Formation no younger than the Lower Campanian.\n"
-        },
-        {
-          "id": "kielan-jaworowska1974a",
-          "authors": "Kielan-Jaworowska, Z.",
-          "year": 1974,
-          "title": "Migrations of the Multituberculata and the Late Cretaceous connections between Asia and North America",
-          "journal": "Annals of the South African Museum",
-          "volume": "64",
-          "pages": "231-243",
-          "notes": "Gives the formation as Campanian in its own voice: \"the younger Asiatic Barun Goyot Formation, which is of Campanian age\".\n"
-        },
-        {
-          "id": "martinson1982a",
-          "authors": "Martinson, G. G.",
-          "year": 1982,
-          "title": "Molluscs from the Upper Cretaceous of Mongolia: taxonomy, stratigraphy and taphonomy",
-          "journal": "Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya",
-          "volume": "17",
-          "pages": "5-25"
         },
         {
           "id": "shuvalov1977a",
@@ -287209,7 +287380,7 @@
         "to_ma": 66
       },
       "dispute": {
-        "summary": "Hunt and Lucas (1992) plot the member opposite the Maastrichtian, dating the Kirtland below the Naashoibito \"Edmontonian (early Maastrichtian)\". Sullivan and Lucas (2003) place the Fruitland-Kirtland interval \"securely\" in the Campanian, and Sullivan (1999) dates the member \"at 73 ma\" from the ash beds of Fassett and Steiner (1997).\n"
+        "summary": "The younger, Maastrichtian, limit is disputed. Hunt and Lucas (1992) plot the member opposite the Maastrichtian, dating the Kirtland below the Naashoibito \"Edmontonian (early Maastrichtian)\". Sullivan and Lucas (2003) place the Fruitland-Kirtland interval \"securely\" in the Campanian, and Sullivan (1999) dates the member \"at 73 ma\" from the ash beds of Fassett and Steiner (1997).\n"
       },
       "references": [
         {
@@ -287938,7 +288109,7 @@
         "to_ma": 72.2
       },
       "dispute": {
-        "summary": "Dashzeveg and colleagues (2005) find from magnetostratigraphy that the beds \"must be younger than Chron 34n\", the boundary between the Santonian and the Campanian, and place them \"most likely\" in the late Campanian. Karczewska and Ziembińska-Tworzydło (1983), from charophytes, hold that the formation \"must be older than the Lower Campanian\" and draw it in the Santonian, and Khand and colleagues (2000) set it against the Coniacian and Santonian in their table of fossil assemblages while describing it as Campanian in their text.\n"
+        "summary": "The older, Coniacian to Santonian, limit is disputed. Dashzeveg and colleagues (2005) find from magnetostratigraphy that the beds \"must be younger than Chron 34n\", the boundary between the Santonian and the Campanian, and place them \"most likely\" in the late Campanian. Karczewska and Ziembińska-Tworzydło (1983), from charophytes, hold that the formation \"must be older than the Lower Campanian\" and draw it in the Santonian, and Khand and colleagues (2000) set it against the Coniacian and Santonian in their table of fossil assemblages while describing it as Campanian in their text.\n"
       },
       "references": [
         {
@@ -288776,7 +288947,7 @@
     "Ejinhoro": {
       "rank": "formation",
       "lithology": "red to purplish mudstone and sandstone below, cross-bedded sandstone and siltstone above",
-      "description": "The Ejinhoro Formation is a formation in Inner Mongolia, China, dated to the Barremian to Albian stages of the Early Cretaceous. It consists mainly of red to purplish mudstone and sandstone below, cross-bedded sandstone and siltstone above. Dinosaurs known from it include Psittacosaurus and Sinornithoides.",
+      "description": "The Ejinhoro Formation is a formation in Inner Mongolia, China, dated to the Barremian to Albian stages of the Early Cretaceous. It consists mainly of red to purplish mudstone and sandstone below, cross-bedded sandstone and siltstone above. Dinosaurs known from it include Psittacosaurus, Sinornithoides and Wuerhosaurus.",
       "period": {
         "name": [
           "Early Cretaceous"
@@ -289639,7 +289810,7 @@
         "to_ma": 66
       },
       "dispute": {
-        "summary": "Hunt and Lucas (1992) plot the member opposite the Maastrichtian, dating the Kirtland below the Naashoibito \"Edmontonian (early Maastrichtian)\". Sullivan and Lucas (2003) place the Fruitland-Kirtland interval \"securely\" in the Campanian, and Fassett and Steiner (1997) date ash beds in its upper part at 73.37 and 73.04 Ma.\n"
+        "summary": "The younger, Maastrichtian, limit is disputed. Hunt and Lucas (1992) plot the member opposite the Maastrichtian, dating the Kirtland below the Naashoibito \"Edmontonian (early Maastrichtian)\". Sullivan and Lucas (2003) place the Fruitland-Kirtland interval \"securely\" in the Campanian, and Fassett and Steiner (1997) date ash beds in its upper part at 73.37 and 73.04 Ma.\n"
       },
       "references": [
         {
@@ -290718,7 +290889,7 @@
         "to_ma": 66
       },
       "dispute": {
-        "summary": "Ostrom (1961) gives the formation as \"Maestrichtian?\" where he describes Parasaurolophus cyrtocristatus from it, with no evidence stated. Lucas and Schoch (1982) and Hunt and Lucas (1992) date the whole formation late Campanian, from ammonites in the marine beds beneath it and from its mammals, dinosaurs and pollen, and the ash bed in its lowest coal is dated between 75.2 and 76.3 Ma.\n"
+        "summary": "The younger, Maastrichtian, limit is disputed. Ostrom (1961) gives the formation as \"Maestrichtian?\" where he describes Parasaurolophus cyrtocristatus from it, with no evidence stated. Lucas and Schoch (1982) and Hunt and Lucas (1992) date the whole formation late Campanian, from ammonites in the marine beds beneath it and from its mammals, dinosaurs and pollen, and the ash bed in its lowest coal is dated between 75.2 and 76.3 Ma.\n"
       },
       "references": [
         {
@@ -294267,7 +294438,7 @@
         "to_ma": 66
       },
       "dispute": {
-        "summary": "Hunt and Lucas (1992) plot the member opposite the Maastrichtian, dating the Kirtland below the Naashoibito \"Edmontonian (early Maastrichtian)\". Sullivan and Lucas (2003) place the Fruitland-Kirtland interval \"securely\" in the Campanian, and Brookins and Rigby (1987) date ashes near its base at 73.5 ± 2.2 Ma.\n"
+        "summary": "The younger, Maastrichtian, limit is disputed. Hunt and Lucas (1992) plot the member opposite the Maastrichtian, dating the Kirtland below the Naashoibito \"Edmontonian (early Maastrichtian)\". Sullivan and Lucas (2003) place the Fruitland-Kirtland interval \"securely\" in the Campanian, and Brookins and Rigby (1987) date ashes near its base at 73.5 ± 2.2 Ma.\n"
       },
       "references": [
         {
@@ -297358,7 +297529,7 @@
         "to_ma": 66
       },
       "dispute": {
-        "summary": "Hunt and Lucas (1992) date all of the formation below the Naashoibito \"Edmontonian (early Maastrichtian)\" from radiometric dates, palynology and its position between Judithian and Lancian strata, with the stage boundary at its base. Sullivan and Lucas (2003) place the Fruitland-Kirtland interval \"securely\" in the Campanian, and ash beds from its lower part to within 5 m of its top are dated between 74.6 and 73.0 Ma. Newman (1987) places the stage boundary within the formation.\n"
+        "summary": "The younger, Maastrichtian, limit is disputed. Hunt and Lucas (1992) date all of the formation below the Naashoibito \"Edmontonian (early Maastrichtian)\" from radiometric dates, palynology and its position between Judithian and Lancian strata, with the stage boundary at its base. Sullivan and Lucas (2003) place the Fruitland-Kirtland interval \"securely\" in the Campanian, and ash beds from its lower part to within 5 m of its top are dated between 74.6 and 73.0 Ma. Newman (1987) places the stage boundary within the formation.\n"
       },
       "references": [
         {
@@ -313439,7 +313610,7 @@
         "to_ma": 154.8
       },
       "dispute": {
-        "summary": "The age of the lower part is disputed. Wang and colleagues (2018) take a youngest detrital zircon of 159 ± 2 Ma at Zigong as its maximum depositional age and assign it \"to the Oxfordian stage of the Late Jurassic, rather than the Middle Jurassic as previously proposed\". Later zircon studies place it in the Middle Jurassic: Dai and colleagues (2022) find \"a Middle Jurassic (Bajocian) age\" at Yunyang, Zhou and colleagues (2022) a late Middle Jurassic age from a 166.0 ± 1.5 Ma tuffaceous bed there, and Ren and colleagues (2023) an early Bajocian age for the base at Dashanpu, in Zigong. Dai and colleagues suggest that the formation \"may be laterally diachronous\".\n"
+        "summary": "The age of the lower part, Oxfordian or Middle Jurassic, is disputed. Wang and colleagues (2018) take a youngest detrital zircon of 159 ± 2 Ma at Zigong as its maximum depositional age and assign it \"to the Oxfordian stage of the Late Jurassic, rather than the Middle Jurassic as previously proposed\". Later zircon studies place it in the Middle Jurassic: Dai and colleagues (2022) find \"a Middle Jurassic (Bajocian) age\" at Yunyang, Zhou and colleagues (2022) a late Middle Jurassic age from a 166.0 ± 1.5 Ma tuffaceous bed there, and Ren and colleagues (2023) an early Bajocian age for the base at Dashanpu, in Zigong. Dai and colleagues suggest that the formation \"may be laterally diachronous\".\n"
       },
       "references": [
         {
