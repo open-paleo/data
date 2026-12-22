@@ -1,5 +1,23 @@
 # Penglaizhen
 
+## Is the Kimmeridgian of the Penglaizhen given for the formation itself?
+
+*2026-12-21*
+
+**Conclusion.** Yes. Li (1988) assigns the ostracod zone that corresponds to the Suining and Penglaizhen formations to the Kimmeridgian, "undoubtedly", and his own chart draws the Penglaizhen in the Kimmeridgian beneath a Portlandian Cangxi, which he prints as "Changxi". This answers the question left open in the entry on the formation's age, whether the Kimmeridgian part of Chen's (2000) shared table cell is meant for the Penglaizhen: the stage now also rests on a paper that names the formation. His "Upper Kimmeridgian" for the formation's own zone is worded "may be correlated with", a possibility, so only the stage is taken. He places the Jurassic–Cretaceous boundary at the base of the Upper Member of the Qiqusi Formation, well above the Penglaizhen, against the placements inside or beneath it in Li and colleagues (2008), Huang (2018) and Huang and colleagues (2021). The stages do not change. Governs the Kimmeridgian in `stages` and the `dispute` on [Penglaizhen](../../../stratigraphy/p/penglaizhen.yml).
+
+**Evidence.**
+- li1988a, p. 1254: "It corresponds to the lithostratigraphical units Shuining Formation and Penglaizhen Formation.", of the *Damonella shuangbaiensis–Darwinula oblonga* zone.
+- li1988a, p. 1256: "the *Damonella shuangbaiensis–Darwinula oblonga* Concurrent Range Zone undoubtedly belongs to the Jurassic Kimmeridgian, because it contains *Damonella shuangbaiensis* Gou, 1977 and *Cetacella inermis* Martin, 1958."
+- li1988a, p. 1254: "It corresponds to the Penglaizhen Formation in Central Sichuan and the Lianhuakou Formation in North Sichuan."; "It may be correlated with the Upper Kimmeridgian of the Upper Jurassic.", of the *Eolimnocythere–Damonella shuangbaiensis* zone.
+- li1988a, p. 1252, Text-fig. 4: the Penglaizhen is drawn in the Kimmeridgian, between the marks 141.5 and 138.5 of a scale headed "Hinte, 1976", under the Changxi, which is Portlandian. Read from the page image.
+- li1988a, p. 1257: "The Jurassic–Cretaceous Boundary should thus be placed at the bottom of the *Cypridea dayaoensis–Qingjiania* Assemblage Zone, *i.e.* the bottom of the Upper Member of the Qiqusi Formation of the lithostratigraphical units."
+
+**Ruled out.**
+- *Kimmeridgian and Tithonian from a British-sense Kimmeridgian.* Li's chart sets the Kimmeridgian directly under the Portlandian. The paper does not state that its usage differs from today's, so the stage is taken in today's sense. Both stages are recorded already.
+
+**Open.** *Cetacella inermis*, on which the Kimmeridgian of the zone rests, is listed for the Suining's part of it and not for the Penglaizhen's. Liu and Dong (2018) hold that the genus also occurs in Lower Cretaceous strata.
+
 ## What is the age of the Penglaizhen?
 
 *2026-12-21*
@@ -81,6 +99,7 @@ Xi and colleagues (2021) draw the formation from the Tithonian into the Berriasi
 
 ## References
 
+- `li1988a`: Li, Y. W. (1988). The application of Ostracoda to the location of the non-marine Jurassic–Cretaceous boundary in the Sichuan Basin of China. In *Evolutionary Biology of Ostracoda: Its Fundamentals and Applications (Hanai, T.; Ikeya, N.; Ishizaki, K., eds.)*, pp. 1245-1260. *Developments in Palaeontology and Stratigraphy* 11. Kodansha, Tokyo; Elsevier, Amsterdam. doi:10.1016/s0920-5446(08)70253-x
 - `chen2000a`: Chen, P. J. (2000). 中国陆相侏罗、白垩系划分对比述评 [Comments on the classification and correlation of non-marine Jurassic and Cretaceous of China]. *Journal of Stratigraphy* 24(2): 114-119.
 - `li2008a`: Li, P. X.; Fang, X. S.; Cheng, Z. W.; Zhang, Z. J. (2008). 川滇陆相侏罗系—白垩系界线划分 [Nonmarine Jurassic–Cretaceous boundary in Sichuan and Yunnan, China]. *Geological Bulletin of China* 27(3): 293-299.
 - `huang2018a`: Huang, D. (2018). Jurassic integrative stratigraphy and timescale of China. *Science China Earth Sciences* 61. doi:10.1007/s11430-017-9268-7
