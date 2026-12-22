@@ -23,19 +23,16 @@ paleoenvironment:
   - coastal
 appearance:
   integument: scaled
-  evidence: inferred
+  evidence: direct
 diagnostic_features:
-  - Skull comparatively short with a high, narrow crest bearing a long, narrow
-    posterior prolongation that overhangs the occiput, both crest and
-    prolongation formed by the premaxillae and nasals
-  - Highest point of the crest situated in front of the orbit, with the
-    premaxillae extending to its extreme posterior tip
-  - Narrow beak with open nares
-  - Maxilla very short between the anterior jugal articulation and the
-    infraorbital foramen, bearing 38-39 vertical tooth rows
-  - Greatly reduced lacrimal and a relatively short quadrate
-  - Mandible strongly decurved anteriorly, the dentary with 40-41 vertical tooth
-    rows; teeth long and narrow with papillate margins
+  - Crest leans forward, meeting the snout at an angle of less than 110 degrees
+  - Rear margin of the crest formed mainly by the premaxilla, with the nasal
+    contributing only to the lower side of a solid rear process
+  - Front end of the nasal fits along the lower edge of the caudodorsal process of
+    the premaxilla
+  - Caudodorsal process of the premaxilla with an accessory flange along its lower
+    edge that overlaps the nasal in the front part of the crest
+  - Ophthalmic canal of the laterosphenoid completely enclosed by bone
 identifiers:
   - source: pbdb
     id: "38763"
@@ -135,6 +132,11 @@ species:
         greater degree, with a broadly rounded profile.
       - Prepubic blade small, expanded to less than 1.7 times the width of the
         prepubic neck.
+    synonyms:
+      - name: Lambeosaurus magnicristatum
+        type: emended spelling
+        reason: Sternberg's (1935) original spelling. Lull and Wright (1942) print
+          the name as magnicristatus, the form in current use.
     erected_in: sternberg1935a
     described_in: evans2007a
   - name: Lambeosaurus clavinitialis
@@ -223,14 +225,16 @@ references:
   - id: parks1923a
   - id: gilmore1924b
   - id: bell2014a
-    notes: Describes the skin impressions of the L. clavinitialis holotype under L.
-      lambei.
+    notes: Describes skin impressions of three specimens, the L. clavinitialis
+      holotype among them under L. lambei, with small polygonal scales on the
+      body.
   - id: sternberg1935a
     notes: Erects Lambeosaurus clavinitialis and L. magnicristatus among the hooded
       hadrosaurs of the Belly River Series.
   - id: evans2007a
-    notes: Redescription of Lambeosaurus magnicristatus on holotype CMN 8705 from
-      the Dinosaur Park Formation of Alberta.
+    notes: Gives the amended diagnosis of the genus, and redescribes L.
+      magnicristatus on holotype CMN 8705 from the Dinosaur Park Formation of
+      Alberta.
   - id: mallon2012a
     notes: Uses L. clavinitialis as a species distinct from L. lambei in a
       biostratigraphic zonation of the Dinosaur Park Formation.
