@@ -172,14 +172,37 @@ notable_specimens:
       year: 2002
     references:
       - bell2022a
+  - nickname: Willard
+    specimen_id:
+      - SMA 0401
+    institution: SMA
+    species: Triceratops prorsus
+    category: largest-individual
+    significance: Among the largest reliably documented Triceratops individuals, a
+      skeletally mature animal known from much of its skeleton. Its femur is
+      about 132 cm long, against 117 cm for the next longest its describers
+      list, and its reconstructed skeleton measures about 8.55 meters along the
+      curve of the spine.
+    discovered:
+      by: Alan Komrosky, Monte Bader and Everett Komrosky
+    references:
+      - maganuco2026a
   - specimen_id:
       - MWC 7584
     institution: MWC
-    category: largest-individual
-    significance: The largest-known Triceratops skull, estimated at 2.5 meters long
-      when complete, reaching almost a third of the entire animal's length.
+    species: Triceratops prorsus
+    former_ids:
+      - from_id: BYU 12183
+        to_id: MWC 7584
+        from_institution: BYU
+        to_institution: MWC
+        reason: rehoused
+        source: maganuco2026a
+    significance: Extremely large skull, partly reconstructed, with an estimated
+      length of 2.5 meters.
     references:
       - scannella2010a
+      - maganuco2026a
   - nickname: Big John
     species: Triceratops horridus
     category: pathology
@@ -193,6 +216,12 @@ references:
   - id: bell2022a
   - id: scannella2010a
   - id: d'anastasio2022a
+  - id: maganuco2026a
+    notes: Describes SMA 0401, a very large specimen of T. prorsus, and gives the
+      former number of MWC 7584.
+  - id: mallon2025a
+    notes: Refers the Canadian Triceratops material to T. prorsus and gives the
+      basal lengths of its largest skulls.
   - id: marsh1889b
     notes: Names Ceratops horridus.
   - id: marsh1889a
