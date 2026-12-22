@@ -1,5 +1,22 @@
 # *Nanotyrannus*
 
+## What do the papers print about the names *Nanotyrannus* and *lancensis*?
+
+*2026-12-21*
+
+**Conclusion.** Bakker and colleagues (1988) give *Nanotyrannus* as Latin "Nano", small, and Latin "tyrannus", tyrant, and give no reason for the name. Gilmore (1946) names *Gorgosaurus lancensis* for the Lance Formation and gives no language or gloss for the epithet. Governs `etymology` on [*Nanotyrannus*](../../../genera/N/Nanotyrannus.yml) and [*Nanotyrannus lancensis*](../../../genera/N/Nanotyrannus.yml).
+
+**Evidence.**
+- bakker1988b, p. 3: "Etymology. Nano — Latin "small", plus tyrannus, Latin "tyrant"."
+- gilmore1946a, p. 5: "The specific name is in reference to the Lance formation in which the type specimen was found."
+
+**Ruled out.**
+- *Greek* nanos, *"dwarf" or "pygmy", and* tyrannos, *"king".* Bakker and colleagues (1988) give both elements as Latin.
+- *A reason tied to the small body size relative to other tyrannosauroids.* Bakker and colleagues (1988) give no reason for the name.
+- *Latin* lancensis, *"of the Lance".* Gilmore (1946) gives the formation the name refers to, not a language or a gloss.
+
+**Open.** Neither paper states a pronunciation.
+
 ## Is the *Nanotyrannus lancensis* holotype from Sand Creek in Carter County or from near Jordan?
 
 *2026-08-31*
@@ -17,7 +34,7 @@
 
 ## References
 
-- `gilmore1946a`: Gilmore, C. W. (1946). A new carnivorous dinosaur from the Lance Formation of Montana. *Smithsonian Miscellaneous Collections* 106(13): 1-19.
 - `bakker1988b`: Bakker, R. T.; Williams, M.; Currie, P. J. (1988). Nanotyrannus, a new genus of pygmy tyrannosaur, from the latest Cretaceous of Montana. *Hunteria* 1(5): 1-30.
+- `gilmore1946a`: Gilmore, C. W. (1946). A new carnivorous dinosaur from the Lance Formation of Montana. *Smithsonian Miscellaneous Collections* 106(13): 1-19.
 - `zanno2025a`: Zanno, L. E.; Napoli, J. G. (2025). Nanotyrannus and Tyrannosaurus coexisted at the close of the Cretaceous. *Nature* 648: 357-367. doi:10.1038/s41586-025-09801-6
 - `longrich2024d`: Longrich, N. R.; Saitta, E. T. (2024). Taxonomic Status of Nanotyrannus lancensis (Dinosauria: Tyrannosauroidea) — A Distinct Taxon of Small-Bodied Tyrannosaur. *Fossil Studies* 2(1): 1-65. doi:10.3390/fossils2010001

@@ -21,13 +21,17 @@ An `etymology` gives what the naming paper prints about the name. It isn't our o
   - For a species first named under another genus, the epithet goes by the paper that named the species.
 - **Spell a source word as the paper spells it.** If the paper prints "Shaochi", write "shaochi", also where a dictionary would romanize the word differently.
 - **Leave out what the paper doesn't print.** Don't add characters of another script, a romanization with tone marks, or a meaning, unless the paper prints them.
-  - If another source gives them and they are worth having, cite that source for them in the record.
+  - If another source gives them and they are worth having, list that source in the genus's `references`, with a note that says what it provides.
 - **Give the paper's reason for the name.** If the paper explains why the name was chosen, give that reason and no other.
   - Example: the record for *Shaochilong* once gave the name as "referring to its shark-like serrated teeth". Brusatte and colleagues (2009) refer it to carcharodontosaurids, the "shark toothed" theropods, as a group ([research entry](../research/genera/S/Shaochilong.md)).
 - **Leave a gap where the paper leaves one.** If the paper doesn't explain part of the name, don't explain it for them.
   - Example: the paper doesn't explain why *Shaochilong* has "Shao" where the Mandarin word for shark is *shā*, so the record is silent on it.
-- **If the naming paper gives no etymology,** you can give one from a later published work, and cite that work. If no published work gives one, leave the field out.
-- An `etymology` is editorial prose, so the style rules for prose apply to it: American English ([CONTRIBUTING.md](../CONTRIBUTING.md#contribution-quality-standards)), and the citation form for a paper named in prose ([references.md](references.md#citations-in-editorial-prose)).
+- **If the naming paper gives no etymology,** you can give one from a later published work. List that work in the genus's `references`, with a note that begins "Provides the etymology". If no published work gives one, leave the field out.
+- **An `etymology` gives the etymology and nothing else.**
+  - It names no work: not the naming paper, which is the taxon's `erected_in`, and not a later source, which its reference note identifies.
+  - It names no one as the author of the name, such as who chose or coined it.
+  - It gives no history of the name, such as an earlier combination, an emended spelling or a replacement for a preoccupied name. Those go in `erected_as` and `synonyms` ([taxa.md](taxa.md#authorities)).
+- An `etymology` is editorial prose, so it is written in American English ([CONTRIBUTING.md](../CONTRIBUTING.md#contribution-quality-standards)).
 - Add each source word you quote to `dictionaries/etymology-roots.txt`, spelled as the paper spells it, so the spellcheck accepts it. Remove a word from that file when no record quotes it any longer.
 
 ## Pronunciation
