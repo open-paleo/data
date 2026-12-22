@@ -3,6 +3,17 @@ parent: Lambeosaurinae
 pronunciation:
   ipa: /ˌlæmbiəˈsɔːrəs/
   phonetic: LAM-bee-o-SOR-us
+dispute:
+  summary: Dodson (1975) treated L. clavinitialis as the female of L. lambei, and
+    Horner and colleagues (2004), Ryan and Evans (2005) and Bell (2014) include it
+    in that species. Evans and Reisz (2007) kept the two together in lieu of
+    further study, while allowing that they may be distinct, closely related
+    species. Hopson (1975) tentatively suggested instead that skulls of this kind
+    are females of L. magnicristatus. Mallon and colleagues (2012) use L.
+    clavinitialis as a separate species with its own range in the Dinosaur Park
+    Formation. Brink and colleagues (2014) find that its crest measurements
+    differ significantly from those of L. lambei and L. magnicristatus, and Xing
+    and colleagues (2022) recover it as the sister species of those two together.
 etymology: Named for Canadian paleontologist Lawrence M. Lambe, with the Greek
   suffix '-saurus' meaning 'lizard'.
 diet: herbivore
@@ -126,6 +137,57 @@ species:
         prepubic neck.
     erected_in: sternberg1935a
     described_in: evans2007a
+  - name: Lambeosaurus clavinitialis
+    etymology: Refers to the small, incipient spine at the rear of the crest, which
+      was believed to be rudimentary.
+    pronunciation:
+      phonetic: KLAV-i-NISH-ee-AL-is
+    status: disputed
+    type_species: false
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Campanian
+    location:
+      country: CA
+      region: CA-AB
+      formation: Dinosaur Park
+      part: lower
+      locality: Quarry 62, Dinosaur Provincial Park, 2.5 miles south of the mouth of
+        Berry Creek
+    type_specimen:
+      specimen_id:
+        - CMN 8703
+      specimen_type: holotype
+      institution: CMN
+      material: A skeleton with the skull, lacking the predentary, the left quadrate,
+        postorbital and squamosal, the dorsal vertebrae, the left dorsal ribs, the
+        left ilium and some of the distal caudal vertebrae. Skin impressions are
+        preserved over the posterior ribs, in front of the right femur and at the
+        base of the tail.
+      completeness: partial
+    size:
+      length_m:
+        min: 7.7
+        max: 7.7
+      weight_kg:
+        min: 3400
+        max: 3400
+    diagnostic_features:
+      - Crest lower and relatively longer from front to back, with a rounded outline.
+      - Posterior spine of the crest very small, extending only a little beyond the
+        crest and not overhanging the occiput.
+      - Lower branch of the premaxilla more strongly swollen and bent farther
+        forward, but not rising as high toward the summit of the crest.
+      - Nasals broader and more prominent on the sides of the crest, covering the
+        rear part of the upper branch of the premaxilla from the side.
+      - Lacrimal slender but forming a large part of the front rim of the orbit.
+      - Dentary with 35 vertical tooth rows (38 to 41 in the type species).
+      - Teeth slightly broader near the center, giving them a more pointed
+        appearance, and slightly notched below.
+    erected_in: sternberg1935a
+    described_in: lull1942a
 notable_specimens:
   - specimen_id:
       - ROM 1218
@@ -155,15 +217,17 @@ notable_specimens:
       - evans2007a
 references:
   - id: horner2004a
-    notes: Includes Didanodon in Lambeosaurus.
+    notes: Includes Didanodon in Lambeosaurus, and L. clavinitialis in L. lambei.
   - id: brett-surman1989a
     notes: Holds Didanodon never diagnosed, referring its type tentatively to Hypacrosaurus.
   - id: parks1923a
   - id: gilmore1924b
   - id: bell2014a
+    notes: Describes the skin impressions of the L. clavinitialis holotype under L.
+      lambei.
   - id: sternberg1935a
-    notes: Erects Lambeosaurus magnicristatus among the hooded hadrosaurs of the
-      Belly River Series.
+    notes: Erects Lambeosaurus clavinitialis and L. magnicristatus among the hooded
+      hadrosaurs of the Belly River Series.
   - id: evans2007a
     notes: Redescription of Lambeosaurus magnicristatus on holotype CMN 8705 from
       the Dinosaur Park Formation of Alberta.
@@ -174,3 +238,25 @@ references:
     notes: Treats L. clavinitialis as the female of L. lambei, on the growth of
       the crest.
   - id: osborn1902a
+  - id: lull1942a
+    notes: Provides the etymology of L. clavinitialis, keeps it as a species, and
+      gives the revised description that separates it from L. lambei.
+  - id: hopson1975b
+    notes: Tentatively suggests that short-spined skulls such as the L.
+      clavinitialis holotype are females of L. magnicristatus, and leaves the
+      question open.
+  - id: currie2005a
+    notes: Places the L. clavinitialis holotype, listed as L. lambei, at quarry Q062
+      of Dinosaur Provincial Park.
+  - id: ryan2005b
+    notes: Includes L. clavinitialis in L. lambei, as one of two forms of the
+      posterior process of the crest.
+  - id: brink2014a
+    notes: Finds the crest measurements of L. clavinitialis significantly different
+      from those of L. lambei and L. magnicristatus.
+  - id: xing2022a
+    notes: Recovers L. clavinitialis as the sister species of L. lambei and L.
+      magnicristatus together.
+  - id: paul2024a
+    notes: Source of the body length and mass estimates for L. clavinitialis, which
+      it places in Hypacrosaurus as a separate species.
