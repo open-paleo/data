@@ -21,22 +21,16 @@ appearance:
   integument: scaled
   evidence: direct
 diagnostic_features:
-  - "Three large facial horns: paired supraorbital horn-cores plus a median
-    nasal horn formed by the epinasal, seated on coossified nasals."
-  - Edentulous premaxillae fronting an unpaired rostral bone (os rostrale)
-    anterior to the premaxillae, forming a projecting toothless beak.
-  - Parietal-squamosal frill solid and unfenestrated, extremely thick and
-    heavily vascularized on its dorsal surface.
-  - Squamosal short and broad with convex, rounded lateral margins; never
-    thinned or fenestrated.
-  - Frill saddle-shaped in dorsal aspect, with an upturned caudal margin and a
-    strong parietal midline ridge.
-  - Epoccipital ossifications fused along the parietal-squamosal margin, with
-    one epoccipital spanning the midline of the parietal.
-  - Frontal fontanelle small and circular, or absent in mature individuals, due
-    to closure of the frontoparietal sutures.
-  - Huge occipital portion of the frill extending posteriorly and laterally,
-    bent ventrally at the sides to overhang the neck.
+  - Unique combination of a skull with a basal length of up to about 1.3 m; long
+    brow horns, up to 75 percent of basal skull length, directed forward and
+    upward; a nasal horn about 8 to 30 percent of that length; a premaxilla with
+    a short narial process and deep fossae; a solid, saddle-shaped frill, about
+    3 cm thick along its midline and rear margin, heavily vascularized on its
+    surface and 65 to 95 percent of basal skull length; a squamosal with a
+    narrow base, an embayed notch behind the jugal, a tapered rear end and no
+    thickened bar along its inner edge; and five to seven episquamosals and five
+    to seven epiparietals, typically with one on the midline, all lens-shaped in
+    profile and nearly equal in size.
 identifiers:
   - source: pbdb
     id: "38862"
@@ -95,8 +89,18 @@ species:
         and a posteriorly extended occipital crest; estimated at least two
         meters long.
       completeness: partial
+    diagnostic_features:
+      - Unique combination of a long, shallow rostrum; a narrow nasal process of
+        the premaxilla, inclined backward; a pronounced anteromedian process of
+        the nasal; a nearly circular nasal border of the nostril, short from
+        front to back; a short nasal horn, about 8 to 15 percent of basal skull
+        length; usually a bump on the nasal immediately behind that horn; long
+        brow horns, up to 75 percent of basal skull length; usually a projection
+        of the squamosal into the notch behind the jugal; and an open
+        frontoparietal foramen in the skull roof.
     erected_as: Ceratops horridus
     erected_in: marsh1889b
+    described_in: mallon2025a
     synonyms:
       - name: Triceratops flabellatus
         type: junior subjective
@@ -142,22 +146,28 @@ species:
         horns, a long forward-inclined nasal horn, and a short, convexly rounded
         rostrum; basal skull length 88 cm.
     diagnostic_features:
-      - Frontal fontanelle absent, closed by fusion of frontals and parietals
-      - Supraorbital horns relatively short, horn length to basal skull length
-        ratio 0.61 or less
-      - Rostrum relatively deep and short, with a convexly rounded rostral margin
-      - Nasal horn long, curved, and forward-inclined (30-50 degrees from
-        vertical), extending anterior to the external nares
-      - Massive horn cores with a narrow, extensive frill bearing broadly convex
-        squamosals
+      - Unique combination of a short, deep rostrum with a rounded front margin;
+        a wide, erect nasal process of the premaxilla; an anteromedial process
+        of the nasal that is greatly reduced or absent; a nasal border of the
+        nostril that is long from front to back; a long, forward-inclined nasal
+        horn, about 15 to 30 percent of basal skull length; little or no bump on
+        the nasal behind that horn; short brow horns, no more than 65 percent of
+        basal skull length; usually no projection of the squamosal into the
+        notch behind the jugal; and a frontoparietal fontanelle that is closed
+        or nearly so.
     synonyms:
       - name: Triceratops brevicornus
         type: junior subjective
         reason: Named by Hatcher (1905). Sunk into T. prorsus by Forster (1996); shares
           the derived characters (closed frontal fontanelle, short supraorbital
           horns, short rounded rostrum) of that species.
+      - name: Triceratops albertensis
+        type: possible subjective
+        reason: Named by Sternberg (1949). Forster (1996) considers it a nomen
+          dubium. Mallon and colleagues (2025) tentatively sink it into T.
+          prorsus, noting that its holotype and only known skull is aberrant.
     erected_in: marsh1890b
-    described_in: forster1996a
+    described_in: mallon2025a
 notable_specimens:
   - nickname: Lane
     specimen_id:
@@ -220,8 +230,11 @@ references:
     notes: Describes SMA 0401, a very large specimen of T. prorsus, and gives the
       former number of MWC 7584.
   - id: mallon2025a
-    notes: Refers the Canadian Triceratops material to T. prorsus and gives the
-      basal lengths of its largest skulls.
+    notes: Gives amended diagnoses of the genus and both species, refers the
+      Canadian Triceratops material to T. prorsus and gives the basal lengths
+      of its largest skulls.
+  - id: sternberg1949a
+    notes: Names Triceratops albertensis.
   - id: marsh1889b
     notes: Names Ceratops horridus.
   - id: marsh1889a

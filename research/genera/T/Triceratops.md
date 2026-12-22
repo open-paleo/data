@@ -20,6 +20,40 @@
 
 **Open.** Brown (1933) on AMNH 5040 and Erickson (1966) on the mount at the Science Museum of Minnesota were not read.
 
+## Which diagnoses do *Triceratops* and its two species carry?
+
+*2026-12-22*
+
+**Conclusion.** Those of Mallon and colleagues (2025), who amend the diagnoses of the genus, *T. horridus* and *T. prorsus*. They mark no character as an autapomorphy, so each diagnosis is one combination entry. Governs `diagnostic_features` on the genus and both species, and `described_in` on both species, of [*Triceratops*](../../../genera/T/Triceratops.yml).
+
+**Evidence.**
+- mallon2025a, p. 1224, on the genus: "Diagnosis amended after", citing Forster (1996), Scannella and Horner (2010) and Scannella and colleagues (2014).
+- mallon2025a, p. 1225, on each species: "Diagnosis amended after", citing Forster (1996) and Scannella and colleagues (2014).
+- mallon2025a, p. 1223: "basal skull length (BSL) up to 1300 mm"; p. 1225, of RSKM P1163.4: "which measures 131 cm". The record gives about 1.3 m.
+
+**Ruled out.**
+- *The diagnoses of Forster (1996).* Mallon and colleagues amend them. Forster gives *T. horridus* no characters of its own: "same as for genus" (p. 268).
+- *A single species.* Lehman (1998, p. 903) finds it "most parsimonious to conclude" that *T. horridus* is the only valid species. Scannella and colleagues (2014) find the two separated by level in the Hell Creek Formation, and Mallon and colleagues recognize both.
+
+**Open.** Ostrom and Wellnhofer (1986), an earlier revision of the genus, was not read.
+
+## Is *Triceratops albertensis* a synonym of *T. prorsus*?
+
+*2026-12-22*
+
+**Conclusion.** Possibly. It is listed under *T. prorsus* as a possible subjective synonym. Governs the `synonyms` entry on *T. prorsus* in [*Triceratops*](../../../genera/T/Triceratops.yml).
+
+**Evidence.**
+- mallon2025a, p. 1225: "The synonymy of *Triceratops albertensis* is tentative, given the aberrant nature of the holotype and only known skull."
+- forster1996a, p. 268: "*T. eurycephalus* and *T. albertensis* are considered nomina dubia."
+
+**Ruled out.**
+- *A synonym of* T. horridus. Sternberg (1949) thought the skull most nearly resembled that species, and one analysis by Mallon and colleagues (2025, p. 1232) classifies it there. They put that down to its incompleteness and prefer *T. prorsus*, where their cladistic analysis places it.
+
+**Open.** Nothing.
+
 ## References
 
 - `maganuco2026a`: Maganuco, S.; Fabbri, M.; Bindellini, G.; Borchi, F.; Manucci, F.; Ji, Z.; Duan, E.; Lania, A.; Auditore, M.; Knötschke, N.; Warner, J.; Schicker-Siber, Y.; Fang, F.; Ibrahim, N. (2026). A gigantic specimen of Triceratops prorsus with implications for the anatomy, body size, and palaeobiology of the species (Ceratopsia, Chasmosaurinae). *Swiss Journal of Palaeontology* 145: 1247-1272. doi:10.3897/sjp.145.209325
+- `mallon2025a`: Mallon, J. C.; Roloson, M.; Bamforth, E. L.; Scannella, J. B.; Ryan, M. J. (2025). The Canadian fossil record supports anagenesis in Triceratops (Ornithischia, Ceratopsia). *Canadian Journal of Earth Sciences* 62: 1222-1236. doi:10.1139/cjes-2024-0170
+- `forster1996a`: Forster, C. A. (1996). Species resolution in Triceratops: cladistic and morphometric approaches. *Journal of Vertebrate Paleontology* 16(2): 259-270. doi:10.1080/02724634.1996.10011313
