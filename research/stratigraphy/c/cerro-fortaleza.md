@@ -2,7 +2,7 @@
 
 ## What is the age of the Cerro Fortaleza?
 
-*2026-12-22*
+*2026-12-21*
 
 **Conclusion.** Campanian and Maastrichtian, with no dispute. The unit is taken as its latest revision leaves it: Agnolín and colleagues (2024), following Ghiglione and colleagues (2021), confine it to the beds between Lago Viedma and Lago Argentino and the valley of the Río Leona. The Campanian is the conclusion of Arbe (1986), from his own sections, of Macellari and colleagues (1989), who place it in their upper Campanian sequence, and of Ghiglione and colleagues (2021), from its position above a La Anita sample they date. The Maastrichtian is that of Sickmann and colleagues (2018), who give the formation as "Campanian–Maastrichtian(?)", a queried stage at the end of a range, and of Egerton and colleagues (2016), who argue from the formations below and above that it is "at most late Campanian and at least early Maastrichtian". These claims overlap. Varela's (2011) Cenomanian to Santonian, for the same beds as part of his Mata Amarilla Formation, is superseded: Sickmann and colleagues (2018) reject the tuff age it rests on for these deposits. Governs `period: [Late Cretaceous]` and `stages: [Campanian, Maastrichtian]` on [Cerro Fortaleza](../../../stratigraphy/c/cerro-fortaleza.yml).
 
@@ -36,7 +36,7 @@
 
 ## What is the Cerro Fortaleza, and how does the name Pari Aike relate to it?
 
-*2026-12-22*
+*2026-12-21*
 
 **Conclusion.** A formation with no parent unit in the papers read. Kraemer and Riccardi (1997) report that Arbe and Hechem (1984) proposed the name for the continental beds between Cerro Fortaleza, Barrancas Blancas and both margins of the Río Leona; that paper was not read. Arbe (1986) proposes the name in his own words, to replace "Pari Aike". Marenssi and colleagues (2003) give the type locality as the east bank of the Río Leona below Cerro Fortaleza. The name Pari Aike has been used for these beds and for others. Riccardi and Rolleri (1980) apply Pari Aike Formation, a name they credit to Leanza (1972), to one continental unit from Lago Pueyrredón to Lago Argentino that takes in most of the succession at Cerro Fortaleza. Kraemer and Riccardi (1997) keep that name for the Río Leona beds. Egerton and colleagues (2013) interpret the "Pari Aike Formation" of the dinosaur-bearing beds at Cerro Los Hornos as the Cerro Fortaleza. Varela (2011) goes the other way: he eliminates the Cerro Fortaleza, Pari Aike and Río Guanaco formations as synonyms of the Mata Amarilla. Ghiglione and colleagues (2021) reject that for the Río Leona and prefer the name Cerro Fortaleza there, and Sickmann and colleagues (2018) keep an "undifferentiated Pari Aike Formation" north of Lago Viedma apart from it. Tettamanti and colleagues (2018) group the continental beds above the La Anita Formation as informal "Uppermost Cretaceous Continental Deposits". The registry keeps Pari Aike as a variant of the Mata Amarilla, whose rocks Arbe (1986) finds at Pari Aike itself. Governs `rank: formation`, with no `parent` and no `variants`, on [Cerro Fortaleza](../../../stratigraphy/c/cerro-fortaleza.yml).
 
