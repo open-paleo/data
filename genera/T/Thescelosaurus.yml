@@ -1,5 +1,15 @@
 genus: Thescelosaurus
 parent: Thescelosaurinae
+dispute:
+  summary: The validity of T. edmontonensis is disputed. Galton (1974, 1995) treats
+    it as a junior synonym of T. neglectus, and attributes the characters that
+    Sternberg (1940) gave for it to individual variation, position in the spine,
+    breakage, or features that T. neglectus shares. Butler and colleagues (2008)
+    follow this provisionally, noting that it rests on general similarity. Boyd
+    and colleagues (2009) find that the holotype cannot be referred with certainty
+    to any species of Thescelosaurus. Fonseca and colleagues (2024) recover it
+    outside the other species of the genus, and suggest that it may be a valid
+    species.
 pronunciation:
   phonetic: THESS-el-o-SOR-us
   ipa: /ˌθɛsɪləˈsɔːrəs/
@@ -144,6 +154,49 @@ species:
         other referred Thescelosaurus specimens)
     erected_in: morris1976a
     described_in: boyd2009a
+  - name: Thescelosaurus edmontonensis
+    pronunciation:
+      phonetic: ED-mon-ton-EN-sis
+    status: disputed
+    type_species: false
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Maastrichtian
+    location:
+      country: CA
+      region: CA-AB
+      formation: Scollard
+      locality: About 8 miles northwest of Rumsey
+    type_specimen:
+      specimen_id:
+        - CMN 8537
+      specimen_type: holotype
+      institution: CMN
+      material: Articulated skeleton from the first dorsal to the thirtieth caudal
+        vertebra, with the dorsal ribs, pelvis, hind limbs and most metatarsals.
+        Found separated are the frontals, parietal, left postorbital, part of the
+        braincase, left lower jaw lacking the coronoid and predentary, teeth, a
+        cervical vertebra, cervical ribs, scapulae, coracoids, humeri and a claw of
+        the foot.
+      completeness: partial
+    size:
+      length_m:
+        min: 3.45
+        max: 3.45
+    diagnostic_features:
+      - Undersides of the neck vertebrae only slightly roughened at the ends (broad
+        and flat in the type species).
+      - Transverse processes of the front dorsal vertebrae rising at less than 45°
+        (more than 45° in the type species).
+      - Lower head of the dorsal ribs not sharply offset.
+      - Front blade of the ilium very thin throughout.
+      - Blade of the ischium broad and thin beyond the obturator process.
+      - Tibia slightly S-shaped, with a broadly widened lower end.
+      - Lower end of the fibula overlapping the tibia.
+    erected_in: sternberg1940c
+    described_in: galton1974b
 notable_specimens:
   - nickname: Willo
     specimen_id:
@@ -186,7 +239,8 @@ notable_specimens:
 references:
   - id: boyd2009a
     notes: Taxonomic revision of Thescelosaurus; restricts T. garbanii to
-      holotype LACM 33542 and sinks Bugenasaura into the genus.
+      holotype LACM 33542, sinks Bugenasaura into the genus, and lists the
+      holotype of T. edmontonensis as Thescelosaurus sp.
   - id: fisher2000a
   - id: cleland2011a
   - id: boyd2014a
@@ -199,3 +253,18 @@ references:
   - id: brown2011a
     notes: Erects Thescelosaurus assiniboiensis on skeleton RSM P 1225.1 from
       the Frenchman Formation of Saskatchewan.
+  - id: sternberg1940c
+    notes: Names Thescelosaurus edmontonensis on skeleton CMN 8537 from Alberta.
+      Source of the length, which is that of the skeleton as restored.
+  - id: galton1974b
+    notes: Redescribes the skull bones and teeth of the T. edmontonensis holotype
+      and treats the species as probably a junior synonym of T. neglectus.
+  - id: galton1995a
+    notes: Reports that the left calcaneum of the T. edmontonensis holotype is
+      preserved, and sinks the species into T. neglectus.
+  - id: butler2008b
+    notes: Follows the synonymy of T. edmontonensis with T. neglectus
+      provisionally, noting that it rests on general similarity.
+  - id: fonseca2024a
+    notes: Recovers the T. edmontonensis holotype outside the other species of the
+      genus, and suggests that the species may be valid.
