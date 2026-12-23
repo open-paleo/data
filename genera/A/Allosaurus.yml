@@ -1,5 +1,15 @@
 genus: Allosaurus
 parent: Allosauridae
+dispute:
+  summary: The validity of A. europaeus is disputed. Mateus and colleagues (2006)
+    named it for a partial skull and neck from Portugal, and Chure and Loewen
+    (2020) accept it. Burigo and Mateus (2024) redescribe the specimen, give it
+    nine new diagnostic characters, and find it closer to A. jimmadseni than to A.
+    fragilis. Malafaia and colleagues (2025) find nearly all of the original
+    characters within the variation of Allosaurus, recover the specimen among
+    those of A. fragilis, and treat A. europaeus as a junior synonym of that
+    species, while leaving the newer characters to be tested on more specimens.
+    Warner-Cowgill and colleagues (2026) follow them.
 etymology: From Greek 'allos' meaning 'different' or 'other' and 'sauros'
   meaning 'lizard'; meaning 'different lizard', alluding to its lightweight
   vertebrae
@@ -152,6 +162,61 @@ species:
       - Axial intercentrum is rotated dorsally and has a flared rim in lateral
         view
     erected_in: chure2020a
+  - name: Allosaurus europaeus
+    etymology: Refers to its geographic location.
+    pronunciation:
+      phonetic: YOO-ro-PEE-us
+    status: disputed
+    type_species: false
+    period:
+      name:
+        - Late Jurassic
+      stage:
+        - Tithonian
+    location:
+      country: PT
+      region: PT-11
+      formation: Lourinhã
+      locality: Praia de Vale Frades
+      coordinates:
+        - 39.27
+        - -9.33
+      notes: Found in fallen blocks on the beach. Burigo and Mateus (2024) trace it
+        to either the top of the Praia Azul Member or the base of the Santa Rita
+        Member. Mateus and colleagues (2006) gave the Porto Novo Member.
+    size:
+      length_m:
+        min: 10.0
+        max: 12.0
+    type_specimen:
+      specimen_id:
+        - ML 415
+      specimen_type: holotype
+      institution: ML
+      material: Back part of the skull, mostly from the left side, with part of the
+        atlas and axis and three teeth. Separate pieces are an angular, a lacrimal
+        with parts of the nasal and maxilla, the fourth to sixth cervical vertebrae
+        with their left ribs, and further rib fragments.
+      completeness: partial
+    diagnostic_features:
+      - Front of the lacrimal touching the nasal from behind, below and above, with
+        the rear tip of the nasal passing beneath it.
+      - Vertical ridge on the outer front side of the lacrimal's lower branch limited
+        to the upper half of the antorbital fenestra, and separate from the inner
+        ridge that borders the opening.
+      - Pterygoid forming part of the fold that makes the shelf where it meets the
+        quadrate.
+      - Pterygoid with a prominent downward projection and a notch in front where it
+        meets the ectopterygoid.
+      - Lower rear end of the maxilla step-like, with a nearly vertical contact.
+      - Lower branch of the postorbital ending close to the lower rim of the orbit,
+        below the contact between the squamosal and quadratojugal.
+      - Lower rib facets of the neck vertebrae set at the middle of the centrum.
+      - Fourth and fifth neck vertebrae with a faint, oblique to vertical extra ridge
+        at the outer front base of the neural spine.
+      - S-shaped contact between the postorbital and the jugal.
+    erected_in: mateus2006a
+    described_in: burigo2024a
 notable_specimens:
   - nickname: Big Al
     specimen_id:
@@ -222,3 +287,14 @@ references:
   - id: williston1901a
     notes: Noted that Creosaurus was not adequately distinguished from Allosaurus.
   - id: marsh1878a
+  - id: mateus2006a
+    notes: Names Allosaurus europaeus on ML 415 from Praia de Vale Frades, Portugal,
+      and gives it a Kimmeridgian age.
+  - id: burigo2024a
+    notes: Redescribes the A. europaeus holotype and revises its diagnosis. Source of
+      its coordinates, its length estimate and its early Tithonian age.
+  - id: malafaia2025a
+    notes: Reassesses the original diagnosis of A. europaeus and sinks the species
+      into A. fragilis.
+  - id: warner-cowgill2026a
+    notes: Follows the synonymy of A. europaeus with A. fragilis.
