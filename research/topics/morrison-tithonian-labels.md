@@ -1,5 +1,19 @@
 # Morrison Tithonian labels
 
+## Is the 148.97 Ma date near the Carnegie Quarry Tithonian?
+
+*2026-12-22*
+
+**Conclusion.** No. Supersedes the description of that date in the 2026-10-08 and 2026-10-03 entries as Tithonian and at an unstated level; their conclusion, Kimmeridgian for the quarry, stands. The date is sample DQW-21 of Kowallis and colleagues (1998), printed as 148.97 ± 0.42 Ma. Trujillo and Kowallis (2015) recalculate it to 150.91 ± 0.43 Ma and give its level, 55.4 m above the base of the Brushy Basin Member at Dinosaur Quarry West; the number is Kimmeridgian on the current chart. Governs `stage: [Kimmeridgian]` on [*Athenar bermani*](../../genera/A/Athenar.yml) and [*Uteodon aphanoecetes*](../../genera/U/Uteodon.yml), unchanged.
+
+**Evidence.**
+- trujillo2015a, p. 4, Table 1: sample DQW-21, legacy age 148.97 ± 0.42 Ma, recalibrated age 150.91 ± 0.43 Ma, "55.4 m above base of Brushy Basin Mbr.", Dinosaur Quarry West/Douglass Draw, Uintah County, Utah.
+
+**Ruled out.**
+- *A Tithonian date beside the quarry.* The 148.97 Ma figure predates the recalculation, and Carpenter and Wilson (2008) print its uncertainty as 0.12 where the source has 0.42.
+
+**Open.** The level of the quarry itself against sample DQW-21.
+
 ## Are the Dry Mesa Quarry taxa Kimmeridgian?
 
 *2026-11-13*
@@ -28,7 +42,7 @@
 - whitlock2025a, pp. 2, 9: the quarry is "(ca. 150-151 Ma; Maidment et al., 2017 …)", "dated to the Tithonian ca. 151-150 Ma".
 
 **Ruled out.**
-- *Kimmeridgian–Tithonian on the Kowallis date.* Carpenter gives "strata near the Carnegie Quarry dated as 135.2+5.5 Ma by Bilbey (1998), but 148.97+ 0.12 Ma by Kowallis et al. (1998)" (carpenter2008a, p. 230), without placing those strata relative to the quarry.
+- *Kimmeridgian–Tithonian on the Kowallis date.* Carpenter and Wilson give "strata near the Carnegie Quarry dated as 135.2+5.5 Ma by Bilbey (1998), but 148.97+ 0.12 Ma by Kowallis et al. (1998)" (carpenter2008a, p. 230), without placing those strata relative to the quarry.
 
 **Open.** Nothing.
 
@@ -52,6 +66,7 @@
 
 ## References
 
+- `trujillo2015a`: Trujillo, K. C.; Kowallis, B. J. (2015). Recalibrated legacy 40Ar/39Ar ages for the Upper Jurassic Morrison Formation, Western Interior, U.S.A. *Geology of the Intermountain West* 2: 1-8. doi:10.31711/giw.v2.pp1-8
 - `sombathy2025a`: Sombathy, R.; O'Connor, P. M.; D'Emic, M. D. (2025). Osteohistology of the unusually fast-growing theropod dinosaur Ceratosaurus. *Journal of Anatomy* 247(3-4): 765-789. doi:10.1111/joa.14186
 - `galton1979a`: Galton, P. M.; Jensen, J. A. (1979). A new large theropod dinosaur from the Upper Jurassic of Colorado. *Brigham Young University Geology Studies* 26(1): 1-12.
 - `jensen1989a`: Jensen, J. A.; Padian, K. (1989). Small pterosaurs and dinosaurs from the Uncompahgre fauna (Brushy Basin Member, Morrison Formation: ?Tithonian), Late Jurassic, western Colorado. *Journal of Paleontology* 63(3): 364-373. doi:10.1017/S0022336000019533

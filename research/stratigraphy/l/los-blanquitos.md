@@ -1,5 +1,14 @@
 # Los Blanquitos
 
+## Is the Kenton a parallel for the Los Blanquitos Santonian?
+
+*2026-12-22*
+
+**Conclusion.** No. Supersedes the clause of the 2026-11-26 entry that the "?Tithonian" of Carrano and colleagues (2012) keeps the Kenton's Tithonian. The [Kenton](../k/kenton.md) is Kimmeridgian alone, because the two works that label credits name no stage. The Santonian here does not depend on the comparison: Carrano and colleagues give it in their own text and table. Governs `stages` on [Los Blanquitos](../../../stratigraphy/l/los-blanquitos.yml), unchanged.
+
+**Evidence.**
+- carrano2012a, p. 241: "Stovall Quarry 1, east of Kenton, Cimarron County, Oklahoma, USA; upper Brushy Basin Member equivalent, Morrison Formation; ?Tithonian, Late Jurassic (Stovall 1938; Chure 1995)".
+
 ## Does the Los Blanquitos keep the Santonian?
 
 *2026-11-26*
