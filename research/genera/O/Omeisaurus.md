@@ -1,5 +1,46 @@
 # *Omeisaurus*
 
+## Is *O. fuxiensis* a valid species?
+
+*2026-12-23*
+
+**Conclusion.** No. It is carried as a nomen dubium. Dong and colleagues (1983) named it on a few skull bones and an axis from the Wujiaba quarry at Zigong, as a smaller species with a lower skull than *O. junghsiensis*. They attribute the differences to species, while allowing that individual or growth variation is too difficult to exclude. Wilson and Sereno (1998) judge it probably invalid, because its material is difficult to compare with the type species, and Upchurch and colleagues (2004) find it undiagnosable and list it among the nomina dubia. Peng and colleagues (2005) give it a diagnosis but leave its validity to more complete fossils, and Zhao and colleagues (2008) repeat a diagnosis and record the nomen dubium call without answering it. The record carries no `diagnostic_features`. Governs `status: nomen dubium` on [*Omeisaurus fuxiensis*](../../../genera/O/Omeisaurus.yml).
+
+**Evidence.**
+- dong1983a, English translation, p. 53: "whether the morphological distinctions noted here are a result of interspecific, intraspecific, or ontogenetic variation is still a matter to be considered and is currently too difficult to determine"; "suggest here that the morphological distinctions are due to specific variation".
+- wilson1998a, p. 15: "three (*O. changshouensis, O. fuxiensis,* and *O. luoquanensis*) are based on fragmentary material that is difficult to compare to the type species (*O. jungsiensis*) and are probably invalid".
+- upchurch2004a, p. 301: "The latter three species are fragmentary and undiagnosable (Wilson and Sereno 1998)"; Table 13.1, *Nomina dubia*: "*Omeisaurus fuxiensis* Dong, Zhou, et Zhang, 1983".
+- peng2005a, p. 164: "Whether this species is valid therefore awaits confirmation through the discovery of more complete fossils" (translated).
+- zhao2008a, p. 293: "Upchurch *et al.* (2004) considered it to be a *nomen dubium*."
+- tan2021a, online-first version, p. 12: "it is probably different from O. puxiani".
+
+**Ruled out.**
+- *`status: valid`, after Dong and colleagues (1983).* Two later assessments find against the species, and Peng and colleagues (2005), who keep it, don't hold its validity to be established.
+- *`status: disputed`.* No paper read argues that the material is diagnosable after Wilson and Sereno (1998). Tan and colleagues (2021) separate it from *O. puxiani* without assessing its diagnosis.
+
+**Open.** He and colleagues (1988), the monograph on *O. tianfuensis*, was not read and may assess the species.
+
+## Is *Omeisaurus fuxiensis* a new combination of *Zigongosaurus fuxiensis*?
+
+*2026-12-23*
+
+**Conclusion.** No. They are separate names on two type specimens from the same quarry. Hou and colleagues (1976) named *Zigongosaurus fuxiensis* on CV 02501. Dong and colleagues (1983) sink that species into *O. junghsiensis*, and name *O. fuxiensis* as a new species on CV00267: a basioccipital, a maxilla, a left dentary and an axis. They report that the maxilla had been selected as the paratype of *Z. fuxiensis*. That would tie the two names together without making them one, since a paratype doesn't fix a name. They associate the jaw with the axis because both are slender, so the bones may not be from one animal. They list the bones as the species' material and don't use the word holotype, which Peng and colleagues (2005) and Zhao and colleagues (2008) do. Governs `erected_in`, `type_specimen` and the absence of `erected_as` on [*Omeisaurus fuxiensis*](../../../genera/O/Omeisaurus.yml), and the note on Dong and colleagues (1983) on [*Zigongosaurus fuxiensis*](../../../genera/Z/Zigongosaurus.yml).
+
+**Evidence.**
+- hou1976a, p. 160: "designated *Zigongosaurus fuxiensis* gen. et sp. nov."; "Specimen number: 02501" (translated).
+- dong1983a, English translation, p. 30, under *O. junghsiensis*: "**Included species:** *Zigongosaurus fuxiensis.*"
+- dong1983a, English translation, p. 32: "Another smaller species is recognized from the Wujiaba quarry with a skull that is lower".
+- dong1983a, English translation, p. 52: "*Omeisaurus fuxiensis* **sp. nov.**"; "A basioccipital, a maxilla bearing dentition, left dentary, and axis (specimen #CV00267)"; "A maxilla with three complete teeth is also represented in the Wujiaba collection which was selected as the paratype for *Zigongosaurus fuxiensis.*"
+- dong1983a, English translation, p. 53: "It is with this justification that the aforementioned low and long mandible is associated with this axis"; "The basioccipital, maxilla, mandible, and axis described above were all derived from the Wujiaba quarry in Zigong Co."
+- mcintosh1990a, p. 349, Table 16.1: "O. fuxiensis Dong, Zhou, et Zhang, 1983", in a row of its own.
+- peng2005a, p. 163: "**Holotype** A basioccipital, a section of maxilla bearing teeth, a left dentary, and an axis" (translated); p. 164, under *Z. fuxiensis*: "**Paratype** A composite skeleton; the specimen is housed in the Zigong Salt Industry History Museum" (translated).
+- zhao2008a, p. 292: "**Holotype** CHM V 267, a fragmentary skull including a basioccipital, an incomplete maxilla and part of lower jaw; and a complete axis."
+
+**Ruled out.**
+- *O. fuxiensis as a new combination of Z. fuxiensis.* Olshevsky (1991) lists it as "*O. fuxiensis* (Hou, Chao & Chu, 1976)", with *Zigongosaurus fuxiensis* and Dong and colleagues' name as synonyms (olshevsky1991a, p. 141), and Peng and colleagues (2019) write "*O. fuxiensis* (= *Zigongosaurus fuxiensis*)" of Dong and colleagues' work (peng2019a, p. 217). Dong and colleagues name a new species and place *Z. fuxiensis* in *O. junghsiensis*.
+
+**Open.** Whether the bones under CV00267 belong to one individual; Dong and colleagues' Table 2, which lists the skull specimens from the quarry, was not read. Also which specimen was the paratype of *Z. fuxiensis*: Dong and colleagues give the maxilla, and Peng and colleagues (2005) a composite skeleton.
+
 ## Is *O. changshouensis* a valid species?
 
 *2026-12-17*
@@ -73,10 +114,17 @@
 
 ## References
 
+- `dong1983a`: Dong, Z.; Zhou, S.; Zhang, H. (1983). [Dinosaurs from the Jurassic of Sichuan]. *Palaeontologica Sinica, New Series C, Whole Number* 162(23): 1-136.
 - `wilson1998a`: Wilson, J. A.; Sereno, P. C. (1998). Early evolution and higher-level phylogeny of sauropod dinosaurs. *Memoir (Society of Vertebrate Paleontology)* 5: 1-68. doi:10.2307/3889325
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
+- `peng2005a`: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S. (2005). Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]. People's Publishing House, Sichuan Publishing Group.
+- `zhao2008a`: Zhao, Q.; Xu, X.; Jia, C.; Dong, Z. (2008). Order Saurischia. In *The Chinese Fossil Reptiles and Their Kin (Li, J.; Wu, X.; Zhang, F., eds.)*, pp. 279-335. Science Press, Beijing.
+- `tan2021a`: Tan, C.; Xiao, M.; Dai, H.; Hu, X. F.; Li, N.; Ma, Q. Y.; Wei, Z. Y.; Yu, H. D.; Xiong, C.; Peng, G. Z.; Jiang, S.; Ren, X. X.; You, H. L. (2021). A new species of Omeisaurus (Dinosauria: Sauropoda) from the Middle Jurassic of Yunyang, Chongqing, China. *Historical Biology* 33(9): 1817-1829. doi:10.1080/08912963.2020.1743286
+- `hou1976a`: Hou, L. H.; Zhou, S. W.; Chao, S. C. (1976). [New discovery of sauropod dinosaurs from Sichuan]. *Vertebrata PalAsiatica* 14(3): 160-165.
+- `mcintosh1990a`: McIntosh, J. S. (1990). Sauropoda. In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 345-401. University of California Press, Berkeley.
+- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
+- `peng2019a`: Peng, G. Z.; Qin, G.; Ye, Y.; Zhu, T. X.; Hao, B. Q.; Jiang, S.; Tang, W.; Li, S. J. (2019). 四川恐龙化石的发现与研究 [Discovery and research of dinosaur fossils in Sichuan]. *Acta Geologica Sichuan* 39(2): 215-223. doi:10.3969/j.issn.1006-0995.2019.02.008
 - `jiang2011a`: Jiang, S.; Li, F.; Peng, G. Z.; Ye, Y. (2011). A new species of Omeisaurus from the Middle Jurassic of Zigong, Sichuan. *Vertebrata PalAsiatica* 49(2): 185-194.
-- `dong1983a`: Dong, Z.; Zhou, S.; Zhang, H. (1983). [Dinosaurs from the Jurassic of Sichuan]. *Palaeontologica Sinica, New Series C, Whole Number* 162(23): 1-136.
 - `tang2001c`: Tang, F.; Jin, X.; Kang, X.; Zhang, G. (2001). Omeisaurus maoianus: a complete Sauropoda from Jingyan, Sichuan. China Ocean Press, Beijing.
 - `young1958b`: Young, C. C. (1958). New sauropods from China. *Vertebrata PalAsiatica* 2(1): 1-28.
 - `ren2020b`: Ren, X. X.; Huang, J. D.; You, H. L. (2020). The second mamenchisaurid dinosaur from the Middle Jurassic of Eastern China. *Historical Biology* 32(5): 602-610. doi:10.1080/08912963.2018.1515935
