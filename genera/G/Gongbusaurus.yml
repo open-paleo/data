@@ -15,9 +15,16 @@ dispute:
     (Weishampel and Witmer, 1990; Norman and colleagues, 2004), and Galton
     (2007) finds the teeth closer to ankylosaurs than to ornithopods. Butler
     and colleagues (2008) and Boyd (2015) exclude it from their analyses as
-    a taxon based only on teeth. The referred species "G." wucaiwanensis,
-    from Xinjiang, rests on postcranial material whose holotype is now
-    unlocated (Butler and colleagues, 2008).
+    a taxon based only on teeth. The validity of the second species,
+    G. wucaiwanensis, and its place in the genus are also disputed. Dong (1989)
+    named it for a partial skeleton from Xinjiang with larger, thicker teeth
+    than those of G. shiyii. Norman and colleagues (2004), in their review of
+    basal ornithopods, keep it apart as an unnamed euornithopodan, and Peng and
+    colleagues (2005) consider that the two species may belong to different
+    types. Butler and colleagues (2008) find that its description allows neither
+    unique characters nor a unique combination of characters to be recognized,
+    and Boyd (2015) also excludes it, noting that its type material is unlocated
+    and its description brief.
 diet: herbivore
 locomotion: bipedal
 paleoenvironment:
@@ -59,10 +66,6 @@ species:
       region: CN-SC
       formation: Shaximiao
       part: upper
-    size:
-      length_m:
-        min: 1.3
-        max: 1.5
     type_specimen:
       specimen_id: [ IVPP V9069 ]
       specimen_type: holotype
@@ -71,6 +74,46 @@ species:
         laterally compressed cheek tooth (two isolated teeth total).
       completeness: fragmentary
     erected_in: dong1983a
+  - name: Gongbusaurus wucaiwanensis
+    pronunciation:
+      phonetic: woo-tsie-wahn-EN-sis
+    status: disputed
+    type_species: false
+    period:
+      name:
+        - Middle Jurassic
+        - Late Jurassic
+      stage:
+        - Callovian
+        - Oxfordian
+      resolution: unit
+    location:
+      country: CN
+      locality: Wucaiwan
+      region: CN-XJ
+      formation: Shishugou
+    size:
+      length_m:
+        min: 1.3
+        max: 1.5
+    diagnostic_features:
+      - Teeth larger and thicker than in the type species
+      - Thick lower jaw with a rough ridge along its outer side
+      - Long, pointed prepubic process of the pubis
+      - Four distal tarsals in the ankle
+      - Fifth metatarsal reduced to a small rod fused to the fourth
+    type_specimen:
+      specimen_id: [ IVPP V8302 ]
+      specimen_type: holotype
+      institution: IVPP
+      status: unknown
+      material: Partial left lower jaw with two replacement teeth, three caudal
+        vertebrae, and a partial forelimb with the lower end of the humerus, the
+        ulna and metacarpals II to IV
+      completeness: fragmentary
+      notes: Butler and colleagues (2008) report the location of the holotype as
+        unknown.
+    erected_in: dong1989a
 references:
   - id: dong1983a
     notes: Named Gongbusaurus shiyii for two isolated teeth and placed it in
@@ -85,6 +128,22 @@ references:
   - id: galton2007c
     notes: Called Gongbusaurus shiyii a nomen dubium, probably an ankylosaur rather than an ornithopod.
   - id: butler2008b
-    notes: Excluded Gongbusaurus shiyii as a tooth taxon; reported the holotype of 'G.' wucaiwanensis unlocated.
+    notes: Excluded Gongbusaurus shiyii as a tooth taxon, and G. wucaiwanensis
+      because its holotype is unlocated and its description allows no unique
+      characters to be recognized.
   - id: boyd2015a
-    notes: Excluded Gongbusaurus shiyii as of dubious validity, being based solely on two isolated teeth.
+    notes: Excluded Gongbusaurus shiyii as of dubious validity, being based solely
+      on two isolated teeth, and G. wucaiwanensis for its unlocated type material
+      and brief description.
+  - id: dong1989a
+    notes: Named G. wucaiwanensis, moved the genus to Hypsilophodontidae, and
+      gave the length of the species.
+  - id: sues1990a
+    notes: Lists both species under Hypsilophodontidae in a table, in rows marked
+      as added or changed for a later printing of the book.
+  - id: norman2004b
+    notes: Lists G. wucaiwanensis as an unnamed euornithopodan, and describes its
+      four distal tarsals.
+  - id: peng2005a
+    notes: Prefers Fabrosauridae for the genus, and considers that its two species
+      may belong to different types.
