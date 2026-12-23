@@ -1,5 +1,20 @@
 # *Omeisaurus*
 
+## Were the bones of the *O. fuxiensis* type found as one specimen?
+
+*2026-12-23*
+
+**Conclusion.** Probably not, though no source read settles it. Table 2 of Dong and colleagues (1983) lists the skull bones from the Wujiaba quarry under separate numbers, and marks no. 005, a basioccipital with part of the basisphenoid, as used for *O. fuxiensis*. Its no. 023, a left maxilla with three complete teeth, matches the maxilla they describe for the species, and its no. 024 is a left mandible with only the dentary. The table doesn't assign either of these to the species, so both matches are inferences. The text gives the species' bones the single number CV00267, which the record keeps. This answers the point about Table 2 left open in the entry on *Zigongosaurus fuxiensis*. Governs `type_specimen.material` and `type_specimen.specimen_id` on [*Omeisaurus fuxiensis*](../../../genera/O/Omeisaurus.yml).
+
+**Evidence.**
+- dong1983a, English translation, p. 31, Table 2: 005, "Basioccipital with portion of basisphenoid", "Used for *O. fuxiensis*"; 023, "Left maxilla", "Three complete teeth"; 024, "Left mandible", "Only the dentary".
+- dong1983a, English translation, p. 52: "A basioccipital, a maxilla bearing dentition, left dentary, and axis (specimen #CV00267)"; "A maxilla with three complete teeth".
+
+**Ruled out.**
+- *005 as the specimen number.* The table gives it to the basioccipital alone, while the text and Peng and colleagues (2005) give CV 00267 for all four bones.
+
+**Open.** Whether the four bones belong to one animal, and how the table's numbers relate to CV00267.
+
 ## Is *O. fuxiensis* a valid species?
 
 *2026-12-23*
