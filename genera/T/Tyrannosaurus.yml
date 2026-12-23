@@ -1,5 +1,14 @@
 genus: Tyrannosaurus
 parent: Tyrannosaurinae
+dispute:
+  summary: The validity of T. mcraeensis is disputed. Dalman and colleagues (2024)
+    separate it from T. rex by 13 characters of the skull and lower jaw. Voris and
+    colleagues (2025) compare each with specimens of T. rex, find that none
+    separates the two, and treat T. mcraeensis as a junior synonym. Sancarlo and
+    Paul (2026) reject the comparison they make for the dentary, and hold that the
+    species is distinct and may belong to another genus, as Paul (2025) does. Amato
+    and colleagues (2026) date the holotype to 69.4 Ma, slightly before the usual
+    range of T. rex, and leave its identity open.
 etymology: From Greek tyrannos (tyrant) and sauros (lizard); meaning
   "tyrant lizard", a name Osborn coined to convey the genus's
   exceptional size relative to all then-known carnivorous land
@@ -111,6 +120,67 @@ species:
           publications since 1899, is suppressed under ICZN Article 23.9
           in favor of Tyrannosaurus rex (nomen protectum).
     erected_in: osborn1905a
+  - name: Tyrannosaurus mcraeensis
+    etymology: Refers to the McRae Group of New Mexico.
+    pronunciation:
+      phonetic: muh-KRAY-EN-sis
+    status: disputed
+    type_species: false
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Maastrichtian
+    location:
+      country: US
+      region: US-NM
+      formation: Hall Lake
+      locality: NMMNH Locality 343, 1.1 km north of Kettle Top Butte
+      coordinates:
+        - 33.242222
+        - -107.149722
+    size:
+      length_m:
+        min: 12.0
+        max: 12.0
+      weight_kg:
+        min: 6000
+        max: 8000
+    type_specimen:
+      specimen_id:
+        - NMMNH P-3698
+      specimen_type: holotype
+      institution: NMMNH
+      material: "Partial skull and lower jaws: right postorbital and squamosal, a
+        palatine, a fragment of the maxilla, left dentary, right splenial,
+        prearticular and angular, an articular and isolated teeth, with associated
+        chevrons."
+      completeness: fragmentary
+      former_ids:
+        - from_id: NMMNH P-1013-1
+          to_id: NMMNH P-3698
+          reason: renumbered
+          source: dalman2021b
+          notes: Gillette and colleagues (1986) describe the first bones found under
+            NMMNH P-1013-1. Dalman and colleagues (2021) give the material of that
+            report as NMMNH P-3698.
+    diagnostic_features:
+      - Dentary very shallow at the back, with a convex lower rear margin (deep and
+        downturned in the type species).
+      - Apex of the splenial set far forward and pointing straight up (pointing up
+        and back in the type species).
+      - Splenial overlapping the dentary with a shelf-like overhang (simply abutting
+        it in the type species).
+      - Prearticular only weakly bowed (strongly curved upward in the type species).
+      - Unique combination of a low hornlet set at the rear of the orbit on the
+        postorbital, a forward-projecting contact of the postorbital with the
+        prefrontal and frontal, a downturned quadratojugal process and concave
+        medial margin on the squamosal, a strong ridge in front of the squamosal's
+        lower pneumatic fossa, a deep, backward-directed angular process on the
+        splenial, a small lower contact between the prearticular and angular, an
+        articular T-shaped from above and below, and a deep, four-sided
+        retroarticular process.
+    erected_in: dalman2024a
 notable_specimens:
   - nickname: Sue
     specimen_id: [FMNH PR2081]
@@ -192,7 +262,8 @@ references:
   - id: molina-pérez2019a
     notes: Source of the hip height estimate.
   - id: paul2024b
-    notes: Source of the appearance features.
+    notes: Source of the appearance features, and of the length estimate for T.
+      mcraeensis.
   - id: currie2003a
     notes: Judges the material of Albertosaurus megagracilis, renamed
       Dinotyrannus megagracilis, probably a juvenile Tyrannosaurus rex.
@@ -200,3 +271,25 @@ references:
     notes: Named Manospondylus gigas, later declared a nomen oblitum relative to Tyrannosaurus.
   - id: longrich2024d
   - id: olshevsky1995a
+  - id: dalman2024a
+    notes: Names Tyrannosaurus mcraeensis on NMMNH P-3698 from the Hall Lake
+      Formation of New Mexico, which it dates to the latest Campanian or early
+      Maastrichtian.
+  - id: voris2025a
+    notes: Reassesses the 13 characters given for T. mcraeensis and treats the
+      species as a junior synonym of T. rex.
+  - id: sancarlo2026a
+    notes: Defends T. mcraeensis as distinct from T. rex, possibly at the genus
+      level.
+  - id: paul2025b
+    notes: Lists the species as Tyrannosaurus? mcraeensis. Source of its body mass
+      estimate.
+  - id: amato2026a
+    notes: Dates a tuff within 1.5 m of the T. mcraeensis holotype to 69.422 ± 0.032
+      Ma, mid-Maastrichtian, and rejects the Campanian age given for it.
+  - id: gillette1986a
+    notes: First describes the T. mcraeensis holotype, as T. rex. Source of the
+      coordinates.
+  - id: dalman2021b
+    notes: Gives the jaw reported by Gillette and colleagues (1986) as NMMNH P-3698,
+      and questions its referral to T. rex.
