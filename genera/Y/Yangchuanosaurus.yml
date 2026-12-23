@@ -1,5 +1,16 @@
 genus: Yangchuanosaurus
 parent: Metriacanthosauridae
+dispute:
+  summary: >
+    Yangchuanosaurus zigongensis has had only brief descriptions, and its place in
+    the genus is debated. Carrano and colleagues (2012) moved the species from
+    Szechuanosaurus to Yangchuanosaurus after recovering it beside Y.
+    shangyouensis and a skeleton they assign to that species, and Dai and
+    colleagues (2020) and Dai and colleagues (2026) recover the same grouping. Zou
+    and colleagues (2025) recover Shidaisaurus closer to Y. shangyouensis than
+    Y. zigongensis is, with weak support. Rauhut and colleagues (2024) recover
+    Y. zigongensis as the earliest-branching tetanuran, outside
+    Metriacanthosauridae.
 pronunciation:
   phonetic: YAHNG-CHWAHN-o-SOR-us
 etymology: Named for Yongchuan (historically romanized as Yangchuan), the
@@ -80,6 +91,54 @@ species:
         max: 1.1
     erected_in: dong1978a
     described_in: dong1983a
+  - name: Yangchuanosaurus zigongensis
+    etymology: Named for Zigong, the city in Sichuan Province, China, where the
+      holotype was found.
+    pronunciation:
+      phonetic: DZUH-gung-EN-sis
+    status: valid
+    type_species: false
+    diagnostic_features:
+      - "Unique combination of: 15 to 17 maxillary and 15 or 16 dentary teeth;
+        cervical vertebrae from the second to the eighth opisthocoelous, and the
+        last two platycoelous with a ventral keel; a strongly developed
+        deltopectoral crest on the humerus; a radius 56% of the length of the
+        humerus; a reduced fourth metacarpal; a very low ilium; a well-developed
+        crest for muscle attachment at the distal end of the ischium; a tibia 94%
+        of the length of the femur; and a forelimb 41% of the length of the
+        hindlimb"
+    period:
+      name:
+        - Middle Jurassic
+        - Late Jurassic
+      stage:
+        - Bajocian
+        - Bathonian
+        - Callovian
+        - Oxfordian
+    location:
+      country: CN
+      locality: Dashanpu Quarry
+      region: CN-SC
+      formation: Shaximiao
+      part: lower
+    type_specimen:
+      specimen_id: [ ZDM 9011 ]
+      specimen_type: holotype
+      institution: ZG
+      material: "Nearly complete postcranial skeleton with part of the skull: lower
+        half of the right quadrate; 10 articulated cervical, 13 dorsal, 5 sacral
+        and 33 separate caudal vertebrae; ribs; left humerus, ulna, radius, carpal,
+        metacarpals, manual phalanges, femur, tibia and fibula; right scapula; and
+        complete articulated pelvic girdle."
+      completeness: partial
+    size:
+      length_m:
+        min: 6.0
+        max: 6.0
+    erected_as: Szechuanosaurus zigongensis
+    erected_in: gao1993a
+    described_in: peng2005a
 references:
   - id: dong1978a
   - id: dong1983a
@@ -87,3 +146,29 @@ references:
       separate Yangchuanosaurus magnus, from another site.
   - id: jones2026c
     notes: Source of the hip height estimate, and the appearance features.
+  - id: gao1993a
+    notes: Named Yangchuanosaurus zigongensis as a species of Szechuanosaurus.
+  - id: peng2005a
+    notes: Redescribes Y. zigongensis with a revised diagnosis, adds a quadrate, eight
+      caudal vertebrae and the left hind limb bones to its holotype, and refers a
+      second skeleton, ZDM 9015, to the species.
+  - id: carrano2012a
+    notes: Moved Y. zigongensis to Yangchuanosaurus and assigned the skeleton CV 00214
+      to Y. shangyouensis.
+  - id: rauhut2003b
+    notes: Removed Y. zigongensis from Szechuanosaurus and regarded it as a
+      tentatively valid basal tetanuran.
+  - id: rauhut2016a
+    notes: Uses the name Yangchuanosaurus zigongensis, for one of the earliest
+      allosauroids.
+  - id: dai2020a
+    notes: Recovers Y. zigongensis as the sister taxon of Y. shangyouensis and CV 00214.
+  - id: rauhut2024a
+    notes: Recovers Y. zigongensis as the earliest-branching tetanuran, and as the
+      earliest-branching metriacanthosaurid when constrained to that family.
+  - id: zou2025a
+    notes: Recovers Y. zigongensis on the Yangchuanosaurus branch of
+      Metriacanthosauridae, outside a group of Shidaisaurus, CV 00214 and
+      Yangchuanosaurus.
+  - id: dai2026a
+    notes: Recovers Y. zigongensis as the sister taxon of Y. shangyouensis and CV 00214.
