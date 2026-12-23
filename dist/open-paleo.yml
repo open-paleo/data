@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-23T05:01:17.216Z
+  built_at: 2026-12-23T11:59:13.253Z
   clade_count: 187
-  commit: 33c8c2a401e9ef2b894afeea425c6021633232f5
+  commit: 824e42a6e72e8df77303a68e28ee63438fc8c968
   genus_count: 1437
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.10
-  version: 2026.12.23
+  version: 2026.12.23.2
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -8385,7 +8385,7 @@ clades:
         pages: 2037-2081
         doi: 10.1139/e93-179
         notes: Erected Sinraptoridae, a junior synonym of Metriacanthosauridae.
-    description: Metriacanthosauridae is a family of allosauroid theropod dinosaurs named by Paul in 1988, with Metriacanthosaurus as its type genus. Its members lived from the Aalenian stage of the Middle Jurassic to the Hauterivian stage of the Early Cretaceous in what is now China, Kyrgyzstan, Thailand and the United Kingdom. It includes the subfamily Metriacanthosaurinae. It contains 8 genera, among them Alpkarakush, Jiangzhousaurus and Metriacanthosaurus. Its members were bipedal carnivores, from 6 to 11 meters long. Carrano and colleagues revised it in 2012. Aspects of its classification are disputed.
+    description: Metriacanthosauridae is a family of allosauroid theropod dinosaurs named by Paul in 1988, with Metriacanthosaurus as its type genus. Its members lived from the Aalenian stage of the Middle Jurassic to the Hauterivian stage of the Early Cretaceous in what is now China, Kyrgyzstan, Thailand and the United Kingdom. It includes the subfamily Metriacanthosaurinae. It contains 8 genera, among them Sinraptor, Yangchuanosaurus and Alpkarakush. Its members were bipedal carnivores, from 6 to 11 meters long. Carrano and colleagues revised it in 2012. Aspects of its classification are disputed.
   Metriacanthosaurinae:
     rank: subfamily
     taxonomy:
@@ -8443,7 +8443,7 @@ clades:
         pages: 211-300
         doi: 10.1080/14772019.2011.630927
         notes: Provided the phylogenetic definition and diagnosis of Metriacanthosaurinae.
-    description: Metriacanthosaurinae is a subfamily of metriacanthosaurid theropod dinosaurs named by Paul in 1988, with Metriacanthosaurus as its type genus. Its members lived from the Callovian stage of the Middle Jurassic to the Hauterivian stage of the Early Cretaceous in what is now China, Thailand and the United Kingdom. Its genera are Metriacanthosaurus, Siamotyrannus and Sinraptor. Its members were bipedal carnivores, from 6 to 10 meters long. Carrano and colleagues revised it in 2012.
+    description: Metriacanthosaurinae is a subfamily of metriacanthosaurid theropod dinosaurs named by Paul in 1988, with Metriacanthosaurus as its type genus. Its members lived from the Bajocian stage of the Middle Jurassic to the Hauterivian stage of the Early Cretaceous in what is now China, Thailand and the United Kingdom. Its genera are Sinraptor, Metriacanthosaurus and Siamotyrannus. Its members were bipedal carnivores, from 6 to 10 meters long. Carrano and colleagues revised it in 2012.
   Microraptorinae:
     rank: subfamily
     taxonomy:
@@ -71818,16 +71818,15 @@ genera:
         pages: e25186
         doi: 10.1371/journal.pone.0025186
         notes: Morphometric revision recognizing only two valid Edmontosaurus species and synonymizing Anatotitan copei and Thespesius saskatchewanensis into E. annectens.
-      - id: xing2014a
-        authors: Xing, H.; Wang, D.; Han, F.; Sullivan, C.; Ma, Q.; He, Y.; Hone, D. W. E.; Yan, R.; Du, F.; Xu, X.
+      - id: xing2014b
+        authors: Xing, H.; Zhao, X.; Wang, K.; Li, D.; Chen, S.; Mallon, J. C.; Zhang, Y.; Xu, X.
         year: 2014
-        title: "A New Basal Hadrosauroid Dinosaur (Dinosauria: Ornithopoda) with Transitional Features from the Late Cretaceous of Henan Province, China"
-        journal: PLoS ONE
-        publisher: Public Library of Science (PLoS)
-        volume: "9"
+        title: "Comparative osteology and phylogenetic relationship of Edmontosaurus and Shantungosaurus (Dinosauria: Hadrosauridae) from the Upper Cretaceous of North America and East Asia"
+        journal: Acta Geologica Sinica (English Edition)
+        volume: "88"
         issue: "6"
-        pages: e98821
-        doi: 10.1371/journal.pone.0098821
+        pages: 1623-1652
+        doi: 10.1111/1755-6724.12334
         notes: Places the Edmontosaurus regalis holotype in the Horsethief Member, following the Horseshoe Canyon scheme of Eberth and Braman (2012).
       - id: eberth2012a
         authors: Eberth, D. A.; Braman, D. R.
@@ -87008,7 +87007,7 @@ genera:
       phonetic: GUNG-boo-SOR-us
     dispute:
       summary: |
-        Gongbusaurus shiyii was named for two isolated teeth from the Shaximiao Formation and first placed in Fabrosauridae (Dong and colleagues, 1983). Later reviews treat it as a nomen dubium, an indeterminate ornithischian (Weishampel and Witmer, 1990; Norman and colleagues, 2004), and Galton (2007) finds the teeth closer to ankylosaurs than to ornithopods. Butler and colleagues (2008) and Boyd (2015) exclude it from their analyses as a taxon based only on teeth. The referred species "G." wucaiwanensis, from Xinjiang, rests on postcranial material whose holotype is now unlocated (Butler and colleagues, 2008).
+        Gongbusaurus shiyii was named for two isolated teeth from the Shaximiao Formation and first placed in Fabrosauridae (Dong and colleagues, 1983). Later reviews treat it as a nomen dubium, an indeterminate ornithischian (Weishampel and Witmer, 1990; Norman and colleagues, 2004), and Galton (2007) finds the teeth closer to ankylosaurs than to ornithopods. Butler and colleagues (2008) and Boyd (2015) exclude it from their analyses as a taxon based only on teeth. The validity of the second species, G. wucaiwanensis, and its place in the genus are also disputed. Dong (1989) named it for a partial skeleton from Xinjiang with larger, thicker teeth than those of G. shiyii. Norman and colleagues (2004), in their review of basal ornithopods, keep it apart as an unnamed euornithopodan, and Peng and colleagues (2005) consider that the two species may belong to different types. Butler and colleagues (2008) find that its description allows neither unique characters nor a unique combination of characters to be recognized, and Boyd (2015) also excludes it, noting that its type material is unlocated and its description brief.
     diet: herbivore
     locomotion: bipedal
     paleoenvironment:
@@ -87059,10 +87058,6 @@ genera:
             model: GOLONKA
             model_plate_id: 611
             approximate: true
-        size:
-          length_m:
-            min: 1.3
-            max: 1.5
         type_specimen:
           specimen_id:
             - IVPP V9069
@@ -87073,6 +87068,58 @@ genera:
         erected_in: dong1983a
         authors: Dong, Z.; Zhou, S.; Zhang, H.
         described: 1983
+      - name: Gongbusaurus wucaiwanensis
+        pronunciation:
+          phonetic: woo-tsie-wahn-EN-sis
+        status: disputed
+        type_species: false
+        period:
+          name:
+            - Middle Jurassic
+            - Late Jurassic
+          stage:
+            - Callovian
+            - Oxfordian
+          resolution: unit
+          from_ma: 165.3
+          to_ma: 154.8
+        location:
+          country: CN
+          locality: Wucaiwan
+          region: Xinjiang
+          formation: Shishugou
+          region_code: CN-XJ
+          paleocoordinates:
+            latitude: 42.967
+            longitude: 92.9649
+            latitude_present: 41.0988
+            longitude_present: 85.1893
+            age_ma: 160.05
+            model: GOLONKA
+            model_plate_id: 601
+            approximate: true
+        size:
+          length_m:
+            min: 1.3
+            max: 1.5
+        diagnostic_features:
+          - Teeth larger and thicker than in the type species
+          - Thick lower jaw with a rough ridge along its outer side
+          - Long, pointed prepubic process of the pubis
+          - Four distal tarsals in the ankle
+          - Fifth metatarsal reduced to a small rod fused to the fourth
+        type_specimen:
+          specimen_id:
+            - IVPP V8302
+          specimen_type: holotype
+          institution: Institute of Vertebrate Paleontology and Paleoanthropology
+          status: unknown
+          material: Partial left lower jaw with two replacement teeth, three caudal vertebrae, and a partial forelimb with the lower end of the humerus, the ulna and metacarpals II to IV
+          completeness: fragmentary
+          notes: Butler and colleagues (2008) report the location of the holotype as unknown.
+        erected_in: dong1989a
+        authors: Dong, Z.
+        described: 1989
     references:
       - id: dong1983a
         authors: Dong, Z.; Zhou, S.; Zhang, H.
@@ -87123,7 +87170,7 @@ genera:
         issue: "1"
         pages: 1-40
         doi: 10.1017/S1477201907002271
-        notes: Excluded Gongbusaurus shiyii as a tooth taxon; reported the holotype of 'G.' wucaiwanensis unlocated.
+        notes: Excluded Gongbusaurus shiyii as a tooth taxon, and G. wucaiwanensis because its holotype is unlocated and its description allows no unique characters to be recognized.
       - id: boyd2015a
         authors: Boyd, C. A.
         year: 2015
@@ -87133,7 +87180,40 @@ genera:
         volume: "3"
         pages: e1523
         doi: 10.7717/peerj.1523
-        notes: Excluded Gongbusaurus shiyii as of dubious validity, being based solely on two isolated teeth.
+        notes: Excluded Gongbusaurus shiyii as of dubious validity, being based solely on two isolated teeth, and G. wucaiwanensis for its unlocated type material and brief description.
+      - id: dong1989a
+        authors: Dong, Z.
+        year: 1989
+        title: On a small ornithopod (Gongbusaurus wucaiwanensis sp. nov.) from Kelamaili, Junggar Basin, Xinjiang, China
+        journal: Vertebrata PalAsiatica
+        volume: "27"
+        issue: "2"
+        pages: 140-146
+        notes: Named G. wucaiwanensis, moved the genus to Hypsilophodontidae, and gave the length of the species.
+      - id: sues1990a
+        authors: Sues, H. D.; Norman, D. B.
+        year: 1990
+        title: Hypsilophodontidae, Tenontosaurus, Dryosauridae
+        book: The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 498-509
+        notes: Lists both species under Hypsilophodontidae in a table, in rows marked as added or changed for a later printing of the book.
+      - id: norman2004b
+        authors: Norman, D. B.; Sues, H. D.; Witmer, L. M.; Coria, R. A.
+        year: 2004
+        title: Basal Ornithopoda
+        book: The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 393-412
+        doi: 10.1525/california/9780520242098.003.0021
+        notes: Lists G. wucaiwanensis as an unnamed euornithopodan, and describes its four distal tarsals.
+      - id: peng2005a
+        authors: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S.
+        year: 2005
+        title: Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]
+        publisher: People's Publishing House, Sichuan Publishing Group
+        pages: 1-236
+        notes: Prefers Fabrosauridae for the genus, and considers that its two species may belong to different types.
     taxonomy:
       - Life
       - Animalia
@@ -87147,7 +87227,7 @@ genera:
       - Ornithischia
     authors: Dong, Z.; Zhou, S.; Zhang, H.
     described: 1983
-    description: Gongbusaurus is a genus of ornithischian dinosaur of uncertain placement, now considered a nomen dubium, named by Dong and colleagues in 1983. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. Its only species is Gongbusaurus shiyii. It was described from a complete isolated left premaxillary tooth lacking its root, and a single laterally compressed cheek tooth. Gongbusaurus was a bipedal herbivore estimated at 1.3 to 1.5 meters long. Aspects of its classification are disputed.
+    description: Gongbusaurus is a genus of ornithischian dinosaur of uncertain placement, now considered a nomen dubium, named by Dong and colleagues in 1983. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao and Shishugou formations. It contains 2 species, of which Gongbusaurus shiyii is the type species. It was described from a complete isolated left premaxillary tooth lacking its root, and a single laterally compressed cheek tooth. Gongbusaurus was a bipedal herbivore. Aspects of its classification are disputed.
   Gongpoquansaurus:
     genus: Gongpoquansaurus
     parent: Hadrosauroidea
@@ -112550,6 +112630,50 @@ genera:
         erected_in: molnar1974a
         authors: Molnar, R. E.
         described: 1974
+      - name: Labocania aguillonae
+        etymology: Honors Martha C. Aguillón, who discovered the specimen and is a long-time career paleontologist of Coahuila.
+        pronunciation:
+          phonetic: ah-gee-YOHN-ee
+        status: nomen dubium
+        type_species: false
+        period:
+          name:
+            - Late Cretaceous
+          stage:
+            - Campanian
+          from_ma: 83.6
+          to_ma: 72.2
+        location:
+          country: MX
+          region: Coahuila
+          locality: La Parrita, 54 km west of Saltillo, General Cepeda
+          formation: Cerro del Pueblo
+          part: upper
+          region_code: MX-COA
+          part_of: formation
+          paleocoordinates:
+            latitude: 36.2442
+            longitude: -67.9076
+            latitude_present: 27.3141
+            longitude_present: -102.0375
+            age_ma: 77.9
+            model: GOLONKA
+            model_plate_id: 101
+            approximate: true
+        type_specimen:
+          specimen_id:
+            - CPC 2974
+          specimen_type: holotype
+          institution: Colección Paleontológica de Coahuila, Museo del Desierto (MUDE)
+          material: Fragment of the maxilla, both frontals, partial nasals, ventral part of the left lacrimal, posterior end of the left squamosal, fragments of cervical, dorsal, sacral and caudal vertebrae, left humerus, acetabular region of the left ilium, partial left ischium, left femur, ends of the left tibia and fibula, left second metatarsal without its distal end, and three pedal phalanges.
+          completeness: fragmentary
+        size:
+          length_m:
+            min: 6.3
+            max: 6.3
+        erected_in: rivera-sylva2024a
+        authors: Rivera-Sylva, H. E.; Longrich, N. R.
+        described: 2024
     references:
       - id: molnar1974a
         authors: Molnar, R. E.
@@ -112568,7 +112692,7 @@ genera:
         issue: "4"
         pages: 245-272
         doi: 10.3390/fossils2040012
-        notes: Reports that the type locality's records conflict, part of it listed as El Gallo Formation (El Disecado Member).
+        notes: Erects L. aguillonae on CPC 2974. Reports that the type locality of L. anomala has conflicting records, part of it listed as El Gallo Formation (El Disecado Member).
       - id: kane2022a
         authors: Kane, I. A.; Hodgson, D. M.; Hubbard, S. M.; McArthur, A. D.; Poyatos-Moré, M.; Soutter, E. L.; Flint, S. S.; Matthews, W.
         year: 2022
@@ -112578,6 +112702,17 @@ genera:
         issue: "1"
         doi: 10.2110/001c.37652
         notes: Dates the upper La Bocana Roja Formation to a maximum of 93.6 Ma (Turonian), against the Campanian age taken from Labocania.
+      - id: voris2025a
+        authors: Voris, J. T.; Zelenitsky, D. K.; Kobayashi, Y.; Modesto, S. P.; Therrien, F.; Tsutsumi, H.; Chinzorig, T.; Tsogtbaatar, K.
+        year: 2025
+        title: A new Mongolian tyrannosauroid and the evolution of Eutyrannosauria
+        journal: Nature
+        publisher: Springer Science and Business Media LLC
+        volume: "642"
+        issue: "8069"
+        pages: 973-979
+        doi: 10.1038/s41586-025-08964-6
+        notes: Finds none of the seven diagnostic characters of L. aguillonae unique to it and regards the species as a nomen dubium (Supplementary Information 5).
     taxonomy:
       - Life
       - Animalia
@@ -112598,7 +112733,7 @@ genera:
       - Tyrannosauroidea
     authors: Molnar, R. E.
     described: 1974
-    description: Labocania is a genus of tyrannosauroid theropod dinosaur of uncertain placement within Tyrannosauroidea named by Molnar in 1974. It lived during the Cenomanian to Campanian stages of the Late Cretaceous in what is now Mexico, in the La Bocana Roja Formation. Its only species is Labocania anomala. The type specimen was formerly cataloged as LACM 20877 at the Natural History Museum of Los Angeles County. Labocania was a bipedal carnivore estimated at 6.3 to 8.2 meters long. Aspects of its classification are disputed.
+    description: Labocania is a genus of tyrannosauroid theropod dinosaur of uncertain placement within Tyrannosauroidea named by Molnar in 1974. It lived during the Cenomanian to Campanian stages of the Late Cretaceous in what is now Mexico, in the La Bocana Roja and Cerro del Pueblo formations. It contains 2 species, of which Labocania anomala is the type species. The type specimen was formerly cataloged as LACM 20877 at the Natural History Museum of Los Angeles County. Labocania was a bipedal carnivore estimated at 6.3 to 8.2 meters long. Aspects of its classification are disputed.
   Laevisuchus:
     genus: Laevisuchus
     parent: Noasaurinae
@@ -143114,6 +143249,49 @@ genera:
         erected_in: young1958b
         authors: Young, C. C.
         described: 1958
+      - name: Omeisaurus fuxiensis
+        status: nomen dubium
+        type_species: false
+        period:
+          name:
+            - Middle Jurassic
+            - Late Jurassic
+          stage:
+            - Bajocian
+            - Bathonian
+            - Callovian
+            - Oxfordian
+          resolution: unit
+          from_ma: 170.9
+          to_ma: 154.8
+        location:
+          country: CN
+          region: Sichuan
+          locality: Wujiaba, Zigong
+          formation: Shaximiao
+          part: upper
+          region_code: CN-SC
+          part_of: formation
+          paleocoordinates:
+            latitude: 32.7721
+            longitude: 117.4486
+            latitude_present: 30.6141
+            longitude_present: 102.7028
+            age_ma: 162.85
+            model: GOLONKA
+            model_plate_id: 611
+            approximate: true
+        type_specimen:
+          specimen_id:
+            - CV 00267
+          specimen_type: holotype
+          institution: Chongqing Museum of Natural History
+          material: Basioccipital with the basisphenoid attached, part of a maxilla with teeth, left dentary with a piece of the splenial, and axis.
+          completeness: fragmentary
+          notes: Dong and colleagues (1983) list these bones under one number as the species' material, and Peng and colleagues (2005) call them the holotype. Dong and colleagues report that the maxilla had been selected as the paratype of Zigongosaurus fuxiensis.
+        erected_in: dong1983a
+        authors: Dong, Z.; Zhou, S.; Zhang, H.
+        described: 1983
     references:
       - id: young1939a
         authors: Young, C. C.
@@ -143169,6 +143347,7 @@ genera:
         volume: "162"
         issue: "23"
         pages: 1-136
+        notes: Names Omeisaurus fuxiensis on CV00267, a smaller sauropod from the Wujiaba quarry that also yielded the neotype of O. junghsiensis.
       - id: tang2001c
         authors: Tang, F.; Jin, X.; Kang, X.; Zhang, G.
         year: 2001
@@ -143190,7 +143369,7 @@ genera:
         book: The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
         publisher: University of California Press, Berkeley
         pages: 259-322
-        notes: Finds Omeisaurus changshouensis fragmentary and undiagnosable, after Wilson and Sereno (1998), and restricts the genus to O. junghsiensis and O. tianfuensis.
+        notes: Finds Omeisaurus changshouensis and O. fuxiensis fragmentary and undiagnosable, after Wilson and Sereno (1998), and restricts the genus to O. junghsiensis and O. tianfuensis.
       - id: wilson1998a
         authors: Wilson, J. A.; Sereno, P. C.
         year: 1998
@@ -143199,7 +143378,14 @@ genera:
         volume: "5"
         pages: 1-68
         doi: 10.2307/3889325
-        notes: Judges Omeisaurus changshouensis probably invalid, as its fragmentary material is difficult to compare with the type species.
+        notes: Judges Omeisaurus changshouensis and O. fuxiensis probably invalid, as their fragmentary material is difficult to compare with the type species.
+      - id: peng2005a
+        authors: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S.
+        year: 2005
+        title: Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]
+        publisher: People's Publishing House, Sichuan Publishing Group
+        pages: 1-236
+        notes: Gives CV 00267 as the holotype of Omeisaurus fuxiensis and leaves the validity of the species to more complete fossils.
     taxonomy:
       - Life
       - Animalia
@@ -143222,7 +143408,7 @@ genera:
       - Mamenchisauridae
     authors: Young, C. C.
     described: 1939
-    description: Omeisaurus (meaning "Omei lizard") is a genus of mamenchisaurid sauropod dinosaur named by Young in 1939. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. It contains 6 species, of which Omeisaurus junghsiensis is the type species. It was described from a skull, the most complete cranial element recovered from the Wujiaba quarry. Omeisaurus was a quadrupedal herbivore estimated at 14 to 20.2 meters long.
+    description: Omeisaurus (meaning "Omei lizard") is a genus of mamenchisaurid sauropod dinosaur named by Young in 1939. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. It contains 7 species, of which Omeisaurus junghsiensis is the type species. It was described from a skull, the most complete cranial element recovered from the Wujiaba quarry. Omeisaurus was a quadrupedal herbivore estimated at 14 to 20.2 meters long.
   Ondogurvel:
     genus: Ondogurvel
     parent: Parvicursorinae
@@ -160044,6 +160230,8 @@ genera:
   Psittacosaurus:
     genus: Psittacosaurus
     parent: Ceratopsia
+    dispute:
+      summary: Sereno and colleagues (2007) named P. major from the lower Yixian Formation, which also yielded P. lujiatunensis. You and colleagues (2008) support it with a second skull, and Sereno (2010) keeps the two species apart but calls for more material to verify the distinction. Erickson and colleagues (2009) read the large specimens of P. major as extending the growth trends of P. lujiatunensis and include them in their sample of that species. Hedrick and Dodson (2013) sink P. major into P. lujiatunensis, attributing its features to crushing, growth and individual variation, and Fonseca and colleagues (2024) and Loewen and colleagues (2024) also include it there. Napoli and colleagues (2019) find that argument inconclusive and regard P. major as valid, because the two are not sister species in their analysis. Ishikawa and colleagues (2025) do not recover them as sister species either, though they treat the diagnostic characters of both as invalid.
     etymology: From Greek psittakos (parrot) and sauros (lizard); meaning "parrot lizard", in reference to the deep, edentulous, parrot-like rostrum formed by the premaxillae and the unpaired rostral bone.
     pronunciation:
       phonetic: SIT-uh-ko-SOR-us
@@ -160576,6 +160764,58 @@ genera:
         erected_in: xu1997a
         authors: Xu, X.
         described: 1997
+      - name: Psittacosaurus major
+        etymology: From Latin major ("greater").
+        pronunciation:
+          phonetic: MAY-jor
+        status: disputed
+        type_species: false
+        period:
+          stage:
+            - Barremian
+          name:
+            - Early Cretaceous
+          from_ma: 125.77
+          to_ma: 121.4
+        location:
+          country: CN
+          region: Liaoning
+          formation: Yixian
+          member: Lujiatun
+          locality: Lujiatun, near Beipiao
+          region_code: CN-LN
+          paleocoordinates:
+            latitude: 41.2164
+            longitude: 132.045
+            latitude_present: 41.3
+            longitude_present: 122.6127
+            age_ma: 123.585
+            model: GOLONKA
+            model_plate_id: 604
+            approximate: true
+        type_specimen:
+          specimen_id:
+            - LH PV1
+          specimen_type: holotype
+          institution: Long Hao Institute of Geology and Palaeontology
+          material: Articulated skull and nearly complete skeleton. The skull lacks the right palpebral, most of the left palpebral, and parts of the right postorbital and squamosal. The skeleton lacks the left pubis, the right radius and parts of the right manus, the left tibia and fibula, and parts of the left pes.
+          completeness: partial
+        size:
+          weight_kg:
+            min: 14.1
+            max: 14.1
+        diagnostic_features:
+          - Nasals very narrow, and frontals very narrow between the orbits, each only about as wide as the rostral bone at the tip of the beak.
+          - Laterotemporal fenestra, the opening behind the orbit, tall and nearly triangular, with a lower edge only about 25% as long as the opening is high.
+          - Front branch of the jugal convex, as best seen from above.
+          - Basipterygoid processes of the braincase elongate, about as long as the body of the basisphenoid.
+          - Dentary flange greatly enlarged, with a front corner about 30% as deep as the dentary ramus and only a short gap between the flange and the predentary.
+          - Seven sacral vertebrae, through the addition of one dorsosacral.
+          - Unique combination of a preorbital snout 33% of skull length, a pyramidal jugal horn that projects downward and outward, a closed external mandibular fenestra, and an angular deeper than the surangular.
+        erected_in: sereno2007b
+        described_in: sereno2010a
+        authors: Sereno, P. C.; Zhao, X. J.; Brown, L.; Tan, L.
+        described: 2007
     references:
       - id: osborn1923b
         authors: Osborn, H. F.
@@ -160682,7 +160922,7 @@ genera:
         volume: "3932"
         pages: 1-36
         doi: 10.1206/3932.1
-        notes: Erects Psittacosaurus amitabha on holotype IGM 100/1132 from the Andakhuduk Formation of central Mongolia.
+        notes: Erects Psittacosaurus amitabha on holotype IGM 100/1132 from the Andakhuduk Formation of central Mongolia; also regards P. major as valid, finding no specimen of it sister to one of P. lujiatunensis.
       - id: leshchinskiy2000a
         authors: Leshchinskiy, S. V.; Fayngertz, A. V.; Voronkevich, A. V.; Maschenko, E. N.; Averianov, A. O.
         year: 2000
@@ -160828,6 +161068,57 @@ genera:
         pages: 1-11
         doi: 10.1080/02724634.2017.1396995
         notes: Places the P. mazongshanensis type in the Suanjingzi Basin of Inner Mongolia, outside the Mazongshan Dinosaur Fauna.
+      - id: sereno2007b
+        authors: Sereno, P. C.; Zhao, X. J.; Brown, L.; Tan, L.
+        year: 2007
+        title: New psittacosaurid highlights skull enlargement in horned dinosaurs
+        journal: Acta Palaeontologica Polonica
+        volume: "52"
+        issue: "2"
+        pages: 275-284
+        publisher: Polska Akademia Nauk Instytut Paleobiologii (Institute of Paleobiology, Polish Academy of Sciences)
+        notes: Erects Psittacosaurus major on holotype LH PV1 from the lower Yixian Formation near Beipiao, Liaoning, and estimates its body mass by adding 2 kg to that of P. mongoliensis.
+      - id: you2008b
+        authors: You, H. L.; Tanoue, K.; Dodson, P.
+        year: 2008
+        title: New data on cranial anatomy of the ceratopsian dinosaur Psittacosaurus major
+        journal: Acta Palaeontologica Polonica
+        volume: "53"
+        issue: "2"
+        pages: 183-196
+        publisher: Polska Akademia Nauk Instytut Paleobiologii (Institute of Paleobiology, Polish Academy of Sciences)
+        doi: 10.4202/app.2008.0202
+        notes: Describes a second skull of Psittacosaurus major, CAGS-IG-VD-004, from the Lujiatun beds, and supports the species.
+      - id: erickson2009a
+        authors: Erickson, G. M.; Makovicky, P. J.; Inouye, B. D.; Zhou, C. F.; Gao, K. Q.
+        year: 2009
+        title: "A life table for Psittacosaurus lujiatunensis: initial insights into ornithischian dinosaur population biology"
+        journal: The Anatomical Record
+        volume: "292"
+        issue: "9"
+        pages: 1514-1521
+        publisher: Wiley
+        doi: 10.1002/ar.20992
+        notes: Includes the holotype and a referred skeleton of P. major in a growth study of P. lujiatunensis, reading their large size and deep dentary flanges as the end of its growth trends.
+      - id: fonseca2024a
+        authors: Fonseca, A. O.; Reid, I. J.; Venner, A.; Duncan, R. J.; Garcia, M. S.; Müller, R. T.
+        year: 2024
+        title: A comprehensive phylogenetic analysis on early ornithischian evolution
+        journal: Journal of Systematic Palaeontology
+        volume: "22"
+        pages: "2346577"
+        doi: 10.1080/14772019.2024.2346577
+        notes: Includes P. major in P. lujiatunensis, noting that the synonymy is not universally accepted.
+      - id: loewen2024a
+        authors: Loewen, M. A.; Sertich, J. J. W.; Sampson, S.; O'Connor, J. K.; Carpenter, S.; Sisson, B.; Øhlenschlæger, A.; Farke, A. A.; Makovicky, P. J.; Longrich, N.; Evans, D. C.
+        year: 2024
+        title: "Lokiceratops rangiformis gen. et sp. nov. (Ceratopsidae: Centrosaurinae) from the Campanian Judith River Formation of Montana reveals rapid regional radiations and extreme endemism within centrosaurine dinosaurs"
+        journal: PeerJ
+        publisher: PeerJ
+        volume: "12"
+        pages: e17224
+        doi: 10.7717/peerj.17224
+        notes: Lists the holotype of P. major among specimens of P. lujiatunensis.
     taxonomy:
       - Life
       - Animalia
@@ -160846,7 +161137,7 @@ genera:
       - Ceratopsia
     authors: Osborn, H. F.
     described: 1923
-    description: Psittacosaurus (meaning "parrot lizard") is a genus of ceratopsian dinosaur named by Osborn in 1923. It lived during the Berriasian to Albian stages of the Early Cretaceous in what is now Mongolia, China and Russia, in the Öösh Formation, Doushan Formation and Tugulu Group and 7 other units. It contains 10 species, of which Psittacosaurus mongoliensis is the type species. It was described from a nearly complete adult skull and jaws plus articulated partial postcranial skeleton. Psittacosaurus was a bipedal herbivore estimated at 1.5 to 2 meters long.
+    description: Psittacosaurus (meaning "parrot lizard") is a genus of ceratopsian dinosaur named by Osborn in 1923. It lived during the Berriasian to Albian stages of the Early Cretaceous in what is now Mongolia, China and Russia, in the Öösh Formation, Doushan Formation and Tugulu Group and 7 other units. It contains 11 species, of which Psittacosaurus mongoliensis is the type species. It was described from a nearly complete adult skull and jaws plus articulated partial postcranial skeleton. Psittacosaurus was a bipedal herbivore estimated at 1.5 to 2 meters long. Aspects of its classification are disputed.
   Pterolestes:
     genus: Pterolestes
     parent: Eudromaeosauria
@@ -180008,6 +180299,9 @@ genera:
       - Hollow interior of ectopterygoid confluent with anteroventral pneumatic opening medial to jugal contact
       - Exoccipitals extend ventrally below basal tubera; occipital condyle oriented posteroventrally
       - Inflection in atlas-axis complex brings vertebral column under back of skull more markedly than in Yangchuanosaurus
+    dispute:
+      summary: |
+        The genus of Sinraptor hepingensis is disputed. Currie and Zhao (1993) moved the species from Yangchuanosaurus to Sinraptor, and Carrano and colleagues (2012) and Zou and colleagues (2025) recover it closer to Sinraptor dongi than to Yangchuanosaurus shangyouensis. Li and colleagues (2009) consider it rather forced to place S. dongi and the species in one genus, and Rauhut and colleagues (2024) recover the species as the closest relative of Y. shangyouensis. Dai and colleagues (2026) keep the name Yangchuanosaurus hepingensis but recover it in Metriacanthosaurinae with Sinraptor, apart from Y. shangyouensis.
     appearance:
       integument: scaled
       evidence: inferred
@@ -180067,6 +180361,65 @@ genera:
         erected_in: currie1993c
         authors: Currie, P. J.; Zhao, X. J.
         described: 1993
+      - name: Sinraptor hepingensis
+        etymology: Named after Heping, the township in Zigong, Sichuan, that yielded the type specimen.
+        pronunciation:
+          phonetic: huh-PING-EN-sis
+        status: valid
+        type_species: false
+        period:
+          name:
+            - Middle Jurassic
+            - Late Jurassic
+          stage:
+            - Bajocian
+            - Bathonian
+            - Callovian
+            - Oxfordian
+          resolution: unit
+          from_ma: 170.9
+          to_ma: 154.8
+        location:
+          country: CN
+          locality: Tianwan Village, Heping, Zigong
+          region: Sichuan
+          formation: Shaximiao
+          part: upper
+          region_code: CN-SC
+          part_of: formation
+          paleocoordinates:
+            latitude: 32.7721
+            longitude: 117.4486
+            latitude_present: 30.6141
+            longitude_present: 102.7028
+            age_ma: 162.85
+            model: GOLONKA
+            model_plate_id: 611
+            approximate: true
+        size:
+          length_m:
+            min: 8
+            max: 8.5
+          skull_length_m:
+            min: 1.04
+            max: 1.04
+        diagnostic_features:
+          - Premaxilla relatively high (lower and longer in the type species)
+          - Fewer pneumatic openings in the antorbital fossa
+          - Process of the postorbital that meets the squamosal more widely exposed in side view
+          - Relatively short subtemporal bar
+          - Maxillary fenestra completely closed
+        type_specimen:
+          specimen_id:
+            - ZDM 0024
+          specimen_type: holotype
+          institution: Zigong Dinosaur Museum
+          material: Nearly complete skeleton with complete skull and lower jaws, 9 cervical, 14 dorsal, 5 sacral and 35 caudal vertebrae, dorsal ribs, both scapulae and coracoids, both sides of the pelvis, and the left femur
+          completeness: complete
+        erected_in: gao1992a
+        erected_as: Yangchuanosaurus hepingensis
+        authors: Gao, Y. H.
+        described: 1992
     references:
       - id: currie1993c
         authors: Currie, P. J.; Zhao, X. J.
@@ -180078,6 +180431,39 @@ genera:
         issue: "10"
         pages: 2037-2081
         doi: 10.1139/e93-179
+        notes: Named the genus and moved Yangchuanosaurus hepingensis into it.
+      - id: gao1992a
+        authors: Gao, Y. H.
+        year: 1992
+        title: Yangchuanosaurus hepingensis—a new species of carnosaur from Zigong, Sichuan
+        journal: Vertebrata PalAsiatica
+        volume: "30"
+        issue: "4"
+        pages: 313-324
+      - id: peng2005a
+        authors: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S.
+        year: 2005
+        title: Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]
+        publisher: People's Publishing House, Sichuan Publishing Group
+        pages: 1-236
+        notes: Lists the bones of the S. hepingensis holotype, and gives its length as 8.5 m, as Yangchuanosaurus hepingensis.
+      - id: zhao2008a
+        authors: Zhao, Q.; Xu, X.; Jia, C.; Dong, Z.
+        year: 2008
+        title: Order Saurischia
+        book: The Chinese Fossil Reptiles and Their Kin (Li, J.; Wu, X.; Zhang, F., eds.)
+        publisher: Science Press, Beijing
+        pages: 279-335
+        notes: Source of the diagnosis of S. hepingensis against S. dongi.
+      - id: li2009b
+        authors: Li, F.; Peng, G.; Yong, Y.; Jiang, S.; Huang, D.
+        year: 2009
+        title: A new carnosaur from the Late Jurassic of Qianwei, Sichuan, China
+        journal: Acta Geologica Sinica
+        volume: "83"
+        issue: "9"
+        pages: 1203-1210
+        notes: Considers it rather forced to place S. dongi and Yangchuanosaurus hepingensis in one genus, on differences in the skull, ilium and vertebrae.
       - id: jones2026c
         authors: Jones, B.
         year: 2026
@@ -180095,7 +180481,7 @@ genera:
         issue: "2"
         pages: 211-300
         doi: 10.1080/14772019.2011.630927
-        notes: Assigned Sinraptor to Metriacanthosaurinae.
+        notes: Assigned Sinraptor to Metriacanthosaurinae, with S. dongi and S. hepingensis as its species.
       - id: rauhut2024a
         authors: Rauhut, O. W. M.; Bakirov, A. A.; Wings, O.; Fernandes, A. E.; Hübner, T. R.
         year: 2024
@@ -180105,7 +180491,7 @@ genera:
         volume: "201"
         issue: "4"
         doi: 10.1093/zoolinnean/zlae090
-        notes: New Kyrgyzstan theropod description supporting Sinraptor's Metriacanthosaurinae placement.
+        notes: New Kyrgyzstan theropod description supporting Sinraptor's Metriacanthosaurinae placement. Recovers S. hepingensis with Yangchuanosaurus shangyouensis.
       - id: zou2025a
         authors: Zou, Y.; Chen, L.; Wang, T.; Wang, G. F.; Zhang, W. G.; Zhang, X. Q.; Wang, Z. J.; Wu, X. C.; You, H. L.
         year: 2025
@@ -180115,7 +180501,15 @@ genera:
         volume: "13"
         pages: e19218
         doi: 10.7717/peerj.19218
-        notes: Recovered Sinraptor on the Yangchuanosaurus branch, outside Metriacanthosaurinae.
+        notes: Recovers S. dongi and S. hepingensis as closest relatives, in a group with Siamotyrannus, Metriacanthosaurus and Alpkarakush.
+      - id: dai2026a
+        authors: Dai, H.; Pei, R.; Ma, Q.; Tan, C.; Xiao, M.; Li, N.; Zhao, Q.; Xiong, C.; Yu, H.; Li, D.; Wei, G.; Xu, X.
+        year: 2026
+        title: New metriacanthosaurid theropod from the Middle Jurassic dinosaur graveyard of Yunyang, Chongqing, China
+        journal: Communications Biology
+        publisher: Springer Science and Business Media LLC
+        doi: 10.1038/s42003-026-11373-8
+        notes: Recovers S. hepingensis, as Yangchuanosaurus hepingensis, in Metriacanthosaurinae with Sinraptor.
     taxonomy:
       - Life
       - Animalia
@@ -180137,7 +180531,7 @@ genera:
       - Metriacanthosaurinae
     authors: Currie, P. J.; Zhao, X. J.
     described: 1993
-    description: Sinraptor (meaning "Chinese plunderer") is a genus of metriacanthosaurine theropod dinosaur named by Currie and Zhao in 1993. It lived during the Callovian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shishugou Formation. Its only species is Sinraptor dongi. It was described from a nearly complete skull and most of postcranium, lacking most of front limbs and part of the tail. Sinraptor was a bipedal carnivore estimated at 7.6 to 8.8 meters long.
+    description: Sinraptor (meaning "Chinese plunderer") is a genus of metriacanthosaurine theropod dinosaur named by Currie and Zhao in 1993. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shishugou and Shaximiao formations. It contains 2 species, of which Sinraptor dongi is the type species. It was described from a nearly complete skull and most of postcranium, lacking most of front limbs and part of the tail. Sinraptor was a bipedal carnivore estimated at 7.6 to 8.8 meters long. Aspects of its classification are disputed.
   Sinusonasus:
     genus: Sinusonasus
     parent: Troodontidae
@@ -186806,7 +187200,7 @@ genera:
       - Theropoda
     authors: Young, C. C.
     described: 1942
-    description: Szechuanosaurus is a genus of theropod dinosaur of uncertain placement, now considered a nomen dubium, named by Young in 1942. It lived during the Late Jurassic in what is now China. Its only species is Szechuanosaurus campi. Szechuanosaurus was a bipedal carnivore.
+    description: Szechuanosaurus is a genus of theropod dinosaur of uncertain placement, now considered a nomen dubium, named by Young in 1942. It lived during the Late Jurassic in what is now China. Its only species is Szechuanosaurus campi. Szechuanosaurus zigongensis, first named in Szechuanosaurus, is now Yangchuanosaurus zigongensis. Szechuanosaurus was a bipedal carnivore.
   Tachiraptor:
     genus: Tachiraptor
     parent: Neotheropoda
@@ -212406,6 +212800,9 @@ genera:
   Yangchuanosaurus:
     genus: Yangchuanosaurus
     parent: Metriacanthosauridae
+    dispute:
+      summary: |
+        Yangchuanosaurus zigongensis has had only brief descriptions, and its place in the genus is debated. Carrano and colleagues (2012) moved the species from Szechuanosaurus to Yangchuanosaurus after recovering it beside Y. shangyouensis and a skeleton they assign to that species, and Dai and colleagues (2020) and Dai and colleagues (2026) recover the same grouping. Zou and colleagues (2025) recover Shidaisaurus closer to Y. shangyouensis than Y. zigongensis is, with weak support. Rauhut and colleagues (2024) recover Y. zigongensis as the earliest-branching tetanuran, outside Metriacanthosauridae.
     pronunciation:
       phonetic: YAHNG-CHWAHN-o-SOR-us
     etymology: Named for Yongchuan (historically romanized as Yangchuan), the district in Sichuan Province, China, where the fossils were found, combined with Greek 'sauros' meaning 'lizard'.
@@ -212434,6 +212831,10 @@ genera:
         id: "4822609"
       - source: eol
         id: "4433967"
+    synonyms:
+      - name: Szechuanoraptor
+        type: nomen ex dissertatione
+        reason: Proposed by Chure (2000) in a thesis, for Szechuanoraptor dongi. Carrano and colleagues (2012) assign its type skeleton, CV 00214, to Yangchuanosaurus shangyouensis.
     species:
       - name: Yangchuanosaurus shangyouensis
         etymology: Named for the Shangyou Reservoir, near whose construction site the holotype was discovered in 1977.
@@ -212491,8 +212892,70 @@ genera:
             max: 1.1
         erected_in: dong1978a
         described_in: dong1983a
+        synonyms:
+          - name: Yangchuanosaurus magnus
+            type: junior subjective
+            reason: Named by Dong and colleagues (1983) on CV 00216. Paul (1988) regards it as the same species as Y. shangyouensis, as do Carrano and colleagues (2012), who find the two holotypes effectively identical.
+          - name: Metriacanthosaurus shangyouensis
+            type: reassigned
+            reason: Combination proposed by Paul (1988), who sank Yangchuanosaurus into Metriacanthosaurus with doubt. Carrano and colleagues (2012) keep the two genera separate.
+          - name: Szechuanoraptor dongi
+            type: nomen ex dissertatione
+            reason: Proposed by Chure (2000) in a thesis, on the skeleton CV 00214. Carrano and colleagues (2012) assign that skeleton to Y. shangyouensis, while Zou and colleagues (2025) and Dai and colleagues (2026) analyze it separately.
         authors: Dong, Z.; Zhang, Y.; Li, X.; Zhou, S.
         described: 1978
+      - name: Yangchuanosaurus zigongensis
+        etymology: Named for Zigong, the city in Sichuan Province, China, where the holotype was found.
+        pronunciation:
+          phonetic: DZUH-gung-EN-sis
+        status: valid
+        type_species: false
+        diagnostic_features:
+          - "Unique combination of: 15 to 17 maxillary and 15 or 16 dentary teeth; cervical vertebrae from the second to the eighth opisthocoelous, and the last two platycoelous with a ventral keel; a strongly developed deltopectoral crest on the humerus; a radius 56% of the length of the humerus; a reduced fourth metacarpal; a very low ilium; a well-developed crest for muscle attachment at the distal end of the ischium; a tibia 94% of the length of the femur; and a forelimb 41% of the length of the hindlimb"
+        period:
+          name:
+            - Middle Jurassic
+            - Late Jurassic
+          stage:
+            - Bajocian
+            - Bathonian
+            - Callovian
+            - Oxfordian
+          from_ma: 170.9
+          to_ma: 154.8
+        location:
+          country: CN
+          locality: Dashanpu Quarry
+          region: Sichuan
+          formation: Shaximiao
+          part: lower
+          region_code: CN-SC
+          part_of: formation
+          paleocoordinates:
+            latitude: 32.7721
+            longitude: 117.4486
+            latitude_present: 30.6141
+            longitude_present: 102.7028
+            age_ma: 162.85
+            model: GOLONKA
+            model_plate_id: 611
+            approximate: true
+        type_specimen:
+          specimen_id:
+            - ZDM 9011
+          specimen_type: holotype
+          institution: Zigong Dinosaur Museum
+          material: "Nearly complete postcranial skeleton with part of the skull: lower half of the right quadrate; 10 articulated cervical, 13 dorsal, 5 sacral and 33 separate caudal vertebrae; ribs; left humerus, ulna, radius, carpal, metacarpals, manual phalanges, femur, tibia and fibula; right scapula; and complete articulated pelvic girdle."
+          completeness: partial
+        size:
+          length_m:
+            min: 6
+            max: 6
+        erected_as: Szechuanosaurus zigongensis
+        erected_in: gao1993a
+        described_in: peng2005a
+        authors: Gao, Y.
+        described: 1993
     references:
       - id: dong1978a
         authors: Dong, Z.; Zhang, Y.; Li, X.; Zhou, S.
@@ -212510,7 +212973,7 @@ genera:
         volume: "162"
         issue: "23"
         pages: 1-136
-        notes: Describes the holotype skeleton in full, and gives CV00216 to the separate Yangchuanosaurus magnus, from another site.
+        notes: Describes the holotype skeleton in full, and names Yangchuanosaurus magnus on CV 00216, from another site.
       - id: jones2026c
         authors: Jones, B.
         year: 2026
@@ -212518,6 +212981,105 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25021-2
         notes: Source of the hip height estimate, and the appearance features.
+      - id: gao1993a
+        authors: Gao, Y.
+        year: 1993
+        title: A new species of Szechuanosaurus from the Middle Jurassic of Dashanpu, Zigong, Sichuan
+        journal: Vertebrata PalAsiatica
+        volume: "31"
+        issue: "4"
+        pages: 308-314
+        notes: Named Yangchuanosaurus zigongensis as a species of Szechuanosaurus.
+      - id: peng2005a
+        authors: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S.
+        year: 2005
+        title: Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]
+        publisher: People's Publishing House, Sichuan Publishing Group
+        pages: 1-236
+        notes: Redescribes Y. zigongensis with a revised diagnosis, adds a quadrate, eight caudal vertebrae and the left hind limb bones to its holotype, and refers a second skeleton, ZDM 9015, to the species.
+      - id: carrano2012a
+        authors: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D.
+        year: 2012
+        title: "The phylogeny of Tetanurae (Dinosauria: Theropoda)"
+        journal: Journal of Systematic Palaeontology
+        publisher: Informa UK Limited
+        volume: "10"
+        issue: "2"
+        pages: 211-300
+        doi: 10.1080/14772019.2011.630927
+        notes: Moved Y. zigongensis to Yangchuanosaurus, sank Y. magnus into Y. shangyouensis, and assigned the skeleton CV 00214 to Y. shangyouensis.
+      - id: paul1988a
+        authors: Paul, G. S.
+        year: 1988
+        title: Predatory Dinosaurs of the World
+        publisher: Simon & Schuster, New York
+        pages: 1-464
+        notes: Placed Y. shangyouensis in Metriacanthosaurus with doubt, and treated Y. magnus as a synonym of it.
+      - id: chure2000a
+        authors: Chure, D. J.
+        year: 2000
+        title: A new species of Allosaurus from the Morrison Formation of Dinosaur National Monument (UT-CO) and a revision of the theropod family Allosauridae
+        thesis: doctoral
+        school: Columbia University
+        notes: Thesis that proposes the name Szechuanoraptor dongi for the skeleton CV 00214.
+      - id: rauhut2003b
+        authors: Rauhut, O. W. M.
+        year: 2003
+        title: The interrelationships and evolution of basal theropod dinosaurs
+        journal: Special Papers in Palaeontology
+        volume: "69"
+        pages: 1-213
+        publisher: The Palaeontological Association
+        notes: Removed Y. zigongensis from Szechuanosaurus and regarded it as a tentatively valid basal tetanuran.
+      - id: rauhut2016a
+        authors: Rauhut, O. M.; Hübner, T.; Lanser, K.
+        year: 2016
+        title: "A new megalosaurid theropod dinosaur from the late Middle Jurassic (Callovian) of north-western Germany: Implications for theropod evolution and faunal turnover in the Jurassic"
+        journal: Palaeontologia Electronica
+        volume: "19"
+        issue: "2"
+        pages: 26A
+        publisher: Coquina Press
+        doi: 10.26879/654
+        notes: Uses the name Yangchuanosaurus zigongensis, for one of the earliest allosauroids.
+      - id: dai2020a
+        authors: Dai, H.; Benson, R.; Hu, X.; Ma, Q.; Tan, C.; Li, N.; Xiao, M.; Hu, H.; Zhou, Y.; Wei, Z.; Zhang, F.; Jiang, S.; Li, D.; Peng, G.; Yu, Y.; Xu, X.
+        year: 2020
+        title: A new possible megalosauroid theropod from the Middle Jurassic Xintiangou Formation of Chongqing, People's Republic of China and its implication for early tetanuran evolution
+        journal: Scientific Reports
+        publisher: Springer Science and Business Media LLC
+        volume: "10"
+        issue: "1"
+        doi: 10.1038/s41598-019-56959-x
+        notes: Recovers Y. zigongensis as the sister taxon of Y. shangyouensis and CV 00214.
+      - id: rauhut2024a
+        authors: Rauhut, O. W. M.; Bakirov, A. A.; Wings, O.; Fernandes, A. E.; Hübner, T. R.
+        year: 2024
+        title: A new theropod dinosaur from the Callovian Balabansai Formation of Kyrgyzstan
+        journal: Zoological Journal of the Linnean Society
+        publisher: Oxford University Press (OUP)
+        volume: "201"
+        issue: "4"
+        doi: 10.1093/zoolinnean/zlae090
+        notes: Recovers Y. zigongensis as the earliest-branching tetanuran, and as the earliest-branching metriacanthosaurid when constrained to that family.
+      - id: zou2025a
+        authors: Zou, Y.; Chen, L.; Wang, T.; Wang, G. F.; Zhang, W. G.; Zhang, X. Q.; Wang, Z. J.; Wu, X. C.; You, H. L.
+        year: 2025
+        title: A new metriacanthosaurid theropod dinosaur from the Middle Jurassic of Yunnan Province, China
+        journal: PeerJ
+        publisher: PeerJ
+        volume: "13"
+        pages: e19218
+        doi: 10.7717/peerj.19218
+        notes: Recovers Y. zigongensis on the Yangchuanosaurus branch of Metriacanthosauridae, outside a group of Shidaisaurus, CV 00214 and Yangchuanosaurus.
+      - id: dai2026a
+        authors: Dai, H.; Pei, R.; Ma, Q.; Tan, C.; Xiao, M.; Li, N.; Zhao, Q.; Xiong, C.; Yu, H.; Li, D.; Wei, G.; Xu, X.
+        year: 2026
+        title: New metriacanthosaurid theropod from the Middle Jurassic dinosaur graveyard of Yunyang, Chongqing, China
+        journal: Communications Biology
+        publisher: Springer Science and Business Media LLC
+        doi: 10.1038/s42003-026-11373-8
+        notes: Recovers Y. zigongensis as the sister taxon of Y. shangyouensis and CV 00214.
     taxonomy:
       - Life
       - Animalia
@@ -212538,7 +213100,7 @@ genera:
       - Metriacanthosauridae
     authors: Dong, Z.; Zhang, Y.; Li, X.; Zhou, S.
     described: 1978
-    description: Yangchuanosaurus is a genus of metriacanthosaurid theropod dinosaur named by Dong and colleagues in 1978. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. Its only species is Yangchuanosaurus shangyouensis. It was described from a nearly complete skeleton, including a perfectly preserved skull. Dong and colleagues redescribed it in 1983. Yangchuanosaurus was a bipedal carnivore estimated at 8 to 11 meters long.
+    description: Yangchuanosaurus is a genus of metriacanthosaurid theropod dinosaur named by Dong and colleagues in 1978. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. It contains 2 species, of which Yangchuanosaurus shangyouensis is the type species. It was described from a nearly complete skeleton, including a perfectly preserved skull. Dong and colleagues redescribed it in 1983. Yangchuanosaurus hepingensis, first named in Yangchuanosaurus, is now Sinraptor hepingensis. Yangchuanosaurus was a bipedal carnivore estimated at 8 to 11 meters long. Aspects of its classification are disputed.
   Yantaloong:
     genus: Yantaloong
     parent: Eusauropoda
@@ -218124,7 +218686,7 @@ genera:
             - CV 02501
           specimen_type: holotype
           institution: Chongqing Museum of Natural History
-          notes: Hou and colleagues designate the type by number alone, their anatomical account being a genus diagnosis drawn from four or more individuals. Dong and colleagues (1983) cite CV00267 for the material.
+          notes: Hou and colleagues designate the type by number alone, their anatomical account being a genus diagnosis drawn from four or more individuals.
         erected_in: hou1976a
         authors: Hou, L. H.; Zhou, S. W.; Chao, S. C.
         described: 1976
@@ -218146,7 +218708,7 @@ genera:
         volume: "162"
         issue: "23"
         pages: 1-136
-        notes: Transfers the species to Omeisaurus and gives its material as a basioccipital, a maxilla, a left dentary and an axis under CV00267.
+        notes: Sinks the species into Omeisaurus junghsiensis, and names a separate species, O. fuxiensis, on CV00267 from the same quarry.
       - id: dong1977a
         authors: Dong, Z.; Li, X.; Zhou, S.; Zhang, Y.
         year: 1977
@@ -225204,7 +225766,7 @@ stratigraphy:
         pages: 1220-1237
         doi: 10.1139/cjes-2019-0019
         notes: |
-          Assesses Eotriceratops xerinsularis "from the Carbon Member" at 68.8 Ma, and places the Albertosaurus bonebed near the top of the underlying Tolman Member, about 8 m below the Tolman-Carbon member contact.
+          Places the member's base lower, "coincident with the 31r–31n magnetochron boundary", and interpolates it at 69.6 ± 0.1 Ma, with the base of the Whitemud Member above at 68.2 ± 0.1 Ma. Assesses Eotriceratops xerinsularis "from the Carbon Member" at 68.8 Ma, and places the Albertosaurus bonebed near the top of the underlying Tolman Member, about 8 m below the Tolman-Carbon member contact.
   Carnosaur Bed:
     rank: bed
     informal: true
@@ -225688,7 +226250,7 @@ stratigraphy:
   Cerro del Pueblo:
     rank: formation
     lithology: mudstone and sandstone, with minor siltstone, conglomerate and limestone
-    description: The Cerro del Pueblo Formation is a formation in Coahuila, Mexico, dated to the Campanian to Maastrichtian stages of the Late Cretaceous. It consists mainly of mudstone and sandstone, with minor siltstone, conglomerate and limestone. Dinosaurs known from it include Coahuilaceratops, Coahuilasaurus, Latirhinus, Mexidracon and 4 other genera.
+    description: The Cerro del Pueblo Formation is a formation in Coahuila, Mexico, dated to the Campanian to Maastrichtian stages of the Late Cretaceous. It consists mainly of mudstone and sandstone, with minor siltstone, conglomerate and limestone. Dinosaurs known from it include Coahuilaceratops, Coahuilasaurus, Labocania, Latirhinus and 5 other genera.
     period:
       name:
         - Late Cretaceous
@@ -234050,15 +234612,24 @@ stratigraphy:
       from_ma: 83.6
       to_ma: 66
     references:
-      - id: larson2010a
-        authors: Larson, D. W.; Brinkman, D. B.; Bell, P. R.
-        year: 2010
-        title: Faunal assemblages from the upper Horseshoe Canyon Formation, an early Maastrichtian cool-climate assemblage from Alberta, with special reference to the Albertosaurus sarcophagus bonebed
-        journal: Canadian Journal of Earth Sciences
-        volume: "47"
-        issue: "9"
+      - id: irish1970a
+        authors: Irish, E. J. W.
+        year: 1970
+        title: The Edmonton Group of south-central Alberta
+        journal: Bulletin of Canadian Petroleum Geology
+        volume: "18"
+        issue: "2"
+        pages: 125-155
         notes: |
-          Gives the span and where the stage boundary falls within it: the formation "was deposited during late Campanian and early Maastrichtian time, with the boundary between these two stages approximately equivalent to the boundary between" the units it names, the Drumheller Marine Tongue being the marker.
+          Proposes the name: "the name Horseshoe Canyon Formation is proposed for the nonmarine strata between the Bearpaw and Whitemud Formations". The type section is a composite along the Red Deer River, "Because no single complete section is exposed", and the formation is one of three that "comprise the Edmonton Group".
+      - id: hamblin2004a
+        authors: Hamblin, A. P.
+        year: 2004
+        title: "The Horseshoe Canyon Formation in southern Alberta: surface and subsurface stratigraphic architecture, sedimentology, and resource potential"
+        series: Geological Survey of Canada Bulletin
+        volume: "578"
+        notes: |
+          Moves the top up to the base of the Battle Formation, so that the Whitemud "is therefore included within the Carbon tongue of the Horseshoe Canyon Formation", and divides the formation into tongues. Gives the age as "late Campanian to mid-late Maastrichtian".
       - id: eberth2012a
         authors: Eberth, D. A.; Braman, D. R.
         year: 2012
@@ -234070,7 +234641,18 @@ stratigraphy:
         pages: 1053-1086
         doi: 10.1139/e2012-035
         notes: |
-          Divides the formation into "seven mappable members", Strathmore to Whitemud, and gives it a span of about 74 to 67 Ma, late Campanian to late Maastrichtian, after Lerbekmo and Braman (2002).
+          Divides the formation into "seven mappable members", Strathmore to Whitemud, keeping the Whitemud inside it as Hamblin (2004) had placed it, and gives it a span of about 74 to 67 Ma, late Campanian to late Maastrichtian, after Lerbekmo and Braman (2002).
+      - id: eberth2020a
+        authors: Eberth, D. A.; Kamo, S. L.
+        year: 2020
+        title: High-precision U-Pb CA-ID-TIMS dating and chronostratigraphy of the dinosaur-rich Horseshoe Canyon Formation (Upper Cretaceous, Campanian- Maastrichtian), Red Deer River valley, Alberta, Canada
+        journal: Canadian Journal of Earth Sciences
+        volume: "57"
+        issue: "10"
+        pages: 1220-1237
+        doi: 10.1139/cjes-2019-0019
+        notes: |
+          Dates five bentonites by U–Pb on zircon and interpolates between them: "In its type area, the HCFm ranges in age from 73.1–68.0 Ma", "late Campanian to middle Maastrichtian". Places the Campanian–Maastrichtian boundary in the upper half of the Horsethief Member, at 71.8–71.4 Ma, lower than Lerbekmo and Braman (2002) and Eberth and Braman (2012) had placed it.
       - id: lerbekmo2002a
         authors: Lerbekmo, J. F.; Braman, D. R.
         year: 2002
@@ -234082,6 +234664,25 @@ stratigraphy:
         doi: 10.1139/e01-085
         notes: |
           Places the Campanian–Maastrichtian boundary inside the formation: drawn at the base of the Hoploscaphites constrictus Zone, it "occurs at the top of 32n.1n".
+      - id: lerbekmo2005a
+        authors: Lerbekmo, J. F.; Braman, D. R.
+        year: 2005
+        title: Magnetostratigraphic and palynostratigraphic correlation of late Campanian to early Maastrichtian strata of the Bearpaw and Horseshoe Canyon formations between the CPOG Strathmore corehole and the Red Deer Valley section, Alberta, Canada
+        journal: Bulletin of Canadian Petroleum Geology
+        volume: "53"
+        issue: "2"
+        pages: 154-164
+        notes: |
+          Places the base in the Strathmore core "at the base of a sandstone at 429 m", in magnetozone 32r.1r, and keeps the paralic beds below it outside the formation as "Bearpaw Transition beds". Eberth and Braman (2012) place the base lower in the same core.
+      - id: larson2010a
+        authors: Larson, D. W.; Brinkman, D. B.; Bell, P. R.
+        year: 2010
+        title: Faunal assemblages from the upper Horseshoe Canyon Formation, an early Maastrichtian cool-climate assemblage from Alberta, with special reference to the Albertosaurus sarcophagus bonebed
+        journal: Canadian Journal of Earth Sciences
+        volume: "47"
+        issue: "9"
+        notes: |
+          Gives the span and where the stage boundary falls within it: the formation "was deposited during late Campanian and early Maastrichtian time, with the boundary between these two stages approximately equivalent to the boundary between" the units it names, the Drumheller Marine Tongue being the marker. The level follows an argon date on the bentonite above the No. 10 coal, which Eberth and Kamo (2020) replace with a U–Pb date of 70.896 ± 0.048 Ma.
       - id: longrich2009b
         authors: Longrich, N. R.; Currie, P. J.
         year: 2009
@@ -234119,7 +234720,7 @@ stratigraphy:
         pages: 1053-1086
         doi: 10.1139/e2012-035
         notes: |
-          One of the "seven mappable members: Strathmore, Drumheller, Horsethief, Morrin, Tolman, Carbon, and Whitemud (bottom to top)". No stage is given for the member alone; the paper groups it with those above it as the interval during which "there were more complex and frequent changes in climate, volcanism, orogenesis, landscape weathering, and soil formation". Source of the lithology.
+          One of the "seven mappable members: Strathmore, Drumheller, Horsethief, Morrin, Tolman, Carbon, and Whitemud (bottom to top)". No stage is given for the member alone; the paper groups it with those above it as the interval during which "there were more complex and frequent changes in climate, volcanism, orogenesis, landscape weathering, and soil formation". It places the member "within the 32n magnetochron interval", "with an estimated age in Drumheller outcrop of ∼71.5–71.0 Ma". Source of the lithology.
       - id: eberth2020a
         authors: Eberth, D. A.; Kamo, S. L.
         year: 2020
@@ -234130,7 +234731,29 @@ stratigraphy:
         pages: 1220-1237
         doi: 10.1139/cjes-2019-0019
         notes: |
-          Places the Campanian–Maastrichtian boundary in the upper part of the member, at an interpolated 71.8–71.4 Ma, and interpolates the member's base at 72.2 Ma and its top at 71.5 Ma.
+          Places the Campanian–Maastrichtian boundary in the upper part of the member, at an interpolated 71.8–71.4 Ma, and interpolates the member's base at 72.2 Ma and its top at 71.5 Ma. The boundary is placed by matching normal subchrons in the section to the chron that holds the boundary on the time scale the paper follows; the section has "no independent biostratigraphic data" to test the match.
+      - id: evans2015b
+        authors: Evans, D. C.; Eberth, D. A.; Ryan, M. J.
+        year: 2015
+        title: "Hadrosaurid (Edmontosaurus) bonebeds from the Horseshoe Canyon Formation (Horsethief Member) at Drumheller, Alberta, Canada: geology, preliminary taphonomy, and significance"
+        journal: Canadian Journal of Earth Sciences
+        volume: "52"
+        pages: 642-654
+        doi: 10.1139/cjes-2014-0184
+        notes: |
+          Labels the member "(uppermost Campanian)" in its abstract and gives it an age "from 71.5 to 71.0 Ma", after Eberth and Braman (2012).
+      - id: evans2017a
+        authors: Evans, D. C.; Cullen, T. M.; Larson, D. W.; Rego, A.
+        year: 2017
+        title: "A new species of troodontid theropod (Dinosauria: Maniraptora) from the Horseshoe Canyon Formation (Maastrichtian) of Alberta, Canada"
+        journal: Canadian Journal of Earth Sciences
+        publisher: Canadian Science Publishing
+        volume: "54"
+        issue: "8"
+        pages: 813-826
+        doi: 10.1139/cjes-2017-0034
+        notes: |
+          Takes the ∼71.5–71.0 Ma of Eberth and Braman (2012) and reads the stage from it: "Based on this chronostratigraphic age, this unit is considered earliest Maastrichtian in age".
   Houcheng:
     rank: formation
     lithology: purplish-red and gray-purple conglomerate, siltstone and tuffaceous sandstone
@@ -240238,7 +240861,7 @@ stratigraphy:
     rank: member
     parent: Yixian
     lithology: volcaniclastic sandstone and conglomerate
-    description: The Lujiatun Member is a member of the Yixian Formation in Liaoning, China, dated to the Barremian stage of the Early Cretaceous. It consists mainly of volcaniclastic sandstone and conglomerate. Dinosaurs known from it include Changmiania, Graciliraptor, Mei and Psittacosaurus.
+    description: The Lujiatun Member is a member of the Yixian Formation in Liaoning, China, dated to the Barremian stage of the Early Cretaceous. It consists mainly of volcaniclastic sandstone and conglomerate. Dinosaurs known from it include Changmiania, Psittacosaurus, Graciliraptor and Mei.
     period:
       name:
         - Early Cretaceous
@@ -251358,7 +251981,7 @@ stratigraphy:
   Shaximiao:
     rank: formation
     lithology: purplish-red mudstone, sandy mudstone and siltstone, with yellow-gray sandstone interbeds
-    description: The Shaximiao Formation is a formation in Sichuan and Chongqing, China, dated to the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic. It consists mainly of purplish-red mudstone, sandy mudstone and siltstone, with yellow-gray sandstone interbeds. Dinosaurs known from it include Mamenchisaurus, Chialingosaurus, Chungkingosaurus, Huayangosaurus and 26 other genera.
+    description: The Shaximiao Formation is a formation in Sichuan and Chongqing, China, dated to the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic. It consists mainly of purplish-red mudstone, sandy mudstone and siltstone, with yellow-gray sandstone interbeds. Dinosaurs known from it include Mamenchisaurus, Chialingosaurus, Chungkingosaurus, Huayangosaurus and 27 other genera.
     period:
       name:
         - Middle Jurassic
@@ -251656,7 +252279,7 @@ stratigraphy:
   Shishugou:
     rank: formation
     lithology: sandstone, siltstone and mudstone, with minor limestone lenses
-    description: The Shishugou Formation is a formation in Xinjiang, China, dated to the Callovian to Oxfordian stages of the Middle Jurassic and the Late Jurassic. It consists mainly of sandstone, siltstone and mudstone, with minor limestone lenses. Dinosaurs known from it include Mamenchisaurus, Aorun, Bellusaurus, Fushanosaurus and 12 other genera.
+    description: The Shishugou Formation is a formation in Xinjiang, China, dated to the Callovian to Oxfordian stages of the Middle Jurassic and the Late Jurassic. It consists mainly of sandstone, siltstone and mudstone, with minor limestone lenses. Dinosaurs known from it include Mamenchisaurus, Aorun, Bellusaurus, Fushanosaurus and 13 other genera.
     period:
       name:
         - Middle Jurassic
@@ -254337,7 +254960,7 @@ stratigraphy:
         pages: 1220-1237
         doi: 10.1139/cjes-2019-0019
         notes: |
-          Dates the bonebed in it directly: "the Albertosaurus bonebed -- a monodominant assemblage of tyrannosaurids in the Tolman Member -- is assessed an age of 70.1 Ma", occurring "near the top of the Tolman Member ..., ~8 m below the Tolman-Carbon member contact".
+          Dates the bentonite at the member's base at 70.896 ± 0.048 Ma and interpolates its top at 69.6 ± 0.1 Ma. Dates the bonebed in it directly: "the Albertosaurus bonebed -- a monodominant assemblage of tyrannosaurids in the Tolman Member -- is assessed an age of 70.1 Ma", occurring "near the top of the Tolman Member ..., ~8 m below the Tolman-Carbon member contact".
       - id: fowler2020b
         authors: Fowler, D. W.; Wilson, J. P.; Freedman Fowler, E. A.; Noto, C. R.; Anduza, D.; Horner, J. R.
         year: 2020
@@ -254359,7 +254982,7 @@ stratigraphy:
         pages: 1053-1086
         doi: 10.1139/e2012-035
         notes: |
-          The revision that erected it, one of the formation's seven mappable members, with "stacked and multilateral sandstones, near the base of the Tolman Member" forming a resistant ridge. Source of the lithology.
+          The revision that erected it, one of the formation's seven mappable members, with "stacked and multilateral sandstones, near the base of the Tolman Member" forming a resistant ridge. It gives the member "an estimated age range in outcrop of ∼70.4–68.4 Ma". Source of the lithology.
       - id: boyd2015a
         authors: Boyd, C. A.
         year: 2015
