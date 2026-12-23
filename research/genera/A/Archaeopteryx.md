@@ -1,5 +1,60 @@
 # *Archaeopteryx*
 
+## Is *Archaeopteryx albersdoerferi* a valid species?
+
+*2026-12-22*
+
+**Conclusion.** Disputed. Kundrát and colleagues (2019) name it for the Daiting specimen, with a diagnosis meant to separate that specimen from all the older ones. Foth and colleagues (2025) call it a putatively new species and suggest that some of the characters may come from compression. Foth and Rauhut (2026) expect more than one species in the genus, but list the specimen as *Archaeopteryx* sp., and their analyses do not yet separate species: it falls with specimens that could be called *A. siemensii* under implied weights, and with others that could be called *A. grandis* under equal weights once two specimens are left out. O'Connor and colleagues (2026) interpret all 15 specimens as one taxon, but do not examine species. None of these papers sinks the name into *A. lithographica* or another species. *A. lithographica*, the senior name, stays valid under every reading. Kundrát and colleagues mark none of the characters in their diagnosis as an autapomorphy and do not present them as a unique combination. They offer them as differences from the other *Archaeopteryx* specimens, so each is listed separately. Governs `status: disputed` and `diagnostic_features` on *A. albersdoerferi*, and `dispute`, on [*Archaeopteryx*](../../../genera/A/Archaeopteryx.yml).
+
+**Evidence.**
+- kundrát2019a, p. 3, Abstract: "distinctive enough to merit designation as a new species"; p. 10: the diagnosis "consists of characteristics that differentiate the Mörnsheim Formation specimen from all known Solnhofen Formation archaeopterygids".
+- kundrát2019a, p. 43: "High-resolution scans revealed that the first and second metacarpals fused with the semilunate".
+- foth2025a, p. 18: "a putatively new species"; p. 38: "some of the diagnostic characters of *Archaeopteryx albersdoerferi* described by Kundrát et al. (2019) may also be artefacts".
+- foth2026a, p. 733: the Daiting specimen, EMK002, as "Archaeopteryx sp."; p. 744: "there are good reasons to assume that more than one species is represented"; p. 753: "The internal topologies of the analyses did not yet allow the distinction of different *Archaeopteryx* species".
+- o'connor2026a, p. 3: "we do not examine specific-level taxonomy here"; "both morphometric data and preserved morphology support interpretation of all specimens as a single taxon".
+
+**Ruled out.**
+- *Valid without dispute.* Of the later papers that discuss the specimen's taxonomy, Foth and colleagues (2025) doubt the diagnosis and Foth and Rauhut (2026) do not use the name for it.
+- *A junior synonym of* A. lithographica. O'Connor and colleagues (2026) come closest, but their single taxon is argued for the genus.
+- *A member of* A. siemensii *or* A. grandis. Foth and Rauhut (2026) offer each only as what a cluster could be called, and the two analyses disagree.
+- *The characters of the "Differential diagnosis from our phylogenies" as part of the diagnosis.* Kundrát and colleagues (2019) derive them from three matrices, and some unite the species with *A. lithographica* or separate both from other avialans. One, "incomplete proximal fusion of the semilunate carpal and metacarpals", conflicts with their diagnosis and with their description of the wrist.
+
+**Open.** A comparison of the specimens by species. Foth and Rauhut (2026) call for a more detailed evaluation of the differences among them.
+
+## Which catalog number does the *Archaeopteryx albersdoerferi* holotype carry, and what does it preserve?
+
+*2026-12-22*
+
+**Conclusion.** EMK 002, in the Museum of Evolution at Knuthenborg. Kundrát and colleagues (2019) designate it under SNSB BSPG VN-2010/1, when it was on loan to the Munich collection. O'Connor and colleagues (2026) place it in the permanent collection of the Knuthenborg museum and give the number as EMK002, as do Foth and Rauhut (2026). The bones follow Kundrát and colleagues, who scanned the slab. Governs `type_specimen` on *A. albersdoerferi* in [*Archaeopteryx*](../../../genera/A/Archaeopteryx.yml).
+
+**Evidence.**
+- kundrát2019a, p. 6, Holotype: "SNSB BSPG VN-2010/1, comprising strongly compressed bones including a skull and mandible"; p. 15: "less than 50% of the skeleton"; p. 34: "The postcranial remains includes girdle elements (furcula, left and right coracoids, left and right scapulae), wing bones (left humerus, left ulna, left radius and incomplete left manus; incomplete right humerus), leg bones (incomplete femur and putative fibular fragment), and unidentified elements".
+- o'connor2026a, p. 2, Table 1: "Daiting (EMK002)"; "now part of the permanent collection of the Evolution Museum Knuthenborg in Bandholm, Denmark".
+- foth2026a, p. 733: "EMK002".
+- tischlinger2009a, p. 1: "The tip of the snout is missing"; p. 2: "a partial femur and a few scattered vertebrae, are also present"; p. 14: the feather structures are body plumage "from the area of the neck base or back" (translated).
+
+**Ruled out.**
+- *Vertebrae among the preserved bones.* Tischlinger (2009) reports a few, partly covered by rock. Kundrát and colleagues (2019), working from scans, list no vertebrae, and leave elements near the right humerus unidentified.
+
+**Open.** Whether those unidentified elements are vertebrae.
+
+## Where was the *Archaeopteryx albersdoerferi* holotype found?
+
+*2026-12-22*
+
+**Conclusion.** Near Daiting, in the Mörnsheim Formation, at a site that was not recorded. Tischlinger (2009) and Kundrát and colleagues (2019) both report a quarry near the village, and Tischlinger gives the finder and the exact site as unknown. The formation has support of its own in the chemistry of the slab. Tischlinger places the specimen in the moernsheimensis horizon, of Early Tithonian age. Governs `location` and `period` on *A. albersdoerferi* in [*Archaeopteryx*](../../../genera/A/Archaeopteryx.yml).
+
+**Evidence.**
+- tischlinger2009a, p. 1: "originates from the overlying *moernsheimensis*-horizon (Mörnsheim Formation, Hybonotum-Zone, Moernsheimensis-Subzone)"; p. 4: "The finder's name is not known, nor is the exact find site" (translated); p. 5: "a plattenkalk quarry near Daiting" (translated).
+- kundrát2019a, p. 4: "its alleged discovery in a quarry near Daiting"; p. 6, Locality and horizon: "Daiting (N 48º 47' 57.48"; E 10º 55' 08.15"), Donau-Ries District, Bavaria, Germany; Mörnsheim Formation Malm Zeta 3, Upper Jurassic"; p. 11: the "geochemical results thus support the premise that the Daiting specimen originally derived from the Mörnsheim Formation".
+
+**Ruled out.**
+- *The printed coordinates as the find site.* Kundrát and colleagues (2019) attach them to Daiting, describe the discovery there as alleged, and do not identify the quarry.
+- *Mühlheim.* Tischlinger (2009) reports the supposition, citing Wellnhofer (2009), and finds it unconfirmed.
+- *Middle late Kimmeridgian.* Paul (2024) gives this age for the species. The technical papers date the formation to the early Tithonian (see [Mörnsheim](../../stratigraphy/m/mörnsheim.md)).
+
+**Open.** The first report, Mäuser (1997), which Kundrát and colleagues cite for the discovery, was unavailable.
+
 ## Which synonym blocks are *Jurapteryx* and *Archaeopteryx recurva* placed under?
 
 *2026-12-07*
@@ -72,13 +127,23 @@
 
 ## References
 
+- `kundrát2019a`: Kundrát, M.; Nudds, J.; Kear, B. P.; Lü, J. C.; Ahlberg, P. E. (2019). The first specimen of Archaeopteryx from the Upper Jurassic Mörnsheim Formation of Germany. *Historical Biology* 31(1): 3-63. doi:10.1080/08912963.2018.1518443
+- `foth2025a`: Foth, C.; van de Kamp, T.; Tischlinger, H.; Kantelis, T.; Carney, R. M.; Zuber, M.; Hamann, E.; Wallaard, J. J. W.; Lenz, N.; Rauhut, O. W. M.; Frey, E. (2025). A new Archaeopteryx from the lower Tithonian Mörnsheim Formation at Mühlheim (Late Jurassic). *Fossil Record* 28(1): 17-43. doi:10.3897/fr.28.131671
+- `foth2026a`: Foth, C.; Rauhut, O. W. M. (2026). Considerations on the taxonomy of Late Jurassic Avialae (Theropoda) from the Solnhofen Archipelago. *Fossil Record* 29(2): 731-758. doi:10.3897/fr.29.200245
+- `o'connor2026a`: O'Connor, J.; Marugán-Lobón, J. (2026). Evaluating variation in Solnhofen avialans. *Biology Letters* 22(3): 20250601. doi:10.1098/rsbl.2025.0601
+- `tischlinger2009a`: Tischlinger, H. (2009). Der achte Archaeopteryx – das Daitinger Exemplar [The eighth Archaeopteryx – the Daiting specimen]. *Archaeopteryx* 27: 1-20.
 - `senter2007a`: Senter, P. (2007). A new look at the phylogeny of Coelurosauria (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 5(4): 429-463. doi:10.1017/S1477201907002143
 - `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
 - `wellnhofer1993a`: Wellnhofer, P. (1993). Das siebte Exemplar von Archaeopteryx aus den Solnhofener Schichten [The Seventh Specimen of Archaeopteryx from the Solnhofen Layers]. *Archaeopteryx* 11: 1-48.
 - `padian2004a`: Padian, K. (2004). Basal Avialae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 210-231. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0013
 - `wellnhofer1988a`: Wellnhofer, P. (1988). A new specimen of Archaeopteryx. *Science* 240(4860): 1790-1792. doi:10.1126/science.240.4860.1790
 - `elżanowski2001a`: Elżanowski, A. (2001). A new genus and species for the largest specimen of Archaeopteryx. *Acta Palaeontologica Polonica* 46(4): 519-532.
-- `foth2025a`: Foth, C.; van de Kamp, T.; Tischlinger, H.; Kantelis, T.; Carney, R. M.; Zuber, M.; Hamann, E.; Wallaard, J. J. W.; Lenz, N.; Rauhut, O. W. M.; Frey, E. (2025). A new Archaeopteryx from the lower Tithonian Mörnsheim Formation at Mühlheim (Late Jurassic). *Fossil Record* 28(1): 17-43. doi:10.3897/fr.28.131671
 - `dames1884a`: Dames, W. (1884). Ueber Archaeopteryx. *Palaeontologische Abhandlungen* 2(3): 119-196.
 - `niebuhr2014a`: Niebuhr, B.; Pürner, T. (2014). Plattenkalk und Frankendolomit – Lithostratigraphie der Weißjura-Gruppe der Frankenalb (außeralpiner Oberjura, Bayern) [Plattenkalk and Franconian dolomite: lithostratigraphy of the White Jura Group of the Franconian Alb (extra-Alpine Upper Jurassic, Bavaria)]. *Schriftenreihe der Deutschen Gesellschaft für Geowissenschaften* 83: 5-72. doi:10.1127/sdgg/83/2014/5
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
+
+## Other references
+
+- `mäuser1997a`: Mäuser, M. (1997). Der achte Archaeopteryx [The eighth Archaeopteryx]. *Fossilien* 14: 156-157.
+- `wellnhofer2009a`: Wellnhofer, P. (2009). Archaeopteryx: The Icon of Evolution. Verlag Dr. Friedrich Pfeil.
+- `paul2024a`: Paul, G. S. (2024). The Princeton Field Guide to Dinosaurs (3rd ed.). Princeton University Press.

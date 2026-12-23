@@ -8,7 +8,15 @@ dispute:
     among the basal deinonychosaurs, close to the anchiornithids and
     troodontids (Xu and colleagues, 2011; Godefroit and colleagues, 2013;
     Hartman and colleagues, 2019). It is placed at Avialae following the
-    prevailing recent view.
+    prevailing recent view. The number of species is also contested. Kundrát and
+    colleagues (2019) name A. albersdoerferi for the Daiting specimen, which they
+    find distinct from A. lithographica. Foth and colleagues (2025) suggest that
+    some of its diagnostic characters may be artifacts of compression. Foth and
+    Rauhut (2026) consider more than one species likely, but list the specimen as
+    Archaeopteryx sp. and group it in different analyses with specimens that could
+    take the names A. siemensii or A. grandis. O'Connor and colleagues (2026) find
+    all the Solnhofen avialans consistent with a single taxon along a growth
+    curve, without examining species-level taxonomy.
 pronunciation:
   phonetic: AHR-kee-OP-ter-iks
   ipa: /ˌɑːrkiːˈɒptərɪks/
@@ -136,6 +144,74 @@ species:
           the London specimen of A. lithographica. Foth and Rauhut (2026) place
           it within Archaeopteryx but leave species-level taxonomy unresolved.
     erected_in: meyer1861a
+  - name: Archaeopteryx albersdoerferi
+    etymology: Honors Raimund Albersdörfer, who secured the specimen for science.
+    pronunciation:
+      phonetic: AL-berz-dur-fer-ie
+    status: disputed
+    type_species: false
+    period:
+      name:
+        - Late Jurassic
+      stage:
+        - Tithonian
+    location:
+      country: DE
+      region: DE-BY
+      locality: Daiting
+      formation: Mörnsheim
+      notes: The specimen was reportedly found in a quarry near Daiting around 1990.
+        Tischlinger (2009) gives the finder and the exact site as unknown. Kundrát
+        and colleagues (2019) support the formation with the chemistry of the slab.
+    type_specimen:
+      specimen_id:
+        - EMK 002
+      specimen_type: holotype
+      institution: EMK
+      nickname: Daiting specimen
+      former_ids:
+        - from_id: SNSB-BSPG VN-2010/1
+          to_id: EMK 002
+          from_institution: BSPG
+          to_institution: EMK
+          reason: rehoused
+          source: o'connor2026a
+      material: Front half of a strongly compressed skeleton, comprising the skull
+        and lower jaws with teeth, lacking the tip of the snout; the furcula, both
+        coracoids and both scapulae; the left humerus, ulna and radius and an
+        incomplete left hand; an incomplete right humerus; the upper end of the
+        right femur; and a possible fragment of the fibula. Probable feather
+        remains are preserved near the base of the neck.
+      completeness: partial
+    size:
+      weight_kg:
+        min: 0.15
+        max: 0.15
+    diagnostic_features:
+      - Nasal process of the maxilla at an angle of more than 50 degrees to the
+        bone's lower margin.
+      - Antorbital fenestra, and the combined maxillary and premaxillary fenestrae,
+        both higher than wide.
+      - Anterior process of the lacrimal slightly longer than the posterior process.
+      - Pneumatic recess at the anterior end of the jugal.
+      - Postorbital bar incomplete.
+      - Quadratojugal Y-shaped, with a reduced dorsal process and an expanded
+        posterior process.
+      - Quadrate with an incompletely two-lobed dorsal head, a massive vertical rim
+        on its lateral side, and an enlarged medial condyle separated from the
+        lateral condyle by a shallow depression.
+      - Maxillary and pterygoid processes of the palatine of equal length.
+      - Maxillary tooth crowns asymmetrical at the front of the row and symmetrical
+        at the back.
+      - Teeth compressed from side to side.
+      - Coracoid with a lateral process half as long as the bone is wide at its
+        middle.
+      - Biceps ridge of the coracoid not projecting beyond the dorsal margin.
+      - Humeral shaft strongly angled dorsally, rather than bent, along the
+        deltopectoral portion.
+      - Postaxial distal carpal fused with the second metacarpal.
+      - Semilunate carpal fused with the first and second metacarpals.
+    erected_in: kundrát2019a
 notable_specimens:
   - nickname: "Thermopolis specimen"
     specimen_id: [WDC CSG 100]
@@ -176,6 +252,18 @@ notable_specimens:
     references: [wellnhofer1993a]
 references:
   - id: meyer1861a
+  - id: kundrát2019a
+    notes: Named A. albersdoerferi. Source of its diagnosis and of the nickname of its
+      holotype, the Daiting specimen.
+  - id: tischlinger2009a
+    notes: First detailed description of the Daiting specimen, as Archaeopteryx sp.
+      Reports probable feather remains near the base of the neck.
+  - id: foth2025a
+    notes: Suggests that some diagnostic characters of A. albersdoerferi may be
+      artifacts of compression.
+  - id: paul2024a
+    notes: Source of the body mass estimate for A. albersdoerferi, which it places in
+      Archaeopteryx or an unnamed genus.
   - id: dames1884a
   - id: wellnhofer1993a
   - id: elżanowski2001a
@@ -205,10 +293,12 @@ references:
       convincingly distinct from the London specimen.
   - id: foth2026a
     notes: Source of the revised generic diagnosis; its specimen-based phylogeny
-      recovers the Solnhofen specimen within Archaeopteryx.
+      recovers the Solnhofen specimen within Archaeopteryx. Lists the Daiting
+      specimen as Archaeopteryx sp.
   - id: o'connor2026a
     notes: Morphometrics of all 15 Solnhofen avialans suggest a single taxon along
-      a growth curve, referring the Haarlem specimen and Alcmonavis to Archaeopteryx.
+      a growth curve, including the Haarlem specimen and Alcmonavis. Source of the
+      Daiting specimen's current number.
   - id: howgate1984a
     notes: Named Archaeopteryx recurva for the Eichstätt specimen.
   - id: howgate1985a
