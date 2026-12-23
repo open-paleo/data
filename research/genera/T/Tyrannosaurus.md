@@ -1,5 +1,22 @@
 # *Tyrannosaurus*
 
+## Where in the Kettle Top section do Lucas and colleagues (2025) place the *T. mcraeensis* holotype?
+
+*2026-12-23*
+
+**Conclusion.** In unit 17, a red mudstone about 47.5 m up their section, directly below the burrowed sandstone of unit 18. Amato and colleagues (2026) place the site at about 47 m in their own section, in the same mudstone, within 1.5 m of the tuff they date to 69.422 ± 0.032 Ma. The two placements agree, so the date applies to the skeleton's horizon. Lucas and colleagues give the dinosaurs of the lower Hall Lake a latest Campanian to earliest Maastrichtian age, after Dalman and colleagues (2024) and dates published before that tuff was found. That is the age Amato and colleagues reject, so the stage doesn't change. This answers the point left open in the entry on the holotype's age. Governs `period.stage: [Maastrichtian]` on [*Tyrannosaurus mcraeensis*](../../../genera/T/Tyrannosaurus.yml), unchanged.
+
+**Evidence.**
+- lucas2025a, p. 101, Fig. 85: the label "*Tyrannosaurus* fossil" at unit 17 of the Kettle Top section.
+- lucas2025a, p. 105: "suggest the lower Hall Lake Formation vertebrate assemblage is older, of latest Campanian to earliest Maastrichtian age".
+- amato2026a, p. 3, Fig. 3 caption: Lucas and colleagues (2025) "relocated it to 1 m below the burrowed sandstone (their bed 17), which agrees with our estimated location of the fossil".
+- amato2026a, p. 4: "That age was based on miscorrelation of the fossil site with tuff-bearing strata elsewhere."
+
+**Ruled out.**
+- *Campanian, after Lucas and colleagues (2025).* They follow Dalman and colleagues (2024), whose correlation Amato and colleagues (2026) correct.
+
+**Open.** Nothing.
+
 ## Is *Tyrannosaurus mcraeensis* a valid species?
 
 *2026-12-23*
@@ -102,11 +119,12 @@
 
 ## References
 
+- `lucas2025a`: Lucas, S. G.; Nelson, W. J.; Krainer, K.; Barrick, J. E.; Amato, J. M.; Elrick, S. D.; Vachard, D. (2025). Geology of the Fra Cristobal Mountains, New Mexico. *New Mexico Museum of Natural History and Science Bulletin* 98: 1-163.
+- `amato2026a`: Amato, J. M.; Schantz, E. E.; Lawton, T. F.; Crowley, J. L. (2026). High-precision U–Pb zircon geochronology establishes a mid-Maastrichtian age for the Hall Lake tyrannosaur of southern New Mexico. *Geology*. doi:10.1130/G55105.1
 - `dalman2024a`: Dalman, S. G.; Loewen, M. A.; Pyron, R. A.; Jasinski, S. E.; Malinzak, D. E.; Lucas, S. G.; Fiorillo, A. R.; Currie, P. J.; Longrich, N. R. (2024). A giant tyrannosaur from the Campanian–Maastrichtian of southern North America and the evolution of tyrannosaurid gigantism. *Scientific Reports* 14(1): 22124. doi:10.1038/s41598-023-47011-0
 - `voris2025a`: Voris, J. T.; Zelenitsky, D. K.; Kobayashi, Y.; Modesto, S. P.; Therrien, F.; Tsutsumi, H.; Chinzorig, T.; Tsogtbaatar, K. (2025). A new Mongolian tyrannosauroid and the evolution of Eutyrannosauria. *Nature* 642(8069): 973-979. doi:10.1038/s41586-025-08964-6
 - `sancarlo2026a`: Sancarlo, F.; Paul, G. S. (2026). The taxonomics of the lithe basal eutyrannosaur genera and species of late Maastrichtian western North America. *ZooNova* 54: 1-65. doi:10.5281/zenodo.22944014
 - `paul2025b`: Paul, G. S. (2025). A presentation of the current data on the exceptionally diverse non-tyrannosaurid eutyrannosaur and Tyrannosaurini genera and species of western North America during the end Cretaceous North American interchange. *Mesozoic* 2(2): 85-138. doi:10.11646/mesozoic.2.2.1
-- `amato2026a`: Amato, J. M.; Schantz, E. E.; Lawton, T. F.; Crowley, J. L. (2026). High-precision U–Pb zircon geochronology establishes a mid-Maastrichtian age for the Hall Lake tyrannosaur of southern New Mexico. *Geology*. doi:10.1130/G55105.1
 - `gillette1986a`: Gillette, D. D.; Wolberg, D. L.; Hunt, A. P. (1986). Tyrannosaurus rex from the McRae Formation (Lancian, Upper Cretaceous), Elephant Butte Reservoir, Sierra County, New Mexico. In *Truth or Consequences Region (Clemons, R. E.; King, W. E.; Mack, G. H.; Zidek, J., eds.)*, pp. 235-238. *New Mexico Geological Society Guidebook* 37. doi:10.56577/FFC-37.235
 - `dalman2021b`: Dalman, S. G.; Lucas, S. G.; Jasinski, S. E.; Longrich, N. R. (2021). Sierraceratops turneri, a new chasmosaurine ceratopsid from the Hall Lake Formation (Upper Cretaceous) of south-central New Mexico. *Cretaceous Research* 130. doi:10.1016/j.cretres.2021.105034
 - `osborn1905a`: Osborn, H. F. (1905). Tyrannosaurus and other Cretaceous carnivorous dinosaurs. *Bulletin of the American Museum of Natural History* 21(14): 259-265. doi:10.5281/zenodo.814935
@@ -117,4 +135,3 @@
 ## Other references
 
 - `lucas2019a`: Lucas, S. G.; Nelson, W. J.; Krainer, K.; Elrick, S. D. (2019). The Cretaceous System in central Sierra County, New Mexico. *New Mexico Geology* 41(1): 3-39. doi:10.58799/NMG-v41n1.3
-- `lucas2025a`: Lucas, S. G.; Nelson, W. J.; Krainer, K.; Barrick, J. E.; Amato, J. M.; Elrick, S. D.; Vachard, D. (2025). Geology of the Fra Cristobal Mountains, New Mexico. *New Mexico Museum of Natural History and Science Bulletin* 98: 1-163.
