@@ -30,12 +30,14 @@ These rules cover when a genus or species is added or revised, and how we work o
 
 ## Adding a new taxon
 
-A validly published new genus or species is added on its own merits, however recently it was named, when both of these hold:
+A validly published genus or species is added with the `status` its verdicts support (see [Status](#status)), however recently it was named. A nomen dubium call or a dispute over its validity decides its status, and is no reason to leave it out. For example, *Labocania aguillonae* is recorded as a nomen dubium and *Lambeosaurus clavinitialis* as disputed. A name that the weight of opinion sinks goes in the senior taxon's `synonyms` instead.
 
-- **The material is adequate, not fragmentary.** A reasonably complete or otherwise diagnosable specimen qualifies. An isolated tooth, a single indeterminate element or a scrappy holotype doesn't, and such a taxon is held until better material or corroboration appears.
-- **It isn't already contested.** If the describing paper has drawn a published rebuttal, such as a nomen dubium call or an argument that the taxon is a synonym, a juvenile or a misidentified specimen of a known form, the taxon is held until that dispute resolves.
+A taxon is held in two cases:
 
-Recency is never a reason to wait: a well-founded new species on a good specimen is included even if it was described this year. Not yet having its paper is no reason to wait either.
+- **Its material is inadequate, and only its own authors have assessed it.** Inadequate material is an isolated tooth, a single indeterminate element, a scrappy holotype, or a type specimen that may mix several animals. With no independent verdict, the taxon would be recorded as `valid` on its authors' word alone. It is held until other workers assess it or better material appears. Once assessed, it is added however poor its material.
+- **Adding it would adopt a revision that hasn't been accepted.** It then follows [Revisions](#revisions). For example, adding *Allosaurus anax* would mean treating *Saurophaganax* as a nomen dubium.
+
+Not yet having its paper is no reason to leave a taxon out of the intake list.
 
 ## Revisions
 
@@ -55,12 +57,14 @@ The `status` of a genus or species is one of `valid`, `disputed`, `nomen dubium`
   - A describing paper that names the taxon and diagnoses it gives no verdict beyond that. The taxon is valid until a later paper contests it.
 - **Disputed.** Published work has no consensus on the taxon's own validity.
   - A disagreement over placement, age, monophyly or referred material doesn't make a taxon disputed.
-  - A single reassessment that no later work has adopted doesn't either.
+  - A single reassessment that no later work has adopted doesn't either, when other work has assessed the taxon and treated it as valid.
 - **Nomen dubium.** The name was validly published, but its type material can't diagnose it. The record stays in `genera/`, with no `diagnostic_features`.
   - Example: [*Ostafrikasaurus*](../genera/O/Ostafrikasaurus.yml), a nomen dubium at Theropoda incertae sedis.
 - **Nomen nudum.** The name never met the requirements of the zoological code for publication.
 
 `status` follows the weight of opinion. A taxon most workers treat as valid stays `valid` despite a dissenting minority, and a nomen dubium stays one despite a lone defense. When the question is whether two names are one taxon, the senior name stays `valid`, since it survives either way, and only the junior is `disputed`.
+
+When only one independent paper has assessed a taxon, and no later paper answers it, that paper's verdict decides the `status`. Once other work has assessed the taxon and treated it as valid, a lone reassessment doesn't change it.
 
 Two outcomes produce no record of their own:
 

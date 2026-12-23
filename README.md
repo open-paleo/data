@@ -57,11 +57,14 @@ tree rather than a dynamic opinion-based system, we are deliberately
 conservative about adopting taxonomic *revisions* — reclassifications,
 synonymizations, splits, and recombinations are not reflected until
 there is broad consensus in the paleontological community. Newly
-described taxa are different: a validly named new genus or species on
-adequate, uncontested material is added on its own merits, even if
-recent. This keeps the dataset stable and reliable for downstream
-consumers — lagging the cutting edge on contested rearrangements by a
-few years, while still recording genuinely new animals promptly. See
+described taxa are different: a validly named new genus or species is
+added even if recent, with a status that records whether it is valid,
+disputed or a nomen dubium. It is held only when its material is poor
+and nobody but its authors has assessed it, or when adding it would
+adopt a revision that hasn't been accepted. This keeps the dataset
+stable and reliable for downstream consumers — lagging the cutting edge
+on contested rearrangements by a few years, while still recording
+genuinely new animals promptly. See
 [rules/taxa.md](rules/taxa.md#adding-a-new-taxon)
 for the full policy.
 
