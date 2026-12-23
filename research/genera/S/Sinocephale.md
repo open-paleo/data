@@ -1,5 +1,25 @@
 # *Sinocephale*
 
+## Does any source date the *Sinocephale bexelli* holotype to a stage?
+
+*2026-12-23*
+
+**Conclusion.** Supersedes the 2026-08-05 entry: no stage. Evans and colleagues (2021) give the red beds at Tsondolein-Khuduk as Late Cretaceous, "post ~92 Ma", and write that "more precise locality data are needed" to date them. The 92 Ma is a lower limit from basalts below the Ulansuhai Formation, which they take from Kobayashi and Lü (2003), and a limit adds no stage. The upper limit of the earlier entry was our inference from "below the Bayan Mandahu fossil horizon". The beds at Bayan Mandahu are a separate unit ([Bayan Mandahu](../../stratigraphy/b/bayan-mandahu.md)), and Evans and colleagues offer the correlation with them as a hypothesis. Governs `period.name: [Late Cretaceous]` and the absence of `period.stage` on [*Sinocephale bexelli*](../../../genera/S/Sinocephale.yml).
+
+**Evidence.**
+- evans2021a, p. 986, Locality and horizon: the red sediments "likely belong to the Ulansuhai Formation and are constrained by radiometric dates to the Late Cretaceous, post ~92 Ma".
+- evans2021a, p. 989, Discussion: "one could hypothesise a correlation with the red beds exposed at Bayan Mandahu (Ulansuhai Formation)"; "more precise locality data are needed to determine the age of the Tsondolein-Khuduk sediments".
+- evans2021a, p. 989, Discussion: "consistent with Lucas and Estep's (1998) suggestion that the fossil assemblage that includes Sinocephale bexelli is similar in age to either Baynshirenian or Barungoyotian (i.e., Santonian–Campanian)".
+- lucas1998a, p. 9: "*Microceratops* is present in the Minhe Formation of Gansu and Nei Mongol"; p. 10: "Baynshirenian could range in age from Turonian to early Campanian".
+- kobayashi2003b, p. 236: the Ulansuhai Formation "is at least younger than 92 Ma", from dates on basalts of the Suhongtu Formation.
+
+**Ruled out.**
+- *Turonian to Santonian.* The range runs from the 92 Ma limit up to a Campanian horizon at Bayan Mandahu. The first is a limit, and the second rests on a correlation that Evans and colleagues give as a hypothesis and on a position they give as "likely".
+- *Santonian–Campanian.* Evans and colleagues credit it to Lucas and Estep (1998). Lucas and Estep list the *Microceratops* localities of Nei Mongol with the Baynshirenian and calibrate that only as a range it "could" span, so the original does not give the assemblage that age.
+- *Campanian, from the formation.* The [Ulansuhai](../../stratigraphy/u/ulansuhai.md) takes its one stage from the beds at Bayan Tal. Evans and colleagues date this horizon, to the epoch, so the horizon's age is used and not the unit's range.
+
+**Open.** Relocating Bohlin's site would allow the beds to be dated.
+
 ## Is the position or validity of *Sinocephale* disputed?
 
 *2026-10-22*
@@ -50,6 +70,8 @@
 ## References
 
 - `evans2021a`: Evans, D. C.; Brown, C. M.; You, H.; Campione, N. E. (2021). Description and revised diagnosis of Asia's first recorded pachycephalosaurid, Sinocephale bexelli gen. nov., from the Upper Cretaceous of Inner Mongolia, China. *Canadian Journal of Earth Sciences* 58(10): 981-992. doi:10.1139/cjes-2020-0190
+- `lucas1998a`: Lucas, S. G.; Estep, J. W. (1998). Vertebrate biostratigraphy and biochronology of the Cretaceous of China. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 1-20. *New Mexico Museum of Natural History and Science Bulletin* 14.
+- `kobayashi2003b`: Kobayashi, Y.; Lü, J. (2003). A new ornithomimid dinosaur with gregarious habits from the Late Cretaceous of China. *Acta Palaeontologica Polonica* 48(2): 235-259. doi:10.5281/zenodo.13315375
 - `sullivan2006a`: Sullivan, R. M. (2006). A taxonomic review of the Pachycephalosauridae (Dinosauria: Ornithischia). In *Late Cretaceous Vertebrates from the Western Interior*, pp. 348-365. *New Mexico Museum of Natural History and Science Bulletin* 35.
 - `kuhn1964a`: Kuhn, O. (1964). Ornithischia (Supplementum I). *Fossilium Catalogus I: Animalia* 105.
 - `bohlin1953a`: Bohlin, B. (1953). VI. Vertebrate Palaeontology 6. Fossil reptiles from Mongolia and Kansu. *Reports from the Scientific Expedition to the North-western Provinces of China under Leadership of Dr. Sven Hedin. The Sino-Swedish Expedition Publication* 37: 1-113.

@@ -1,5 +1,24 @@
 # *Microceratus*
 
+## Does any source date the *Microceratus gobiensis* holotype to a stage?
+
+*2026-12-23*
+
+**Conclusion.** Supersedes the stage in the 2026-09-30 entry; its formation, region and locality stand. No stage. The "Santonian–Campanian" there is a gloss by Evans and colleagues (2021) on a suggestion they credit to Lucas and Estep (1998). Lucas and Estep list the *Microceratops* localities of Nei Mongol with the Baynshirenian and calibrate that only as a range it "could" span, and Evans and colleagues write that "more precise locality data are needed" to date the beds. The species carries the epoch alone, from their "Late Cretaceous, post ~92 Ma". Governs `period.name: [Late Cretaceous]`, the absence of `period.stage` and `location.notes` on [*Microceratus gobiensis*](../../../genera/M/Microceratus.yml).
+
+**Evidence.**
+- evans2021a, p. 986: the red sediments "likely belong to the Ulansuhai Formation and are constrained by radiometric dates to the Late Cretaceous, post ~92 Ma".
+- evans2021a, p. 989: "consistent with Lucas and Estep's (1998) suggestion that the fossil assemblage that includes Sinocephale bexelli is similar in age to either Baynshirenian or Barungoyotian (i.e., Santonian–Campanian), based on "Microceratops""; "more precise locality data are needed to determine the age of the Tsondolein-Khuduk sediments".
+- lucas1998a, p. 9: "In China, *Microceratops* is present in the Minhe Formation of Gansu and Nei Mongol"; "*Protoceratops* also is present at the Gansu-Nei Mongol *Microceratops* localities … and may also be characteristic of the Baynshirenian in China, though it also is present in the younger Barungoyotian strata of Mongolia".
+- lucas1998a, p. 10: "Baynshirenian could range in age from Turonian to early Campanian".
+- kobayashi2003b, p. 236: the Ulansuhai Formation "is at least younger than 92 Ma", from dates on basalts of the Suhongtu Formation.
+
+**Ruled out.**
+- *Santonian–Campanian.* A relayed age that the original does not give, as above.
+- *Campanian, from the formation.* The [Ulansuhai](../../stratigraphy/u/ulansuhai.md) takes its one stage from the beds at Bayan Tal. Evans and colleagues date this horizon, to the epoch, so the horizon's age is used and not the unit's range.
+
+**Open.** Relocating Bohlin's site would allow the beds to be dated.
+
 ## Is the status of *Microceratus* in dispute?
 
 *2026-10-16*
@@ -35,9 +54,11 @@
 
 ## References
 
+- `evans2021a`: Evans, D. C.; Brown, C. M.; You, H.; Campione, N. E. (2021). Description and revised diagnosis of Asia's first recorded pachycephalosaurid, Sinocephale bexelli gen. nov., from the Upper Cretaceous of Inner Mongolia, China. *Canadian Journal of Earth Sciences* 58(10): 981-992. doi:10.1139/cjes-2020-0190
+- `lucas1998a`: Lucas, S. G.; Estep, J. W. (1998). Vertebrate biostratigraphy and biochronology of the Cretaceous of China. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 1-20. *New Mexico Museum of Natural History and Science Bulletin* 14.
+- `kobayashi2003b`: Kobayashi, Y.; Lü, J. (2003). A new ornithomimid dinosaur with gregarious habits from the Late Cretaceous of China. *Acta Palaeontologica Polonica* 48(2): 235-259. doi:10.5281/zenodo.13315375
 - `sereno2000a`: Sereno, P. C. (2000). The fossil record, systematics and evolution of pachycephalosaurs and ceratopsians from Asia. In *The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)*, pp. 480-516. Cambridge University Press, Cambridge.
 - `mateus2008a`: Mateus, O. (2008). Two ornithischian dinosaurs renamed: Microceratops Bohlin 1953 and Diceratops Lull 1905. *Journal of Paleontology* 82(2): 423-423. doi:10.1666/07-069.1
 - `makovicky2006a`: Makovicky, P. J.; Norell, M. A. (2006). Yamaceratops dorngobiensis, a New Primitive Ceratopsian (Dinosauria: Ornithischia) from the Cretaceous of Mongolia. *American Museum Novitates* 3530: 1-42. doi:10.1206/0003-0082(2006)3530[1:ydanpc]2.0.co;2
 - `bohlin1953a`: Bohlin, B. (1953). VI. Vertebrate Palaeontology 6. Fossil reptiles from Mongolia and Kansu. *Reports from the Scientific Expedition to the North-western Provinces of China under Leadership of Dr. Sven Hedin. The Sino-Swedish Expedition Publication* 37: 1-113.
-- `evans2021a`: Evans, D. C.; Brown, C. M.; You, H.; Campione, N. E. (2021). Description and revised diagnosis of Asia's first recorded pachycephalosaurid, Sinocephale bexelli gen. nov., from the Upper Cretaceous of Inner Mongolia, China. *Canadian Journal of Earth Sciences* 58(10): 981-992. doi:10.1139/cjes-2020-0190
 - `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
