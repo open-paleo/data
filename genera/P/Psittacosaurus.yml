@@ -1,5 +1,20 @@
 genus: Psittacosaurus
 parent: Ceratopsia
+dispute:
+  summary: Sereno and colleagues (2007) named P. major from the lower Yixian
+    Formation, which also yielded P. lujiatunensis. You and colleagues (2008)
+    support it with a second skull, and Sereno (2010) keeps the two species
+    apart but calls for more material to verify the distinction. Erickson and
+    colleagues (2009) read the large specimens of P. major as extending the
+    growth trends of P. lujiatunensis and include them in their sample of that
+    species. Hedrick and Dodson (2013) sink P. major into P. lujiatunensis,
+    attributing its features to crushing, growth and individual variation, and
+    Fonseca and colleagues (2024) and Loewen and colleagues (2024) also include
+    it there. Napoli and colleagues (2019) find that argument inconclusive and
+    regard P. major as valid, because the two are not sister species in their
+    analysis. Ishikawa and colleagues (2025) do not recover them as sister
+    species either, though they treat the diagnostic characters of both as
+    invalid.
 etymology: From Greek psittakos (parrot) and sauros (lizard); meaning "parrot
   lizard", in reference to the deep, edentulous, parrot-like rostrum formed by the premaxillae and the
   unpaired rostral bone.
@@ -492,6 +507,56 @@ species:
         it was accessioned, and that fragments of the skull and jaws and all of
         the teeth were lost.
     erected_in: xu1997a
+  - name: Psittacosaurus major
+    etymology: From Latin major ("greater").
+    pronunciation:
+      phonetic: MAY-jor
+    status: disputed
+    type_species: false
+    period:
+      stage:
+        - Barremian
+      name:
+        - Early Cretaceous
+    location:
+      country: CN
+      region: CN-LN
+      formation: Yixian
+      member: Lujiatun
+      locality: Lujiatun, near Beipiao
+    type_specimen:
+      specimen_id:
+        - LH PV1
+      specimen_type: holotype
+      institution: LH
+      material: Articulated skull and nearly complete skeleton. The skull lacks the
+        right palpebral, most of the left palpebral, and parts of the right
+        postorbital and squamosal. The skeleton lacks the left pubis, the right
+        radius and parts of the right manus, the left tibia and fibula, and parts
+        of the left pes.
+      completeness: partial
+    size:
+      weight_kg:
+        min: 14.1
+        max: 14.1
+    diagnostic_features:
+      - Nasals very narrow, and frontals very narrow between the orbits, each only
+        about as wide as the rostral bone at the tip of the beak.
+      - Laterotemporal fenestra, the opening behind the orbit, tall and nearly
+        triangular, with a lower edge only about 25% as long as the opening is
+        high.
+      - Front branch of the jugal convex, as best seen from above.
+      - Basipterygoid processes of the braincase elongate, about as long as the
+        body of the basisphenoid.
+      - Dentary flange greatly enlarged, with a front corner about 30% as deep as
+        the dentary ramus and only a short gap between the flange and the
+        predentary.
+      - Seven sacral vertebrae, through the addition of one dorsosacral.
+      - Unique combination of a preorbital snout 33% of skull length, a
+        pyramidal jugal horn that projects downward and outward, a closed external
+        mandibular fenestra, and an angular deeper than the surangular.
+    erected_in: sereno2007b
+    described_in: sereno2010a
 references:
   - id: osborn1923b
     notes: Erects Psittacosaurus mongoliensis on AMNH 6254 (Ashile Formation); also
@@ -528,7 +593,8 @@ references:
       Formation of Nei Mongol.
   - id: napoli2019a
     notes: Erects Psittacosaurus amitabha on holotype IGM 100/1132 from the
-      Andakhuduk Formation of central Mongolia.
+      Andakhuduk Formation of central Mongolia; also regards P. major as valid,
+      finding no specimen of it sister to one of P. lujiatunensis.
   - id: leshchinskiy2000a
     notes: Paper in which the name Psittacosaurus sibiricus first validly
       appeared; the species is credited within it to Voronkevich and Averianov.
@@ -570,3 +636,19 @@ references:
   - id: you2018a
     notes: Places the P. mazongshanensis type in the Suanjingzi Basin of Inner
       Mongolia, outside the Mazongshan Dinosaur Fauna.
+  - id: sereno2007b
+    notes: Erects Psittacosaurus major on holotype LH PV1 from the lower Yixian
+      Formation near Beipiao, Liaoning, and estimates its body mass by adding 2 kg
+      to that of P. mongoliensis.
+  - id: you2008b
+    notes: Describes a second skull of Psittacosaurus major, CAGS-IG-VD-004, from
+      the Lujiatun beds, and supports the species.
+  - id: erickson2009a
+    notes: Includes the holotype and a referred skeleton of P. major in a growth
+      study of P. lujiatunensis, reading their large size and deep dentary flanges
+      as the end of its growth trends.
+  - id: fonseca2024a
+    notes: Includes P. major in P. lujiatunensis, noting that the synonymy is not
+      universally accepted.
+  - id: loewen2024a
+    notes: Lists the holotype of P. major among specimens of P. lujiatunensis.
