@@ -22,6 +22,16 @@ diagnostic_features:
     posteroventrally
   - Inflection in atlas-axis complex brings vertebral column under back of skull
     more markedly than in Yangchuanosaurus
+dispute:
+  summary: >
+    The genus of Sinraptor hepingensis is disputed. Currie and Zhao (1993) moved
+    the species from Yangchuanosaurus to Sinraptor, and Carrano and colleagues
+    (2012) and Zou and colleagues (2025) recover it closer to Sinraptor dongi
+    than to Yangchuanosaurus shangyouensis. Li and colleagues (2009) refer
+    S. dongi and the species to separate genera, and Rauhut and colleagues (2024)
+    recover it as the closest relative of Y. shangyouensis. Dai and colleagues
+    (2026) keep the name Yangchuanosaurus hepingensis but recover it in
+    Metriacanthosaurinae with Sinraptor, apart from Y. shangyouensis.
 appearance:
   integument: scaled
   evidence: inferred
@@ -70,13 +80,77 @@ species:
         limbs and part of the tail
       completeness: complete
     erected_in: currie1993c
+  - name: Sinraptor hepingensis
+    etymology: Named after Heping, the township in Zigong, Sichuan, that yielded the
+      type specimen.
+    pronunciation:
+      phonetic: huh-PING-EN-sis
+    status: valid
+    type_species: false
+    period:
+      name:
+        - Middle Jurassic
+        - Late Jurassic
+      stage:
+        - Bajocian
+        - Bathonian
+        - Callovian
+        - Oxfordian
+      resolution: unit
+    location:
+      country: CN
+      locality: Tianwan Village, Heping, Zigong
+      region: CN-SC
+      formation: Shaximiao
+      part: upper
+    size:
+      length_m:
+        min: 8.0
+        max: 8.5
+      skull_length_m:
+        min: 1.04
+        max: 1.04
+    diagnostic_features:
+      - Premaxilla relatively high (lower and longer in the type species)
+      - Fewer pneumatic openings in the antorbital fossa
+      - Process of the postorbital that meets the squamosal more widely exposed in
+        side view
+      - Relatively short subtemporal bar
+      - Maxillary fenestra completely closed
+    type_specimen:
+      specimen_id: [ ZDM 0024 ]
+      specimen_type: holotype
+      institution: ZG
+      material: Nearly complete skeleton with complete skull and lower jaws, 9
+        cervical, 14 dorsal, 5 sacral and 35 caudal vertebrae, dorsal ribs, both
+        scapulae and coracoids, both sides of the pelvis, and the left femur
+      completeness: complete
+    erected_in: gao1992a
+    erected_as: Yangchuanosaurus hepingensis
 references:
   - id: currie1993c
+    notes: Named the genus and moved Yangchuanosaurus hepingensis into it.
+  - id: gao1992a
+  - id: peng2005a
+    notes: Lists the bones of the S. hepingensis holotype, and gives its length as
+      8.5 m, as Yangchuanosaurus hepingensis.
+  - id: zhao2008a
+    notes: Source of the diagnosis of S. hepingensis against S. dongi.
+  - id: li2009b
+    notes: Refers S. dongi and Yangchuanosaurus hepingensis to separate genera, on
+      differences in the skull, ilium and vertebrae.
   - id: jones2026c
     notes: Source of the hip height estimate.
   - id: carrano2012a
-    notes: Assigned Sinraptor to Metriacanthosaurinae.
+    notes: Assigned Sinraptor to Metriacanthosaurinae, with S. dongi and
+      S. hepingensis as its species.
   - id: rauhut2024a
-    notes: New Kyrgyzstan theropod description supporting Sinraptor's Metriacanthosaurinae placement.
+    notes: New Kyrgyzstan theropod description supporting Sinraptor's
+      Metriacanthosaurinae placement. Recovers S. hepingensis with
+      Yangchuanosaurus shangyouensis.
   - id: zou2025a
-    notes: Recovered Sinraptor on the Yangchuanosaurus branch, outside Metriacanthosaurinae.
+    notes: Recovers S. dongi and S. hepingensis as closest relatives, in a group with
+      Siamotyrannus, Metriacanthosaurus and Alpkarakush.
+  - id: dai2026a
+    notes: Recovers S. hepingensis, as Yangchuanosaurus hepingensis, in
+      Metriacanthosaurinae with Sinraptor.
