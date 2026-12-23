@@ -1,5 +1,48 @@
 # *Cionodon*
 
+## Is *C. kysylkumensis* valid, and which genus does it belong in?
+
+*2026-12-22*
+
+**Conclusion.** A nomen dubium, kept in *Cionodon*, the genus it was named in. Riabinin (1931) named it with a query on the genus, because the bones were older than *C. arctatus* and far from North America. Rozhdestvensky (1977) marks it as doubtful, and Weishampel and Horner (1990), Olshevsky (1991), Horner and colleagues (2004) and Sues and Averianov (2009) list it as a nomen dubium. Nessov (1995) is the one author read who argues for using the name: he chose a lectotype and moved the species to *Bactrosaurus*, relying also on a maxilla, teeth and larger vertebrae from higher levels. The authors who refer the name to another species don't agree on which one, so it is a synonym of none. The epithet is *kysylkumensis*, to agree with the masculine *Cionodon*. No paper read states a pronunciation; the recorded one follows the spelling rules and our judgment of how English speakers read "Kyzylkum". Governs `status: nomen dubium`, `erected_in: riabinin1931b`, `pronunciation`, the absent `diagnostic_features` and the `synonyms` on *Cionodon kysylkumensis* in [*Cionodon*](../../../genera/C/Cionodon.yml).
+
+**Evidence.**
+- riabinin1931b, p. 118: "a new specific name is proposed for them, resp. *Cionodon* (?) *kysylkumense* n. sp. after the name of their finding place in the Kysyl-Kum Desert."
+- rozhdestvensky1977a, p. 113, table 1: "*Thespesius* (=*Cionodon*) *kysylkumense*", with the mark for a doubtful species.
+- weishampel1990c, p. 558, Table 26.1, under "*Nomina dubia*": "*Cionodon kysylkumensis* Riabinin, 1931b".
+- olshevsky1991a, p. 173, under *Tanius sinensis*: "= *Cionodon kysylkumensis* Riabinin, 1931 [*nomen dubium*]".
+- nessov1995a, p. 47 (translated): "Here this vertebra is designated the lectotype of the species"; p. 48: "naming this species *B. kysylkumensis* (Riab.) rather than *Thespesius kysylkumensis* (Riab.) (Steel, 1969)".
+- horner2004a, p. 442, Table 20.1, under "*Nomina dubia*": "*Cionodon kysylkumensis* Riabinin, 1931b".
+- sues2009a, p. 2550, under *Levnesovia transoxiana*: "Cionodon(?) kysylkumense [nomen dubium]: Riabinin 1931, p. 116."
+
+**Ruled out.**
+- *A species of Bactrosaurus.* Nessov (1995) moves it there. Head (1998) queries the genus, and Weishampel and colleagues (2004) list it both as *Bactrosaurus kysylkumensis* and as an indeterminate hadrosaurid.
+- *A species of Gilmoreosaurus.* Nessov (1989) lists it there without giving a reason, and moves it in 1995.
+- *A synonym of Levnesovia transoxiana.* Sues and Averianov (2009) list the name in the synonymy of that species, from the same formation, but give no argument for it.
+- *A synonym of Tanius sinensis.* Olshevsky (1991) lists it there without giving a reason.
+
+**Open.** Whether the lectotype can be told apart from *Levnesovia transoxiana*; a comparison of the vertebra with that species would settle it. Steel (1969), whom Nessov cites for *Thespesius kysylkumensis*, has not been read.
+
+## Where is the *C. kysylkumensis* lectotype from, and how old is it?
+
+*2026-12-22*
+
+**Conclusion.** Dzharakuduk, from about the base of the Bissekty Formation, Turonian to Coniacian. Arkhangelsky (1916), who collected the bones, found them on a terrace, from a gypsum-bearing sandstone or the sands covering it. Nessov (1995) places that find at approximately the level of the base of the Bissekty, which he dates as upper Turonian, and gives the lectotype itself as upper Turonian to Coniacian; the stages take both statements. Governs `locality`, `region: UZ-NW`, `formation: Bissekty`, `stage: [Turonian, Coniacian]`, `location.notes` and `type_specimen` on *Cionodon kysylkumensis* in [*Cionodon*](../../../genera/C/Cionodon.yml). The region follows [Dzharakuduk province](../../topics/dzharakuduk-province.md).
+
+**Evidence.**
+- arkhangelsky1916a, p. 15, section X, bed 14 (translated): "fragments of reptile bones are not infrequently found, derived either from the sandstone or from the sands covering it".
+- arkhangelsky1916a, p. 15 (translated): "Owing to the absence of fossils, it is not possible to determine the boundary between the Turonian, to which the upper layers of the described sections, containing *Placenticeras kysylcumense* (compare section XVI), undoubtedly belong, and the Cenomanian."
+- nessov1995a, p. 95, locality 70 (translated): "A. D. Arkhangelsky (1916) noted that he had found bones of reptiles at approximately the same level in the lower part of a sandy layer"; "One of the vertebra of this series is here regarded as the lectotype for the species (Riabinin, 1931a: pl. II, fig. 1)".
+- nessov1995a, p. 51 (translated): "Lectotype. - CCMGE No. 1/3760, trunk vertebra; Uzbekistan, Dzharakuduk; upper Turonian - Coniacian, Bissekty Formation."
+
+**Ruled out.**
+- *Cenomanian.* Riabinin (1931) gives "Lower Turonian or Cenomanian" and credits the age to Arkhangelsky, who marks a whole run of beds as Turonian and Cenomanian together and cannot place the boundary between them. That dates the series, not the bed with the bones.
+- *The Khodzhakul Formation.* Head (1998) lists the species there. The two vertebrae from Khodzha-Kul are not the lectotype.
+- *The Beleuta Svita.* Weishampel (1990) and Weishampel and colleagues (2004) list the species in it. Nessov (1995) records that it is not exposed at Dzharakuduk.
+- *Plate I, figure 1, as the lectotype.* Nessov (1995) gives this figure once and plate II, figure 1, twice. Riabinin's plate is numbered II, and its figure 1 is the dorsal vertebra.
+
+**Open.** Which of the two beds the lectotype weathered from.
+
 ## Which paper names *C. stenopsis*, and is it a valid species?
 
 *2026-12-17*
@@ -76,11 +119,17 @@
 
 ## References
 
+- `riabinin1931b`: Riabinin, A. N. (1931). Ostatki dinozavrov iz verkhnego mela nizov'ev r. Amu-Dar'i [On the dinosaurian remains from the Upper Cretaceous of the lower parts of the Amu-Daria River]. *Zapiski Rossiyskogo Mineralogicheskogo Obshchestva, series 2* 60(1): 114-118.
+- `rozhdestvensky1977a`: Rozhdestvensky, A. K. (1977). The study of dinosaurs in Asia. *Journal of the Palaeontological Society of India* 20: 102-119.
+- `weishampel1990c`: Weishampel, D. B.; Horner, J. R. (1990). Hadrosauridae. In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 534-561. University of California Press, Berkeley.
+- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
+- `nessov1995a`: Nessov, L. A. (1995). Dinozavri severnoi Yevrazii: Novye dannye o sostave kompleksov, ekologii i paleobiogeografii [Dinosaurs of northern Eurasia: new data about assemblages, ecology, and paleobiogeography]. *Institute for Scientific Research on the Earth's Crust, St. Petersburg State University, St. Petersburg*: 1-156.
+- `horner2004a`: Horner, J. R.; Weishampel, D. B.; Forster, C. A. (2004). Hadrosauridae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 438-463. University of California Press, Berkeley.
+- `sues2009a`: Sues, H. D.; Averianov, A. (2009). A new basal hadrosauroid dinosaur from the Late Cretaceous of Uzbekistan and the early radiation of duck-billed dinosaurs. *Proceedings of the Royal Society B: Biological Sciences* 276(1667): 2549-2555. doi:10.1098/rspb.2009.0229
+- `arkhangelsky1916a`: Arkhangelsky, A. D. (1916). Verkhnemelovye otlozheniya Turkestana. Vypusk I. Verkhnemelovye otlozheniya severo-zapadnykh Kyzyl-Kumov i Fergany [Upper Cretaceous deposits of Turkestan. Part 1. Upper Cretaceous deposits of the northwestern Kyzylkum and Fergana]. *Trudy Geologicheskogo Komiteta, Novaya Seriya* 151: 1-98.
 - `cope1875b`: Cope, E. D. (1875). On the transition beds of the Saskatchewan district. *Proceedings of the Academy of Natural Sciences of Philadelphia* 27: 9-10.
 - `cope1875c`: Cope, E. D. (1875). The Vertebrata of the Cretaceous formations of the West. In *Report of the United States Geological Survey of the Territories, Volume II*. Government Printing Office, Washington.
 - `lull1942a`: Lull, R. S.; Wright, N. E. (1942). Hadrosaurian Dinosaurs of North America. *Geological Society of America Special Papers* 40: 1-272. doi:10.1130/spe40-p1
-- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
-- `horner2004a`: Horner, J. R.; Weishampel, D. B.; Forster, C. A. (2004). Hadrosauridae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 438-463. University of California Press, Berkeley.
 - `brett-surman1989a`: Brett-Surman, M. K. (1989). A revision of the Hadrosauridae (Reptilia: Ornithischia) and their evolution during the Campanian and Maastrichtian. Doctoral thesis, The George Washington University.
 - `dowling1917a`: Dowling, D. B. (1917). The Southern Plains of Alberta. *Geological Survey of Canada Memoir* 93, 200 pp. Government Printing Bureau, Ottawa. doi:10.4095/106740
 - `carpenter2002a`: Carpenter, K.; Young, D. B. (2002). Late Cretaceous dinosaurs from the Denver Basin, Colorado. *Rocky Mountain Geology* 37(2): 237-254.

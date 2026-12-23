@@ -93,6 +93,61 @@ species:
           gives no author or date for it.
     erected_in: cope1875b
     described_in: cope1875c
+  - name: Cionodon kysylkumensis
+    etymology: "Named for the place it was found, in the Kysyl-Kum Desert."
+    pronunciation:
+      phonetic: ki-ZIL-koom-EN-sis
+    status: nomen dubium
+    type_species: false
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Turonian
+        - Coniacian
+    location:
+      country: UZ
+      region: UZ-NW
+      locality: Dzharakuduk
+      formation: Bissekty
+      notes: Arkhangelsky (1916) found the bones on a terrace, weathered from a
+        gypsum-bearing sandstone or from the sands above it. Nessov (1995)
+        places them at about the base of the Bissekty Formation, in the upper
+        Turonian, and dates the lectotype as upper Turonian to Coniacian.
+        Riabinin (1931) gives the beds as Lower Turonian or Cenomanian. Two tail
+        vertebrae he described with the species came from a second site,
+        Khodzha-Kul.
+    type_specimen:
+      specimen_id: [ CCMGE 1/3760 ]
+      specimen_type: lectotype
+      institution: CCMGE
+      material: Centrum of a dorsal vertebra from a young individual, without its
+        neural arch.
+      completeness: fragmentary
+      notes: Riabinin (1931) named the species on several bones without choosing
+        a holotype. Nessov (1995) designated the vertebra as the lectotype.
+    synonyms:
+      - name: Cionodon kysylkumense
+        type: emended spelling
+        reason: Riabinin's (1931) original spelling. Weishampel and Horner
+          (1990) print kysylkumensis, which agrees with the masculine Cionodon.
+      - name: Bactrosaurus kysylkumensis
+        type: reassigned
+        reason: Nessov (1995) moved the species to Bactrosaurus on the lectotype
+          and on other bones he referred to it.
+      - name: Gilmoreosaurus kyzylkumensis
+        type: reassigned
+        reason: Nessov (1989) listed the species under Gilmoreosaurus with this
+          spelling, and moved it to Bactrosaurus in 1995.
+      - name: Thespesius kysylkumensis
+        type: reassigned
+        reason: A combination that Nessov (1995) cites from Steel (1969).
+          Rozhdestvensky (1977) prints it as Thespesius kysylkumense.
+      - name: Trachodon kysylkumense
+        type: reassigned
+        reason: A combination under Trachodon listed by Olshevsky (1991), who
+          gives no author or date for it.
+    erected_in: riabinin1931b
 references:
   - id: carpenter2002a
     notes: Reviews the Denver Basin fauna, files the holotype under the Laramie
@@ -107,7 +162,9 @@ references:
       proofreader's error) to Cionodon. Places the material at one of two
       localities in Colorado "not many miles apart", neither named.
   - id: riabinin1931b
-    notes: Named Cionodon kysylkumensis on Uzbek vertebrae.
+    notes: Names Cionodon kysylkumensis, as "Cionodon (?) kysylkumense", on
+      vertebrae, part of a tibia and a dentary fragment from the Kyzylkum
+      Desert, without a holotype.
   - id: lull1942a
     notes: Calls Cionodon stenopsis a nomen nudum on Cope's characters, reports
       its type uncataloged and unseen, and lists the site near Wild Horse Lake,
@@ -123,12 +180,31 @@ references:
       against C. arctatus, placing them in the Fort Union beds of the Milk River
       region.
   - id: horner2004a
-    notes: Lists Cionodon stenopsis among the hadrosaurid nomina dubia, on a
-      fragmentary maxilla.
+    notes: Lists Cionodon stenopsis and Cionodon kysylkumensis among the
+      hadrosaurid nomina dubia.
   - id: olshevsky1991a
     notes: Lists Cionodon stenopsis as a nomen dubium, with the combinations
-      Thespesius stenopsis and Trachodon stenopsis.
+      Thespesius stenopsis and Trachodon stenopsis. Lists Cionodon
+      kysylkumensis as a nomen dubium under Tanius sinensis.
   - id: dowling1917a
     notes: Reprints Dawson's account of the Milk River site south of the river
       near the 49th parallel, where he assigns the beds to the Belly River
       series.
+  - id: arkhangelsky1916a
+    notes: The collector's account of the beds that yielded the Cionodon
+      kysylkumensis bones.
+  - id: nessov1995a
+    notes: Designates the lectotype of Cionodon kysylkumensis, places it in the
+      Bissekty Formation, and moves the species to Bactrosaurus.
+  - id: nessov1989b
+    notes: Lists the species as Gilmoreosaurus kyzylkumensis.
+  - id: rozhdestvensky1977a
+    notes: Marks Thespesius (=Cionodon) kysylkumense as a doubtful species.
+  - id: weishampel1990c
+    notes: Lists Cionodon kysylkumensis among the hadrosaurid nomina dubia.
+  - id: sues2009a
+    notes: Lists "Cionodon(?) kysylkumense" as a nomen dubium in the synonymy of
+      Levnesovia transoxiana.
+  - id: steel1969a
+    notes: Cited by Nessov (1995) for the combination Thespesius kysylkumensis.
+      Not read.
