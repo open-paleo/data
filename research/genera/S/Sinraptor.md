@@ -12,7 +12,7 @@
 - chure2000a, p. 506: "This synonymy and the referral of this species to the Sinraptoridae is followed here."
 - rauhut2003b, p. 27: the differences from *S. dongi* "are very slight and probably lie within the limits of individual variation"; "all described species are provisionally retained as valid taxa".
 - holtz2004a, p. 102: "The various species of *Sinraptor* and *Yangchuanosaurus* differ from each other only in proportions".
-- li2009b, discussion: "Therefore, the present authors consider it more appropriate to refer the two to separate genera" (translated), of *S. dongi* and *Y. hepingensis*.
+- li2009b, p. 1208: "The authors therefore consider it rather forced to place the two in the same genus" (translated), of *S. dongi* and *Y. hepingensis*.
 - carrano2012a, p. 246: "Given this apparent mosaic of character states, we retain '*Y*.' *hepingensis* as a discrete taxon in our analysis"; p. 250: "'*Y.*' *hepingensis* is more closely related to *Sinraptor* than to *Yangchuanosaurus*, supporting its recent referral to the former genus".
 - rauhut2024a, Figs 25 and 26: *Y. hepingensis* and *Y. shangyouensis* as closest relatives, in the equally weighted and the implied weighting analysis.
 - zou2025a, Fig. 17: *S. hepingensis* and *S. dongi* as closest relatives; p. 4, on the matrix: "modified based on that of Carrano, Benson & Sampson (2012)".
