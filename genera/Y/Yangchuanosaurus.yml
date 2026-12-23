@@ -46,6 +46,12 @@ identifiers:
     id: "4822609"
   - source: eol
     id: "4433967"
+synonyms:
+  - name: Szechuanoraptor
+    type: nomen ex dissertatione
+    reason: Proposed by Chure (2000) in a thesis, for Szechuanoraptor dongi. Carrano
+      and colleagues (2012) assign its type skeleton, CV 00214, to Yangchuanosaurus
+      shangyouensis.
 species:
   - name: Yangchuanosaurus shangyouensis
     etymology: "Named for the Shangyou Reservoir, near whose construction site the
@@ -91,6 +97,22 @@ species:
         max: 1.1
     erected_in: dong1978a
     described_in: dong1983a
+    synonyms:
+      - name: Yangchuanosaurus magnus
+        type: junior subjective
+        reason: Named by Dong and colleagues (1983) on CV 00216. Paul (1988) regards it
+          as the same species as Y. shangyouensis, as do Carrano and colleagues (2012),
+          who find the two holotypes effectively identical.
+      - name: Metriacanthosaurus shangyouensis
+        type: reassigned
+        reason: Combination proposed by Paul (1988), who sank Yangchuanosaurus into
+          Metriacanthosaurus with doubt. Carrano and colleagues (2012) keep the two
+          genera separate.
+      - name: Szechuanoraptor dongi
+        type: nomen ex dissertatione
+        reason: Proposed by Chure (2000) in a thesis, on the skeleton CV 00214. Carrano
+          and colleagues (2012) assign that skeleton to Y. shangyouensis, while Zou and
+          colleagues (2025) and Dai and colleagues (2026) analyze it separately.
   - name: Yangchuanosaurus zigongensis
     etymology: Named for Zigong, the city in Sichuan Province, China, where the
       holotype was found.
@@ -142,8 +164,8 @@ species:
 references:
   - id: dong1978a
   - id: dong1983a
-    notes: Describes the holotype skeleton in full, and gives CV00216 to the
-      separate Yangchuanosaurus magnus, from another site.
+    notes: Describes the holotype skeleton in full, and names Yangchuanosaurus magnus
+      on CV 00216, from another site.
   - id: jones2026c
     notes: Source of the hip height estimate, and the appearance features.
   - id: gao1993a
@@ -153,8 +175,14 @@ references:
       caudal vertebrae and the left hind limb bones to its holotype, and refers a
       second skeleton, ZDM 9015, to the species.
   - id: carrano2012a
-    notes: Moved Y. zigongensis to Yangchuanosaurus and assigned the skeleton CV 00214
-      to Y. shangyouensis.
+    notes: Moved Y. zigongensis to Yangchuanosaurus, sank Y. magnus into Y.
+      shangyouensis, and assigned the skeleton CV 00214 to Y. shangyouensis.
+  - id: paul1988a
+    notes: Placed Y. shangyouensis in Metriacanthosaurus with doubt, and treated Y.
+      magnus as a synonym of it.
+  - id: chure2000a
+    notes: Thesis that proposes the name Szechuanoraptor dongi for the skeleton
+      CV 00214.
   - id: rauhut2003b
     notes: Removed Y. zigongensis from Szechuanosaurus and regarded it as a
       tentatively valid basal tetanuran.

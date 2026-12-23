@@ -1,5 +1,34 @@
 # *Yangchuanosaurus*
 
+## Which names are synonyms of *Yangchuanosaurus shangyouensis*?
+
+*2026-12-22*
+
+**Conclusion.** *Yangchuanosaurus magnus* is a junior subjective synonym, *Metriacanthosaurus shangyouensis* is another combination of the species, and "Szechuanoraptor dongi" is a thesis name for a skeleton since assigned to it. Paul (1988) and Carrano and colleagues (2012) both regard the holotypes of *Y. magnus* and *Y. shangyouensis* as one species, and no paper cited here argues against it. "Szechuanoraptor dongi" rests on the skeleton CV 00214, which Carrano and colleagues assign to *Y. shangyouensis*. Later analyses keep that skeleton as a separate terminal without assigning it to another named species. Governs `synonyms` on the genus and on *Yangchuanosaurus shangyouensis* in [*Yangchuanosaurus*](../../../genera/Y/Yangchuanosaurus.yml).
+
+**Evidence.**
+- dong1983a, p. 83: names "*Yangchuanosaurus magnus* sp. nov." on CV00216.
+- paul1988a, p. 290: lists "*Yangchuanosaurus shangyouensis*, *Yangchuanosaurus magnus*" as synonyms of "METRIACANTHOSAURUS? SHANGYOUENSIS".
+- paul1988a, p. 291: "Otherwise the two specimens are extremely similar, and the same species."
+- rauhut2003b, p. 27: "it seems possible that all the specimens represent only one species".
+- holtz2004a, p. 102: "It is not at all apparent that these are not simply two different growth stages of the same species".
+- carrano2012a, p. 246: the two holotypes "are effectively identical"; "we consider them to represent a single species".
+- chokchaloemwong2019a, p. 33: gives *Yangchuanosaurus shangyouensis* as including *Y. magnus*, "sensu Carrano et al."
+- chure2000a, p. 488: "CM V00214 is here designated as the type" of *Szechuanoraptor dongi*.
+- carrano2012a, p. 250: "we assign CV 00214 to *Y. shangyouensis* given its close similarity and derivation from the same stratum and geographic region".
+- rauhut2019a, Fig. 4: CV00214 is a terminal of its own, beside "S. zigongensis".
+- zou2025a, p. 43: CNM V214 and "*'S.' zigongensis* have not been given formal taxonomic names so far".
+- dai2026a, p. 8: "CV 214 (previously considered as a specimen of "Szechuanosaurus" campi)" forms a clade with *Y. shangyouensis* and "Szechuanosaurus" *zigongensis*.
+
+**Ruled out.**
+- *Y. magnus as a valid species.* Dong and colleagues (1983) separate it mainly by size, and by an additional opening in the maxilla. Carrano and colleagues (2012) regard the opening as variation within a species, possibly with growth, and a difference in the neck vertebrae as possibly one of position in the column. Rauhut (2003) keeps both species only provisionally, not having examined the material.
+- *CV 00214 as a separate species.* Paul (1988) holds that it differs from *shangyouensis* in its smaller size, slenderness and shorter vertebral spines, but gives it no name. Carrano and colleagues (2012) "do not agree that the differences warrant specific separation".
+- *CV 00214 as* Szechuanosaurus campi*.* Dong and colleagues (1983) refer it there. The type teeth of that species are not diagnostic (see [*Szechuanosaurus*](../S/Szechuanosaurus.md)).
+- *"Metriacanthosaurus carpenteri" as a synonym.* Paul (1988, p. 290) prints "than is *M. carpenteri*" once, with no definition or specimen. The passage compares three species, one of which can only be the animal called "METRIACANTHOSAURUS? SP." further down the page, based on CV 00214, so the name probably means that skeleton. Paul writes there "I balk at giving it a new name". Olshevsky (1991, p. 113) lists the name under *Szechuanosaurus campi*. No work cited here ties it to CV 00214.
+- *"Szechuanosaurus yandonensis" as a synonym.* Dong and colleagues (1978, English translation, p. 5) print it as "n. sp." in a list of the Wujiaba fauna at Zigong, with no description or specimen. CV 00214 comes from Wujiaba, and Jones (2026) gives the name as one used for that skeleton. Holtz and colleagues (2004, p. 78) list it as based on isolated teeth, and Olshevsky (1991) as a nomen nudum.
+
+**Open.** A restudy of CV 00214 would test its assignment to *Y. shangyouensis*. If it proves to be another species, "Szechuanoraptor dongi" goes with it. A work that names the material behind "Szechuanosaurus yandonensis" would settle where that name belongs.
+
 ## Which genus does *Yangchuanosaurus zigongensis* belong to, and is it valid?
 
 *2026-12-22*
@@ -94,19 +123,25 @@
 
 ## References
 
+- `dong1983a`: Dong, Z.; Zhou, S.; Zhang, H. (1983). [Dinosaurs from the Jurassic of Sichuan]. *Palaeontologica Sinica, New Series C, Whole Number* 162(23): 1-136.
+- `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. Simon & Schuster, New York.
 - `rauhut2003b`: Rauhut, O. W. M. (2003). The interrelationships and evolution of basal theropod dinosaurs. *Special Papers in Palaeontology* 69: 1-213.
 - `holtz2004a`: Holtz, T. R.; Molnar, R. E.; Currie, P. J. (2004). Basal Tetanurae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 71-110. University of California Press, Berkeley.
-- `wu2009a`: Wu, X.; Currie, P. J.; Dong, Z.; Pan, S.; Wang, T. (2009). A New Theropod Dinosaur from the Middle Jurassic of Lufeng, Yunnan, China. *Acta Geologica Sinica (English Edition)* 83(1): 9-24. doi:10.1111/j.1755-6724.2009.00002.x
 - `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
+- `chokchaloemwong2019a`: Chokchaloemwong, D.; Hattori, S.; Cuesta, E.; Jintasakul, P.; Shibata, M.; Azuma, Y. (2019). A new carcharodontosaurian theropod (Dinosauria: Saurischia) from the Lower Cretaceous of Thailand. *PLOS ONE* 14(10): e0222489. doi:10.1371/journal.pone.0222489
+- `chure2000a`: Chure, D. J. (2000). A new species of Allosaurus from the Morrison Formation of Dinosaur National Monument (UT-CO) and a revision of the theropod family Allosauridae. Doctoral thesis, Columbia University.
+- `rauhut2019a`: Rauhut, O. W. M.; Pol, D. (2019). Probable basal allosauroid from the early Middle Jurassic Cañadón Asfalto Formation of Argentina highlights phylogenetic uncertainty in tetanuran theropod dinosaurs. *Scientific Reports* 9(1). doi:10.1038/s41598-019-53672-7
+- `zou2025a`: Zou, Y.; Chen, L.; Wang, T.; Wang, G. F.; Zhang, W. G.; Zhang, X. Q.; Wang, Z. J.; Wu, X. C.; You, H. L. (2025). A new metriacanthosaurid theropod dinosaur from the Middle Jurassic of Yunnan Province, China. *PeerJ* 13: e19218. doi:10.7717/peerj.19218
+- `dai2026a`: Dai, H.; Pei, R.; Ma, Q.; Tan, C.; Xiao, M.; Li, N.; Zhao, Q.; Xiong, C.; Yu, H.; Li, D.; Wei, G.; Xu, X. (2026). New metriacanthosaurid theropod from the Middle Jurassic dinosaur graveyard of Yunyang, Chongqing, China. *Communications Biology*. doi:10.1038/s42003-026-11373-8
+- `wu2009a`: Wu, X.; Currie, P. J.; Dong, Z.; Pan, S.; Wang, T. (2009). A New Theropod Dinosaur from the Middle Jurassic of Lufeng, Yunnan, China. *Acta Geologica Sinica (English Edition)* 83(1): 9-24. doi:10.1111/j.1755-6724.2009.00002.x
 - `rauhut2016a`: Rauhut, O. M.; Hübner, T.; Lanser, K. (2016). A new megalosaurid theropod dinosaur from the late Middle Jurassic (Callovian) of north-western Germany: Implications for theropod evolution and faunal turnover in the Jurassic. *Palaeontologia Electronica* 19(2): 26A. doi:10.26879/654
 - `dai2020a`: Dai, H.; Benson, R.; Hu, X.; Ma, Q.; Tan, C.; Li, N.; Xiao, M.; Hu, H.; Zhou, Y.; Wei, Z.; Zhang, F.; Jiang, S.; Li, D.; Peng, G.; Yu, Y.; Xu, X. (2020). A new possible megalosauroid theropod from the Middle Jurassic Xintiangou Formation of Chongqing, People's Republic of China and its implication for early tetanuran evolution. *Scientific Reports* 10(1). doi:10.1038/s41598-019-56959-x
-- `dai2026a`: Dai, H.; Pei, R.; Ma, Q.; Tan, C.; Xiao, M.; Li, N.; Zhao, Q.; Xiong, C.; Yu, H.; Li, D.; Wei, G.; Xu, X. (2026). New metriacanthosaurid theropod from the Middle Jurassic dinosaur graveyard of Yunyang, Chongqing, China. *Communications Biology*. doi:10.1038/s42003-026-11373-8
-- `zou2025a`: Zou, Y.; Chen, L.; Wang, T.; Wang, G. F.; Zhang, W. G.; Zhang, X. Q.; Wang, Z. J.; Wu, X. C.; You, H. L. (2025). A new metriacanthosaurid theropod dinosaur from the Middle Jurassic of Yunnan Province, China. *PeerJ* 13: e19218. doi:10.7717/peerj.19218
 - `rauhut2024a`: Rauhut, O. W. M.; Bakirov, A. A.; Wings, O.; Fernandes, A. E.; Hübner, T. R. (2024). A new theropod dinosaur from the Callovian Balabansai Formation of Kyrgyzstan. *Zoological Journal of the Linnean Society* 201(4). doi:10.1093/zoolinnean/zlae090
 - `gao1993a`: Gao, Y. (1993). A new species of Szechuanosaurus from the Middle Jurassic of Dashanpu, Zigong, Sichuan. *Vertebrata PalAsiatica* 31(4): 308-314.
 - `peng2005a`: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S. (2005). Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]. People's Publishing House, Sichuan Publishing Group.
-- `dong1983a`: Dong, Z.; Zhou, S.; Zhang, H. (1983). [Dinosaurs from the Jurassic of Sichuan]. *Palaeontologica Sinica, New Series C, Whole Number* 162(23): 1-136.
 
 ## Other references
 
-- `chure2000a`: Chure, D. J. (2000). A new species of Allosaurus from the Morrison Formation of Dinosaur National Monument (UT-CO) and a revision of the theropod family Allosauridae. Doctoral thesis, Columbia University.
+- `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
+- `dong1978a`: Dong, Z.; Zhang, Y.; Li, X.; Zhou, S. (1978). [A new carnosaur from Yongchuan County, Sichuan Province]. *Ke Xue Tong Bao [Science Newsletter]* 23(5): 302-304.
+- `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
