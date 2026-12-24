@@ -1,5 +1,25 @@
 # *Velociraptor*
 
+## Which diagnoses do *Velociraptor* and its species carry?
+
+*2026-12-24*
+
+**Conclusion.** The genus, *V. mongoliensis*, *V. galtuul* and *V. djadokhtari* take the diagnoses of Napoli and colleagues (2026), and *V. osmolskae* takes the revised diagnosis of Turner and colleagues (2012), with `described_in: turner2012a`. The characters without an asterisk in the genus and *V. mongoliensis* diagnoses are combination characters. All nineteen characters of *V. galtuul* and all eight of *V. djadokhtari* are putative autapomorphies, because the paper introduces both lists that way. In *V. osmolskae*, the shape and size of the promaxillary fenestra is the one autapomorphy. Governs `diagnostic_features` on the genus and its species, and `described_in` on *V. osmolskae*, of [*Velociraptor*](../../../genera/V/Velociraptor.yml).
+
+**Evidence.**
+- napoli2026a, Supplementary Information, p. 2, on *V. galtuul*: "distinguished by the following putative autapomorphies"; on *V. djadokhtari*: "with the following putative autapomorphies".
+- napoli2026a, Supplementary Information, p. 3, on three states of *V. djadokhtari*: they "are unique to *Velociraptor djadokhtari* among *Velociraptor* species currently recognized. However, only the former is autapomorphic".
+- turner2012a, p. 49: "diagnosed by the following combination of characters and autapomorphies (modified from Godefroit et al., 2008)". Three characters follow, with the asterisk on the promaxillary fenestra "teardrop shaped and subequal in size to maxillary fenestra".
+- godefroit2008b, p. 433: the original diagnosis of *V. osmolskae*, with five characters.
+
+**Ruled out.**
+- *The long rostral plate and the ten maxillary teeth as characters of* V. osmolskae. Godefroit and colleagues (2008) list both. Turner and colleagues (2012) leave them out of the revised diagnosis, and state that *V. mongoliensis* shares the long facial lamina of the maxilla (p. 49).
+- *The accessory recess of* V. djadokhtari *as a combination character.* The remarks of Napoli and colleagues (2026) exclude it from the autapomorphies, because *V. galtuul* also has the recess, enclosed laterally (Supplementary Information, p. 3). Their diagnosis lists the recess "present and open laterally" as a putative autapomorphy, and the record follows the diagnosis.
+
+**Open.**
+- Napoli and colleagues (2026) give "coracoid gently flexed in lateral view" for the genus and "coracoid strongly flexed in lateral view" for *V. djadokhtari*. The record keeps both as printed.
+- Whether the genus's characters hold for *V. osmolskae*, which is known from two maxillae and a lacrimal and which the 2026 genus diagnosis leaves out.
+
 ## Is *Ovoraptor* a synonym of *Velociraptor*?
 
 *2026-12-18*
@@ -114,9 +134,11 @@
 
 ## References
 
+- `turner2012a`: Turner, A. H.; Makovicky, P. J.; Norell, M. A. (2012). A Review of Dromaeosaurid Systematics and Paravian Phylogeny. *Bulletin of the American Museum of Natural History* 371: 1-206. doi:10.1206/748.1
+- `napoli2026a`: Napoli, J. G.; Powers, M. J.; Ruebenstahl, A. A.; Voris, J. T.; Forcellati, M. R.; Chinzorig, T.; Bhullar, B. A. S.; Makovicky, P. J.; Turner, A. H.; Currie, P. J.; Flynn, J. J.; Norell, M. A. (2026). Cryptic species in the dinosaur fossil record. *Proceedings of the National Academy of Sciences* 123(51): e2614968123. doi:10.1073/pnas.2614968123
+- `godefroit2008b`: Godefroit, P.; Currie, P. J.; Li, H.; Shang, C. Y.; Dong, Z. M. (2008). A new species of Velociraptor (Dinosauria: Dromaeosauridae) from the Upper Cretaceous of northern China. *Journal of Vertebrate Paleontology* 28(2): 432-438. doi:10.1671/0272-4634(2008)28[432:ansovd]2.0.co;2
 - `osborn1924c`: Osborn, H. F. (1924). The Discovery of an Unknown Continent. *Natural History* 24(2): 133-149.
 - `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
-- `napoli2026a`: Napoli, J. G.; Powers, M. J.; Ruebenstahl, A. A.; Voris, J. T.; Forcellati, M. R.; Chinzorig, T.; Bhullar, B. A. S.; Makovicky, P. J.; Turner, A. H.; Currie, P. J.; Flynn, J. J.; Norell, M. A. (2026). Cryptic species in the dinosaur fossil record. *Proceedings of the National Academy of Sciences* 123(51): e2614968123. doi:10.1073/pnas.2614968123
 - `lambert1983a`: Lambert, D. (1983). A Field Guide to Dinosaurs. Avon, New York.
 - `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. Simon & Schuster, New York.
 - `campione2014a`: Campione, N. E.; Evans, D. C.; Brown, C. M.; Carrano, M. T. (2014). Body mass estimation in non-avian bipeds using a theoretical conversion to quadruped stylopodial proportions. *Methods in Ecology and Evolution* 5(9): 913-923. doi:10.1111/2041-210X.12226
