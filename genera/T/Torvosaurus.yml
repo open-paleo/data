@@ -28,6 +28,9 @@ diagnostic_features:
   - Maxillary fossa large, subtriangular and mediolaterally shallow, contacting
     the floor of the antorbital fossa
   - Maxillary interdental plates fused into a continuous interdental wall
+  - Unique combination of a maxillary anterior ramus much deeper than the jugal
+    ramus and an antorbital ridge that is roughly parabolic in outline
+    anteriorly rather than squared off.
 identifiers:
   - source: pbdb
     id: "38587"
@@ -94,6 +97,18 @@ species:
       - Posterior process of the quadratojugal oriented subvertically, its ventral
         and posterior margins meeting at a right angle.
       - A flange on the anterodorsal margin of the surangular.
+      - Unique combination of fused premaxillary interdental plates; a maxillary
+        anterior ramus roughly as tall as it is long; a maxillary antorbital
+        fossa that occupies less than one-third of the depth of the jugal ramus;
+        semi-irregularly placed maxillary alveolar foramina that don't form a
+        linear row; deep maxillary interdental plates, about half the depth of
+        the medial wall; no anteromedial pneumatic recess in the maxilla; an
+        antorbital fossa on the ventral ramus of the lacrimal that is
+        unobstructed in lateral view; an anterior ramus of the lacrimal that
+        branches into several small processes; a posterior process of the
+        postorbital that curves medially; no prominent, thin, flange-like
+        quadratojugal process on the quadrate; and a jaw joint canted relative
+        to the sagittal plane.
     erected_in: galton1979a
     described_in: warner-cowgill2026a
   - name: Torvosaurus gurneyi
@@ -130,15 +145,11 @@ species:
         min: 4000
         max: 5000
     diagnostic_features:
-      - Maxilla bearing fewer than eleven teeth.
-      - Interdental plates fused with a straight ventral margin, rather than
-        terminating in broad V-shaped points that fall short of the lateral wall.
-      - Interdental wall extending nearly as far ventrally as the lateral wall of
-        the maxillary body.
-      - No protuberant ridge on the anterior part of the medial shelf, posterior
-        to the anteromedial process.
-      - Dorsal and medial ridges of the anteromedial process with a coincidental
-        posterior extension.
+      - Maxilla with fewer than eleven teeth (putative autapomorphy).
+      - Fused interdental plates with a straight ventral margin, forming an
+        interdental wall nearly level with the lateral wall of the maxillary
+        body (in the Dry Mesa Quarry maxilla of the type species, the plates end
+        in broad, V-shaped points well short of the lateral wall).
     erected_in: hendrickx2014a
 notable_specimens:
   - specimen_id:
@@ -174,6 +185,10 @@ references:
   - id: hendrickx2014a
     notes: Original description of Torvosaurus gurneyi on maxilla ML 1100 from the
       Lourinhã Formation of Portugal.
+  - id: malafaia2017a
+    notes: Describes a right maxilla that probably belongs to the holotype individual
+      of T. gurneyi, and disputes most of the characters used to separate that
+      species from T. tanneri.
   - id: warner-cowgill2026a
     notes: Revised diagnoses of Torvosaurus and T. tanneri from the new specimen
       CMC VP 15575; treats T. gurneyi as a junior synonym of T. tanneri.

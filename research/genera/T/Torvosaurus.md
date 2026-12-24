@@ -1,5 +1,27 @@
 # *Torvosaurus*
 
+## Which diagnoses do *Torvosaurus* and its species carry?
+
+*2026-12-24*
+
+**Conclusion.** Supersedes the 2026-11-10 entry on the diagnosis in one respect: the combination characters of Warner-Cowgill and colleagues (2026) are part of the record. The genus and *T. tanneri* take that paper's diagnoses, each with its autapomorphies and one combination entry. *T. gurneyi* takes the diagnosis of Hendrickx and Mateus (2014), less the two characters that Malafaia and colleagues (2017) reject while keeping the species. Of the two that remain, the tooth count is a putative autapomorphy, and the interdental wall is a combination character. Governs `diagnostic_features` on the genus and both species of [*Torvosaurus*](../../../genera/T/Torvosaurus.yml).
+
+**Evidence.**
+- warner-cowgill2026a, p. 3, on the genus: three apomorphies, then "the following unique combination of craniomandibular characters".
+- warner-cowgill2026a, p. 4, on *T. tanneri*: "also differs from all other basal tetanurans for which the surangular is sufficiently represented by the presence of a flange on the anterodorsal margin of this bone".
+- hendrickx2014a, p. 1: *T. gurneyi* "displays two autapomorphies among Megalosauroidea", the tooth count and the interdental wall.
+- malafaia2017a, p. 54, on the tooth count: "it is not possible to exclude the possibility that the complete maxilla may have more than ten teeth"; p. 55: the number of maxillary teeth is among the differences that "are uncertain and cannot be confirmed".
+- malafaia2017a, p. 54, on the interdental plates: "slightly shorter dorsoventrally than the maxillary lateral wall", as in the holotype "and also in other megalosaurids (e.g., Megalosaurus". The Portuguese specimens differ from *T. tanneri* in the ventral end of the plates, "which is straight in the Portuguese specimens".
+- malafaia2017a, p. 55, on the medial shelf: the convexity of the *T. gurneyi* holotype "is considered homologous to the ridge of T. tanneri"; on the ridges of the anteromedial process: distortion of the holotype "may have led to misinterpretation of these characters".
+
+**Ruled out.**
+- *The missing ridge on the medial shelf, and the ridges of the anteromedial process that end level, as characters of* T. gurneyi. Hendrickx and Mateus (2014) list both. Malafaia and colleagues (2017) find the first ridge present, and find the second pair of ridges as in *T. tanneri* on a right maxilla that probably belongs to the holotype individual.
+- *Dropping the remaining two characters of* T. gurneyi. Warner-Cowgill and colleagues (2026) reject them in sinking the species. Malafaia and colleagues (2017) keep the species, doubt the tooth count without rejecting it, and uphold the difference in the interdental plates.
+
+**Open.**
+- Warner-Cowgill and colleagues (2026) include the Portuguese specimens in *T. tanneri*, so two of its autapomorphies don't separate it from *T. gurneyi* as the record holds them: ten maxillary alveoli, and the large opening on the jugal ramus of the maxilla, which they report in the *T. gurneyi* holotype (p. 24). The record follows the published diagnosis.
+- Whether the interdental plates of the *T. tanneri* maxilla from Dry Mesa Quarry have their V-shaped points from damage, as Warner-Cowgill and colleagues (2026) argue (p. 40).
+
 ## Is *Torvosaurus gurneyi* a junior synonym of *T. tanneri*?
 
 *2026-11-10*
@@ -50,4 +72,6 @@
 ## References
 
 - `warner-cowgill2026a`: Warner-Cowgill, E.; Storrs, G. W.; Lamanna, M. C.; Loewen, M. A. (2026). New cranial material and interpretation of Torvosaurus (Theropoda, Megalosauridae) from the Upper Jurassic Morrison Formation of Colorado, USA. *Papers in Palaeontology* 12(6): e70132. doi:10.1002/spp2.70132
+- `hendrickx2014a`: Hendrickx, C.; Mateus, O. (2014). Torvosaurus gurneyi n. sp., the largest terrestrial predator from Europe, and a proposed terminology of the maxilla anatomy in nonavian theropods. *PLoS ONE* 9(3): e88905. doi:10.1371/journal.pone.0088905
+- `malafaia2017a`: Malafaia, E.; Mocho, P.; Escaso, F.; Ortega, F. (2017). New data on the anatomy of Torvosaurus and other remains of megalosauroid (Dinosauria, Theropoda) from the Upper Jurassic of Portugal. *Journal of Iberian Geology* 43(1): 33-59. doi:10.1007/s41513-017-0003-9
 - `galton1979a`: Galton, P. M.; Jensen, J. A. (1979). A new large theropod dinosaur from the Upper Jurassic of Colorado. *Brigham Young University Geology Studies* 26(1): 1-12.
