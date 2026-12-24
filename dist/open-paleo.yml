@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-24T05:01:19.117Z
+  built_at: 2026-12-24T12:06:19.592Z
   clade_count: 187
-  commit: c11251bdb8e0da6013cd15e34e0fd46cc4bcff8e
+  commit: 5793bb1986c7f723082aae9f6e9b42024c7d6453
   genus_count: 1437
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.10
-  version: 2026.12.24
+  version: 2026.12.24.2
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -53478,26 +53478,21 @@ genera:
         type_species: true
         period:
           name:
-            - Early Cretaceous
-          stage:
-            - Aptian
-            - Albian
-          from_ma: 121.4
-          to_ma: 100.5
+            - Late Cretaceous
         location:
           country: CN
           locality: Tashuikou
           region: Inner Mongolia
           formation: Miaogou
           notes: |
-            Hu (1964) gives the type locality as Dashuigou, which Carrano and colleagues (2012) identify with Tashuikou. Hao and colleagues (2024) discontinued the Dashuigou Formation and placed its strata in the Miaogou Formation, so the horizon follows; none of the works cited for this taxon states that combination outright. The Ulansuhai assignment rests on a radiometric date from basalts some 200 km away and is not followed. The Turonian goes with it: Benson and colleagues (2010) give "Ulansuhai Formation (?Turonian, Late Cretaceous)" after Hu (1964), while Hao and colleagues (2024) date the Miaogou "Aptian-Albian".
+            Hu (1964) gives the type locality as Dashuigou, 15 km northeast of Maortu Obo, which Carrano and colleagues (2012) identify with Tashuikou, and dates the beds Late Cretaceous without a stage. The Regional Geology of Nei Mongol (1991) places the horizon in the Wulanhushao Formation, which Hao and colleagues (2024) report as merged into the Miaogou; none of the works cited places the type specimen in the Miaogou by name. The Ulansuhai assignment and its Turonian rest on a radiometric date from basalts some 200 km away and are not followed.
           region_code: CN-NM
           paleocoordinates:
-            latitude: 40.9967
-            longitude: 126.0377
+            latitude: 42.0374
+            longitude: 111.083
             latitude_present: 44.0819
             longitude_present: 113.9078
-            age_ma: 110.95
+            age_ma: 83.25
             model: GOLONKA
             model_plate_id: 628
             approximate: true
@@ -53606,7 +53601,13 @@ genera:
         volume: "167"
         pages: "106023"
         doi: 10.1016/j.cretres.2024.106023
-        notes: Discontinues the Dashuigou Formation and places its strata in the Miaogou Formation.
+        notes: Reports that the Dashuigou and Wulanhushao formations were merged into the Miaogou Formation.
+      - id: neimongol1991a
+        authors: Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region
+        year: 1991
+        title: Regional Geology of Nei Mongol (Inner Mongolia) Autonomous Region
+        publisher: Geological Publishing House, Beijing
+        notes: Places the horizon of Chilantaisaurus tashuikouensis in the Wulanhushao Formation, which it dates to the early Late Cretaceous.
     taxonomy:
       - Life
       - Animalia
@@ -53625,7 +53626,7 @@ genera:
       - Avetheropoda
     authors: Hu, S. Y.
     described: 1964
-    description: Chilantaisaurus (meaning "Jilantai Salt Lake lizard") is a genus of avetheropod dinosaur of uncertain placement within Avetheropoda named by Hu in 1964. It lived during the Aptian to Albian stages of the Early Cretaceous in what is now China, in the Miaogou Formation. Its only species is Chilantaisaurus tashuikouensis. Chilantaisaurus was a bipedal carnivore estimated at 11 to 11.9 meters long. Aspects of its classification are disputed.
+    description: Chilantaisaurus (meaning "Jilantai Salt Lake lizard") is a genus of avetheropod dinosaur of uncertain placement within Avetheropoda named by Hu in 1964. It lived during the Late Cretaceous in what is now China, in the Miaogou Formation. Its only species is Chilantaisaurus tashuikouensis. Chilantaisaurus was a bipedal carnivore estimated at 11 to 11.9 meters long. Aspects of its classification are disputed.
   Chilesaurus:
     genus: Chilesaurus
     parent: Dinosauria
@@ -155558,6 +155559,8 @@ genera:
   Plateosaurus:
     genus: Plateosaurus
     parent: Plateosauridae
+    dispute:
+      summary: The validity of P. longiceps is disputed. Jaekel (1913) named it for a skeleton from Halberstadt, Germany. Galton and Kermack (2010) separate it from P. trossingensis by a bone of the palate, the pterygoid, and Sues and Schoch (2025) list it as valid. Moser (2003) sinks it into P. engelhardti, and Prieto-Márquez and Norell (2011) into P. erlenbergiensis. Lallensack and colleagues (2021) find no evidence for more than one species in the skulls from Halberstadt, Trossingen and Frick, and leave open whether the reported differences are enough to separate two.
     pronunciation:
       phonetic: PLAT-ee-o-SOR-us
     etymology: From Greek 'platys' (broad) and 'sauros' (lizard); meaning 'broad lizard'.
@@ -155758,6 +155761,50 @@ genera:
         described_in: yates2003b
         authors: Huene, F. von
         described: 1905
+      - name: Plateosaurus longiceps
+        etymology: Meaning 'long-headed'.
+        pronunciation:
+          phonetic: LONG-i-seps
+        status: disputed
+        type_species: false
+        period:
+          name:
+            - Late Triassic
+          stage:
+            - Norian
+          from_ma: 227.3
+          to_ma: 205.7
+        location:
+          country: DE
+          region: Saxony-Anhalt
+          locality: Baerecke-Limpricht clay pit
+          formation: Arnstadt
+          part: upper
+          notes: Sues and Schoch (2025) give the type horizon as the top of the Arnstadt Formation. Galton (2012) places the Halberstadt skeletons in the Trossingen Formation.
+          region_code: DE-ST
+          part_of: formation
+          paleocoordinates:
+            latitude: 34.0667
+            longitude: 20.9562
+            latitude_present: 52.001
+            longitude_present: 11.6967
+            age_ma: 216.5
+            model: GOLONKA
+            model_plate_id: 315
+            approximate: true
+        type_specimen:
+          specimen_id:
+            - MB.R.1937
+          specimen_type: holotype
+          institution: Museum für Naturkunde, Berlin
+          material: Complete skull with the lower jaw and hyoid bones. The skeleton found with it, including vertebrae, the sacrum and hip bones, a shoulder blade and hind limb bones, is lost.
+          completeness: partial
+        diagnostic_features:
+          - Unique combination of a side projection on the first sacral vertebra that forms a broad sheet with a semicircular outline; a side projection on the second sacral vertebra that extends backward and outward and tapers gradually; an S-shaped femur; and front tail vertebrae whose end faces are nearly parallel rather than wedge-shaped.
+        erected_in: jaekel1913a
+        described_in: galton1985e
+        authors: Jaekel, O.
+        described: 1913
     notable_specimens:
       - specimen_id:
           - AMNH FARB 6810
@@ -155782,6 +155829,7 @@ genera:
         issue: "3727"
         pages: 1-58
         doi: 10.1206/3727.2
+        notes: Redescribes the skull AMNH FARB 6810 and sinks P. longiceps into P. erlenbergiensis.
       - id: schaeffer2024a
         authors: Schaeffer, J.; Wolff, E.; Witzmann, F.; Ferreira, G. S.; Schoch, R. R.; Mujal, E.
         year: 2024
@@ -155832,7 +155880,7 @@ genera:
         title: "Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs"
         publisher: Princeton University Press
         isbn: 978-0-691-19069-3
-        notes: Source of the body length, mass, and hip height estimates.
+        notes: Source of the body length, mass, and hip height estimates. Provides the etymology of P. longiceps.
       - id: moser2003a
         authors: Moser, M.
         year: 2003
@@ -155840,7 +155888,7 @@ genera:
         journal: Zitteliana Reihe B
         volume: "24"
         pages: 3-186
-        notes: Designated the Plateosaurus engelhardti lectotype and paralectotypes.
+        notes: Designated the Plateosaurus engelhardti lectotype and paralectotypes. Sinks P. longiceps into P. engelhardti.
       - id: yates2003b
         authors: Yates, A. M.
         year: 2003
@@ -155927,6 +155975,63 @@ genera:
         title: Systema Reptilium. Fasciculus Primus. Amblyglossae
         publisher: Braumüller und Seidel
         pages: 106 pp
+      - id: jaekel1913a
+        authors: Jaekel, O.
+        year: 1913
+        title: Über die Wirbeltierfunde in der oberen Trias von Halberstadt [On the Vertebrate Finds in the Upper Triassic of Halberstadt]
+        journal: Paläontologische Zeitschrift
+        volume: "1"
+        issue: "1"
+        pages: 155-160
+        notes: In German. Original description of Plateosaurus longiceps, named on a plate of its skull.
+      - id: jaekel1914a
+        authors: Jaekel, O.
+        year: 1914
+        title: Über die Wirbeltierfunde in der oberen Trias von Halberstadt [On the Vertebrate Finds in the Upper Triassic of Halberstadt]
+        journal: Paläontologische Zeitschrift
+        publisher: Springer Science and Business Media LLC
+        volume: "1"
+        issue: "2"
+        pages: 161-215
+        doi: 10.1007/bf03160336
+        notes: In German. Describes the Halberstadt finds, including the P. longiceps holotype, skeleton XXIV.
+      - id: galton1985e
+        authors: Galton, P. M.
+        year: 1985
+        title: Cranial anatomy of the prosauropod dinosaur Plateosaurus from the Knollenmergel (Middle Keuper, Upper Triassic) of Germany. II. All the cranial material and details of soft-part anatomy
+        journal: Geologica et Palaeontologica
+        volume: "19"
+        pages: 119-159
+        notes: Describes the skull of the P. longiceps holotype, as P. engelhardti.
+      - id: galton2010b
+        authors: Galton, P. M.; Kermack, D.
+        year: 2010
+        title: The anatomy of Pantydraco caducus, a very basal sauropodomorph dinosaur from the Rhaetian (Upper Triassic) of South Wales, UK
+        journal: Revue de Paléobiologie
+        volume: "29"
+        pages: 341-404
+        notes: Separates P. longiceps from P. trossingensis by the form of the pterygoid.
+      - id: lallensack2021a
+        authors: Lallensack, J. N.; Teschner, E. M.; Pabst, B.; Sander, P. M.
+        year: 2021
+        title: "New skulls of the basal sauropodomorph Plateosaurus trossingensis from Frick, Switzerland: Is there more than one species?"
+        journal: Acta Palaeontologica Polonica
+        volume: "66"
+        issue: "1"
+        pages: 1-28
+        doi: 10.4202/app.00804.2020
+        notes: Compares the skulls from Frick, Trossingen and Halberstadt and finds no evidence for more than one species.
+      - id: sues2025a
+        authors: Sues, H. D.; Schoch, R. R.
+        year: 2025
+        title: Synopsis of the Triassic reptiles from Germany
+        journal: Fossil Record
+        publisher: Pensoft Publishers
+        volume: "28"
+        issue: "2"
+        pages: 411-483
+        doi: 10.3897/fr.28.164405
+        notes: Lists P. longiceps as valid, with its holotype, type horizon and diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -155944,7 +156049,7 @@ genera:
       - Plateosauridae
     authors: Meyer, H. V.
     described: 1837
-    description: Plateosaurus (meaning "broad lizard") is a genus of plateosaurid sauropodomorph dinosaur named by Meyer in 1837. It lived during the Norian stage of the Late Triassic in what is now Germany, in the Trossingen and Löwenstein formations. It contains 3 species, of which Plateosaurus trossingensis is the type species. The name Pachysaurops was based on the same type and is a junior synonym of Plateosaurus. Plateosaurus cullingworthi, first named in Plateosaurus, is now Plateosauravus cullingworthi. Plateosaurus was a bipedal herbivore estimated at 4.8 to 10 meters long.
+    description: Plateosaurus (meaning "broad lizard") is a genus of plateosaurid sauropodomorph dinosaur named by Meyer in 1837. It lived during the Norian stage of the Late Triassic in what is now Germany, in the Trossingen, Löwenstein and Arnstadt formations. It contains 4 species, of which Plateosaurus trossingensis is the type species. The name Pachysaurops was based on the same type and is a junior synonym of Plateosaurus. Plateosaurus cullingworthi, first named in Plateosaurus, is now Plateosauravus cullingworthi. Plateosaurus was a bipedal herbivore estimated at 4.8 to 10 meters long. Aspects of its classification are disputed.
   Platypelta:
     genus: Platypelta
     parent: Ankylosaurinae
@@ -161602,8 +161707,8 @@ genera:
         journal: Paläontologische Zeitschrift
         publisher: Springer Science and Business Media LLC
         volume: "1"
-        issue: "1"
-        pages: 155-215
+        issue: "2"
+        pages: 161-215
         doi: 10.1007/bf03160336
       - id: rauhut2000a
         authors: Rauhut, O. W. M.; Hungerbühler, A.
@@ -218944,6 +219049,8 @@ genera:
   Zigongosaurus:
     genus: Zigongosaurus
     parent: Mamenchisauridae
+    dispute:
+      summary: Whether Zigongosaurus is a genus and species of its own is disputed. Dong and colleagues (1983), who studied all the sauropod material from its quarry, and McIntosh (1990) place it in Omeisaurus junghsiensis. He and colleagues (1984) doubt the genus but keep it provisionally, as do Peng and colleagues (2005), who warn that the type material may mix different animals. Li and Cai (1997) find it a distinct species of Mamenchisaurus, M. fuxiensis, and Upchurch and colleagues (2004) list it so. Wang and colleagues (2019) call it fragmentary and undiagnostic, while Wei and colleagues (2025) use Zigongosaurus as a separate genus.
     etymology: Named for Zigong City in Sichuan, China, where the fossils were found, combined with Greek 'sauros' meaning 'lizard'.
     pronunciation:
       phonetic: dzuh-GUNG-o-SOR-us
@@ -219015,6 +219122,10 @@ genera:
           institution: Chongqing Museum of Natural History
           notes: Hou and colleagues designate the type by number alone, their anatomical account being a genus diagnosis drawn from four or more individuals.
         erected_in: hou1976a
+        synonyms:
+          - name: Mamenchisaurus fuxiensis
+            type: reassigned
+            reason: Li and Cai (1997) moved the species to Mamenchisaurus, and Upchurch and colleagues (2004) list it under this name.
         authors: Hou, L. H.; Zhou, S. W.; Chao, S. C.
         described: 1976
     references:
@@ -219054,6 +219165,65 @@ genera:
         issue: "5"
         pages: 302-304
         notes: Lists Zigongosaurus fuxiensis in the Wujiaba (Zigong) fauna, 10 to 15 m above the conchostracan shale marker bed.
+      - id: mcintosh1990a
+        authors: McIntosh, J. S.
+        year: 1990
+        title: Sauropoda
+        book: The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 345-401
+        notes: Lists Z. fuxiensis as a synonym of Omeisaurus junghsiensis.
+      - id: he1984a
+        authors: He, X.
+        year: 1984
+        title: The Vertebrate Fossils of Sichuan
+        publisher: Sichuan Scientific and Technological Publishing House, Chengdu
+        pages: 1-168
+        notes: Doubts that the genus is valid, but keeps it pending further study.
+      - id: peng2005a
+        authors: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S.
+        year: 2005
+        title: Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]
+        publisher: People's Publishing House, Sichuan Publishing Group
+        pages: 1-236
+        notes: Reviews the competing readings, keeps the genus provisionally, and warns that its type material may mix different taxa or individuals.
+      - id: upchurch2004a
+        authors: Upchurch, P.; Barrett, P. M.; Dodson, P.
+        year: 2004
+        title: Sauropoda
+        book: The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 259-322
+        notes: Lists the species as Mamenchisaurus fuxiensis.
+      - id: li1997a
+        authors: Li, K.; Cai, K. J.
+        year: 1997
+        title: 马门溪龙属的分类位置及演化 [Classification and evolution of Mamenchisaurus]
+        journal: Journal of Chengdu University of Technology
+        volume: "24"
+        issue: "2"
+        pages: 102-107
+        notes: Sinks the genus into Mamenchisaurus and keeps the species, as M. fuxiensis.
+      - id: wang2019c
+        authors: Wang, J.; Norell, M. A.; Pei, R.; Ye, Y.; Chang, S. C.
+        year: 2019
+        title: Surprisingly young age for the mamenchisaurid sauropods in South China
+        journal: Cretaceous Research
+        publisher: Elsevier BV
+        volume: "104"
+        pages: "104176"
+        doi: 10.1016/j.cretres.2019.07.006
+        notes: Calls the species, as M. fuxiensis, fragmentary and undiagnostic.
+      - id: wei2025a
+        authors: Wei, X.; Tan, Y.; Jiang, S.; Ding, J.; Li, L.; Wang, X.; Liu, Y.; Wei, G.; Li, D.; Liu, Y.; Peng, G.; Zhang, S.; Lao, C.
+        year: 2025
+        title: A new mamenchisaurid from the Upper Jurassic Suining Formation of the Sichuan Basin in China and its implication on sauropod gigantism
+        journal: Scientific Reports
+        publisher: Springer Science and Business Media LLC
+        volume: "15"
+        issue: "1"
+        doi: 10.1038/s41598-025-09796-0
+        notes: Uses Zigongosaurus as a genus of its own among the mamenchisaurids.
     taxonomy:
       - Life
       - Animalia
@@ -219076,7 +219246,7 @@ genera:
       - Mamenchisauridae
     authors: Hou, L. H.; Zhou, S. W.; Chao, S. C.
     described: 1976
-    description: Zigongosaurus is a genus of mamenchisaurid sauropod dinosaur named by Hou and colleagues in 1976. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. Its only species is Zigongosaurus fuxiensis. Zigongosaurus was a quadrupedal herbivore estimated at about 14 meters long.
+    description: Zigongosaurus is a genus of mamenchisaurid sauropod dinosaur named by Hou and colleagues in 1976. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. Its only species is Zigongosaurus fuxiensis. Zigongosaurus was a quadrupedal herbivore estimated at about 14 meters long. Aspects of its classification are disputed.
   Zizhongosaurus:
     genus: Zizhongosaurus
     parent: Sauropoda
@@ -220561,7 +220731,7 @@ stratigraphy:
         pages: 13-26
         doi: 10.1016/j.jseaes.2008.11.010
         notes: |
-          Defines the formation: "We propose a new formation name for this stratigraphic unit as 'Alagteeg Formation'", the fluvial lower part taken out of the Djadokhta Formation. The type section is their column 8 at Alag Teeg, where about 15 m is exposed below the Djadokhta; about 16 m is exposed in the northern area of Bayan Zag. "The lower limit of this formation is not exposed", and the two formations interfinger "at least in part in the Alag Teeg area". Names no stage for it. It "should be correlated to the upper part of the Bayanshiree Formation on the basis of their similarities in the lithofacies and stratigraphic relationships", and the same paper holds that the aridification "during the Campanian" is recorded "in the upper part of the underlying Bayanshiree Formation", so the correlation does not exclude the Campanian. Its other stage word near the formation, "The changes from humid to semi-arid climate during the Campanian time", dates a change of climate across several formations and is credited to an earlier compilation. Source of the lithology.
+          Names the formation for the fluvial lower part of the Djadokhta, with its type section at Alag Teeg, and correlates it with the upper Bayanshiree without naming a stage. Source of the lithology.
       - id: penkalski2026a
         authors: Penkalski, P.
         year: 2026
@@ -220570,7 +220740,7 @@ stratigraphy:
         pages: 1-42
         doi: 10.1080/08912963.2026.2633178
         notes: |
-          Source of the stage. Describes Pinacosaurus from the formation and places the beds by his own reading of the magnetostratigraphy of Dashzeveg and colleagues (2005): the beds at Alag Teeg "are roughly coeval with the lowermost beds at Bayn Dzak. Hence, the ATF exposed at the bottom of the overall Bayn Dzak section is older than the ATF at Alag Teeg" (ATF is his abbreviation for the formation). His chronostratigraphic chart (Fig. 1) draws the "Alag-teeg Fm." beneath both localities inside the Campanian, and he dates the Djadokhta at Bayn Dzak above it "ca. 74.6–73.8 Ma in the Upper Campanian". Reports the correlation of Hasegawa and colleagues (2009) with the upper Bayanshiree as tentative, and credits to them the observation that the change from fluvial to eolian beds is time-transgressive.
+          Source of the stage. Places the beds in the Campanian from the magnetostratigraphy of Dashzeveg and colleagues (2005).
       - id: dashzeveg2005a
         authors: Dashzeveg, D.; Dingus, L.; Loope, D. B.; Swisher, C. C., III; Dulam, T.; Sweeney, M. R.
         year: 2005
@@ -220581,7 +220751,7 @@ stratigraphy:
         pages: 1-31
         doi: 10.1206/0003-0082(2005)498[0001:NSSDEA]2.0.CO;2
         notes: |
-          Written before the formation was named; places the whole section at "Aleg Teer" in the Djadokhta Formation. Finds that "the sandy siltstones at the base of the Aleg Teer section are of normal polarity" and the sands of its units 4 and 5 reversed, and matches those sands with other localities only conditionally: "If the zones of reversed polarity at these localities correlate". Gives the basal beds no stage; its late Campanian is for the sequence at Bayn Dzak.
+          Measures the magnetic polarity of the section at Alag Teeg, before the formation was named; gives its basal beds no stage.
       - id: tsogtbaatar2014a
         authors: Tsogtbaatar, K.; Weishampel, D. B.; Evans, D. C.; Watabe, M.
         year: 2014
@@ -220590,7 +220760,7 @@ stratigraphy:
         publisher: Indiana University Press
         pages: 108-135
         notes: |
-          Keeps Alag Teeg in the Djadokhta Formation, five years after the formation was named, and gives the Plesiohadros horizon as "Djadokhta Formation, ?Upper Campanian, Upper Cretaceous". The bones lay "in mudstone beds in the lowermost part of the geological section", which Jerzykiewicz and colleagues (2021) place in this formation. Supports the Campanian without adding a claim: the paper credits the Campanian of the Djadokhta to earlier work and the late Campanian at Bayn Dzak to Dashzeveg and colleagues (2005), and sets out no evidence of its own for the age of this horizon.
+          Gives the Plesiohadros horizon as "?Upper Campanian" under the Djadokhta Formation; supports the Campanian.
       - id: watabe2010a
         authors: Watabe, M.; Tsogtbaatar, K.; Suzuki, S.; Saneyoshi, M.
         year: 2010
@@ -220599,7 +220769,7 @@ stratigraphy:
         volume: "3"
         pages: 41-118
         notes: |
-          Written without the formation's name. Gives Alag Teg as "Late Cretaceous (Djadokhta age, Campanian)" and reports that the vertebrates came "from the lower fluvial parts" while "No fossil was found from the upper eolian part", so the age is for beds now in this formation. Supports the Campanian without adding a claim, since the same paper credits the Campanian of the Djadokhta to earlier work. For Abdrant Nuru it prints both "Late Cretaceous (Djadokhta age?, Campanian)" and "Precise geological age and correlation of the fossiliferous beds are not known".
+          Gives the fluvial beds at Alag Teg as Campanian, without the formation's name; supports the Campanian.
       - id: jerzykiewicz2021a
         authors: Jerzykiewicz, T.; Currie, P. J.; Fanti, F.; Lefeld, J.
         year: 2021
@@ -220609,7 +220779,7 @@ stratigraphy:
         pages: 829-851
         doi: 10.1139/cjes-2020-0148
         notes: |
-          Places the formation below the Djadokhta at three places: "the northern region of Bayan Zag, at Alag Teeg and at Abdrant Nuru, where the Djadokhta aeolianites are underlain by layers of mudstone and small-scale trough cross-bedded and ripple drift sandstone described as the Alagteeg Formation". Lists Abdarainurus barsboldi and Plesiohadros djadokhtaensis as fossils of these beds. Prints two positions and no stage: Pinacosaurus "suggests the formation is more or less contemporary with the overlying Djadokhta beds", and elsewhere the beds belong to "the separate but older Alagteeg Formation".
+          Places the formation below the Djadokhta at Bayan Zag, Alag Teeg and Abdrant Nuru; gives no stage.
       - id: averianov2020a
         authors: Averianov, A. O.; Lopatin, A. V.
         year: 2020
@@ -220621,7 +220791,7 @@ stratigraphy:
         pages: 1009-1032
         doi: 10.1080/14772019.2020.1716402
         notes: |
-          Attributes layer 2 of the section of Sochava (1975) at Abdrant Nuru to the formation: "red-brown sandstone with gravel intercalated with grey sandstone and siltstone", a layer that "is near the bottom of the section, represents fluvial lithofacies and is attributable to the Alagteeg Formation". Gives the Abdarainurus type horizon as "Alagteeg Formation, Upper Cretaceous" and no stage: "The geological age of the Alagteeg Formation is not well constrained".
+          Attributes the Abdarainurus bed at Abdrant Nuru to the formation; gives no stage.
       - id: averianov2021b
         authors: Averianov, A.; Sues, H. D.
         year: 2021
@@ -220633,7 +220803,7 @@ stratigraphy:
         pages: e0246620
         doi: 10.1371/journal.pone.0246620
         notes: |
-          Writes of Abdarainurus barsboldi "from the Campanian(?) Alagteeg Formation of Mongolia" in a comparison of tail vertebrae, citing Averianov and Lopatin (2020), who give the formation no stage. Adds no stage.
+          Prints "Campanian(?)" for the formation, citing Averianov and Lopatin (2020); adds no stage.
       - id: sochava1975a
         authors: Sochava, A. V.
         year: 1975
@@ -220643,7 +220813,7 @@ stratigraphy:
         volume: "13"
         pages: 113-182
         notes: |
-          Source of the Abdrant Nuru section whose layer 2 Averianov and Lopatin (2020) place in the formation: red-brown sandstones with gravel, 3 m, the second bed above an unconformity on Permian rocks. His Fig. 32 draws that bed and the lower beds at Alag Teg in his Barungoyot Formation, a wider unit that also takes in the lowest beds at Bayn Dzak, labeled Turonian to lower Senonian in the figure and dated Cenomanian to lower Senonian in the text. That age is for the wider unit and adds no stage here.
+          Source of the Abdrant Nuru section; draws the beds in his wider Barungoyot Formation, whose age adds no stage here.
       - id: gradziński1977a
         authors: Gradziński, R.; Kielan-Jaworowska, Z.; Maryańska, T.
         year: 1977
@@ -220653,7 +220823,7 @@ stratigraphy:
         issue: "3"
         pages: 281-318
         notes: |
-          Written before the formation was named; treats all the beds at the locality together: "the Toogreeg and Alag Teg beds are biostratigraphic equivalents of the Djadokhta Formation", on their shared vertebrates. Its stage estimate, "?upper Santonian and/or ?lower Campanian", is printed for the Djadokhta Formation only, and the Alag Teg beds are not divided into their fluvial and eolian parts. Adds no stage.
+          Treats the Alag Teg beds as equivalents of the Djadokhta, before the formation was named; adds no stage.
   Alcântara:
     rank: formation
     lithology: stratified sandstone, mudstone and limestone
@@ -222057,7 +222227,7 @@ stratigraphy:
         doi: 10.3133/ar21_7
   Arnstadt:
     rank: formation
-    description: The Arnstadt Formation is a formation in Thuringia and Saxony-Anhalt, Germany, dated to the Norian to Rhaetian stages of the Late Triassic. Dinosaurs known from it include Liliensternus, Pterospondylus and Ruehleia.
+    description: The Arnstadt Formation is a formation in Saxony-Anhalt and Thuringia, Germany, dated to the Norian to Rhaetian stages of the Late Triassic. Dinosaurs known from it include Plateosaurus, Liliensternus, Pterospondylus and Ruehleia.
     period:
       name:
         - Late Triassic
@@ -236598,8 +236768,13 @@ stratigraphy:
           Correlates the polarity zone at the base of the formation at Dawson Creek with chron C31r, Maastrichtian, and the upper formation with C29r; its detrital sanidine dates are maximum ages.
   Javkhlant:
     rank: formation
-    lithology: red sandstone, sandy clay and gravelite, with some conglomerate
-    description: The Javkhlant Formation is a formation in Dornogovi, Mongolia, dated to the Santonian to Campanian stages of the Late Cretaceous. It consists mainly of red sandstone, sandy clay and gravelite, with some conglomerate. Dinosaurs known from it include Yamaceratops, Albinykus and Haya.
+    variants:
+      - Dzhibkhalant
+      - Dzhibkhalantskaya
+      - Jibhalant
+      - Jibhalanta
+    lithology: red mudstone with paleosols, sandstone and conglomerate
+    description: The Javkhlant Formation is a formation in Dornogovi, Mongolia, dated to the Santonian to Campanian stages of the Late Cretaceous. It consists mainly of red mudstone with paleosols, sandstone and conglomerate. It is also known as the Dzhibkhalant, Dzhibkhalantskaya, Jibhalant or Jibhalanta. Dinosaurs known from it include Yamaceratops, Albinykus and Haya.
     period:
       name:
         - Late Cretaceous
@@ -236618,56 +236793,116 @@ stratigraphy:
         issue: "1"
         pages: 295-302
         notes: |
-          Redescribes the Shine Us Khudag redbeds as the formation, which it accepts as "Late Cretaceous in age", taking the earlier Santonian-Campanian only "tentatively".
-      - id: son2022a
-        authors: Son, M.; Lee, Y. N.; Zorigt, B.; Kobayashi, Y.; Park, J. Y.; Lee, S.; Kim, S. H.; Lee, K. Y.
-        year: 2022
-        title: A new juvenile Yamaceratops (Dinosauria, Ceratopsia) from the Javkhlant Formation (Upper Cretaceous) of Mongolia
-        journal: PeerJ
-        volume: "10"
-        pages: e13176
-        doi: 10.7717/peerj.13176
+          Redescribes the formation at Shine Us Khudag, places it in the Late Cretaceous and tentatively accepts a Santonian-Campanian age. Source of the lithology and of the variants Jibhalant and Jibhalanta.
+      - id: khand2000a
+        authors: Khand, Y.; Badamgarav, D.; Ariunchimeg, Y.; Barsbold, R.
+        year: 2000
+        title: Cretaceous System in Mongolia and its depositional environments
+        book: Cretaceous Environments of Asia (Okada, H.; Mateer, N. J., eds). Developments in Palaeontology and Stratigraphy 17
+        publisher: Elsevier, Amsterdam
+        volume: "17"
+        pages: 49-79
         notes: |
-          Gives "Javkhlant Formation, ?Santonian-Campanian", hedging the older end. This is the paper that also corrects the Khugenetjavkhlant locality spelling, the formation name sharing its second element.
-      - id: fowler2020b
-        authors: Fowler, D. W.; Wilson, J. P.; Freedman Fowler, E. A.; Noto, C. R.; Anduza, D.; Horner, J. R.
+          Source of the Santonian. Uses the name for the beds at Baishin Tsav that Shuvalov and Stankevich (1977) describe, and correlates them with the Santonian-Campanian.
+      - id: shuvalov1977a
+        authors: Shuvalov, V. F.; Stankevich, E. S.
+        year: 1977
+        title: Late Cretaceous ostracods and stratigraphy of the Baishin Tsav region, southeast Mongolia
+        journal: Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya
+        volume: "4"
+        pages: 112-126
+        notes: |
+          Dates the red beds at Baishin Tsav late Santonian to Campanian, as Barungoyot Formation; Khand and colleagues (2000) place those beds in this formation.
+      - id: martinson1975a
+        authors: Martinson, G. G.
+        year: 1975
+        title: K voprosu o printsipakh stratigrafii i korrelyatsii mezozoiskikh kontinental'nykh obrazovanii Mongolii [On the principles of stratigraphy and correlation of the Mesozoic continental formations of Mongolia]
+        journal: Trudy Sovmestnoi Sovetsko-Mongol'skoi Nauchno-Issledovatel'skoi Geologicheskoi Ekspeditsii
+        volume: "13"
+        pages: 7-24
+        notes: |
+          Source of the Campanian at the type area, from one of the naming authors; rejects a correlation with the Nemegt.
+      - id: sochava1975a
+        authors: Sochava, A. V.
+        year: 1975
+        title: Стратиграфия и литология верхнемеловых отложений Южной Монголии [Stratigraphy and lithology of the Upper Cretaceous deposits of southern Mongolia]
+        book: Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)
+        series: Sovmestnaya Sovetsko–Mongolskaya Nauchno-Issledovatelskaya Geologicheskaya Ekspeditsia
+        volume: "13"
+        pages: 113-182
+        notes: |
+          One of the naming authors. Assigns the unit to the Upper Senonian; the Maastrichtian is not carried, because Martinson (1975) rejects the Nemegt correlation it rests on.
+      - id: gale2020a
+        authors: Gale, A. S.; Mutterlose, J.; Batenburg, S.; Gradstein, F. M.; Agterberg, F. P.; Ogg, J. G.; Petrizzo, M. R.
         year: 2020
-        title: "Trierarchuncus prairiensis gen. et sp. nov., the last alvarezsaurid: Hell Creek Formation (uppermost Maastrichtian), Montana"
-        journal: Cretaceous Research
-        publisher: Elsevier BV
-        volume: "116"
-        doi: 10.1016/j.cretres.2020.104560
+        title: The Cretaceous Period
+        book: Geologic Time Scale 2020 (Gradstein, F. M.; Ogg, J. G.; Schmitz, M. D.; Ogg, G. M., eds)
+        publisher: Elsevier, Amsterdam
+        pages: 1023-1086
+        doi: 10.1016/B978-0-12-824360-2.00027-9
         notes: |
-          Gives the age of the Javkhlant Formation, which yielded Albinykus, as "Campanian–Maastrichtian" after Nesbitt and colleagues (2011), "or Santonian–Campanian" after Norell and Barta (2016).
-      - id: nesbitt2011a
-        authors: Nesbitt, S. J.; Clarke, J. A.; Turner, A. H.; Norell, M. A.
+          The Senonian was replaced by the Coniacian, Santonian, Campanian and Maastrichtian.
+      - id: martinson1969a
+        authors: Martinson, G. G.; Sochava, A. V.; Barsbold, R.
+        year: 1969
+        title: O stratigraficheskom raschlenenii verkhnemelovykh otlozhenii Mongolii [On the stratigraphic subdivision of the Upper Cretaceous deposits of Mongolia]
+        journal: Doklady Akademii Nauk SSSR
+        volume: "189"
+        issue: "5"
+        pages: 1081-1084
+        notes: |
+          Not read. The paper that names the unit, by the account of Sochava (1975), Martinson (1975) and Eberth and colleagues (2009). No value here rests on it.
+      - id: makovicky2006a
+        authors: Makovicky, P. J.; Norell, M. A.
+        year: 2006
+        title: "Yamaceratops dorngobiensis, a New Primitive Ceratopsian (Dinosauria: Ornithischia) from the Cretaceous of Mongolia"
+        journal: American Museum Novitates
+        publisher: American Museum of Natural History (BioOne sponsored)
+        volume: "3530"
+        pages: 1-42
+        doi: 10.1206/0003-0082(2006)3530[1:ydanpc]2.0.co;2
+        notes: |
+          Gives the Yamaceratops locality as late Early Cretaceous; Eberth and colleagues (2009) rejected that age, so it adds no stage.
+      - id: makovicky2011a
+        authors: Makovicky, P. J.; Kilbourne, B. M.; Sadleir, R. W.; Norell, M. A.
         year: 2011
-        title: A small alvarezsaurid from the eastern Gobi Desert offers insight into evolutionary patterns in the Alvarezsauroidea
+        title: A new basal ornithopod (Dinosauria, Ornithischia) from the Late Cretaceous of Mongolia
         journal: Journal of Vertebrate Paleontology
         publisher: Informa UK Limited
         volume: "31"
-        issue: "1"
-        pages: 144-153
-        doi: 10.1080/02724634.2011.540053
+        issue: "3"
+        pages: 626-640
+        doi: 10.1080/02724634.2011.557114
         notes: |
-          Gives the age as a relay with a query on its older end: material was "collected from the Javkhlant Formation, Shine Us Khudag redbeds at Khugenetslavkant ... considered to be ?Santonian-Campanian in age (Eberth et al., 2009)". It gives no Maastrichtian.
-      - id: norell2016a
-        authors: Norell, M. A.; Barta, D. E.
-        year: 2016
-        title: A new specimen of the ornithischian dinosaur Haya griva, cross-Gobi geologic correlation, and the age of the Zos Canyon beds
-        journal: American Museum Novitates
-        volume: "3851"
-        pages: 1-20
-        doi: 10.1206/3851.1
+          Places the Haya localities in the middle of the formation and withdraws the Early Cretaceous age; its "Santonian?" is relayed.
+      - id: martinson1982a
+        authors: Martinson, G. G.
+        year: 1982
+        title: "Molluscs from the Upper Cretaceous of Mongolia: taxonomy, stratigraphy and taphonomy"
+        journal: Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya
+        volume: "17"
+        pages: 5-25
         notes: |
-          Relays a Santonian-Campanian age for the formation at Shine Us Khudug, "based on, among other things, ostracods", and correlates the Zos Canyon beds with it through Haya griva.
-      - id: jerzykiewicz2000a
-        authors: Jerzykiewicz, T.
+          Drops the name and assigns the beds to the Barungoyot Formation, dated Campanian.
+      - id: shuvalov1975a
+        authors: Shuvalov, V. F.
+        year: 1975
+        title: Stratigrafia mezozoya tsentralnoy Mongolii [Mesozoic stratigraphy of central Mongolia]
+        book: Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)
+        series: Sovmestnaya Sovetsko–Mongolskaya Nauchno-Issledovatelskaya Geologicheskaya Ekspeditsia
+        volume: "13"
+        pages: 50-112
+        notes: |
+          Places the beds in a Barungoyot Formation that takes in the Nemegt, dated Campanian-Maastrichtian as a whole; adds no stage.
+      - id: shuvalov2000a
+        authors: Shuvalov, V. F.
         year: 2000
-        title: Lithostratigraphy and sedimentary settings of the Cretaceous dinosaur beds of Mongolia
+        title: The Cretaceous stratigraphy and palaeobiogeography of Mongolia
         book: The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)
         publisher: Cambridge University Press, Cambridge
-        pages: 279-296
+        pages: 256-278
+        notes: |
+          Places the beds in a wide Baruungoyot Svita dated Santonian-Campanian; one age for several units, so it adds no stage.
       - id: jerzykiewicz1991a
         authors: Jerzykiewicz, T.; Russell, D. A.
         year: 1991
@@ -236679,24 +236914,70 @@ stratigraphy:
         pages: 345-377
         doi: 10.1016/0195-6671(91)90015-5
         notes: |
-          Never names this formation. It is a survey of the Gobi Basin's late Mesozoic stratigraphy and vertebrates, dense on the neighboring units — the Nemegt, Djadokhta and Barun Goyot — and gives nothing directly on this unit.
-      - id: khand2000a
-        authors: Khand, Y.; Badamgarav, D.; Ariunchimeg, Y.; Barsbold, R.
+          Places the beds in the Djadokhta Formation and gives them no stage. Source of the variant Dzhibkhalantskaya.
+      - id: jerzykiewicz2000a
+        authors: Jerzykiewicz, T.
         year: 2000
-        title: Cretaceous System in Mongolia and its depositional environments
-        book: Cretaceous Environments of Asia (Okada, H.; Mateer, N. J., eds). Developments in Palaeontology and Stratigraphy 17
-        publisher: Elsevier, Amsterdam
-        volume: "17"
-        pages: 49-79
+        title: Lithostratigraphy and sedimentary settings of the Cretaceous dinosaur beds of Mongolia
+        book: The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)
+        publisher: Cambridge University Press, Cambridge
+        pages: 279-296
         notes: |
-          Lists the formation's ostracods and correlates "the fossil horizon of the Javkhlant Formation" with the Santonian-Campanian. Source of the lithology.
-      - id: shuvalov1977a
-        authors: Shuvalov, V. F.; Stankevich, E. S.
-        year: 1977
-        title: Late Cretaceous ostracods and stratigraphy of the Baishin Tsav region, southeast Mongolia
-        journal: Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya
-        volume: "4"
-        pages: 112-126
+          Prints "Javkhlant Svita" for the calcrete layer at Khar Hötöl; gives it no age.
+      - id: hicks1999a
+        authors: Hicks, J. F.; Brinkman, D. L.; Nichols, D. J.; Watabe, M.
+        year: 1999
+        title: Paleomagnetic and palynologic analyses of Albian to Santonian strata at Bayn Shireh, Burkhant, and Khuren Dukh, eastern Gobi Desert, Mongolia
+        journal: Cretaceous Research
+        publisher: Elsevier BV
+        volume: "20"
+        issue: "6"
+        pages: 829-850
+        doi: 10.1006/cres.1999.0188
+        notes: |
+          Source of the variant Dzhibkhalant; gives the position only.
+      - id: norell2016a
+        authors: Norell, M. A.; Barta, D. E.
+        year: 2016
+        title: A new specimen of the ornithischian dinosaur Haya griva, cross-Gobi geologic correlation, and the age of the Zos Canyon beds
+        journal: American Museum Novitates
+        volume: "3851"
+        pages: 1-20
+        doi: 10.1206/3851.1
+        notes: |
+          Relays a Santonian-Campanian age for the beds at Shine Us Khudug.
+      - id: nesbitt2011a
+        authors: Nesbitt, S. J.; Clarke, J. A.; Turner, A. H.; Norell, M. A.
+        year: 2011
+        title: A small alvarezsaurid from the eastern Gobi Desert offers insight into evolutionary patterns in the Alvarezsauroidea
+        journal: Journal of Vertebrate Paleontology
+        publisher: Informa UK Limited
+        volume: "31"
+        issue: "1"
+        pages: 144-153
+        doi: 10.1080/02724634.2011.540053
+        notes: |
+          Relays "?Santonian-Campanian" from Eberth and colleagues (2009).
+      - id: son2022a
+        authors: Son, M.; Lee, Y. N.; Zorigt, B.; Kobayashi, Y.; Park, J. Y.; Lee, S.; Kim, S. H.; Lee, K. Y.
+        year: 2022
+        title: A new juvenile Yamaceratops (Dinosauria, Ceratopsia) from the Javkhlant Formation (Upper Cretaceous) of Mongolia
+        journal: PeerJ
+        volume: "10"
+        pages: e13176
+        doi: 10.7717/peerj.13176
+        notes: |
+          Relays "?Santonian-Campanian" and corrects the locality's name to Khugenetjavkhlant.
+      - id: fowler2020b
+        authors: Fowler, D. W.; Wilson, J. P.; Freedman Fowler, E. A.; Noto, C. R.; Anduza, D.; Horner, J. R.
+        year: 2020
+        title: "Trierarchuncus prairiensis gen. et sp. nov., the last alvarezsaurid: Hell Creek Formation (uppermost Maastrichtian), Montana"
+        journal: Cretaceous Research
+        publisher: Elsevier BV
+        volume: "116"
+        doi: 10.1016/j.cretres.2020.104560
+        notes: |
+          Prints "Campanian–Maastrichtian" after Nesbitt and colleagues (2011), who print no Maastrichtian; it does not count.
   Jehol:
     rank: group
     description: The Jehol Group is a group in Liaoning, China, dated to the Barremian to Aptian stages of the Early Cretaceous. It includes the Jiufotang Formation and the Yixian Formation. Dinosaurs known from it include Microraptor, Caudipteryx, Liaoningosaurus, Beipiaosaurus and 48 other genera.
@@ -243448,17 +243729,22 @@ stratigraphy:
           Refers to "the Upper Cretaceous Mesaverde Group of the San Juan Basin", with which Zuni basin strata were once thought to correlate in part.
   Miaogou:
     rank: formation
-    lithology: dark brownish-red muddy sandstone, with purplish-red conglomerate interbeds
-    description: The Miaogou Formation is a formation in Inner Mongolia, China, dated to the Barremian to Albian stages of the Early Cretaceous. It consists mainly of dark brownish-red muddy sandstone, with purplish-red conglomerate interbeds. Dinosaurs known from it include Yuanyanglong, Chilantaisaurus, Gobisaurus, Probactrosaurus and Shaochilong.
+    lithology: red, gray and yellow conglomerate, sandstone and mudstone, with marl
+    description: |
+      The Miaogou Formation is a formation in Inner Mongolia, China, dated to the Barremian to Cenomanian stages of the Early Cretaceous and the Late Cretaceous. It consists mainly of red, gray and yellow conglomerate, sandstone and mudstone, with marl. Dinosaurs known from it include Yuanyanglong, Chilantaisaurus, Gobisaurus, Probactrosaurus and Shaochilong.
+
+      The formation was named in the Chaoshui Basin of Alxa Right Banner, Inner Mongolia, and the name is also used in the neighboring Yabulai Basin. It now takes in two formations that were once mapped separately farther east, on the western edge of the Ulan Buh Desert in Alxa Left Banner: the Dashuigou Formation, also printed as Dashuiguo and Tashuikou, and the Wulanhushao Formation above it, also printed as Ulanhushao and Ulanhushi. The dinosaur localities of Maortu and Dashuigou lie in those beds, so older papers give their dinosaurs under the two former names, or under the Ulansuhai Formation, which is a separate and younger unit. The youngest beds, those once called Wulanhushao, are the only ones dated to the Late Cretaceous.
     period:
       name:
         - Early Cretaceous
+        - Late Cretaceous
       stage:
         - Barremian
         - Aptian
         - Albian
+        - Cenomanian
       from_ma: 125.77
-      to_ma: 100.5
+      to_ma: 93.9
     references:
       - id: hao2024a
         authors: Hao, M.; Li, Z.; Wang, Z.; Wang, S.; Ma, F.; Qinggele; King, J. L.; Pei, R.; Zhao, Q.; Xu, X.
@@ -243470,7 +243756,15 @@ stratigraphy:
         pages: "106023"
         doi: 10.1016/j.cretres.2024.106023
         notes: |
-          Gives "Miaogou Formation (Aptian-Albian)", and says the formation incorporated the formerly abandoned Dashuigou and Wulanhushao Formations, to which the Maortu fossils had been assigned.
+          Places the Maortu dinosaur beds in the formation, reports that it absorbed the Dashuigou and Wulanhushao formations, and proposes an Aptian-Albian age for the Maortu beds.
+      - id: gao2014a
+        authors: Gao, Z. J.; Chen, K. Q.; Gao, L. Z. (eds.)
+        year: 2014
+        title: 中国岩石地层名称辞典 [Dictionary of Chinese Lithostratigraphic Names]
+        publisher: University of Electronic Science and Technology of China Press, Chengdu
+        isbn: 978-7-5647-2507-5
+        notes: |
+          Source of the merger. Records the Wulanhushao and Dashuigou formations as merged into the Miaogou, without an author or a date.
       - id: vanitterbeeck2001a
         authors: Van Itterbeeck, J.; Bultynck, P.; Li, G. W.; Vandenberghe, N.
         year: 2001
@@ -243480,7 +243774,54 @@ stratigraphy:
         issue: Supplément
         pages: 51-70
         notes: |
-          Dates the continental strata of the Dashuiguo area as Barremian–Albian on charophytes, and relays an Aptian–Albian age for the nearby Moartu dinosaur locality from Rozhdestvensky (1966) and Norman and Weishampel (1990).
+          Source of the Barremian to Albian, from charophytes in a section it calls the Dashuiguo Formation, taken here as a spelling of Dashuigou.
+      - id: vanitterbeeck2004a
+        authors: Van Itterbeeck, J.; Markevich, V. S.; Horne, D. J.
+        year: 2004
+        title: The age of the dinosaur-bearing Cretaceous sediments at Dashuiguo, Inner Mongolia, P.R. China based on charophytes, ostracods and palynomorphs
+        journal: Cretaceous Research
+        volume: "25"
+        pages: 391-409
+        doi: 10.1016/j.cretres.2004.02.001
+        notes: |
+          Dates the same section Barremian from pollen and spores, and Barremian-Albian from ostracods and charophytes.
+      - id: rozhdestvensky1966a
+        authors: Rozhdestvensky, A. K.
+        year: 1966
+        title: Novye igyanodonti ie tsentrallinoy Asii. Phillogeneticheskye y taksonomicheskye veaimoothoshenia poednich Iguanodontidae y rannich Hadrosauridae [New iguanodonts from central Asia. Phylogenetic and taxonomic relationships of late Iguanodontidae and early Hadrosauridae]
+        journal: Paleontologicheskii Zhurnal
+        volume: "1966"
+        issue: "3"
+        pages: 103-116
+        notes: |
+          Dates the two lower bone beds at Maortu Aptian-Albian and has the site reach the bottom of the Upper Cretaceous.
+      - id: hu1964a
+        authors: Hu, S. Y.
+        year: 1964
+        title: "[Carnosaurian remains from Alashan, Inner Mongolia]"
+        journal: Vertebrata PalAsiatica
+        volume: "8"
+        issue: "1"
+        pages: 42-63
+        notes: |
+          Source of the Late Cretaceous for the beds at Dashuigou, which it places above those at Maortu.
+      - id: zhang2009b
+        authors: Zhang, S. (ed.)
+        year: 2009
+        title: Geological Formation Names of China (1866–2000)
+        publisher: Higher Education Press, Beijing; Springer, Berlin
+        doi: 10.1007/978-3-540-93824-8
+        notes: |
+          Gives the type locality at Miaogou in Alxa Right Banner and describes the beds there.
+      - id: norman1990a
+        authors: Norman, D. B.; Weishampel, D. B.
+        year: 1990
+        title: Iguanodontidae and related ornithopods
+        book: The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 510-533
+        notes: |
+          Lists Probactrosaurus from the "Dashuigou Formation" as Aptian-Albian in a table; adds no stage.
       - id: jerzykiewicz1991a
         authors: Jerzykiewicz, T.; Russell, D. A.
         year: 1991
@@ -243492,34 +243833,14 @@ stratigraphy:
         pages: 345-377
         doi: 10.1016/0195-6671(91)90015-5
         notes: |
-          Cited by Van Itterbeeck and colleagues (2001) for the Khukhetian age ending before the late Albian.
-      - id: zhang2009b
-        authors: Zhang, S. (ed.)
-        year: 2009
-        title: Geological Formation Names of China (1866–2000)
-        publisher: Higher Education Press, Beijing; Springer, Berlin
-        doi: 10.1007/978-3-540-93824-8
+          Reports trionychid turtles from Maortu and gives the locality no age.
+      - id: neimongol1991a
+        authors: Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region
+        year: 1991
+        title: Regional Geology of Nei Mongol (Inner Mongolia) Autonomous Region
+        publisher: Geological Publishing House, Beijing
         notes: |
-          Source of the lithology.
-      - id: rozhdestvensky1966a
-        authors: Rozhdestvensky, A. K.
-        year: 1966
-        title: Novye igyanodonti ie tsentrallinoy Asii. Phillogeneticheskye y taksonomicheskye veaimoothoshenia poednich Iguanodontidae y rannich Hadrosauridae [New iguanodonts from central Asia. Phylogenetic and taxonomic relationships of late Iguanodontidae and early Hadrosauridae]
-        journal: Paleontologicheskii Zhurnal
-        volume: "1966"
-        issue: "3"
-        pages: 103-116
-        notes: |
-          Cited by Van Itterbeeck and colleagues (2001) for an Aptian–Albian age of the Moartu strata, from the phylogenetic position of their iguanodonts.
-      - id: norman1990a
-        authors: Norman, D. B.; Weishampel, D. B.
-        year: 1990
-        title: Iguanodontidae and related ornithopods
-        book: The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
-        publisher: University of California Press, Berkeley
-        pages: 510-533
-        notes: |
-          Cited by Van Itterbeeck and colleagues (2001) beside Rozhdestvensky (1966) for the same Aptian–Albian age.
+          Source of the Late Cretaceous, the Cenomanian and the lithology. Describes the Miaogou, Dashuigou and Wulanhushao as three formations and places the base of the Upper Cretaceous at the base of the Wulanhushao.
   Middle Dinosaur:
     rank: member
     parent: Tendaguru
