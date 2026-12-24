@@ -1,5 +1,21 @@
 # *Abditosaurus*
 
+## Which dorsal vertebrae of *Abditosaurus* lack the centroprezygapophyseal lamina?
+
+*2026-12-24*
+
+**Conclusion.** The first middle ones. The diagnosis of Vila and colleagues (2022) gives the absence for the anterior and first middle dorsal vertebrae, but another of its characters has the anterior centrodiapophyseal lamina intersect this same lamina in the anterior dorsals. Their supplement describes the intersection in the anterior dorsals and the absence in its account of the middle ones, so the entry is limited to the first middle vertebrae. Governs `diagnostic_features` on [*Abditosaurus*](../../../genera/A/Abditosaurus.yml).
+
+**Evidence.**
+- vila2022a, p. 289, Diagnosis: "anterior dorsal vertebrae with anterior centrodiapophyseal lamina (acdl) not reaching centrum but intersecting centroprezygapophyseal lamina".
+- vila2022a, Supplementary Information, p. 25: "In the anterior dorsal vertebrae, the anterior centrodiapophyseal lamina (acdl) does not reach the centrum because it intersects the centroprezygapophyseal lamina".
+- vila2022a, Supplementary Information, p. 26: "Unlike some other Ibero-Armorican titanosaurs and many other titanosaurs, the centroprezygapophyseal (cprl) lamina is absent."
+
+**Ruled out.**
+- *The absence as a combination character.* The description leaves room for other titanosaurs without the lamina, but the diagnosis marks the absence as an autapomorphy, and the record follows the diagnosis.
+
+**Open.** Nothing.
+
 ## Which catalogue numbers make up the *Abditosaurus kuehnei* holotype?
 
 *2026-08-01*

@@ -1,5 +1,23 @@
 # *Abelisaurus*
 
+## Which diagnosis does *Abelisaurus* carry?
+
+*2026-12-24*
+
+**Conclusion.** That of Carrano and Sampson (2008), whose two characters form one combination entry, with `described_in: carrano2008a`. They keep the species and find that most of the original diagnosis belongs to wider groups. They mark neither character as an autapomorphy, and a knob at the place of the second is reported in other abelisaurids. Governs `diagnostic_features` and `described_in` on [*Abelisaurus*](../../../genera/A/Abelisaurus.yml).
+
+**Evidence.**
+- carrano2008a, p. 190: the two characters, headed "Diagnosis" and closed with "(new diagnosis)".
+- carrano2008a, p. 191: "Most of the original diagnosis (e.g. contact of lacrimal and postorbital lateral to frontal, orbital 'overhang', nasal rugosities; Bonaparte & Novas 1985) now pertains to Abelisauridae or even more inclusive groups".
+- carrano2008a, p. 223, on the rugosities along the postorbital and squamosal: "in some taxa *(Carnotaurus, Abelisaurus)* are enlarged into a distinct, larger knob".
+- gianechini2015a, p. 11: *Abelisaurus* "shares with *Carnotaurus* a knob-like dorsalmost postorbital–squamosal contact".
+
+**Ruled out.**
+- *The diagnosis of Bonaparte and Novas (1985).* Carrano and Sampson (2008) replace it.
+- *Both characters as autapomorphies.* Carrano and Sampson (2008, p. 190) identify taxa without usable autapomorphies "by the lack of a formal diagnosis", which could imply that every diagnosis they give lists autapomorphies. They don't state that for this species.
+
+**Open.** That the knob and the bump are the same feature is inferred from the bones that form them. Paulina-Carabajal (2011), on the braincases of abelisaurids from north Patagonia, was not read and may bear on it.
+
 ## Which Lago Pellegrini quarry yielded the *Abelisaurus comahuensis* holotype?
 
 *2026-08-11*
@@ -35,9 +53,15 @@
 
 ## References
 
+- `carrano2008a`: Carrano, M. T.; Sampson, S. D. (2008). The Phylogeny of Ceratosauria (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 6(2): 183-236. doi:10.1017/S1477201907002246
+- `gianechini2015a`: Gianechini, F. A.; Apesteguía, S.; Landini, W.; Finotti, F.; Juárez Valieri, R. D.; Zandonai, F. (2015). New abelisaurid remains from the Anacleto Formation (Upper Cretaceous), Patagonia, Argentina. *Cretaceous Research* 54: 1-16.
 - `bonaparte1985b`: Bonaparte, J. F.; Novas, F. E. (1985). Abelisaurus comahuensis, n.g., n.sp., Carnosauria del Crétacico Tardio de Patagonia [Abelisaurus comahuensis, n.g., n.sp., Carnosauria from the Late Cretaceous of Patagonia]. *Ameghiniana* 21: 259-265.
 - `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum*, new series, 111: 1-173.
 - `cerda2021a`: Cerda, I.; Zurriaguz, V. L.; Carballido, J. L.; González, R.; Salgado, L. (2021). Osteology, paleohistology and phylogenetic relationships of Pellegrinisaurus powelli (Dinosauria: Sauropoda) from the Upper Cretaceous of Argentinean Patagonia. *Cretaceous Research* 128. doi:10.1016/j.cretres.2021.104957
 - `sabaj2020a`: Sabaj, M. H. (2020). Codes for natural history collections in ichthyology and herpetology. *Copeia* 108(3): 593-669. doi:10.1643/ASIHCODONS2020
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.
+
+## Other references
+
+- `paulina-carabajal2011a`: Paulina-Carabajal, A. (2011). Braincases of abelisaurid theropods from the Upper Cretaceous of north Patagonia. *Palaeontology* 54(4): 793-806. doi:10.1111/j.1475-4983.2011.01055.x

@@ -1,5 +1,22 @@
 # *Aardonyx*
 
+## Do later comparisons count against two of the *Aardonyx* autapomorphies?
+
+*2026-12-24*
+
+**Conclusion.** No. The record keeps the nine autapomorphies of Yates and colleagues (2010), including the low cervical diapophyses and the large biceps scar. Later papers report something similar in other taxa, but not the condition as the diagnosis gives it. The sixteen further characters of the diagnosis form one combination entry. Governs `diagnostic_features` on [*Aardonyx*](../../../genera/A/Aardonyx.yml).
+
+**Evidence.**
+- yates2010b, p. 788: "reduced cervical diapophyses that remain as low tubercles, with a concomitant absence of the diapophyseal laminae, along the full length of the cervical series".
+- mcphee2017a, p. 834, on one cervical vertebra of *Pulanesaura*: "As in *Aardonyx*, the diapophyses are preserved as low tubercles", with the usual form "likely to have been more developed in more posterior cervical vertebrae".
+- otero2015a, p. 601, on the biceps scar: "also present in *Mussaurus*, *Aardonyx*, *Melanorosaurus*, and *Antetonitrus*, although in *Sefapanosaurus* it is much more developed".
+
+**Ruled out.**
+- *The low diapophyses as a combination character.* McPhee and Choiniere (2017) compare a single vertebra, and expect the others to differ.
+- *The biceps scar as a combination character.* Yates and colleagues (2010) diagnose the genus by its size, 13% of the length of the radius. Otero and colleagues (2015) give no measurement to compare.
+
+**Open.** A measurement of the scar in *Sefapanosaurus* would test the second.
+
 ## Do the printed Spion Kop 932 coordinates locate the *Aardonyx celestae* holotype?
 
 *2026-08-11*
@@ -22,6 +39,8 @@
 ## References
 
 - `yates2010b`: Yates, A. M.; Bonnan, M. F.; Neveling, J.; Chinsamy, A.; Blackbeard, M. G. (2010). A new transitional sauropodomorph dinosaur from the Early Jurassic of South Africa and the evolution of sauropod feeding and quadrupedalism. *Proceedings of the Royal Society B: Biological Sciences* 277(1682): 787-794. doi:10.1098/rspb.2009.1440
+- `mcphee2017a`: McPhee, B. W.; Choiniere, J. N. (2017). The osteology of Pulanesaura eocollum: implications for the inclusivity of Sauropoda (Dinosauria). *Zoological Journal of the Linnean Society*. doi:10.1093/zoolinnean/zlx074
+- `otero2015a`: Otero, A.; Krupandan, E.; Pol, D.; Chinsamy, A.; Choiniere, J. (2015). A new basal sauropodiform from South Africa and the phylogenetic relationships of basal sauropodomorphs. *Zoological Journal of the Linnean Society* 174(3): 589-634. doi:10.1111/zoj.12247
 - `yates2011a`: Yates, A. M.; Bonnan, M. F.; Neveling, J. (2011). A new basal sauropodomorph dinosaur from the Early Jurassic of South Africa. *Journal of Vertebrate Paleontology* 31(3): 610-625. doi:10.1080/02724634.2011.560626
 - `mcphee2015a`: McPhee, B. W.; Bonnan, M. F.; Yates, A. M.; Neveling, J.; Choiniere, J. N. (2015). A new basal sauropod from the pre-Toarcian Jurassic of South Africa: evidence of niche-partitioning at the sauropodomorph-sauropod boundary? *Scientific Reports* 5(1). doi:10.1038/srep13224
 - `mcphee2017b`: McPhee, B. W.; Bordy, E. M.; Sciscio, L.; Choiniere, J. N. (2017). The sauropodomorph biostratigraphy of the Elliot Formation of southern Africa: tracking the evolution of Sauropodomorpha across the Triassic-Jurassic boundary. *Acta Palaeontologica Polonica* 62(3): 441-465.
