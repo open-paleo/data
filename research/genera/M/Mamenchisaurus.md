@@ -1,5 +1,29 @@
 # *Mamenchisaurus*
 
+## Is *Mamenchisaurus jingyanensis* a valid species, and what is its type?
+
+*2026-12-24*
+
+**Conclusion.** Valid. Zhang and colleagues (1998) name it on CV 00734, a skull and partial skeleton from Meiwang, and compare it with the other species of the genus. Wang and colleagues (2019) list it among the widely accepted species, and Ren and colleagues (2024) count it as valid. Whether the referred species belong together is covered by the genus's `dispute`. The holotype comes from the lower or middle part of the Upper Shaximiao, and no paper read gives that level a stage, so the species takes the formation's stages. Governs the *M. jingyanensis* block on [*Mamenchisaurus*](../../../genera/M/Mamenchisaurus.yml).
+
+The formal diagnosis marks no character as unique, and many are general to the genus. The `diagnostic_features` instead give the differences from other species that the authors use to separate it. The paper states no pronunciation, so the `phonetic` rests on [the rules on names](../../../rules/names.md) and on our judgment.
+
+**Evidence.**
+- zhang1998a, p. 61: "since the new species was found mainly in Jingyan County, the county name is used as its species name" (translated).
+- zhang1998a, p. 62, holotype CV 00734: found in "a quarry about 200 m from the township government offices at Meiwang Township" (translated).
+- zhang1998a, p. 62: the three sites lie "between 100 and 200 m above the conchostracan" bed at the base of the Upper Shaximiao; "The age should be early Late Jurassic" (translated).
+- zhang1998a, p. 65: "the largest individual of the Jingyan specimens should have a length of about 26 m" (translated).
+- zhang2001b, p. 39: "the largest individuals of *Mamenchisaurus jingyanensis* exceed 30 m in length" (translated).
+- wang2019c, p. 6: "Six of the nine named Mamenchisaurus species have been widely accepted", "M. jinyanensis" among them.
+- ren2024a, p. 475: it is listed among the "Late Jurassic valid species of *Mamenchisaurus*".
+
+**Ruled out.**
+- *Sanjiang as the type locality.* Peng and colleagues (2019) lists the species from Yuebo Village, Sanjiang, which is the site of the paratype, JV 002.
+- *A length of more than 30 m.* Zhang and Li (2001) give it for the largest individuals, without the measurements behind it.
+- *Late Jurassic alone as the age.* The authors follow the placement of the whole Upper Shaximiao in the Late Jurassic, which later papers contest (see [Shaximiao](../../stratigraphy/s/shaximiao.md)).
+
+**Open.** Upchurch and colleagues (2004) credit the name to "Zhang et Li, 1996 *vide* Zhang et Chen, 1996". Zhang and Chen (1996) was not read. If it published the name with a description, the species would date from 1996.
+
 ## How old is the *Mamenchisaurus anyuensis* holotype?
 
 *2026-12-21*
@@ -137,10 +161,13 @@ He and colleagues' formal diagnosis lists characters without marking any as uniq
 
 ## References
 
+- `zhang1998a`: Zhang, Y. H.; Li, K.; Zeng, Q. H. (1998). 四川盆地晚侏罗世蜥脚类一新种 [A new species of sauropod from the Late Jurassic of the Sichuan Basin (Mamenchisaurus jingyanensis sp. nov.)]. *Journal of Chengdu University of Technology* 25(1): 61-70.
+- `zhang2001b`: Zhang, Y. G.; Li, J. J. (2001). 井研马门溪龙（Mamenchisaurus jingyanensis）新材料的补充研究 [Supplementary study of new material of Mamenchisaurus jingyanensis]. In *Proceedings of the Eighth Annual Meeting of the Chinese Society of Vertebrate Paleontology (Deng, T.; Wang, Y., eds.)*, pp. 35-39. China Ocean Press, Beijing.
+- `wang2019c`: Wang, J.; Norell, M. A.; Pei, R.; Ye, Y.; Chang, S. C. (2019). Surprisingly young age for the mamenchisaurid sauropods in South China. *Cretaceous Research* 104: 104176. doi:10.1016/j.cretres.2019.07.006
+- `ren2024a`: Ren, X. X.; Wang, X. R.; Ji, Y. N.; Guo, Z.; Ji, Q. (2024). The first mamenchisaurid from the Upper Jurassic Dongxing Formation of Guangxi, southernmost China. *Historical Biology* 37(3): 465-478. doi:10.1080/08912963.2024.2309287
 - `li2008a`: Li, P. X.; Fang, X. S.; Cheng, Z. W.; Zhang, Z. J. (2008). 川滇陆相侏罗系—白垩系界线划分 [Nonmarine Jurassic–Cretaceous boundary in Sichuan and Yunnan, China]. *Geological Bulletin of China* 27(3): 293-299.
 - `liu1990a`: Liu, Z. W. (1990). 四川省安岳县恐龙埋藏特征及环境意义 [Burial features and environmental significance of the dinosaurs from Anyue, Sichuan]. *Sedimentary Facies and Palaeogeography*: 34-41.
 - `he1996a`: He, X. L.; Yang, S. H.; Cai, K. J.; Li, K.; Liu, Z. W. (1996). A new species of sauropod, Mamenchisaurus anyuensis sp. nov. In *Papers on Geosciences Contributed to the 30th International Geological Congress*, pp. 83-86.
-- `wang2019c`: Wang, J.; Norell, M. A.; Pei, R.; Ye, Y.; Chang, S. C. (2019). Surprisingly young age for the mamenchisaurid sauropods in South China. *Cretaceous Research* 104: 104176. doi:10.1016/j.cretres.2019.07.006
 - `xing2015a`: Xing, L.; Miyashita, T.; Zhang, J.; Li, D.; Ye, Y.; Sekiya, T.; Wang, F.; Currie, P. J. (2015). A new sauropod dinosaur from the Late Jurassic of China and the diversity, distribution, and relationships of mamenchisaurids. *Journal of Vertebrate Paleontology* 35(1): e889701. doi:10.1080/02724634.2014.889701
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
 - `wei2025a`: Wei, X.; Tan, Y.; Jiang, S.; Ding, J.; Li, L.; Wang, X.; Liu, Y.; Wei, G.; Li, D.; Liu, Y.; Peng, G.; Zhang, S.; Lao, C. (2025). A new mamenchisaurid from the Upper Jurassic Suining Formation of the Sichuan Basin in China and its implication on sauropod gigantism. *Scientific Reports* 15(1). doi:10.1038/s41598-025-09796-0
@@ -160,3 +187,6 @@ He and colleagues' formal diagnosis lists characters without marking any as uniq
 - `moore2020a`: Moore, A. J.; Upchurch, P.; Barrett, P. M.; Clark, J. M.; Xu, X. (2020). Osteology of Klamelisaurus gobiensis (Dinosauria, Eusauropoda) and the evolutionary history of Middle-Late Jurassic Chinese sauropods. *Journal of Systematic Palaeontology* 18(16): 1299-1393. doi:10.1080/14772019.2020.1759706
 - `li2012b`: Li, Z. G. (2012). The quantitative phylogenetic analysis of Mamenchisaurus anyuensis. Masters thesis, Chengdu University of Technology.
 - `ouyang2002a`: Ouyang, H.; Ye, Y. (2002). The First Mamenchisaurian Skeleton with Complete Skull: Mamenchisaurus youngi. Sichuan Science and Technology Press, Chengdu.
+- `peng2019a`: Peng, G. Z.; Qin, G.; Ye, Y.; Zhu, T. X.; Hao, B. Q.; Jiang, S.; Tang, W.; Li, S. J. (2019). 四川恐龙化石的发现与研究 [Discovery and research of dinosaur fossils in Sichuan]. *Acta Geologica Sichuan* 39(2): 215-223. doi:10.3969/j.issn.1006-0995.2019.02.008
+- `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
+- `zhang1996b`: Zhang, Y.; Chen, W. (1996). Preliminary research on the classification of sauropods from the Sichuan Basin, China. In *The Continental Jurassic (Morales, M., ed.)*, pp. 97-107. *Museum of Northern Arizona Bulletin* 60.
