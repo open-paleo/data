@@ -1,5 +1,29 @@
 # *Plateosaurus*
 
+## Is *Plateosaurus longiceps* a valid species, and how is it recorded?
+
+*2026-12-24*
+
+**Conclusion.** Disputed, with a species block of its own. Galton and Kermack (2010) and Sues and Schoch (2025) keep it apart from *P. trossingensis*. Moser (2003) sinks it into *P. engelhardti*, and Prieto-Márquez and Norell (2011) into *P. erlenbergiensis*. Lallensack and colleagues (2021) compare the skulls from Halberstadt, Trossingen and Frick, find no evidence for more than one species, and leave open whether the reported differences separate two. The name dates from the first part of Jaekel's paper, in 1913, and the holotype is MB.R.1937. The type horizon follows Sues and Schoch, as it does for [*Pterospondylus*](Pterospondylus.md), from the same pit. This entry supersedes the conclusion of the 2026-10-29 and 2026-11-14 entries below that the species stays unadded. Governs the *P. longiceps* block and the `dispute` on [*Plateosaurus*](../../../genera/P/Plateosaurus.yml).
+
+**Evidence.**
+- jaekel1913a, pl. 3: "*Plateosaurus longiceps* n. sp."
+- galton2012b, p. 205: "*Plateosaurus longiceps* Jaekel, 1913 (June, pl. 3)"; the holotype "is now just a complete skull in the Museum für Naturkunde"; the associated bones "have been mislaid or lost".
+- galton2010b, p. 361, on the hook-like process of the pterygoid: "this might be an autapomorphic character of the species of *Plateosaurus* from this quarry (*P. trossingensis*) compared to that from Halberstadt".
+- lallensack2021a, p. 25, on that process: "this feature is potentially variable within species of basal sauropodomorphs and requires re-evaluation".
+- lallensack2021a, p. 25: "whether these differences warrant the recognition of separate species is unclear"; p. 27: "the skull material from the three bonebeds bears no evidence for the presence of more than one species".
+- schaeffer2024b, p. 18, on the same process in the *P. trossingensis* holotype: distortion tilts the bone, "making it seem like it wraps around the basipterygoid process".
+- sues2025a, p. 462: "Top of Arnstadt Formation, Middle Keuper Subgroup. Age: Late Triassic (Norian: Sevatian)"; of the diagnosis, "Schaeffer (pers. comm.) has questioned the diagnostic value of these features".
+- moser2003a, p. 149: "GALTON (1985d) wrongly designates both skeletons XXIV and XXV as syntypes of *Plateosaurus longiceps*" (translated).
+
+**Ruled out.**
+- *A synonym of* P. trossingensis*.* Schaeffer (2024) counts Halberstadt among the main localities of specimens referred to *P. trossingensis*, but doesn't sink the name.
+- *`status: disputed` on* P. trossingensis *too.* *P. longiceps* appears to be slightly the older name, but *P. trossingensis* is the type species, and current work treats it as valid.
+- *The palate and braincase characters of Galton and Upchurch (2004) as the diagnosis.* Their *P. longiceps* includes *P. trossingensis*, so the characters don't separate the two.
+- *Syntypes.* Galton (1985) counts skeletons XXIV and XXV as syntypes. The plate that names the species shows only the skull of XXIV.
+
+**Open.** The diagnosis is weak. It follows Sues and Schoch (2025), but Galton (2012) finds the Halberstadt sacra "indistinguishable" from those of Trossingen. The paper it comes from, Galton's 2001 review of the referred species, was not read.
+
 ## Which synonym blocks are *Dimodosaurus* and *D. poligniensis* placed under?
 
 *2026-12-07*
@@ -151,6 +175,13 @@
 
 ## References
 
+- `jaekel1913a`: Jaekel, O. (1913). Über die Wirbeltierfunde in der oberen Trias von Halberstadt [On the Vertebrate Finds in the Upper Triassic of Halberstadt]. *Paläontologische Zeitschrift* 1(1): 155-160.
+- `galton2012b`: Galton, P. M. (2012). Case 3560. Plateosaurus engelhardti Meyer, 1837 (Dinosauria, Sauropodomorpha): proposed replacement of unidentifiable name-bearing type by a neotype. *Bulletin of Zoological Nomenclature* 69(3): 203-212. doi:10.21805/bzn.v69i3.a15
+- `galton2010b`: Galton, P. M.; Kermack, D. (2010). The anatomy of Pantydraco caducus, a very basal sauropodomorph dinosaur from the Rhaetian (Upper Triassic) of South Wales, UK. *Revue de Paléobiologie* 29: 341-404.
+- `lallensack2021a`: Lallensack, J. N.; Teschner, E. M.; Pabst, B.; Sander, P. M. (2021). New skulls of the basal sauropodomorph Plateosaurus trossingensis from Frick, Switzerland: Is there more than one species? *Acta Palaeontologica Polonica* 66(1): 1-28. doi:10.4202/app.00804.2020
+- `schaeffer2024b`: Schaeffer, J. (2024). Osteological redescription of the holotype of Plateosaurus trossingensis (Dinosauria: Sauropodomorpha) from the Upper Triassic of SW Germany and its phylogenetic implications. *Journal of Systematic Palaeontology* 22(1): 2335387. doi:10.1080/14772019.2024.2335387
+- `sues2025a`: Sues, H. D.; Schoch, R. R. (2025). Synopsis of the Triassic reptiles from Germany. *Fossil Record* 28(2): 411-483. doi:10.3897/fr.28.164405
+- `moser2003a`: Moser, M. (2003). Plateosaurus engelhardti Meyer, 1837 (Dinosauria: Sauropodomorpha) aus dem Feuerletten (Mittelkeuper; Obertrias) von Bayern. *Zitteliana Reihe B* 24: 3-186.
 - `huene1908a`: Huene, F. V. (1908). Die Dinosaurier der Europäischen Triasformation mit berücksichtigung der Ausseuropäischen vorkommnisse [The dinosaurs of the European Triassic formations with consideration of occurrences outside Europe]. *Geologische und Palaeontologische Abhandlungen* Suppl. 1(1): 1-419.
 - `galton1990a`: Galton, P. M. (1990). Basal Sauropodomorpha-Prosauropoda. In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 320-344. University of California Press, Berkeley.
 - `galton1998a`: Galton, P. M. (1998). The prosauropod dinosaur Plateosaurus (Dimodosaurus) poligniensis (Pidancet & Chopard, 1862) (Upper Triassic, Poligny, France). *Neues Jahrbuch für Geologie und Paläontologie, Abhandlungen* 207(2): 255-288. doi:10.1127/njgpa/207/1998/255
@@ -159,11 +190,12 @@
 - `galton2004a`: Galton, P. M.; Upchurch, P. (2004). Prosauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 232-258. University of California Press, Berkeley.
 - `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
-- `moser2003a`: Moser, M. (2003). Plateosaurus engelhardti Meyer, 1837 (Dinosauria: Sauropodomorpha) aus dem Feuerletten (Mittelkeuper; Obertrias) von Bayern. *Zitteliana Reihe B* 24: 3-186.
 - `prieto-márquez2011a`: Prieto-Márquez, A.; Norell, M. A. (2011). Redescription of a nearly complete skull of Plateosaurus (Dinosauria: Sauropodomorpha) from the Late Triassic of Trossingen (Germany). *American Museum Novitates*: 1-58. doi:10.1206/3727.2
-- `galton2012b`: Galton, P. M. (2012). Case 3560. Plateosaurus engelhardti Meyer, 1837 (Dinosauria, Sauropodomorpha): proposed replacement of unidentifiable name-bearing type by a neotype. *Bulletin of Zoological Nomenclature* 69(3): 203-212. doi:10.21805/bzn.v69i3.a15
-- `sues2025a`: Sues, H. D.; Schoch, R. R. (2025). Synopsis of the Triassic reptiles from Germany. *Fossil Record* 28(2): 411-483. doi:10.3897/fr.28.164405
 - `regaladofernández2022a`: Regalado Fernández, O. R.; Werneburg, I. (2022). A new massopodan sauropodomorph from Trossingen Formation (Germany) hidden as 'Plateosaurus' for 100 years in the historical Tübingen collection. *Vertebrate Zoology* 72: 771-822. doi:10.3897/vz.72.e86348
 - `yates2003b`: Yates, A. M. (2003). The species taxonomy of the sauropodomorph dinosaurs from the Löwenstein Formation (Norian, Late Triassic) of Germany. *Palaeontology* 46(2): 317-337. doi:10.1111/j.0031-0239.2003.00301.x
 - `galton1985c`: Galton, P. M. (1985). The poposaurid thecodontian Teratosaurus suevicus v. Meyer, plus referred specimens mostly based on prosauropod dinosaurs, from the Middle Stubensandstein (Upper Triassic) of Nordwürttemberg. *Stuttgarter Beiträge zur Naturkunde, Serie B (Geologie und Paläontologie)* 116: 1-29.
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
+
+## Other references
+
+- `galton1985e`: Galton, P. M. (1985). Cranial anatomy of the prosauropod dinosaur Plateosaurus from the Knollenmergel (Middle Keuper, Upper Triassic) of Germany. II. All the cranial material and details of soft-part anatomy. *Geologica et Palaeontologica* 19: 119-159.
