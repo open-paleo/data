@@ -22,6 +22,20 @@
 - Warner-Cowgill and colleagues (2026) include the Portuguese specimens in *T. tanneri*, so two of its autapomorphies don't separate it from *T. gurneyi* as the record holds them: ten maxillary alveoli, and the large opening on the jugal ramus of the maxilla, which they report in the *T. gurneyi* holotype (p. 24). The record follows the published diagnosis.
 - Whether the interdental plates of the *T. tanneri* maxilla from Dry Mesa Quarry have their V-shaped points from damage, as Warner-Cowgill and colleagues (2026) argue (p. 40).
 
+## Which district is the *Torvosaurus gurneyi* type locality in?
+
+*2026-12-24*
+
+**Conclusion.** Leiria. Malafaia and colleagues (2017) place Praia da Vermelha in the municipality of Peniche, which is in Leiria district. Governs `location.region: PT-10` on *Torvosaurus gurneyi* in [*Torvosaurus*](../../../genera/T/Torvosaurus.yml).
+
+**Evidence.**
+- malafaia2017a, p. 51: "In the description of the new species, the authors placed Praia da Vermelha in Lourinhã, but in fact this locality belongs to the Peniche municipality."
+
+**Ruled out.**
+- *Lisbon district.* Hendrickx and Mateus (2014, p. 9) give the locality as "Cliffs of Praia da Vermelha, Lourinhã", and Lourinhã is in Lisbon district. Malafaia and colleagues (2017) correct them.
+
+**Open.** Nothing.
+
 ## Is *Torvosaurus gurneyi* a junior synonym of *T. tanneri*?
 
 *2026-11-10*
