@@ -15,8 +15,8 @@ These rules cover when a genus or species is added or revised, and how we work o
 - **Describing paper.** The paper that names the taxon and designates its type. For a species first named under another genus, it's the paper that named the species, not the one that moved it.
 - **Seed.** A value taken from PBDB, Wikipedia or Wikidata before any paper is read. The intake bootstrap writes seeds.
 - **Verdict.** A paper's own statement on whether the taxon is valid, in the paper's words.
-- **Autapomorphy.** A character that the paper presents as found in this taxon alone. Papers usually mark them, with an asterisk or the word itself.
-- **Combination character.** A character that the paper lists in a diagnosis but that diagnoses the taxon only together with the others.
+- **Autapomorphy.** A character that the paper presents as found in this taxon alone. Papers usually mark them, with an asterisk or the word itself. A character counts as one without the mark when the paper calls it unique to the taxon in other words.
+- **Combination character.** Any other character in a diagnosis. It diagnoses the taxon only together with the others, whether the paper describes a unique combination or leaves the character unmarked.
 - **Emended diagnosis.** A diagnosis that a later paper publishes in place of an earlier one.
 
 ## Sources
@@ -152,7 +152,7 @@ The research entry lists each character that was moved or removed, with the stat
 ### What goes in `diagnostic_features`
 
 - Give each autapomorphy as its own entry.
-- Give the combination characters together as one entry, beginning with the phrase "Unique combination of". A combination character listed on its own reads as an autapomorphy, which the paper doesn't claim.
+- Give the combination characters together as one entry, beginning with the phrase "Unique combination of". A combination character listed on its own reads as an autapomorphy, which the paper doesn't claim. The exception is a diagnosis with only one combination character, which is given as its own entry without the phrase, because one character isn't a combination.
   - Example: [*Jiangzhousaurus*](../genera/J/Jiangzhousaurus.yml) has two autapomorphies and one combination entry with the other four characters.
 - Each entry has to stand on its own. A reader who doesn't know the other taxa should be able to picture the feature.
 - Don't begin an entry with a rank or a species name in brackets. Where an entry's scope needs stating, give it in words: "In the type species, …".
