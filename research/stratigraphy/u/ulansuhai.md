@@ -1,5 +1,28 @@
 # Ulansuhai
 
+## What does the 1991 Regional Geology of Nei Mongol print about the formation?
+
+*2026-12-23*
+
+**Conclusion.** Supersedes, in the two entries on the formation's age and on which rocks it covers, the statements that the 1991 Regional Geology was not read and that the limit from the basalts is relayed from an unread work; their conclusions stand. The volume names the formation itself, with the type section north of Wuliji Sumu, Alxa Left Banner. Its dates on the Suhongtu Formation below are 146 Ma near Suhongtu and 111 and 92 Ma at two places in Alxa Right Banner, so the 92 Ma of Kobayashi and Lü (2003) is not from the type area. They remain dates on rock below the formation, a lower limit that adds no stage. The volume's own age for the formation is the late Late Cretaceous, from fossils like those of the Erlian Formation, and it names no stage. The unit also covers the beds the volume places in it near Dibitehudug in Urad Rear Banner and in the west of the Erlian subregion. Governs the note on neimongol1991a on [Ulansuhai](../../../stratigraphy/u/ulansuhai.yml); `stages: [Campanian]` is unchanged.
+
+**Evidence.**
+- neimongol1991a, p. 272: "The Upper Cretaceous had not previously been named; in this gazetteer it is named the Wulansuhai Formation, with the Wulansuhai section north of Suhongtu as its representative." (translated)
+- neimongol1991a, p. 274: "Considering that this sequence differs in lithology and fossil assemblage from the Erlian (Dabusu) Formation near Erenhot, it is named the Wulansuhai Formation in this volume. The type section is the Wulansuhai section north of Wuliji Sumu, Alxa Left Banner." (translated)
+- neimongol1991a, p. 275: the type section, five beds of mudstone, sandstone and a basal conglomerate of basalt pebbles, more than 93 m, with *Protoceratops* sp. in bed 4, unconformable on the Lower Cretaceous Suhongtu Formation.
+- neimongol1991a, p. 274, of the Suhongtu Formation: "the whole-rock K-Ar isotopic age of the basalt near Suhongtu in this formation is 146 Ma; the whole-rock K-Ar isotopic ages of the basaltic trachyandesite at Ersuhai in Alxa Right Banner and at Shalahulesi to its west are 111 Ma and 92 Ma, respectively" (translated).
+- neimongol1991a, p. 300: "Although the Wulansuhai Formation differs in lithology from the Erlian Formation, its fossil aspect is similar to that of the Erlian Formation, and it should belong to the late Late Cretaceous together with the Sifangtai and Mingshui formations." (translated)
+- neimongol1991a, p. 294: the fauna "In the Erlian and Wulansuhai formations of the middle and late Late Cretaceous" (translated).
+- neimongol1991a, p. 275: beds "Near Dibitehudug, Urad Rear Banner, in the northeastern part of this subregion", with "the dinosaur *Protoceratops* sp. and the dinosaur eggs *Oolithes elongates* Young" (translated); p. 279: in the Erlian subregion the Upper Cretaceous is called the Erlian Formation near Erenhot and to its east, and the Wulansuhai Formation in the west.
+- kobayashi2003b, p. 236: "Basalts from the Suhongtu Formation were dated from 146 to 92 Ma by the whole-rock K-Ar dating method, indicating that the Ulansuhai Formation is at least younger than 92 Ma (report of Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region 1991)."
+- zhang2009b, p. 1193: "First appeared in a 1986 manuscript by No.1 Inner Mongolia Regional Geological Survey Team".
+
+**Ruled out.**
+- *A stage from the volume's "late Late Cretaceous".* It names no stage, and a source that names only part of an epoch gives the period alone.
+- *A stage from the 92 Ma date.* It is a date on the Suhongtu Formation in Alxa Right Banner, below the formation, and a limit adds no stage.
+
+**Open.** Whether Dibitehudug is the locality at Bayan Mandahu; see [Bayan Mandahu](../b/bayan-mandahu.md). Only Chapter 11 of the volume was read. The 1986 manuscript the lexicon names was not read.
+
 ## How old is the Ulansuhai Formation?
 
 *2026-12-23*
@@ -70,16 +93,17 @@
 
 ## References
 
+- `neimongol1991a`: Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region (1991). Regional Geology of Nei Mongol (Inner Mongolia) Autonomous Region. Geological Publishing House, Beijing.
+- `kobayashi2003b`: Kobayashi, Y.; Lü, J. (2003). A new ornithomimid dinosaur with gregarious habits from the Late Cretaceous of China. *Acta Palaeontologica Polonica* 48(2): 235-259. doi:10.5281/zenodo.13315375
+- `zhang2009b`: Zhang, S. (ed.) (2009). Geological Formation Names of China (1866–2000). Higher Education Press, Beijing; Springer, Berlin. doi:10.1007/978-3-540-93824-8
 - `tan2022a`: Tan, K.; Chen, X. Y.; Lu, L. W.; Ji, S. A. (2022). 记内蒙古阿拉善右旗晚白垩世的绘龙属(甲龙科)化石 [On the Ankylosaurid Pinacosaurus from the Late Cretaceous of Alxa Right Banner, Inner Mongolia]. *Acta Geologica Sinica* 96(11): 3733-3740. doi:10.19762/j.cnki.dizhixuebao.2022301
 - `chen2022a`: Chen, X. Y.; Tan, K.; Lu, L. W.; Ji, S. A. (2022). 似希腊鼻原角龙(角龙亚目:原角龙科)在内蒙古阿拉善地区的发现 [Occurrence of Protoceratops hellenikorhinus (Ceratopsia: Protoceratopsidae) in Alxa Region, Western Inner Mongolia, China]. *Acta Geologica Sinica* 96: 3722-3732.
-- `kobayashi2003b`: Kobayashi, Y.; Lü, J. (2003). A new ornithomimid dinosaur with gregarious habits from the Late Cretaceous of China. *Acta Palaeontologica Polonica* 48(2): 235-259. doi:10.5281/zenodo.13315375
 - `brusatte2009a`: Brusatte, S. L.; Benson, R. B. J.; Chure, D. J.; Xu, X.; Sullivan, C.; Hone, D. W. E. (2009). The first definitive carcharodontosaurid (Dinosauria: Theropoda) from Asia and the delayed ascent of tyrannosaurids. *Naturwissenschaften* 96(9): 1051-1058. doi:10.1007/s00114-009-0565-2
 - `evans2021a`: Evans, D. C.; Brown, C. M.; You, H.; Campione, N. E. (2021). Description and revised diagnosis of Asia's first recorded pachycephalosaurid, Sinocephale bexelli gen. nov., from the Upper Cretaceous of Inner Mongolia, China. *Canadian Journal of Earth Sciences* 58(10): 981-992. doi:10.1139/cjes-2020-0190
 - `lucas1998a`: Lucas, S. G.; Estep, J. W. (1998). Vertebrate biostratigraphy and biochronology of the Cretaceous of China. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 1-20. *New Mexico Museum of Natural History and Science Bulletin* 14.
 - `guo2017a`: Guo, Z. X.; Shi, Y. P.; Yang, Y. T.; Jiang, S. Q.; Li, L. B.; Zhao, Z. G. (2017). Inversion of the Erlian Basin (NE China) in the early Late Cretaceous: Implications for the collision of the Okhotomorsk Block with East Asia. *Journal of Asian Earth Sciences*. doi:10.1016/j.jseaes.2017.12.007
 - `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
 - `makovicky2004a`: Makovicky, P. J.; Kobayashi, Y.; Currie, P. J. (2004). Ornithomimosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 137-150. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0008
-- `zhang2009b`: Zhang, S. (ed.) (2009). Geological Formation Names of China (1866–2000). Higher Education Press, Beijing; Springer, Berlin. doi:10.1007/978-3-540-93824-8
 - `hao2024a`: Hao, M.; Li, Z.; Wang, Z.; Wang, S.; Ma, F.; Qinggele; King, J. L.; Pei, R.; Zhao, Q.; Xu, X. (2024). A new oviraptorosaur from the Lower Cretaceous Miaogou Formation of western Inner Mongolia, China. *Cretaceous Research* 167: 106023. doi:10.1016/j.cretres.2024.106023
 - `xu2010b`: Xu, X.; Choiniere, J. N.; Pittman, M.; Tan, Q.; Xiao, D.; Li, Z.; Tan, L.; Clark, J. M.; Norell, M. A.; Hone, D. W. E.; Sullivan, C. (2010). A new dromaeosaurid (Dinosauria: Theropoda) from the Upper Cretaceous Wulansuhai Formation of Inner Mongolia, China. *Zootaxa* 2403(1): 1-9. doi:10.11646/zootaxa.2403.1.1
 - `xu2013a`: Xu, X.; Tan, Q. W.; Wang, S.; Sullivan, C.; Hone, D. W. E.; Han, F. L.; Ma, Q. Y.; Tan, L.; Xiao, D. (2013). A new oviraptorid from the Upper Cretaceous of Nei Mongol, China, and its stratigraphic implications. *Vertebrata PalAsiatica* 51(2): 85-101.
@@ -87,6 +111,5 @@
 
 ## Other references
 
-- `neimongol1991a`: Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region (1991). Regional Geology of Nei Mongol (Inner Mongolia) Autonomous Region. Geological Publishing House, Beijing.
 - `ji2017a`: Ji, S. A.; Zhang, L. F.; Lu, L. W.; Hao, J. Q. (2017). The first discovery of the Late Cretaceous protoceratopsid fauna from Alxa, Inner Mongolia, China. *Acta Geologica Sinica (English Edition)* 91(5): 1908-1909.
 - `xu2015a`: Xu, X.; Pittman, M.; Sullivan, C.; Choiniere, J. N.; Tan, Q. W.; Clark, J. M.; Norell, M. A.; Wang, S. (2015). The taxonomic status of the Late Cretaceous dromaeosaurid Linheraptor exquisitus and its implications for dromaeosaurid systematics. *Vertebrata PalAsiatica* 53(1): 29-62.

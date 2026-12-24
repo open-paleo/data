@@ -1,5 +1,22 @@
 # Bayan Mandahu
 
+## What does the 1991 Regional Geology of Nei Mongol print about the beds at Bayan Mandahu?
+
+*2026-12-23*
+
+**Conclusion.** Supersedes, in the entry on whether "Bayan Mandahu Formation" is a defined unit, the statements that the 1991 Regional Geology was not read; that entry's conclusion stands. The volume's chapter on the Cretaceous names the Wulansuhai Formation and names no locality at Bayan Mandahu. It places in the formation red beds near Dibitehudug, in Urad Rear Banner, with *Protoceratops* and dinosaur eggs. Bayan Mandahu is in the same banner, and none of the papers read gives both place names, so whether those are the beds at Bayan Mandahu is not established. The volume describes no section there and traces no beds to the type area. It gives the earlier mapping of these rocks as Pliocene and Oligocene, where Tan (2016) reports an earlier placement in a Late Cretaceous formation. Governs the note on neimongol1991a on [Bayan Mandahu](../../../stratigraphy/b/bayan-mandahu.yml).
+
+**Evidence.**
+- neimongol1991a, p. 274: "Considering that this sequence differs in lithology and fossil assemblage from the Erlian (Dabusu) Formation near Erenhot, it is named the Wulansuhai Formation in this volume. The type section is the Wulansuhai section north of Wuliji Sumu, Alxa Left Banner." (translated)
+- neimongol1991a, p. 275: "Near Dibitehudug, Urad Rear Banner, in the northeastern part of this subregion, it consists mainly of purplish-red coarse sandstone, earthy-yellow fine sandstone and brick-red argillaceous siltstone, with a small amount of interbedded conglomerate and pebbly sandstone; it contains the dinosaur *Protoceratops* sp. and the dinosaur eggs *Oolithes elongates* Young, with a measured thickness of 70 m. Northwest of this locality, the dinosaur *Bactrosaurus* sp., Tyrannosauridae, Ankylosauria, etc. have also been collected." (translated)
+- neimongol1991a, p. 274: "Before 1975, however, it was entirely assigned to the Pliocene and Oligocene. In 1976 and 1978, the Ningxia Regional Geological Survey Party and the First Regional Geological Survey Party of Inner Mongolia respectively collected Late Cretaceous dinosaur fossils at Kekesairi and Elesitai in Alxa Left Banner and at Dibihudoge in Urad Rear Banner, and only then was it reassigned to the Upper Cretaceous." (translated)
+- tan2016a, p. 2: "In 1991 the compilers of the Regional Geology of Inner Mongolia assigned this set of strata to the Late Cretaceous Wulansuhai Formation" (translated).
+
+**Ruled out.**
+- *One unit with the Ulansuhai, on the 1991 volume.* The volume places a dinosaur and egg locality of Urad Rear Banner in the formation, in a regional description. It does not name Bayan Mandahu, and the chapter read gives no section there and no tracing of beds between that banner and the type area.
+
+**Open.** Whether Dibitehudug is the locality at Bayan Mandahu. Only Chapter 11 of the volume was read. A paper or map that gives both place names would settle it.
+
 ## How old are the beds at Bayan Mandahu?
 
 *2026-12-23*
@@ -57,6 +74,8 @@
 
 ## References
 
+- `neimongol1991a`: Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region (1991). Regional Geology of Nei Mongol (Inner Mongolia) Autonomous Region. Geological Publishing House, Beijing.
+- `tan2016a`: Tan, Q. (2016). 内蒙古巴音满都呼地区恐龙生物群及同时代沉积环境研究 [Research on the dinosaur fauna and contemporary sedimentary environment of the Bayan Mandahu area, Inner Mongolia]. Masters thesis, China University of Geosciences, Beijing.
 - `jerzykiewicz1993a`: Jerzykiewicz, T.; Currie, P. J.; Eberth, D. A.; Johnston, P. A.; Koster, E. H.; Zheng, J. J. (1993). Djadokhta Formation correlative strata in Chinese Inner Mongolia: an overview of the stratigraphy, sedimentary geology, and paleontology and comparisons with the type locality in the pre-Altai Gobi. *Canadian Journal of Earth Sciences* 30: 2180-2195. doi:10.1139/e93-190
 - `zhao1993c`: Zhao, Z. K.; Li, R. (1993). 内蒙古巴音满都呼晚白垩世棱齿龙蛋化石的发现 [First record of Late Cretaceous hypsilophodontid eggs from Bayan Manduhu, Inner Mongolia]. *Vertebrata PalAsiatica* 31(2): 77-84.
 - `eberth1993c`: Eberth, D. A. (1993). Depositional environments and facies transitions of dinosaur-bearing Upper Cretaceous redbeds at Bayan Mandahu (Inner Mongolia, People's Republic of China). *Canadian Journal of Earth Sciences* 30: 2196-2213.
@@ -67,7 +86,6 @@
 - `vickaryous2004a`: Vickaryous, M. K.; Maryańska, T.; Weishampel, D. B. (2004). Ankylosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 363-392. University of California Press, Berkeley.
 - `you2004b`: You, H.; Dodson, P. (2004). Basal Ceratopsia. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 478-493. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0025
 - `godefroit1999a`: Godefroit, P.; Pereda-Suberbiola, X.; Li, H.; Dong, Z. M. (1999). A new species of the ankylosaurid dinosaur Pinacosaurus from the Late Cretaceous of Inner Mongolia (P.R. China). *Bulletin de l'Institut Royal des Sciences Naturelles de Belgique, Sciences de la Terre* 69(supp. B): 17-36.
-- `tan2016a`: Tan, Q. (2016). 内蒙古巴音满都呼地区恐龙生物群及同时代沉积环境研究 [Research on the dinosaur fauna and contemporary sedimentary environment of the Bayan Mandahu area, Inner Mongolia]. Masters thesis, China University of Geosciences, Beijing.
 - `czepiński2019a`: Czepiński, Ł. (2019). Ontogeny and variation of a protoceratopsid dinosaur Bagaceratops rozhdestvenskyi from the Late Cretaceous of the Gobi Desert. *Historical Biology* 32: 1394-1421. doi:10.1080/08912963.2019.1593404
 - `xu2010b`: Xu, X.; Choiniere, J. N.; Pittman, M.; Tan, Q.; Xiao, D.; Li, Z.; Tan, L.; Clark, J. M.; Norell, M. A.; Hone, D. W. E.; Sullivan, C. (2010). A new dromaeosaurid (Dinosauria: Theropoda) from the Upper Cretaceous Wulansuhai Formation of Inner Mongolia, China. *Zootaxa* 2403(1): 1-9. doi:10.11646/zootaxa.2403.1.1
 - `lü2013a`: Lü, J.; Yi, L.; Zhong, H.; Wei, X. (2013). A New Oviraptorosaur (Dinosauria: Oviraptorosauria) from the Late Cretaceous of Southern China and Its Paleoecological Implications. *PLoS ONE* 8(11): e80557. doi:10.1371/journal.pone.0080557
@@ -80,4 +98,3 @@
 ## Other references
 
 - `makovicky2008a`: Makovicky, P. J. (2008). Telling time from fossils: a phylogeny-based approach to chronological ordering of paleobiotas. *Cladistics* 24: 350-371.
-- `neimongol1991a`: Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region (1991). Regional Geology of Nei Mongol (Inner Mongolia) Autonomous Region. Geological Publishing House, Beijing.

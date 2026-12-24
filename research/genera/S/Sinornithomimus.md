@@ -1,5 +1,18 @@
 # *Sinornithomimus*
 
+## Where does the 92 Ma limit below the type locality come from?
+
+*2026-12-23*
+
+**Conclusion.** Supersedes, in the entry on the stage of the type locality, the statements that the 1991 Regional Geology of Nei Mongol was not read; that entry's conclusion stands. The volume gives dates on the Suhongtu Formation, below the Ulansuhai Formation, of 146 Ma near Suhongtu and of 111 and 92 Ma in Alxa Right Banner. They are a lower limit, and a limit adds no stage. Governs the absence of `period.stage` on [*Sinornithomimus dongi*](../../../genera/S/Sinornithomimus.yml).
+
+**Evidence.**
+- neimongol1991a, p. 274, of the Suhongtu Formation: "the whole-rock K-Ar isotopic age of the basalt near Suhongtu in this formation is 146 Ma; the whole-rock K-Ar isotopic ages of the basaltic trachyandesite at Ersuhai in Alxa Right Banner and at Shalahulesi to its west are 111 Ma and 92 Ma, respectively" (translated).
+
+**Ruled out.** Nothing.
+
+**Open.** A date, or a fossil age to a stage, from the Ulan Suhai locality.
+
 ## What stage is the *Sinornithomimus dongi* type locality?
 
 *2026-12-23*
@@ -20,10 +33,7 @@
 
 ## References
 
+- `neimongol1991a`: Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region (1991). Regional Geology of Nei Mongol (Inner Mongolia) Autonomous Region. Geological Publishing House, Beijing.
 - `kobayashi2003b`: Kobayashi, Y.; Lü, J. (2003). A new ornithomimid dinosaur with gregarious habits from the Late Cretaceous of China. *Acta Palaeontologica Polonica* 48(2): 235-259. doi:10.5281/zenodo.13315375
 - `brusatte2009a`: Brusatte, S. L.; Benson, R. B. J.; Chure, D. J.; Xu, X.; Sullivan, C.; Hone, D. W. E. (2009). The first definitive carcharodontosaurid (Dinosauria: Theropoda) from Asia and the delayed ascent of tyrannosaurids. *Naturwissenschaften* 96(9): 1051-1058. doi:10.1007/s00114-009-0565-2
 - `makovicky2004a`: Makovicky, P. J.; Kobayashi, Y.; Currie, P. J. (2004). Ornithomimosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 137-150. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0008
-
-## Other references
-
-- `neimongol1991a`: Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region (1991). Regional Geology of Nei Mongol (Inner Mongolia) Autonomous Region. Geological Publishing House, Beijing.
