@@ -130,7 +130,7 @@ Synonyms are listed on the taxon they sink into.
 
 A nomen dubium has no diagnosis, so it doesn't count as a species here.
 
-- **In a genus with one species, the diagnosis goes on the genus.** This holds even when the paper prints it only under the species' name. It isn't repeated on the species. For example, *Iguanodon* carries the diagnosis that Norman (2012) gives for *I. bernissartensis*, because its other species, *I. anglicus*, is a nomen dubium.
+- **In a genus with one species, the diagnosis goes on the genus.** This holds even when the paper prints it only under the species' name. It isn't repeated on the species. For example, *Iguanodon* carries the diagnosis that Verdú and colleagues (2017) give for *I. bernissartensis*, because its other species, *I. anglicus*, is a nomen dubium.
 - **In a genus whose type species is a nomen dubium, the genus has no diagnosis.** Each other species carries its own, even when only one can be diagnosed, as *Hypsibema missouriensis* does.
 - **In a genus with several species, each diagnosis goes at the rank the paper gives it.**
   - A diagnosis of the genus goes on the genus. So does one that the paper gives for both, with a line such as "as for the type species" under the genus or "as for the genus" under the type species.

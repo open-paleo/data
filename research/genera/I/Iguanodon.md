@@ -45,6 +45,26 @@
 
 **Open.** Where *Hikanodon* was published, if it was, and where *Iguanoides* was used for the genus, if it was.
 
+## Which diagnosis does *Iguanodon* carry, now that *I. galvensis* is outside it?
+
+*2026-12-24*
+
+**Conclusion.** Supersedes the 2026-11-14 entry on the diagnosis and `described_in`; its reading of the type material stands. The genus carries the emended diagnosis that Verdú and colleagues (2017) give for *I. bernissartensis*, its only diagnosable species, with `described_in: verdú2017a` on the species. Six of its 25 characters are putative autapomorphies, and the other nineteen form one combination entry. The sacrum of eight vertebrae is added as an autapomorphy from Rotatori and colleagues (2026), who re-diagnose the genus without *I. galvensis*, as the record holds it. Governs `diagnostic_features` and `described_in` on [*Iguanodon*](../../../genera/I/Iguanodon.yml).
+
+**Evidence.**
+- verdú2017a, p. 442: "The asterisk (*) marks potentially autapomorphic characters."
+- verdú2017a, pp. 443–444: the emended diagnosis of *I. bernissartensis*, in three lists of 5, 12 and 8 characters.
+- rotatori2026a, p. 23, Taxonomic implications for the monophyly of *Iguanodon*: "The most reliable autapomorphy we recover for I. bernissartensis among non-hadrosaurid styracosternans is a sacral count of eight vertebrae".
+
+**Ruled out.**
+- *The diagnosis of Norman (2012).* Verdú and colleagues (2017) build on it and emend it. They report several of its potential autapomorphies in other genera, among them the intersternal ossification in *Lurdusaurus* and *Hypselospinus*, the co-ossified carpals in *Barilium* and the three distal tarsals in *Mantellisaurus* (verdú2017a, p. 444).
+- *The genus diagnosis of Verdú and colleagues (2017).* Its 47 characters are those that *I. bernissartensis* shares with *I. galvensis*, which the dataset holds as [*Paulodon galvensis*](../../../genera/P/Paulodon.yml). It diagnoses a wider genus than this one.
+- *The diagnosis of Rotatori and colleagues (2026) alone.* It is built for referring incomplete specimens, from "features that: (1) overlap with frequently preserved elements" (rotatori2026a, p. 23), and gives few characters.
+
+**Open.**
+- Whether *I. galvensis* has eight sacral vertebrae. Verdú and colleagues (2017) list the count among the characters the two species share (verdú2017a, p. 443), and Rotatori and colleagues (2026) find that *I. galvensis* lacks it (rotatori2026a, p. 23).
+- Verdú and colleagues (2017) compare twelve of the characters only with immature specimens of *I. galvensis*, and warn that these may vary with age (verdú2017a, p. 443). The groove on the ectopterygoid shelf is one of them.
+
 ## Which diagnosis does the record carry, and which paper is `described_in`?
 
 *2026-11-14*
@@ -124,6 +144,8 @@
 - `paul2008a`: Paul, G. S. (2008). A revised taxonomy of the iguanodont dinosaur genera and species. *Cretaceous Research* 29(2): 192-216. doi:10.1016/j.cretres.2007.04.009
 - `meyer1832a`: Meyer, C. E. H. (1832). Palaeologica zur Geschichte der Erde. Verlag von Siegmund Schmerber.
 - `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
+- `verdú2017a`: Verdú, F. J.; Royo-Torres, R.; Cobos, A.; Alcalá, L. (2017). New systematic and phylogenetic data about the early Barremian Iguanodon galvensis (Ornithopoda: Iguanodontoidea) from Spain. *Historical Biology* 30(4): 437-474. doi:10.1080/08912963.2017.1287179
+- `rotatori2026a`: Rotatori, F. M.; Chiarenza, A. A.; Fanti, F.; Moreno-Azanza, M. (2026). The early origin of Iguanodontia: new insights into the macroevolution, diversity and biogeography of the clade. *Palaeontology* 69(2): e70057. doi:10.1111/pala.70057
 - `norman1980a`: Norman, D. B. (1980). On the ornithischian dinosaur Iguanodon bernissartensis from the Lower Cretaceous of Bernissart (Belgium). *Mémoires de l'Institut Royal des Sciences Naturelles de Belgique* 178.
 - `vanbeneden1881a`: Van Beneden, P. J. (1881). Sur l'arc pelvien chez les dinosauriens de Bernissart [On the pelvic arch in the dinosaurs of Bernissart]. *Bulletins de l'Académie royale des Sciences, des Lettres et des Beaux-Arts de Belgique* 1: 600-608.
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
