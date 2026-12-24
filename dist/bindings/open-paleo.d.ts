@@ -424,6 +424,9 @@ export interface Genus {
   locomotion?: Locomotion;
   paleoenvironment?: Paleoenvironments[];
   appearance?: Appearance;
+  /**
+   * Features that distinguish the genus. When the type species is the only diagnosable one, these are also its diagnosis.
+   */
   diagnostic_features?: string[];
   identifiers?: Identifier[];
   synonyms?: Synonym[];
@@ -486,6 +489,9 @@ export interface Species {
   authors?: string;
   description?: string;
   synonyms?: Synonym[];
+  /**
+   * Features that distinguish the species from the others in its genus. Absent when nothing is recorded beyond the genus's own diagnostic_features.
+   */
   diagnostic_features?: string[];
   /**
    * Reference id of the paper that named the species, its ICZN authority; the authors and year above derive from it.

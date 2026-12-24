@@ -702,7 +702,10 @@ class Species(BaseModel):
     )
     description: Optional[str] = None
     synonyms: Optional[List[Synonym]] = None
-    diagnostic_features: Optional[List[str]] = None
+    diagnostic_features: Optional[List[str]] = Field(
+        None,
+        description="Features that distinguish the species from the others in its genus. Absent when nothing is recorded beyond the genus's own diagnostic_features.",
+    )
     erected_in: str = Field(
         ...,
         description='Reference id of the paper that named the species, its ICZN authority; the authors and year above derive from it.',
@@ -736,7 +739,10 @@ class Genus(BaseModel):
     locomotion: Optional[Locomotion] = None
     paleoenvironment: Optional[List[Paleoenvironments]] = None
     appearance: Optional[Appearance] = None
-    diagnostic_features: Optional[List[str]] = None
+    diagnostic_features: Optional[List[str]] = Field(
+        None,
+        description='Features that distinguish the genus. When the type species is the only diagnosable one, these are also its diagnosis.',
+    )
     identifiers: Optional[List[Identifier]] = None
     synonyms: Optional[List[Synonym]] = None
     species: List[Species] = Field(..., min_length=1)

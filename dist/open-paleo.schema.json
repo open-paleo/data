@@ -112,7 +112,7 @@
         "locomotion": { "$ref": "#/$defs/locomotion" },
         "paleoenvironment": { "type": "array", "items": { "$ref": "#/$defs/paleoenvironments" } },
         "appearance": { "$ref": "#/$defs/appearance" },
-        "diagnostic_features": { "type": "array", "items": { "type": "string" } },
+        "diagnostic_features": { "type": "array", "items": { "type": "string" }, "description": "Features that distinguish the genus. When the type species is the only diagnosable one, these are also its diagnosis." },
         "identifiers": { "type": "array", "items": { "$ref": "#/$defs/identifier" } },
         "synonyms": { "type": "array", "items": { "$ref": "#/$defs/synonym" } },
         "species": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/species" } },
@@ -142,7 +142,7 @@
         "authors": { "type": "string", "description": "Species author(s) (derived from erected_in)." },
         "description": { "type": "string" },
         "synonyms": { "type": "array", "items": { "$ref": "#/$defs/synonym" } },
-        "diagnostic_features": { "type": "array", "items": { "type": "string" } },
+        "diagnostic_features": { "type": "array", "items": { "type": "string" }, "description": "Features that distinguish the species from the others in its genus. Absent when nothing is recorded beyond the genus's own diagnostic_features." },
         "erected_in": { "type": "string", "description": "Reference id of the paper that named the species, its ICZN authority; the authors and year above derive from it." },
         "erected_as": { "type": "string", "description": "The binomial as first published, present when the species was named in another genus; the species authority is then cited in parentheses." },
         "described_in": { "type": "string", "description": "Reference id of the authoritative descriptive source; falls back to erected_in." }

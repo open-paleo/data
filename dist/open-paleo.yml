@@ -1,16 +1,16 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-24T12:06:19.592Z
+  built_at: 2026-12-24T19:54:57.104Z
   clade_count: 187
-  commit: 5793bb1986c7f723082aae9f6e9b42024c7d6453
+  commit: dcf23adaf4a837359c92c57c84658d1ff908d451
   genus_count: 1437
   license: CC-BY-4.0
   paleogeography:
     model: GOLONKA
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
-  schema_version: 0.4.10
-  version: 2026.12.24.2
+  schema_version: 0.4.11
+  version: 2026.12.24.3
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -125333,6 +125333,62 @@ genera:
         erected_in: he1996a
         authors: He, X. L.; Yang, S. H.; Cai, K. J.; Li, K.; Liu, Z. W.
         described: 1996
+      - name: Mamenchisaurus jingyanensis
+        etymology: Named for Jingyan County, where most of the fossils were found; 'jingyan' is the pinyin of 井研.
+        pronunciation:
+          phonetic: JING-yen-EN-sis
+        status: valid
+        type_species: false
+        period:
+          name:
+            - Middle Jurassic
+            - Late Jurassic
+          stage:
+            - Bajocian
+            - Bathonian
+            - Callovian
+            - Oxfordian
+          resolution: unit
+          from_ma: 170.9
+          to_ma: 154.8
+        location:
+          country: CN
+          region: Sichuan
+          formation: Shaximiao
+          part: upper
+          locality: Quarry at Meiwang, Jingyan County
+          region_code: CN-SC
+          part_of: formation
+          paleocoordinates:
+            latitude: 32.7721
+            longitude: 117.4486
+            latitude_present: 30.6141
+            longitude_present: 102.7028
+            age_ma: 162.85
+            model: GOLONKA
+            model_plate_id: 611
+            approximate: true
+        type_specimen:
+          specimen_id:
+            - CV 00734
+          specimen_type: holotype
+          institution: Chongqing Museum of Natural History
+          material: Fairly complete skull with the lower jaw, loose upper teeth and a hyoid bone; an incomplete scapula, a complete coracoid, a badly broken right humerus, a complete right ulna and radius, a left ischium, and fragments of ribs.
+          completeness: partial
+        size:
+          length_m:
+            min: 20
+            max: 26
+        diagnostic_features:
+          - Teeth serrated on both the front and back edges (on the front edge only, or not at all, in M. anyuensis)
+          - Neck vertebrae with well-developed hollows in their sides, more so than in M. hochuanensis and M. anyuensis
+          - Back vertebrae with only weakly developed hollows in their sides (better developed in M. anyuensis)
+          - Network of small cavities inside the neck and back vertebrae better developed than in the type species and M. youngi
+          - Four sacral vertebrae (five in M. anyuensis)
+          - Tibia thick and straight (flatter in M. hochuanensis)
+        erected_in: zhang1998a
+        authors: Zhang, Y. H.; Li, K.; Zeng, Q. H.
+        described: 1998
     notable_specimens:
       - specimen_id:
           - ZDM0126
@@ -125479,6 +125535,23 @@ genera:
         pages: e889701
         doi: 10.1080/02724634.2014.889701
         notes: Treats M. anyuensis as valid, and recovers it as sister to M. youngi in one of two analyses.
+      - id: zhang1998a
+        authors: Zhang, Y. H.; Li, K.; Zeng, Q. H.
+        year: 1998
+        title: 四川盆地晚侏罗世蜥脚类一新种 [A new species of sauropod from the Late Jurassic of the Sichuan Basin (Mamenchisaurus jingyanensis sp. nov.)]
+        journal: Journal of Chengdu University of Technology
+        volume: "25"
+        issue: "1"
+        pages: 61-70
+        notes: In Chinese, with an English abstract. Erects Mamenchisaurus jingyanensis on holotype CV 00734 from the Shaximiao Formation of Jingyan County, Sichuan, and estimates its length at 20–26 m.
+      - id: zhang2001b
+        authors: Zhang, Y. G.; Li, J. J.
+        year: 2001
+        title: 井研马门溪龙（Mamenchisaurus jingyanensis）新材料的补充研究 [Supplementary study of new material of Mamenchisaurus jingyanensis]
+        book: Proceedings of the Eighth Annual Meeting of the Chinese Society of Vertebrate Paleontology (Deng, T.; Wang, Y., eds.)
+        publisher: China Ocean Press, Beijing
+        pages: 35-39
+        notes: In Chinese, with an English abstract. Describes further specimens of M. jingyanensis from Sanjiang, Jingyan County, and puts the largest individuals at more than 30 m long.
     taxonomy:
       - Life
       - Animalia
@@ -125501,7 +125574,7 @@ genera:
       - Mamenchisauridae
     authors: Young, C. C.
     described: 1954
-    description: Mamenchisaurus (meaning "Mamenchi lizard") is a genus of mamenchisaurid sauropod dinosaur named by Young in 1954. It lived during the Bajocian to Tithonian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao, Shishugou and Penglaizhen formations. It contains 6 species, of which Mamenchisaurus constructus is the type species. Mamenchisaurus was a quadrupedal herbivore estimated at 13 to 35 meters long. Aspects of its classification are disputed.
+    description: Mamenchisaurus (meaning "Mamenchi lizard") is a genus of mamenchisaurid sauropod dinosaur named by Young in 1954. It lived during the Bajocian to Tithonian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao, Shishugou and Penglaizhen formations. It contains 7 species, of which Mamenchisaurus constructus is the type species. Mamenchisaurus was a quadrupedal herbivore estimated at 13 to 35 meters long. Aspects of its classification are disputed.
   Mandschurosaurus:
     genus: Mandschurosaurus
     parent: Hadrosauridae
@@ -239842,15 +239915,23 @@ stratigraphy:
           Jain and Bandyopadhyay (1997) list it among works giving the Lameta Formation a Maastrichtian age.
   Lance:
     rank: formation
+    variants:
+      - Lance Creek beds
+      - Converse County beds
     lithology: drab mudstone and sandstone
-    description: The Lance Formation is a formation in Wyoming and South Dakota, United States, dated to the Maastrichtian stage of the Late Cretaceous. It consists mainly of drab mudstone and sandstone. Dinosaurs known from it include Edmontosaurus, Triceratops, Thescelosaurus, Pachycephalosaurus and 4 other genera.
+    description: |
+      The Lance Formation is a formation in Wyoming and South Dakota, United States, dated to the Maastrichtian to Danian stages of the Late Cretaceous and the Paleocene. It consists mainly of drab mudstone and sandstone. It is also known as the Lance Creek beds or Converse County beds. Dinosaurs known from it include Edmontosaurus, Triceratops, Thescelosaurus, Pachycephalosaurus and 4 other genera.
+
+      The formation is the latest Cretaceous unit of Wyoming, and its beds with dinosaurs are Maastrichtian. In its type area, in the Powder River Basin, the clay that marks the end of the Cretaceous lies a few centimeters below the top of the formation (Bohor and colleagues, 1987), so the highest beds there are Danian. Leffingwell (1970) recommends drawing that top where the fossil pollen changes, about 10 m below the contact used before him; under the older contact the Danian part is thicker.
     period:
       name:
         - Late Cretaceous
+        - Paleocene
       stage:
         - Maastrichtian
+        - Danian
       from_ma: 72.2
-      to_ma: 66
+      to_ma: 61.66
     references:
       - id: boyd2009a
         authors: Boyd, C. A.; Brown, C. M.; Scheetz, R. D.; Clarke, J. A.
@@ -239862,7 +239943,7 @@ stratigraphy:
         pages: 758-770
         doi: 10.1671/039.029.0328
         notes: |
-          Gives "Lance Formation of Wyoming (Maastrichtian; 70.6 to 65.5 Ma ...)". The 65.5 Ma end is an older figure for the Cretaceous–Paleogene boundary, which the ICS chart v2024/12 puts at 66.0 Ma.
+          Prints the formation as Maastrichtian, 70.6 to 65.5 Ma, in passing; adds no stage.
       - id: sullivan2006a
         authors: Sullivan, R. M.
         year: 2006
@@ -239872,7 +239953,7 @@ stratigraphy:
         volume: "35"
         pages: 348-365
         notes: |
-          Pairs it with its correlative at the same age: "Lance Formation, Montana and Wyoming; Hell Creek Formation, South Dakota; late Maastrichtian".
+          Lists the formation as late Maastrichtian beside the Hell Creek; adds no stage.
       - id: lull1915a
         authors: Lull, R. S.
         year: 1915
@@ -239884,7 +239965,7 @@ stratigraphy:
         pages: 319-348
         doi: 10.2475/ajs.s4-40.238.319
         notes: |
-          Describes the unit as "The late Cretaceous beds of Wyoming, which have received from the United States Geological Survey the official designation of Lance formation", beds that had earlier gone by the names Laramie formation, Converse County beds, and Ceratops beds.
+          Records the earlier names Laramie formation, Converse County beds and Ceratops beds. Source of the variant Converse County beds.
       - id: csiki-sava2016a
         authors: Csiki-Sava, Z.; Vremir, M.; Vasile, Ş.; Brusatte, S. L.; Dyke, G.; Naish, D.; Norell, M. A.; Totoianu, R.
         year: 2016
@@ -239894,7 +239975,7 @@ stratigraphy:
         pages: 662-698
         doi: 10.1016/j.cretres.2015.09.003
         notes: |
-          Upper Maastrichtian, in a comparison: a Transylvanian theropod tooth morphotype "resembles in its shape teeth from the upper Maastrichtian Lance Formation of North America assigned by Longrich (2008) to the possible troodontid Pectinodon".
+          Calls the formation upper Maastrichtian in a comparison of teeth; adds no stage.
       - id: longrich2008a
         authors: Longrich, N. R.
         year: 2008
@@ -239912,7 +239993,103 @@ stratigraphy:
         publisher: Wyoming Geological Association
         pages: 127-146
         notes: |
-          Source of the lithology.
+          Source of the lithology. Dates the type Lance latest Maastrichtian.
+      - id: leffingwell1970a
+        authors: Leffingwell, H. A.
+        year: 1970
+        title: Palynology of the Lance (Late Cretaceous) and Fort Union (Paleocene) Formations of the type Lance area, Wyoming
+        book: Symposium on Palynology of the Late Cretaceous and Early Tertiary (Kosanke, R. M.; Cross, A. T., eds.)
+        series: Geological Society of America Special Paper
+        volume: "127"
+        pages: 1-64
+        notes: |
+          Dates the upper Lance of the type area Maastrichtian from pollen, and recommends a top 31 feet below the contact then in use.
+      - id: gill1973a
+        authors: Gill, J. R.; Cobban, W. A.
+        year: 1973
+        title: Stratigraphy and Geologic History of the Montana Group and Equivalent Rocks, Montana, Wyoming, and North and South Dakota
+        journal: U.S. Geological Survey Professional Paper
+        volume: "776"
+        pages: 1-37
+        doi: 10.3133/pp776
+        notes: |
+          Draws the Lance of four Wyoming sections in the Lower and Upper Maastrichtian on its correlation chart.
+      - id: merewether1996a
+        authors: Merewether, E. A.
+        year: 1996
+        title: Stratigraphy and tectonic implications of Upper Cretaceous rocks in the Powder River Basin, northeastern Wyoming and southeastern Montana
+        journal: U.S. Geological Survey Bulletin
+        volume: 1917-T
+        doi: 10.3133/b1917t
+        notes: |
+          Draws the Lance of the Powder River Basin in the Maastrichtian and limits the name to Wyoming.
+      - id: belt1997a
+        authors: Belt, E. S.; Hicks, J. F.; Murphy, D. A.
+        year: 1997
+        title: A pre-Lancian regional unconformity and its relationship to Hell Creek paleogeography in southeastern Montana
+        journal: Contributions to Geology, University of Wyoming
+        volume: "31"
+        issue: "2"
+        pages: 1-26
+        notes: |
+          Calls the Lance of the Bighorn Basin late Maastrichtian, from magnetostratigraphy.
+      - id: breithaupt1982a
+        authors: Breithaupt, B. H.
+        year: 1982
+        title: Paleontology and paleoecology of the Lance Formation (Maastrichtian), east flank of Rock Springs Uplift, Sweetwater County, Wyoming
+        journal: Contributions to Geology, University of Wyoming
+        volume: "21"
+        issue: "2"
+        pages: 123-151
+        notes: |
+          Uses the name, as Maastrichtian, for the rocks of the Rock Springs Uplift.
+      - id: bohor1987a
+        authors: Bohor, B. F.; Triplehorn, D. M.; Nichols, D. J.; Millard, H. T.
+        year: 1987
+        title: 'Dinosaurs, spherules, and the "magic" layer: a new K-T boundary clay site in Wyoming'
+        journal: Geology
+        volume: "15"
+        pages: 896-899
+        notes: |
+          Source of the Danian. Places the Cretaceous–Paleogene boundary clay 4–7 cm below the top of the formation in its type area.
+      - id: nichols2002a
+        authors: Nichols, D. J.; Johnson, K. R.
+        year: 2002
+        title: Palynology and microstratigraphy of Cretaceous-Tertiary boundary sections in southwestern North Dakota
+        book: "The Hell Creek Formation and the Cretaceous-Tertiary Boundary in the Northern Great Plains: An Integrated Continental Record of the End of the Cretaceous (Hartman, J. H.; Johnson, K. R.; Nichols, D. J., eds.)"
+        series: Geological Society of America Special Paper
+        volume: "361"
+        pages: 95-143
+        doi: 10.1130/0-8137-2361-2.95
+        notes: |
+          Reports the boundary several centimeters below the top in the type area, and at the contact near Sussex.
+      - id: hatcher1903c
+        authors: Hatcher, J. B.
+        year: 1903
+        title: Relative age of the Lance Creek (Ceratops) beds of Converse County, Wyoming, the Judith River beds of Montana and the Belly River beds of Canada
+        journal: American Geologist
+        volume: "31"
+        pages: 369-375
+        notes: |
+          Source of the variant Lance Creek beds, the name that Lance shortens.
+      - id: stanton1910a
+        authors: Stanton, T. W.
+        year: 1910
+        title: Fox Hills sandstone and Lance formation ("Ceratops beds") in South Dakota, North Dakota and eastern Wyoming
+        journal: American Journal of Science
+        volume: "30"
+        pages: 172-188
+        notes: |
+          Reports the Survey's adoption of the name Lance formation for the "Ceratops beds" of eastern Wyoming.
+      - id: dorf1940a
+        authors: Dorf, E.
+        year: 1940
+        title: Relationship between floras of type Lance and Fort Union formations
+        journal: Geological Society of America Bulletin
+        volume: "51"
+        pages: 213-236
+        notes: |
+          Removes the Tullock and Ludlow beds from the formation and finds the flora of the type Lance to be Cretaceous.
   Laramie:
     rank: formation
     description: The Laramie Formation is a formation in Colorado, United States, dated to the Maastrichtian stage of the Late Cretaceous. The dinosaur Polyonax is known from it.
