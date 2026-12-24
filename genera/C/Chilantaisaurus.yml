@@ -51,27 +51,22 @@ species:
     type_species: true
     period:
       name:
-        - Early Cretaceous
-      stage:
-        - Aptian
-        - Albian
+        - Late Cretaceous
     location:
       country: CN
       locality: Tashuikou
       region: CN-NM
       formation: Miaogou
       notes: >
-        Hu (1964) gives the type locality as Dashuigou, which Carrano
-        and colleagues (2012) identify with Tashuikou. Hao and
-        colleagues (2024) discontinued the Dashuigou Formation and
-        placed its strata in the Miaogou Formation, so the horizon
-        follows; none of the works cited for this taxon states that
-        combination outright. The Ulansuhai assignment rests on a
-        radiometric date from basalts some 200 km away and is not
-        followed. The Turonian goes with it: Benson and colleagues
-        (2010) give "Ulansuhai Formation (?Turonian, Late Cretaceous)"
-        after Hu (1964), while Hao and colleagues (2024) date the
-        Miaogou "Aptian-Albian".
+        Hu (1964) gives the type locality as Dashuigou, 15 km northeast
+        of Maortu Obo, which Carrano and colleagues (2012) identify
+        with Tashuikou, and dates the beds Late Cretaceous without a
+        stage. The Regional Geology of Nei Mongol (1991) places the
+        horizon in the Wulanhushao Formation, which Hao and colleagues
+        (2024) report as merged into the Miaogou; none of the works
+        cited places the type specimen in the Miaogou by name. The
+        Ulansuhai assignment and its Turonian rest on a radiometric
+        date from basalts some 200 km away and are not followed.
     type_specimen:
       specimen_id: [ IVPP V2884 ]
       specimen_type: lectotype
@@ -110,5 +105,8 @@ references:
       near Neovenator, and place the holotype in the Ulansuhai Formation, which
       the erecting paper did not name.
   - id: hao2024a
-    notes: Discontinues the Dashuigou Formation and places its strata in the
-      Miaogou Formation.
+    notes: Reports that the Dashuigou and Wulanhushao formations were merged
+      into the Miaogou Formation.
+  - id: neimongol1991a
+    notes: Places the horizon of Chilantaisaurus tashuikouensis in the
+      Wulanhushao Formation, which it dates to the early Late Cretaceous.
