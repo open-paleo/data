@@ -62,12 +62,14 @@ The coordinator can't ask the user anything. Where a step leaves something open 
    - Read again at full depth every tail paper that prints a diagnosis, or that changes or rejects a character.
    - Read a paper that a statement cites for rejecting or emending a character. Run its reference entry through `corpus lookup --reference`.
    - Repeat until nothing new turns up.
+   - A full read replaces the tail read of the same paper, and can miss a statement the tail read found. Write the statement files before a second read, and keep any statement it drops in the digest.
 6. **Write the statement files:** `npm run diagnosis-statements -- <run-folder>`.
 7. **Check what the readers can miss.** For the latest diagnosis at each rank:
-   - Look at the page with `corpus page image`. Confirm the number of characters, and that each asterisk stands with the right one. A symbol can be lost in conversion.
+   - Look at the page with `corpus page image`. Confirm the number of characters, and that each asterisk stands with the right one. A symbol can be lost in conversion, and the readers then report every character as "combination" without a warning. Put the marking you read from the page in the digest.
    - Read the paragraphs around it with `corpus quote check --context`: the sentence that explains the marking, and the remarks after the diagnosis.
+   - Follow each autapomorphy into later papers. Run `corpus find` with the words for the feature beside the names, and read the paragraphs it points to. Papers report the same feature in another taxon without mentioning the diagnosis, and the readers don't return that.
    - Where a later paper keeps the taxon, read its discussion of the taxon in the same way. Papers often reject a character without calling it diagnostic, by writing that it was misread, is damage, or is the same as in the other species.
-8. **Write `digest.md`** for each genus, with nothing in it that isn't in a statement file or on a page you looked at:
+8. **Write `digest.md`** for each genus, with nothing in it that isn't in a statement file, on a page you looked at or in a paragraph you read with `quote check --context`. Mark which it is:
    - **Latest diagnosis** of the genus and of each species: the paper, page and heading, the sentence that introduces it, and the file and numbers of its statements. State where a diagnosis is only repeated, or given by pointing elsewhere.
    - **Which animals it covers**, where the paper's genus includes a species or specimen that others have moved out, or leaves one out.
    - **Later changes:** each character a later paper adds, rejects, doubts or finds in another taxon, whether that paper keeps the taxon, and the statement's file and number.
