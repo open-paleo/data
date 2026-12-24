@@ -118,7 +118,7 @@ The corpus provides commands for this. Run them as `"${OPEN_PALEO_CORPUS:-../cor
 - **Check** the text around a statement with `corpus quote check --context`.
 - Don't read, grep or cat files under the corpus's `markdown/` folder, and don't write into the corpus. Its commands do both.
 
-Skills named `research-*` hold the procedure for one kind of question. To work out the age of a rock unit, use `research-unit`. To work out what a paper prints about a name (its etymology, who it honors, how it is said), use `research-naming`. To work out what the papers print about a genus or species (its type, diagnosis, status and placement), use `research-taxon`. At a natural stopping point, ask the user whether to have the corpus session commit new extractions.
+Skills named `research-*` hold the procedure for one kind of question. To work out the age of a rock unit, use `research-unit`. To work out what a paper prints about a name (its etymology, who it honors, how it is said), use `research-naming`. To work out what the papers print about a genus or species (its type, diagnosis, status and placement), use `research-taxon`. To check or rewrite only the diagnosis, of one taxon or a batch, use `research-diagnosis`. At a natural stopping point, ask the user whether to have the corpus session commit new extractions.
 
 ## Build & Verify
 

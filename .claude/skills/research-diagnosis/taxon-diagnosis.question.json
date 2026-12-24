@@ -1,0 +1,245 @@
+{
+  "name": "taxon-diagnosis",
+  "version": 3,
+  "system": "You read one scientific paper, supplied in full below between <paper> and </paper>, and report what it prints. You have no tools. Answer only from the text supplied. Never use outside knowledge about the taxon, and never judge whether a statement is right.\n\n<paper>\n{{paper}}\n</paper>",
+  "prompt": "The text between <paper> and </paper> in the system prompt is one complete paper or supplement, converted from PDF. Conversion leaves defects: words hyphenated across lines, running heads, misread letters, lost symbols, and sometimes parts of neighboring articles. A marker of the form {{page_marker}} starts PDF page N.\n\nGenus: {{subject.name}}\nIts species, and other names it may be printed under: {{subject.variants}}\nA species may be printed as its genus initial and epithet (\"T. rex\"), or under an earlier combination.\n{{context}}\nReport how the paper diagnoses this genus and each of its species. Cover every species of the genus, including one the paper names as new and one not listed above. Read to the end of the paper before answering.\n\nA diagnosis is a passage the paper heads or introduces as one (diagnosis, emended, revised, amended or differential diagnosis, generic or specific characters), or a list the paper gives as the characters that distinguish the taxon.\n\nReport one statement for each of the following:\n\n- introduction: the heading and the sentence or clause that introduces a list of diagnostic characters, up to the first character, such as \"Theropod distinguished by the following unique combination of characters (autapomorphies marked with an asterisk)\". Also any sentence that explains how characters are marked. Report it even when it says nothing about marking.\n- character: one character of a diagnosis. A character names a feature and states its condition (\"foramen magnum wider than tall\"); a remark that the taxon differs in some region of the skeleton, without stating how, is not one. Give each character as its own statement, quoting only the clause that states it, with any symbol or label printed with it. Where the paper numbers its characters, give one statement for each number. Do not split a character the paper gives as one.\n- deferral: a line that gives a diagnosis by pointing elsewhere: to the other rank (\"as for the type species\", \"same as for genus\"), to another work, or to a supplement.\n- change: a statement that the paper adds, removes, rejects or rewords a diagnostic character given earlier, or that a character given earlier is found in other taxa, varies within the taxon, or cannot be assessed. This includes any feature by which an earlier work told the taxon or one of its species apart, whether or not the paper calls it diagnostic: that the feature was misread, is an artifact of damage or distortion, is present after all, or is the same as in the species it was contrasted with. Give one statement for each feature.\n- character elsewhere: a sentence outside any diagnosis in which the paper states the condition of a named feature and calls it an autapomorphy of this taxon, found in this taxon alone, or diagnostic of it.\n\nDo not report:\n- the diagnosis of another genus, or of a clade the genus belongs to;\n- a comparison in the description or discussion that does not call the feature unique, autapomorphic or diagnostic;\n- a loose use of \"unique\", \"peculiar\" or \"distinctive\" that does not limit a named feature to this taxon (\"its unique anatomy\", \"unique features such as the claw\");\n- a synapomorphy of a clade in a phylogenetic analysis.\n\nIf the paper repeats the same character in two diagnoses, such as one for the genus and one for a species, report it once for each.\n\nFor each statement give:\n- quote: the words, copied exactly as printed in the text supplied, with no ellipsis and no corrections. If the paper is supplied as a translation followed by its original-language text, quote the original-language text.\n- quote_in_english: an English translation if the quote is not in English, otherwise null.\n- pdf_page: the N of the page marker that precedes the quote, or null if there is none.\n- kind: one of \"introduction\", \"character\", \"deferral\", \"change\", \"character elsewhere\".\n- taxon_as_printed: the genus or species the statement diagnoses, as printed.\n- rank: \"genus\" or \"species\", from the heading the diagnosis stands under. \"both\" when the paper gives one diagnosis for the genus and its species together. \"unclear\" when the paper does not show which.\n- heading_as_printed: the heading of the diagnosis, copied as printed, or null if it has none or the statement is outside a diagnosis.\n- list_label: the number or letter the paper gives the character in its list, or null.\n- marking: for a character or a character elsewhere, one of\n  - \"autapomorphy\": the paper marks it as an autapomorphy, with the word, with a symbol the paper explains, or by introducing the list as autapomorphies;\n  - \"putative autapomorphy\": the same, but the paper hedges it (\"putative\", \"possible\", \"potential\", \"?\");\n  - \"unique in other words\": the paper does not use the word autapomorphy or a symbol, but states that this taxon alone has the character (\"unique to\", \"not seen in any other\", \"differs from all other\"). A list introduced as a unique combination does not make its characters unique;\n  - \"combination\": the paper gives it as part of a combination of characters, and does not mark it in one of the ways above;\n  - \"unmarked\": none of these.\n  Otherwise null.\n- marking_words: the words or the symbol that show the marking, copied as printed, whether they stand with the character or in the introduction. Null when the marking is \"unmarked\" or null.\n- unique_among: the group within which the paper calls the character unique or autapomorphic (\"among sauropods\"), as printed, or null.\n- compared_with: every taxon the quote compares this taxon with, as printed. Empty if none.\n- specimens_as_printed: every catalog number printed in the quote. Empty if none.\n- origin: for an introduction, a character or a deferral, one of\n  - \"new\": the paper gives the taxon's first diagnosis;\n  - \"emended\": the paper presents the diagnosis as its own revision of an earlier one;\n  - \"repeated\": the paper repeats an earlier work's diagnosis without revising it, or reports it as history;\n  - \"not stated\".\n  Otherwise null.\n- cited_works: every work the quote or its introduction cites for the diagnosis or the character. Empty if none. For each give:\n  - citation_as_printed: the citation as it stands in the text.\n  - reference_entry: that work's entry in the paper's reference list, copied exactly as printed, or null if the list has no entry for it. Do not compose an entry from memory.\n- read_from_image: true only when the statement describes a page image attached after the text; then put a description of what is printed in quote, beginning with \"FIGURE:\". Otherwise false.\n\nAlso give:\n- taxon_mentioned: false only if the paper never mentions the genus or any of its species; then return no statements.\n- diagnoses_printed: one line for each diagnosis reported, giving the taxon, the heading and the number of characters in it as printed.\n- species_treated_as_valid: every species of the genus that the paper treats as valid, as printed.\n- diagnosis_in_supplement: the sentence, copied exactly, in which the paper places a diagnosis or part of one in a supplement or appendix that is not in the text supplied, or null.\n- diagnosis_in_figures_not_in_text: diagnostic characters that appear only in a figure or table you cannot read from the text.\n- attached_images: one item for each page image attached after the text, and empty when none is attached. Give pdf_page and, in note, what the page shows. Fill this even when the image gives no statement.\n- defects_in_copy: defects that may have hidden or damaged a diagnosis, such as a missing page, a character cut short, or a marking symbol that the introduction explains but that appears beside no character.\n\nThe paper may be followed by a block headed ENTRIES FROM THE REFERENCE LIST OF THE BOOK THIS CHAPTER IS PART OF. Those entries are not part of the paper's pages: never quote a statement from them. Use them for reference_entry.",
+  "context_intro": "What other papers print about this diagnosis. Report what this paper prints, whether or not it agrees:",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "taxon_mentioned",
+      "diagnoses_printed",
+      "species_treated_as_valid",
+      "statements",
+      "diagnosis_in_supplement",
+      "diagnosis_in_figures_not_in_text",
+      "defects_in_copy",
+      "attached_images"
+    ],
+    "properties": {
+      "taxon_mentioned": {
+        "type": "boolean"
+      },
+      "diagnoses_printed": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "species_treated_as_valid": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "statements": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "quote",
+            "quote_in_english",
+            "pdf_page",
+            "kind",
+            "taxon_as_printed",
+            "rank",
+            "heading_as_printed",
+            "list_label",
+            "marking",
+            "marking_words",
+            "unique_among",
+            "compared_with",
+            "specimens_as_printed",
+            "origin",
+            "cited_works",
+            "read_from_image"
+          ],
+          "properties": {
+            "quote": {
+              "type": "string"
+            },
+            "quote_in_english": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "pdf_page": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "introduction",
+                "character",
+                "deferral",
+                "change",
+                "character elsewhere"
+              ]
+            },
+            "taxon_as_printed": {
+              "type": "string"
+            },
+            "rank": {
+              "type": "string",
+              "enum": [
+                "genus",
+                "species",
+                "both",
+                "unclear"
+              ]
+            },
+            "heading_as_printed": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "list_label": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "marking": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "autapomorphy",
+                "putative autapomorphy",
+                "unique in other words",
+                "combination",
+                "unmarked",
+                null
+              ]
+            },
+            "marking_words": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "unique_among": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "compared_with": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "specimens_as_printed": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "origin": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "new",
+                "emended",
+                "repeated",
+                "not stated",
+                null
+              ]
+            },
+            "cited_works": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "citation_as_printed",
+                  "reference_entry"
+                ],
+                "properties": {
+                  "citation_as_printed": {
+                    "type": "string"
+                  },
+                  "reference_entry": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            },
+            "read_from_image": {
+              "type": "boolean"
+            }
+          }
+        }
+      },
+      "diagnosis_in_supplement": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "diagnosis_in_figures_not_in_text": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "defects_in_copy": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "attached_images": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pdf_page",
+            "note"
+          ],
+          "properties": {
+            "pdf_page": {
+              "type": "integer"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "quote_fields": [
+    "statements[].quote"
+  ],
+  "page_field": "pdf_page",
+  "image_field": "read_from_image",
+  "union_fields": [
+    "compared_with",
+    "specimens_as_printed",
+    "cited_works"
+  ],
+  "figure_field": "diagnosis_in_figures_not_in_text",
+  "reference_fields": [
+    "statements[].cited_works[].reference_entry"
+  ],
+  "citation_fields": [
+    "statements[].cited_works[].citation_as_printed"
+  ],
+  "image_note_field": "attached_images"
+}

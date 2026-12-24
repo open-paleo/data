@@ -40,6 +40,7 @@ Run each script with `npm run <command>`; pass arguments after `--`. Scripts tha
 | `stage-packages.ts`      | `stage-packages`      | Assemble the `@open-paleo/types` npm package and the `open-paleo` Python package in `scratch/packages/` from the templates in `packages/`, the bindings and the schema, versioned by `_metadata.schema_version` |
 | `generate-dictionary.ts` | `generate-dictionary` | Generate the spell-check dictionary `dictionaries/taxonomy.txt` |
 | `spellcheck.ts`          | `spellcheck`          | Spell-check prose fields into `scratch/spellcheck.md`; exits 1 on any unknown word, and runs on pull requests |
+| `diagnosis-statements.ts` | `diagnosis-statements` | Write the stored diagnosis readings of a `research-diagnosis` run as Markdown, one file per paper |
 | `research.ts`            | `research`            | Print the research notes for a record; `--references <file>` regenerates a note's reference list |
 
 ### Reports and audits
@@ -47,6 +48,7 @@ Run each script with `npm run <command>`; pass arguments after `--`. Scripts tha
 | Script                           | Command                        | Purpose |
 | -------------------------------- | ------------------------------ | ------- |
 | `verify-data-integrity.ts`       | `verify-data-integrity`        | Self-consistency checks for values that likely belong to another species or specimen |
+| `compare-fields.ts`              | `compare-fields`               | List the fields of a record that differ from its last commit, so an edit can't remove one unseen |
 | `audit-dois.ts`                  | `audit-dois`                   | Check reference DOIs against Crossref |
 | `audit-cited-papers.ts`          | `audit-cited-papers`           | Check that the corpus paper filed under each cited key is the paper the store describes |
 | `audit-quotations.ts`            | `audit-quotations`             | Check quotations in reference notes and research notes against the corpus papers they cite |
