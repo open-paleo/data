@@ -9,7 +9,7 @@ later publishes the same day).
 
 ## [Unreleased]
 
-Initial public release. The output schema reaches 0.4.10 through the changes
+Initial public release. The output schema reaches 0.4.11 through the changes
 below, and becomes 1.0.0 when this release is cut.
 
 ### Added
@@ -283,6 +283,10 @@ below, and becomes 1.0.0 when this release is cut.
   `synonyms`, which still lists any other combination the species has
   carried, typed `reassigned`. Validation rejects a species synonym that
   repeats `erected_as`. The output schema is unchanged.
+- The output schema now describes `diagnostic_features` on genera and
+  species. A genus's features hold for all its species as far as the papers
+  show, and a type species has its own only when it isn't the genus's only
+  diagnosable species. Output schema 0.4.10 → 0.4.11.
 
 ### Removed
 - `dispute.history`, the dated log on genus and clade `dispute` blocks. Its

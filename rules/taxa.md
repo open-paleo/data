@@ -119,12 +119,35 @@ Synonyms are listed on the taxon they sink into.
 ### Which diagnosis
 
 - Start from the most recent emended diagnosis.
-- An existing `diagnostic_features` is replaced only when a paper publishes an emended diagnosis.
+- An existing `diagnostic_features` is replaced only when a paper publishes an emended diagnosis. Single characters may also leave a genus when a species is added ([below](#when-a-species-is-added)).
 - Where one paper retains the taxon and another sinks it:
   - Drop a character that the paper retaining the taxon itself rejects. Example: [*Uteodon*](../genera/U/Uteodon.yml) lost its occipital-condyle character, because the braincase that carried it was reassigned to *Dryosaurus*.
   - Keep a character that only the sinking paper rejects. Rejecting the characters is the sinking paper's case, so adopting its rejections while keeping the taxon contradicts itself. Example: [*Oxalaia*](../genera/O/Oxalaia.yml) keeps the two characters that Smyth and colleagues (2020) reject and Sales and Schultz (2017) retain, and drops the one that Sales and Schultz reject.
   - Keep a character that the sinking paper couldn't evaluate. Example: [*Latenivenatrix*](../genera/L/Latenivenatrix.yml) keeps its three pubic characters, because Cullen and colleagues (2021) record that they couldn't assess them.
 - **A slip in a diagnosis.** Where the diagnosis contradicts the paper's own measurement or description, go by the measurement and write why in the research entry ([evidence](evidence.md#slips)). Example: the diagnosis of [*Jiangzhousaurus*](../research/genera/J/Jiangzhousaurus.md) prints its length ratio the wrong way round.
+
+### Genus or species
+
+A nomen dubium has no diagnosis, so it doesn't count as a species here.
+
+- **In a genus with one species, the diagnosis goes on the genus.** This holds even when the paper prints it only under the species' name. It isn't repeated on the species. For example, *Iguanodon* carries the diagnosis that Norman (2012) gives for *I. bernissartensis*, because its other species, *I. anglicus*, is a nomen dubium.
+- **In a genus whose type species is a nomen dubium, the genus has no diagnosis.** Each other species carries its own, even when only one can be diagnosed, as *Hypsibema missouriensis* does.
+- **In a genus with several species, each diagnosis goes at the rank the paper gives it.**
+  - A diagnosis of the genus goes on the genus. So does one that the paper gives for both, with a line such as "as for the type species" under the genus or "as for the genus" under the type species.
+  - A diagnosis of a species goes on that species, the type species included. For example, *Triceratops*, *T. horridus* and *T. prorsus* each carry the diagnosis that Mallon and colleagues (2025) give them.
+  - A paper that diagnoses the type species and doesn't mention a diagnosis of the genus leaves the genus's diagnosis as it was.
+- **A character is listed at one rank only.** One that is on the genus isn't repeated on a species.
+- **An empty field makes no claim.** On a type species it means that nothing is recorded beyond the genus's diagnosis, not that the two are identical. On a genus it means that no diagnosis of the genus is recorded.
+
+#### When a species is added
+
+A genus's diagnosis has to hold for all its species. When a genus gains a second species or a later one, and the paper emends the genus's diagnosis, the emended diagnosis replaces the old one. When it doesn't, check each character on the genus against what the paper prints about the new species:
+
+- **The new species lacks it, or the paper uses it to tell the two apart.** Move it to the type species. If other species of the genus share it, raise it with the user. A character that is part of a "Unique combination of" entry leaves that entry.
+- **The paper emends the type species' diagnosis and leaves the character out or rejects it.** Remove it if the genus's diagnosis was the type species' own. If a paper diagnosed the genus itself, remove it only when the new paper rejects it for the genus.
+- **The paper doesn't say whether the new species has it.** Leave it on the genus.
+
+The research entry lists each character that was moved or removed, with the statement that supports it, and each one left on the genus that is unconfirmed for the new species.
 
 ### What goes in `diagnostic_features`
 
@@ -134,7 +157,7 @@ Synonyms are listed on the taxon they sink into.
 - Each entry has to stand on its own. A reader who doesn't know the other taxa should be able to picture the feature.
 - Don't begin an entry with a rank or a species name in brackets. Where an entry's scope needs stating, give it in words: "In the type species, …".
   - On a genus, don't compare with another taxon ("differs from X in", "unlike Y", "as in Z").
-  - On a species, the field gives what sets the species apart from the rest of its genus, and the comparison is with the type species unless the entry names another. Add a contrast in parentheses only where the entry would otherwise be ambiguous: "Fused parietals (paired in the type species)". Don't compare with species of other genera.
+  - On a species, the field gives what sets the species apart from the rest of its genus, and the comparison is with the type species unless the entry names another. On the type species, a comparison always names the other species. Add a contrast in parentheses only where the entry would otherwise be ambiguous: "Fused parietals (paired in the type species)". Don't compare with species of other genera.
 - Leave out characters that the whole clade shares.
 - A character seen only in a paratype or a referred specimen is still included, since the paper diagnoses the taxon with it.
 - A nomen dubium has no `diagnostic_features`.

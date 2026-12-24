@@ -1313,7 +1313,7 @@ const dataset: Dataset = {
         ...(plateModel
             ? { paleogeography: { model: plateModel.model, citation: plateModel.citation, license: plateModel.license } }
             : { }),
-        schema_version: "0.4.10",
+        schema_version: "0.4.11",
         version,
     },
     // The chart named in the header of schema.yml's stage table; change both

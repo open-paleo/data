@@ -514,6 +514,57 @@ export function checkNomenDubiumDiagnosis(context: ValidationContext): void
 }
 
 /**
+ * The "Diagnosis rank" check.
+ *
+ * A type species that is its genus's only diagnosable species leaves the
+ * diagnosis to the genus, and a character listed on a genus is not repeated
+ * on one of its species.
+ *
+ * @param context - The loaded data the checks read.
+ */
+export function checkDiagnosisRank(context: ValidationContext): void
+{
+    const {
+        genusParsed,
+    } = context;
+
+    for (const [filePath, doc] of genusParsed)
+    {
+        if (!doc || !Array.isArray(doc.species))
+        {
+            continue;
+        }
+
+        const diagnosableSpecies = doc.species.filter(species => species && !isNomenDubium(species));
+        const genusFeatures = new Set(doc.diagnostic_features ?? []);
+
+        for (const species of diagnosableSpecies)
+        {
+            const speciesFeatures = species.diagnostic_features ?? [];
+
+            if (species.type_species === true && diagnosableSpecies.length === 1 && speciesFeatures.length > 0)
+            {
+                checkError(
+                    "Diagnosis rank",
+                    filePath,
+                    `species '${species.name ?? "?"}': the only diagnosable species has 'diagnostic_features'; they belong on the genus`);
+            }
+
+            for (const feature of speciesFeatures)
+            {
+                if (genusFeatures.has(feature))
+                {
+                    checkError(
+                        "Diagnosis rank",
+                        filePath,
+                        `species '${species.name ?? "?"}': the genus already lists '${feature}'`);
+                }
+            }
+        }
+    }
+}
+
+/**
  * The "Stage-period agreement" check.
  *
  * Stage-period agreement

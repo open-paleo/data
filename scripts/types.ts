@@ -606,12 +606,12 @@ export type Species = {
 
     /**
      * Technical anatomical features that distinguish this species from
-     * other species within the same genus. Reserved for *intra-genus*
-     * differentia — typically presented in the describing paper for a
-     * non-type species as "differs from G. typeSpecies in...". The
-     * type species's autapomorphies (i.e. the diagnosis of the genus
-     * as originally erected) belong on the genus-level
-     * `diagnostic_features` field instead.
+     * other species within the same genus. When the type species is the
+     * only diagnosable one, the genus carries the diagnosis and the species
+     * has none. In a genus with several, any of them may have its own, the
+     * type species included. When absent, nothing is recorded beyond the
+     * genus's diagnosis. The rules are in `rules/taxa.md`, "Genus or
+     * species".
      */
     diagnostic_features?: Array<string>;
 
@@ -967,7 +967,10 @@ export type GenusData = {
     appearance?: Appearance;
 
     /**
-     * Technical anatomical features that distinguish this genus.
+     * Technical anatomical features that distinguish this genus, and that
+     * hold for all its species as far as the papers show. When the type
+     * species is the only diagnosable one, this is also its diagnosis. The
+     * rules are in `rules/taxa.md`, "Genus or species".
      */
     diagnostic_features?: Array<string>;
 
