@@ -1,5 +1,21 @@
 # *Omeisaurus*
 
+## Is the *O. junghsiensis* neotype from "Wujiaba Dam" or Wujiaba?
+
+*2026-12-23*
+
+**Conclusion.** Wujiaba. Supersedes the 2026-08-31 entry on the neotype's location for the wording of `location.locality` only; the location still follows the neotype, in the upper Shaximiao. The Chinese name is 伍家坝, and its last syllable, 坝 (ba), is what "Dam" translates a second time, as set out in the [*Zigongosaurus* note](../Z/Zigongosaurus.md), whose type is from the same quarry. The English translation of Dong and colleagues (1983) prints both "Wujiaba Dam" and "Wujiaba" for it. Governs `location.locality: Wujiaba, Zigong` on [*Omeisaurus junghsiensis*](../../../genera/O/Omeisaurus.yml).
+
+**Evidence.**
+- dong1977a, p. 307: "自贡伍家坝恐龙动物群" ("the Wujiaba dinosaur fauna of Zigong", translated).
+- dong1983a, English translation, p. 14: "a systematic excavation in the region of Wujiaba Dam, Zigong Co."; p. 52, for another species from the quarry: "Wujiaba, Zigong Co."
+- peng2005a, p. 163, for the same species: "四川自贡伍家坝" ("Wujiaba, Zigong, Sichuan", translated).
+
+**Ruled out.**
+- *Wujiaba Dam.* It appears in the English translation of Dong and colleagues (1983). The Chinese text of that paper was not read, so that the translator added the word is an inference.
+
+**Open.** Nothing.
+
 ## Were the bones of the *O. fuxiensis* type found as one specimen?
 
 *2026-12-23*
@@ -129,10 +145,11 @@
 
 ## References
 
+- `dong1977a`: Dong, Z.; Li, X.; Zhou, S.; Zhang, Y. (1977). On the stegosaurian remains from Zigong (Tzekung), Szechuan province. *Vertebrata PalAsiatica* 15(4): 307-312.
 - `dong1983a`: Dong, Z.; Zhou, S.; Zhang, H. (1983). [Dinosaurs from the Jurassic of Sichuan]. *Palaeontologica Sinica, New Series C, Whole Number* 162(23): 1-136.
+- `peng2005a`: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S. (2005). Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]. People's Publishing House, Sichuan Publishing Group.
 - `wilson1998a`: Wilson, J. A.; Sereno, P. C. (1998). Early evolution and higher-level phylogeny of sauropod dinosaurs. *Memoir (Society of Vertebrate Paleontology)* 5: 1-68. doi:10.2307/3889325
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
-- `peng2005a`: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S. (2005). Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]. People's Publishing House, Sichuan Publishing Group.
 - `zhao2008a`: Zhao, Q.; Xu, X.; Jia, C.; Dong, Z. (2008). Order Saurischia. In *The Chinese Fossil Reptiles and Their Kin (Li, J.; Wu, X.; Zhang, F., eds.)*, pp. 279-335. Science Press, Beijing.
 - `tan2021a`: Tan, C.; Xiao, M.; Dai, H.; Hu, X. F.; Li, N.; Ma, Q. Y.; Wei, Z. Y.; Yu, H. D.; Xiong, C.; Peng, G. Z.; Jiang, S.; Ren, X. X.; You, H. L. (2021). A new species of Omeisaurus (Dinosauria: Sauropoda) from the Middle Jurassic of Yunyang, Chongqing, China. *Historical Biology* 33(9): 1817-1829. doi:10.1080/08912963.2020.1743286
 - `hou1976a`: Hou, L. H.; Zhou, S. W.; Chao, S. C. (1976). [New discovery of sauropod dinosaurs from Sichuan]. *Vertebrata PalAsiatica* 14(3): 160-165.
