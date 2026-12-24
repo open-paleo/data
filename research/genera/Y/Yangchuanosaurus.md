@@ -1,5 +1,27 @@
 # *Yangchuanosaurus*
 
+## Which diagnosis does the genus *Yangchuanosaurus* carry?
+
+*2026-12-24*
+
+**Conclusion.** That of Carrano and colleagues (2012), as one combination entry. They print it under *Y. shangyouensis*, but its characters are given for *Yangchuanosaurus*, and theirs is the latest diagnosis and the only one from the paper that places *Y. zigongensis* in the genus. They offer no autapomorphies. The type species has no entry of its own, because no paper read separates it from *Y. zigongensis* in a diagnosis. Governs `diagnostic_features` on the genus [*Yangchuanosaurus*](../../../genera/Y/Yangchuanosaurus.yml).
+
+**Evidence.**
+- carrano2012a, p. 246: the original diagnoses "include features that now characterize 'sinraptorids', allosauroids and tetanurans more generally".
+- carrano2012a, p. 246: *Yangchuanosaurus* is distinguished by "a unique character combination but no autapomorphies". The characters follow, given against *Sinraptor*.
+- carrano2012a, p. 250: "by referring the former to *Yangchuanosaurus* as *Y. zigongensis*".
+
+**Ruled out.**
+- *The diagnoses of Dong and colleagues (1978, 1983).* Carrano and colleagues (2012) find that they include features of wider groups.
+- *The diagnoses of Peng and colleagues (2005) and Zhao and colleagues (2008).* Both are earlier, and both leave *zigongensis* in *Szechuanosaurus*.
+- *The autapomorphies that Dong and colleagues (1983) name in describing the holotype.* They are set against other megalosaurs as then understood, are not in the diagnosis, and Carrano and colleagues (2012) give the genus none.
+
+**Open.**
+- Whether the four characters hold for *Y. zigongensis*. Carrano and colleagues (2012) don't state it.
+- The proportions of the skull. Carrano and colleagues (2012) give a ratio of height to length of 0.5. Dong and colleagues (1983, English translation, p. 68) give 1:1.6 for the holotype, which is about 0.6. The record follows the diagnosis.
+- A stronger margin of the antorbital fossa on the jugal. Carrano and colleagues (2012) write that the genus "may also exhibit" it, and that it is difficult to ascertain in other sinraptorids, so it is left out.
+- A restudy of the type material, which Carrano and colleagues (2012) call for, could find autapomorphies.
+
 ## Which names are synonyms of *Yangchuanosaurus shangyouensis*?
 
 *2026-12-22*
@@ -123,11 +145,11 @@
 
 ## References
 
+- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `dong1983a`: Dong, Z.; Zhou, S.; Zhang, H. (1983). [Dinosaurs from the Jurassic of Sichuan]. *Palaeontologica Sinica, New Series C, Whole Number* 162(23): 1-136.
 - `paul1988a`: Paul, G. S. (1988). Predatory Dinosaurs of the World. Simon & Schuster, New York.
 - `rauhut2003b`: Rauhut, O. W. M. (2003). The interrelationships and evolution of basal theropod dinosaurs. *Special Papers in Palaeontology* 69: 1-213.
 - `holtz2004a`: Holtz, T. R.; Molnar, R. E.; Currie, P. J. (2004). Basal Tetanurae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 71-110. University of California Press, Berkeley.
-- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `chokchaloemwong2019a`: Chokchaloemwong, D.; Hattori, S.; Cuesta, E.; Jintasakul, P.; Shibata, M.; Azuma, Y. (2019). A new carcharodontosaurian theropod (Dinosauria: Saurischia) from the Lower Cretaceous of Thailand. *PLOS ONE* 14(10): e0222489. doi:10.1371/journal.pone.0222489
 - `chure2000a`: Chure, D. J. (2000). A new species of Allosaurus from the Morrison Formation of Dinosaur National Monument (UT-CO) and a revision of the theropod family Allosauridae. Doctoral thesis, Columbia University.
 - `rauhut2019a`: Rauhut, O. W. M.; Pol, D. (2019). Probable basal allosauroid from the early Middle Jurassic Cañadón Asfalto Formation of Argentina highlights phylogenetic uncertainty in tetanuran theropod dinosaurs. *Scientific Reports* 9(1). doi:10.1038/s41598-019-53672-7
@@ -142,6 +164,7 @@
 
 ## Other references
 
+- `zhao2008a`: Zhao, Q.; Xu, X.; Jia, C.; Dong, Z. (2008). Order Saurischia. In *The Chinese Fossil Reptiles and Their Kin (Li, J.; Wu, X.; Zhang, F., eds.)*, pp. 279-335. Science Press, Beijing.
 - `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
 - `dong1978a`: Dong, Z.; Zhang, Y.; Li, X.; Zhou, S. (1978). [A new carnosaur from Yongchuan County, Sichuan Province]. *Ke Xue Tong Bao [Science Newsletter]* 23(5): 302-304.
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
