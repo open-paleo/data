@@ -1,5 +1,19 @@
 # *Ajnabia*
 
+## Which diagnosis does *Ajnabia* carry?
+
+*2026-12-24*
+
+**Conclusion.** The diagnosis of Longrich and colleagues (2021), as one combination entry. Governs `diagnostic_features` on [*Ajnabia*](../../../genera/A/Ajnabia.yml).
+
+**Evidence.**
+- longrich2021a, p. 3: "Lambeosaurine hadrosaurid diagnosed by the following character combination".
+
+**Ruled out.**
+- *The table of Longrich and colleagues (2025, p. 147), "Features diagnosing Moroccan lambeosaurine hadrosaurids", as an emended diagnosis.* It compares *Ajnabia* with *Minqaria* and *Taleta*, and marks no feature as unique.
+
+**Open.** Rozadilla and colleagues (2021), which Longrich and colleagues (2024) cite for doubts about its placement in Lambeosaurinae, was not read.
+
 ## Which museum holds the *Ajnabia* holotype?
 
 *2026-10-09*
@@ -19,3 +33,9 @@
 
 - `longrich2021a`: Longrich, N. R.; Pereda-Suberbiola, X.; Pyron, R. A.; Jalil, N. E. (2021). The first duckbill dinosaur (Hadrosauridae: Lambeosaurinae) from Africa and the role of oceanic dispersal in dinosaur biogeography. *Cretaceous Research* 120: 104678. doi:10.1016/j.cretres.2020.104678
 - `sabaj2020a`: Sabaj, M. H. (2020). Codes for natural history collections in ichthyology and herpetology. *Copeia* 108(3): 593-669. doi:10.1643/ASIHCODONS2020
+
+## Other references
+
+- `rozadilla2021b`: Rozadilla, S.; Agnolín, F.; Manabe, M.; Tsuihiji, T.; Novas, F. E. (2021). Ornithischian remains from the Chorrillo Formation (Upper Cretaceous), southern Patagonia, Argentina, and their implications on ornithischian paleobiogeography in the Southern Hemisphere. *Cretaceous Research* 125: 104881. doi:10.1016/j.cretres.2021.104881
+- `longrich2024a`: Longrich, N. R.; Pereda-Suberbiola, X.; Bardet, N.; Jalil, N. E. (2024). A new small duckbilled dinosaur (Hadrosauridae: Lambeosaurinae) from Morocco and dinosaur diversity in the late Maastrichtian of North Africa. *Scientific Reports* 14(1). doi:10.1038/s41598-024-53447-9
+- `longrich2025a`: Longrich, N. R.; Pereda-Suberbiola, X.; Bardet, N.; Jalil, N. E. (2025). A new hadrosaurid dinosaur from the late Maastrichtian Phosphates of Morocco provides evidence for an African radiation of lambeosaurines. *Gondwana Research* 145: 142-151. doi:10.1016/j.gr.2025.05.006

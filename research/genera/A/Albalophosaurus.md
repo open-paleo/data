@@ -1,5 +1,21 @@
 # *Albalophosaurus*
 
+## Which characters of *Albalophosaurus* are autapomorphies?
+
+*2026-12-24*
+
+**Conclusion.** Only the striations of the maxillary crowns, as a putative one. The smooth maxilla and the deep recess of the dentary diagnose it only together. Governs `diagnostic_features` on [*Albalophosaurus*](../../../genera/A/Albalophosaurus.yml).
+
+**Evidence.**
+- ohashi2009a, p. 749: "The specimen possesses several unique character combinations, which can be regarded as autapomorphies among basal ornithischians."
+- ohashi2009a, p. 753, on the striations: "These ridges appear to be unique to *Albalophosaurus* among basal ornithischians."
+
+**Ruled out.**
+- *The maxilla and the dentary as separate autapomorphies.* The description compares the first with *Lesothosaurus* and the second with *Bugenasaura* and *Chaoyangsaurus*.
+- *The ridges of the tooth crowns.* The paper describes them but leaves them out of the diagnosis.
+
+**Open.** Nothing.
+
 ## Is the *Albalophosaurus yamaguchiorum* horizon Valanginian–Hauterivian or Barremian?
 
 *2026-08-05*
@@ -19,7 +35,7 @@
 
 ## References
 
+- `ohashi2009a`: Ohashi, T.; Barrett, P. M. (2009). A new ornithischian dinosaur from the Lower Cretaceous Kuwajima Formation of Japan. *Journal of Vertebrate Paleontology* 29(3): 748-757. doi:10.1671/039.029.0306
 - `sano2015a`: Sano, S. (2015). New view of the stratigraphy of the Tetori Group in Central Japan. *Memoir of the Fukui Prefectural Dinosaur Museum* 14: 25-61.
 - `sano2017a`: Sano, S.; Yabe, A. (2017). Fauna and flora of Early Cretaceous Tetori Group in Central Japan: the clues to revealing the evolution of Cretaceous terrestrial ecosystem in East Asia. *Palaeoworld* 26: 253-267. doi:10.1016/j.palwor.2016.10.004
-- `ohashi2009a`: Ohashi, T.; Barrett, P. M. (2009). A new ornithischian dinosaur from the Lower Cretaceous Kuwajima Formation of Japan. *Journal of Vertebrate Paleontology* 29(3): 748-757. doi:10.1671/039.029.0306
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.

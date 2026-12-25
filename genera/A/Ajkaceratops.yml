@@ -21,13 +21,18 @@ locomotion: bipedal
 paleoenvironment:
   - fluvial
 diagnostic_features:
-  - Large oval accessory fenestra present between premaxilla and maxilla, with
-    nasal excluded from its margin
-  - Part of premaxilla ventral to external naris and accessory fenestra is
-    dorsoventrally shallow relative to its rostrocaudal length
-  - Caudolateral process of premaxilla curved along its length, becoming nearly
-    horizontal caudally
-  - Buccal margins of predentary are sharp and not bevelled
+  - Hooked tip of the snout rounded in cross-section, without cutting edges that
+    reach the tip.
+  - Posterolateral process of the premaxilla curved along its length, becoming
+    nearly horizontal at the rear.
+  - Palate of the premaxilla deeply concave, reaching more than 60% of the
+    height of the premaxilla below the external naris.
+  - Palate of the premaxilla vaulted behind the posterior border of the external
+    naris.
+  - Side margins of the predentary sharp and not bevelled.
+  - Front part of the dorsal margin of the dentary raised into a rounded
+    vertical wall, well above the posterolateral process of the predentary, that
+    separates the first tooth socket from the symphysis (not unique).
 appearance:
   features:
     - keratinous beak
@@ -64,6 +69,7 @@ species:
         min: 1.0
         max: 1.0
     erected_in: ősi2010a
+    described_in: maidment2026a
     type_specimen:
       specimen_id: [MTM V2009.192.1]
       specimen_type: holotype
@@ -87,6 +93,8 @@ references:
       of uncertain affinity, only ?Ceratopsia, questioning the rostral
       interpretation on which its ceratopsian identity depends.
   - id: maidment2026a
+    notes: Emends the diagnosis from a more complete skull, and sinks Mochlodon
+      vorosi into the species.
   - id: bertozzo2025b
     notes: Redescription of the Jeholosaurus skull; its main analysis kept
       Ajkaceratops within Ceratopsia, and only an alternate snout scoring
