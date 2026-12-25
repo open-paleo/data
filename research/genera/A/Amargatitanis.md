@@ -1,5 +1,20 @@
 # *Amargatitanis*
 
+## Which diagnosis does *Amargatitanis* carry?
+
+*2026-12-24*
+
+**Conclusion.** The revised diagnosis of Gallina (2016), with `described_in: gallina2016a`. It covers only the bones that the paper keeps in the holotype. Governs `diagnostic_features` and `described_in` on [*Amargatitanis*](../../../genera/A/Amargatitanis.yml).
+
+**Evidence.**
+- gallina2016a, p. 80: "can be diagnosed by the following autapomorphies (marked by an asterisk), as well as a unique combination of character states".
+- gallina2016a, p. 85: "The original diagnosis and systematic referral was mainly based on the scapular anatomy, which was here excluded from the taxon in this reevaluation."
+
+**Ruled out.**
+- *The wide upper part of the femur as a combination character.* Coria and colleagues (2019, p. 44) find a femur described with *Pilmatueia* "similar to the condition in *Amargatitanis*", but only write that it "seems to be" wider and give no ratio.
+
+**Open.** Nothing.
+
 ## Is the *Amargatitanis* holotype from the La Amarga Formation or the Pichi Picún Leufú Formation?
 
 *2026-08-12*
@@ -20,5 +35,9 @@
 
 ## References
 
-- `apesteguía2007a`: Apesteguía, S. (2007). The sauropod diversity of the La Amarga Formation (Barremian), Neuquén (Argentina). *Gondwana Research* 12(4): 533-546. doi:10.1016/j.gr.2007.04.007
 - `gallina2016a`: Gallina, P. A. (2016). Reappraisal of the Early Cretaceous sauropod dinosaur Amargatitanis macni (Apesteguía, 2007), from northwestern Patagonia, Argentina. *Cretaceous Research* 64: 79-87. doi:10.1016/j.cretres.2016.04.002
+- `apesteguía2007a`: Apesteguía, S. (2007). The sauropod diversity of the La Amarga Formation (Barremian), Neuquén (Argentina). *Gondwana Research* 12(4): 533-546. doi:10.1016/j.gr.2007.04.007
+
+## Other references
+
+- `coria2019a`: Coria, R. A.; Windholz, G. J.; Ortega, F.; Currie, P. J. (2019). A new dicraeosaurid sauropod from the Lower Cretaceous (Mulichinco Formation, Valanginian, Neuquén Basin) of Argentina. *Cretaceous Research* 93: 33-48. doi:10.1016/j.cretres.2018.08.019

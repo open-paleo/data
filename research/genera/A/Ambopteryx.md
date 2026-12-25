@@ -1,5 +1,21 @@
 # *Ambopteryx*
 
+## Which characters diagnose *Ambopteryx*?
+
+*2026-12-24*
+
+**Conclusion.** The three that Wang and colleagues (2019) call probable autapomorphies, as putative ones, and a combination drawn from the paper's two lists. Governs `diagnostic_features` on [*Ambopteryx*](../../../genera/A/Ambopteryx.yml).
+
+**Evidence.**
+- wang2019a, p. 256: "Features (1), (2) and (4) are probable autapomorphies that are thus far unique to *Ambopteryx*, but that cannot be compared across all scansoriopterygids."
+- wang2019a, Methods, p. 5 of the article: "distinguishable from all other scansoriopterygids on the basis of the following combination of characters". The diagnosis refers to this list.
+
+**Ruled out.**
+- *The pygostyle alone as the character of the tail.* The paper also finds one in some oviraptorosaurs and therizinosaurs. Only the whole condition, a short tail without a transition point that ends in a pygostyle, is called unique.
+- *The characters of the second list that only compare,* such as a third finger proportionally shorter than in *Yi*. They describe nothing by themselves.
+
+**Open.** Nothing.
+
 ## Is the *Ambopteryx* horizon Callovian or Oxfordian?
 
 *2026-10-06*

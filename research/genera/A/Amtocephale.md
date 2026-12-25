@@ -1,5 +1,20 @@
 # *Amtocephale*
 
+## Does the diagnosis of *Amtocephale* need correcting?
+
+*2026-12-24*
+
+**Conclusion.** Yes, in two places. The parietal is about 41% of the length of the dome. The missing supratemporal fenestrae are only those on the top of the skull. The entry follows the description and the discussion of the same paper. Governs `diagnostic_features` on [*Amtocephale*](../../../genera/A/Amtocephale.yml).
+
+**Evidence.**
+- watabe2011a, p. 490: "having the following combination of characters".
+- watabe2011a, p. 490: "The ratio of the parietal length to total length of the frontoparietal dome is 2.44", with a parietal of 21.8 mm and a dome of 53.2 mm. The ratio is printed the wrong way round.
+- watabe2011a, p. 493: "It lacks the dorsally-positioned supratemporal fenestrae seen in *Stegoceras validum*", but "The posterolateral portions of the skull probably bore open supratemporal fenestrae."
+
+**Ruled out.** Nothing.
+
+**Open.** How many of the characters depend on growth. Watabe and colleagues (2011) consider the holotype a subadult.
+
 ## Is *Amtocephale* a pachycephalosaurine?
 
 *2026-10-20*
