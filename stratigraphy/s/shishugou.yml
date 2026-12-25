@@ -1,42 +1,124 @@
 name: Shishugou
 rank: formation
+variants: [Shishu]
 period: [Middle Jurassic, Late Jurassic]
 stages: [Callovian, Oxfordian]
-lithology: sandstone, siltstone and mudstone, with minor limestone lenses
+lithology: mudstone, siltstone and sandstone, with conglomerate at the base
+  and top and tuff beds
+narrative: >
+  The formation is a pile of river and wetland deposits some 380 m thick along
+  the northeastern edge of the Junggar Basin in Xinjiang, named for its
+  petrified tree trunks, which McKnight and colleagues (1990) described under
+  the name Shishu Formation. Its lower part was for a time set apart as the
+  Wucaiwan Formation, at a change of color above the middle of the section;
+  Xu and colleagues (2022) no longer recognize that division, finding it
+  gradual and impossible to map. Elsewhere in the basin the name has been
+  used for a group that takes in the Toutunhe, Qigu and Kalazha formations.
+  The beds were long held to be Middle to Late Jurassic from their
+  vertebrates, and Eberth and colleagues (2001) gave the wider sequence as
+  Bathonian to Oxfordian. Ash beds in the middle and upper parts have since
+  been dated at about 162 to 160 million years: Han and colleagues (2011)
+  read the lowest of them as the boundary between the Middle and Late
+  Jurassic, with Callovian beds below and Oxfordian beds above, while Xu and
+  colleagues (2022), reading the same dates against a later time scale, place
+  nearly the whole formation in the Oxfordian.
 references:
-  - id: moore2020a
+  - id: xu2022a
     notes: >
-      Calls it the "Middle-Late Jurassic Shishugou Formation" and splits it by
-      level: Klamelisaurus from the lower part is "late Callovian" while
-      Mamenchisaurus sinocanadorum "was collected from its middle or upper
-      beds (Oxfordian ...)".
+      Source of the lithology and of the three tuff dates as recalibrated. No
+      longer recognizes the Wucaiwan Formation and places nearly all of the
+      formation in the Oxfordian.
+  - id: han2011a
+    notes: >
+      Gives the first calibration of the tuff dates and makes the lower part
+      Callovian and the upper part Oxfordian.
+  - id: eberth2006b
+    notes: >
+      First report of the argon dates, 161 to 159 Ma for the upper half. Calls
+      the Wucaiwan Formation not adequately defined.
+  - id: choiniere2013a
+    notes: >
+      Places Aorun, 13 m below the lowest dated tuff, in the Callovian.
+  - id: choiniere2014a
+    notes: >
+      Gives the recalibrated dates and reads them as Oxfordian on the 2012
+      time scale.
+  - id: han2015b
+    notes: >
+      Reports that recalibration and the 2012 time scale moved nearly the
+      whole formation into the Oxfordian.
+  - id: han2018a
+    notes: >
+      Places the entire formation in the Oxfordian.
   - id: moore2018a
     notes: >
-      Dates the Bellusaurus quarry, between tuffs of 162.2 and 159.7 Ma at
-      Wucaiwan, and "much of the Shishugou Formation" to the "earliest
-      Oxfordian".
+      Dates the Bellusaurus quarry, between two of the tuffs, to the earliest
+      Oxfordian and gives the lower beds as late Callovian.
+  - id: moore2020a
+    notes: >
+      Gives the lower part as late Callovian and the middle and upper beds as
+      Oxfordian.
   - id: eberth2001a
     notes: >
-      Relays a Bathonian to Oxfordian age for the Shishugou Megasequence, at
-      Huoxiaoshan the formation alone, from Chen (1985), Hendrix and colleagues
-      (1992), Chen (1996) and Vincent and Allen (2001), and splits its fauna
-      into Middle and Late Jurassic assemblages after Dong (1992).
-  - id: dong1992a
-  - id: upchurch2005a
-  - id: hesselbo2020a
+      Relays a Bathonian to Oxfordian age for the Shishugou Megasequence and
+      equates the Shishu Formation with the Shishugou.
+  - id: mcknight1990a
     notes: >
-      Puts the base of the Oxfordian at 161.5 Ma, against 163.5 Ma in GTS2012.
+      Describes the petrified forest under the name Shishu Formation, as Upper
+      Jurassic.
+  - id: peng1993a
+    notes: >
+      Reports that the beds at Pingfengshan and Jiangjunmiao had been placed
+      in the Qigu Formation of a Shishugou Group.
   - id: currie1993c
     notes: >
-      Source of the lithology.
+      Treats the Wucaiwan and the overlying Shishugou as two formations and
+      translates both names.
   - id: vincent2001a
     notes: >
-      Calls the Shishugou Group "Middle to Upper Jurassic" from Chinese
-      regional compilations, with no stage, noting that "the resolution of age
-      dating is relatively poor".
+      Calls the unit the Shishugou Group, Middle to Upper Jurassic, with no
+      stage.
   - id: hendrix1992a
     notes: >
-      Its Fig. 3 brackets the Shishugou Group across the Middle and Upper
-      Jurassic of the south Junggar; the text names no stage for the unit.
+      Its correlation chart uses Shishugou Group for four formations of the
+      southern Junggar Basin; names no stage.
+  - id: averianov2005a
+    notes: >
+      Calls the Wucaiwan vertebrates Bathonian in a comparison of faunas;
+      adds no stage.
+  - id: carrano2012a
+    notes: >
+      Lists the lower Shishugou as middle Bathonian to late Callovian after
+      other works; adds no stage.
+  - id: brusatte2010b
+    notes: >
+      Reports a personal communication that Monolophosaurus is no younger than
+      late Callovian.
+  - id: zhao2009a
+    notes: >
+      Gives the formation as Middle Jurassic after Eberth and colleagues
+      (2001).
+  - id: maisch2019a
+    notes: >
+      Calls Mamenchisaurus sinocanadorum Kimmeridgian in a comparison of
+      sauropod finds; adds no stage.
+  - id: upchurch2005a
+    notes: >
+      Reports a suggested Aalenian to Callovian age from another chapter; adds
+      no stage.
+  - id: hesselbo2020a
+    notes: >
+      Puts the base of the Oxfordian at 161.5 Ma, against 163.5 Ma in the 2012
+      time scale.
+  - id: dong1992a
+    notes: >
+      Not read. Eberth and colleagues (2001) take the Middle and Late Jurassic
+      vertebrate assemblages from it.
   - id: chen1985a
+    notes: >
+      Not read. One of the works Eberth and colleagues (2001) cite for the
+      Bathonian to Oxfordian age.
   - id: chen1996a
+    notes: >
+      Not read. One of the works Eberth and colleagues (2001) cite for the
+      Bathonian to Oxfordian age.

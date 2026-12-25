@@ -4,7 +4,7 @@
 
 *2026-11-30*
 
-**Conclusion.** No. Both give the type locality in the same words, "34 km northeast of Jiangjunmiao in the Jiangjunmiao Depression", with no coordinate and no map, and Brusatte and colleagues add only that the specimen came from "low in the Shishugou Formation section". Answers the Open line of the 2026-08-30 entry; the Open line of the 2026-11-27 entry, on the Bathonian, is answered by the [Shishugou](../../stratigraphy/s/shishugou.md) note's 2026-11-28 entry. Governs `location.locality`, `location.part: lower` and the empty `location.coordinates` on [*Monolophosaurus jiangi*](../../../genera/M/Monolophosaurus.yml), unchanged.
+**Conclusion.** No. Both give the type locality in the same words, "34 km northeast of Jiangjunmiao in the Jiangjunmiao Depression", with no coordinate and no map, and Brusatte and colleagues add only that the specimen came from "low in the Shishugou Formation section". Answers the Open line of the 2026-08-30 entry; the Open line of the 2026-11-27 entry, on the Bathonian, is answered by the [Shishugou](../../stratigraphy/s/shishugou.md) note's 2026-12-25 entry on the age. Governs `location.locality`, `location.part: lower` and the empty `location.coordinates` on [*Monolophosaurus jiangi*](../../../genera/M/Monolophosaurus.yml), unchanged.
 
 **Evidence.**
 - brusatte2010b, pp. 574–575: "Type locality and horizon: Middle Jurassic Shishugou Formation (Eberth et al., 2001), 34 km northeast of Jiangjunmiao in the Jiangjunmiao Depression within the Junggar Basin, Xinjiang, China."
