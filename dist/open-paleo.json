@@ -1,9 +1,9 @@
 {
   "_metadata": {
     "attribution": "Open Paleo contributors",
-    "built_at": "2026-12-25T05:01:10.334Z",
+    "built_at": "2026-12-25T11:55:27.597Z",
     "clade_count": 187,
-    "commit": "0095479ecdbc796943f8f378b11070cb79bf8315",
+    "commit": "8d0126ca61faed6597c84de36107ba1007835d94",
     "genus_count": 1437,
     "license": "CC-BY-4.0",
     "paleogeography": {
@@ -12,7 +12,7 @@
       "license": "CC-BY-3.0-AU"
     },
     "schema_version": "0.4.11",
-    "version": "2026.12.25"
+    "version": "2026.12.25.2"
   },
   "timescale": {
     "chart": "ICS International Chronostratigraphic Chart v2024/12",
@@ -6542,7 +6542,7 @@
           "notes": "Depicts Euhelopodidae as a somphospondylan clade roughly sister to Titanosauria, noting that not all studies accept the group or agree on its placement."
         }
       ],
-      "description": "Euhelopodidae is a family of somphospondylan sauropod dinosaurs named by Romer in 1956, with Euhelopus as its type genus. Its members lived from the Berriasian stage of the Early Cretaceous to the Santonian stage of the Late Cretaceous in what is now China, Thailand, Laos and Mongolia. It contains 11 genera, among them Euhelopus, Phuwiangosaurus and Erketu. Its members were quadrupedal herbivores, from 10 to 27 meters long. D'Emic revised it in 2012. Aspects of its classification are disputed."
+      "description": "Euhelopodidae is a family of somphospondylan sauropod dinosaurs named by Romer in 1956, with Euhelopus as its type genus. Its members lived from the Berriasian stage of the Early Cretaceous to the Campanian stage of the Late Cretaceous in what is now China, Thailand, Laos and Mongolia. It contains 11 genera, among them Euhelopus, Phuwiangosaurus and Erketu. Its members were quadrupedal herbivores, from 10 to 27 meters long. D'Emic revised it in 2012. Aspects of its classification are disputed."
     },
     "Eumaniraptora": {
       "rank": "unranked",
@@ -15525,7 +15525,7 @@
           "notes": "Recovered the derived therizinosaurs, with the intermediate genera, as one unresolved Therizinosauridae."
         }
       ],
-      "description": "Therizinosauridae is a family of therizinosauroid theropod dinosaurs named by Maleev in 1954, with Therizinosaurus as its type genus. Its members lived during the Cenomanian to Maastrichtian stages of the Late Cretaceous in what is now Mongolia, Japan, China and the United States. It contains 7 genera, among them Therizinosaurus, Nothronychus and Duonychus. Its members were bipedal herbivores, from 3 to 10 meters long. Zanno and colleagues revised it in 2009. Aspects of its classification are disputed."
+      "description": "Therizinosauridae is a family of therizinosauroid theropod dinosaurs named by Maleev in 1954, with Therizinosaurus as its type genus. Its members lived from the Albian stage of the Early Cretaceous to the Maastrichtian stage of the Late Cretaceous in what is now Mongolia, Japan, China and the United States. It contains 7 genera, among them Therizinosaurus, Nothronychus and Duonychus. Its members were bipedal herbivores, from 3 to 10 meters long. Zanno and colleagues revised it in 2009. Aspects of its classification are disputed."
     },
     "Therizinosauroidea": {
       "rank": "superfamily",
@@ -19176,17 +19176,20 @@
           "type_species": true,
           "period": {
             "name": [
+              "Early Cretaceous",
               "Late Cretaceous"
             ],
             "stage": [
+              "Albian",
               "Cenomanian",
               "Turonian",
               "Coniacian",
-              "Santonian"
+              "Santonian",
+              "Campanian"
             ],
             "resolution": "unit",
-            "from_ma": 100.5,
-            "to_ma": 83.6
+            "from_ma": 113.2,
+            "to_ma": 72.2
           },
           "location": {
             "country": "MN",
@@ -19195,11 +19198,11 @@
             "formation": "Bayanshiree",
             "region_code": "MN-063",
             "paleocoordinates": {
-              "latitude": 42.5779,
-              "longitude": 113.8918,
+              "latitude": 42.5533,
+              "longitude": 114.4173,
               "latitude_present": 44.5317,
               "longitude_present": 109.7414,
-              "age_ma": 92.05,
+              "age_ma": 92.7,
               "model": "GOLONKA",
               "model_plate_id": 628,
               "approximate": true
@@ -19336,7 +19339,7 @@
       ],
       "authors": "Perle, A.; Norell, M. A.; Clark, J. M.",
       "described": 1999,
-      "description": "Achillobator (meaning \"Achilles hero\") is a genus of dromaeosaurine theropod dinosaur named by Perle and colleagues in 1999. It lived during the Cenomanian to Santonian stages of the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Achillobator giganticus. Achillobator was a bipedal carnivore estimated at 4.5 to 5 meters long. Aspects of its classification are disputed."
+      "description": "Achillobator (meaning \"Achilles hero\") is a genus of dromaeosaurine theropod dinosaur named by Perle and colleagues in 1999. It lived during the Albian to Campanian stages of the Early Cretaceous and the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Achillobator giganticus. Achillobator was a bipedal carnivore estimated at 4.5 to 5 meters long. Aspects of its classification are disputed."
     },
     "Acristavus": {
       "genus": "Acristavus",
@@ -32563,11 +32566,9 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Posteroventral eminence in scapula in the proximal one-quarter, anterior to the acromial ridge",
-        "Acute medioproximal margin of humerus due to a triangular lateral projection",
-        "Rectangular lateral corner of proximal humerus",
-        "Proximal outline of the ulna with expanded anteromedial ridge (process) constricted at base, nearly twice the length of the lateral process",
-        "Posterior facet of the distal epiphysis of metacarpal I with two small splint-like projections"
+        "Eminence on the posteroventral margin of the scapula, within its first quarter and in front of the acromial ridge.",
+        "Two small, splint-like projections on the posterior facet of the lower end of metacarpal I.",
+        "Unique combination of a humerus whose upper inner corner is drawn out into a sharp, triangular projection; a rectangular upper outer corner of the humerus; and an ulna with a ridge-like anteromedial process at its upper end."
       ],
       "appearance": {
         "integument": "scaled",
@@ -32728,9 +32729,7 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Abrupt ~45° ventral deflection of anterior maxilla and occlusal plane, giving bone a 'boomerang' shape in lateral view",
-        "Occlusal surfaces of mesial teeth positioned well ventral to distal teeth when in articulation",
-        "Deflection steeper than any other known hadrosaurid (next closest ~25° in Brachylophosaurus and Lambeosaurus)"
+        "Front part of the maxilla, with the chewing surface of the tooth row, bent abruptly downward by about 45°, so that the front teeth sit well below the rear ones."
       ],
       "appearance": {
         "features": [
@@ -32881,12 +32880,9 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Lateral edge of deltopectoral crest turns caudolaterally (differs from other mamenchisaurids).",
-        "Lateral accessory process of humerus more robust than medial one (reversed from other Mamenchisauridae).",
-        "Ratio of total length of radius to humerus is 0.50, the lowest value among mamenchisaurids.",
-        "Ratio of total length of ulna to humerus is 0.56, the lowest value among mamenchisaurids.",
-        "Elliptical cross-sectional shape of ulna at mid-shaft with highest transverse-to-craniocaudal diameter ratio among mamenchisaurids.",
-        "Nearly perpendicular orientation of proximal end of ulna relative to long axis of ulnar shaft."
+        "Radius only 0.50 times as long as the humerus.",
+        "Ulna only 0.56 times as long as the humerus.",
+        "Unique combination of a deltopectoral crest whose lateral edge turns toward the side and rear; a lateral accessory process at the lower end of the humerus that is more robust than the medial one; an ulna with an elliptical cross-section at midshaft; and an upper end of the ulna set nearly at a right angle to the long axis of the shaft."
       ],
       "appearance": {
         "integument": "scaled",
@@ -32994,12 +32990,11 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Cervical vertebrae with neural arch pedicels unusually deep, approximately 2.5 times the height of the centrum",
-        "Wide, dorsoventrally elliptical neural canal on caudal cervical vertebrae",
-        "Cranial caudal vertebrae with a single sagittal ventral keel on the centrum",
-        "Manual ungual phalanges robust and transversely thick (height-to-width ratio ~1.1, much lower than other theropods)",
-        "Iliac brevis shelf extremely expanded and projected lateroventrally, fan-shaped in ventral view",
-        "Metatarsal IV and its corresponding digit transversely very narrow (metatarsal III/IV distal width ratio ~2.14)"
+        "Very deep neural arch pedicels on the cervical vertebrae, 2.5 times as tall as the centrum.",
+        "Wide neural canal in the cervical vertebrae.",
+        "Single keel along the midline of the underside of the first caudal vertebrae (putative autapomorphy).",
+        "Brevis shelf of the ilium greatly expanded downward and to the side.",
+        "Unique combination of robust hand claws; a strong depression with a rough surface on the posterolateral side of the upper end of the femur; and a narrow metatarsal IV and fourth toe."
       ],
       "appearance": {
         "integument": "unknown"
@@ -33136,12 +33131,8 @@
         "integument": "armored"
       },
       "diagnostic_features": [
-        "Parietal region highly domed",
-        "Postorbital horns very small",
-        "Deltopectoral crest shoulder very high, near level of humeral head, unlike all other nodosaurids",
-        "Coracoid elongated, about 63% of scapula length",
-        "Oblique ridge on anterolateral surface of femur below lesser trochanter",
-        "Armor pattern of skull roof indistinguishable (individual plates not discernible)"
+        "Shoulder of the deltopectoral crest set very high on the humerus, near the level of the humeral head.",
+        "Unique combination of a highly domed parietal region; very small horns behind the eyes; a moderately deep notch in the side of the skull roof for the lateral temporal fenestra; a prominent rim along the top and sides of the foramen magnum; low armor on the mandible that covers only half its length; a long coracoid, about 63% of the length of the scapula; a slender humeral shaft; and an oblique ridge on the side of the femur."
       ],
       "identifiers": [
         {
@@ -33298,12 +33289,9 @@
         "integument": "armored"
       },
       "diagnostic_features": [
-        "Nasal vestibule roofed entirely by the loreal caputegulum (rather than by the supranarial caputegulum as in Anodontosaurus, Euoplocephalus, Scolosaurus, Ziapelta, and Zuul); external nares open ventrolaterally and are not visible in anterior view.",
-        "Loreal caputegulum laterally expanded and bulbous, expanding onto the anterior surface of the premaxillary beak and overhanging the lateral surface of the maxilla.",
-        "34-36 proportionally small maxillary teeth, crown height less than 2% of basal skull length — a greater tooth count than in Anodontosaurus or Euoplocephalus.",
-        "Keel of the anterior and posterior supraorbital caputegulae continuous with the keel of the squamosal horn (discontinuous in Anodontosaurus, Euoplocephalus, and Scolosaurus).",
-        "Tail-club handle vertebrae with U-shaped neural spines in dorsal view (V-shaped in most other ankylosaurids); neural arch of the handle vertebrae at least twice as wide as in Anodontosaurus and Euoplocephalus of equivalent length.",
-        "Substantially larger body size than all other known Laramidian ankylosaurines, with skull width across the supraorbitals 35-70% greater than the largest known skulls of contemporaneous relatives."
+        "Nasal vestibule roofed entirely by the loreal caputegulum, one of the armor plates of the snout.",
+        "Neural spines of the tail club handle U-shaped in dorsal view.",
+        "Unique combination of flat, hexagonal armor plates (caputegulae) on the frontonasal region; external nares that open down and to the side and can't be seen from the front; a bulbous loreal caputegulum that is expanded to the side; a keel over the eye that runs on without a break into the keel of the squamosal horn; 34 to 36 small maxillary teeth, less than 2% of the basal length of the skull; very wide neural arches on the vertebrae of the tail club handle; and a tail club knob about as wide as it is long."
       ],
       "identifiers": [
         {
@@ -33530,12 +33518,7 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Skull very much depressed; completely covered with moderate-sized, irregular dermal ossifications",
-        "Teeth entirely absent; broad flat bony plates developed on maxillae and dentaries for masticating food",
-        "Mandible greatly reduced and without coronoid process",
-        "External nares transversely elongate and terminally placed, facing almost directly forward",
-        "Pterygoids small and meeting on midline; palatines not fused on midline and not uniting with pterygoids",
-        "Dermal scutes uniformly thin and concave inferiorly, even in long high-keeled forms"
+        "Unique combination of weakly keeled squamosal bosses; ornamental rows of small scales along the squamosal and quadratojugal bosses; ossified scales that fill the region behind the eye between those bosses; a small nasal plate; small osteoderms between the large ones on the first cervical half ring; armor made up mostly of oval, low-keeled osteoderms; and a tail club knob that is usually wider than it is long, with triangular major plates."
       ],
       "appearance": {
         "features": [
@@ -33628,7 +33611,11 @@
               "max": 2000
             }
           },
+          "diagnostic_features": [
+            "Unique combination of a bell-shaped nasal plate, bordered at the back by two symmetric pairs of scales; a reduced coronoid process; and fairly smooth free osteoderms."
+          ],
           "erected_in": "sternberg1929a",
+          "described_in": "penkalski2018a",
           "authors": "Sternberg, C. M.",
           "described": 1929
         },
@@ -33678,12 +33665,10 @@
             "material": "Skull with teeth, mandible, a partially prepared skeleton, both cervical half-rings, and osteoderms"
           },
           "diagnostic_features": [
-            "Broader-based squamosal horns",
-            "Fan-shaped nasal plate (bell-shaped in A. lambei)",
-            "Lacks the four symmetric postnasal scales present in A. lambei",
-            "More prominent coronoid process",
-            "Possibly triangular manual unguals",
-            "Relatively flat, subcircular medial osteoderms on the first cervical half-ring with a low caudal prominence, and complex pyramidal lateral osteoderms on the same half-ring"
+            "Fan-shaped nasal plate.",
+            "Fairly flat, almost circular medial osteoderms on the first cervical half ring, with a low prominence at the rear.",
+            "Complex, pyramid-shaped lateral osteoderms on the first cervical half ring.",
+            "Unique combination of broad-based squamosal horns; no symmetric pairs of scales behind the nasal plate; a prominent coronoid process; a weakly domed frontal region; well-defined postfrontal and nuchal scales; and possibly triangular unguals."
           ],
           "erected_in": "penkalski2018a",
           "authors": "Penkalski, P.",
@@ -33741,7 +33726,7 @@
       ],
       "authors": "Sternberg, C. M.",
       "described": 1929,
-      "description": "Anodontosaurus (meaning \"toothless lizard\") is a genus of ankylosaurine ankylosaur dinosaur named by Sternberg in 1929. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Canada, in the Horseshoe Canyon and Dinosaur Park formations. It contains 2 species, of which Anodontosaurus lambei is the type species. It was described from a skull, left mandibular ramus, one caudal vertebra with co-ossified chevron, one phalanx, and many dermal scutes. Anodontosaurus was a quadrupedal herbivore estimated at 4 to 5 meters long."
+      "description": "Anodontosaurus (meaning \"toothless lizard\") is a genus of ankylosaurine ankylosaur dinosaur named by Sternberg in 1929. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Canada, in the Horseshoe Canyon and Dinosaur Park formations. It contains 2 species, of which Anodontosaurus lambei is the type species. It was described from a skull, left mandibular ramus, one caudal vertebra with co-ossified chevron, one phalanx, and many dermal scutes. Penkalski redescribed it in 2018. Anodontosaurus was a quadrupedal herbivore estimated at 4 to 5 meters long."
     },
     "Anomalipes": {
       "genus": "Anomalipes",
@@ -33757,12 +33742,7 @@
         "lacustrine"
       ],
       "diagnostic_features": [
-        "Femoral head anteroposteriorly narrow and somewhat deflected posteriorly.",
-        "Accessory trochanter low and confluent with lesser trochanter.",
-        "Lateral ridge present on femoral lateral surface, not known in other oviraptorosaurs.",
-        "Weak fourth trochanter present along posteromedial margin of femoral shaft.",
-        "Metatarsal III with triangular proximal articular surface, prominent anterior flange near proximal end, medial hemicondyle much narrower than lateral hemicondyle, and longitudinal groove on distal articular surface.",
-        "Pedal phalanx II-3 with lateral collateral groove deeper and more dorsally located than medial groove."
+        "Unique combination of a femoral head that is narrow from front to back and turned somewhat backward; a low accessory trochanter; a ridge on the lateral surface of the femur; a weak fourth trochanter; a metatarsal III with a triangular upper joint surface, a prominent flange on the front near its upper end, strongly asymmetric condyles and a lengthwise groove on its lower joint surface; and a claw on the second toe whose lateral groove is deeper and set higher than the medial one."
       ],
       "appearance": {
         "integument": "feathered",
@@ -33912,12 +33892,7 @@
         "integument": "armored"
       },
       "diagnostic_features": [
-        "Dorsal ribs T-shaped: visceral surface compressed and dorsal surface expanded like crosspiece of capital T, suggesting great development of intercostal muscles",
-        "Scapula with distinctive massive quadrate spinous process on humeral side, increasing thickness of bone, rounded inferiorly like pulley surface",
-        "Sacral region with enlarged neural canal much wider than diameter of dorsal centrum, indicating hind limbs relatively more developed than fore limbs",
-        "Body carried in semierect position: dorsal vertebral centrums form upward arch unlike straight horizontal column, suggesting semierect progression",
-        "Sacral vertebrae lack anchylosis but in intimate juxtaposition; series includes six centrums with dissimilar forms unlike rounded dorsal forms",
-        "Tail shows semierect posture correlation: caudal vertebrae form curve with convex side downward, root elevated well above ground"
+        "Unique combination of a thumb-like acromion set in the middle of the scapula; an almost trapezoidal coracoid, wider at its anteroventral edge than at its posterodorsal one; and a finger-like lesser trochanter separated from the shaft of the femur by a shallow, short cleft."
       ],
       "identifiers": [
         {
@@ -33980,6 +33955,7 @@
             }
           },
           "erected_in": "seeley1879a",
+          "described_in": "pereda-suberbiola1999a",
           "type_specimen": {
             "specimen_id": [
               "CAMSM B55731"
@@ -34057,7 +34033,7 @@
       ],
       "authors": "Seeley, H. G.",
       "described": 1879,
-      "description": "Anoplosaurus (meaning \"unarmed lizard\") is a genus of nodosaurid ankylosaur dinosaur named by Seeley in 1879. It lived during the Albian stage of the Early Cretaceous in what is now the United Kingdom. Its only species is Anoplosaurus curtonotus. It was described from a partial right scapula. Anoplosaurus was a quadrupedal herbivore estimated at about 2 meters long."
+      "description": "Anoplosaurus (meaning \"unarmed lizard\") is a genus of nodosaurid ankylosaur dinosaur named by Seeley in 1879. It lived during the Albian stage of the Early Cretaceous in what is now the United Kingdom. Its only species is Anoplosaurus curtonotus. It was described from a partial right scapula. Pereda-Suberbiola and Barrett redescribed it in 1999. Anoplosaurus was a quadrupedal herbivore estimated at about 2 meters long."
     },
     "Anserimimus": {
       "genus": "Anserimimus",
@@ -34071,6 +34047,11 @@
       "locomotion": "bipedal",
       "paleoenvironment": [
         "fluvial"
+      ],
+      "diagnostic_features": [
+        "Expanded deltopectoral crest on the humerus.",
+        "Hand claws that are straight, widened from side to side and flat on the underside.",
+        "Large epicondyles on the humerus (not unique)."
       ],
       "appearance": {
         "features": [
@@ -34167,6 +34148,17 @@
           "pages": "122-125"
         },
         {
+          "id": "makovicky2004a",
+          "authors": "Makovicky, P. J.; Kobayashi, Y.; Currie, P. J.",
+          "year": 2004,
+          "title": "Ornithomimosauria",
+          "book": "The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)",
+          "publisher": "University of California Press, Berkeley",
+          "pages": "137-150",
+          "doi": "10.1525/california/9780520242098.003.0008",
+          "notes": "Reports the diagnosis of the naming paper."
+        },
+        {
           "id": "paul2024a",
           "authors": "Paul, G. S.",
           "year": 2024,
@@ -34214,12 +34206,7 @@
         "marine"
       ],
       "diagnostic_features": [
-        "Asymmetrical cheek teeth with at least seven denticles on the mesial border, marked vertical ridges confluent with the denticles on the lingual side, and an ornamented cingulum with fine striations.",
-        "Scapular girdle unfused (scapula and coracoid not coossified).",
-        "Metatarsal IV with a proximal epiphysis noticeably wider than those of the other metatarsals.",
-        "Well-marked striations on the supracetabular shelf of the ilium.",
-        "Sacral shield filling the space between both ilia and covering the sacral neural spines, ornamented with several irregular sulci and pits.",
-        "Intradermal ossicles approximately 8 mm in diameter."
+        "Unique combination of asymmetrical cheek teeth with at least seven denticles on the front edge, marked vertical ridges that run into the denticles on the inner side, and a finely striated cingulum; a scapula and coracoid that aren't fused; a metatarsal IV with an upper end noticeably wider than those of the other metatarsals; well-marked striations on the supraacetabular shelf of the ilium; a sacral shield that fills the space between the ilia and covers the sacral neural spines, ornamented with irregular furrows and pits; and small ossicles in the skin, about 8 mm across."
       ],
       "appearance": {
         "features": [
@@ -34392,14 +34379,8 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Skull recalls Diplodocus but very tall behind; snout extremely wide, mandibular border transversely straight",
-        "Peg-shaped teeth similar to Diplodocus; lower jaw forms right angles at both anterior corners",
-        "Supraoccipital forms cone behind parietals; long basipterygoid processes",
-        "Quadrate ham-shaped; extraordinarily large orbit positioned far back and high",
-        "Posterior cervical vertebrae flat, wide, deeply furrowed on flanks with coarse mesh interior",
-        "Scapula slender with very tall deltoid process projecting at right angle",
-        "Femur straight and slender with highly vaulted head; fourth trochanter above midpoint",
-        "Tibia with both articular terminations very thick; tibial tuberosity prominent but relatively smaller than Titanosaurus"
+        "Lower end of the tibia almost circular in outline, not widened from side to side.",
+        "Unique combination of a skull that is high at the back, with large orbits, a wide muzzle and short, broad frontals and parietals; upper temporal fenestrae that are reduced but partly open upward; a short, wide, triangular basisphenoid; a foramen for cranial nerves IX to XI that is separate from the fenestra ovalis; long, bar-like, widely divergent basipterygoid processes; separate basal tubera; long, curved paroccipital processes; a straight, broad front end of the lower jaw, set at a right angle to its sides; a narrow scapular blade, almost at a right angle to the wide upper part of the scapula; an ischium with a strong peduncle for the pubis and a narrow blade that widens toward its end; a straight, slender femur with a strongly arched head and a fourth trochanter slightly above the middle; a tibia with stout ends; and a fibula with a lateral muscle scar made of two parallel ridges."
       ],
       "appearance": {
         "integument": "scaled",
@@ -34483,6 +34464,7 @@
             }
           },
           "erected_in": "huene1929a",
+          "described_in": "powell2003a",
           "authors": "Huene, F. V.",
           "described": 1929
         }
@@ -34507,6 +34489,17 @@
           "volume": "3",
           "pages": "1-196",
           "notes": "In Spanish."
+        },
+        {
+          "id": "powell2003a",
+          "authors": "Powell, J. E.",
+          "year": 2003,
+          "title": "Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects",
+          "journal": "Records of the Queen Victoria Museum",
+          "series": "new series",
+          "volume": "111",
+          "pages": "1-173",
+          "notes": "Redescribes the holotype and modifies the diagnosis."
         },
         {
           "id": "jones2026b",
@@ -34546,7 +34539,7 @@
       ],
       "authors": "Huene, F. V.",
       "described": 1929,
-      "description": "Antarctosaurus (meaning \"southern lizard\") is a genus of titanosaurian sauropod dinosaur named by Huene in 1929. It lived during the Campanian stage of the Late Cretaceous in what is now Argentina, in the Anacleto Formation. Its only species is Antarctosaurus wichmannianus. Antarctosaurus was a quadrupedal herbivore estimated at about 18 meters long."
+      "description": "Antarctosaurus (meaning \"southern lizard\") is a genus of titanosaurian sauropod dinosaur named by Huene in 1929. It lived during the Campanian stage of the Late Cretaceous in what is now Argentina, in the Anacleto Formation. Its only species is Antarctosaurus wichmannianus. Powell redescribed it in 2003. Antarctosaurus was a quadrupedal herbivore estimated at about 18 meters long."
     },
     "Anteavis": {
       "genus": "Anteavis",
@@ -34563,7 +34556,7 @@
       "diagnostic_features": [
         "Dorsal maxillary process expanded anteroposteriorly, with concave anterior and posterior margins.",
         "Large coracoid foramen situated between scapula and coracoid, drilling the scapula medially.",
-        "Humerus with deep foramina on the proximal surface of the medial tuberosity.",
+        "Humerus with a deep foramen on the proximal surface of the medial tuberosity.",
         "Puboischiadic plate with two similarly sized openings in the pubis.",
         "Femoral head with blunt anterolateral tuberosity in proximal view and pronounced ovoid tuberosity on the anterolateral surface.",
         "Distal end of the tibia with coarse, rounded tuberosities on the medial and posterior surfaces."
@@ -34684,11 +34677,11 @@
         "arid"
       ],
       "diagnostic_features": [
-        "Dorsal neural spines flared transversely at their distal end.",
-        "Dorsal vertebrae with broad, triangular hyposphenes in caudal view.",
-        "Ventral ridge on the hyposphenes of the caudal dorsal vertebrae.",
-        "Deep sulcus adjacent to the lateral distal margin of the deltopectoral crest.",
-        "Extremely short, broad metacarpal I (maximum length only 85% of proximal width)."
+        "Ridge along the underside of the hyposphenes of the posterior dorsal vertebrae.",
+        "Neural arches of the dorsal vertebrae more than twice as tall as their centra.",
+        "Medial tuberosity of the humeral head reduced and turned slightly inward.",
+        "Very large attachment on the femur for the caudofemoralis brevis muscle.",
+        "Unique combination of dorsal neural spines that make up more than half the height of the neural arch and flare out at the top; broad, triangular hyposphenes; pneumatic pits in the infradiapophyseal fossae of the middle to posterior dorsal vertebrae; a caudosacral vertebra; a scapular blade that broadens widely at the top; an arched humeral head that expands backward; a slender, straight deltopectoral crest with a deep groove along its lower outer margin; an ulna with a shallow radial fossa and an anterior process that is turned inward; a very short, broad metacarpal I; a forked tubercle on the ventrolateral edge of metacarpal II; a femoral shaft that is elliptical in cross-section and only slightly sinuous from the side, with a lesser trochanter that is visible from behind and a fourth trochanter on the medial edge at midshaft; a tibia with a level upper surface more than twice as long from front to back as it is wide, and a descending process that is compressed from the side; and a robust foot that spreads toward its inner side, with a metatarsal III less than 40% of the length of the tibia and a first claw longer than metatarsal I."
       ],
       "appearance": {
         "integument": "scaled",
@@ -34776,6 +34769,7 @@
             "completeness": "partial"
           },
           "erected_in": "yates2003a",
+          "described_in": "mcphee2014a",
           "authors": "Yates, A. M.; Kitching, J. W.",
           "described": 2003
         }
@@ -34792,6 +34786,18 @@
           "issue": "1525",
           "pages": "1753-1758",
           "doi": "10.1098/rspb.2003.2417"
+        },
+        {
+          "id": "mcphee2014a",
+          "authors": "McPhee, B. W.; Yates, A. M.; Choiniere, J. N.; Abdala, F.",
+          "year": 2014,
+          "title": "The complete anatomy and phylogenetic relationships of Antetonitrus ingenipes (Sauropodiformes, Dinosauria): implications for the origins of Sauropoda",
+          "journal": "Zoological Journal of the Linnean Society",
+          "volume": "171",
+          "issue": "1",
+          "pages": "151-205",
+          "doi": "10.1111/zoj.12127",
+          "notes": "Redescribes the species and adds to its diagnosis."
         },
         {
           "id": "mcphee2018a",
@@ -34827,7 +34833,7 @@
       ],
       "authors": "Yates, A. M.; Kitching, J. W.",
       "described": 2003,
-      "description": "Antetonitrus (meaning \"before thunder\") is a genus of lessemsaurid sauropodomorph dinosaur named by Yates and Kitching in 2003. It lived during the Hettangian to Sinemurian stages of the Early Jurassic in what is now South Africa, in the Elliot Formation. Its only species is Antetonitrus ingenipes. Antetonitrus was a quadrupedal herbivore estimated at 8 to 10 meters long."
+      "description": "Antetonitrus (meaning \"before thunder\") is a genus of lessemsaurid sauropodomorph dinosaur named by Yates and Kitching in 2003. It lived during the Hettangian to Sinemurian stages of the Early Jurassic in what is now South Africa, in the Elliot Formation. Its only species is Antetonitrus ingenipes. McPhee and colleagues redescribed it in 2014. Antetonitrus was a quadrupedal herbivore estimated at 8 to 10 meters long."
     },
     "Anzu": {
       "genus": "Anzu",
@@ -34842,12 +34848,15 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Tall, crescentic cranial crest formed by posterodorsal processes of premaxillae",
-        "Body of maxilla lacking antorbital fossa",
-        "Maxillary ascending process elongate and shaped like an inverted 'L'",
-        "Prominent lateral flange on symphyseal region of dentary",
-        "Elongate retroarticular process of mandible, subequal in anteroposterior length to quadrate articulation",
-        "Distal end of radius divided into two rounded processes; sulcus on ventromedial aspect of manual phalanx II-1; tubercle on anterior surface of astragalus near base of ascending process"
+        "Tall, crescent-shaped crest formed by the posterodorsal processes of the premaxillae.",
+        "Body of the maxilla without an antorbital fossa.",
+        "Long ascending process of the maxilla, shaped like an upside-down L.",
+        "Prominent flange on the lateral side of the dentary, beside the symphysis.",
+        "Long retroarticular process of the mandible, about as long as the joint surface for the quadrate.",
+        "Lower end of the radius divided into two rounded processes.",
+        "Groove on the ventromedial side of manual phalanx II-1.",
+        "Tubercle on the anterior surface of the astragalus, near the base of the ascending process.",
+        "Unique combination of a jugal whose process for the quadratojugal is deep and forked at the rear, and an occipital condyle that is wider than the foramen magnum."
       ],
       "appearance": {
         "features": [
@@ -35157,12 +35166,7 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Large maxillary fenestra occupying most of the antorbital fossa",
-        "Maxillary teeth with very small, apically directed serrations restricted to the distal carinae",
-        "Weakly opisthocoelous cervical centra",
-        "Heterogeneous manual ungual morphology: large, recurved medial ungual and two smaller lateral unguals with linear (not curved) ventral surfaces",
-        "Tibia with mediolaterally narrow, proximodistally tall articular groove for ascending process of astragalus developed only on anterolateral margin",
-        "Ascending process of astragalus low and restricted to lateral side of tibia"
+        "Unique combination of a large maxillary fenestra that fills most of the antorbital fossa; maxillary teeth with very small serrations that point toward the tip, on the rear edge only; cervical centra that are weakly convex in front; a large, weakly curved claw on the first finger beside two smaller claws that are straight along the underside; a tall, narrow groove for the ascending process of the astragalus, only on the anterolateral edge of the tibia; and an ascending process of the astragalus that is low and limited to the lateral side of the tibia."
       ],
       "appearance": {
         "integument": "feathered",
@@ -35493,12 +35497,11 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Ventral flange of angular underlying the posteroventral ramus of the dentary",
-        "Anterior constriction of external mandibular fenestra by posteroventral ramus of the dentary",
-        "Medial fossa anterior to articular region of mandible",
-        "Articular region of mandible with low articular ridge offset from dorsal margin of articular-surangular-coronoid complex",
-        "Metacarpal I less than half as long as metacarpal II",
-        "Manual phalanx I-1 longest phalanx of hand; manual phalanx II-1 longer than II-2"
+        "Flange along the underside of the angular, below the posteroventral branch of the dentary.",
+        "External mandibular fenestra narrowed at the front by the posteroventral branch of the dentary.",
+        "Fossa on the medial side of the mandible, in front of the jaw joint.",
+        "Low ridge on the joint surface of the mandible, set off from the dorsal margin of the bones around it.",
+        "Unique combination of a thin retroarticular process that points backward and to the side; cervical vertebrae with infradiapophyseal fossae as well as those in front of and behind them; cervical ribs fused to most of the vertebrae; finger-like uncinate processes on the dorsal ribs; a shoulder socket that faces to the side; an enlarged coracoid with a fairly straight posteroventral process; a metacarpal I less than half as long as metacarpal II; a first finger bone that is the longest in the hand; a first bone of the second finger that is longer than the second; a claw on the first finger without a groove between the joint surface and the flexor tubercle; a rounded front margin of the ilium; and an expanded cnemial crest on the tibia."
       ],
       "appearance": {
         "features": [
@@ -35651,9 +35654,8 @@
         "lacustrine"
       ],
       "diagnostic_features": [
-        "Accessory horizontal lamina in the spinodiapophyseal fossa of the mid- and posterior cervical vertebrae, not connected to any surrounding lamina",
-        "Prezygodiapophyseal lamina of the posterior cervical and anterior dorsal vertebrae lacking a roughened lateral aspect",
-        "Scapular blade straight in lateral view"
+        "Scapular blade straight in lateral view.",
+        "Unique combination of an accessory horizontal lamina in the spinodiapophyseal fossa of the middle and posterior cervical vertebrae that isn't connected to any lamina around it, and a prezygodiapophyseal lamina without a rough lateral side on the posterior cervical and anterior dorsal vertebrae."
       ],
       "appearance": {
         "features": [
@@ -35748,6 +35750,9 @@
               "max": 22400
             }
           },
+          "diagnostic_features": [
+            "Unique combination of a second, shallow fossa on the shaft of the quadrate, medial to the pterygoid flange; a pit on the basioccipital between the occipital condyle and the basal tubera; basal tubera with long axes parallel to each other; and an elliptical depression between the lateral and postspinal laminae on the neural spines of the caudal vertebrae."
+          ],
           "erected_in": "marsh1877c",
           "described_in": "tschopp2015a",
           "authors": "Marsh, O. C.",
@@ -35794,6 +35799,20 @@
             "specimen_type": "holotype",
             "institution": "Carnegie Museum of Natural History"
           },
+          "diagnostic_features": [
+            "Fossa in front of the antorbital fenestra with indistinct margins.",
+            "Upper part of the lacrimal flat on its lateral side.",
+            "Occipital process of the parietal curves to the side at its far end, so that its upper outer edge becomes concave.",
+            "Short basipterygoid processes, less than four times as long as they are wide at the base.",
+            "Foramen on the posterior wing of the neurapophyses of the atlas.",
+            "Prezygapophyses of the posterior cervical vertebrae end well behind the front of the centrum.",
+            "Rounded, almost triangular process on the posterior cervical ribs, below the tuberculum.",
+            "Second dorsal vertebra longer than the first.",
+            "Parapophysis of the third dorsal vertebra halfway between the centrum and the prezygapophyses.",
+            "Last caudal ribs on the 14th caudal vertebra.",
+            "Upper and lower surfaces of the first bone of the first toe meet at about 90°.",
+            "Unique combination of a high, arched supraoccipital with strongly sinuous upper edges; a third cervical vertebra at least 1.3 times as long as the second; one or two large, round foramina in the pleurocoels of the anterior and middle cervical vertebrae; a tall hollow on the neural spines of those vertebrae; no near-vertical lamina in the postzygapophyseal centrodiapophyseal fossa of the posterior cervical vertebrae; an abrupt change from forked to single neural spines along the back; a pleurocoel set toward the rear on the first dorsal centrum; pleurocoels that reach into the neural arch pedicels on the anterior and middle dorsal vertebrae; an oblique ridge on the head of some dorsal ribs; fan-shaped caudal ribs that give way to simple ones between the sixth and seventh caudal vertebrae; neural spines on the anterior caudal vertebrae that are longer from front to back than they are wide, and slightly forked; anterior chevrons with a smooth lateral surface; a metacarpal I whose upper end is at least 1.8 times as tall as it is wide; a metacarpal V with a much larger upper joint surface than metacarpals III and IV; a posterolateral process at the lower joint surface of metatarsal II; and an L- to V-shaped upper joint surface on metatarsal IV."
+          ],
           "erected_in": "holland1915a",
           "described_in": "tschopp2015a",
           "authors": "Holland, W. J.",
@@ -35927,10 +35946,11 @@
         "marine"
       ],
       "diagnostic_features": [
-        "Wide jugal process of ectopterygoid, elongate and straightened rather than short and strongly backswept as in other tyrannosauroids",
-        "Caudal pneumatic recess of palatine situated rostral to caudal margin of vomeropterygoid process",
-        "Articular surface for lacrimal of palatine situated distally on the dorsolateral process",
-        "Prominent lip extending over dorsal margin of articular surface of pedal unguals, creating a concave 'lipped' appearance cranial to the proximal articular surface"
+        "Wide jugal process on the ectopterygoid.",
+        "Joint surface for the lacrimal near the far end of the dorsolateral process of the palatine.",
+        "Prominent lip over the upper edge of the joint surface of the toe claws.",
+        "Convex lower margin on the first bone of the third toe (putative autapomorphy).",
+        "Rear pneumatic recess of the palatine set in front of the rear margin of the vomeropterygoid process (not unique)."
       ],
       "appearance": {
         "features": [
@@ -36081,11 +36101,11 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Nasals transversely broad across skull table, forming an extremely broad and subcircular lateral profile of the external bony naris.",
-        "Premaxillary shelf of maxilla at anterior apex flat and as broad as the proximal segment of the palatal process.",
-        "Palatine extending nearly horizontally to contact the maxilla, rather than subvertically as in other hadrosaurids.",
-        "Symphysial process of dentary dorsally reflected, causing paired dentaries to meet in a W-shaped anterior profile rather than the typical U-shape.",
-        "Maxilla with jugal process and ectopterygoid ridge continuous with ventral margin of jugal facet (unique combination among hadrosaurids)."
+        "Nasals that are broad from side to side across the skull roof.",
+        "Premaxillary shelf of the maxilla flat at its front end and as broad as the near part of the palatal process.",
+        "Palatine that extends almost horizontally to meet the maxilla.",
+        "Symphysial process of the dentary turned upward, so that the front of the lower jaw forms a W.",
+        "Unique combination of a maxilla that has a jugal process and an ectopterygoid ridge continuous with the lower margin of the joint surface for the jugal, and a nasal that surrounds an extremely broad, almost circular bony nostril."
       ],
       "appearance": {
         "features": [
@@ -36239,9 +36259,10 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Rostral with a ventrally-directed tip and a strongly arched keel possessing a boss",
-        "Oral margin rostral to maxillary tooth row entirely concave in lateral view",
-        "Antorbital fenestra more than twice as long as tall and tapering to a sharp point below the orbit"
+        "Rostral bone with a strongly arched keel that has a boss on it.",
+        "Margin of the mouth entirely concave in front of the maxillary teeth.",
+        "Antorbital fossa more than twice as long as it is tall, tapering to a sharp point below the orbit.",
+        "Tip of the rostral bone turned downward, almost at a right angle to the tooth row (not unique)."
       ],
       "appearance": {
         "features": [
@@ -36395,11 +36416,9 @@
         "lacustrine"
       ],
       "diagnostic_features": [
-        "Wide and tall centroprezygapophyseal fossa + parapophyseal centroprezygapophyseal fossa (cprf + pacprf) extending on entire anterior faces of pedicles but not above the neural canal (middle neural arches)",
-        "Reduced spinopostzygapophyseal laminae (spol) shorter than the postzygapophyseal facet length (middle neural arches)",
-        "Spinopostzygapophyseal lamina inclined laterally less than 20° to the horizontal with an anterodorsal concave (saddle-shaped) face (anterior dorsal arches)",
-        "Absence of intrapostzygapophyseal lamina (tpol) in anterior dorsal arches",
-        "Ischium pubic articulation greater than the anteroposterior length of the proximal plate peduncle, with a relatively short and narrow posterior process"
+        "Wide, tall fossae (centroprezygapophyseal and parapophyseal centroprezygapophyseal) that cover the whole front of the pedicles on the middle dorsal vertebrae, but don't extend above the neural canal.",
+        "Spinopostzygapophyseal laminae of the middle dorsal vertebrae shorter than the joint surfaces of the postzygapophyses.",
+        "Unique combination of anterior dorsal vertebrae with a saddle-shaped spinopostzygapophyseal lamina inclined less than 20° to the horizontal, no intrapostzygapophyseal lamina, prezygapophyseal joint surfaces set well apart, halfway between the diapophysis and the midline, and narrow pedicles, each as wide as the neural canal; middle dorsal vertebrae with a parapophysis and diapophysis farther apart from front to back than the pedicle is long, no postzygodiapophyseal laminae, anterior spinodiapophyseal laminae, and neural spines that lean backward by more than 40° and have no triangular aliform processes; and an ischium with a joint for the pubis that is longer than the peduncle of its upper plate, and a fairly short, narrow posterior process."
       ],
       "appearance": {
         "integument": "scaled",
@@ -36559,12 +36578,11 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Anterior caudal vertebrae with shallow, dorsolaterally facing concavities on either side of the neural spine summit midline",
-        "Small epipophysis-like protuberances on the dorsal surfaces of middle caudal postzygapophyses",
-        "Long interosseous ridges on the ulna and radius, convergent with derived titanosaurs",
-        "Interosseous ridge on the posterolateral face of the radial shaft ending distally in a distinct tubercle",
-        "Carpal subquadrangular in proximal and distal view, its lateromedial and anteroposterior diameters similar",
-        "Proximal pedal phalanx with a midline dorsal ridge where its lateral and medial faces meet"
+        "Small protuberances like epipophyses on the upper surfaces of the postzygapophyses of the middle caudal vertebrae.",
+        "Distinct tubercle at the lower end of the interosseous ridge on the posterolateral side of the radius.",
+        "Carpal almost square in outline from above and below.",
+        "Ridge along the midline of the upper surface of a first toe bone (of the second or third toe), where its two sides meet.",
+        "Unique combination of shallow hollows on either side of the midline at the top of the neural spines of the anterior caudal vertebrae, long interosseous ridges on the ulna and radius, and a carpal about as long as it is wide."
       ],
       "appearance": {
         "integument": "scaled",
@@ -36817,11 +36835,8 @@
         "lacustrine"
       ],
       "diagnostic_features": [
-        "Nasals form a low tubercular arch creating an enlarged crest in the central region of the skull roof.",
-        "An elliptical fontanelle between the nasals and frontals, almost one-third as wide as the skull in the orbital area.",
-        "Infratemporal fenestrae narrow, barely wider than the quadrate, with a length-to-height ratio of 7:4.",
-        "Lower jaw teeth bear a supplementary crest anterior to the medial ridge, rising above the center of the crown.",
-        "Proximal end of metatarsal III is wide, comprising approximately half its entire length."
+        "Prefrontal without a dorsomedial flange.",
+        "Unique combination of nasals that end in front of the orbits, and rise well ahead of them to form part of a crest; a contact between the nasals and frontals that runs straight across the skull; frontals that form part of the margin of the orbit; a fontanelle between the nasals and frontals; and a well-developed curved crest along the side of the premaxillary shelf, which makes the maxilla trapezoidal from the side."
       ],
       "appearance": {
         "features": [
@@ -36933,6 +36948,41 @@
           "pages": "97-141"
         },
         {
+          "id": "godefroit2004a",
+          "authors": "Godefroit, P.; Alifanov, V.; Bolotsky, Y.",
+          "year": 2004,
+          "title": "A re-appraisal of Aralosaurus tuberiferus (Dinosauria, Hadrosauridae) from the Late Cretaceous of Kazakhstan",
+          "journal": "Bulletin de l'Institut royal des Sciences naturelles de Belgique, Sciences de la Terre",
+          "volume": "74",
+          "issue": "Suppl.",
+          "pages": "139-154"
+        },
+        {
+          "id": "bell2013a",
+          "authors": "Bell, P. R.; Brink, K. S.",
+          "year": 2013,
+          "title": "Kazaklambia convincens comb. nov., a primitive juvenile lambeosaurine from the Santonian of Kazakhstan",
+          "journal": "Cretaceous Research",
+          "publisher": "Elsevier BV",
+          "volume": "45",
+          "pages": "265-274",
+          "doi": "10.1016/j.cretres.2013.05.003",
+          "notes": "Reports the diagnosis of Godefroit and colleagues (2004)."
+        },
+        {
+          "id": "prieto-márquez2010c",
+          "authors": "Prieto-Márquez, A.",
+          "year": 2010,
+          "title": "Global phylogeny of Hadrosauridae (Dinosauria: Ornithopoda) using parsimony and Bayesian methods",
+          "journal": "Zoological Journal of the Linnean Society",
+          "publisher": "Oxford University Press (OUP)",
+          "volume": "159",
+          "issue": "2",
+          "pages": "435-502",
+          "doi": "10.1111/j.1096-3642.2009.00617.x",
+          "notes": "Reports two characters from Godefroit and colleagues (2004)."
+        },
+        {
           "id": "jones2026a",
           "authors": "Jones, B.",
           "year": 2026,
@@ -36985,10 +37035,7 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Tibia exhibiting a medial fossa on the medial surface near the proximal articulation",
-        "Symmetric pes with digits II and IV subequal in total length",
-        "Distal condyles of metatarsi II, III and IV symmetric mediolaterally and with subequal width",
-        "Width of metatarsi II and IV similar, with dorsal surface of distal articulation bulbous"
+        "Unique combination of a tibia with a fossa on its medial side; a symmetrical foot whose second and fourth toes are almost equal in length; symmetrical lower ends of metatarsals II, III and IV, almost equal in width; and metatarsals II and IV of similar width, with a bulbous upper surface at the lower joint."
       ],
       "appearance": {
         "integument": "unknown"
@@ -37123,9 +37170,9 @@
         "evidence": "inferred"
       },
       "diagnostic_features": [
-        "Modest bumpy ornamentation covering much of the lateral surface of the jugal, resembling that seen on the jugals of pachycephalosaurs.",
-        "Excavation on the lateral surface of the ischiadic peduncle of the ilium.",
-        "Shaft and proximal end of metatarsal I strongly reduced, though the distal condyle remains well formed."
+        "Excavation on the lateral side of the ischiadic peduncle of the ilium.",
+        "Metatarsal I with a strongly reduced shaft and upper end.",
+        "Low, bumpy ornamentation over much of the lateral side of the jugal (not unique)."
       ],
       "identifiers": [
         {
@@ -37253,10 +37300,7 @@
             }
           },
           "diagnostic_features": [
-            "Laterally deflected rostral end of the maxilla, producing a spoon-shaped premaxillary beak with premaxillary teeth lateral to the maxillary tooth row",
-            "Striations on the enameled premaxillary teeth, combined with their ventrolateral orientation",
-            "Primary ridge absent on the maxillary teeth",
-            "Horizontal shelf on the dentary teeth"
+            "Unique combination of a front end of the maxilla that bends to the side, which gives a spoon-shaped beak; fine grooves on the enamel of the premaxillary teeth; maxillary teeth without a primary ridge; and a horizontal shelf on the dentary teeth."
           ],
           "erected_in": "you2010a",
           "authors": "You, H. L.; Tanoue, K.; Dodson, P.",
@@ -37366,10 +37410,11 @@
         "lacustrine"
       ],
       "diagnostic_features": [
-        "Femoral proximal surface marked by an anterolateral-posteromedially oriented ridge",
-        "Greater trochanter expands anteroposteriorly to approximately the same width as the femoral head but remains shorter than the anterior trochanter",
-        "Anterior surface of the medial condyle is sculpted, featuring an associated depression on its medial surface",
-        "Lateral condyle occupying roughly 2/3 of the distal transverse width"
+        "Ridge across the top of the femur, from its anterolateral to its posteromedial corner.",
+        "Greater trochanter of the femur about as wide from front to back as the femoral head, but shorter than the anterior trochanter.",
+        "Sculpted anterior surface on the medial condyle of the femur, with a depression on its medial side.",
+        "Lateral condyle that takes up about two thirds of the width of the lower end of the femur.",
+        "Unique combination of a lateral condyle of the femur that is distinctly inset toward the midline, and an anterior intercondylar groove that is visible from below."
       ],
       "appearance": {
         "integument": "scaled",
@@ -37506,11 +37551,7 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Dentary markedly deeper anteriorly than posteriorly, bearing at least 16 alveoli",
-        "Teeth lanceolate with strong, well-defined denticles on anterior and posterior margins",
-        "Teeth bearing a distinct lingual median ridge running from apex to base of crown",
-        "Tooth enamel finely wrinkled",
-        "Combination of advanced sauropod-type dentary with prosauropod-like lanceolate serrated teeth"
+        "Unique combination of a dentary that is much deeper at the front than at the back, with at least 16 tooth sockets; and lance-shaped teeth with strong, well-defined denticles, a distinct ridge down the middle of the inner side, and finely wrinkled enamel."
       ],
       "appearance": {
         "integument": "scaled",
@@ -37635,20 +37676,7 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Jugal with a longitudinal groove on the medial side of the suborbital process.",
-        "Infratemporal fenestra with a sharply angled incision at its anteroventral margin, separating the quadratojugal and postorbital processes of the jugal.",
-        "Quadratojugal process of the jugal very slender, less than half the minimum height of the suborbital process.",
-        "Depressed rim around the posterior margin of the trigeminal foramen in the prootic.",
-        "Mandibular fenestra absent.",
-        "Maxilla with only eight to nine tooth positions.",
-        "10 to 12 dentary teeth.",
-        "Premaxillary and anteriormost dentary teeth with a straight basal part and a bulbous, strongly recurved apical part.",
-        "Nine cervical and 14 dorsal vertebrae.",
-        "Fewer than 25 caudal vertebrae.",
-        "Pubic obturator foramen opens ventrally.",
-        "Pubic apron divided along parts of the shaft.",
-        "Ischium with a well-developed intermediate process posteriorly at about mid-shaft.",
-        "Metatarsal III with a smooth distal end."
+        "Unique combination of a jugal with a groove along the medial side of the suborbital process, and a very slender process for the quadratojugal, less than half as tall as the suborbital process; an infratemporal fenestra with a sharply angled notch at its lower front margin; a depressed rim around the rear margin of the trigeminal foramen in the prootic; no mandibular fenestra; only eight or nine teeth in the maxilla and 10 to 12 in the dentary; teeth in the premaxilla and the front of the dentary with a straight base and a bulbous, strongly recurved tip; nine cervical, 14 dorsal and fewer than 25 caudal vertebrae; an obturator foramen of the pubis that opens downward; a pubic apron divided along parts of the shaft; an ischium with a well-developed intermediate process at the rear, about halfway down; and a metatarsal III with a smooth lower end."
       ],
       "appearance": {
         "features": [
@@ -37852,21 +37880,7 @@
             }
           },
           "diagnostic_features": [
-            "Nasal process of the maxilla at an angle of more than 50 degrees to the bone's lower margin.",
-            "Antorbital fenestra, and the combined maxillary and premaxillary fenestrae, both higher than wide.",
-            "Anterior process of the lacrimal slightly longer than the posterior process.",
-            "Pneumatic recess at the anterior end of the jugal.",
-            "Postorbital bar incomplete.",
-            "Quadratojugal Y-shaped, with a reduced dorsal process and an expanded posterior process.",
-            "Quadrate with an incompletely two-lobed dorsal head, a massive vertical rim on its lateral side, and an enlarged medial condyle separated from the lateral condyle by a shallow depression.",
-            "Maxillary and pterygoid processes of the palatine of equal length.",
-            "Maxillary tooth crowns asymmetrical at the front of the row and symmetrical at the back.",
-            "Teeth compressed from side to side.",
-            "Coracoid with a lateral process half as long as the bone is wide at its middle.",
-            "Biceps ridge of the coracoid not projecting beyond the dorsal margin.",
-            "Humeral shaft strongly angled dorsally, rather than bent, along the deltopectoral portion.",
-            "Postaxial distal carpal fused with the second metacarpal.",
-            "Semilunate carpal fused with the first and second metacarpals."
+            "Unique combination of a nasal process of the maxilla at more than 50° to the bone's lower margin; an antorbital fenestra, and combined maxillary and premaxillary fenestrae, that are higher than wide; a lacrimal whose anterior process is slightly longer than its posterior one; a pneumatic recess at the front end of the jugal; an incomplete postorbital bar; a Y-shaped quadratojugal with a reduced dorsal process and an expanded posterior one; a quadrate with an incompletely two-lobed upper head, a massive vertical rim on its lateral side, and an enlarged medial condyle separated from the lateral one by a shallow depression; a palatine with maxillary and pterygoid processes of equal length; teeth compressed from side to side, with maxillary crowns that are asymmetrical at the front of the row and symmetrical at the back; a coracoid with a lateral process half as long as the bone is wide at its middle, and a biceps ridge that doesn't project beyond the dorsal margin; a humeral shaft that is strongly angled dorsally, rather than bent, along the deltopectoral part; and a postaxial distal carpal fused with the second metacarpal, and a semilunate carpal fused with the first and second."
           ],
           "erected_in": "kundrát2019a",
           "authors": "Kundrát, M.; Nudds, J.; Kear, B. P.; Lü, J. C.; Ahlberg, P. E.",
@@ -38265,11 +38279,7 @@
         "arid"
       ],
       "diagnostic_features": [
-        "Maxilla with a major pit on the lateral surface of the nasal process and a rostromedial process recurved ventrally",
-        "Large dorsal opening to the supraalveolar canal behind the base of the nasal process",
-        "Broad palatal shelf enclosing a small rostral sinus and a large caudal sinus, shelf so expanded that subfenestral part of maxilla is distinctly broader than high",
-        "Dentary with interdental septa descending labio-lingually and separated from the lingual wall by the paradental groove",
-        "Maxillary teeth widely spaced, conical or only slightly compressed labio-lingually, lacking both serrations and carinae"
+        "Unique combination of a maxilla with a large pit on the lateral side of the nasal process, a rostromedial process that curves downward, a large upper opening to the supraalveolar canal behind the base of the nasal process, and a broad palatal shelf that encloses a small front sinus and a large rear one; and a dentary whose interdental septa slope down toward the tongue and are separated from the inner wall by a paradental groove."
       ],
       "appearance": {
         "integument": "feathered",
@@ -38432,12 +38442,7 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Five sacral vertebrae",
-        "Short, relatively robust limb bones",
-        "Coracoid with a rounded anterior margin and a well-developed biceps tubercle",
-        "Metacarpal I short relative to metacarpals II and III",
-        "Ischium with an anteriorly expanded distal end and a pubic boot with a relatively flat ventral surface",
-        "Proximal end of metatarsal III constricted, not visible in anterior view when the metatarsals are articulated"
+        "Unique combination of five sacral vertebrae; short, fairly robust limb bones; a coracoid with a rounded front margin and a well-developed biceps tubercle; a long metacarpal I that is shorter than metacarpals II and III; a pubis with a strongly curved shaft and a fairly flat underside to its boot; an ischium that expands forward at its lower end; and a metatarsal III so narrow at its upper end that it can't be seen from the front between its neighbors."
       ],
       "appearance": {
         "integument": "feathered",
@@ -38626,12 +38631,12 @@
         "wetland"
       ],
       "diagnostic_features": [
-        "Median dorsal foramen between the frontals (autapomorphy)",
-        "Postorbital forming a strong rugose, dorsolaterally developed supraorbital brow (autapomorphy)",
-        "Thin bony expansion between the ventral and posterior rami of the postorbital (autapomorphy)",
-        "Paroccipital processes bounded dorsally and ventrally by two horizontal bars forming a depression lateral to the foramen magnum (autapomorphy)",
-        "Basipterygoid process laterally directed (autapomorphy)",
-        "Slightly proximally anterodorsally curved fibular crest (autapomorphy)"
+        "Foramen on the midline of the skull roof, between the frontals.",
+        "Strong, rugose brow on the postorbital that projects upward and outward over the orbit.",
+        "Thin sheet of bone between the ventral and posterior branches of the postorbital.",
+        "Paroccipital processes bordered above and below by horizontal bars, which form a depression beside the foramen magnum.",
+        "Basipterygoid process that points to the side.",
+        "Unique combination of frontals that are slightly thickened along the midline; a low depression with a small fenestra in the skull roof, between the frontal, postorbital and lacrimal; a tuberosity on the lateral side of the ventral branch of the postorbital; a fibular crest that curves slightly forward and upward at its upper end; and a lateral condyle of the tibia that extends farther back than the medial one."
       ],
       "appearance": {
         "features": [
@@ -38786,12 +38791,13 @@
       ],
       "diet": "herbivore",
       "diagnostic_features": [
-        "Horizontal medial shelf projecting from dorsal margin of premaxillary body, offset caudally by a notch",
-        "Base of caudomedial process of premaxilla expanded into a horizontal palatal shelf contacting its antimere",
-        "Postorbital with parietal articulation surface borne on a dorsally projecting semilunate process",
-        "Fine ridge on nasal extending from medial edge of prefrontal embayment to near center of bone",
-        "Dentary with a single enlarged neurovascular foramen opening near the rostral tip of the lateral surface",
-        "Distal caudal vertebra with dorsoventrally compressed centrum (cranial face 1.43 times wider than high)"
+        "Horizontal palatal shelf at the base of the caudomedial process of the premaxilla, which meets its counterpart at the midline.",
+        "Joint surface for the parietal on a crescent-shaped process that projects upward from the postorbital.",
+        "Fine ridge on the nasal, from the medial edge of the notch for the prefrontal almost to the center of the bone.",
+        "Tongue-shaped process at the lower front of the nasal.",
+        "Single enlarged foramen near the front tip of the dentary, on its lateral side.",
+        "Flattened centrum on a caudal vertebra from near the end of the tail, with a front face 1.43 times as wide as it is high.",
+        "Horizontal medial shelf along the upper margin of the body of the premaxilla, set off at the rear by a notch (not unique)."
       ],
       "appearance": {
         "integument": "scaled",
@@ -38928,11 +38934,11 @@
         "lacustrine"
       ],
       "diagnostic_features": [
-        "Paired accessory laminae in spinoprezygapophyseal fossae of posterior cervical and anterior dorsal vertebrae",
-        "Anteroventrally bifurcating anterior centrodiapophyseal laminae in anterior dorsal vertebrae",
-        "Centropostzygapophyseal lamina fossae present in second dorsal vertebra",
-        "Vertebral height/centrum length ratio of <2.5 in posterior dorsal vertebrae",
-        "Reduced or absent centroprezygapophyseal laminae in anterior-most caudal vertebrae"
+        "Pair of distinct accessory laminae in the spinoprezygapophyseal fossae of the posterior cervical and anterior dorsal vertebrae.",
+        "Anterior centrodiapophyseal laminae of the anterior dorsal vertebrae that fork toward the lower front.",
+        "Posterior dorsal vertebrae less than 2.5 times as tall as their centra are long.",
+        "Centroprezygapophyseal laminae reduced or absent on the first caudal vertebrae.",
+        "Unique combination of fossae in the centropostzygapophyseal laminae of the second dorsal vertebra, centroprezygapophyseal laminae that aren't forked on the posterior cervical vertebrae, and a femur with a highly elliptical cross-section."
       ],
       "appearance": {
         "features": [
@@ -39094,12 +39100,7 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Frontal dome very prominent, more developed than in other adult lambeosaurines",
-        "Nearly vertical prequadratic (precotyloid) process of the squamosal and jugal process of the postorbital",
-        "Deltopectoral crest of the humerus oriented anteriorly",
-        "Short frontals with posterior length/width ratio approximately 0.5 (approximately two times wider than long)",
-        "Parietal excluded from the occipital surface of the skull",
-        "Median ramus of squamosal lower than the paroccipital process"
+        "Extremely prominent dome on the frontals that rises at least to the level of the upper margin of the medial branch of the squamosal."
       ],
       "appearance": {
         "features": [
@@ -39184,6 +39185,7 @@
             }
           },
           "erected_in": "pereda-suberbiola2009a",
+          "described_in": "prieto-márquez2013a",
           "authors": "Pereda-Suberbiola, X.; Canudo, J. I.; Cruzado-Caballero, P.; Barco, J. L.; López-Martínez, N.; Oms, O.; Ruiz-Omeñaca, J. I.",
           "described": 2009
         }
@@ -39198,6 +39200,19 @@
           "volume": "8",
           "pages": "559-572",
           "doi": "10.1016/j.crpv.2009.05.002"
+        },
+        {
+          "id": "prieto-márquez2013a",
+          "authors": "Prieto-Márquez, A.; Dalla Vecchia, F. M.; Gaete, R.; Galobart, À.",
+          "year": 2013,
+          "title": "Diversity, Relationships, and Biogeography of the Lambeosaurine Dinosaurs from the European Archipelago, with Description of the New Aralosaurin Canardia garonnensis",
+          "journal": "PLoS ONE",
+          "publisher": "Public Library of Science (PLoS)",
+          "volume": "8",
+          "issue": "7",
+          "pages": "e69835",
+          "doi": "10.1371/journal.pone.0069835",
+          "notes": "Emends the diagnosis."
         },
         {
           "id": "jones2026a",
@@ -39236,7 +39251,7 @@
       ],
       "authors": "Pereda-Suberbiola, X.; Canudo, J. I.; Cruzado-Caballero, P.; Barco, J. L.; López-Martínez, N.; Oms, O.; Ruiz-Omeñaca, J. I.",
       "described": 2009,
-      "description": "Arenysaurus is a genus of lambeosaurine ornithopod dinosaur named by Pereda-Suberbiola and colleagues in 2009. It lived during the Maastrichtian stage of the Late Cretaceous in what is now Spain, in the Tremp Group. Its only species is Arenysaurus ardevoli. It was described from a partial, articulated skull comprising the skull roof and braincase. Arenysaurus was a facultatively bipedal herbivore estimated at 5 to 6 meters long."
+      "description": "Arenysaurus is a genus of lambeosaurine ornithopod dinosaur named by Pereda-Suberbiola and colleagues in 2009. It lived during the Maastrichtian stage of the Late Cretaceous in what is now Spain, in the Tremp Group. Its only species is Arenysaurus ardevoli. It was described from a partial, articulated skull comprising the skull roof and braincase. Prieto-Márquez and colleagues redescribed it in 2013. Arenysaurus was a facultatively bipedal herbivore estimated at 5 to 6 meters long."
     },
     "Argentinosaurus": {
       "genus": "Argentinosaurus",
@@ -39251,11 +39266,7 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Opisthocoelous dorsal vertebrae with very developed hyposphene-hypantrum bearing extra articulations between them",
-        "Anterior dorsal neural spines transversely wide and anteroposteriorly planar, with robust prespinal laminae",
-        "Sacral vertebral bodies 2-5 very reduced in size relative to first sacral",
-        "Dorsal ribs of tubular, cylindrical, hollow structure with thin external wall",
-        "Slender tibia 155 cm long with proportionally short cnemial crest"
+        "Unique combination of dorsal vertebrae that are convex in front and have extra joint surfaces beside the main accessory joint between them; anterior dorsal neural spines that are wide from side to side and flat from front to back; middle and posterior dorsal vertebrae with low, wide centra that are almost flat underneath and have pleurocoels in their front half; much reduced centra on the second to fifth sacral vertebrae; tubular, cylindrical, hollow dorsal ribs; and large air cells in the sacrum and the vertebrae in front of it."
       ],
       "appearance": {
         "integument": "scaled",
@@ -39402,13 +39413,11 @@
         "lacustrine"
       ],
       "diagnostic_features": [
-        "Humerus with more squared proximal extremity than Titanosaurus australis",
-        "Postaxial border of humerus shaft much less curved than T. australis",
-        "More strongly developed and shorter deltoid crest than T. australis",
-        "Distinct prominent ridge on inner border of posterior surface of proximal half of femur",
-        "Caudal vertebrae lacking hollowed and squared surface on inferior aspect unlike Titanosaurus",
-        "Much deeper anterior cup in caudal vertebrae than Titanosaurus",
-        "Posterior articular surface of caudals cone-shaped rather than nearly spherical"
+        "Medial margin of the humerus formed by a wide ridge that projects prominently forward.",
+        "Shaft of the humerus extremely flattened from front to back at its middle, 2.6 times as wide as it is deep.",
+        "Lower end of the radius only slightly wider than the middle of the shaft (1.3 times).",
+        "Extremely long metacarpals, the longest 0.6 times as long as the radius.",
+        "Unique combination of a radius that is almost triangular at its lower end, ossified carpals, and metacarpals II and III that are the longest in the hand."
       ],
       "appearance": {
         "integument": "scaled",
@@ -39494,6 +39503,7 @@
             "completeness": "partial"
           },
           "erected_in": "lydekker1893a",
+          "described_in": "mannion2012a",
           "authors": "Lydekker, R.",
           "described": 1893
         }
@@ -39540,7 +39550,8 @@
           "volume": "32",
           "issue": "3",
           "pages": "614-638",
-          "doi": "10.1080/02724634.2012.660898"
+          "doi": "10.1080/02724634.2012.660898",
+          "notes": "Reappraises the holotype and gives a new diagnosis."
         }
       ],
       "taxonomy": [
@@ -39571,7 +39582,7 @@
       ],
       "authors": "Lydekker, R.",
       "described": 1893,
-      "description": "Argyrosaurus (meaning \"silver lizard\") is a genus of titanosaurian sauropod dinosaur named by Lydekker in 1893. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Argentina, in the Lago Colhué Huapi Formation. Its only species is Argyrosaurus superbus. Argyrosaurus was a quadrupedal herbivore estimated at 17 to 28 meters long."
+      "description": "Argyrosaurus (meaning \"silver lizard\") is a genus of titanosaurian sauropod dinosaur named by Lydekker in 1893. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Argentina, in the Lago Colhué Huapi Formation. Its only species is Argyrosaurus superbus. Mannion and Otero redescribed it in 2012. Argyrosaurus was a quadrupedal herbivore estimated at 17 to 28 meters long."
     },
     "Aristosuchus": {
       "genus": "Aristosuchus",
@@ -39586,11 +39597,7 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Sacrum of five vertebrae in which each centrum supports its own neural arch (neural foramen not shifted to overlap adjacent centrum, unlike Megalosaurus)",
-        "Sacral transverse processes arise from individual vertebrae, not at the junction between centra",
-        "Sacral centra strongly constricted from side to side, with transverse midpoint measurement only 7-8 mm despite 2.2 cm wide articular faces",
-        "Pubes rod-like and anteriorly directed, converging distally and uniting with a horizontal posterior keel — a Coelurus/Allosaurus-type pubis not previously recorded from Britain",
-        "Metapophyses (accessory lateral neural spines) developed on third and fourth sacral vertebrae, indicated as ridges on second and fifth"
+        "Unique combination of sacral vertebrae that are rounded underneath, without keels, hollows or parallel striations, and a first vertebra without pedicular fossae."
       ],
       "appearance": {
         "integument": "unknown"
@@ -39676,6 +39683,31 @@
           "issue": "1-4",
           "pages": "221-228",
           "doi": "10.1144/gsl.jgs.1887.043.01-04.22"
+        },
+        {
+          "id": "naish2004a",
+          "authors": "Naish, D.; Martill, D. M.; Frey, E.",
+          "year": 2004,
+          "title": "Ecology, Systematics and Biogeographical Relationships of Dinosaurs, Including a New Theropod, from the Santana Formation (?Albian, Early Cretaceous) of Brazil",
+          "journal": "Historical Biology",
+          "publisher": "Informa UK Limited",
+          "volume": "16",
+          "issue": "2-4",
+          "pages": "57-70",
+          "doi": "10.1080/08912960410001674200",
+          "notes": "Compares the holotype with Mirischia."
+        },
+        {
+          "id": "naish2022a",
+          "authors": "Naish, D.; Cau, A.",
+          "year": 2022,
+          "title": "The osteology and affinities of Eotyrannus lengi, a tyrannosauroid theropod from the Wealden Supergroup of southern England",
+          "journal": "PeerJ",
+          "publisher": "PeerJ",
+          "volume": "10",
+          "pages": "e12727",
+          "doi": "10.7717/peerj.12727",
+          "notes": "Compares the holotype with Eotyrannus."
         }
       ],
       "taxonomy": [
@@ -39714,10 +39746,8 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Third metatarsal laterally compressed proximally but visible along its entire extensor surface (subarctometatarsalian condition)",
-        "Proximal articular facets of the metatarsals ovoid in shape when articulated",
-        "Pedal unguals more strongly ventrally curved distally than any other ornithomimosaur",
-        "Distal ungual with a very weak flexor tubercle, curved rather than flat, lacking mediolateral spurs"
+        "Toe claws very strongly curved downward at the end.",
+        "Unique combination of a metatarsal III that is narrowed from side to side at its upper end but still visible along the whole front of the foot; long, slender metatarsals whose upper ends together are ovoid; and a toe claw that is curved, not flat, with a very weak flexor tubercle and no spurs at the sides."
       ],
       "appearance": {
         "integument": "feathered",
@@ -39989,12 +40019,7 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Nasal horn core absent; nasal bone forms only a sharp longitudinal ridge with fine rugosities, without horn core or epinasal",
-        "Supraorbital horn cores large, approximately circular in cross section, directed upward, outward, and forward",
-        "Facial region unusually short relative to crest length (ratio ~0.52)",
-        "Crest strikingly subquadrate in outline and very flat posteriorly, with no epoccipitals on margin",
-        "Anterior process of jugal unusually long, overlapping the maxillary extensively and making suture with nasal unusually short",
-        "Lower temporal arcade remarkably bar-like, producing a low isosceles-triangular lateral temporal fossa"
+        "Unique combination of a squared triangular process on the premaxilla, a predentary whose chewing surface slopes steeply to the side, a nasal horn core that is triangular in horizontal section, and a well-developed ridge along the lateral side of the dentary."
       ],
       "appearance": {
         "features": [
@@ -40081,6 +40106,7 @@
             }
           },
           "erected_in": "parks1925a",
+          "described_in": "mallon2014a",
           "authors": "Parks, W. A.",
           "described": 1925
         }
@@ -40094,6 +40120,18 @@
           "journal": "University of Toronto Studies, Geology Series",
           "volume": "19",
           "pages": "1-15"
+        },
+        {
+          "id": "mallon2014a",
+          "authors": "Mallon, J. C.; Holmes, R.; Anderson, J. S.; Farke, A. A.; Evans, D. C.",
+          "year": 2014,
+          "title": "New information on the rare horned dinosaur Arrhinoceratops brachyops (Ornithischia: Ceratopsidae) from the Upper Cretaceous of Alberta, Canada",
+          "journal": "Canadian Journal of Earth Sciences",
+          "volume": "51",
+          "issue": "6",
+          "pages": "618-634",
+          "doi": "10.1139/cjes-2014-0028",
+          "notes": "Describes a second skull and revises the diagnosis."
         },
         {
           "id": "jones2026a",
@@ -40130,7 +40168,7 @@
       ],
       "authors": "Parks, W. A.",
       "described": 1925,
-      "description": "Arrhinoceratops (meaning \"no nose-horn face\") is a genus of chasmosaurine ceratopsian dinosaur named by Parks in 1925. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Canada, in the Horseshoe Canyon Formation. Its only species is Arrhinoceratops brachyops. Arrhinoceratops utahensis, first named in Arrhinoceratops, is now Torosaurus utahensis. Arrhinoceratops was a quadrupedal herbivore estimated at about 6 meters long."
+      "description": "Arrhinoceratops (meaning \"no nose-horn face\") is a genus of chasmosaurine ceratopsian dinosaur named by Parks in 1925. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Canada, in the Horseshoe Canyon Formation. Its only species is Arrhinoceratops brachyops. Mallon and colleagues redescribed it in 2014. Arrhinoceratops utahensis, first named in Arrhinoceratops, is now Torosaurus utahensis. Arrhinoceratops was a quadrupedal herbivore estimated at about 6 meters long."
     },
     "Arrudatitan": {
       "genus": "Arrudatitan",
@@ -40146,10 +40184,10 @@
         "arid"
       ],
       "diagnostic_features": [
-        "Posterior cervical vertebrae with posterior centrodiapophyseal lamina (pcdl) at least 50% thicker than the postzygodiapophyseal lamina (podl).",
-        "Posterior trunk vertebrae with oblique anterior centropostzygapophyseal lamina (acpol) that bifurcates from the proximal portion of the centropostzygapophyseal lamina (cpol).",
-        "Accessory intrapostzygapophyseal lamina on posterior trunk vertebrae, creating two small lateral camerae on the spinopostzygapophyseal fossa.",
-        "Mid-trunk ribs with well-developed anterior and posterior crests producing a D-shaped cross section."
+        "Posterior centrodiapophyseal lamina of the posterior cervical vertebrae at least 50% thicker than the postzygodiapophyseal lamina.",
+        "Oblique anterior centropostzygapophyseal lamina on the posterior dorsal vertebrae, which forks from the lower part of the centropostzygapophyseal lamina.",
+        "Accessory intrapostzygapophyseal lamina on the posterior dorsal vertebrae, which forms two small lateral chambers in the spinopostzygapophyseal fossa.",
+        "Middle dorsal ribs with well-developed anterior and posterior crests, which make them D-shaped in cross-section."
       ],
       "appearance": {
         "integument": "scaled",
@@ -40458,12 +40496,11 @@
         "lacustrine"
       ],
       "diagnostic_features": [
-        "Premaxillary teeth with well-developed distal but only minute mesial serrations",
-        "Exoccipital with pronounced horizontal ridges between paroccipital processes and foramen magnum",
-        "Neural spines of cervical vertebrae three and four triangular and backswept",
-        "Dorsals 11 and 12 with small additional anterior centrodiapophyseal lamina",
-        "Articulated metacarpus broader than long",
-        "Manual digit III significantly more slender and shorter than digits I and II"
+        "Premaxillary teeth with well-developed serrations on the rear edge but only minute ones on the front edge.",
+        "Pronounced horizontal ridges on the exoccipital, between the paroccipital processes and the foramen magnum.",
+        "Triangular neural spines that lean backward on the third and fourth cervical vertebrae.",
+        "Small additional anterior centrodiapophyseal lamina on the 11th and 12th dorsal vertebrae.",
+        "Unique combination of a postorbital with a small, hornlike upper process; an ossified antarticular in the lower jaw; cervical vertebrae that are flat in front and concave behind, with long, tab-like epipophyses on the anterior ones and a pit on the midline underneath the middle ones; no ventral keel on the posterior cervical vertebrae and only a weak one on the anterior dorsal vertebrae; a well-developed paradiapophyseal lamina on the middle and posterior dorsal vertebrae; metacarpals that together are wider than they are long; and a third finger much shorter and more slender than the other two."
       ],
       "appearance": {
         "features": [
@@ -40641,6 +40678,10 @@
       "locomotion": "bipedal",
       "paleoenvironment": [
         "fluvial"
+      ],
+      "diagnostic_features": [
+        "Triangular process on the underside of the basioccipital that fits into a gap in the rear of the basisphenoid (putative autapomorphy).",
+        "Unique combination of a long maxilla without a pit around the antorbital opening, and with nine or 10 teeth; no teeth in the premaxilla; a fairly large nostril set low on the snout; a thick, large jugal; a rear process of the surangular that projects strongly to the side; a dentary with six or seven teeth, and part of its lower edge straight; short exoccipitals that are fairly strongly widened to the side; narrow finger and toe bones; and teeth that often have enamel on both sides."
       ],
       "appearance": {
         "integument": "scaled",
@@ -40994,12 +41035,10 @@
         "lacustrine"
       ],
       "diagnostic_features": [
-        "Two small, deep fossae on the lateral surface of the premaxilla just lateral to the anteroventral border of the external naris",
-        "Large and sub-rectangular shaped maxillary fenestra",
-        "Posterior protuberances of the nasals connect to form two separated medium low ridges",
-        "Low ridge-like jugal accessory horn with the ventral margin of the anterior ramus curving ventrally anterior to the horn",
-        "Lateral surface of the descending process of the postorbital with anterodorsally trending fine lineations",
-        "Lateral surangular shelf extending to the posterior end of the surangular"
+        "Low, ridge-like accessory horn on the jugal.",
+        "Lower margin of the anterior branch of the jugal curved downward in front of the accessory horn.",
+        "Shelf on the lateral side of the surangular that reaches the rear end of the bone.",
+        "Unique combination of two small, deep fossae on the premaxilla, just below the front of the nostril; a large, almost rectangular maxillary fenestra; two separate low ridges at the rear of the nasals; and a slender, straight postorbital bar with almost parallel edges."
       ],
       "appearance": {
         "integument": "unknown"
@@ -41151,12 +41190,8 @@
         "evidence": "inferred"
       },
       "diagnostic_features": [
-        "Anterior caudal centra with prominent, expanded ventrolateral margins on the posterior articular surfaces",
-        "Anterior caudal vertebrae with tall transverse processes (exceeding centrum height) positioned anterior to the neural spine in lateral view",
-        "Asymmetric middle haemal arches with a straight anterior articular surface longer than the posterior one",
-        "Pubis with an anterodorsally extended iliac peduncle, a wide elliptical obturator foramen (obturator-to-acetabular area ratio greater than 0.40), and a laminar, distally extended symphysis",
-        "Femur with a prominent trochanteric shelf beneath the greater trochanter on the posterior surface of the proximal epiphysis, forming a posterior bulge in proximal view",
-        "Pes with posteriorly expanded proximal halves of metatarsals II-IV, distolateral and medioproximal processes on proximal phalanges II-IV, and ungual phalanges bearing a longitudinal crest and fossa on the dorsal margin of the lateral surface"
+        "Rounded, prominent process at the lower outer corner of the first bone of the second toe.",
+        "Unique combination of anterior caudal vertebrae with prominent, expanded lower side margins on the rear joint surface of the centrum, and transverse processes that are taller than the centrum and lie in front of the neural spine; middle chevrons whose front joint surface is straight and longer than the rear one; a pubis with an iliac peduncle that extends upward and forward, a wide, elliptical obturator foramen (more than 0.40 times the area of the acetabular margin), and a thin symphysis that extends far down the bone; a femur with a prominent trochanteric shelf at the rear of its upper end; metatarsals II to IV whose upper halves are expanded toward the rear; processes at the lower outer and upper inner corners of the first bones of the second to fourth toes; and claws with a ridge and a groove along the upper margin of the lateral side."
       ],
       "identifiers": [
         {
@@ -41277,13 +41312,6 @@
       "paleoenvironment": [
         "fluvial"
       ],
-      "diagnostic_features": [
-        "Crown shaft straight, compressed cylindroid, ovate in transverse section",
-        "Outer side strongly convex, inner side much less convex",
-        "Summit compressed conical, curved inward, convex externally, depressed internally, sub-acute at lateral borders",
-        "Dentine interior with multitude of minute tubuli radiating from narrow elliptical pulp cavity",
-        "Thick enamel layer surrounding pulp cavity and dentine in transverse section"
-      ],
       "appearance": {
         "integument": "scaled",
         "evidence": "inferred"
@@ -41321,7 +41349,7 @@
           "pronunciation": {
             "phonetic": "JON-ston-ie"
           },
-          "status": "valid",
+          "status": "nomen dubium",
           "type_species": true,
           "period": {
             "name": [
@@ -41396,6 +41424,42 @@
           "volume": "14",
           "pages": "1-135",
           "doi": "10.5962/bhl.title.39830"
+        },
+        {
+          "id": "d'emic2012c",
+          "authors": "D'Emic, M. D.",
+          "year": 2012,
+          "title": "Revision of the sauropod dinosaurs of the Lower Cretaceous Trinity Group, southern USA, with the description of a new genus",
+          "journal": "Journal of Systematic Palaeontology",
+          "publisher": "Informa UK Limited",
+          "volume": "11",
+          "issue": "6",
+          "pages": "707-726",
+          "doi": "10.1080/14772019.2012.667446",
+          "notes": "Finds no unique features in the type teeth and regards the species as a nomen dubium."
+        },
+        {
+          "id": "mannion2013a",
+          "authors": "Mannion, P. D.; Upchurch, P.; Barnes, R. N.; Mateus, O.",
+          "year": 2013,
+          "title": "Osteology of the Late Jurassic Portuguese sauropod dinosaur Lusotitan atalaiensis (Macronaria) and the evolutionary history of basal titanosauriforms",
+          "journal": "Zoological Journal of the Linnean Society",
+          "publisher": "Oxford University Press (OUP)",
+          "volume": "168",
+          "issue": "1",
+          "pages": "98-206",
+          "doi": "10.1111/zoj.12029",
+          "notes": "Regards the species as a nomen dubium."
+        },
+        {
+          "id": "upchurch2004a",
+          "authors": "Upchurch, P.; Barrett, P. M.; Dodson, P.",
+          "year": 2004,
+          "title": "Sauropoda",
+          "book": "The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)",
+          "publisher": "University of California Press, Berkeley",
+          "pages": "259-322",
+          "notes": "Lists the species among the nomina dubia."
         }
       ],
       "taxonomy": [
@@ -41422,7 +41486,7 @@
       ],
       "authors": "Leidy, J.",
       "described": 1865,
-      "description": "Astrodon is a genus of macronarian sauropod dinosaur named by Leidy in 1865. It lived during the Aptian to Albian stages of the Early Cretaceous in what is now the United States, in the Arundel Formation. Its only species is Astrodon johnstoni. It was described from the greater part of tooth crown and transverse section of another tooth from Cretaceous iron ore bed. The names Astrodontaurus and Astrodonius were based on the same type and are junior synonyms of Astrodon. Astrodon was a quadrupedal herbivore estimated at about 20 meters long."
+      "description": "Astrodon is a genus of macronarian sauropod dinosaur, now considered a nomen dubium, named by Leidy in 1865. It lived during the Aptian to Albian stages of the Early Cretaceous in what is now the United States, in the Arundel Formation. Its only species is Astrodon johnstoni. It was described from the greater part of tooth crown and transverse section of another tooth from Cretaceous iron ore bed. The names Astrodontaurus and Astrodonius were based on the same type and are junior synonyms of Astrodon. Astrodon was a quadrupedal herbivore estimated at about 20 meters long."
     },
     "Astrophocaudia": {
       "genus": "Astrophocaudia",
@@ -41598,9 +41662,10 @@
       ],
       "diet": "herbivore",
       "diagnostic_features": [
-        "Deltopectoral crest symmetrical in lateral view with gently rounded apex at 25% of humeral length",
-        "Manus with lateral reduction giving phalangeal formula 2-3-4-2-1",
-        "Distal ischia separated by a Λ-shaped cleft in dorsal view at the thickest parts"
+        "Low, symmetrical deltopectoral crest on the humerus, with a gently rounded apex 25% of the way down the bone.",
+        "Hand with reduced outer fingers and a phalangeal formula of 2-3-4-2-1.",
+        "Λ-shaped cleft between the thickest parts of the lower ends of the ischia.",
+        "Unique combination of a large medial tubercle beside the head of the humerus, a first distal carpal that is narrower than metacarpal I, and narrow metacarpals I to IV."
       ],
       "appearance": {
         "integument": "scaled",
@@ -41750,10 +41815,10 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Centrum of dorsal vertebrae with pleurocoels that are rounded or elliptical and do not acuminate posteriorly",
-        "Ventral surface of dorsal vertebra strongly concave",
-        "Posterior caudals with a laterally compressed neural spine bearing a blade-like anterior margin",
-        "Femur shaft gets gradually narrower until two thirds of its length"
+        "Dorsal vertebrae strongly concave underneath.",
+        "Posterior caudal vertebrae with a neural spine that is flattened from side to side and has a blade-like front margin.",
+        "Shaft of the femur that narrows gradually over the first two thirds of its length.",
+        "Pleurocoels of the dorsal vertebrae rounded or elliptical, without a pointed rear end (not unique)."
       ],
       "appearance": {
         "integument": "scaled",
@@ -41910,11 +41975,8 @@
         "lacustrine"
       ],
       "diagnostic_features": [
-        "Presence of a 'tooth' (triangular parietal expansion) in the parietal/opisthotic suture (sole autapomorphy)",
-        "Single foramen for passage of the abducens (VI) nerve (distinct from Suuwassea emilieae)",
-        "Narrow midline ventral expansion of the foramen for the optic nerve (distinct from Suuwassea emilieae)",
-        "Presence of frontoparietal and postparietal fenestrae (absent in Kaatedocus and Smitanosaurus)",
-        "Frontal contributes to the full anterior margin of the supratemporal fenestra (absent in Smitanosaurus and all other Morrison Formation sauropods except Suuwassea)"
+        "Toothlike projection in the suture between the parietal and the opisthotic, where a triangular part of the parietal fits into the bone below it.",
+        "Unique combination of a single foramen for the abducens nerve; a narrow downward extension of the optic foramen on the midline; a fenestra between the frontal and the parietal; a frontal that forms part of the margin of the supratemporal fenestra; and a broad supraoccipital crest."
       ],
       "appearance": {
         "integument": "scaled",
@@ -42229,11 +42291,15 @@
         "wetland"
       ],
       "diagnostic_features": [
-        "Supratemporal fenestra twice as wide as long (140 by 70 mm), not visible in lateral perspective",
-        "Combined width of paroccipital processes 48% of estimated mandible length; processes extend horizontally at nearly right angles to skull long axis",
-        "Mandibular symphysis and dentary very shallow (symphyseal depth 116% minimum depth of dentary)",
-        "Humerus length 65% of estimated dorsal vertebral series length",
-        "Ulna length exceeds tibia length by approximately 115%"
+        "Supratemporal fenestra that isn't visible from the side.",
+        "Supratemporal fenestrae that together take up more than 80% of the width of the skull.",
+        "Paroccipital processes that extend horizontally, almost at a right angle to the long axis of the skull.",
+        "Combined width of the paroccipital processes almost half the length of the lower jaw.",
+        "Jugal process of the postorbital at a right angle to its dorsal branch.",
+        "Very shallow dentary and mandibular symphysis.",
+        "Humerus 65% as long as the series of dorsal vertebrae.",
+        "Ulna about 1.15 times as long as the tibia.",
+        "Supratemporal fenestra twice as wide as it is long (not unique)."
       ],
       "appearance": {
         "features": [
@@ -42427,12 +42493,7 @@
         "evidence": "inferred"
       },
       "diagnostic_features": [
-        "Upper cheek teeth with the crown apex set close to the posterior margin rather than midway along the tooth",
-        "Upper cheek teeth bearing at least eight ridges, divided into a prominent primary ridge and markedly weaker secondary ridges rather than a gradation",
-        "Primary ridge of the upper cheek teeth positioned near the posterior margin of the buccal surface",
-        "Anteriormost secondary ridge projecting noticeably farther from the tooth surface than the other secondary ridges",
-        "Ridges confined to the principal surface (buccal in uppers, lingual in lowers), extending nearly to the base of the crown and absent or faint on the opposite face of unworn teeth",
-        "Lower cheek teeth with a relatively weak primary ridge"
+        "Unique combination of a high maxillary ramus with a strongly protruding posterolateral process and a buccal ridge that isn't broadly rounded; and maxillary teeth with a U-shaped, nearly central cingular vertex on the outer side, six secondary ridges in front of the primary ridge, and four well-developed ones behind it."
       ],
       "identifiers": [
         {
@@ -42530,6 +42591,19 @@
           "pages": "15-53"
         },
         {
+          "id": "herne2019a",
+          "authors": "Herne, M. C.; Nair, J. P.; Evans, A. R.; Tait, A. M.",
+          "year": 2019,
+          "title": "New small-bodied ornithopods (Dinosauria, Neornithischia) from the Early Cretaceous Wonthaggi Formation (Strzelecki Group) of the Australian-Antarctic rift system, with revision of Qantassaurus intrepidus Rich and Vickers-Rich, 1999",
+          "journal": "Journal of Paleontology",
+          "publisher": "Cambridge University Press (CUP)",
+          "volume": "93",
+          "issue": "3",
+          "pages": "543-584",
+          "doi": "10.1017/jpa.2018.95",
+          "notes": "Compares the maxilla with that of Galleonosaurus."
+        },
+        {
           "id": "boyd2015a",
           "authors": "Boyd, C. A.",
           "year": 2015,
@@ -42594,11 +42668,8 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Shorter, deeper face than Saurornitholestes and Velociraptor; subnarial body of premaxilla taller than its anteroposterior length",
-        "Internarial and maxillary processes of premaxilla subparallel and oriented more dorsally than posteriorly",
-        "Maxillary fenestra larger than in any other velociraptorines and positioned directly above the promaxillary fenestra rather than well behind it",
-        "Maxillary teeth more strongly inclined toward the throat (posteroventrally) than in all other dromaeosaurids except Bambiraptor and Deinonychus",
-        "Maxillary dentition essentially isodont with no replacement gaps and minimal height variation between adjacent teeth"
+        "Tall, squared accessory process on the front edge of the maxilla.",
+        "Unique combination of a fairly short, high maxilla; a premaxilla whose body is taller than it is long, with nasal and maxillary processes that slant strongly upward; a maxillary fenestra above the promaxillary fenestra; and maxillary teeth that slope strongly backward."
       ],
       "appearance": {
         "features": [
@@ -42690,6 +42761,7 @@
             }
           },
           "erected_in": "currie2004a",
+          "described_in": "turner2012a",
           "authors": "Currie, P. J.; Varricchio, D. J.",
           "described": 2004
         }
@@ -42703,6 +42775,17 @@
           "book": "Feathered Dragons: Studies on the Transition from Dinosaurs to Birds (Currie, P. J.; Koppelhus, E. B.; Shugar, M. A.; Wright, J. L., eds.)",
           "publisher": "Indiana University Press, Bloomington",
           "pages": "112-132"
+        },
+        {
+          "id": "turner2012a",
+          "authors": "Turner, A. H.; Makovicky, P. J.; Norell, M. A.",
+          "year": 2012,
+          "title": "A Review of Dromaeosaurid Systematics and Paravian Phylogeny",
+          "journal": "Bulletin of the American Museum of Natural History",
+          "volume": "371",
+          "pages": "1-206",
+          "doi": "10.1206/748.1",
+          "notes": "Revises the diagnosis."
         },
         {
           "id": "jones2026c",
@@ -42778,7 +42861,7 @@
       ],
       "authors": "Currie, P. J.; Varricchio, D. J.",
       "described": 2004,
-      "description": "Atrociraptor (meaning \"savage robber\") is a genus of saurornitholestine theropod dinosaur named by Currie and Varricchio in 2004. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Canada, in the Horseshoe Canyon Formation. Its only species is Atrociraptor marshalli. It was described from a partial skull including premaxillae, right maxilla, right dentary, portions of left dentary, teeth, and numerous bone fragments. Atrociraptor was a bipedal carnivore estimated at 1.8 to 2 meters long. Aspects of its classification are disputed."
+      "description": "Atrociraptor (meaning \"savage robber\") is a genus of saurornitholestine theropod dinosaur named by Currie and Varricchio in 2004. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Canada, in the Horseshoe Canyon Formation. Its only species is Atrociraptor marshalli. It was described from a partial skull including premaxillae, right maxilla, right dentary, portions of left dentary, teeth, and numerous bone fragments. Turner and colleagues redescribed it in 2012. Atrociraptor was a bipedal carnivore estimated at 1.8 to 2 meters long. Aspects of its classification are disputed."
     },
     "Atsinganosaurus": {
       "genus": "Atsinganosaurus",
@@ -42793,12 +42876,8 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Anterior cervical vertebrae without marked pleurocoels on lateral sides",
-        "Posterior dorsal vertebrae with an accessory lamina connecting the posterior centrodiapophyseal and postzygodiapophyseal laminae",
-        "Absence of hyposphene-hypantrum articulation in posterior dorsal vertebrae",
-        "Sacrum with five opisthocoelous fused vertebrae, with pleurocoels present only on the first vertebra",
-        "Coracoid foramen equidistant from the dorsal and ventral margins of the coracoid",
-        "Distal end of humerus very slightly transversely expanded; dorsal edge of scapular blade perpendicular to proximal expansion of scapula"
+        "Pubic peduncle of the ilium with a concave rear surface in its lower half, bordered by two sharp ridges.",
+        "Unique combination of anterior and middle cervical vertebrae without pleurocoels, posterior cervical vertebrae more than three times as long as the rear surface of the centrum is high, and a prominent olecranon process that projects above the upper joint surface of the ulna."
       ],
       "appearance": {
         "integument": "scaled",
@@ -42866,6 +42945,7 @@
             }
           },
           "erected_in": "garcia2010a",
+          "described_in": "díezdíaz2018a",
           "type_specimen": {
             "specimen_id": [
               "VBN.93.01.a-d"
@@ -42910,7 +42990,7 @@
           "volume": "91",
           "pages": "429-456",
           "doi": "10.1016/j.cretres.2018.06.015",
-          "notes": "Assigns the type locality, Velaux-La Bastide Neuve, to the Argiles et Grès à Reptiles Formation of the Aix-en-Provence Basin, which the describing paper does not name."
+          "notes": "Emends the diagnosis. Assigns the type locality, Velaux-La Bastide Neuve, to the Argiles et Grès à Reptiles Formation of the Aix-en-Provence Basin, which the describing paper does not name."
         }
       ],
       "taxonomy": [
@@ -42943,7 +43023,7 @@
       ],
       "authors": "Garcia, G.; Amico, S.; Fournier, F.; Thouand, E.; Valentin, X.",
       "described": 2010,
-      "description": "Atsinganosaurus is a genus of lirainosaurine sauropod dinosaur named by Garcia and colleagues in 2010. It lived during the Campanian stage of the Late Cretaceous in what is now France, in the Argiles et Grès à Reptiles Formation. Its only species is Atsinganosaurus velauciensis. It was described from four articulated posterior dorsal vertebrae. Atsinganosaurus was a quadrupedal herbivore estimated at 5.38 to 14 meters long."
+      "description": "Atsinganosaurus is a genus of lirainosaurine sauropod dinosaur named by Garcia and colleagues in 2010. It lived during the Campanian stage of the Late Cretaceous in what is now France, in the Argiles et Grès à Reptiles Formation. Its only species is Atsinganosaurus velauciensis. It was described from four articulated posterior dorsal vertebrae. Díez Díaz and colleagues redescribed it in 2018. Atsinganosaurus was a quadrupedal herbivore estimated at 5.38 to 14 meters long."
     },
     "Aublysodon": {
       "genus": "Aublysodon",
@@ -43159,11 +43239,7 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Frontal swells instead of horns (unlike Carnotaurus which bears cranial horns)",
-        "Sigmoidal outline of the dentigerous margin of the maxilla",
-        "Humerus with slender, craniocaudally compressed shaft and well-defined condyles",
-        "Proximal radius lacking a hooked ulnar process",
-        "Chevrons with dorsally open haemal canals (opposite condition found in Carnotaurus and Ilokelesia)"
+        "Unique combination of a maxillary fenestra that is completely visible from the side, and frontals with swellings instead of horns."
       ],
       "appearance": {
         "integument": "scaled",
@@ -43234,6 +43310,7 @@
             }
           },
           "erected_in": "coria2002a",
+          "described_in": "carrano2008a",
           "type_specimen": {
             "specimen_id": [
               "MCF-PVPH 236"
@@ -43261,7 +43338,7 @@
           "issue": "2",
           "pages": "183-236",
           "doi": "10.1017/S1477201907002246",
-          "notes": "Gives the occurrence as \"Auca Maheuvo, near La Escondida Mine, northeastern Neuquén Province\"."
+          "notes": "Shortens the diagnosis. Gives the occurrence as \"Auca Maheuvo, near La Escondida Mine, northeastern Neuquén Province\"."
         },
         {
           "id": "coria2002a",
@@ -43298,7 +43375,7 @@
       ],
       "authors": "Coria, R. A.; Chiappe, L. M.; Dingus, L.",
       "described": 2002,
-      "description": "Aucasaurus is a genus of furileusaurian theropod dinosaur named by Coria and colleagues in 2002. It lived during the Campanian stage of the Late Cretaceous in what is now Argentina, in the Anacleto Formation. Its only species is Aucasaurus garridoi. Aucasaurus was a bipedal carnivore estimated at 5.5 to 6.2 meters long."
+      "description": "Aucasaurus is a genus of furileusaurian theropod dinosaur named by Coria and colleagues in 2002. It lived during the Campanian stage of the Late Cretaceous in what is now Argentina, in the Anacleto Formation. Its only species is Aucasaurus garridoi. Carrano and Sampson redescribed it in 2008. Aucasaurus was a bipedal carnivore estimated at 5.5 to 6.2 meters long."
     },
     "Augustynolophus": {
       "genus": "Augustynolophus",
@@ -43313,11 +43390,11 @@
         "marine"
       ],
       "diagnostic_features": [
-        "Base of frontal caudodorsal process crescentic, both left and right processes forming a U-shape in dorsal view",
-        "Base of frontal caudodorsal process extending caudolaterally caudal to rostral end of frontal dome",
-        "Solid nasal crest projecting caudodorsally above skull roof with elongate triangular distal region ending in knob-like process gently but abruptly inflected rostrally",
-        "Circumnarial depression lightly incised and weakly emarginated, occupying two-thirds of width of lateral surface of distal region of crest",
-        "Caudal surface of distal nasal crest subrectangular"
+        "Crescent-shaped base of the caudodorsal process of the frontal, so that the two processes form a U from above.",
+        "Base of the caudodorsal process of the frontal that extends backward and to the side, beyond the front of the dome of the frontal (at least in juveniles).",
+        "Solid nasal crest that projects up and back above the skull roof, with a long, triangular end and a knoblike tip that is bent forward.",
+        "Shallow depression around the nostril, with weak margins, that covers two thirds of the width of the side of the crest near its end.",
+        "Almost rectangular rear surface of the nasal crest near its end."
       ],
       "appearance": {
         "integument": "scaled",
@@ -43471,11 +43548,11 @@
         "lacustrine"
       ],
       "diagnostic_features": [
-        "Considerable breadth of the nasals",
-        "Fungiform expansion of the dorsal end of the lacrimal",
-        "Highly developed rugosity of the jugal, dentary, and surangular",
-        "Inflated, striated premaxillary teeth",
-        "Horizontal caudally directed processes of the pterygoid covering basisphenoid and basipterygoid articulation ventrally, terminating as a pair of short autapomorphic horizontal prongs"
+        "Inflated premaxillary teeth.",
+        "Mushroom-shaped upper end of the lacrimal, accentuated by a lower suture that runs parallel to the upper margin of the antorbital fossa and just below it.",
+        "Large tuber at the upper rear of the dentary, near its contact with the surangular.",
+        "Low, broad-based tubercle on the lateral side of the dentary, at the middle of the lower jaw.",
+        "Unique combination of rugose dentary, jugal and surangular bones, and sometimes a rugose postorbital; a surangular without a continuous ridge, and with an enlarged rear tuber; a quadrate with a large foramen near its joint with the quadratojugal; broad nasals; and a long rear process of the pterygoid that hides the suture between the basipterygoid and the basisphenoid from below."
       ],
       "appearance": {
         "integument": "scaled",
@@ -43560,6 +43637,7 @@
             }
           },
           "erected_in": "you2005b",
+          "described_in": "morschhauser2018a",
           "authors": "You, H.; Li, D.; Ji, Q.; Lamanna, M. C.; Dodson, P.",
           "described": 2005
         }
@@ -43574,6 +43652,19 @@
           "volume": "79",
           "issue": "5",
           "pages": "593-597"
+        },
+        {
+          "id": "morschhauser2018a",
+          "authors": "Morschhauser, E. M.; You, H.; Li, D.; Dodson, P.",
+          "year": 2018,
+          "title": "Phylogenetic history of Auroraceratops rugosus (Ceratopsia: Ornithischia) from the Lower Cretaceous of Gansu Province, China",
+          "journal": "Journal of Vertebrate Paleontology",
+          "publisher": "Informa UK Limited",
+          "volume": "38",
+          "issue": "sup1",
+          "pages": "117-147",
+          "doi": "10.1080/02724634.2018.1509866",
+          "notes": "Revises the diagnosis."
         },
         {
           "id": "you2018a",
@@ -43608,7 +43699,7 @@
       ],
       "authors": "You, H.; Li, D.; Ji, Q.; Lamanna, M. C.; Dodson, P.",
       "described": 2005,
-      "description": "Auroraceratops (meaning \"horned face\") is a genus of neoceratopsian dinosaur named by You and colleagues in 2005. It lived during the Albian stage of the Early Cretaceous in what is now China, in the Zhonggou Formation. Its only species is Auroraceratops rugosus. It was described from a nearly complete skull and jaws. Auroraceratops was a bipedal herbivore estimated at about 1.25 meters long."
+      "description": "Auroraceratops (meaning \"horned face\") is a genus of neoceratopsian dinosaur named by You and colleagues in 2005. It lived during the Albian stage of the Early Cretaceous in what is now China, in the Zhonggou Formation. Its only species is Auroraceratops rugosus. It was described from a nearly complete skull and jaws. Morschhauser and colleagues redescribed it in 2018. Auroraceratops was a bipedal herbivore estimated at about 1.25 meters long."
     },
     "Aurornis": {
       "genus": "Aurornis",
@@ -43623,10 +43714,8 @@
       "diet": "carnivore",
       "locomotion": "bipedal",
       "diagnostic_features": [
-        "Manual phalanx I-1 distinctly more robust than the radius",
-        "Robust postacetabular process of ilium not markedly deflected ventrally, with a horizontal dorsal margin",
-        "Distal end of ischium dorsoventrally expanded, formed by a hook-like ventral process delimiting a prominent distal obturator notch and by a longer dorsal distal process",
-        "Metatarsal I gracile and elongate, about 30% of metatarsal III length"
+        "Slender, long metatarsal I, about 30% as long as metatarsal III.",
+        "Unique combination of a first finger bone that is distinctly more robust than the radius; a robust postacetabular process of the ilium with a horizontal upper margin, not markedly turned downward; and an ischium whose lower end is expanded, with a hooklike ventral process that borders a prominent notch, and a longer dorsal process."
       ],
       "appearance": {
         "integument": "feathered",
@@ -43853,10 +43942,9 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Cervical pleurocoel weakly developed (reduced relative to other diplodocids)",
-        "Ridge posterolateral to anterior condyle strongly posteroventrally inclined (~20 degrees from vertical)",
-        "Anteriorly facing triangular pneumatic cavity ventral to prezygapophysis, enclosed by lateral ramus of centroprezygapophyseal lamina and anteriorly extended prezygodiapophyseal lamina",
-        "Prominent prezygapophyseal process pointed, laterally keeled, and extending further anteriorly than the prezygapophysis itself"
+        "Strongly inclined ridge behind and beside the front joint surface of the centrum of the cervical vertebrae, sloping down toward the rear.",
+        "Triangular pneumatic cavity that opens forward below the prezygapophysis of the cervical vertebrae, enclosed by the lateral branch of the centroprezygapophyseal lamina and a prezygodiapophyseal lamina that extends forward.",
+        "Unique combination of cervical vertebrae with a weakly developed pleurocoel; a prominent, pointed process with a keel on its side that extends forward beyond the prezygapophysis; moderately long centra (Elongation Index below 4.1); a pleurocentral lamina widened into a shelf; broad, robust parapophyses; a neural arch that is deep compared with the height of the centrum; and a pillarlike lateral branch of the centroprezygapophyseal lamina."
       ],
       "appearance": {
         "integument": "scaled",
@@ -44032,11 +44120,10 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Ulna with heavily reduced anterolateral and olecranon processes relative to much enlarged and elongate anteromedial process.",
-        "Ulna with a distinct radial interosseous ridge within the distal half of the radial fossa, and anterolateral process bearing a distal accessory projection proximal to a proximally beveled distal epiphysis.",
-        "Humerus with a rounded ridge extending from the distal end of the deltopectoral crest to just proximal of a tri-lobate distal epiphysis.",
-        "Distal ischial blades curve ventrally to produce a dorsal face that is posteriorly directed.",
-        "Femur with a medially sloped proximolateral margin, anteroposteriorly narrow diaphysis, and distal condyles directed anterolaterally to posteromedially."
+        "Distinct ridge in the lower half of the radial fossa of the ulna (putative autapomorphy).",
+        "Accessory projection at the lower end of the anterolateral process of the ulna (putative autapomorphy).",
+        "Lower end of the ulna beveled toward its upper end (putative autapomorphy).",
+        "Unique combination of a narrow, straight scapular blade with almost parallel margins and a lateral ridge near the lower one; a humerus with a rounded ridge from the lower end of the deltopectoral crest almost to a three-lobed lower end; an ulna with much reduced anterolateral and olecranon processes and a much enlarged, long anteromedial process; broad pubes and ischia that meet at the midline and form a continuous pelvic floor; ischial blades that curve downward, so that their upper surface faces the rear; and a femur with an upper lateral margin that slopes inward, a shaft that is narrow from front to back, and lower condyles set obliquely."
       ],
       "appearance": {
         "integument": "scaled",
@@ -44227,12 +44314,8 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Ulna with straight caudal margin, inflated olecranon process, lateral groove along diaphysis, and round discontinuous lateral tuberosity",
-        "Lesser trochanter of femur developed proximally to the level of the greater trochanter",
-        "Proximal articular surface of fibula bevelled cranially with a triangular cranio-distal process projecting from the proximal end",
-        "Dentary gracile with sub-parallel margins, rounded symphysis, and primary neurovascular foramina row parallel to dorsal margin not deflected ventrally",
-        "Astragalus with tall ascending process, medially expanded medial condyle, superior and inferior grooves on cranial face, and cranio-lateral process projecting from proximo-cranial margin of lateral condyle",
-        "Metatarsals elongate and gracile with Mt III bearing a mediolaterally compressed proximal articular end"
+        "Groove along the lateral side of the shaft of the ulna.",
+        "Upper joint surface of the fibula beveled toward the front."
       ],
       "appearance": {
         "integument": "unknown"
@@ -44314,6 +44397,7 @@
             "completeness": "partial"
           },
           "erected_in": "hocknull2009a",
+          "described_in": "carrano2012a",
           "authors": "Hocknull, S. A.; White, M. A.; Tischler, T. R.; Cook, A. G.; Calleja, N. D.; Sloan, T.; Elliott, D. A.",
           "described": 2009
         }
@@ -44362,6 +44446,19 @@
           "issue": "7",
           "pages": "e6190",
           "doi": "10.1371/journal.pone.0006190"
+        },
+        {
+          "id": "carrano2012a",
+          "authors": "Carrano, M. T.; Benson, R. B. J.; Sampson, S. D.",
+          "year": 2012,
+          "title": "The phylogeny of Tetanurae (Dinosauria: Theropoda)",
+          "journal": "Journal of Systematic Palaeontology",
+          "publisher": "Informa UK Limited",
+          "volume": "10",
+          "issue": "2",
+          "pages": "211-300",
+          "doi": "10.1080/14772019.2011.630927",
+          "notes": "Shortens the diagnosis."
         }
       ],
       "taxonomy": [
@@ -44386,7 +44483,7 @@
       ],
       "authors": "Hocknull, S. A.; White, M. A.; Tischler, T. R.; Cook, A. G.; Calleja, N. D.; Sloan, T.; Elliott, D. A.",
       "described": 2009,
-      "description": "Australovenator (meaning \"southern hunter\") is a genus of megaraptorid theropod dinosaur named by Hocknull and colleagues in 2009. It lived during the Albian to Turonian stages of the Early Cretaceous and the Late Cretaceous in what is now Australia, in the Winton Formation. Its only species is Australovenator wintonensis. Australovenator was a bipedal carnivore estimated at about 7 meters long."
+      "description": "Australovenator (meaning \"southern hunter\") is a genus of megaraptorid theropod dinosaur named by Hocknull and colleagues in 2009. It lived during the Albian to Turonian stages of the Early Cretaceous and the Late Cretaceous in what is now Australia, in the Winton Formation. Its only species is Australovenator wintonensis. Carrano and colleagues redescribed it in 2012. Australovenator was a bipedal carnivore estimated at about 7 meters long."
     },
     "Austrocheirus": {
       "genus": "Austrocheirus",
@@ -44404,11 +44501,10 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Metacarpal III with a dorsoventrally tapering shaft towards its proximal end (shaft two times lower than height of distal articular condyles).",
-        "Metacarpal III with posteriorly displaced collateral tendon fossae located at the same level of the proximal end of distal condyles.",
-        "Pedal phalanges with a conspicuous longitudinal crest delimiting the dorsal margin of the distal collateral tendon fossae.",
-        "Tibia with a slightly convex posterior surface at the distal end.",
-        "Metatarsal III with a very well-developed ventral scar for the insertion of the M. gastrocnemius."
+        "Shaft of metacarpal III that becomes thinner from top to bottom toward its upper end.",
+        "Pits for the collateral ligaments of metacarpal III set far back, level with the upper end of the lower condyles.",
+        "Conspicuous lengthwise crest on the toe bones, along the upper margin of the pits for the collateral ligaments.",
+        "Unique combination of a tibia with a slightly convex rear surface at its lower end, and a metatarsal III with a very well-developed scar on its underside for the gastrocnemius muscle."
       ],
       "appearance": {
         "integument": "scaled",
@@ -44567,10 +44663,11 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Columnar-like centropostzygapophyseal laminae (cpol) in the last cervical vertebrae (Cv 13), with proximal and distal expansions reaching nearly the height of the centrum",
-        "Last cervical vertebra bearing a bifurcated posterior centrodiapophyseal lamina (pcdl), each segment inclined dorsally and diverging from the posteriormost portion",
-        "First dorsal vertebra with anterior and posterior centrodiapophyseal laminae (acdl/pcdl) curved ventrolaterally and with the diapophysis reaching the dorsal margin of the centrum",
-        "Anteriormost portion of the spinoprezygapophyseal laminae (sprl) forked in the posterior dorsal vertebra"
+        "Columnar centropostzygapophyseal laminae on the last cervical vertebra, almost as tall as the centrum.",
+        "Forked posterior centrodiapophyseal lamina on the last cervical vertebra.",
+        "Anterior and posterior centrodiapophyseal laminae of the first dorsal vertebra that curve down and outward, with a diapophysis that reaches the upper margin of the centrum.",
+        "Spinoprezygapophyseal laminae of a posterior dorsal vertebra that fork at the front.",
+        "Unique combination of a last cervical vertebra with a crest on the midline underneath and a lamina above the pleurocoel; posterior cervical vertebrae with a well-developed centrodiapophyseal fossa, tall neural spines, and triangular centropostzygapophyseal fossae around the neural canal; anterior dorsal vertebrae with robust spinoprezygapophyseal laminae, well-developed spinodiapophyseal laminae, a well-developed prespinal lamina that reaches the base of the neural spine, and broad diapophyses that slope strongly down and outward; a first dorsal vertebra with strongly developed postzygapophyses and a vertical neural spine set far forward; cervical and dorsal vertebrae with many small air cells; no hyposphene-hypantrum joint; and short, robust cervical ribs."
       ],
       "appearance": {
         "integument": "scaled",
@@ -44729,11 +44826,9 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Lacrimal highly pneumatized with descending process strongly curved rostrally and caudal process flaring horizontally above orbit as a fan-shaped process",
-        "Postorbital lacking dorsomedial process for frontal articulation, with squamosal process extremely reduced",
-        "Humerus short, representing approximately 46% of femoral length — far less than in other dromaeosaurids and paravians",
-        "Pedal phalanx II-2 transversely narrow, contrasting with the extremely robust phalanx IV-2, creating marked foot asymmetry unlike other dromaeosaurids",
-        "Maxillary and dentary teeth small, conical-shaped, unserrated and fluted (enamel surface fluted as in spinosaurids)"
+        "Rear process of the lacrimal that flares out horizontally above the orbit.",
+        "Postorbital without a dorsomedial process for the joint with the frontal.",
+        "Unique combination of a highly pneumatic lacrimal whose descending process curves strongly forward; a postorbital with an extremely reduced process for the squamosal; small, conical, fluted teeth without serrations; a humerus slightly less than half as long as the femur; and a narrow second bone of the second toe beside an extremely robust second bone of the fourth toe."
       ],
       "appearance": {
         "features": [
@@ -44895,11 +44990,8 @@
         "marine"
       ],
       "diagnostic_features": [
-        "Dorsal vertebrae markedly opisthocoelous with centra having thin cortical walls much enlarged at enarthrodial articulations",
-        "Intramural region of centra forms a complex of small irregular cavities separated by thin bony laminae, not expanded from pleurocoel recesses",
-        "Pleurocoel divided into a large external horizontal oval recess and a smaller internal oval fenestra extending deeper into the centrum",
-        "Deep recess in neural arch between the infraprezygapophysial lamina and the infradiapophysial buttress, attaining depth of at least 60 mm",
-        "Elongated isosceles triangle of matrix enclosed within thin bone plates immediately above neural canal, visible in transverse section"
+        "Accessory pneumatic foramen on the side of the first dorsal vertebra, above and in front of the parapophysis (putative autapomorphy).",
+        "Unique combination of first and second dorsal vertebrae with a ridge underneath, flanked by shallow, circular fossae; and dorsal ribs whose lower ends are plank-like in the first three, less so in the fourth and almost circular in cross-section in the fifth."
       ],
       "appearance": {
         "integument": "scaled",
@@ -44971,6 +45063,7 @@
             "completeness": "fragmentary"
           },
           "erected_in": "longman1933a",
+          "described_in": "poropat2017a",
           "authors": "Longman, H. A.",
           "described": 1933
         }
@@ -44985,6 +45078,18 @@
           "volume": "10",
           "issue": "3",
           "pages": "131-144"
+        },
+        {
+          "id": "poropat2017a",
+          "authors": "Poropat, S. F.; Nair, J. P.; Syme, C. E.; Mannion, P. D.; Upchurch, P.; Hocknull, S. A.; Cook, A. G.; Tischler, T. R.; Holland, T.",
+          "year": 2017,
+          "title": "Reappraisal of Austrosaurus mckillopi Longman, 1933 from the Allaru Mudstone of Queensland, Australia's first named Cretaceous sauropod dinosaur",
+          "journal": "Alcheringa: An Australasian Journal of Palaeontology",
+          "volume": "41",
+          "issue": "4",
+          "pages": "543-580",
+          "doi": "10.1080/03115518.2017.1334826",
+          "notes": "Redescribes the holotype and revises the diagnosis."
         }
       ],
       "taxonomy": [
@@ -45014,7 +45119,7 @@
       ],
       "authors": "Longman, H. A.",
       "described": 1933,
-      "description": "Austrosaurus is a genus of somphospondylan sauropod dinosaur named by Longman in 1933. It lived during the Albian stage of the Early Cretaceous in what is now Australia, in the Allaru Mudstone. Its only species is Austrosaurus mckillopi. It was described from three blocks of incomplete paired dorsal vertebrae, cemented at enarthrodial articulations of centra. Austrosaurus was a quadrupedal herbivore estimated at about 20 meters long."
+      "description": "Austrosaurus is a genus of somphospondylan sauropod dinosaur named by Longman in 1933. It lived during the Albian stage of the Early Cretaceous in what is now Australia, in the Allaru Mudstone. Its only species is Austrosaurus mckillopi. It was described from three blocks of incomplete paired dorsal vertebrae, cemented at enarthrodial articulations of centra. Poropat and colleagues redescribed it in 2017. Austrosaurus was a quadrupedal herbivore estimated at about 20 meters long."
     },
     "Avaceratops": {
       "genus": "Avaceratops",
@@ -45030,12 +45135,7 @@
         "coastal"
       ],
       "diagnostic_features": [
-        "Short-squamosaled ceratopsid with distinctive robust squamosal bearing a long rostral portion that equals or exceeds the length of the caudal portion",
-        "Squamosal prominent in frill outline and does not continue the smooth curve of the parietal border, having its own center and radius of curvature",
-        "Parietal fan-shaped and thin, with no sagittal emargination along the caudal margin; parietal fenestrae apparently absent (solid frill inferred)",
-        "Jugal thin, unsculptured, and lacking a central ridge",
-        "Maxilla robust with a strong medial longitudinal ridge",
-        "Occipital condyle fully fused (no sutural trace) at a small diameter of 38 mm, suggesting an unusual growth pattern"
+        "Unique combination of a short, fan-shaped frill without an indentation at the middle of its rear border, which has a scallop there and four or five on each side; a squamosal that is robust compared with the parietal, with a straight upper border and a fairly long front part; a process of the nasal and premaxilla that projects into the rear border of the nostril; a premaxilla with an inclined cutting edge that is bulbous at the lower rear and extends well below the maxillary teeth; a robust dentary with about 21 teeth; a humerus with a modest deltopectoral crest; an ulna with a weakly developed olecranon process; and tapered toe claws."
       ],
       "appearance": {
         "integument": "scaled",
@@ -45118,6 +45218,7 @@
             }
           },
           "erected_in": "dodson1986a",
+          "described_in": "penkalski1999a",
           "authors": "Dodson, P.",
           "described": 1986
         }
@@ -45143,6 +45244,18 @@
           "volume": "138",
           "issue": "2",
           "pages": "305-317"
+        },
+        {
+          "id": "penkalski1999a",
+          "authors": "Penkalski, P.; Dodson, P.",
+          "year": 1999,
+          "title": "The morphology and systematics of Avaceratops, a primitive horned dinosaur from the Judith River Formation (Late Campanian) of Montana, with the description of a second skull",
+          "journal": "Journal of Vertebrate Paleontology",
+          "volume": "19",
+          "issue": "4",
+          "pages": "692-711",
+          "doi": "10.1080/02724634.1999.10011182",
+          "notes": "Redescribes the holotype and gives a new diagnosis."
         }
       ],
       "taxonomy": [
@@ -45170,7 +45283,7 @@
       ],
       "authors": "Dodson, P.",
       "described": 1986,
-      "description": "Avaceratops (meaning \"horned face\") is a genus of centrosaurine ceratopsian dinosaur named by Dodson in 1986. It lived during the Campanian stage of the Late Cretaceous in what is now the United States, in the Judith River Formation. Its only species is Avaceratops lammersi. It was described from a partial skull and skeleton including much of the skull, most of the appendicular skeleton, and representative vertebrae and ribs. Avaceratops was a quadrupedal herbivore estimated at about 2.3 meters long."
+      "description": "Avaceratops (meaning \"horned face\") is a genus of centrosaurine ceratopsian dinosaur named by Dodson in 1986. It lived during the Campanian stage of the Late Cretaceous in what is now the United States, in the Judith River Formation. Its only species is Avaceratops lammersi. It was described from a partial skull and skeleton including much of the skull, most of the appendicular skeleton, and representative vertebrae and ribs. Penkalski and Dodson redescribed it in 1999. Avaceratops was a quadrupedal herbivore estimated at about 2.3 meters long."
     },
     "Aviatyrannis": {
       "genus": "Aviatyrannis",
@@ -45188,11 +45301,7 @@
         "wetland"
       ],
       "diagnostic_features": [
-        "Ilium low and elongate, with a well-developed, vertical, hollow ridge above the acetabulum",
-        "Dorsal half of anterior margin of preacetabular blade shallowly concave",
-        "Anterodorsally facing concavity set off from the dorsal rim of the preacetabular blade",
-        "Narrow, sharply defined, rounded vertical ridge extending over almost the complete height of the ilium above the acetabulum",
-        "Pubic peduncle of ilium transversely narrow, more than three times longer anteroposteriorly than wide at its middle"
+        "Unique combination of a low, long ilium with a well-developed, vertical, hollow ridge above the hip socket; and a front margin of the ilium whose upper half is shallowly concave, set off from the upper rim by a smaller concavity that faces up and forward."
       ],
       "appearance": {
         "integument": "feathered",
@@ -45374,12 +45483,11 @@
         "fluvial"
       ],
       "diagnostic_features": [
-        "Minimum 11 cervical vertebrae, exceeding the maximum of 10 found in ornithomimids and other theropods",
-        "Hypapophyses present on the last two cervical and first three dorsal vertebrae, absent in all other theropods",
-        "Frontal and parietal bones fully fused into a single fronto-parietal, unique among theropods",
-        "Ischia directed anteriorly and ventrally (parallel to pubis) rather than posteriorly, rotated ~50° forward relative to the typical theropod condition",
-        "Pubis excluded from the acetabular cavity, which is formed solely by the ilium and ischium — unique among all dinosaurs",
-        "Additional supracondyle on the external condyle of the femur forming a dedicated articulation surface for the highly reduced fibula — first occurrence among dinosaurs"
+        "Premaxilla invaded by the antorbital fenestra.",
+        "Fused braincase.",
+        "Tibia, upper ankle bones and lower end of the fibula fused together.",
+        "Fused tarsometatarsus without a first toe.",
+        "Unique combination of a low lower jaw, dorsal vertebrae without pleurocoels, and a fused carpometacarpus."
       ],
       "appearance": {
         "integument": "feathered",
@@ -45456,6 +45564,9 @@
               "max": 1.5
             }
           },
+          "diagnostic_features": [
+            "Dentary with a poorly developed symphyseal shelf (well developed in A. nemegtensis)."
+          ],
           "erected_in": "kurzanov1981a",
           "authors": "Kurzanov, S. M.",
           "described": 1981
@@ -45504,12 +45615,10 @@
             "material": "Partial skull."
           },
           "diagnostic_features": [
-            "Exoccipital with a single jugular opening for cranial nerves IX-XII (paired foramina in A. portentosus).",
-            "Relatively smaller foramen magnum and wider pterygoids.",
-            "Quadratojugal bowed laterally from the quadrate condyle, rather than projecting anteriorly.",
-            "Dentary with better-developed symphyseal shelf and shallower lingual ridges.",
-            "Ilium and ischium unfused, and ischiadic peduncle lacking an antitrochanter.",
-            "Preacetabular blade of ilium dorsally expanded and ventrally hooked, with an extensive sigmoidal brevis shelf lacking suprabrevis ridges."
+            "Quadratojugal bowed outward.",
+            "Dentary with a well-developed symphyseal shelf and shallow ridges on the inner side.",
+            "S-shaped brevis shelf on the ilium.",
+            "Unique combination of a single opening in the exoccipital for cranial nerves IX to XII; a fairly small foramen magnum; wide pterygoids; an ilium that isn't fused to the ischium, with no antitrochanter on its peduncle for the ischium; a preacetabular blade that is expanded upward and hooked downward; and a postacetabular blade with a shallow brevis fossa and no suprabrevis ridges."
           ],
           "erected_in": "funston2018a",
           "authors": "Funston, G. F.; Mendonca, S. E.; Currie, P. J.; Barsbold, R.",
@@ -82222,8 +82331,8 @@
           "notes": "Equates the \"Lance formation\" label carried by Corson County specimens of this era with the Hell Creek beds."
         },
         {
-          "id": "bruns2015a",
-          "authors": "Bruns, M. E.",
+          "id": "burns2015b",
+          "authors": "Burns, M. E.",
           "year": 2015,
           "title": "Intraspecific variation in the armoured dinosaurs (Dinosauria: Ankylosauria)",
           "thesis": "doctoral",
@@ -88660,17 +88769,20 @@
           "type_species": true,
           "period": {
             "name": [
+              "Early Cretaceous",
               "Late Cretaceous"
             ],
             "stage": [
+              "Albian",
               "Cenomanian",
               "Turonian",
               "Coniacian",
-              "Santonian"
+              "Santonian",
+              "Campanian"
             ],
             "resolution": "unit",
-            "from_ma": 100.5,
-            "to_ma": 83.6
+            "from_ma": 113.2,
+            "to_ma": 72.2
           },
           "location": {
             "country": "MN",
@@ -88683,11 +88795,11 @@
             ],
             "region_code": "MN-053",
             "paleocoordinates": {
-              "latitude": 41.2418,
-              "longitude": 111.8806,
+              "latitude": 41.2283,
+              "longitude": 112.3934,
               "latitude_present": 43.451533,
               "longitude_present": 107.391267,
-              "age_ma": 92.05,
+              "age_ma": 92.7,
               "model": "GOLONKA",
               "model_plate_id": 628,
               "approximate": false
@@ -88754,7 +88866,7 @@
       ],
       "authors": "Kobayashi, Y.; Zelenitsky, D. K.; Fiorillo, A. R.; Chinzorig, T.",
       "described": 2025,
-      "description": "Duonychus is a genus of therizinosaurid theropod dinosaur named by Kobayashi and colleagues in 2025. It lived during the Cenomanian to Santonian stages of the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Duonychus tsogtbaatari. Duonychus was a bipedal herbivore estimated at about 3 meters long."
+      "description": "Duonychus is a genus of therizinosaurid theropod dinosaur named by Kobayashi and colleagues in 2025. It lived during the Albian to Campanian stages of the Early Cretaceous and the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Duonychus tsogtbaatari. Duonychus was a bipedal herbivore estimated at about 3 meters long."
     },
     "Duriatitan": {
       "genus": "Duriatitan",
@@ -97147,17 +97259,20 @@
           "type_species": true,
           "period": {
             "name": [
+              "Early Cretaceous",
               "Late Cretaceous"
             ],
             "stage": [
+              "Albian",
               "Cenomanian",
               "Turonian",
               "Coniacian",
-              "Santonian"
+              "Santonian",
+              "Campanian"
             ],
             "resolution": "unit",
-            "from_ma": 100.5,
-            "to_ma": 83.6
+            "from_ma": 113.2,
+            "to_ma": 72.2
           },
           "location": {
             "country": "MN",
@@ -97166,11 +97281,11 @@
             "formation": "Bayanshiree",
             "region_code": "MN-063",
             "paleocoordinates": {
-              "latitude": 42.5779,
-              "longitude": 113.8918,
+              "latitude": 42.5533,
+              "longitude": 114.4173,
               "latitude_present": 44.5317,
               "longitude_present": 109.7414,
-              "age_ma": 92.05,
+              "age_ma": 92.7,
               "model": "GOLONKA",
               "model_plate_id": 628,
               "approximate": true
@@ -97269,7 +97384,7 @@
       ],
       "authors": "Ksepka, D. T.; Norell, M. A.",
       "described": 2006,
-      "description": "Erketu is a genus of euhelopodid sauropod dinosaur named by Ksepka and Norell in 2006. It lived during the Cenomanian to Santonian stages of the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Erketu ellisoni. Erketu was a quadrupedal herbivore estimated at about 15 meters long."
+      "description": "Erketu is a genus of euhelopodid sauropod dinosaur named by Ksepka and Norell in 2006. It lived during the Albian to Campanian stages of the Early Cretaceous and the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Erketu ellisoni. Erketu was a quadrupedal herbivore estimated at about 15 meters long."
     },
     "Erliansaurus": {
       "genus": "Erliansaurus",
@@ -109506,17 +109621,20 @@
           "type_species": true,
           "period": {
             "name": [
+              "Early Cretaceous",
               "Late Cretaceous"
             ],
             "stage": [
+              "Albian",
               "Cenomanian",
               "Turonian",
               "Coniacian",
-              "Santonian"
+              "Santonian",
+              "Campanian"
             ],
             "resolution": "unit",
-            "from_ma": 100.5,
-            "to_ma": 83.6
+            "from_ma": 113.2,
+            "to_ma": 72.2
           },
           "location": {
             "country": "MN",
@@ -109525,11 +109643,11 @@
             "formation": "Bayanshiree",
             "region_code": "MN-053",
             "paleocoordinates": {
-              "latitude": 40.6976,
-              "longitude": 108.7985,
+              "latitude": 40.7011,
+              "longitude": 109.3064,
               "latitude_present": 43.2749,
               "longitude_present": 104.1129,
-              "age_ma": 92.05,
+              "age_ma": 92.7,
               "model": "GOLONKA",
               "model_plate_id": 628,
               "approximate": true
@@ -109660,7 +109778,7 @@
       ],
       "authors": "Tsogtbaatar, K.; Weishampel, D. B.; Evans, D. C.; Watabe, M.",
       "described": 2019,
-      "description": "Gobihadros (meaning \"Gobi hadrosaur\") is a genus of hadrosauromorph ornithopod dinosaur named by Tsogtbaatar and colleagues in 2019. It lived during the Cenomanian to Santonian stages of the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Gobihadros mongoliensis. It was described from a complete, nearly articulated skeleton. Gobihadros was a facultatively bipedal herbivore estimated at about 7.5 meters long."
+      "description": "Gobihadros (meaning \"Gobi hadrosaur\") is a genus of hadrosauromorph ornithopod dinosaur named by Tsogtbaatar and colleagues in 2019. It lived during the Albian to Campanian stages of the Early Cretaceous and the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Gobihadros mongoliensis. It was described from a complete, nearly articulated skeleton. Gobihadros was a facultatively bipedal herbivore estimated at about 7.5 meters long."
     },
     "Gobiraptor": {
       "genus": "Gobiraptor",
@@ -112066,17 +112184,20 @@
           "type_species": true,
           "period": {
             "name": [
+              "Early Cretaceous",
               "Late Cretaceous"
             ],
             "stage": [
+              "Albian",
               "Cenomanian",
               "Turonian",
               "Coniacian",
-              "Santonian"
+              "Santonian",
+              "Campanian"
             ],
             "resolution": "unit",
-            "from_ma": 100.5,
-            "to_ma": 83.6
+            "from_ma": 113.2,
+            "to_ma": 72.2
           },
           "location": {
             "country": "MN",
@@ -112086,11 +112207,11 @@
             "notes": "Maryanska and Osmolska (1975) name the beds only as an informal Sheeregeen Gashoon formation, and Maryanska (1977) then assigns them to the Bayn Shireh svita. Jerzykiewicz and Russell (1991) list the locality among the formation's own, and Currie and Eberth (1993) keep it in a separate faunal column, finding little overlap between the two areas' faunas. Averianov and Sues (2020) still write of Sheeregeen Gashoon beds in quotation marks. No age has been published for this taxon independently of its formation.",
             "region_code": "MN-053",
             "paleocoordinates": {
-              "latitude": 40.6976,
-              "longitude": 108.7985,
+              "latitude": 40.7011,
+              "longitude": 109.3064,
               "latitude_present": 43.2749,
               "longitude_present": 104.1129,
-              "age_ma": 92.05,
+              "age_ma": 92.7,
               "model": "GOLONKA",
               "model_plate_id": 628,
               "approximate": true
@@ -112242,7 +112363,7 @@
       ],
       "authors": "Sereno, P. C.",
       "described": 2000,
-      "description": "Graciliceratops is a genus of neoceratopsian dinosaur named by Sereno in 2000. It lived during the Cenomanian to Santonian stages of the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Graciliceratops mongoliensis. It was described from an articulated skeleton, immature individual, including partial skull. Graciliceratops was a bipedal herbivore estimated at 0.6 to 2 meters long."
+      "description": "Graciliceratops is a genus of neoceratopsian dinosaur named by Sereno in 2000. It lived during the Albian to Campanian stages of the Early Cretaceous and the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Graciliceratops mongoliensis. It was described from an articulated skeleton, immature individual, including partial skull. Graciliceratops was a bipedal herbivore estimated at 0.6 to 2 meters long."
     },
     "Graciliraptor": {
       "genus": "Graciliraptor",
@@ -158321,17 +158442,20 @@
           "type_species": true,
           "period": {
             "name": [
+              "Early Cretaceous",
               "Late Cretaceous"
             ],
             "stage": [
+              "Albian",
               "Cenomanian",
               "Turonian",
               "Coniacian",
-              "Santonian"
+              "Santonian",
+              "Campanian"
             ],
             "resolution": "unit",
-            "from_ma": 100.5,
-            "to_ma": 83.6
+            "from_ma": 113.2,
+            "to_ma": 72.2
           },
           "size": {
             "length_m": {
@@ -158346,11 +158470,11 @@
             "formation": "Bayanshiree",
             "region_code": "MN-053",
             "paleocoordinates": {
-              "latitude": 40.6976,
-              "longitude": 108.7985,
+              "latitude": 40.7011,
+              "longitude": 109.3064,
               "latitude_present": 43.2749,
               "longitude_present": 104.1129,
-              "age_ma": 92.05,
+              "age_ma": 92.7,
               "model": "GOLONKA",
               "model_plate_id": 628,
               "approximate": true
@@ -158413,7 +158537,7 @@
       ],
       "authors": "Tumanova, T. A.",
       "described": 1987,
-      "description": "Maleevus is a genus of ankylosaurid ankylosaur dinosaur, now considered a nomen dubium, named by Tumanova in 1987. It lived during the Cenomanian to Santonian stages of the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Maleevus disparoserratus. Maleevus was a quadrupedal herbivore estimated at about 6 meters long."
+      "description": "Maleevus is a genus of ankylosaurid ankylosaur dinosaur, now considered a nomen dubium, named by Tumanova in 1987. It lived during the Albian to Campanian stages of the Early Cretaceous and the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Maleevus disparoserratus. Maleevus was a quadrupedal herbivore estimated at about 6 meters long."
     },
     "Malefica": {
       "genus": "Malefica",
@@ -238326,17 +238450,20 @@
           "type_species": true,
           "period": {
             "name": [
+              "Early Cretaceous",
               "Late Cretaceous"
             ],
             "stage": [
+              "Albian",
               "Cenomanian",
               "Turonian",
               "Coniacian",
-              "Santonian"
+              "Santonian",
+              "Campanian"
             ],
             "resolution": "unit",
-            "from_ma": 100.5,
-            "to_ma": 83.6
+            "from_ma": 113.2,
+            "to_ma": 72.2
           },
           "location": {
             "country": "MN",
@@ -238345,11 +238472,11 @@
             "formation": "Bayanshiree",
             "region_code": "MN-063",
             "paleocoordinates": {
-              "latitude": 42.5779,
-              "longitude": 113.8918,
+              "latitude": 42.5533,
+              "longitude": 114.4173,
               "latitude_present": 44.5317,
               "longitude_present": 109.7414,
-              "age_ma": 92.05,
+              "age_ma": 92.7,
               "model": "GOLONKA",
               "model_plate_id": 628,
               "approximate": true
@@ -238460,7 +238587,7 @@
       ],
       "authors": "Maleev, E. A.",
       "described": 1952,
-      "description": "Talarurus is a genus of ankylosaurine ankylosaur dinosaur named by Maleev in 1952. It lived during the Cenomanian to Santonian stages of the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Talarurus plicatospineus. Talarurus was a quadrupedal herbivore estimated at 5 to 6 meters long."
+      "description": "Talarurus is a genus of ankylosaurine ankylosaur dinosaur named by Maleev in 1952. It lived during the Albian to Campanian stages of the Early Cretaceous and the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Talarurus plicatospineus. Talarurus was a quadrupedal herbivore estimated at 5 to 6 meters long."
     },
     "Talenkauen": {
       "genus": "Talenkauen",
@@ -254216,17 +254343,20 @@
           "type_species": true,
           "period": {
             "name": [
+              "Early Cretaceous",
               "Late Cretaceous"
             ],
             "stage": [
+              "Albian",
               "Cenomanian",
               "Turonian",
               "Coniacian",
-              "Santonian"
+              "Santonian",
+              "Campanian"
             ],
             "resolution": "unit",
-            "from_ma": 100.5,
-            "to_ma": 83.6
+            "from_ma": 113.2,
+            "to_ma": 72.2
           },
           "location": {
             "country": "MN",
@@ -254235,11 +254365,11 @@
             "formation": "Bayanshiree",
             "region_code": "MN-063",
             "paleocoordinates": {
-              "latitude": 42.5779,
-              "longitude": 113.8918,
+              "latitude": 42.5533,
+              "longitude": 114.4173,
               "latitude_present": 44.5317,
               "longitude_present": 109.7414,
-              "age_ma": 92.05,
+              "age_ma": 92.7,
               "model": "GOLONKA",
               "model_plate_id": 628,
               "approximate": true
@@ -254320,7 +254450,7 @@
       ],
       "authors": "Tumanova, T. A.",
       "described": 1993,
-      "description": "Tsagantegia is a genus of ankylosaurine ankylosaur dinosaur named by Tumanova in 1993. It lived during the Cenomanian to Santonian stages of the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Tsagantegia longicranialis. Tsagantegia was a quadrupedal herbivore estimated at 6 to 7 meters long."
+      "description": "Tsagantegia is a genus of ankylosaurine ankylosaur dinosaur named by Tumanova in 1993. It lived during the Albian to Campanian stages of the Early Cretaceous and the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Tsagantegia longicranialis. Tsagantegia was a quadrupedal herbivore estimated at 6 to 7 meters long."
     },
     "Tsintaosaurus": {
       "genus": "Tsintaosaurus",
@@ -262937,17 +263067,20 @@
           "type_species": true,
           "period": {
             "name": [
+              "Early Cretaceous",
               "Late Cretaceous"
             ],
             "stage": [
+              "Albian",
               "Cenomanian",
               "Turonian",
               "Coniacian",
-              "Santonian"
+              "Santonian",
+              "Campanian"
             ],
             "resolution": "unit",
-            "from_ma": 100.5,
-            "to_ma": 83.6
+            "from_ma": 113.2,
+            "to_ma": 72.2
           },
           "location": {
             "country": "MN",
@@ -262956,11 +263089,11 @@
             "formation": "Bayanshiree",
             "region_code": "MN-063",
             "paleocoordinates": {
-              "latitude": 42.5779,
-              "longitude": 113.8918,
+              "latitude": 42.5533,
+              "longitude": 114.4173,
               "latitude_present": 44.5317,
               "longitude_present": 109.7414,
-              "age_ma": 92.05,
+              "age_ma": 92.7,
               "model": "GOLONKA",
               "model_plate_id": 628,
               "approximate": true
@@ -263026,7 +263159,7 @@
       ],
       "authors": "Fabbri, M.; Nebreda, S. M.; Napoli, J. G.; Foster, W.; Lee, N.; Chinzorig, T.; Wiemann, J.; Ruebenstahl, A.; Cruz-Vega, E. J.; Cooper, C.; Leibstein, M.; Auditore, M.; Shinya, A.; Bhullar, B. A. S.; Shubin, N. H.; O'Connor, J. K.; Norell, M. A.",
       "described": 2026,
-      "description": "Vividavenatrix is a genus of troodontid theropod dinosaur of uncertain placement within Troodontidae named by Fabbri and colleagues in 2026. It lived during the Cenomanian to Santonian stages of the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Vividavenatrix pandonyx. Vividavenatrix was a bipedal carnivore."
+      "description": "Vividavenatrix is a genus of troodontid theropod dinosaur of uncertain placement within Troodontidae named by Fabbri and colleagues in 2026. It lived during the Albian to Campanian stages of the Early Cretaceous and the Late Cretaceous in what is now Mongolia, in the Bayanshiree Formation. Its only species is Vividavenatrix pandonyx. Vividavenatrix was a bipedal carnivore."
     },
     "Volgatitan": {
       "genus": "Volgatitan",
@@ -283527,60 +283660,148 @@
         "Bayn Shireh",
         "Bayn Shire",
         "Bayn Shiree",
-        "Baynshire",
-        "Baynshiree",
-        "Baynshirenskaya"
+        "Bayn Shiren",
+        "Baynshirenskaya",
+        "Bainshireinskaya"
       ],
       "lithology": "variegated claystone, sandstone and conglomerate",
-      "description": "The Bayanshiree Formation is a formation in Ömnögovi and Dornogovi, Mongolia, dated to the Cenomanian to Santonian stages of the Late Cretaceous. It consists mainly of variegated claystone, sandstone and conglomerate. It is also known as the Bayn Shireh, Bayn Shire, Bayn Shiree, Baynshire, Baynshiree or Baynshirenskaya. Dinosaurs known from it include Gobihadros, Talarurus, Achillobator, Amtocephale and 12 other genera.",
+      "description": "The Bayanshiree Formation is a formation in Ömnögovi and Dornogovi, Mongolia, dated to the Albian to Campanian stages of the Early Cretaceous and the Late Cretaceous. It consists mainly of variegated claystone, sandstone and conglomerate. It is also known as the Bayn Shireh, Bayn Shire, Bayn Shiree, Bayn Shiren, Baynshirenskaya or Bainshireinskaya. Dinosaurs known from it include Gobihadros, Talarurus, Achillobator, Amtocephale and 12 other genera.\n\nThe formation's limits have shifted since it was first described. Vasil'ev and colleagues (1959) divided it into three members lying on a Sainshand Formation of two subformations. Martinson (1975) and Shuvalov (1975) moved the upper Sainshand subformation into the Bayanshiree as its lower part, and Martinson (1975) separated the red beds at the top of the section at Bayn Shire, now the Javkhlant Formation. Most authors date the formation Cenomanian to Santonian from its molluscs, ostracods and turtles. Nessov (1997) extended the lower part down to the terminal Albian, from turtles at Amtgai and Khara Khutul, and the upper part up to a queried early Campanian.\n",
       "period": {
         "name": [
+          "Early Cretaceous",
           "Late Cretaceous"
         ],
         "stage": [
+          "Albian",
           "Cenomanian",
           "Turonian",
           "Coniacian",
-          "Santonian"
+          "Santonian",
+          "Campanian"
         ],
-        "from_ma": 100.5,
-        "to_ma": 83.6
+        "from_ma": 113.2,
+        "to_ma": 72.2
+      },
+      "dispute": {
+        "summary": "The younger limit is disputed: Santonian or Campanian. Nessov (1997) dates the upper part of the formation, at Baishin Tsav and Shiregin-Gashun, Turonian to Santonian with a queried early Campanian, from the turtle Lindholmemys. Hicks and colleagues (1999) find the sections at Bayn Shire and Burkhant normal in polarity throughout and place the formation no later than the latest Santonian, while allowing that a fuller section could hold a reversal near its top. Yao and colleagues (2022) weigh that result and the caliche dates of Kurumada and colleagues (2020) against a Campanian top, and Averianov and Sues (2012) draw the upper part to the top of the Santonian.\n"
       },
       "references": [
         {
-          "id": "khand2000a",
-          "authors": "Khand, Y.; Badamgarav, D.; Ariunchimeg, Y.; Barsbold, R.",
-          "year": 2000,
-          "title": "Cretaceous System in Mongolia and its depositional environments",
-          "book": "Cretaceous Environments of Asia (Okada, H.; Mateer, N. J., eds). Developments in Palaeontology and Stratigraphy 17",
-          "publisher": "Elsevier, Amsterdam",
+          "id": "martinson1975a",
+          "authors": "Martinson, G. G.",
+          "year": 1975,
+          "title": "K voprosu o printsipakh stratigrafii i korrelyatsii mezozoiskikh kontinental'nykh obrazovanii Mongolii [On the principles of stratigraphy and correlation of the Mesozoic continental formations of Mongolia]",
+          "journal": "Trudy Sovmestnoi Sovetsko-Mongol'skoi Nauchno-Issledovatel'skoi Geologicheskoi Ekspeditsii",
+          "volume": "13",
+          "pages": "7-24",
+          "notes": "Source of the Cenomanian and Santonian, from bivalves. Adds the upper Sainshand subformation and removes the red upper member as the Dzhibkhalant.\n"
+        },
+        {
+          "id": "martinson1982a",
+          "authors": "Martinson, G. G.",
+          "year": 1982,
+          "title": "Molluscs from the Upper Cretaceous of Mongolia: taxonomy, stratigraphy and taphonomy",
+          "journal": "Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya",
           "volume": "17",
-          "pages": "49-79",
-          "notes": "Dates the formation Cenomanian to Santonian on fossil evidence in the eastern Gobi, gives narrower ranges elsewhere in the text, and calls its position \"quite unclear\".\n"
+          "pages": "5-25",
+          "notes": "Dates the formation late Cenomanian to Santonian from three mollusc assemblages and places the ankylosaur beds of Shiregin-Gashun in it.\n"
         },
         {
-          "id": "eberth2009a",
-          "authors": "Eberth, D. A.; Kobayashi, Y.; Lee, Y. N.; Mateus, O.; Therrien, F.; Zelenitsky, D. K.; Norell, M. A.",
-          "year": 2009,
-          "title": "Assignment of Yamaceratops dorngobiensis and associated redbeds at Shine Us Khudag (eastern Gobi, Dorngobi Province, Mongolia) to the redescribed Javkhlant Formation (Upper Cretaceous)",
-          "journal": "Journal of Vertebrate Paleontology",
-          "volume": "29",
-          "issue": "1",
-          "pages": "295-302",
-          "notes": "Describes the formation as 280 m thick at Shine Us Khudag, Khar Khutul and Bayn Shiree, yielding \"a rich assemblage of Cenomanian-Santonian vertebrate and invertebrate fossils\".\n"
+          "id": "barsbold1972a",
+          "authors": "Barsbold, R.",
+          "year": 1972,
+          "title": "Biostratigraphy and freshwater molluscs of the Upper Cretaceous of the Gobi part of the Mongolian People's Republic",
+          "publisher": "Nauka, Moscow",
+          "notes": "Dates the Bayanshiree horizon Cenomanian to lower Senonian from two mollusc assemblages, the upper probably Turonian to Santonian.\n"
         },
         {
-          "id": "tsogtbaatar2019a",
-          "authors": "Tsogtbaatar, K.; Weishampel, D. B.; Evans, D. C.; Watabe, M.",
-          "year": 2019,
-          "title": "A new hadrosauroid (Dinosauria: Ornithopoda) from the Late Cretaceous Baynshire Formation of the Gobi Desert (Mongolia)",
-          "journal": "PLOS ONE",
-          "publisher": "Public Library of Science (PLoS)",
-          "volume": "14",
-          "issue": "4",
-          "pages": "e0208480",
-          "doi": "10.1371/journal.pone.0208480",
-          "notes": "\"Baynshire Formation (Cenomanian-Santonian)\". The age rests on fossils rather than dates: the beds at Bayshin Tsav, Khongil Tsav and Bayn Shire \"are thought to be late Cenomanian to Santonian in age based on their molluscan, ostracode, and vertebrate faunas and named the Baynshire Svita\".\n"
+          "id": "sochava1975a",
+          "authors": "Sochava, A. V.",
+          "year": 1975,
+          "title": "Стратиграфия и литология верхнемеловых отложений Южной Монголии [Stratigraphy and lithology of the Upper Cretaceous deposits of southern Mongolia]",
+          "book": "Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)",
+          "series": "Sovmestnaya Sovetsko–Mongolskaya Nauchno-Issledovatelskaya Geologicheskaya Ekspeditsia",
+          "volume": "13",
+          "pages": "113-182",
+          "notes": "Dates the formation Cenomanian to lower Senonian from its molluscs.\n"
+        },
+        {
+          "id": "marinov1973a",
+          "authors": "Marinov, N. A.; Zonenshain, L. P.; Blagonravov, V. A.",
+          "year": 1973,
+          "title": "Геология Монгольской Народной Республики. Том I. Стратиграфия [Geology of the Mongolian People's Republic. Volume I. Stratigraphy]",
+          "publisher": "Nedra, Moscow",
+          "pages": "583 pp.",
+          "notes": "Dates the formation late Cenomanian to Santonian, and reports the scheme of 1969 as keeping the whole of the older formation.\n"
+        },
+        {
+          "id": "shuvalov1975a",
+          "authors": "Shuvalov, V. F.",
+          "year": 1975,
+          "title": "Stratigrafia mezozoya tsentralnoy Mongolii [Mesozoic stratigraphy of central Mongolia]",
+          "book": "Stratigrafia mezozoiskikh otlozenii Mongolii (Martinson, G. G., and others, eds.)",
+          "series": "Sovmestnaya Sovetsko–Mongolskaya Nauchno-Issledovatelskaya Geologicheskaya Ekspeditsia",
+          "volume": "13",
+          "pages": "50-112",
+          "notes": "Limits the Sainshand to its lower subformation, which leaves the upper one in the Bayanshiree.\n"
+        },
+        {
+          "id": "shuvalov1975b",
+          "authors": "Shuvalov, V. F.; Chkhikvadze, V. M.",
+          "year": 1975,
+          "title": "Новые данные о позднемеловых черепахах Южной Монголии [New data on the Late Cretaceous turtles of South Mongolia]",
+          "journal": "Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya",
+          "volume": "2",
+          "pages": "214-229",
+          "notes": "Source of the Turonian. Dates the lower part late Cenomanian to Turonian and the upper part Turonian to Santonian, from turtles.\n"
+        },
+        {
+          "id": "shuvalov1979a",
+          "authors": "Shuvalov, V. F.; Chkhikvadze, V. M.",
+          "year": 1979,
+          "title": "О стратиграфическом и систематическом положении некоторых пресноводных черепах из новых меловых местонахождений Монголии [On stratigraphic and systematic position of some freshwater turtles from new Cretaceous localities in Mongolia]",
+          "journal": "Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya",
+          "volume": "8",
+          "pages": "58-76",
+          "notes": "Source of the Coniacian. Dates a lower turtle assemblage Cenomanian to Turonian and an upper one Coniacian to Santonian.\n"
+        },
+        {
+          "id": "shuvalov1977a",
+          "authors": "Shuvalov, V. F.; Stankevich, E. S.",
+          "year": 1977,
+          "title": "Late Cretaceous ostracods and stratigraphy of the Baishin Tsav region, southeast Mongolia",
+          "journal": "Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya",
+          "volume": "4",
+          "pages": "112-126",
+          "notes": "Dates its lower ostracod assemblage at Baishin Tsav Santonian, probably early Santonian.\n"
+        },
+        {
+          "id": "stankevich1980a",
+          "authors": "Stankevich, E. S.",
+          "year": 1980,
+          "title": "Пресноводные остракоды баинширэинской свиты юго-запада Заалтайской Гоби (Монголия) [Freshwater ostracods of the Bayanshiree Formation of the southwestern Trans-Altai Gobi (Mongolia)]",
+          "book": "The Limnobiosis of the Ancient Lake Basins of Eurasia (Martinson, G. G., ed.)",
+          "publisher": "Nauka, Leningrad",
+          "pages": "65-71",
+          "notes": "Moves the Khermin-Tsav I section from the Sainshand to the formation on its ostracods.\n"
+        },
+        {
+          "id": "nessov1995a",
+          "authors": "Nessov, L. A.",
+          "year": 1995,
+          "title": "Dinozavri severnoi Yevrazii: Novye dannye o sostave kompleksov, ekologii i paleobiogeografii [Dinosaurs of northern Eurasia: new data about assemblages, ecology, and paleobiogeography]",
+          "journal": "Institute for Scientific Research on the Earth's Crust, St. Petersburg State University, St. Petersburg",
+          "pages": "1-156",
+          "notes": "Dates the lower part at Amtgai and Khara Khutul Cenomanian, from the turtle Kizylkumemys.\n"
+        },
+        {
+          "id": "nessov1997a",
+          "authors": "Nessov, L. A.",
+          "year": 1997,
+          "title": "Nemorskie pozvonochnye melovogo perioda Severnoi Yevrazii [Cretaceous nonmarine vertebrates of northern Eurasia]",
+          "journal": "Institute for Scientific Research on the Earth's Crust, St. Petersburg State University, St. Petersburg",
+          "pages": "1-218",
+          "notes": "Source of the Albian and the Campanian. Dates the lower part terminal Albian to Cenomanian and the upper part Turonian to Santonian with a queried early Campanian, from turtles.\n"
         },
         {
           "id": "hicks1999a",
@@ -283593,86 +283814,40 @@
           "issue": "6",
           "pages": "829-850",
           "doi": "10.1006/cres.1999.0188",
-          "notes": "Finds the formation normal in polarity and places it \"near the end of the Cretaceous Long Normal Interval, no later than the latest Santonian\".\n"
+          "notes": "Finds the sections at Bayn Shire and Burkhant normal in polarity and places the formation \"no later than the latest Santonian\", a limit.\n"
         },
         {
-          "id": "jin2012a",
-          "authors": "Jin, L.; Chen, J.; Godefroit, P.",
+          "id": "averianov2012a",
+          "authors": "Averianov, A.; Sues, H. D.",
           "year": 2012,
-          "title": "A new basal ornithomimosaur (Dinosauria: Theropoda) from the Early Cretaceous Yixian Formation, northeast China",
-          "book": "Bernissart Dinosaurs and Early Cretaceous Terrestrial Ecosystems (Godefroit, P., ed.)",
-          "publisher": "Indiana University Press, Bloomington",
-          "pages": "466-487",
-          "notes": "Gives Garudimimus as \"from the Bayanshiree Svita (Cenomanian-Campanian ...)\", crediting the age to Makovicky and colleagues (2004). Makovicky and colleagues (2004) tabulate the Garudimimus horizon as Cenomanian to Santonian, so the Campanian is not theirs.\n"
+          "title": "Correlation of Late Cretaceous continental vertebrate assemblages in Middle and Central Asia",
+          "journal": "Journal of Stratigraphy",
+          "volume": "36",
+          "issue": "2",
+          "pages": "462-485",
+          "notes": "Divides the formation into a Cenomanian to early Turonian lower part and a late Turonian to Santonian upper part.\n"
         },
         {
-          "id": "makovicky2004a",
-          "authors": "Makovicky, P. J.; Kobayashi, Y.; Currie, P. J.",
-          "year": 2004,
-          "title": "Ornithomimosauria",
-          "book": "The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)",
-          "publisher": "University of California Press, Berkeley",
-          "pages": "137-150",
-          "doi": "10.1525/california/9780520242098.003.0008",
-          "notes": "Tabulates Garudimimus brevipes from the Bayanshiree Svita as Cenomanian to Santonian.\n"
+          "id": "kurumada2020a",
+          "authors": "Kurumada, Y.; Aoki, S.; Aoki, K.; Kato, D.; Saneyoshi, M.; Tsogtbaatar, K.; Windley, B. F.; Ishigaki, S.",
+          "year": 2020,
+          "title": "Calcite U–Pb age of the Cretaceous vertebrate-bearing Bayn Shire Formation in the Eastern Gobi Desert of Mongolia: usefulness of caliche for age determination",
+          "journal": "Terra Nova",
+          "volume": "32",
+          "pages": "246-252",
+          "doi": "10.1111/ter.12456",
+          "notes": "Dates caliche in the formation at Khongil Tsav by U–Pb at 95.9 ± 6.0 and 89.6 ± 4.0 Ma.\n"
         },
         {
-          "id": "maryańska1977a",
-          "authors": "Maryańska, T.",
-          "year": 1977,
-          "title": "Ankylosauridae (Dinosauria) from Mongolia",
-          "journal": "Palaeontologia Polonica",
-          "volume": "37",
-          "pages": "85-151",
-          "notes": "Reports that Maleev (1952) regarded the Talarurus-bearing sediments at Bayn Shireh \"as the youngest Cretaceous sediments in Mongolia, i.e. Maastrichtian in age\", an opinion \"not confirmed by later investigations\", and judges \"An Upper Cenomanian to Lower Santonian age ascribed to these sediments by Martinson (1973, 1975)\" as \"more probable\".\n"
-        },
-        {
-          "id": "martinson1982a",
-          "authors": "Martinson, G. G.",
-          "year": 1982,
-          "title": "Molluscs from the Upper Cretaceous of Mongolia: taxonomy, stratigraphy and taphonomy",
-          "journal": "Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya",
-          "volume": "17",
-          "pages": "5-25"
-        },
-        {
-          "id": "shuvalov1980a",
-          "authors": "Shuvalov, V. F.",
-          "year": 1980,
-          "title": "The Jurassic and Lower Cretaceous lacustrine deposits of the East Gobi and distribution of associated fossil fauna and flora",
-          "book": "The Limnobiosis of the Ancient Lake Basins of Eurasia (Martinson, G. G., ed.)",
-          "publisher": "Nauka, Leningrad",
-          "pages": "91-118"
-        },
-        {
-          "id": "maleev1952b",
-          "authors": "Maleev, E. A.",
-          "year": 1952,
-          "title": "Nekotorye zamechaniya o geologicheskom vozraste i stratigraficheskom raspredelenii pantsyrnykh dinozavrov Mongolii [Some remarks on the geological age and stratigraphic distribution of the armored dinosaurs of Mongolia]",
-          "journal": "Doklady Akademii Nauk SSSR",
-          "volume": "85",
-          "issue": "4",
-          "pages": "893-896"
-        },
-        {
-          "id": "jerzykiewicz2000a",
-          "authors": "Jerzykiewicz, T.",
-          "year": 2000,
-          "title": "Lithostratigraphy and sedimentary settings of the Cretaceous dinosaur beds of Mongolia",
-          "book": "The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)",
-          "publisher": "Cambridge University Press, Cambridge",
-          "pages": "279-296",
-          "notes": "Gives \"Bayanshiree Formation (Late Cenomanian–Coniacian to ?Early Santonian)\", narrower than the \"Baynshirenian (Turonian through early Campanian)\" of Jerzykiewicz and Russell (1991). Source of the lithology.\n"
-        },
-        {
-          "id": "shuvalov2000a",
-          "authors": "Shuvalov, V. F.",
-          "year": 2000,
-          "title": "The Cretaceous stratigraphy and palaeobiogeography of Mongolia",
-          "book": "The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)",
-          "publisher": "Cambridge University Press, Cambridge",
-          "pages": "256-278",
-          "notes": "Gives \"Bayanshiree (Cenomanian–Santonian)\" in its text and its correlation table.\n"
+          "id": "yao2022b",
+          "authors": "Yao, X.; Sullivan, C.; Tan, Q.; Xu, X.",
+          "year": 2022,
+          "title": "New ornithomimosaurian (Dinosauria: Theropoda) pelvis from the Upper Cretaceous Erlian Formation of Nei Mongol, North China",
+          "journal": "Cretaceous Research",
+          "volume": "137",
+          "pages": "105234",
+          "doi": "10.1016/j.cretres.2022.105234",
+          "notes": "Weighs the magnetostratigraphy and the caliche dates against a Campanian top.\n"
         },
         {
           "id": "jerzykiewicz1991a",
@@ -283685,7 +283860,178 @@
           "issue": "4",
           "pages": "345-377",
           "doi": "10.1016/0195-6671(91)90015-5",
-          "notes": "Gives the Baynshirenian as \"Turonian through early Campanian\", the wider age that Jerzykiewicz (2000) narrows.\n"
+          "notes": "Gives the Baynshirenian age as \"Turonian through early Campanian\", its Campanian end conditional. Source of the variant Bayn Shiren.\n"
+        },
+        {
+          "id": "jerzykiewicz2000a",
+          "authors": "Jerzykiewicz, T.",
+          "year": 2000,
+          "title": "Lithostratigraphy and sedimentary settings of the Cretaceous dinosaur beds of Mongolia",
+          "book": "The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)",
+          "publisher": "Cambridge University Press, Cambridge",
+          "pages": "279-296",
+          "notes": "Gives late Cenomanian to queried early Santonian after earlier papers. Source of the lithology.\n"
+        },
+        {
+          "id": "khand2000a",
+          "authors": "Khand, Y.; Badamgarav, D.; Ariunchimeg, Y.; Barsbold, R.",
+          "year": 2000,
+          "title": "Cretaceous System in Mongolia and its depositional environments",
+          "book": "Cretaceous Environments of Asia (Okada, H.; Mateer, N. J., eds). Developments in Palaeontology and Stratigraphy 17",
+          "publisher": "Elsevier, Amsterdam",
+          "volume": "17",
+          "pages": "49-79",
+          "notes": "Dates the formation Cenomanian to Santonian from its fossils, with narrower ranges elsewhere in the chapter.\n"
+        },
+        {
+          "id": "shuvalov2000a",
+          "authors": "Shuvalov, V. F.",
+          "year": 2000,
+          "title": "The Cretaceous stratigraphy and palaeobiogeography of Mongolia",
+          "book": "The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)",
+          "publisher": "Cambridge University Press, Cambridge",
+          "pages": "256-278",
+          "notes": "Gives Cenomanian to Santonian and tabulates K–Ar ages near 100 Myr for basalts, from earlier papers.\n"
+        },
+        {
+          "id": "eberth2009a",
+          "authors": "Eberth, D. A.; Kobayashi, Y.; Lee, Y. N.; Mateus, O.; Therrien, F.; Zelenitsky, D. K.; Norell, M. A.",
+          "year": 2009,
+          "title": "Assignment of Yamaceratops dorngobiensis and associated redbeds at Shine Us Khudag (eastern Gobi, Dorngobi Province, Mongolia) to the redescribed Javkhlant Formation (Upper Cretaceous)",
+          "journal": "Journal of Vertebrate Paleontology",
+          "volume": "29",
+          "issue": "1",
+          "pages": "295-302",
+          "notes": "Gives the formation's fossils as Cenomanian-Santonian; its \"Cenomanian-Campanian\" covers the formation and the red beds above it together.\n"
+        },
+        {
+          "id": "danilov2014a",
+          "authors": "Danilov, I. G.; Hirayama, R.; Sukhanov, V. B.; Suzuki, S.; Watabe, M.; Vitek, N. S.",
+          "year": 2014,
+          "title": "Cretaceous soft-shelled turtles (Trionychidae) of Mongolia: new diversity, records and a revision",
+          "journal": "Journal of Systematic Palaeontology",
+          "volume": "12",
+          "issue": "7",
+          "pages": "799-832",
+          "doi": "10.1080/14772019.2013.847870",
+          "notes": "Gives ages for twenty turtle localities in the formation, all within Cenomanian to Santonian; adds no stage.\n"
+        },
+        {
+          "id": "maryańska1977a",
+          "authors": "Maryańska, T.",
+          "year": 1977,
+          "title": "Ankylosauridae (Dinosauria) from Mongolia",
+          "journal": "Palaeontologia Polonica",
+          "volume": "37",
+          "pages": "85-151",
+          "notes": "Rejects Maleev's Maastrichtian for the Talarurus beds at Bayn Shire in favor of Martinson's age, and assigns the Shiregin-Gashun beds, or part of them, to the formation.\n"
+        },
+        {
+          "id": "tumanova1987a",
+          "authors": "Tumanova, T. A.",
+          "year": 1987,
+          "title": "Pantsirnyye dinozavry Mongolii [The armored dinosaurs of Mongolia]",
+          "journal": "Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya",
+          "volume": "32",
+          "pages": "1-80",
+          "notes": "Rejects Maleev's age for Bayn Shire in favor of Martinson's, after restudying Talarurus.\n"
+        },
+        {
+          "id": "maleev1952a",
+          "authors": "Maleev, E. A.",
+          "year": 1952,
+          "title": "Noviy ankilosavr is verchnego mela Mongolii [A new ankylosaur from the Upper Cretaceous of Mongolia]",
+          "journal": "Doklady Akademii Nauk SSSR",
+          "volume": "87",
+          "issue": "2",
+          "pages": "273-276",
+          "notes": "Correlates the beds at Bayn Shire with the top of the Senonian, an age Maryańska (1977) rejects.\n"
+        },
+        {
+          "id": "maleev1954b",
+          "authors": "Maleev, E. A.",
+          "year": 1954,
+          "title": "Pantsyrnye dinozavry verkhnego mela Mongolii [Armored dinosaurs of the Upper Cretaceous of Mongolia]",
+          "journal": "Trudy Paleontologicheskogo Instituta Akademii Nauk SSSR",
+          "volume": "48",
+          "pages": "142-170",
+          "notes": "Tabulates the ankylosaur horizon at Bayn Shire against the Danian, the same correlation.\n"
+        },
+        {
+          "id": "maleev1952b",
+          "authors": "Maleev, E. A.",
+          "year": 1952,
+          "title": "Nekotorye zamechaniya o geologicheskom vozraste i stratigraficheskom raspredelenii pantsyrnykh dinozavrov Mongolii [Some remarks on the geological age and stratigraphic distribution of the armored dinosaurs of Mongolia]",
+          "journal": "Doklady Akademii Nauk SSSR",
+          "volume": "85",
+          "issue": "4",
+          "pages": "893-896",
+          "notes": "Not read. Maleev's paper on the geological age of the ankylosaur beds.\n"
+        },
+        {
+          "id": "barsbold1983a",
+          "authors": "Barsbold, R.",
+          "year": 1983,
+          "title": "Khishchnye dinozavry mela Mongolii [Carnivorous dinosaurs from the Cretaceous of Mongolia]",
+          "journal": "Trudy - Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya",
+          "volume": "19",
+          "pages": "5-119",
+          "notes": "Narrows his own range conditionally to Cenomanian-Turonian; removes no stage.\n"
+        },
+        {
+          "id": "hasegawa2009a",
+          "authors": "Hasegawa, H.; Tada, R.; Ichinnorov, N.; Minjin, C.",
+          "year": 2009,
+          "title": "Lithostratigraphy and depositional environments of the Upper Cretaceous Djadokhta Formation, Ulan Nuur basin, southern Mongolia, and its paleoclimatic implication",
+          "journal": "Journal of Asian Earth Sciences",
+          "volume": "35",
+          "pages": "13-26",
+          "doi": "10.1016/j.jseaes.2008.11.010",
+          "notes": "Places the Campanian aridification in the upper part of the formation, after Jerzykiewicz and Russell (1991); adds no stage.\n"
+        },
+        {
+          "id": "tsogtbaatar2019a",
+          "authors": "Tsogtbaatar, K.; Weishampel, D. B.; Evans, D. C.; Watabe, M.",
+          "year": 2019,
+          "title": "A new hadrosauroid (Dinosauria: Ornithopoda) from the Late Cretaceous Baynshire Formation of the Gobi Desert (Mongolia)",
+          "journal": "PLOS ONE",
+          "publisher": "Public Library of Science (PLoS)",
+          "volume": "14",
+          "issue": "4",
+          "pages": "e0208480",
+          "doi": "10.1371/journal.pone.0208480",
+          "notes": "Gives late Cenomanian to Santonian from the molluscs, ostracods and vertebrates; adds no stage.\n"
+        },
+        {
+          "id": "makovicky2004a",
+          "authors": "Makovicky, P. J.; Kobayashi, Y.; Currie, P. J.",
+          "year": 2004,
+          "title": "Ornithomimosauria",
+          "book": "The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)",
+          "publisher": "University of California Press, Berkeley",
+          "pages": "137-150",
+          "doi": "10.1525/california/9780520242098.003.0008",
+          "notes": "Tabulates the Garudimimus horizon as Cenomanian to Santonian; adds no stage.\n"
+        },
+        {
+          "id": "jin2012a",
+          "authors": "Jin, L.; Chen, J.; Godefroit, P.",
+          "year": 2012,
+          "title": "A new basal ornithomimosaur (Dinosauria: Theropoda) from the Early Cretaceous Yixian Formation, northeast China",
+          "book": "Bernissart Dinosaurs and Early Cretaceous Terrestrial Ecosystems (Godefroit, P., ed.)",
+          "publisher": "Indiana University Press, Bloomington",
+          "pages": "466-487",
+          "notes": "Gives Cenomanian-Campanian after Makovicky and colleagues (2004), who tabulate Cenomanian to Santonian; adds no stage.\n"
+        },
+        {
+          "id": "shuvalov1980a",
+          "authors": "Shuvalov, V. F.",
+          "year": 1980,
+          "title": "The Jurassic and Lower Cretaceous lacustrine deposits of the East Gobi and distribution of associated fossil fauna and flora",
+          "book": "The Limnobiosis of the Ancient Lake Basins of Eurasia (Martinson, G. G., ed.)",
+          "publisher": "Nauka, Leningrad",
+          "pages": "91-118",
+          "notes": "Cited by Khand and colleagues (2000) for placing the beds below the formation in the Lower Cretaceous; gives this formation no age.\n"
         },
         {
           "id": "martinson1973a",
@@ -283694,17 +284040,15 @@
           "title": "O stratigrafii yurskikh i melovykh otlozhenii Mongolii [On the stratigraphy of the Jurassic and Cretaceous deposits of Mongolia]",
           "journal": "Izvestiya Akademii Nauk SSSR, Seriya Geologicheskaya",
           "issue": "12",
-          "notes": "Cited by Maryańska (1977) for a late Cenomanian to early Santonian age of the Bayn Shireh beds.\n"
+          "notes": "Not read. Maryańska (1977) cites it for a late Cenomanian to early Santonian age.\n"
         },
         {
-          "id": "martinson1975a",
-          "authors": "Martinson, G. G.",
-          "year": 1975,
-          "title": "K voprosu o printsipakh stratigrafii i korrelyatsii mezozoiskikh kontinental'nykh obrazovanii Mongolii [On the principles of stratigraphy and correlation of the Mesozoic continental formations of Mongolia]",
-          "journal": "Trudy Sovmestnoi Sovetsko-Mongol'skoi Nauchno-Issledovatel'skoi Geologicheskoi Ekspeditsii",
-          "volume": "13",
-          "pages": "7-24",
-          "notes": "Cited by Maryańska (1977) for a late Cenomanian to early Santonian age of the Bayn Shireh beds.\n"
+          "id": "vasil'ev1959a",
+          "authors": "Vasil'ev, V. G.; Volkhonin, V. S.; Grishin, G. L.; Ivanov, A. Kh.; Marinov, I. A.; Mokshantsev, K. B.",
+          "year": 1959,
+          "title": "Geologicheskoye stroyenie Mongolskoy Narodnoy Republiki (stratigrafia i tektonika) [Geological structure of the People's Republic of Mongolia (stratigraphy and tectonics)]",
+          "publisher": "Gostoptekhizdat, Leningrad",
+          "notes": "Not read. Martinson (1975) reports its Sainshand and Bayanshiree formations and their members.\n"
         }
       ]
     },
@@ -298070,7 +298414,7 @@
         "Iren Nor"
       ],
       "lithology": "sandstone, with conglomerate, siltstone and claystone",
-      "description": "The Iren Dabasu Formation is a formation in Inner Mongolia, China, dated to the Cenomanian to Maastrichtian stages of the Late Cretaceous. It consists mainly of sandstone, with conglomerate, siltstone and claystone. It is also known as the Erlian, Erendabusu or Iren Nor. Dinosaurs known from it include Alectrosaurus, Archaeornithomimus, Bactrosaurus, Erliansaurus and 5 other genera.\n\nGranger and Berkey (1922) named the formation for about 150 feet of beds beside the Iren Dabasu salt lake near Erenhot: dinosaur-bearing sandstones below and barren clays above. Berkey and Morris (1927) restricted the name to the sandstones beneath an unconformity and placed the beds above in the Eocene, and this record follows them. The Bureau of Geology and Mineral Resources of Nei Mongol (1991) calls the unit the Erlian Formation and returns the red and yellow beds above the sandstones to the Cretaceous, so an age published for the Erlian Formation, above all from drill holes elsewhere in the Erlian Basin, may concern a thicker unit.\n",
+      "description": "The Iren Dabasu Formation is a formation in Inner Mongolia, China, dated to the Cenomanian to Maastrichtian stages of the Late Cretaceous. It consists mainly of sandstone, with conglomerate, siltstone and claystone. It is also known as the Erlian, Erendabusu or Iren Nor. Dinosaurs known from it include Alectrosaurus, Archaeornithomimus, Bactrosaurus, Erliansaurus and 5 other genera.\n\nGranger and Berkey (1922) named the formation for about 150 feet of beds beside the Iren Dabasu salt lake near Erenhot: dinosaur-bearing sandstones below and barren clays above. Berkey and Morris (1927) restricted the name to the sandstones beneath an unconformity and placed the beds above in the Eocene. The Bureau of Geology and Mineral Resources of Nei Mongol (1991) calls the unit the Erlian Formation and returns the red and yellow beds above the sandstones to the Cretaceous, so the Erlian Formation of drill holes elsewhere in the Erlian Basin can be a thicker unit than the sandstones at the lake.\n",
       "period": {
         "name": [
           "Late Cretaceous"
