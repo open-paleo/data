@@ -10,19 +10,12 @@ locomotion: bipedal
 paleoenvironment:
   - fluvial
 diagnostic_features:
-  - Minimum 11 cervical vertebrae, exceeding the maximum of 10 found in
-    ornithomimids and other theropods
-  - Hypapophyses present on the last two cervical and first three dorsal
-    vertebrae, absent in all other theropods
-  - Frontal and parietal bones fully fused into a single fronto-parietal, unique
-    among theropods
-  - Ischia directed anteriorly and ventrally (parallel to pubis) rather than
-    posteriorly, rotated ~50° forward relative to the typical theropod condition
-  - Pubis excluded from the acetabular cavity, which is formed solely by the
-    ilium and ischium — unique among all dinosaurs
-  - Additional supracondyle on the external condyle of the femur forming a
-    dedicated articulation surface for the highly reduced fibula — first
-    occurrence among dinosaurs
+  - Premaxilla invaded by the antorbital fenestra.
+  - Fused braincase.
+  - Tibia, upper ankle bones and lower end of the fibula fused together.
+  - Fused tarsometatarsus without a first toe.
+  - Unique combination of a low lower jaw, dorsal vertebrae without pleurocoels,
+    and a fused carpometacarpus.
 appearance:
   integument: feathered
   evidence: inferred
@@ -72,6 +65,8 @@ species:
       length_m:
         min: 1.5
         max: 1.5
+    diagnostic_features:
+      - Dentary with a poorly developed symphyseal shelf (well developed in A. nemegtensis).
     erected_in: kurzanov1981a
   - name: Avimimus nemegtensis
     etymology: Named for the Nemegt Formation, where the type material was recovered.
@@ -96,17 +91,16 @@ species:
       institution: MPC
       material: Partial skull.
     diagnostic_features:
-      - Exoccipital with a single jugular opening for cranial nerves IX-XII
-        (paired foramina in A. portentosus).
-      - Relatively smaller foramen magnum and wider pterygoids.
-      - Quadratojugal bowed laterally from the quadrate condyle, rather than
-        projecting anteriorly.
-      - Dentary with better-developed symphyseal shelf and shallower lingual
-        ridges.
-      - Ilium and ischium unfused, and ischiadic peduncle lacking an
-        antitrochanter.
-      - Preacetabular blade of ilium dorsally expanded and ventrally hooked,
-        with an extensive sigmoidal brevis shelf lacking suprabrevis ridges.
+      - Quadratojugal bowed outward.
+      - Dentary with a well-developed symphyseal shelf and shallow ridges on the
+        inner side.
+      - S-shaped brevis shelf on the ilium.
+      - Unique combination of a single opening in the exoccipital for cranial
+        nerves IX to XII; a fairly small foramen magnum; wide pterygoids; an
+        ilium that isn't fused to the ischium, with no antitrochanter on its
+        peduncle for the ischium; a preacetabular blade that is expanded upward
+        and hooked downward; and a postacetabular blade with a shallow brevis
+        fossa and no suprabrevis ridges.
     erected_in: funston2018a
 references:
   - id: kurzanov1981a

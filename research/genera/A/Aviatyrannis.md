@@ -1,5 +1,20 @@
 # *Aviatyrannis*
 
+## Which characters diagnose *Aviatyrannis*?
+
+*2026-12-24*
+
+**Conclusion.** The three of the ilium in Rauhut (2003), as one combination entry. The paper calls none of them unique. Governs `diagnostic_features` on [*Aviatyrannis*](../../../genera/A/Aviatyrannis.yml).
+
+**Evidence.**
+- rauhut2003a, p. 904: "Ilium low and elongate, with a well-developed, vertical, hollow ridge above the acetabulum."
+- hattori2023a, p. 7, on the ridge: "it can also be recognized in some ornithomimosaurs".
+
+**Ruled out.**
+- *The comparisons with other theropods.* Each sets the ilium apart from one named animal or group.
+
+**Open.** Whether the animal is a tyrannosauroid or an ornithomimosaur.
+
 ## Is the *Aviatyrannis jurassica* holotype IPFUB Gui Th 1 alone, or Gui Th 1 through 3?
 
 *2026-07-30*
@@ -18,4 +33,5 @@
 ## References
 
 - `rauhut2003a`: Rauhut, O. W. M. (2003). A tyrannosauroid dinosaur from the Upper Jurassic of Portugal. *Palaeontology* 46(5): 903-910. doi:10.1111/1475-4983.00325
+- `hattori2023a`: Hattori, S.; Shibata, M.; Kawabe, S.; Imai, T.; Nishi, H.; Azuma, Y. (2023). New theropod dinosaur from the Lower Cretaceous of Japan provides critical implications for the early evolution of ornithomimosaurs. *Scientific Reports* 13(1). doi:10.1038/s41598-023-40804-3
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.

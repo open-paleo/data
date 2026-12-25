@@ -1,5 +1,19 @@
 # *Augustynolophus*
 
+## On which specimen do the autapomorphies of *Augustynolophus* rest?
+
+*2026-12-24*
+
+**Conclusion.** On the referred juvenile skull roof, LACM/CIT 2760. All five that Prieto-Márquez and colleagues (2015) list are kept. Governs `diagnostic_features` on [*Augustynolophus*](../../../genera/A/Augustynolophus.yml).
+
+**Evidence.**
+- prieto-márquez2015a, p. 229: "characterized by the following autapomorphies", then the five.
+- prieto-márquez2015a, p. 236: "all of the autapomorphies of *Augustynolophus morrisi* are preserved on the referred specimen and not the holotype".
+
+**Ruled out.** Nothing.
+
+**Open.** Whether the two specimens belong to one species. The paper defends the referral.
+
 ## Which site and which coordinate belong to the *Augustynolophus* holotype?
 
 *2026-08-13*

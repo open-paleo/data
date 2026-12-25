@@ -1,5 +1,19 @@
 # *Austrocheirus*
 
+## Which characters of *Austrocheirus* are autapomorphies?
+
+*2026-12-24*
+
+**Conclusion.** The three that Ezcurra and colleagues (2010) mark with an asterisk. The other two form the combination entry. Governs `diagnostic_features` on [*Austrocheirus*](../../../genera/A/Austrocheirus.yml).
+
+**Evidence.**
+- ezcurra2010b, p. 3: "diagnosed by the following combination of characters (autapomorphies indicated by an asterisk)". Characters 1, 2 and 5 have one.
+
+**Ruled out.**
+- *The hand characters as those of another bone.* Rauhut (2012) identifies metacarpal III differently, but Novas and colleagues (2013, p. 11) keep the first identification and give their reasons.
+
+**Open.** Rauhut (2012) was not read.
+
 ## What stages does *Austrocheirus* take?
 
 *2026-10-12*
@@ -36,3 +50,7 @@
 - `ezcurra2010b`: Ezcurra, M. D.; Agnolín, F. L.; Novas, F. E. (2010). An abelisauroid dinosaur with a non-atrophied manus from the Late Cretaceous Pari Aike Formation of southern Patagonia. *Zootaxa* 2450(1). doi:10.11646/zootaxa.2450.1.1
 - `sickmann2018a`: Sickmann, Z. T.; Schwartz, T. M.; Graham, S. A. (2018). Refining stratigraphy and tectonic history using detrital zircon maximum depositional age: an example from the Cerro Fortaleza Formation, Austral Basin, southern Patagonia. *Basin Research* 30(4): 708-729. doi:10.1111/bre.12272
 - `novas2013a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Porfiri, J.; Canale, J. I. (2013). Evolution of the carnivorous dinosaurs during the Cretaceous: The evidence from Patagonia. *Cretaceous Research* 45: 174-215.
+
+## Other references
+
+- `rauhut2012b`: Rauhut, O. W. M. (2012). A reappraisal of a putative record of abelisauroid theropod dinosaur from the Middle Jurassic of England. *Proceedings of the Geologists' Association* 123(5): 779-786. doi:10.1016/j.pgeola.2012.05.008

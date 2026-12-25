@@ -1,5 +1,20 @@
 # *Auroraceratops*
 
+## Which diagnosis does *Auroraceratops* carry?
+
+*2026-12-24*
+
+**Conclusion.** The revised diagnosis of Morschhauser and colleagues (2018), with four autapomorphies and six combination characters. Governs `diagnostic_features` and `described_in: morschhauser2018a` on [*Auroraceratops*](../../../genera/A/Auroraceratops.yml).
+
+**Evidence.**
+- morschhauser2018a, p. 118: "Several of the characters listed in the original diagnosis are no longer diagnostic, including striated premaxillary teeth".
+- morschhauser2018a, p. 118: "The fungiform expansion of the dorsal end of the lacrimal is present in many basal neoceratopsians; however, only in *Auroraceratops* is this expansion accentuated by the ventral suture of the lacrimal lying parallel to and just ventral to the dorsal margin of the antorbital fossa."
+
+**Ruled out.**
+- *The lacrimal as a character that isn't unique.* Son and colleagues (2022) and Tanaka and colleagues (2024) find the mushroom shape in *Yamaceratops* and *Sasayamagnomus*, but don't mention the parallel suture.
+
+**Open.** Nothing.
+
 ## Does the *Auroraceratops* holotype take the Zhonggou Formation?
 
 *2026-10-06*
@@ -47,7 +62,12 @@
 
 ## References
 
+- `morschhauser2018a`: Morschhauser, E. M.; You, H.; Li, D.; Dodson, P. (2018). Phylogenetic history of Auroraceratops rugosus (Ceratopsia: Ornithischia) from the Lower Cretaceous of Gansu Province, China. *Journal of Vertebrate Paleontology* 38(sup1): 117-147. doi:10.1080/02724634.2018.1509866
 - `you2018a`: You, H.; Morschhauser, E. M.; Li, D.; Dodson, P. (2018). Introducing the Mazongshan Dinosaur Fauna. *Journal of Vertebrate Paleontology* 38(sup1): 1-11. doi:10.1080/02724634.2017.1396995
 - `you2005b`: You, H.; Li, D.; Ji, Q.; Lamanna, M. C.; Dodson, P. (2005). On a new genus of basal neoceratopsian dinosaur from the Early Cretaceous of Gansu Province, China. *Acta Geologica Sinica (English Edition)* 79(5): 593-597.
-- `morschhauser2018a`: Morschhauser, E. M.; You, H.; Li, D.; Dodson, P. (2018). Phylogenetic history of Auroraceratops rugosus (Ceratopsia: Ornithischia) from the Lower Cretaceous of Gansu Province, China. *Journal of Vertebrate Paleontology* 38(sup1): 117-147. doi:10.1080/02724634.2018.1509866
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
+
+## Other references
+
+- `son2022a`: Son, M.; Lee, Y. N.; Zorigt, B.; Kobayashi, Y.; Park, J. Y.; Lee, S.; Kim, S. H.; Lee, K. Y. (2022). A new juvenile Yamaceratops (Dinosauria, Ceratopsia) from the Javkhlant Formation (Upper Cretaceous) of Mongolia. *PeerJ* 10: e13176. doi:10.7717/peerj.13176
+- `tanaka2024a`: Tanaka, T.; Chiba, K.; Ikeda, T.; Ryan, M. J. (2024). A new neoceratopsian (Ornithischia, Ceratopsia) from the Lower Cretaceous Ohyamashimo Formation (Albian), southwestern Japan. *Papers in Palaeontology* 10(5). doi:10.1002/spp2.1587

@@ -1,5 +1,21 @@
 # *Australotitan*
 
+## Do the characters of *Australotitan* stand?
+
+*2026-12-24*
+
+**Conclusion.** They are kept, the three autapomorphies as tentative ones, because Hocknull and colleagues (2021) call them proposed. Governs `diagnostic_features` on [*Australotitan*](../../../genera/A/Australotitan.yml).
+
+**Evidence.**
+- hocknull2021a, p. 38: "Proposed autapomorphies indicated by an asterisk".
+- beeston2024a, p. 92: "we consider it likely that *Australotitan cooperensis* is a junior synonym of *Diamantinasaurus matildae*".
+
+**Ruled out.**
+- *The rejection of all the characters.* Beeston and colleagues (2024) make it their case for not keeping the species. No paper read that keeps it rejects one.
+- *The ridge of the ulna as a character that isn't unique.* Hocknull and colleagues (p. 59) find similar ridges in other titanosaurs, one of them in the same position but less developed.
+
+**Open.** Nothing.
+
 ## Does the printed Plevna Downs coordinate belong to the *Australotitan* site?
 
 *2026-08-13*
@@ -17,5 +33,5 @@
 
 ## References
 
-- `beeston2024a`: Beeston, S. L.; Poropat, S. F.; Mannion, P. D.; Pentland, A. H.; Enchelmaier, M. J.; Sloan, T.; Elliott, D. A. (2024). Reappraisal of sauropod dinosaur diversity in the Upper Cretaceous Winton Formation of Queensland, Australia, through 3D digitisation and description of new specimens. *PeerJ* 12: e17180. doi:10.7717/peerj.17180
 - `hocknull2021a`: Hocknull, S. A.; Wilkinson, M.; Lawrence, R. A.; Konstantinov, V.; Mackenzie, S.; Mackenzie, R. (2021). A new giant sauropod, Australotitan cooperensis gen. et sp. nov., from the mid-Cretaceous of Australia. *PeerJ* 9: e11317. doi:10.7717/peerj.11317
+- `beeston2024a`: Beeston, S. L.; Poropat, S. F.; Mannion, P. D.; Pentland, A. H.; Enchelmaier, M. J.; Sloan, T.; Elliott, D. A. (2024). Reappraisal of sauropod dinosaur diversity in the Upper Cretaceous Winton Formation of Queensland, Australia, through 3D digitisation and description of new specimens. *PeerJ* 12: e17180. doi:10.7717/peerj.17180

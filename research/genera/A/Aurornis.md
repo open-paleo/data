@@ -1,0 +1,25 @@
+# *Aurornis*
+
+## Which characters of *Aurornis* are autapomorphies?
+
+*2026-12-24*
+
+**Conclusion.** The long metatarsal I. Godefroit and colleagues (2013) mark none of their four characters, but find this one in no other paravian. The other three form the combination entry. Governs `diagnostic_features` on [*Aurornis*](../../../genera/A/Aurornis.yml).
+
+**Evidence.**
+- godefroit2013b, p. 360: "Metatarsal I is slender and more elongate than in other known paravians, being about 30% of metatarsus length".
+
+**Ruled out.**
+- *The rejection of the ilium and metatarsal I.* Pei and colleagues (2017) make it part of their case for sinking the species into *Anchiornis huxleyi*.
+- *Metatarsal I as a character that isn't unique.* Hu and colleagues (2018, p. 2) give it as about 25% in *Pedopenna*, which is close, but less.
+
+**Open.** The Supplementary Information of the naming paper, which has a differential diagnosis, was not read.
+
+## References
+
+- `godefroit2013b`: Godefroit, P.; Cau, A.; Hu, D. Y.; Escuillié, F.; Wu, W.; Dyke, G. (2013). A Jurassic avialan dinosaur from China resolves the early phylogenetic history of birds. *Nature* 498(7454): 359-362. doi:10.1038/nature12168
+
+## Other references
+
+- `pei2017b`: Pei, R.; Li, Q.; Meng, Q.; Norell, M. A.; Gao, K. Q. (2017). New specimens of Anchiornis huxleyi (Theropoda: Paraves) from the Late Jurassic of northeastern China. *Bulletin of the American Museum of Natural History*: 1-67. doi:10.1206/0003-0090-411.1.1
+- `hu2018a`: Hu, D.; Clarke, J. A.; Eliason, C. M.; Qiu, R.; Li, Q.; Shawkey, M. D.; Zhao, C.; D'Alba, L.; Jiang, J.; Xu, X. (2018). A bony-crested Jurassic dinosaur with evidence of iridescent plumage highlights complexity in early paravian evolution. *Nature Communications* 9(1). doi:10.1038/s41467-017-02515-y
