@@ -1,5 +1,20 @@
 # *Austrocheirus*
 
+## Is *Austrocheirus* an indeterminate theropod?
+
+*2026-12-25*
+
+**Conclusion.** The diagnosis stays. Rauhut (2012) would treat the genus as an indeterminate theropod and doubts that the bone behind two of the autapomorphies is metacarpal III, but two later studies keep the genus. Governs `diagnostic_features` on [*Austrocheirus*](../../../genera/A/Austrocheirus.yml).
+
+**Evidence.**
+- rauhut2012b, p. 779: "should be considered as Theropoda indet."
+- agnolín2023b, p. 21: the genus as "an *incertae sedis* Averostra, until more elements become available".
+
+**Ruled out.**
+- *Dropping the two characters of metacarpal III.* Rauhut offers no other identification, and Novas and colleagues (2013) keep the first one, with reasons.
+
+**Open.** Nothing.
+
 ## Which characters of *Austrocheirus* are autapomorphies?
 
 *2026-12-24*
@@ -47,10 +62,8 @@
 
 ## References
 
+- `rauhut2012b`: Rauhut, O. W. M. (2012). A reappraisal of a putative record of abelisauroid theropod dinosaur from the Middle Jurassic of England. *Proceedings of the Geologists' Association* 123(5): 779-786. doi:10.1016/j.pgeola.2012.05.008
+- `agnolín2023b`: Agnolín, F. L.; Álvarez Herrera, G.; Aranciaga Rolando, M.; Motta, M.; Rozadilla, S.; Verdiquio, L.; D'Angelo, J. S.; Moyano-Paz, D.; Varela, A. N.; Sterli, J.; Bogan, S.; Miner, S.; Moreno Rodríguez, A.; Muñoz, G.; Isasi, M. P.; Novas, F. E. (2023). Fossil vertebrates from the Cerro Fortaleza Formation (Upper Cretaceous), Santa Cruz Province, Argentina. *Cretaceous Research* 154: 105735. doi:10.1016/j.cretres.2023.105735
 - `ezcurra2010b`: Ezcurra, M. D.; Agnolín, F. L.; Novas, F. E. (2010). An abelisauroid dinosaur with a non-atrophied manus from the Late Cretaceous Pari Aike Formation of southern Patagonia. *Zootaxa* 2450(1). doi:10.11646/zootaxa.2450.1.1
 - `sickmann2018a`: Sickmann, Z. T.; Schwartz, T. M.; Graham, S. A. (2018). Refining stratigraphy and tectonic history using detrital zircon maximum depositional age: an example from the Cerro Fortaleza Formation, Austral Basin, southern Patagonia. *Basin Research* 30(4): 708-729. doi:10.1111/bre.12272
 - `novas2013a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Porfiri, J.; Canale, J. I. (2013). Evolution of the carnivorous dinosaurs during the Cretaceous: The evidence from Patagonia. *Cretaceous Research* 45: 174-215.
-
-## Other references
-
-- `rauhut2012b`: Rauhut, O. W. M. (2012). A reappraisal of a putative record of abelisauroid theropod dinosaur from the Middle Jurassic of England. *Proceedings of the Geologists' Association* 123(5): 779-786. doi:10.1016/j.pgeola.2012.05.008

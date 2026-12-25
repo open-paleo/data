@@ -1,5 +1,18 @@
 # *Aurornis*
 
+## Is the long metatarsal I of *Aurornis* also found in *Anchiornis*?
+
+*2026-12-25*
+
+**Conclusion.** No. New specimens of *Anchiornis* have a short one, which supports the autapomorphy. Governs `diagnostic_features` on [*Aurornis*](../../../genera/A/Aurornis.yml).
+
+**Evidence.**
+- guo2018a, p. 9, on *Anchiornis*: "the shortest metatarsal at 16% the length of metatarsal III".
+
+**Ruled out.** Nothing.
+
+**Open.** The Supplementary Information of the naming paper, which has a differential diagnosis, was not read.
+
 ## Which characters of *Aurornis* are autapomorphies?
 
 *2026-12-24*
@@ -17,6 +30,7 @@
 
 ## References
 
+- `guo2018a`: Guo, X.; Xu, L.; Jia, S. (2018). Morphological and phylogenetic study based on new materials of Anchiornis huxleyi (Dinosauria, Theropoda) from Jianchang, Western Liaoning, China. *Acta Geologica Sinica - English Edition* 92(1): 1-15. doi:10.1111/1755-6724.13491
 - `godefroit2013b`: Godefroit, P.; Cau, A.; Hu, D. Y.; Escuillié, F.; Wu, W.; Dyke, G. (2013). A Jurassic avialan dinosaur from China resolves the early phylogenetic history of birds. *Nature* 498(7454): 359-362. doi:10.1038/nature12168
 
 ## Other references

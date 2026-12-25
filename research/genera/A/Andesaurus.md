@@ -1,5 +1,25 @@
 # *Andesaurus*
 
+## Which diagnosis does *Andesaurus* carry? (revisited)
+
+*2026-12-25*
+
+Supersedes the 2026-12-24 entry.
+
+**Conclusion.** The revised diagnosis of Mannion and Calvo (2011), with five autapomorphies. The tall spines and the square caudal centra are known in other sauropods and form the combination entry. Governs `diagnostic_features` and `described_in: mannion2011c` on [*Andesaurus*](../../../genera/A/Andesaurus.yml).
+
+**Evidence.**
+- mannion2011c, p. 156: "can be diagnosed on the basis of the following five autapomorphies".
+- mannion2011c, p. 159, on the spines: diplodocoids have them too, so this is "a local autapomorphy of *Andesaurus*".
+- woodruff2012a, p. 59, on *Rugocaudia*: "midcaudal vertebrae centra square in lateral view".
+
+**Ruled out.**
+- *The diagnosis of Calvo and Bonaparte (1991).* Mannion and Calvo (p. 157) find almost all its characters more widespread.
+- *Narrow caudal centra.* D'Emic (2012) lists them, but the redescription has square ones.
+- *The ridge of metacarpal V as a character that isn't unique.* A swelling reported in *Epachthosaurus* lies on the upper half of the bone.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Andesaurus* carry?
 
 *2026-12-24*
@@ -35,6 +55,8 @@
 
 ## References
 
+- `mannion2011c`: Mannion, P. D.; Calvo, J. O. (2011). Anatomy of the basal titanosaur (Dinosauria, Sauropoda) Andesaurus delgadoi from the mid-Cretaceous (Albian–early Cenomanian) Río Limay Formation, Neuquén Province, Argentina: implications for titanosaur systematics. *Zoological Journal of the Linnean Society* 163(1): 155-181. doi:10.1111/j.1096-3642.2011.00699.x
+- `woodruff2012a`: Woodruff, D. C. (2012). A new titanosauriform from the Early Cretaceous Cloverly Formation of Montana. *Cretaceous Research* 36: 58-66. doi:10.1016/j.cretres.2012.02.003
 - `calvo1991a`: Calvo, J. O.; Bonaparte, J. F. (1991). Andesaurus delgadoi gen. et sp. nov. (Saurischia-Sauropoda), dinosaurio Titanosauridae de la Formacion Rio Limay (Albiano-Cenomaniano), Neuquén, Argentina [Andesaurus delgadoi gen. et sp. nov. (Saurischia-Sauropoda), a titnosaurid dinosaur from Rio Limay Formation (Albian-Cenomanian), Neuquén, Argentina]. *Ameghiniana* 28(3-4): 303-310.
 - `d'emic2012b`: D'Emic, M. D. (2012). The early evolution of titanosauriform sauropod dinosaurs. *Zoological Journal of the Linnean Society* 166: 624-671. doi:10.1111/j.1096-3642.2012.00853.x
 - `gorscak2016a`: Gorscak, E. (2016). Descriptive and comparative morphology of African titanosaurian sauropods: new information on the evolution of Cretaceous African continental faunas. Doctoral thesis, Ohio University.
@@ -43,5 +65,4 @@
 
 ## Other references
 
-- `mannion2011c`: Mannion, P. D.; Calvo, J. O. (2011). Anatomy of the basal titanosaur (Dinosauria, Sauropoda) Andesaurus delgadoi from the mid-Cretaceous (Albian–early Cenomanian) Río Limay Formation, Neuquén Province, Argentina: implications for titanosaur systematics. *Zoological Journal of the Linnean Society* 163(1): 155-181. doi:10.1111/j.1096-3642.2011.00699.x
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.

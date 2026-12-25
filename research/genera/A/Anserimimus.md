@@ -1,5 +1,20 @@
 # *Anserimimus*
 
+## Does the study of ornithomimosaur hands add to the diagnosis of *Anserimimus*?
+
+*2026-12-25*
+
+**Conclusion.** Yes, one character, the long metacarpals I and III. The rest stays as in the entry of 2026-12-24. Governs `diagnostic_features` on [*Anserimimus*](../../../genera/A/Anserimimus.yml).
+
+**Evidence.**
+- chinzorig2018a, p. 97: "the combination of short metacarpals I and III is unique among all ornithomimosaurs". "Short" is a slip, since the same sentence gives both bones as long.
+- bronowicz2011a, p. 484: straight, flat claws are "shared by ZPAL MgD-I/65, *A. planinychus*, and *O. edmontonicus*", which agrees with taking the claws as one character with their width.
+
+**Ruled out.**
+- *A large biceps tubercle on the coracoid.* Bronowicz (2011, p. 477) lists it, but Makovicky and colleagues (2004, p. 143) find it in several ornithomimosaurs.
+
+**Open.** Barsbold (1988) and Kobayashi and Barsbold (2006) were not read.
+
 ## Which diagnosis does *Anserimimus* carry?
 
 *2026-12-24*
@@ -17,6 +32,8 @@
 
 ## References
 
+- `chinzorig2018a`: Chinzorig, T.; Kobayashi, Y.; Tsogtbaatar, K.; Currie, P. J.; Takasaki, R.; Tanaka, T.; Iijima, M.; Barsbold, R. (2018). Ornithomimosaurs from the Nemegt Formation of Mongolia: manus morphological variation and diversity. *Palaeogeography, Palaeoclimatology, Palaeoecology* 494: 91-100. doi:10.1016/j.palaeo.2017.10.031
+- `bronowicz2011a`: Bronowicz, R. (2011). New material of a derived ornithomimosaur from the Upper Cretaceous Nemegt Formation of Mongolia. *Acta Palaeontologica Polonica* 56(3): 477-488. doi:10.4202/app.2009.1123
 - `makovicky2004a`: Makovicky, P. J.; Kobayashi, Y.; Currie, P. J. (2004). Ornithomimosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 137-150. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0008
 - `kobayashi2003b`: Kobayashi, Y.; Lü, J. (2003). A new ornithomimid dinosaur with gregarious habits from the Late Cretaceous of China. *Acta Palaeontologica Polonica* 48(2): 235-259. doi:10.5281/zenodo.13315375
 
@@ -24,5 +41,3 @@
 
 - `barsbold1988a`: Barsbold, R. (1988). A new Late Cretaceous ornithomimid from the Mongolian People's Republic. *Paleontological Journal* 1988(1): 122-125.
 - `kobayashi2006a`: Kobayashi, Y.; Barsbold, R. (2006). Ornithomimids from the Nemegt Formation of Mongolia. *Journal of the Paleontological Society of Korea* 22: 195-207.
-- `bronowicz2011a`: Bronowicz, R. (2011). New material of a derived ornithomimosaur from the Upper Cretaceous Nemegt Formation of Mongolia. *Acta Palaeontologica Polonica* 56(3): 477-488. doi:10.4202/app.2009.1123
-- `chinzorig2018a`: Chinzorig, T.; Kobayashi, Y.; Tsogtbaatar, K.; Currie, P. J.; Takasaki, R.; Tanaka, T.; Iijima, M.; Barsbold, R. (2018). Ornithomimosaurs from the Nemegt Formation of Mongolia: manus morphological variation and diversity. *Palaeogeography, Palaeoclimatology, Palaeoecology* 494: 91-100. doi:10.1016/j.palaeo.2017.10.031

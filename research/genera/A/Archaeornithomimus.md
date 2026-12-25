@@ -1,5 +1,18 @@
 # *Archaeornithomimus*
 
+## Does the study of its vertebrae add to the diagnosis of *Archaeornithomimus*?
+
+*2026-12-25*
+
+**Conclusion.** No. Watanabe and colleagues (2015) call no character unique, and find air spaces in the tail in *Deinocheirus* too. Governs `diagnostic_features` on [*Archaeornithomimus*](../../../genera/A/Archaeornithomimus.yml).
+
+**Evidence.**
+- watanabe2015a, p. 21: the front caudal vertebrae have "the first evidence of caudal pneumaticity in any ornithomimosaur other than" *Deinocheirus*.
+
+**Ruled out.** Nothing.
+
+**Open.** Whether all the characters belong to one species.
+
 ## Which diagnosis does *Archaeornithomimus* carry?
 
 *2026-12-24*
@@ -53,6 +66,7 @@
 
 ## References
 
+- `watanabe2015a`: Watanabe, A.; Gold, M. E. L.; Brusatte, S. L.; Benson, R. B. J.; Choiniere, J.; Davidson, A.; Norell, M. A. (2015). Vertebral pneumaticity in the ornithomimosaur Archaeornithomimus (Dinosauria: Theropoda) revealed by computed tomography imaging and reappraisal of axial pneumaticity in Ornithomimosauria. *PLOS ONE* 10(12): e0145168. doi:10.1371/journal.pone.0145168
 - `smith1990a`: Smith, D.; Galton, P. (1990). Osteology of Archaeornithomimus asiaticus (Upper Cretaceous, Iren Dabasu Formation, People's Republic of China). *Journal of Vertebrate Paleontology* 10(2): 255-265. doi:10.1080/02724634.1990.10011811
 - `makovicky2004a`: Makovicky, P. J.; Kobayashi, Y.; Currie, P. J. (2004). Ornithomimosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 137-150. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0008
 - `xing2012d`: Xing, H.; He, Y.; Li, L.; Xi, D. (2012). A review on the study of the stratigraphy sedimentology, and paleontology of the Iren Dabasu Formation, Inner Mongolia. In *The Thirteenth Annual Meeting of the Chinese Society of Vertebrate Paleontology (Dong, W., ed.)*, pp. 1-44. China Ocean Press.
@@ -60,7 +74,3 @@
 - `gilmore1933a`: Gilmore, C. W. (1933). On the dinosaurian fauna of the Iren Dabasu Formation. *Bulletin of the American Museum of Natural History* 67(2): 23-78.
 - `russell1972a`: Russell, D. A. (1972). Ostrich Dinosaurs from the Late Cretaceous of Western Canada. *Canadian Journal of Earth Sciences* 9(4): 375-402. doi:10.1139/e72-031
 - `currie1993d`: Currie, P. J.; Eberth, D. A. (1993). Palaeontology, sedimentology and palaeoecology of the Iren Dabasu Formation (Upper Cretaceous), Inner Mongolia, People's Republic of China. *Cretaceous Research* 14(2): 127-144. doi:10.1006/cres.1993.1011
-
-## Other references
-
-- `watanabe2015a`: Watanabe, A.; Gold, M. E. L.; Brusatte, S. L.; Benson, R. B. J.; Choiniere, J.; Davidson, A.; Norell, M. A. (2015). Vertebral pneumaticity in the ornithomimosaur Archaeornithomimus (Dinosauria: Theropoda) revealed by computed tomography imaging and reappraisal of axial pneumaticity in Ornithomimosauria. *PLOS ONE* 10(12): e0145168. doi:10.1371/journal.pone.0145168

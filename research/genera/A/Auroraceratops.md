@@ -1,5 +1,19 @@
 # *Auroraceratops*
 
+## Do the two papers of 2018 agree on the diagnosis of *Auroraceratops*?
+
+*2026-12-25*
+
+**Conclusion.** Yes. The description of the skull has the same ten characters with the same marks as the diagnosis in use. The two appeared on the same day. Governs `diagnostic_features` on [*Auroraceratops*](../../../genera/A/Auroraceratops.yml).
+
+**Evidence.**
+- morschhauser2018b, p. 38: "Revised Species Diagnosis", with four autapomorphies and six characters in combination.
+
+**Ruled out.**
+- *The processes of the pterygoid as an autapomorphy.* The text (p. 54) calls them that, but the diagnosis shares them with *Leptoceratops*.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Auroraceratops* carry?
 
 *2026-12-24*
@@ -62,6 +76,7 @@
 
 ## References
 
+- `morschhauser2018b`: Morschhauser, E. M.; Li, D.; You, H.; Dodson, P. (2018). Cranial anatomy of the basal neoceratopsian Auroraceratops rugosus (Ornithischia: Ceratopsia) from the Yujingzi Basin, Gansu Province, China. *Journal of Vertebrate Paleontology* 38(sup1): 36-68. doi:10.1080/02724634.2017.1399136
 - `morschhauser2018a`: Morschhauser, E. M.; You, H.; Li, D.; Dodson, P. (2018). Phylogenetic history of Auroraceratops rugosus (Ceratopsia: Ornithischia) from the Lower Cretaceous of Gansu Province, China. *Journal of Vertebrate Paleontology* 38(sup1): 117-147. doi:10.1080/02724634.2018.1509866
 - `you2018a`: You, H.; Morschhauser, E. M.; Li, D.; Dodson, P. (2018). Introducing the Mazongshan Dinosaur Fauna. *Journal of Vertebrate Paleontology* 38(sup1): 1-11. doi:10.1080/02724634.2017.1396995
 - `you2005b`: You, H.; Li, D.; Ji, Q.; Lamanna, M. C.; Dodson, P. (2005). On a new genus of basal neoceratopsian dinosaur from the Early Cretaceous of Gansu Province, China. *Acta Geologica Sinica (English Edition)* 79(5): 593-597.

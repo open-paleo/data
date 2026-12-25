@@ -1,5 +1,24 @@
 # *Anchiceratops*
 
+## Which diagnosis does *Anchiceratops* carry? (revisited)
+
+*2026-12-25*
+
+Supersedes the 2026-12-24 entry.
+
+**Conclusion.** That of Mallon and colleagues (2011), with four numbered autapomorphies. The shelf of the dentary is also known in *Arrhinoceratops*, and the bent olfactory stalk is given as tentative. Governs `diagnostic_features` and `described_in: mallon2011a` on [*Anchiceratops*](../../../genera/A/Anchiceratops.yml).
+
+**Evidence.**
+- mallon2011a, p. 1066: "Chasmosaurine ceratopsid exhibiting the following autapomorphies in the adult form".
+- mallon2011a, p. 1047: the animal is distinguished "possibly by the presence of a ventrally flexed olfactory bulb of the brain".
+- mallon2014a, p. 618, on *Arrhinoceratops*: "The dentary is also distinctive in bearing a bony lateral ridge similar to that of *Anchiceratops ornatus*, but more strongly developed."
+
+**Ruled out.**
+- *The characters of Sternberg (1929).* Mallon and colleagues find that the size and direction of the horns and the proportions of the frill vary between individuals.
+- *The paired bones of the frill as a character that isn't unique.* Later papers find paired bones on the upper surface in *Pentaceratops* and *Utahceratops* too, but not arising from the midline.
+
+**Open.** Whether the olfactory stalk belongs here. The brain cast that shows it is only plausibly of this genus.
+
 ## Which diagnosis does *Anchiceratops* carry?
 
 *2026-12-24*
@@ -32,12 +51,10 @@
 
 ## References
 
+- `mallon2011a`: Mallon, J. C.; Holmes, R. B.; Eberth, D. A.; Ryan, M. J.; Anderson, J. S. (2011). Variation in the skull of Anchiceratops (Dinosauria: Ceratopsidae) from the Horseshoe Canyon Formation (Upper Cretaceous) of Alberta. *Journal of Vertebrate Paleontology* 31(5): 1047-1071. doi:10.1080/02724634.2011.601484
+- `mallon2014a`: Mallon, J. C.; Holmes, R.; Anderson, J. S.; Farke, A. A.; Evans, D. C. (2014). New information on the rare horned dinosaur Arrhinoceratops brachyops (Ornithischia: Ceratopsidae) from the Upper Cretaceous of Alberta, Canada. *Canadian Journal of Earth Sciences* 51(6): 618-634. doi:10.1139/cjes-2014-0028
 - `sternberg1929b`: Sternberg, C. M. (1929). A new species of horned dinosaur from the Upper Cretaceous of Alberta. *National Museum of Canada Bulletin* 54: 34-37.
 - `ryan2010a`: Ryan, M. J.; Russell, A. P.; Hartman, S. (2010). A new chasmosaurine ceratopsid from the Judith River Formation, Montana. In *New Perspectives on Horned Dinosaurs: The Royal Tyrrell Museum Ceratopsian Symposium (Ryan, M. J.; Chinnery-Allgeier, B. J.; Eberth, D. A., eds.)*, pp. 181-188. Indiana University Press, Bloomington.
 - `brown1914a`: Brown, B. (1914). Anchiceratops, a new genus of horned dinosaurs from the Edmonton Cretaceous of Alberta. With discussion of the origin of the ceratopsian crest and the brain casts of Anchiceratops and Trachodon. *Bulletin of the American Museum of Natural History* 33(33): 539-548.
 - `eberth2012a`: Eberth, D. A.; Braman, D. R. (2012). A revised stratigraphy and depositional history for the Horseshoe Canyon Formation (Upper Cretaceous), southern Alberta plains. *Canadian Journal of Earth Sciences* 49(9): 1053-1086. doi:10.1139/e2012-035
 - `fowler2020a`: Fowler, D. W.; Freedman Fowler, E. A. (2020). Transitional evolutionary forms in chasmosaurine ceratopsid dinosaurs: evidence from the Campanian of New Mexico. *PeerJ* 8: e9251. doi:10.7717/peerj.9251
-
-## Other references
-
-- `mallon2011a`: Mallon, J. C.; Holmes, R. B.; Eberth, D. A.; Ryan, M. J.; Anderson, J. S. (2011). Variation in the skull of Anchiceratops (Dinosauria: Ceratopsidae) from the Horseshoe Canyon Formation (Upper Cretaceous) of Alberta. *Journal of Vertebrate Paleontology* 31(5): 1047-1071. doi:10.1080/02724634.2011.601484

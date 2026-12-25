@@ -1,5 +1,19 @@
 # *Amygdalodon*
 
+## Do the teeth of *Amygdalodon* change its diagnosis?
+
+*2026-12-25*
+
+**Conclusion.** No. Carballido and Pol (2010) are the source of the diagnosis in use, and give the same six characters with the same mark. They support the enamel as the one autapomorphy. Governs `diagnostic_features` on [*Amygdalodon*](../../../genera/A/Amygdalodon.yml).
+
+**Evidence.**
+- carballido2010b, p. 86: "the particular pattern of Amygdalodon (with well delimited pits joined by apicobasal sulci) seems to be different from all gravisaurians".
+
+**Ruled out.**
+- *Leaving out the wear facets.* The paper (p. 86) allows that facets on one margin "may simply reflect an early stage of tooth wear", but keeps them in the diagnosis.
+
+**Open.** Whether the teeth belong to the same animal as the lectotype.
+
 ## Which diagnosis does *Amygdalodon* carry?
 
 *2026-12-24*
@@ -33,11 +47,8 @@
 
 ## References
 
+- `carballido2010b`: Carballido, J. L.; Pol, D. (2010). The dentition of Amygdalodon patagonicus (Dinosauria: Sauropoda) and the dental evolution in basal sauropods. *Comptes Rendus Palevol* 9(3): 83-93. doi:10.1016/j.crpv.2010.01.003
 - `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4
 - `cabrera1947a`: Cabrera, A. (1947). Un saurópodo nuevo del Jurásico de Patagonia [A New Sauropod from the Jurassic of Patagonia]. *Instituto del Museo de la Universidad Nacional de La Plata, Notas del Museo de La Plata, Paleontología* 12(95): 1-17.
 - `rauhut2003c`: Rauhut, O. W. M. (2003). Revision of Amygdalodon patagonicus Cabrera, 1947 (Dinosauria, Sauropoda). *Fossil Record* 6: 173-181. doi:10.1002/mmng.20030060110
 - `nullo1975a`: Nullo, F.; Proserpio, C. (1975). La Formación Taquetrén en Cañadón del Zaino (Chubut) y sus relaciones estratigráficas en el ámbito de la Patagonia, de acuerdo a la flora, República Argentina [The Taquetrén Formation at Cañadón del Zaino (Chubut) and its stratigraphic relationships within Patagonia, according to the flora, Argentina]. *Revista de la Asociación Geológica Argentina* 30(2): 133-150.
-
-## Other references
-
-- `carballido2010b`: Carballido, J. L.; Pol, D. (2010). The dentition of Amygdalodon patagonicus (Dinosauria: Sauropoda) and the dental evolution in basal sauropods. *Comptes Rendus Palevol* 9(3): 83-93. doi:10.1016/j.crpv.2010.01.003

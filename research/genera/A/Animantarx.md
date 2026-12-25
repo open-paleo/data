@@ -1,5 +1,19 @@
 # *Animantarx*
 
+## Does the thesis on ankylosaur variation change the diagnosis of *Animantarx*?
+
+*2026-12-25*
+
+**Conclusion.** No. Burns (2015) lists the genus and gives no diagnosis of it. Governs `diagnostic_features` on [*Animantarx*](../../../genera/A/Animantarx.yml).
+
+**Evidence.**
+- burns2015b, p. 269: the entry for the species.
+
+**Ruled out.**
+- *The high deltopectoral crest as a character that isn't unique.* Burns (2015, p. 110) and Carpenter and colleagues (1995) describe a crest in *Niobrarasaurus* that isn't set off from the humeral head, but no paper read compares the two. Carpenter and colleagues (1999), later, set *Animantarx* apart from all other nodosaurids.
+
+**Open.** Nothing.
+
 ## Which characters diagnose *Animantarx*?
 
 *2026-12-24*
@@ -36,6 +50,7 @@
 
 ## References
 
+- `burns2015b`: Burns, M. E. (2015). Intraspecific variation in the armoured dinosaurs (Dinosauria: Ankylosauria). Doctoral thesis, University of Alberta. doi:10.7939/R39K46485
 - `carpenter1999a`: Carpenter, K.; Kirkland, J. I.; Burge, D.; Bird, J. (1999). Ankylosaurs (Dinosauria: Ornithischia) of the Cedar Mountain Formation, Utah, and their stratigraphic distribution. In *Vertebrate Paleontology in Utah (Gillette, D. D., ed.)*, pp. 243-251. *Utah Geological Survey Miscellaneous Publication* 99-1.
 - `carpenter2008b`: Carpenter, K.; Bartlett, J.; Bird, J.; Barrick, R. (2008). Ankylosaurs from the Price River Quarries, Cedar Mountain Formation (Lower Cretaceous), east-central Utah. *Journal of Vertebrate Paleontology* 28(4): 1089-1101. doi:10.1671/0272-4634-28.4.1089
 - `chure2010a`: Chure, D.; Britt, B. B.; Whitlock, J. A.; Wilson, J. A. (2010). First complete sauropod dinosaur skull from the Cretaceous of the Americas and the evolution of sauropod dentition. *Naturwissenschaften* 97(4): 379-391. doi:10.1007/s00114-010-0650-6
