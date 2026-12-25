@@ -11,15 +11,10 @@ locomotion: bipedal
 paleoenvironment:
   - fluvial
 diagnostic_features:
-  - Skull very low and elongated, with a skull length-to-height ratio of about
-    3.6 (vs. 2.1-2.5 in other tyrannosaurids)
-  - Nasals bearing well-developed separate crests about 1-1.5 cm high
-  - Second antorbital fenestra displaced anteriorly, reaching the level of the
-    anterior end of the 5th tooth
-  - "High tooth count: 16 maxillary teeth and 18 dentary teeth"
-  - Labial foramina arranged in two rows on the jaws
-  - Teeth narrow and oval in transverse section, slightly compressed at
-    mid-length
+  - Unique combination of a long, low skull and jaws; a series of distinct rough
+    bumps along the nasals; an elongate maxillary fenestra; a vertical,
+    cleft-like exit for the lacrimal canal; and a high tooth count, with 16 or
+    17 tooth sockets in the maxilla and 18 to 20 in the dentary.
 appearance:
   features:
     - nasal crest
@@ -69,6 +64,9 @@ species:
       weight_kg:
         min: 385
         max: 700
+    diagnostic_features:
+      - Six discrete bumps along the nasals (three in A. altai) (putative
+        autapomorphy).
     erected_in: kurzanov1976b
   - name: Alioramus altai
     etymology: Altai, in reference to the Altai mountain range, a prominent
@@ -98,13 +96,19 @@ species:
         min: 369
         max: 369
     diagnostic_features:
-      - Accessory pneumatic fenestra posterodorsal to the promaxillary fenestra
-      - Maxillary fenestra strongly elongate (length:depth ratio 1.9)
-      - Conical, dorsally projecting cornual process (horn) on the lacrimal
-      - Laterally projecting horn (hornlet) on the jugal
-      - 20 dentary alveoli (18 in A. remotus)
-      - Posterior margin of the iliac postacetabular process projects
-        posterodorsally
+      - Accessory pneumatic fenestra above and behind the promaxillary fenestra.
+      - Conical horn on the lacrimal that points upward.
+      - Horn on the jugal that points to the side.
+      - Thick ridge on the dorsal surface of the ectopterygoid.
+      - Dentary with 20 tooth sockets (18 in A. remotus).
+      - Thin epipophysis on the neural arch of the atlas that ends in a sharp
+        point.
+      - Pneumatic pocket on the anterior surface of the transverse processes of
+        the cervical vertebrae.
+      - Posterior margin of the postacetabular process of the ilium projects
+        upward and backward.
+      - Unique combination of a long anterior mylohyoid foramen on the splenial
+        and an external pneumatic foramen on the dorsal ribs.
     erected_in: brusatte2009b
     described_in: brusatte2012b
 references:

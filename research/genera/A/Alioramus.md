@@ -1,5 +1,24 @@
 # *Alioramus*
 
+## Which diagnoses do *Alioramus* and its two species carry?
+
+*2026-12-24*
+
+**Conclusion.** *A. altai* takes the diagnosis of Brusatte and colleagues (2012), with eight of its eleven characters as autapomorphies. No formal diagnosis of the genus can be used, because the only one was written for *A. remotus* alone, so the genus takes the five characters by which Brusatte and colleagues (2012) set both species apart. *A. remotus* takes the one character that they name as its autapomorphy, as a putative one. Governs `diagnostic_features` on the genus and both species of [*Alioramus*](../../../genera/A/Alioramus.yml).
+
+**Evidence.**
+- brusatte2012b, p. 183: the two species "share a combination of characters that distinguish them from all other tyrannosauroids".
+- brusatte2012b, p. 9: "A tyrannosauroid theropod possessing the following autapomorphies", of *A. altai*.
+- brusatte2012b, p. 28, on the six bumps of *A. remotus*: "regarded as an autapomorphy of that species". The paper (p. 184) also finds it unclear how they change with growth.
+- foster2021a, p. e1999251-23, on the mylohyoid foramen: "now known to be present in *Qianzhousaurus*, and is thus an alioramin synapomorphy".
+- kellermann2025a, p. 35, on the opening in the dorsal ribs: "Most tyrannosauroids such as *Alioramus*, *Eotyrannus*, *Murusraptor* and *Maip* exhibit this pneumatic opening".
+
+**Ruled out.**
+- *The elongate maxillary fenestra on* A. altai. Both species have it, so it is on the genus. Lü and colleagues (2014, p. 3) also report it in *Qianzhousaurus*.
+- *The diagnosis of Kurzanov (1976).* Currie and colleagues (2003) and Holtz (2004) question its characters of the braincase.
+
+**Open.** Whether the two species are distinct. Brusatte and colleagues (2012, p. 186) keep them apart provisionally, and Carr (2023) sinks *A. altai* into *A. remotus*.
+
 ## How is the *Alioramus remotus* locality spelled?
 
 *2026-10-10*
@@ -62,10 +81,18 @@
 
 ## References
 
+- `brusatte2012b`: Brusatte, S. L.; Carr, T. D.; Norell, M. A. (2012). The Osteology of Alioramus, A Gracile and Long-Snouted Tyrannosaurid (Dinosauria: Theropoda) from the Late Cretaceous of Mongolia. *Bulletin of the American Museum of Natural History* 366: 1-197. doi:10.1206/770.1
+- `foster2021a`: Foster, W.; Brusatte, S. L.; Carr, T. D.; Williamson, T. E.; Yi, L.; Lü, J. (2021). The cranial anatomy of the long-snouted tyrannosaurid dinosaur Qianzhousaurus sinensis from the Upper Cretaceous of China. *Journal of Vertebrate Paleontology* 41(4): e1999251. doi:10.1080/02724634.2021.1999251
+- `kellermann2025a`: Kellermann, M.; Cuesta, E.; Rauhut, O. W. M. (2025). Re-evaluation of the Bahariya Formation carcharodontosaurid (Dinosauria: Theropoda) and its implications for allosauroid phylogeny. *PLOS ONE* 20(1): e0311096. doi:10.1371/journal.pone.0311096
 - `benton2000c`: Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N. (2000). Mongolian place names and stratigraphic terms. In *The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)*, pp. xxii-xxviii. Cambridge University Press, Cambridge.
 - `kurzanov1976b`: Kurzanov, S. M. (1976). Noviy pozdnemelovoy karnozavr is Nogon-Tsava, Mongoliya [A new Late Cretaceous carnosaur from Nogon-Tsav, Mongolia]. *Paleontology and Biostratigraphy of Mongolia. The Joint Soviet-Mongolian Paleontological Expedition, Transactions* 3: 93-104.
-- `brusatte2012b`: Brusatte, S. L.; Carr, T. D.; Norell, M. A. (2012). The Osteology of Alioramus, A Gracile and Long-Snouted Tyrannosaurid (Dinosauria: Theropoda) from the Late Cretaceous of Mongolia. *Bulletin of the American Museum of Natural History* 366: 1-197. doi:10.1206/770.1
 - `brusatte2009b`: Brusatte, S. L.; Carr, T. D.; Erickson, G. M.; Bever, G. S.; Norell, M. A. (2009). A long-snouted, multihorned tyrannosaurid from the Late Cretaceous of Mongolia. *Proceedings of the National Academy of Sciences* 106(41): 17261-17266. doi:10.1073/pnas.0906911106
 - `barsbold1983a`: Barsbold, R. (1983). Khishchnye dinozavry mela Mongolii [Carnivorous dinosaurs from the Cretaceous of Mongolia]. *Trudy - Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya* 19: 5-119.
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `holtz2004b`: Holtz, T. R. (2004). Tyrannosauroidea. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 111-136. University of California Press, Berkeley.
+
+## Other references
+
+- `lü2014a`: Lü, J.; Yi, L.; Brusatte, S. L.; Yang, L.; Li, H.; Chen, L. (2014). A new clade of Asian Late Cretaceous long-snouted tyrannosaurids. *Nature Communications* 5(1). doi:10.1038/ncomms4788
+- `currie2003a`: Currie, P. J.; Hurum, J. H.; Sabath, K. (2003). Skull structure and evolution in tyrannosaurid dinosaurs. *Acta Palaeontologica Polonica* 48(2): 227-234.
+- `carr2023a`: Carr, T. D. (2023). A reappraisal of tyrannosauroid fossils from the Iren Dabasu Formation (Coniacian–Campanian), Inner Mongolia, People's Republic of China. *Journal of Vertebrate Paleontology* 42(5): e2199817. doi:10.1080/02724634.2023.2199817

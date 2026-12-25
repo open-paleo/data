@@ -1,5 +1,26 @@
 # *Allosaurus*
 
+## Which diagnoses do *Allosaurus* and its species carry?
+
+*2026-12-24*
+
+**Conclusion.** The genus and *A. fragilis* take the emended diagnoses of Malafaia and colleagues (2025), *A. jimmadseni* that of Chure and Loewen (2020) and *A. europaeus* that of Burigo and Mateus (2024). Only *A. europaeus* has autapomorphies. Governs `diagnostic_features` on the genus and all three species of [*Allosaurus*](../../../genera/A/Allosaurus.yml).
+
+**Evidence.**
+- malafaia2025a, p. 4 and p. 5: the two diagnoses, which mark no character.
+- malafaia2025a, p. 41: the plates of the maxilla are "shorter than the lateral wall". The diagnosis has "ventral wall", which is taken as a slip.
+- malafaia2025a, p. 46: the four characters of *A. fragilis* are "shared following autapomorphies" of several specimens, the holotype of *A. europaeus* among them.
+- chure2020a, p. 20: "distinguished from other basal tetanurans by the following unique combination of characters".
+- burigo2024a, pp. 47–48: four of the nine characters of *A. europaeus* are autapomorphic, and a fifth "may represent an autapomorphy".
+
+**Ruled out.**
+- *The four characters of* A. fragilis *as autapomorphies.* Malafaia and colleagues (2025) count *A. europaeus* in that species. The record keeps it apart, and its holotype has three of the four.
+- *The antarticular on* A. jimmadseni. The whole genus has it, so it is on the genus.
+- *The two characters of the braincase that Malafaia and colleagues (2025) add for* A. jimmadseni. They come from the phylogenetic analysis.
+- *Dropping characters of* A. europaeus. Malafaia and colleagues (2025) doubt some of them, as part of sinking the species.
+
+**Open.** Whether the characters of the genus hold for *A. anax*, which the record doesn't include. Malafaia and colleagues (2025) don't discuss it.
+
 ## Is *Allosaurus europaeus* a valid species?
 
 *2026-12-23*
@@ -91,11 +112,11 @@
 
 ## References
 
-- `mateus2006a`: Mateus, O.; Walen, A.; Antunes, M. T. (2006). The large theropod fauna of the Lourinhã Formation (Portugal) and its similarity to the Morrison Formation, with a description of a new species of Allosaurus. In *Paleontology and Geology of the Upper Jurassic Morrison Formation (Foster, J. R.; Lucas, S. G., eds.)*, pp. 123-129. *New Mexico Museum of Natural History and Science Bulletin* 36.
-- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
+- `malafaia2025a`: Malafaia, E.; Dantas, P.; Escaso, F.; Mocho, P.; Ortega, F. (2025). Cranial osteology of a new specimen of Allosaurus Marsh, 1877 (Theropoda: Allosauridae) from the Upper Jurassic of Portugal and a specimen-level phylogenetic analysis of Allosaurus. *Zoological Journal of the Linnean Society* 204(1): zlaf029. doi:10.1093/zoolinnean/zlaf029
 - `chure2020a`: Chure, D. J.; Loewen, M. A. (2020). Cranial anatomy of Allosaurus jimmadseni, a new species from the lower part of the Morrison Formation (Upper Jurassic) of Western North America. *PeerJ* 8: e7803. doi:10.7717/peerj.7803
 - `burigo2024a`: Burigo, A.; Mateus, O. (2024). Allosaurus europaeus (Theropoda: Allosauroidea) revisited and taxonomy of the genus. *Diversity* 17(1): 29. doi:10.3390/d17010029
-- `malafaia2025a`: Malafaia, E.; Dantas, P.; Escaso, F.; Mocho, P.; Ortega, F. (2025). Cranial osteology of a new specimen of Allosaurus Marsh, 1877 (Theropoda: Allosauridae) from the Upper Jurassic of Portugal and a specimen-level phylogenetic analysis of Allosaurus. *Zoological Journal of the Linnean Society* 204(1): zlaf029. doi:10.1093/zoolinnean/zlaf029
+- `mateus2006a`: Mateus, O.; Walen, A.; Antunes, M. T. (2006). The large theropod fauna of the Lourinhã Formation (Portugal) and its similarity to the Morrison Formation, with a description of a new species of Allosaurus. In *Paleontology and Geology of the Upper Jurassic Morrison Formation (Foster, J. R.; Lucas, S. G., eds.)*, pp. 123-129. *New Mexico Museum of Natural History and Science Bulletin* 36.
+- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `warner-cowgill2026a`: Warner-Cowgill, E.; Storrs, G. W.; Lamanna, M. C.; Loewen, M. A. (2026). New cranial material and interpretation of Torvosaurus (Theropoda, Megalosauridae) from the Upper Jurassic Morrison Formation of Colorado, USA. *Papers in Palaeontology* 12(6): e70132. doi:10.1002/spp2.70132
 - `mateus2017a`: Mateus, O.; Dinis, J.; Cunha, P. P. (2017). The Lourinhã Formation: the Upper Jurassic to lowermost Cretaceous of the Lusitanian Basin, Portugal - landscapes where dinosaurs walked. *Ciências da Terra - Earth Sciences Journal* 19(1): 75-97. doi:10.21695/cterra/esj.v19i1.355
 - `gilmore1920a`: Gilmore, C. W. (1920). Osteology of the carnivorous Dinosauria in the United States National Museum, with special reference to the genera Antrodemus (Allosaurus) and Ceratosaurus. *Bulletin of the United States National Museum* 110: 1-154. doi:10.5479/si.03629236.110.i

@@ -1,5 +1,20 @@
 # *Altispinax*
 
+## Are the tall spines an autapomorphy of *Altispinax*?
+
+*2026-12-24*
+
+**Conclusion.** Not by the diagnosis in use. Maisch (2016) marks none of its characters, so they form one combination entry. Governs `diagnostic_features` on [*Altispinax*](../../../genera/A/Altispinax.yml).
+
+**Evidence.**
+- maisch2016a, p. 216: "longest neural spines have at least 5 times the height of centrum and are distinctly constricted just dorsal to the neural arches".
+
+**Ruled out.**
+- *The height and robustness of the spines as autapomorphies.* Brusatte and colleagues (2008, p. 67) call them so in passing, and the later diagnosis doesn't.
+- *The contact between the tips of two spines.* Olshevsky (1991, p. 23) calls it diagnostic. Maisch (2016) leaves it out, and Molnar (2001, p. 345) finds that part of the spines likely pathological.
+
+**Open.** Nothing.
+
 ## Which synonym blocks are *Becklespinax* and *Acrocanthosaurus altispinax* placed under?
 
 *2026-12-07*
@@ -159,3 +174,8 @@
 - `tucker2022a`: Tucker, R. T.; Hyland, E. G.; Gates, T. A.; King, M. R.; Roberts, E. M.; Foley, E. K.; Berndt, D.; Hanta, R.; Khansubha, S.; Aswasereelert, W.; Zanno, L. E. (2022). Age, depositional history, and paleoclimatic setting of Early Cretaceous dinosaur assemblages from the Sao Khua Formation (Khorat Group), Thailand. *Palaeogeography, Palaeoclimatology, Palaeoecology* 601: 111107. doi:10.1016/j.palaeo.2022.111107
 - `morrison2026a`: Morrison, C.; Scherer, C. R.; Mannion, P.; Porro, L. B.; Clark, B.; Folkes, D. D.; Barrett, P. M. (2026). A new megaraptoran dinosaur from the Lower Cretaceous Wessex Formation, UK, and its implications for theropod evolution and biogeography. *Royal Society Open Science* 13(10): 260937. doi:10.1098/rsos.260937
 - `naish2003a`: Naish, D. (2003). A definitive allosauroid (Dinosauria; Theropoda) from the Lower Cretaceous of East Sussex. *Proceedings of the Geologists' Association* 114(4): 319-326. doi:10.1016/S0016-7878(03)80032-9
+
+## Other references
+
+- `brusatte2008a`: Brusatte, S. L.; Benson, R. B. J.; Hutt, S. (2008). The osteology of Neovenator salerii (Dinosauria: Theropoda) from the Wealden Group (Barremian) of the Isle of Wight. *Monographs of the Palaeontographical Society* 162(631): 1-166. doi:10.1080/25761900.2008.12452864
+- `molnar2001a`: Molnar, R. E. (2001). Theropod paleopathology: a literature survey. In *Mesozoic Vertebrate Life: New Research Inspired by the Paleontology of Philip J. Currie (Tanke, D. H.; Carpenter, K., eds.)*, pp. 337-363. Indiana University Press, Bloomington.

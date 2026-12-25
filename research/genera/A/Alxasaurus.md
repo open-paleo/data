@@ -1,5 +1,20 @@
 # *Alxasaurus*
 
+## Do the original characters still diagnose *Alxasaurus*?
+
+*2026-12-24*
+
+**Conclusion.** No. Zanno (2010) keeps the genus, rejects all seven characters of Russell and Dong (1993) as primitive for the group, and gives one autapomorphy, which is the only entry. Governs `diagnostic_features` on [*Alxasaurus*](../../../genera/A/Alxasaurus.yml).
+
+**Evidence.**
+- zanno2010a, p. 516, on the original diagnosis: "it is composed of plesiomorphies which, in light of recent discoveries, are no longer of use as differentiae".
+- zanno2010a, p. 516: "A single autapomorphic feature can be recognized on the type materials available for this study: cranial blade of proximal chevrons with profound lateral flare at region of bifurcation into articular facet".
+
+**Ruled out.**
+- *The diagnosis of Zhao and colleagues (2008).* It repeats six of the seven characters without a source.
+
+**Open.** A full diagnosis. Zanno (2010, p. 516) writes that it "must await the availability of the type materials".
+
 ## What is the Alxasaurus holotype's number?
 
 *2026-10-04*
@@ -18,8 +33,8 @@
 
 ## References
 
-- `russell1993b`: Russell, D. A.; Dong, Z. M. (1993). The affinities of a new theropod from the Alxa Desert, Inner Mongolia, People's Republic of China. *Canadian Journal of Earth Sciences* 30(10): 2107-2127. doi:10.1139/e93-183
 - `zanno2010a`: Zanno, L. E. (2010). A taxonomic and phylogenetic re-evaluation of Therizinosauria (Dinosauria: Maniraptora). *Journal of Systematic Palaeontology* 8(4): 503-543. doi:10.1080/14772019.2010.488045
+- `russell1993b`: Russell, D. A.; Dong, Z. M. (1993). The affinities of a new theropod from the Alxa Desert, Inner Mongolia, People's Republic of China. *Canadian Journal of Earth Sciences* 30(10): 2107-2127. doi:10.1139/e93-183
 - `zhao2008a`: Zhao, Q.; Xu, X.; Jia, C.; Dong, Z. (2008). Order Saurischia. In *The Chinese Fossil Reptiles and Their Kin (Li, J.; Wu, X.; Zhang, F., eds.)*, pp. 279-335. Science Press, Beijing.
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.
