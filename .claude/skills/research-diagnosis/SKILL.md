@@ -45,8 +45,8 @@ The coordinator can't ask the user anything. Where a step leaves something open 
 
 1. **List the cited papers.** From each record in `genera/`, take every `erected_in`, `described_in` and `references` key, and every key on an Evidence line about the diagnosis in its research file (`npm run research -- <record>`). Take the keys only. Don't pass anything from the record or its notes to a reader, and don't judge the record's current entries.
 2. **Write `subject.json`** for each genus.
-3. **Build the reading list** with `corpus find`, once with the binomials and once with the genus name. It shows which papers are worth reading and nothing else.
-   - **Full depth:** the naming paper of the genus and of each species, every `described_in`, and any paper known to emend or revise a diagnosis.
+3. **Build the reading list** with `corpus find`, once with the binomials, once with the genus name, and once with each species' epithet alone. Papers abbreviate a genus in ways a search on the full name misses, such as "*Ad. boulahfa*". It shows which papers are worth reading and nothing else.
+   - **Full depth:** the naming paper of the genus and of each species, every `described_in`, and any paper known to emend or revise a diagnosis. A review of a whole group can hold the latest diagnosis and print the name only a few times, so look for passages headed "Diagnosis" under the species' name.
    - **Tail depth:** every other cited paper that prints a name, and each paper outside the record, published after the latest known diagnosis, that prints a name beside a word such as "diagnosis" or "autapomorphy", or prints the names fifteen times or more. A field guide or encyclopedia is a reference work and never needs full depth. At most fifteen for a genus. Give the number left out in the digest.
    - Run `corpus supplements --keys` on the full list. A held supplement is read like a paper, under its own key. A diagnosis is sometimes printed only there.
    - A cited paper may be filed under a key ending in z, y or x. Run its DOI through `corpus lookup --doi` before listing it as not held.
@@ -62,8 +62,9 @@ The coordinator can't ask the user anything. Where a step leaves something open 
    - Read again at full depth every tail paper that prints a diagnosis, or that changes or rejects a character.
    - Read a paper that a statement cites for rejecting or emending a character. Run its reference entry through `corpus lookup --reference`.
    - Repeat until nothing new turns up.
-   - A full read replaces the tail read of the same paper, and can miss a statement the tail read found. Write the statement files before a second read, and keep any statement it drops in the digest.
-6. **Write the statement files:** `npm run diagnosis-statements -- <run-folder>`. After a second read, `index.md` lists the first one as "Not current, superseded"; that isn't a failure. In a long book, the page given can be the first place the words occur, so check it before citing it.
+   - A full read replaces the tail read of the same paper, and can miss a statement the tail read found. Before a second read, write the statement files and copy the folder to `statements-first-read/`, since writing them again removes the old ones. Keep any dropped statement in the digest.
+   - A paper that only reports a feature in another taxon, without mentioning the diagnosis, needs no second read. The readers don't return such passages at either depth. Read the paragraph instead (step 7).
+6. **Write the statement files:** `npm run diagnosis-statements -- <run-folder>`. After a second read, `index.md` lists the first one as "Not current, superseded"; that isn't a failure. The page given can be the first place the words occur, so check it before citing it.
 7. **Check what the readers can miss.** For the latest diagnosis at each rank:
    - Look at the page with `corpus page image`. Confirm the number of characters, and that each asterisk stands with the right one. A symbol can be lost in conversion, and the readers then report every character as "combination" without a warning. Put the marking you read from the page in the digest.
    - Read the paragraphs around it with `corpus quote check --context`: the sentence that explains the marking, and the remarks after the diagnosis.
