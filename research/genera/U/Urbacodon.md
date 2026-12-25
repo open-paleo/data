@@ -52,6 +52,20 @@
 
 **Open.** A diagnosis of *U. itemirensis* as a species. Averianov and Sues (2007) diagnosed the genus and its one species together; a reading of that paper for the species would settle which of its characters belong to *U. itemirensis*.
 
+## Which stages does *Urbacodon norelli* take from the Iren Dabasu Formation?
+
+*2026-12-25*
+
+**Conclusion.** Supersedes the stage list of the 2026-12-19 entry: Cenomanian to Maastrichtian, the full range of the [Iren Dabasu Formation](../../stratigraphy/i/iren-dabasu.md), with `resolution: unit`, since no source read dates the holotype's own horizon. Xing and colleagues (2012) find a middle to late Campanian age more likely for the formation as a whole, not for this locality. Governs `period` on [*Urbacodon norelli*](../../../genera/U/Urbacodon.yml).
+
+**Evidence.**
+- wang2024a, p. 108: "Type locality and horizon: Upper Cretaceous (Campanian) Iren Dabasu Formation, China-Soviet Union joint expedition locality [east to the Iren Nor (the present-day Erlian Salty Lake)], which is located approximately 25 km northeast of the city of Erenhot".
+
+**Ruled out.**
+- *Campanian.* Wang and colleagues (2024) give it for the formation, not for the holotype's horizon, citing Xing and colleagues (2012), who date the formation.
+
+**Open.** The age of the holotype's horizon.
+
 ## Which stages does *Urbacodon norelli* take?
 
 *2026-12-19*

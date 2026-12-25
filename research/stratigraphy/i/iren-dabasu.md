@@ -1,125 +1,152 @@
 # Iren Dabasu
 
-## What does Berkey and Morris (1927) say about the Iren Dabasu?
+## How old is the Iren Dabasu Formation?
 
-*2026-11-26*
+*2026-12-25*
 
-**Conclusion.** It describes the formation on the south side of the Iren Dabasu salt pan and relays W. D. Matthew's placement of it, tentatively and by personal communication, in the Lower Cretaceous. The placement is hedged and relayed, so it adds no Early Cretaceous to `period`. Governs the note on berkey1927a on [Iren Dabasu](../../../stratigraphy/i/iren-dabasu.yml).
-
-**Evidence.**
-- berkey1927a, p. 355: "The correlation of the dinosaur beds at Iren Dabasu must await a detailed study of the fauna. W. D. Matthew considers the fauna to be rather primitive, and holds that it is best to place the Iren Dabasu tentatively in the Lower Cretaceous (personal communication)."
-
-**Ruled out.**
-- *Early Cretaceous from Matthew.* A tentative placement relayed by personal communication.
-
-**Open.** Nothing.
-
-## What do the earlier datings that Van Itterbeeck and colleagues (2005) review for the Iren Dabasu rest on?
-
-*2026-11-23*
-
-**Conclusion.** Van Itterbeeck and colleagues (2005) list three datings before their own Campanian–Maastrichtian: a Lower Cretaceous age they attribute to Berkey and Morris (1927), a Cenomanian–Turonian age from the primitive hadrosaurs, and a Coniacian–Santonian–?Early Campanian age from derived theropods, citing Jerzykiewicz and Russell (1991) and Currie and Eberth (1993). The Lower Cretaceous is a relayed personal communication and adds no stage or period; the Coniacian–Santonian–?Early Campanian relays Currie and Eberth, already counted from their own words; the Cenomanian–Turonian stays ruled out as in the 2026-10-06 entry. Governs `period` and `stages` on [Iren Dabasu](../../../stratigraphy/i/iren-dabasu.yml).
+**Conclusion.** Cenomanian to Maastrichtian, all six stages of the Late Cretaceous, with a `dispute` over both limits. Three groups of claims date the dinosaur beds at Iren Nor, and no group is superseded. The first is early Late Cretaceous: Godefroit and colleagues (1998) conclude from their own study of *Bactrosaurus* that the formation is early Late Cretaceous, mark that age as the one they favor in a chart, and write that a Cenomanian age closes a gap in hadrosaur history; Choi and colleagues (2026) give "greater weight" to a Cenomanian–Turonian age, from dated formations elsewhere that hold the same giant eggs and giant oviraptorosaurs, which counts because the authors themselves give this unit an age from the other units' ages. The second runs from the Turonian to the Santonian, from vertebrates shared with the Bissekty and upper Bayanshiree formations: Nessov (1995, 1997), early Turonian to Coniacian; Currie and Eberth (1993), "younger than Cenomanian" and "early Senonian"; Norman and Kurzanov (1997) and Hu and colleagues (2001), Coniacian–Santonian; Averianov and Sues (2012), "likely Santonian". The third is Campanian–Maastrichtian, from charophytes and ostracods: Van Itterbeeck and colleagues (2005); Xing and colleagues (2012), who find the middle to late Campanian more likely; Yao and colleagues (2022), who accept it provisionally. Morris (1936) drew the formation at about the Campanian in a chart, tentatively. Every stage has a claim of its own, so none is there only to fill a gap. The rejections run both ways and are the dispute: Godefroit and colleagues question the correlation Currie and Eberth rely on; Van Itterbeeck and colleagues call the vertebrate ages "into question"; Averianov and Sues put the microfossil match with the Nemegt down to environment "rather than similarity in age"; Yao and colleagues answer that the Bayanshiree is fluvial too and lacks those species; Averianov and colleagues (2022) and Choi and colleagues argue for older ages again, and Choi and colleagues accept "the burden of proof" for the microfossils. Two ages are superseded and add nothing. Rozhdestvensky's (1966) Cenomanian is rejected by name by Nessov (1995, 1997); the stage stays on Godefroit and colleagues. The Lower Cretaceous that Berkey and Morris (1927) relay from W. D. Matthew is rejected by Gilmore (1933) after a study of all the specimens. The detrital zircon age of Guo and colleagues (2017), 95.8 ± 6.2 Ma, is a maximum: a limit, which adds no stage and removes none. The "post-late Campanian" of Bonnetti and colleagues (2014), from pollen in drill cores, changes nothing whether it is read as a limit or as a claim for the Maastrichtian. Governs `period`, `stages` and `dispute` on [Iren Dabasu](../../../stratigraphy/i/iren-dabasu.yml).
 
 **Evidence.**
-- vanitterbeeck2005b, p. 702: "Berkey and Morris (1927) proposed a Lower Cretaceous age for the Iren Dabasu Formation based on the occurrence of the ornithopod dinosaur Iguanodon".
-- berkey1927a, p. 355: "The fauna includes iguanodonts of several sizes"; "W. D. Matthew considers the fauna to be rather primitive, and holds that it is best to place the Iren Dabasu tentatively in the Lower Cretaceous (personal communication)".
-- vanitterbeeck2005b, p. 704: "an early Late Cretaceous age (Cenomanian–Turonian) based on the primitive nature of the hadrosaurs"; "based on the occurrence of derived theropods (Jerzykiewicz and Russell, 1991; Currie and Eberth, 1993), the age is considered to be mid to late Late Cretaceous (Coniacian–Santonian–?Early Campanian)".
+- godefroit1998a, p. 7: "Finally, we stress that the conclusions of the present morphologic and cladistic study of *Bactrosaurus johnsoni* are more compatible with an early Late Cretaceous age for the Iren Dabasu Formation than with a late Turonian – early Campanian age." "On the other hand, a Cenomanian age for the Iren Dabasu Formation fills in this gap."
+- godefroit1998a, p. 6, caption of Fig. 4: "*Bactrosaurus*: full line indicates age of Iren Dabasu Formation favoured in the present paper, dashed line indicates age proposed by JERZYKIEWICZ & RUSSELL (1991), dotted line indicates age proposed by CURRIE & EBERTH (1993)". The full line is drawn at the Cenomanian, as the reader of the figure describes it.
+- godefroit1998a, p. 7: "We are not opposed to a late Turonian, Coniacian-Santonian age for the upper part of the Bayn Shire Formation, however, we question whether the correlation with the Iren Dabasu Formation is well proved."
+- choi2026a, p. 19 of the file: "In this study, we attribute greater weight to an early Late Cretaceous (Cenomanian–Turonian) age for the Iren Dabasu Formation, based on recent radiometric dating of Macroelongatoolithus-bearing basins."
+- choi2026a, p. 20 of the file: "the more parsimonious interpretation is that Gigantoraptor (and the Iren Dabasu Formation) is similarly Cenomanian– Turonian in age". "Admittedly, our interpretation carries the burden of proof to explain why the Iren Dabasu Formation yields charophyte and ostracod fossils that correlate with the Campanian–Maastrichtian Nemegt Formation in Mongolia".
+- hao2026a, p. 7: "recent studies strongly support a Cenomanian–Turonian age for the fossils of the Iren Dabasu Formation", citing Choi and colleagues.
+- rozhdestvensky1966a, pp. 565–566: "it must probably be dated to the very beginning of the Upper Cretaceous, that is, to the Cenomanian", of *Bactrosaurus johnsoni* from Iren Nor.
+- nessov1995a, p. 62 of the file: the fauna from Iren Dabasu and Iren Nor "are dated as early Turonian - Coniacian". p. 63 of the file: "the hadrosaurids from Iren Dabasu cannot be dated as Cenomanian (Rozhdestvensky, 1966)."
+- nessov1997a, p. 19 of the file: the formation "следует датировать не сеноманом (Gilmore, 1933; Рождественский, 1966; Rozhdestvensky, 1977) и не кампаном (Currie, Eberth, 1993), а туроном-коньяком" [should be dated neither to the Cenomanian nor to the Campanian, but to the Turonian–Coniacian].
+- currie1993d, p. 140: "Thus, we conclude that the Iren Dabasu Formation at Iren Nor is younger than Cenomanian and is best considered early Senonian in age. Preliminary data suggest that it may ultimately prove to be as young as Campanian." Abstract, p. 127: "the generally accepted Cenomanian designation may be too old".
+- currie1993d, p. 5 of the file: "most palaeontologists working on dinosaurs (Weishampel & Horner, 1986; Smith & Galton, 1990) have accepted the assignment of these beds to the Cenomanian as being reasonable".
+- weishampel1986a, p. 2 of the file: "?Cenomanian, Rozhdestvenskii, 1966". smith1990a, p. 2 of the file: "The Iren Dabasu Formation (Cenomanian (?): Weishampel and Horner, 1986)".
+- norman1997a, p. 197: "The Iren Nor locality has been dated as Early Senonian (Coniacian–Santonian) on the basis of faunal comparisons across China and Mongolian localities".
+- hu2001a, p. 112: the formation "应归入科尼亚克—桑顿阶" [should be assigned to the Coniacian–Santonian], as level with the Jiangjunding Formation of Shandong.
+- averianov2012a, p. 1 of the file: the fauna "is likely Santonian in age". p. 476: the similarities with the Nemegt in charophytes and ostracods "probably reflect fluvial depositional settings and mesic climatic conditions (Jerzykiewicz & Russell, 1991) rather than similarity in age"; the turtle *Khunnuchelys* "also suggests a pre-Campanian age for this assemblage".
+- averianov2022c, p. 30: "Более вероятно, что формация Ирэн-Дабасу древнее и коррелируется с баинширэинской свитой Монголии" [It is more likely that the Iren Dabasu Formation is older and correlates with the Bayanshiree Formation of Mongolia].
+- vanitterbeeck2005b, p. 714: "The stratigraphical ranges of the charophyte and ostracod taxa limit the age to the Campanian–Maastrichtian interval." "Based on the good correlation with the Nemegt Formation of the Gobi Basin in Mongolia, the age of the Iren Dabasu Formation can probably be refined to the latest Campanian–Early Maastrichtian." "In conclusion, the age of the Iren Dabasu Formation can be estimated as Campanian–Maastrichtian, confirming the opinion of Chinese scientists (Table 2) and calling into question the earlier age estimations based on vertebrate evidence (Jerzykiewicz and Russell, 1991; Currie and Eberth, 1993; Godefroit et al., 1998)."
+- xing2012d, p. 38: "因此，二连达巴苏组的时代属于中晚坎帕期的可能性较大。" [Therefore, it is more likely that the age of the Iren Dabasu Formation is middle to late Campanian.]
+- yao2022b, p. 11: "the Erlian Formation provisionally regarded, based on currently available data, as Campanian-Maastrichtian". "The conflict between vertebrate and non-vertebrate lines of biostratigraphic evidence regarding the age of the Erlian Formation is stark, and remains unresolved." "Accordingly, the overall vertebrate signal from the Erlian Formation indicates that this unit is of middle–late Turonian age."
+- yao2022b, p. 11: "the Bayn Shire Formation is also a fluvial deposit (Currie and Eberth, 1993) and lacks the distinctive charophyte and ostracod species that link the Erlian Formation to the Nemegt Formation".
+- morris1936a, p. 1513: "The Iren Dabasu is tentatively placed in the same portion of the column as the Wangshih, it being recognized that they are comparable, but not strictly correlated". Plate 1 draws it at about the Campanian, as the reader of the figure describes it.
+- bonnetti2014a, p. 190: "we propose a post-late Campanian age which is consistent with ages proposed in Van Itterbeeck (2005, 2007)".
+- guo2017a, accepted manuscript, p. 14: "yields a maximum depositional age of 95.8 ± 6.2 Ma (mean of two youngest ages: 95 ± 4 Ma and 97 ± 5 Ma)". p. 2: "post-early Cenomanian".
+- berkey1927a, p. 355: "W. D. Matthew considers the fauna to be rather primitive, and holds that it is best to place the Iren Dabasu tentatively in the Lower Cretaceous (personal communication)." p. 371: a table row gives "Lower Cretaceous" for the Iren Dabasu.
+- gilmore1933a, p. 24: "It was regarded by them in the original and subsequent publications as belonging to the Lower Cretaceous." "In my judgment they represent the same stage of development as found in the Upper Cretaceous Dinosauria of North America, and this evidence is in accord with the faunal assemblage as indicating the Upper Cretaceous age of the Iren Dabasu formation, to which it should be assigned."
+- russell1972a, p. 375: "early Cretaceous *Archaeornithomimus*". smith1990a, p. 256: "Type Occurrence - Upper 10m of the Iren Dabasu Formation (Upper Cretaceous".
 - jerzykiewicz1991a, p. 355: the vertebrates of the Bayn Shire recall "the vertebrate assemblage of the Iren Dabasu Formation in China".
-- vanitterbeeck2005b, p. 714: "The stratigraphical ranges of the charophyte and ostracod taxa limit the age to the Campanian–Maastrichtian interval"; "the age of the Iren Dabasu Formation can be estimated as Campanian–Maastrichtian".
+- sues2009a, p. 2553: "The age of the Iren Dabasu Formation is still poorly constrained." "More recently, a Campanian age for this formation has been commonly cited based on an incorrect reference to Currie & Eberth (1993)."
+- chen1983a, Fig. 5, p. 14 of the file: the Erenhot row prints "Erendabusu Fm" under the Maastrichtian, as the reader of the figure describes it.
+- zanno2010a, p. 516: "Iren Dabasu Formation, Late Cretaceous (Campanian-Maastrichtian; von Itterbeeck *et al.* 2005)". pittman2020c, p. 40: "Erlian (Iren Dabasu) Formation", Campanian-Maastrichtian, citing Van Itterbeeck and colleagues (2005) and Bonnetti and colleagues (2014). tsogtbaatar2019a, p. 40 of the file: "?latest Campanian-early Maasstrichtian".
 
 **Ruled out.**
-- *A Lower Cretaceous age, after Berkey and Morris (1927).* Berkey and Morris do not determine it themselves: they report W. D. Matthew's tentative placement, by personal communication, of a fauna he thought "rather primitive", and say the correlation "must await a detailed study of the fauna". The basis they give is "iguanodonts of several sizes", not the genus *Iguanodon* that Van Itterbeeck and colleagues name. A personal communication adds no stage or period, and every other work cited on the unit places the formation in the Late Cretaceous.
-- *Coniacian–Santonian–?Early Campanian as a reading of its own.* It is Van Itterbeeck and colleagues' summary of the vertebrate-based dating. Currie and Eberth (1993) are counted from their own words ("early Senonian", possibly "as young as Campanian"); the passage of Jerzykiewicz and Russell (1991) that names the Iren Dabasu, read for this entry, compares its vertebrates with the Bayn Shire's and gives it no stage.
+- *Coniacian to Maastrichtian, without the Cenomanian and Turonian.* It rested on Currie and Eberth (1993) overturning the Cenomanian. The two papers they name for that age, Weishampel and Horner (1986) and Smith and Galton (1990), relay it with a query, and a work that rejects an age in the literature names only the works it cites. Godefroit and colleagues (1998) claim the Cenomanian afterwards and argue against Currie and Eberth's correlation, and Nessov (1995) claims the Turonian.
+- *Campanian–Maastrichtian alone.* Van Itterbeeck and colleagues (2005) call the vertebrate ages into question without stating that they are wrong, and Yao and colleagues (2022) call the conflict "unresolved" and accept the microfossil age only provisionally.
+- *Cenomanian–Turonian alone.* Choi and colleagues (2026) accept "the burden of proof" for the microfossils and do not re-examine them.
+- *Campanian as the one stage both sides allow.* An intersection that no paper read publishes; it would settle the dispute by choosing.
+- *Campanian as Currie and Eberth's result.* Brochu (2003) writes that "more recent work indicates a Campanian age for the Iren Dabasu beds" (brochu2003a, p. 2). Their Campanian is a possibility ("may ultimately prove"), and Sues and Averianov (2009) call the citation incorrect.
+- *Coniacian–Campanian.* Carr (2023) gives "Coniacian–Campanian, or 89.8–83.6 million years in age (Gilmore, 1933; Currie and Eberth, 1993)" (carr2023a, p. 1). It is relayed, and its figures span the Coniacian and Santonian only (our reading).
+- *Late Turonian to early Campanian, after Jerzykiewicz and Russell (1991).* Godefroit and colleagues, Van Itterbeeck and colleagues and others credit them with it. The paper compares the formation's vertebrates with the Bayn Shire's and prints no age for the formation, so the relayed age does not count.
+- *Middle to late Turonian from Yao and colleagues (2022).* They state it as what the vertebrates alone indicate and then conclude otherwise; the conclusion is followed.
+- *Cenomanian–Turonian from Hao and Xu (2026) as a claim of its own.* It is relayed from Choi and colleagues.
+- *A conversion of "early Senonian".* The Coniacian and Santonian come from papers that name them, so no conversion changes the result.
+- *An Early Cretaceous epoch.* Berkey and Morris (1927) relay Matthew's tentative placing, by personal communication, and repeat it in a table; Gilmore (1933) rejects it. Russell (1972) writes of "early Cretaceous *Archaeornithomimus*" without naming the formation, an age for a taxon; Smith and Galton (1990) restudied the bones and give the formation as Upper Cretaceous.
+- *A floor or a dispute from the zircons.* The age is a maximum from two grains in one sandstone. Its error spans the Cenomanian and reaches the Albian and the Turonian, so it conflicts with no claim.
+- *The Maastrichtian of Chen (1983).* A chart in a survey of China that describes nothing from the formation; the stage has claims of its own.
 
-**Open.** Nothing.
+**Open.** Which group of claims holds. Zanno (2010) reports that the formation's dates "have not yet been firmly established" (zanno2010a, p. 531). Whether the drill cores of Bonnetti and colleagues and the zircon sample of Guo and colleagues come from the formation as restricted, or from the red and yellow beds above. Van Itterbeeck and colleagues (2007), cited by Bonnetti and colleagues for pollen like theirs, was not read and could add a claim for the Maastrichtian. Averianov (2002), credited by Sues and Averianov (2009) with a Turonian–Coniacian age, was not read.
 
-## Is "Erlian" another name for the Iren Dabasu?
+## What is the Iren Dabasu Formation, and which rocks does the record cover?
 
-*2026-10-14*
+*2026-12-25*
 
-**Conclusion.** Yes: "Erlian Formation" is the name the Chinese literature gives this formation, printed beside "Iren Dabasu" as its equivalent, and not only the name of the basin and the city. "Elian" and "Erliandabusu" are spellings or romanizations of the two names, not further variants. Governs `variants: [Erlian]` on [Iren Dabasu](../../../stratigraphy/i/iren-dabasu.yml).
+**Conclusion.** The record covers the formation as Berkey and Morris (1927) restricted it: the Cretaceous sandstones below the unconformity at the Iren Dabasu salt lake (Iren Nor), northeast of Erenhot in the Erlian Basin. Granger and Berkey (1922) named it for about 150 feet of beds, 60 feet of dinosaur beds and 90 feet of "upper barren members". Berkey and Morris (1924) already describe a gap between the Iren Dabasu and the barren beds, and in 1927 they remove those beds as Eocene. The Bureau of Geology and Mineral Resources of Nei Mongol (1991) calls the unit the Erlian Formation and places the red and yellow beds above the sandstones in the Cretaceous with them. Yao and colleagues (2022) credit the bureau with the new name and still limit the formation to Granger and Berkey's lower beds, and the papers on its dinosaurs do the same, so the record keeps the restriction. Ages printed for the red and yellow beds, and for rocks called Erlian outside the Erlian Basin, are not counted. "Erlian" is the name the Chinese literature gives the formation; "Erendabusu" is another romanization, and Lucas and Estep (1998) print "Iren Nor" as a name of the formation. The lithology follows Van Itterbeeck and colleagues (2005) and Yao and colleagues (2022). Governs `variants`, `lithology` and `narrative` on [Iren Dabasu](../../../stratigraphy/i/iren-dabasu.yml).
 
 **Evidence.**
-- bonnetti2014a, p. 179: "the late Cretaceous Erlian (Erendabusu or Irendabasu) Formation (K2e)".
-- pittman2020c: "the Campanian-Maastrichtian Erlian (Iren Dabasu) Formation of Nei Mongol".
+- granger1922a, p. 4: "We therefore propose the term IREN DABASU FORMATION for these beds." p. 2: "a total thickness of about 150 feet of nearly horizontal strata is judged to be of this age". p. 5, table: "Upper barren members, chiefly clays, marls and fine sands", 90 feet, and "Lower or Dinosaur beds, chiefly sands and sandstones", 60 feet.
+- berkey1924a, p. 120: "(2) Cretaceous-Eocene, between the Iren Dabasu and the "barren beds" (Arshanto?)".
+- berkey1927a, p. 204: "The next overlying beds were at first believed to belong to the Iren Dabasu formation, but they are now known to belong to a different age and to overlie that formation unconformably." p. 211: "It is evident, therefore, that the Iren Dabasu formation, as revised, does not include quite as much as indicated in the original description (Granger and Berkey, 1922), and properly applies only to the Cretaceous sandstone beds below the unconformity."
+- neimongol1991a, p. 281: "而剖面中、上部的红层和黄层被伯基等划为"第三系杂色层"（阿山头组？）。" [The red beds and yellow beds in the middle and upper parts of the section were assigned by Berkey and others to the "Tertiary variegated beds" (Arshanto Formation?).] "红层和黄层均应与白层一起归入白垩系" [both the red beds and the yellow beds should be assigned to the Cretaceous together with the white beds].
+- yao2022b, p. 1: "The Erlian Formation (formerly Iren Dabasu Formation, renamed by the Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region (1991))". p. 9: "The "Lower or Dinosaur beds" are now considered to represent the entirety of the Erlian Formation, as Granger and Berkey's (1922) supposedly Cretaceous "Upper barren members" were recognized by Berkey and Morris (1927) and later authors as being Cenozoic in age."
+- currie1993d, p. 5 of the file: "Granger & Berkey (1922) included the Eocene beds in the Iren Dabasu".
+- bonnetti2014a, p. 179: "the late Cretaceous Erlian (Erendabusu or Irendabasu) Formation (K2e)". chen1983a, Fig. 5, p. 14 of the file: "Erendabusu Fm", as the reader of the figure describes it.
+- lucas1998a, p. 10: "The classic Iren Dabasu (=Iren Nor, =Erlien Dabasu) Formation of Nei Mongol".
+- pittman2020c, p. 40: "Erlian (Iren Dabasu) Formation". guo2017a, accepted manuscript, p. 6: "also referred to as Iren Dabasu Formation".
 - zhang2001a and xu2002c: Chinese titles "二连组" [Erlian Formation], English titles "Iren Dabasu Formation".
 - xi2021a, p. 382: "二连组(有些文献中称之为二连达布苏组)" [the Erlian Formation (called the Erlian Dabusu Formation in some literature)].
+- vanitterbeeck2005b, p. 704, Table 1: "Rather coarse, light grey sandstones consisting of angular grains of quartz"; "Thinly bedded clay- and siltstones, reddish, buff or slightly yellowish in colour". p. 702: the formation "crops out around the Iren Nor salt lake".
+- yao2022b, p. 1: "is composed of continental fluvial sediments including coarse-grained conglomerates and sands, fine-grained sand-, silt- and claystones, and paleosols".
 
 **Ruled out.**
-- *"Elian" and "Erliandabusu" as variants.* They spell the same names.
+- *The bureau's wider Erlian Formation as the unit of the record.* The red and yellow beds are barren of dinosaurs, Berkey and Morris (1927) and Yao and colleagues (2022) leave them out, and the ages read for the formation concern the sandstones at Iren Nor.
+- *"Erlian" as the only variant.* "Erendabusu" is another romanization, printed as the formation's name by Bonnetti and colleagues (2014) and Chen (1983), and "Iren Nor" is printed as a formation name by Lucas and Estep (1998).
+- *"Elian" as a variant.* A misspelling of Erlian.
+- *"Irendabasu" as a variant.* It closes up the record's own name.
+- *The lithology "conglomerate and sandstone in the lower part, siltstone and mudstone above".* It follows the description by Guo and colleagues (2017) of the Erlian Formation across the basin, whose fine upper part may be the red and yellow beds.
 
-**Open.** A second use of the name: Xi and colleagues (2021) write that "青元岗组即内蒙古自治区地矿部门所建立的二连组" [the Qingyuangang Formation is the Erlian Formation established by the Inner Mongolia geology authorities], in the Hailar Basin. The registry has no Qingyuangang entry; one would collide with this variant.
+**Open.** Whether "Erlien Dabasu", printed by Lucas and Estep (1998), and "Erlian Dabusu", the reading of 二连达布苏 that Xi and colleagues (2021) report, belong in `variants`; no paper read prints the second in Latin letters as a formation name. A second use of the name: Xi and colleagues (2021) write that "青元岗组即内蒙古自治区地矿部门所建立的二连组" [the Qingyuangang Formation is the Erlian Formation established by the Inner Mongolia geology authorities], in the Hailar Basin. The registry has no Qingyuangang entry; one would collide with this variant. The fossils from the yellow beds on which the bureau relies were not traced to a publication.
 
 ## Which stages do the Iren Dabasu species take?
 
-*2026-10-06*
+*2026-12-25*
 
-**Conclusion.** The formation's full range, Coniacian to Maastrichtian. No source read dates any holotype's own quarry or horizon, so under the rule that a taxon with no statement about its horizon takes its unit's range, every Iren Dabasu species takes the unit's stages. Governs `stage: [Coniacian, Santonian, Campanian, Maastrichtian]` on [*Alectrosaurus olseni*](../../../genera/A/Alectrosaurus.yml), [*Archaeornithomimus asiaticus*](../../../genera/A/Archaeornithomimus.yml), [*Bactrosaurus johnsoni*](../../../genera/B/Bactrosaurus.yml), [*Erliansaurus bellamanus*](../../../genera/E/Erliansaurus.yml), [*Gigantoraptor erlianensis*](../../../genera/G/Gigantoraptor.yml), [*Gilmoreosaurus mongoliensis*](../../../genera/G/Gilmoreosaurus.yml), [*Neimongosaurus yangi*](../../../genera/N/Neimongosaurus.yml) and [*Sonidosaurus saihangaobiensis*](../../../genera/S/Sonidosaurus.yml). Supersedes the 2026-09-30 entry's `stage: [Campanian]` for the species, and the sentence of the earlier 2026-10-06 entry that kept it.
+**Conclusion.** The formation's full range, Cenomanian to Maastrichtian. No source read dates any holotype's own quarry or horizon, so under the rule that a taxon with no statement about its horizon takes its unit's range, every Iren Dabasu species takes the unit's stages. Governs `stage: [Cenomanian, Turonian, Coniacian, Santonian, Campanian, Maastrichtian]` on [*Alectrosaurus olseni*](../../../genera/A/Alectrosaurus.yml), [*Archaeornithomimus asiaticus*](../../../genera/A/Archaeornithomimus.yml), [*Bactrosaurus johnsoni*](../../../genera/B/Bactrosaurus.yml), [*Erliansaurus bellamanus*](../../../genera/E/Erliansaurus.yml), [*Gigantoraptor erlianensis*](../../../genera/G/Gigantoraptor.yml), [*Gilmoreosaurus mongoliensis*](../../../genera/G/Gilmoreosaurus.yml), [*Neimongosaurus yangi*](../../../genera/N/Neimongosaurus.yml) and [*Sonidosaurus saihangaobiensis*](../../../genera/S/Sonidosaurus.yml).
 
 **Evidence.**
 - gilmore1933a, pp. 35, 50: *Alectrosaurus* and *Bactrosaurus* "HORIZON.—Iren Dabasu formation, Upper Cretaceous", with no age for their quarries.
 - xu2002c, p. 230; zhang2001a, p. 284; xu2007b, p. 844; xu2006c, p. 20: *Erliansaurus*, *Neimongosaurus*, *Gigantoraptor* and *Sonidosaurus* in the formation, "Senonian", after Currie and Eberth (1993). Xu and colleagues (2006) place the *Sonidosaurus* beds "slightly lower than the therizinosauroid-fossil-bearing beds", a relative position without an age.
 - smith1990a, p. 256: *Archaeornithomimus* from the "Upper 10m of the Iren Dabasu Formation", dated only as the formation; prieto-márquez2010b, p. 3: *Gilmoreosaurus* from AMNH quarries 145 and 149, with the formation's published ages surveyed, not chosen.
-- guo2017a, accepted manuscript, p. 15: a detrital-zircon maximum depositional age of 95.8 ± 6.2 Ma for one sandstone of the formation, not tied to any fossil site.
+- choi2026a, p. 20 of the file: "the more parsimonious interpretation is that Gigantoraptor (and the Iren Dabasu Formation) is similarly Cenomanian– Turonian in age".
 
 **Ruled out.**
-- *Campanian as the stage both datings allow.* An intersection of the two live readings that no source publishes; it would settle the dispute by choosing, which the horizon rule does not allow.
-- *A Cenomanian floor from the zircons.* Guo and colleagues' age is a maximum from two grains and makes the formation "post-early Cenomanian"; every reading the unit carries already lies above it, and Currie and Eberth's (1993) "younger than Cenomanian" stands.
+- *Campanian as the stage the datings allow.* An intersection that no paper read publishes; it would settle the dispute by choosing, which the horizon rule does not allow.
+- *Cenomanian–Turonian for* Gigantoraptor erlianensis *alone.* Choi and colleagues (2026) give it to the animal and the formation together, from eggs dated in other formations. It is their age for the formation, which the unit's dispute carries, and not a date for the holotype's bed.
 
-**Open.** Which reading holds, as before.
-
-## Which stages does the Iren Dabasu Formation span?
-
-*2026-10-06*
-
-**Conclusion.** Coniacian to Maastrichtian, the union of the two live datings, with the disagreement between them recorded as a dispute. Governs `stages: [Coniacian, Santonian, Campanian, Maastrichtian]` and `dispute` on [Iren Dabasu](../../../stratigraphy/i/iren-dabasu.yml). The 2026-09-30 entry's `stage: [Campanian]` for the formation's species stands.
-
-**Evidence.**
-- currie1993d, p. 140: "younger than Cenomanian and is best considered early Senonian in age. Preliminary data suggest that it may ultimately prove to be as young as Campanian".
-- vanitterbeeck2005b, p. 714: "the age of the Iren Dabasu Formation can probably be refined to the latest Campanian–Early Maastrichtian", from charophytes and ostracods.
-
-**Ruled out.**
-- *Cenomanian and Turonian.* The early Late Cretaceous reading rested on primitive hadrosaurs; Currie and Eberth (1993) overturn it, and the later microfossil dating is younger still.
-- *Campanian–Maastrichtian alone.* Van Itterbeeck and colleagues write that the microfossil age calls the vertebrate-based estimates into question, but neither they nor a later source states that Currie and Eberth's reading is superseded.
-
-**Open.** Which reading holds. Zanno (2010) reports that the formation's dates "have not yet been firmly established" (zanno2010a, p. 531).
-
-## What is the age of the Iren Dabasu Formation?
-
-*2026-09-30*
-
-**Conclusion.** Campanian is the only stage both primary datings allow: post-Cenomanian ("early Senonian", possibly Campanian) from vertebrates, and latest Campanian–early Maastrichtian from microfossils. Governs `stage: [Campanian]` on the Iren Dabasu species, such as [*Alectrosaurus olseni*](../../../genera/A/Alectrosaurus.yml), [*Bactrosaurus johnsoni*](../../../genera/B/Bactrosaurus.yml) and [*Gigantoraptor erlianensis*](../../../genera/G/Gigantoraptor.yml). The formation's own range remains disputed.
-
-**Evidence.**
-- currie1993d, p. 140: "younger than Cenomanian and is best considered early Senonian in age. Preliminary data suggest that it may ultimately prove to be as young as Campanian"; abstract, p. 127: "the generally accepted Cenomanian designation may be too old".
-- vanitterbeeck2005b, p. 714: "the age of the Iren Dabasu Formation can probably be refined to the latest Campanian–Early Maastrichtian", from charophytes and ostracods; the narrower range rests on correlation with the Nemegt.
-- bonnetti2014a, p. 190: "we propose a post-late Campanian age which is consistent with ages proposed in Van Itterbeeck (2005, 2007)", from palynology of Erlian Formation drill cores, not the Iren Nor outcrops.
-
-**Ruled out.**
-- *Cenomanian.* The pre-1993 view that Currie and Eberth (1993) overturned. Jones (2026) still gives "Late Cretaceous, Cenomanian" for *Erliansaurus* in a specimen table (jones2026c, p. 505), while giving Campanian or Maastrichtian for the other Iren Dabasu taxa.
-- *Campanian as Currie and Eberth's result.* Brochu (2003) writes that "more recent work indicates a Campanian age for the Iren Dabasu beds … (Eberth and Currie, 1993)" (brochu2003a, p. 2). Currie and Eberth say only that it "may ultimately prove to be as young as Campanian".
-- *Coniacian–Campanian.* Carr (2023) gives "Coniacian–Campanian, or 89.8–83.6 million years in age (Gilmore, 1933; Currie and Eberth, 1993)" (carr2023a, p. 1). The figures span Coniacian–Santonian, since 83.6 Ma is the base of the Campanian (our reading).
-
-**Open.** The formation's full range. Zanno (2010) reports micropaleontology giving Campanian–Maastrichtian and macrovertebrates giving "Cenomanian-early Campanian"; these were not re-examined for this note.
+**Open.** Which group of claims about the formation's age holds. Whether the beds at Saihangaobi, which yielded *Erliansaurus*, *Neimongosaurus*, *Gigantoraptor* and *Sonidosaurus*, are the same age as the beds at Iren Nor that the age claims concern.
 
 ## References
 
-- `berkey1927a`: Berkey, C. P.; Morris, F. K. (1927). Geology of Mongolia. *Natural History of Central Asia* II: i-xxxi, 1-475. American Museum of Natural History, New York.
+- `godefroit1998a`: Godefroit, P.; Dong, Z. M.; Bultynck, P.; Li, H.; Feng, L. (1998). New Bactrosaurus (Dinosauria: Hadrosauroidea) material from Iren Dabasu (Inner Mongolia, P. R. China). *Bulletin de l'Institut Royal des Sciences Naturelles de Belgique, Sciences de la Terre* 68(supp.): 3-70.
+- `choi2026a`: Choi, S.; Paik, I.; Kim, H.; Kim, Y.; Zhang, S.; Park, Y.; Lee, S. (2026). Preservation and palaeobiogeography of dinosaur eggs from the Dadaepo Formation (Upper Cretaceous: Cenomanian), Korea. *Papers in Palaeontology* 12(3): e70084. doi:10.1002/spp2.70084
+- `hao2026a`: Hao, M. Z.; Xu, X. (2026). A new Caenagnathasia specimen from the Upper Cretaceous Iren Dabasu Formation of Erenhot, Nei Mongol, China. *Vertebrata PalAsiatica*. doi:10.19615/j.cnki.2096-9899.261112
+- `rozhdestvensky1966a`: Rozhdestvensky, A. K. (1966). Novye igyanodonti ie tsentrallinoy Asii. Phillogeneticheskye y taksonomicheskye veaimoothoshenia poednich Iguanodontidae y rannich Hadrosauridae [New iguanodonts from central Asia. Phylogenetic and taxonomic relationships of late Iguanodontidae and early Hadrosauridae]. *Paleontologicheskii Zhurnal* 1966(3): 103-116.
+- `nessov1995a`: Nessov, L. A. (1995). Dinozavri severnoi Yevrazii: Novye dannye o sostave kompleksov, ekologii i paleobiogeografii [Dinosaurs of northern Eurasia: new data about assemblages, ecology, and paleobiogeography]. *Institute for Scientific Research on the Earth's Crust, St. Petersburg State University, St. Petersburg*: 1-156.
+- `nessov1997a`: Nessov, L. A. (1997). Nemorskie pozvonochnye melovogo perioda Severnoi Yevrazii [Cretaceous nonmarine vertebrates of northern Eurasia]. *Institute for Scientific Research on the Earth's Crust, St. Petersburg State University, St. Petersburg*: 1-218.
+- `currie1993d`: Currie, P. J.; Eberth, D. A. (1993). Palaeontology, sedimentology and palaeoecology of the Iren Dabasu Formation (Upper Cretaceous), Inner Mongolia, People's Republic of China. *Cretaceous Research* 14(2): 127-144. doi:10.1006/cres.1993.1011
+- `weishampel1986a`: Weishampel, D. B.; Horner, J. R. (1986). The hadrosaurid dinosaurs from the Iren Dabasu Fauna (People's Republic of China, Late Cretaceous). *Journal of Vertebrate Paleontology* 6(1): 38-45. doi:10.1080/02724634.1986.10011597
+- `smith1990a`: Smith, D.; Galton, P. (1990). Osteology of Archaeornithomimus asiaticus (Upper Cretaceous, Iren Dabasu Formation, People's Republic of China). *Journal of Vertebrate Paleontology* 10(2): 255-265. doi:10.1080/02724634.1990.10011811
+- `norman1997a`: Norman, D. B.; Kurzanov, S. M. (1997). On Asian ornithopods (Dinosauria: Ornithischia). 2. Arstanosaurus akkurganensis Shilin and Suslov, 1982. *Proceedings of the Geologists' Association* 108(3): 191-199. doi:10.1016/s0016-7878(97)80027-2
+- `hu2001a`: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S. (2001). Shantungosaurus giganteus. Geological Publishing House, Beijing.
+- `averianov2012a`: Averianov, A.; Sues, H. D. (2012). Correlation of Late Cretaceous continental vertebrate assemblages in Middle and Central Asia. *Journal of Stratigraphy* 36(2): 462-485.
+- `averianov2022c`: Averianov, A. O.; Lopatin, A. V.; Tsogtbaatar, K. (2022). Taksonomicheskaya prinadlezhnost yuvenilnogo gadrozavroidnogo dinozavra iz verkhnemelovoi bainshireinskoi svity Mongolii [Taxonomic attribution of a juvenile hadrosauroid dinosaur from the Upper Cretaceous Bayinshire Formation of Mongolia]. *Doklady Rossiiskoi Akademii Nauk. Nauki o Zemle*: 26-30. doi:10.31857/S2686739722030033
 - `vanitterbeeck2005b`: Van Itterbeeck, J.; Horne, D. J.; Bultynck, P.; Vandenberghe, N. (2005). Stratigraphy and palaeoenvironment of the dinosaur-bearing Upper Cretaceous Iren Dabasu Formation, Inner Mongolia, People's Republic of China. *Cretaceous Research* 26(4): 699-725. doi:10.1016/j.cretres.2005.03.004
-- `jerzykiewicz1991a`: Jerzykiewicz, T.; Russell, D. A. (1991). Late Mesozoic stratigraphy and vertebrates of the Gobi Basin. *Cretaceous Research* 12(4): 345-377. doi:10.1016/0195-6671(91)90015-5
+- `xing2012d`: Xing, H.; He, Y.; Li, L.; Xi, D. (2012). A review on the study of the stratigraphy sedimentology, and paleontology of the Iren Dabasu Formation, Inner Mongolia. In *The Thirteenth Annual Meeting of the Chinese Society of Vertebrate Paleontology (Dong, W., ed.)*, pp. 1-44. China Ocean Press.
+- `yao2022b`: Yao, X.; Sullivan, C.; Tan, Q.; Xu, X. (2022). New ornithomimosaurian (Dinosauria: Theropoda) pelvis from the Upper Cretaceous Erlian Formation of Nei Mongol, North China. *Cretaceous Research* 137: 105234. doi:10.1016/j.cretres.2022.105234
+- `morris1936a`: Morris, F. K. (1936). Central Asia in Cretaceous time. *Bulletin of the Geological Society of America* 47: 1477-1534. doi:10.1130/gsab-47-1477
 - `bonnetti2014a`: Bonnetti, C.; Malartre, F.; Huault, V.; Cuney, M.; Bourlange, S.; Liu, X.; Peng, Y. (2014). Sedimentology, stratigraphy and palynological occurrences of the late Cretaceous Erlian Formation, Erlian Basin, Inner Mongolia, People's Republic of China. *Cretaceous Research* 48: 177-192. doi:10.1016/j.cretres.2013.09.013
+- `guo2017a`: Guo, Z. X.; Shi, Y. P.; Yang, Y. T.; Jiang, S. Q.; Li, L. B.; Zhao, Z. G. (2017). Inversion of the Erlian Basin (NE China) in the early Late Cretaceous: Implications for the collision of the Okhotomorsk Block with East Asia. *Journal of Asian Earth Sciences*. doi:10.1016/j.jseaes.2017.12.007
+- `berkey1927a`: Berkey, C. P.; Morris, F. K. (1927). Geology of Mongolia. *Natural History of Central Asia* II: i-xxxi, 1-475. American Museum of Natural History, New York.
+- `gilmore1933a`: Gilmore, C. W. (1933). On the dinosaurian fauna of the Iren Dabasu Formation. *Bulletin of the American Museum of Natural History* 67(2): 23-78.
+- `russell1972a`: Russell, D. A. (1972). Ostrich Dinosaurs from the Late Cretaceous of Western Canada. *Canadian Journal of Earth Sciences* 9(4): 375-402. doi:10.1139/e72-031
+- `jerzykiewicz1991a`: Jerzykiewicz, T.; Russell, D. A. (1991). Late Mesozoic stratigraphy and vertebrates of the Gobi Basin. *Cretaceous Research* 12(4): 345-377. doi:10.1016/0195-6671(91)90015-5
+- `sues2009a`: Sues, H. D.; Averianov, A. (2009). A new basal hadrosauroid dinosaur from the Late Cretaceous of Uzbekistan and the early radiation of duck-billed dinosaurs. *Proceedings of the Royal Society B: Biological Sciences* 276(1667): 2549-2555. doi:10.1098/rspb.2009.0229
+- `chen1983a`: Chen, P. J. (1983). A survey of the non-marine Cretaceous in China. *Cretaceous Research* 4: 123-143.
+- `zanno2010a`: Zanno, L. E. (2010). A taxonomic and phylogenetic re-evaluation of Therizinosauria (Dinosauria: Maniraptora). *Journal of Systematic Palaeontology* 8(4): 503-543. doi:10.1080/14772019.2010.488045
 - `pittman2020c`: Pittman, M.; O'Connor, J.; Tse, E.; Makovicky, P.; Field, D. J.; Ma, W.; Turner, A. H.; Norell, M. A.; Pei, R.; Xu, X. (2020). The fossil record of Mesozoic and Paleocene pennaraptorans. In *Pennaraptoran Theropod Dinosaurs: Past Progress and New Frontiers (Pittman, M.; Xu, X., eds.)*, pp. 37-95. *Bulletin of the American Museum of Natural History* 440. American Museum of Natural History, New York.
+- `tsogtbaatar2019a`: Tsogtbaatar, K.; Weishampel, D. B.; Evans, D. C.; Watabe, M. (2019). A new hadrosauroid (Dinosauria: Ornithopoda) from the Late Cretaceous Baynshire Formation of the Gobi Desert (Mongolia). *PLOS ONE* 14(4): e0208480. doi:10.1371/journal.pone.0208480
+- `brochu2003a`: Brochu, C. R. (2003). Osteology of Tyrannosaurus rex: insights from a nearly complete skeleton and high-resolution computed tomographic analysis of the skull. *Society of Vertebrate Paleontology Memoirs* 7: 1-138. doi:10.2307/3889334
+- `carr2023a`: Carr, T. D. (2023). A reappraisal of tyrannosauroid fossils from the Iren Dabasu Formation (Coniacian–Campanian), Inner Mongolia, People's Republic of China. *Journal of Vertebrate Paleontology* 42(5): e2199817. doi:10.1080/02724634.2023.2199817
+- `granger1922a`: Granger, W.; Berkey, C. P. (1922). Discovery of Cretaceous and older Tertiary strata in Mongolia. *American Museum Novitates* 42: 1-7.
+- `berkey1924a`: Berkey, C. P.; Morris, F. K. (1924). Basin structures in Mongolia. *Bulletin of the American Museum of Natural History* 51(5): 103-127.
+- `neimongol1991a`: Bureau of Geology and Mineral Resources of Nei Mongol Autonomous Region (1991). Regional Geology of Nei Mongol (Inner Mongolia) Autonomous Region. Geological Publishing House, Beijing.
+- `lucas1998a`: Lucas, S. G.; Estep, J. W. (1998). Vertebrate biostratigraphy and biochronology of the Cretaceous of China. In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 1-20. *New Mexico Museum of Natural History and Science Bulletin* 14.
 - `zhang2001a`: Zhang, X. H.; Xu, X.; Zhao, X. J.; Sereno, P. C.; Kuang, X. W.; Tan, L. (2001). A long-necked therizinosauroid dinosaur from the Upper Cretaceous Iren Dabasu Formation of Nei Mongol, People's Republic of China. *Vertebrata PalAsiatica* 39(4): 282-290.
 - `xu2002c`: Xu, X.; Zhang, Z. H.; Sereno, P. C.; Zhao, X. J.; Kuang, X. W.; Han, J.; Tan, L. (2002). A new therizinosauroid (Dinosauria, Theropoda) from the Upper Cretaceous Iren Dabasu Formation of Nei Mongol. *Vertebrata PalAsiatica* 40(3): 228-240.
 - `xi2021a`: Xi, D. P.; Sun, L. X.; Qin, Z. H.; Li, G. B.; Li, G.; Wan, X. Q. (2021). Lithostratigraphic subdivision and correlation of the Cretaceous in China. *Journal of Stratigraphy* 45(3): 375-401. doi:10.19839/j.cnki.dcxzz.2021.0030
-- `gilmore1933a`: Gilmore, C. W. (1933). On the dinosaurian fauna of the Iren Dabasu Formation. *Bulletin of the American Museum of Natural History* 67(2): 23-78.
 - `xu2007b`: Xu, X.; Tan, Q.; Wang, J.; Zhao, X.; Tan, L. (2007). A gigantic bird-like dinosaur from the Late Cretaceous of China. *Nature* 447(7146): 844-847. doi:10.1038/nature05849
 - `xu2006c`: Xu, X.; Zhang, X.; Tan, Q.; Zhao, X.; Tan, L. (2006). A new titanosaurian sauropod from Late Cretaceous of Nei Mongol, China. *Acta Geologica Sinica (English Edition)* 80(1): 20-26. doi:10.1111/j.1755-6724.2006.tb00790.x
-- `smith1990a`: Smith, D.; Galton, P. (1990). Osteology of Archaeornithomimus asiaticus (Upper Cretaceous, Iren Dabasu Formation, People's Republic of China). *Journal of Vertebrate Paleontology* 10(2): 255-265. doi:10.1080/02724634.1990.10011811
 - `prieto-márquez2010b`: Prieto-Márquez, A.; Norell, M. A. (2010). Anatomy and relationships of Gilmoreosaurus mongoliensis (Dinosauria, Hadrosauroidea) from the late Cretaceous of Central Asia. *American Museum Novitates*: 1-49. doi:10.1206/3694.2
-- `guo2017a`: Guo, Z. X.; Shi, Y. P.; Yang, Y. T.; Jiang, S. Q.; Li, L. B.; Zhao, Z. G. (2017). Inversion of the Erlian Basin (NE China) in the early Late Cretaceous: Implications for the collision of the Okhotomorsk Block with East Asia. *Journal of Asian Earth Sciences*. doi:10.1016/j.jseaes.2017.12.007
-- `currie1993d`: Currie, P. J.; Eberth, D. A. (1993). Palaeontology, sedimentology and palaeoecology of the Iren Dabasu Formation (Upper Cretaceous), Inner Mongolia, People's Republic of China. *Cretaceous Research* 14(2): 127-144. doi:10.1006/cres.1993.1011
-- `zanno2010a`: Zanno, L. E. (2010). A taxonomic and phylogenetic re-evaluation of Therizinosauria (Dinosauria: Maniraptora). *Journal of Systematic Palaeontology* 8(4): 503-543. doi:10.1080/14772019.2010.488045
-- `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
-- `brochu2003a`: Brochu, C. R. (2003). Osteology of Tyrannosaurus rex: insights from a nearly complete skeleton and high-resolution computed tomographic analysis of the skull. *Society of Vertebrate Paleontology Memoirs* 7: 1-138. doi:10.2307/3889334
-- `carr2023a`: Carr, T. D. (2023). A reappraisal of tyrannosauroid fossils from the Iren Dabasu Formation (Coniacian–Campanian), Inner Mongolia, People's Republic of China. *Journal of Vertebrate Paleontology* 42(5): e2199817. doi:10.1080/02724634.2023.2199817
+
+## Other references
+
+- `vanitterbeeck2007a`: Van Itterbeeck, J.; Missiaen, P.; Folie, A.; Markevich, V. S.; Van Damme, D.; Guo, D. Y.; Smith, T. (2007). Woodland in a fluvio-lacustrine environment on the dry Mongolian Plateau during the late Paleocene: Evidence from the mammal bearing Subeng section (Inner Mongolia, P.R. China). *Palaeogeography, Palaeoclimatology, Palaeoecology* 243: 55-78.
+- `averianov2002a`: Averianov, A. O. (2002). An ankylosaurid (Ornithischia: Ankylosauria) braincase from the Upper Cretaceous Bissekty Formation of Uzbekistan. *Bulletin de l'Institut Royal des Sciences Naturelles de Belgique, Sciences de la Terre* 72: 97-110.
