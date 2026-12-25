@@ -4,7 +4,7 @@
 
 *2026-12-24*
 
-**Conclusion.** No, they add to it. Chure and colleagues (2010) give the only diagnosis, with seven unmarked characters. D'Emic (2012) lists autapomorphies of the species in the appendix to a phylogenetic study, shares none of the seven, and doesn't present the list as a revision. The four that he calls unique and that no later paper reports elsewhere are entries of their own. The seven characters of the diagnosis and the foramen on the postorbital form the combination entry. Governs `diagnostic_features` on [*Abydosaurus*](../../../genera/A/Abydosaurus.yml).
+**Conclusion.** No, they add to it. Chure and colleagues (2010) give the only diagnosis, with seven unmarked characters. D'Emic (2012) lists autapomorphies of the species in the appendix to a phylogenetic study, shares none of the seven, and doesn't present the list as a revision. The four that the study calls unique and that no later paper reports elsewhere are entries of their own. The seven characters of the diagnosis and the foramen on the postorbital form the combination entry. Governs `diagnostic_features` on [*Abydosaurus*](../../../genera/A/Abydosaurus.yml).
 
 **Evidence.**
 - chure2010a, p. 383: "It is diagnosed by", followed by the seven characters.

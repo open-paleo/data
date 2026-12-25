@@ -1,5 +1,25 @@
 # *Acrocanthosaurus*
 
+## Which diagnosis does *Acrocanthosaurus* carry?
+
+*2026-12-24*
+
+**Conclusion.** That of Carrano and colleagues (2012), whose five characters form one combination entry, with `described_in: carrano2012a`. The pointed femoral head is added as an autapomorphy from D'Emic and colleagues (2012), whom Carrano (2024) follows. Governs `diagnostic_features` and `described_in` on [*Acrocanthosaurus*](../../../genera/A/Acrocanthosaurus.yml).
+
+**Evidence.**
+- carrano2012a, p. 222: the five characters, introduced by "Allosauroid theropod with".
+- carrano2012a, p. 221, on all the diagnoses in the paper: "They are contextualized within that clade for which most of the listed features are unique."
+- d'emic2012a, p. 18: "one previously unrecognized autapomorphy of *Acrocanthosaurus atokensis*: a pointed head in proximal view".
+- carrano2024a, p. 13: "one autapomorphy of *Acrocanthosaurus atokensis*: a pointed (i.e., medially narrowing) femoral head in dorsal view".
+
+**Ruled out.**
+- *The five characters as autapomorphies.* The paper states only that most of the features in its diagnoses are unique, and doesn't name which. Later or earlier papers report some of these in other taxa: the process on the caudal vertebrae in *Veterupristisaurus* (Rauhut 2011, p. 226), for one.
+- *The diagnoses of Stovall and Langston (1950), Harris (1998) and Currie and Carpenter (2000).* Carrano and colleagues (2012) draw on all three and replace them.
+
+**Open.**
+- Whether the nasal lacks an extension of the antorbital fossa. Currie and Carpenter (2000, p. 213), on the same skull, write that the nasal "even extends slightly onto the medial wall" and that "pneumatic openings may have invaded" it.
+- Eddy and Clarke (2011), a study of that skull, was not read. D'Emic and colleagues (2012) cite it for other autapomorphies of the species.
+
 ## Does Stovall and Langston's Section 26 description locate the *Acrocanthosaurus atokensis* holotype?
 
 *2026-08-11*
@@ -36,8 +56,16 @@
 
 ## References
 
+- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
+- `d'emic2012a`: D'Emic, M. D.; Melstrom, K. M.; Eddy, D. R. (2012). Paleobiology and geographic range of the large-bodied Cretaceous theropod dinosaur Acrocanthosaurus atokensis. *Palaeogeography, Palaeoclimatology, Palaeoecology* 333-334: 13-23. doi:10.1016/j.palaeo.2012.03.003
+- `carrano2024a`: Carrano, M. T. (2024). First definitive record of Acrocanthosaurus (Theropoda: Carcharodontosauridae) in the Lower Cretaceous of eastern North America. *Cretaceous Research* 157: 105814. doi:10.1016/j.cretres.2023.105814
 - `stovall1950a`: Stovall, J. W.; Langston, W. (1950). Acrocanthosaurus atokensis, a New Genus and Species of Lower Cretaceous Theropoda from Oklahoma. *American Midland Naturalist* 43(3): 696. doi:10.2307/2421859
 - `currie2000a`: Currie, P. J.; Carpenter, K. (2000). A new specimen of Acrocanthosaurus atokensis (Theropoda, Dinosauria) from the Lower Cretaceous Antlers Formation (Lower Cretaceous, Aptian) of Oklahoma, USA. *Geodiversitas* 22(2): 207-246.
-- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.
+
+## Other references
+
+- `eddy2011a`: Eddy, D. R.; Clarke, J. A. (2011). New Information on the Cranial Anatomy of Acrocanthosaurus atokensis and Its Implications for the Phylogeny of Allosauroidea (Dinosauria: Theropoda). *PLoS ONE* 6(3): e17932. doi:10.1371/journal.pone.0017932
+- `harris1998a`: Harris, J. D. (1998). A reanalysis of Acrocanthosaurus atokensis, its phylogenetic status, and paleobiogeographic implications, based on a new specimen from Texas. *New Mexico Museum of Natural History and Science Bulletin* 13: 1-75.
+- `rauhut2011a`: Rauhut, O. W. M. (2011). Theropod dinosaurs from the Late Jurassic of Tendaguru (Tanzania). *Special Papers in Palaeontology* 86: 195-239.
