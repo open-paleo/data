@@ -47,7 +47,7 @@ The coordinator can't ask the user anything. Where a step leaves something open 
 2. **Write `subject.json`** for each genus.
 3. **Build the reading list** with `corpus find`, once with the binomials and once with the genus name. It shows which papers are worth reading and nothing else.
    - **Full depth:** the naming paper of the genus and of each species, every `described_in`, and any paper known to emend or revise a diagnosis.
-   - **Tail depth:** every other cited paper that prints a name, and each paper outside the record, published after the latest known diagnosis, that prints a name beside a word such as "diagnosis" or "autapomorphy", or prints the names fifteen times or more. At most fifteen for a genus. Give the number left out in the digest.
+   - **Tail depth:** every other cited paper that prints a name, and each paper outside the record, published after the latest known diagnosis, that prints a name beside a word such as "diagnosis" or "autapomorphy", or prints the names fifteen times or more. A field guide or encyclopedia is a reference work and never needs full depth. At most fifteen for a genus. Give the number left out in the digest.
    - Run `corpus supplements --keys` on the full list. A held supplement is read like a paper, under its own key. A diagnosis is sometimes printed only there.
    - A cited paper may be filed under a key ending in z, y or x. Run its DOI through `corpus lookup --doi` before listing it as not held.
 4. **Read.** Run both depths side by side, in the background, from the repository root:
@@ -63,7 +63,7 @@ The coordinator can't ask the user anything. Where a step leaves something open 
    - Read a paper that a statement cites for rejecting or emending a character. Run its reference entry through `corpus lookup --reference`.
    - Repeat until nothing new turns up.
    - A full read replaces the tail read of the same paper, and can miss a statement the tail read found. Write the statement files before a second read, and keep any statement it drops in the digest.
-6. **Write the statement files:** `npm run diagnosis-statements -- <run-folder>`.
+6. **Write the statement files:** `npm run diagnosis-statements -- <run-folder>`. After a second read, `index.md` lists the first one as "Not current, superseded"; that isn't a failure. In a long book, the page given can be the first place the words occur, so check it before citing it.
 7. **Check what the readers can miss.** For the latest diagnosis at each rank:
    - Look at the page with `corpus page image`. Confirm the number of characters, and that each asterisk stands with the right one. A symbol can be lost in conversion, and the readers then report every character as "combination" without a warning. Put the marking you read from the page in the digest.
    - Read the paragraphs around it with `corpus quote check --context`: the sentence that explains the marking, and the remarks after the diagnosis.
@@ -76,11 +76,11 @@ The coordinator can't ask the user anything. Where a step leaves something open 
    - **Conflicts:** two papers that disagree, or a paper that disagrees with itself.
    - **No formal diagnosis:** if that's so, which study of the type specimen sets the taxon apart, and where.
    - **Coverage:** papers read at each depth, papers left out, papers not held with their full reference, statements found by only one read, quotes not found, and pages looked at.
-9. **Return** the path of the run folder and, for each genus, one line with the latest diagnosis and the number of later changes. Then list the papers not held and the questions for the user. Leave the characters in the files.
+9. **Return** the path of the run folder and, for each genus, one line with the latest diagnosis and the number of later changes. Then list the papers not held, each with its full reference copied from a paper that prints it and what it could change, and the questions for the user. Leave the characters in the files.
 
 ## The main session's steps
 
-1. **Papers not held. Gate.** Ask the user, once for the whole batch, whether the papers can be obtained. Carry on with the genera that don't need them. When a paper arrives, send the coordinator its key.
+1. **Papers not held.** Add them to `scratch/diagnostics/fetchlist.md`, under the letter, and carry on without them. Check each one first with `corpus lookup --reference`, since it may be held under a key ending in z, y or x. For each, give the full reference, the genus, what it could change, and a priority: *high* when it could change a diagnosis, and *low* when it is older than the diagnosis used or holds only data behind it. Name a *high* paper in the genus's research entry as not read. For a single genus, ask the user instead, once, whether a *high* paper can be obtained.
 2. **Compare.** For each genus, read `digest.md`, the statement files it names, the record, and `npm run research -- <record>`. Don't propose a reading that a note lists under **Ruled out** without new evidence.
 3. **Apply [the rules](../../../rules/taxa.md#diagnosis)**, in this order:
    - which diagnosis applies, or what to use when no formal one does;
@@ -100,7 +100,8 @@ The coordinator can't ask the user anything. Where a step leaves something open 
    - what wasn't read, and what rests on it;
    - the commit message and the change to the ticket.
 7. **Commit** once the user approves: one commit for a batch. Pushing and the ticket need their own approval, unless the same answer gave it.
-8. At a natural stopping point, ask the user whether to have the corpus session commit the new extractions. Don't run git in the corpus.
+8. **At the end of a letter,** tell the user that its part of the fetch list is complete. The user fetches what can be found. Then read those papers in one final pass, reopen only the genera they bear on, and tick them off the list. Leave a paper that couldn't be found on the list, marked as such.
+9. At a natural stopping point, ask the user whether to have the corpus session commit the new extractions. Don't run git in the corpus.
 
 ## When a result is wrong
 
