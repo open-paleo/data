@@ -1,5 +1,20 @@
 # *Archaeopteryx*
 
+## How are the characters of *Archaeopteryx* and *A. albersdoerferi* entered?
+
+*2026-12-24*
+
+**Conclusion.** Each list as one combination entry. Foth and Rauhut (2026) present the 14 characters of the genus as a combination. Kundrát and colleagues (2019) mark none of the 15 characters of *A. albersdoerferi* as an autapomorphy, and compare the specimen only with others of the genus. This supersedes the listing of those 15 one by one in the entry below on the status of the species. Governs `diagnostic_features` on the genus and on *A. albersdoerferi* on [*Archaeopteryx*](../../../genera/A/Archaeopteryx.yml).
+
+**Evidence.**
+- foth2026a, p. 743: "the genus *Archaeopteryx* can be diagnosed by the following combination of characters".
+- kundrát2019a, p. 10: the diagnosis "consists of characteristics that differentiate the Mörnsheim Formation specimen from all known Solnhofen Formation archaeopterygids".
+
+**Ruled out.**
+- *The 15 characters as separate entries.* A separate entry means an autapomorphy, which Kundrát and colleagues don't claim.
+
+**Open.** Whether 10 to 12 teeth in the dentary hold for the genus. Foth and Rauhut (2026, p. 742) write of three characters that "the latter two characters may not be diagnostic of the genus", which may include this one, but the diagnosis has it on the next page. Rauhut and colleagues (2018, p. 23) count 13 in one specimen.
+
 ## Is *Archaeopteryx albersdoerferi* a valid species?
 
 *2026-12-22*
@@ -127,9 +142,9 @@
 
 ## References
 
+- `foth2026a`: Foth, C.; Rauhut, O. W. M. (2026). Considerations on the taxonomy of Late Jurassic Avialae (Theropoda) from the Solnhofen Archipelago. *Fossil Record* 29(2): 731-758. doi:10.3897/fr.29.200245
 - `kundrát2019a`: Kundrát, M.; Nudds, J.; Kear, B. P.; Lü, J. C.; Ahlberg, P. E. (2019). The first specimen of Archaeopteryx from the Upper Jurassic Mörnsheim Formation of Germany. *Historical Biology* 31(1): 3-63. doi:10.1080/08912963.2018.1518443
 - `foth2025a`: Foth, C.; van de Kamp, T.; Tischlinger, H.; Kantelis, T.; Carney, R. M.; Zuber, M.; Hamann, E.; Wallaard, J. J. W.; Lenz, N.; Rauhut, O. W. M.; Frey, E. (2025). A new Archaeopteryx from the lower Tithonian Mörnsheim Formation at Mühlheim (Late Jurassic). *Fossil Record* 28(1): 17-43. doi:10.3897/fr.28.131671
-- `foth2026a`: Foth, C.; Rauhut, O. W. M. (2026). Considerations on the taxonomy of Late Jurassic Avialae (Theropoda) from the Solnhofen Archipelago. *Fossil Record* 29(2): 731-758. doi:10.3897/fr.29.200245
 - `o'connor2026a`: O'Connor, J.; Marugán-Lobón, J. (2026). Evaluating variation in Solnhofen avialans. *Biology Letters* 22(3): 20250601. doi:10.1098/rsbl.2025.0601
 - `tischlinger2009a`: Tischlinger, H. (2009). Der achte Archaeopteryx – das Daitinger Exemplar [The eighth Archaeopteryx – the Daiting specimen]. *Archaeopteryx* 27: 1-20.
 - `senter2007a`: Senter, P. (2007). A new look at the phylogeny of Coelurosauria (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 5(4): 429-463. doi:10.1017/S1477201907002143
@@ -147,3 +162,4 @@
 - `mäuser1997a`: Mäuser, M. (1997). Der achte Archaeopteryx [The eighth Archaeopteryx]. *Fossilien* 14: 156-157.
 - `wellnhofer2009a`: Wellnhofer, P. (2009). Archaeopteryx: The Icon of Evolution. Verlag Dr. Friedrich Pfeil.
 - `paul2024a`: Paul, G. S. (2024). The Princeton Field Guide to Dinosaurs (3rd ed.). Princeton University Press.
+- `rauhut2018a`: Rauhut, O. W. M.; Foth, C.; Tischlinger, H. (2018). The oldest Archaeopteryx (Theropoda: Avialiae): a new specimen from the Kimmeridgian/Tithonian boundary of Schamhaupten, Bavaria. *PeerJ* 6: e4191. doi:10.7717/peerj.4191

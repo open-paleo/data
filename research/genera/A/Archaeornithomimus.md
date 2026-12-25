@@ -1,5 +1,24 @@
 # *Archaeornithomimus*
 
+## Which diagnosis does *Archaeornithomimus* carry?
+
+*2026-12-24*
+
+**Conclusion.** The six characters of Smith and Galton (1990), as one combination entry, with the curved shaft of the pubis from Xing and colleagues (2012). None is an autapomorphy. Governs `diagnostic_features` on [*Archaeornithomimus*](../../../genera/A/Archaeornithomimus.yml).
+
+**Evidence.**
+- smith1990a, p. 256: the six characters, and what each separates the animal from.
+- makovicky2004a, p. 146: "At present there is not enough character information to diagnose *A. asiaticus* with apomorphies."
+- xing2012d, p. 17: the shaft of the pubis is strongly curved forward and down (translated).
+- yao2022b, p. 9: the shaft is also curved in *Harpymimus*, *Garudimimus* and *Shenzhousaurus*, "although not to the extent seen in *Archaeornithomimus asiaticus*".
+
+**Ruled out.**
+- *The end of the ischium as an autapomorphy.* Smith and Galton (1990) find it in no other ornithomimid, but Makovicky and colleagues (2004, p. 146) object that the difference "was not quantified".
+
+**Open.**
+- Whether all the characters belong to this species. Yao and colleagues (2022, p. 7) find that "two different ornithomimosaurs are present in the Erlian Formation", and that the sacrum may not belong with the ischium and pubis.
+- Watanabe and colleagues (2015), on the vertebrae, was not read.
+
 ## Who is the authority for the species, and who for the genus?
 
 *2026-10-28*
@@ -34,7 +53,14 @@
 
 ## References
 
+- `smith1990a`: Smith, D.; Galton, P. (1990). Osteology of Archaeornithomimus asiaticus (Upper Cretaceous, Iren Dabasu Formation, People's Republic of China). *Journal of Vertebrate Paleontology* 10(2): 255-265. doi:10.1080/02724634.1990.10011811
+- `makovicky2004a`: Makovicky, P. J.; Kobayashi, Y.; Currie, P. J. (2004). Ornithomimosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 137-150. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0008
+- `xing2012d`: Xing, H.; He, Y.; Li, L.; Xi, D. (2012). A review on the study of the stratigraphy sedimentology, and paleontology of the Iren Dabasu Formation, Inner Mongolia. In *The Thirteenth Annual Meeting of the Chinese Society of Vertebrate Paleontology (Dong, W., ed.)*, pp. 1-44. China Ocean Press.
+- `yao2022b`: Yao, X.; Sullivan, C.; Tan, Q.; Xu, X. (2022). New ornithomimosaurian (Dinosauria: Theropoda) pelvis from the Upper Cretaceous Erlian Formation of Nei Mongol, North China. *Cretaceous Research* 137: 105234. doi:10.1016/j.cretres.2022.105234
 - `gilmore1933a`: Gilmore, C. W. (1933). On the dinosaurian fauna of the Iren Dabasu Formation. *Bulletin of the American Museum of Natural History* 67(2): 23-78.
 - `russell1972a`: Russell, D. A. (1972). Ostrich Dinosaurs from the Late Cretaceous of Western Canada. *Canadian Journal of Earth Sciences* 9(4): 375-402. doi:10.1139/e72-031
-- `smith1990a`: Smith, D.; Galton, P. (1990). Osteology of Archaeornithomimus asiaticus (Upper Cretaceous, Iren Dabasu Formation, People's Republic of China). *Journal of Vertebrate Paleontology* 10(2): 255-265. doi:10.1080/02724634.1990.10011811
 - `currie1993d`: Currie, P. J.; Eberth, D. A. (1993). Palaeontology, sedimentology and palaeoecology of the Iren Dabasu Formation (Upper Cretaceous), Inner Mongolia, People's Republic of China. *Cretaceous Research* 14(2): 127-144. doi:10.1006/cres.1993.1011
+
+## Other references
+
+- `watanabe2015a`: Watanabe, A.; Gold, M. E. L.; Brusatte, S. L.; Benson, R. B. J.; Choiniere, J.; Davidson, A.; Norell, M. A. (2015). Vertebral pneumaticity in the ornithomimosaur Archaeornithomimus (Dinosauria: Theropoda) revealed by computed tomography imaging and reappraisal of axial pneumaticity in Ornithomimosauria. *PLOS ONE* 10(12): e0145168. doi:10.1371/journal.pone.0145168
