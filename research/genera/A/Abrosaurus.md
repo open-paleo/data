@@ -1,5 +1,26 @@
 # *Abrosaurus*
 
+## Which diagnosis does *Abrosaurus* carry, and where does the book that gives it disagree with itself?
+
+*2026-12-24*
+
+**Conclusion.** The diagnosis of Peng and colleagues (2005), as one combination entry, with `described_in: peng2005a`. Their book prints it in Chinese (p. 95) and in an English summary (p. 219). Where the two differ, the record follows the Chinese text, which its description supports: the skull is 2.5 times as long as it is high, not as it is wide. The ridge on the lingual side of the teeth is left out. Governs `diagnostic_features` and `described_in` on [*Abrosaurus*](../../../genera/A/Abrosaurus.yml).
+
+**Evidence.**
+- peng2005a, p. 95: the Chinese diagnosis and the description on the same page both give the length of the skull as 2.5 times its height.
+- peng2005a, p. 219: "cranial length about 2.5 times of its width"; "slender and spoon-shaped teeth with developed vertical median ridge medially".
+- peng2005a, p. 96: the description has the ridge undeveloped on the premaxillary and maxillary teeth, and developed only on the replacement teeth of the lower jaw.
+- bindellini2019a, p. 153: "pennate enamel wrinkles, marginal denticles and the central ridge on the lingual side are absent".
+- moore2018a, p. 47: denticles are "most strongly, but not exclusively, developed in the dentary teeth".
+
+**Ruled out.**
+- *The diagnosis of Ouyang (1989).* Peng and colleagues (2005) give a later one. Ouyang's claim that five premaxillary teeth are unrecorded in other sauropods isn't repeated there, so the count is a combination character.
+- *Dropping the serrations on the cheek teeth.* Bindellini and Dal Sasso (2019) write that denticles are absent, but Peng and colleagues (2005) and Moore and colleagues (2018) report them.
+
+**Open.**
+- The size of the antorbital fenestra. The Chinese description calls it large on p. 95 and small on p. 96. The diagnosis has it large.
+- Whether the skull belongs to *Omeisaurus tianfuensis*. Peng and colleagues (2005, p. 95) think this most likely, and keep the genus until associated bones are found.
+
 ## Is *Abrosaurus* a macronarian?
 
 *2026-10-21*
@@ -34,6 +55,9 @@
 
 ## References
 
+- `peng2005a`: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S. (2005). Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]. People's Publishing House, Sichuan Publishing Group.
+- `bindellini2019a`: Bindellini, G.; Dal Sasso, C. (2019). Sauropod teeth from the Middle Jurassic of Madagascar, and the oldest record of Titanosauriformes. *Papers in Palaeontology* 7(1): 137-161. doi:10.1002/spp2.1282
+- `moore2018a`: Moore, A. J.; Mo, J.; Clark, J. M.; Xu, X. (2018). Cranial anatomy of Bellusaurus sui (Dinosauria: Eusauropoda) from the Middle-Late Jurassic Shishugou Formation of northwest China and a review of sauropod cranial ontogeny. *PeerJ* 6. doi:10.7717/peerj.4881
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
 - `mannion2019a`: Mannion, P. D.; Upchurch, P.; Schwarz, D.; Wings, O. (2019). Taxonomic affinities of the putative titanosaurs from the Late Jurassic Tendaguru Formation of Tanzania: phylogenetic and biogeographic implications for eusauropod dinosaur evolution. *Zoological Journal of the Linnean Society* 185(3): 784-909. doi:10.1093/zoolinnean/zly068
 - `ouyang1989a`: Ouyang, H. (1989). [A new sauropod from Dashanpu, Zigong Co., Sichuan Province (Abrosaurus dongpoensis gen. et sp. nov.)]. *Zigong Dinosaur Museum Newsletter* 2: 10-14.
@@ -42,4 +66,3 @@
 ## Other references
 
 - `wilson2005a`: Wilson, J. A. (2005). Redescription of the Mongolian sauropod Nemegtosaurus mongoliensis Nowinski (Dinosauria: Saurischia) and comments on Late Cretaceous sauropod diversity. *Journal of Systematic Palaeontology* 3(3): 283-318. doi:10.1017/s1477201905001628
-- `peng2005a`: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S. (2005). Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]. People's Publishing House, Sichuan Publishing Group.
