@@ -1,5 +1,21 @@
 # *Anoplosaurus*
 
+## Which diagnosis does *Anoplosaurus* carry?
+
+*2026-12-24*
+
+**Conclusion.** That of Pereda-Suberbiola and Barrett (1999), with `described_in: pereda-suberbiola1999a`, as one combination entry. Governs `diagnostic_features` and `described_in` on [*Anoplosaurus*](../../../genera/A/Anoplosaurus.yml).
+
+**Evidence.**
+- pereda-suberbiola1999a, p. 186: "can be distinguished from other nodosaurids by" the three characters.
+- pereda-suberbiola1999a, p. 193, on the coracoid: "unusual amongst nodosaurids, but a similar pattern has been described in *Edmontonia rugosidens*".
+
+**Ruled out.**
+- *The three characters as autapomorphies.* The paper doesn't call them that, and reports something like each of them in another nodosaurid.
+- *The remarks of Seeley (1879) on posture and proportions.* The later diagnosis replaces them.
+
+**Open.** Whether the separate lesser trochanter only reflects growth. Kirkland and colleagues (2013, p. 34) link it to the animal being a juvenile.
+
 ## Can a group stand in for the unit the syntypes came from?
 
 *2026-10-03*
@@ -56,3 +72,7 @@
 - `seeley1879a`: Seeley, H. G. (1879). On the Dinosauria of the Cambridge Greensand. *Quarterly Journal of the Geological Society of London* 35(1-4): 591-636. doi:10.1144/gsl.jgs.1879.035.01-04.42
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
 - `vickaryous2004a`: Vickaryous, M. K.; Maryańska, T.; Weishampel, D. B. (2004). Ankylosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 363-392. University of California Press, Berkeley.
+
+## Other references
+
+- `kirkland2013a`: Kirkland, J. I.; Alcalá, L.; Loewen, M. A.; Espílez, E.; Mampel, L.; Wiersma, J. P. (2013). The Basal Nodosaurid Ankylosaur Europelta carbonensis n. gen., n. sp. from the Lower Cretaceous (Lower Albian) Escucha Formation of Northeastern Spain. *PLoS ONE* 8(12): e80405. doi:10.1371/journal.pone.0080405

@@ -13,17 +13,12 @@ paleoenvironment:
   - fluvial
   - coastal
 diagnostic_features:
-  - Skull very much depressed; completely covered with moderate-sized, irregular
-    dermal ossifications
-  - Teeth entirely absent; broad flat bony plates developed on maxillae and
-    dentaries for masticating food
-  - Mandible greatly reduced and without coronoid process
-  - External nares transversely elongate and terminally placed, facing almost
-    directly forward
-  - Pterygoids small and meeting on midline; palatines not fused on midline and
-    not uniting with pterygoids
-  - Dermal scutes uniformly thin and concave inferiorly, even in long
-    high-keeled forms
+  - Unique combination of weakly keeled squamosal bosses; ornamental rows of
+    small scales along the squamosal and quadratojugal bosses; ossified scales
+    that fill the region behind the eye between those bosses; a small nasal
+    plate; small osteoderms between the large ones on the first cervical half
+    ring; armor made up mostly of oval, low-keeled osteoderms; and a tail club
+    knob that is usually wider than it is long, with triangular major plates.
 appearance:
   features:
     - body armor
@@ -80,7 +75,12 @@ species:
       weight_kg:
         min: 2000
         max: 2000
+    diagnostic_features:
+      - Unique combination of a bell-shaped nasal plate, bordered at the back by
+        two symmetric pairs of scales; a reduced coronoid process; and fairly
+        smooth free osteoderms.
     erected_in: sternberg1929a
+    described_in: penkalski2018a
   - name: Anodontosaurus inceptus
     etymology: Latin inceptus, beginning or incipient, reflecting its
       early/transitional stratigraphic position
@@ -107,14 +107,15 @@ species:
       material: Skull with teeth, mandible, a partially prepared skeleton, both
         cervical half-rings, and osteoderms
     diagnostic_features:
-      - Broader-based squamosal horns
-      - Fan-shaped nasal plate (bell-shaped in A. lambei)
-      - Lacks the four symmetric postnasal scales present in A. lambei
-      - More prominent coronoid process
-      - Possibly triangular manual unguals
-      - Relatively flat, subcircular medial osteoderms on the first cervical
-        half-ring with a low caudal prominence, and complex pyramidal lateral
-        osteoderms on the same half-ring
+      - Fan-shaped nasal plate.
+      - Fairly flat, almost circular medial osteoderms on the first cervical
+        half ring, with a low prominence at the rear.
+      - Complex, pyramid-shaped lateral osteoderms on the first cervical half
+        ring.
+      - Unique combination of broad-based squamosal horns; no symmetric pairs of
+        scales behind the nasal plate; a prominent coronoid process; a weakly
+        domed frontal region; well-defined postfrontal and nuchal scales; and
+        possibly triangular unguals.
     erected_in: penkalski2018a
 references:
   - id: sternberg1929a

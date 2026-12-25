@@ -1,5 +1,24 @@
 # *Animantarx*
 
+## Which characters diagnose *Animantarx*?
+
+*2026-12-24*
+
+**Conclusion.** Nine of the eleven given by Carpenter and colleagues (1999). The high deltopectoral crest is an autapomorphy, because the diagnosis contrasts it with all other nodosaurids. The others form the combination entry. Governs `diagnostic_features` on [*Animantarx*](../../../genera/A/Animantarx.yml).
+
+**Evidence.**
+- carpenter1999a, p. 244: "shoulder of deltopectoral crest very high, near level of humeral head, in contrast with all other nodosaurids".
+- carpenter1999a, p. 246: "The armor pattern on the skull roof is difficult to determine because of numerous fractures. Nevertheless, a prominent central plate typical of most nodosaurids is present on the cranial roof."
+- carpenter2008b, p. 1091, on the horns of the jugal and quadratojugal: "they are very prominent and tapering in the polacanthid *Gastonia*, as well as in other nodosaurids, such as *Pawpawsaurus* and *Animantarx*".
+- carpenter1999a, p. 247, on the ridge of the femur: "on the lateral side, now exposed on the anterior surface due to crushing".
+
+**Ruled out.**
+- *An armor pattern that can't be made out.* The description puts it down to fractures.
+- *A small, rounded quadratojugal horn.* A later paper by the same first author finds it prominent.
+- *The ridge of the femur below the lesser trochanter.* The description can't tell whether that trochanter was present, so the entry gives only the side.
+
+**Open.** Nothing.
+
 ## What stage does *Animantarx* take?
 
 *2026-10-13*
@@ -18,4 +37,5 @@
 ## References
 
 - `carpenter1999a`: Carpenter, K.; Kirkland, J. I.; Burge, D.; Bird, J. (1999). Ankylosaurs (Dinosauria: Ornithischia) of the Cedar Mountain Formation, Utah, and their stratigraphic distribution. In *Vertebrate Paleontology in Utah (Gillette, D. D., ed.)*, pp. 243-251. *Utah Geological Survey Miscellaneous Publication* 99-1.
+- `carpenter2008b`: Carpenter, K.; Bartlett, J.; Bird, J.; Barrick, R. (2008). Ankylosaurs from the Price River Quarries, Cedar Mountain Formation (Lower Cretaceous), east-central Utah. *Journal of Vertebrate Paleontology* 28(4): 1089-1101. doi:10.1671/0272-4634-28.4.1089
 - `chure2010a`: Chure, D.; Britt, B. B.; Whitlock, J. A.; Wilson, J. A. (2010). First complete sauropod dinosaur skull from the Cretaceous of the Americas and the evolution of sauropod dentition. *Naturwissenschaften* 97(4): 379-391. doi:10.1007/s00114-010-0650-6
