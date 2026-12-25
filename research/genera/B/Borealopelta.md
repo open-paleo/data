@@ -1,5 +1,20 @@
 # *Borealopelta*
 
+## Which diagnosis does *Borealopelta* carry?
+
+*2026-12-25*
+
+**Conclusion.** That of Brown and colleagues (2017). Three of the four starred characters stay. The many small plates on the snout are also reported in *Pawpawsaurus*, so they join the combination. Governs `diagnostic_features` on [*Borealopelta*](../../../genera/B/Borealopelta.yml).
+
+**Evidence.**
+- brown2017a, p. 2: "characterized by the following autapomorphies (\*) and suite of characters".
+- livius2026a, p. e2636589-5: in *Pawpawsaurus* and *Borealopelta*, "the nasal caputegulae are numerous, small, and sub-squared".
+
+**Ruled out.**
+- *The five differences from* Pawpawsaurus *and* Sauropelta. Each sets the animal apart from one genus only.
+
+**Open.** Brown (2017), on the osteoderms, was not read. The star after the plates of the skull roof may cover the large plate too.
+
 ## Is the *Borealopelta* holotype Aptian or Albian?
 
 *2026-08-05*
@@ -17,6 +32,7 @@
 
 ## References
 
-- `brown2020b`: Brown, C. M.; Greenwood, D. R.; Kalyniuk, J. E.; Braman, D. R.; Henderson, D. M.; Greenwood, C. L.; Basinger, J. F. (2020). Dietary palaeoecology of an Early Cretaceous armoured dinosaur (Ornithischia; Nodosauridae) based on floral analysis of stomach contents. *Royal Society Open Science* 7(6): 200305. doi:10.1098/rsos.200305
 - `brown2017a`: Brown, C. M.; Henderson, D. M.; Vinther, J.; Fletcher, I.; Sistiaga, A.; Herrera, J.; Summons, R. E. (2017). An Exceptionally Preserved Three-Dimensional Armored Dinosaur Reveals Insights into Coloration and Cretaceous Predator-Prey Dynamics. *Current Biology* 27(16): 2514-2521.e3. doi:10.1016/j.cub.2017.06.071
+- `livius2026a`: Livius, M. C. H.; Witmer, L. M.; Ryan, M. J.; Maddin, H. C.; Mallon, J. C. (2026). Redescription of the Panoplosaurus mirus (Ankylosauria: Nodosauridae) holotype skull using computed tomography, and a new comparative scheme for panoplosaurin cranial ornamentation. *Journal of Vertebrate Paleontology*. doi:10.1080/02724634.2026.2636589
+- `brown2020b`: Brown, C. M.; Greenwood, D. R.; Kalyniuk, J. E.; Braman, D. R.; Henderson, D. M.; Greenwood, C. L.; Basinger, J. F. (2020). Dietary palaeoecology of an Early Cretaceous armoured dinosaur (Ornithischia; Nodosauridae) based on floral analysis of stomach contents. *Royal Society Open Science* 7(6): 200305. doi:10.1098/rsos.200305
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.

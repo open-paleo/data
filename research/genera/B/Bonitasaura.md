@@ -1,5 +1,20 @@
 # *Bonitasaura*
 
+## Which diagnosis does *Bonitasaura* carry?
+
+*2026-12-25*
+
+**Conclusion.** That of Apesteguía (2004), as one combination, the latest one read. Governs `diagnostic_features` on [*Bonitasaura*](../../../genera/B/Bonitasaura.yml).
+
+**Evidence.**
+- apesteguía2004a, p. 495: "differs from other titanosaurs in the following combination of features".
+- calvo2019a, p. 9: the toothless edge of the dentary "has been recently described in *Brasilotitan*".
+
+**Ruled out.**
+- *The laminae of the anterior caudal vertebrae.* Later papers cite them as an autapomorphy of the genus, but Carballido and colleagues (2017, p. 5) find them in *Patagotitan* too.
+
+**Open.** Gallina and Apesteguía (2011, 2015), on the skull and the rest of the skeleton, were not read. Calvo and González Riga (2019, p. 8) count the tooth sockets differently, with three in the angle and up to four at the front.
+
 ## Is the *Bonitasaura* holotype MPCA 300 or MPCA 460?
 
 *2026-08-01*
@@ -18,6 +33,11 @@
 ## References
 
 - `apesteguía2004a`: Apesteguía, S. (2004). Bonitasaura salgadoi gen. et sp. nov.: a beaked sauropod from the Late Cretaceous of Patagonia. *Naturwissenschaften* 91(10): 493-497. doi:10.1007/s00114-004-0560-6
+- `calvo2019a`: Calvo, J. O.; González Riga, B. (2019). Baalsaurus mansillai gen. et sp. nov. a new titanosaurian sauropod (Late Cretaceous) from Neuquén, Patagonia, Argentina. *Anais da Academia Brasileira de Ciências* 91(suppl 2). doi:10.1590/0001-3765201820180661
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
 - `gallina2015a`: Gallina, P. A.; Otero, A. (2015). Reassessment of Laplatasaurus araukanicus (Sauropoda: Titanosauria) from the Upper Cretaceous of Patagonia, Argentina. *Ameghiniana* 52(5): 487-501. doi:10.5710/AMGH.08.06.2015.2911
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
+
+## Other references
+
+- `carballido2017a`: Carballido, J. L.; Pol, D.; Otero, A.; Cerda, I. A.; Salgado, L.; Garrido, A. C.; Ramezani, J.; Cúneo, N. R.; Krause, J. M. (2017). A new giant titanosaur sheds light on body mass evolution among sauropod dinosaurs. *Proceedings of the Royal Society B: Biological Sciences* 284(1860): 20171219. doi:10.1098/rspb.2017.1219
