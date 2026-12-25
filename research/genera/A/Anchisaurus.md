@@ -1,5 +1,23 @@
 # *Anchisaurus*
 
+## Which diagnosis does *Anchisaurus* carry?
+
+*2026-12-24*
+
+**Conclusion.** The revised diagnosis of Yates (2004), with `described_in: yates2004a`, until the later one of Yates (2010) can be read. Seven of its ten autapomorphies are kept. Two are reported in other sauropodomorphs and form the combination entry, and one is rejected. Governs `diagnostic_features` and `described_in` on [*Anchisaurus*](../../../genera/A/Anchisaurus.yml).
+
+**Evidence.**
+- yates2004a, p. 6: "a basal sauropod with the following autapomorphies".
+- pol2011b, p. 5, in the diagnosis of *Leonerasaurus*: "flattened ischial shafts (paralleled in *Anchisaurus*)", and a long preacetabular process of the ilium.
+- iczn2015a, p. 176: the "fragmentary and non-diagnostic holotype" was replaced by "an almost complete skull and skeleton (YPM1883".
+
+**Ruled out.**
+- *The short basipterygoid processes.* Galton and Kermack (2010, p. 365), citing Fedak and Galton (2007), find them "of normal proportions for a basal sauropodomorph".
+- *Dropping the characters that Sereno (2007) and Galton (2012) reject or doubt.* Both papers call the species a nomen dubium, on the holotype that has since been replaced.
+- *Taking the seven autapomorphies of Yates (2010) from Galton (2012, p. 47), who lists them.* The paper itself was not read.
+
+**Open.** Yates (2010) and Fedak and Galton (2007) were not read. Whether the neotype has the foramen of the second sacral rib is contested: Yates (2004) reports it there, and Galton (2012, p. 47) finds it absent.
+
 ## Which synonym blocks are *Yaleosaurus*, *Ammosaurus* and their type species placed under?
 
 *2026-12-07*
@@ -50,10 +68,18 @@
 
 ## References
 
+- `yates2004a`: Yates, A. M. (2004). Anchisaurus polyzelus (Hitchcock): the smallest known sauropod dinosaur and the evolution of gigantism among sauropodomorph dinosaurs. *Postilla* 230: 1-57.
+- `pol2011b`: Pol, D.; Garrido, A.; Cerda, I. A. (2011). A New Sauropodomorph Dinosaur from the Early Jurassic of Patagonia and the Origin and Evolution of the Sauropod-type Sacrum. *PLoS ONE* 6(1): e14572. doi:10.1371/journal.pone.0014572
 - `iczn2015a`: International Commission on Zoological Nomenclature (2015). Opinion 2361 (Case 3561). Anchisaurus Marsh, 1885 (Dinosauria, Sauropodomorpha): usage conserved by designation of a neotype for its type species Megadactylus polyzelus Hitchcock, 1865. *Bulletin of Zoological Nomenclature* 72(2): 176-177. doi:10.21805/bzn.v72i2.a2
 - `galton2012a`: Galton, P. M. (2012). Case 3561. Anchisaurus Marsh, 1885 (Dinosauria, Sauropodomorpha): proposed conservation of usage by designation of a neotype for its type species Megadactylus polyzelus Hitchcock, 1865. *Bulletin of Zoological Nomenclature* 69(1): 44-50. doi:10.21805/bzn.v69i1.a14
 - `marsh1891a`: Marsh, O. C. (1891). Notice of new vertebrate fossils. *American Journal of Science* s3-42(249): 265-269. doi:10.2475/ajs.s3-42.249.265
-- `yates2004a`: Yates, A. M. (2004). Anchisaurus polyzelus (Hitchcock): the smallest known sauropod dinosaur and the evolution of gigantism among sauropodomorph dinosaurs. *Postilla* 230: 1-57.
 - `olsen1984a`: Olsen, P. E.; Galton, P. M. (1984). A review of the reptile and amphibian assemblages from the Stormberg of southern Africa, with special emphasis on the footprints and the age of the Stormberg. *Palaeontologia Africana* 25: 87-110.
 - `galton2004a`: Galton, P. M.; Upchurch, P. (2004). Prosauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 232-258. University of California Press, Berkeley.
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
+
+## Other references
+
+- `yates2010c`: Yates, A. M. (2010). A revision of the problematic sauropodomorph dinosaurs from Manchester, Connecticut and the status of Anchisaurus Marsh. *Palaeontology* 53(4): 739-752. doi:10.1111/j.1475-4983.2010.00952.x
+- `fedak2007a`: Fedak, T.; Galton, P. M. (2007). New information on the braincase and skull of Anchisaurus polyzelus (Lower Jurassic, Connecticut, USA; Saurischia: Sauropodomorpha): implications for sauropodomorph systematics. In *Evolution and Palaeobiology of Early Sauropodomorph Dinosaurs (Barrett, P. M.; Batten, D. J., eds.)*, pp. 245-260. *Special Papers in Palaeontology* 77.
+- `galton2010b`: Galton, P. M.; Kermack, D. (2010). The anatomy of Pantydraco caducus, a very basal sauropodomorph dinosaur from the Rhaetian (Upper Triassic) of South Wales, UK. *Revue de Paléobiologie* 29: 341-404.
+- `sereno2007a`: Sereno, P. C. (2007). Basal Sauropodomorpha: historical and recent phylogenetic hypotheses, with comments on Ammosaurus major (Marsh, 1889). *Special Papers in Palaeontology* 77: 261-289.

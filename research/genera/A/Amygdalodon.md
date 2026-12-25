@@ -1,5 +1,20 @@
 # *Amygdalodon*
 
+## Which diagnosis does *Amygdalodon* carry?
+
+*2026-12-24*
+
+**Conclusion.** The diagnosis of Pol and colleagues (2022), which gives the tooth enamel as the only autapomorphy. The other five characters form the combination entry. Governs `diagnostic_features` on [*Amygdalodon*](../../../genera/A/Amygdalodon.yml).
+
+**Evidence.**
+- pol2022a, p. 135: "diagnosed by the following unique combination of characters (autapomorphy indicated with *)". The asterisk stands with the enamel.
+
+**Ruled out.**
+- *The flared walls of the neural canal as an autapomorphy.* Rauhut (2003, p. 179) calls the character apomorphic. The later diagnosis marks its autapomorphy, and leaves this one unmarked.
+- *Leaving out the characters of the teeth.* Rauhut (2003) limits the species to three dorsal vertebrae, but Pol and colleagues (2022) refer the teeth to it again.
+
+**Open.** Whether the teeth belong to the same animal as the lectotype, a dorsal vertebra. Four of the six characters, the autapomorphy among them, depend on it. Carballido and Pol (2010), who describe the teeth, was not read.
+
 ## Is Cañadón Puelman a different type locality from the Pampa de Agnía slope?
 
 *2026-08-12*
@@ -18,7 +33,11 @@
 
 ## References
 
+- `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4
 - `cabrera1947a`: Cabrera, A. (1947). Un saurópodo nuevo del Jurásico de Patagonia [A New Sauropod from the Jurassic of Patagonia]. *Instituto del Museo de la Universidad Nacional de La Plata, Notas del Museo de La Plata, Paleontología* 12(95): 1-17.
 - `rauhut2003c`: Rauhut, O. W. M. (2003). Revision of Amygdalodon patagonicus Cabrera, 1947 (Dinosauria, Sauropoda). *Fossil Record* 6: 173-181. doi:10.1002/mmng.20030060110
-- `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4
 - `nullo1975a`: Nullo, F.; Proserpio, C. (1975). La Formación Taquetrén en Cañadón del Zaino (Chubut) y sus relaciones estratigráficas en el ámbito de la Patagonia, de acuerdo a la flora, República Argentina [The Taquetrén Formation at Cañadón del Zaino (Chubut) and its stratigraphic relationships within Patagonia, according to the flora, Argentina]. *Revista de la Asociación Geológica Argentina* 30(2): 133-150.
+
+## Other references
+
+- `carballido2010b`: Carballido, J. L.; Pol, D. (2010). The dentition of Amygdalodon patagonicus (Dinosauria: Sauropoda) and the dental evolution in basal sauropods. *Comptes Rendus Palevol* 9(3): 83-93. doi:10.1016/j.crpv.2010.01.003

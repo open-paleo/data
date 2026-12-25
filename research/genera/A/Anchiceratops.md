@@ -1,5 +1,20 @@
 # *Anchiceratops*
 
+## Which diagnosis does *Anchiceratops* carry?
+
+*2026-12-24*
+
+**Conclusion.** The generic characters given by Sternberg (1929), as one combination entry, until a newer diagnosis can be read. Governs `diagnostic_features` on [*Anchiceratops*](../../../genera/A/Anchiceratops.yml).
+
+**Evidence.**
+- sternberg1929b, p. 35: the six generic characters, none of them marked.
+- ryan2010a, p. 185, on the paired processes of the frill: "a pair occurring on the caudodorsal surface of the parietal midline bar of *Agujaceratops, Anchiceratops* and *Pentaceratops*".
+
+**Ruled out.**
+- *The characters of Brown (1914) that Sternberg leaves out,* such as the form of the brow horns. Sternberg's (1929) second species, *A. longirostris*, differs in several of them.
+
+**Open.** Mallon and colleagues (2011), a study of variation in the skull, was not read. It probably gives a later diagnosis, and may reject characters such as the size of the horns and the epoccipital bones.
+
 ## Where was the *Anchiceratops ornatus* holotype collected?
 
 *2026-08-12*
@@ -17,7 +32,12 @@
 
 ## References
 
-- `brown1914a`: Brown, B. (1914). Anchiceratops, a new genus of horned dinosaurs from the Edmonton Cretaceous of Alberta. With discussion of the origin of the ceratopsian crest and the brain casts of Anchiceratops and Trachodon. *Bulletin of the American Museum of Natural History* 33(33): 539-548.
 - `sternberg1929b`: Sternberg, C. M. (1929). A new species of horned dinosaur from the Upper Cretaceous of Alberta. *National Museum of Canada Bulletin* 54: 34-37.
+- `ryan2010a`: Ryan, M. J.; Russell, A. P.; Hartman, S. (2010). A new chasmosaurine ceratopsid from the Judith River Formation, Montana. In *New Perspectives on Horned Dinosaurs: The Royal Tyrrell Museum Ceratopsian Symposium (Ryan, M. J.; Chinnery-Allgeier, B. J.; Eberth, D. A., eds.)*, pp. 181-188. Indiana University Press, Bloomington.
+- `brown1914a`: Brown, B. (1914). Anchiceratops, a new genus of horned dinosaurs from the Edmonton Cretaceous of Alberta. With discussion of the origin of the ceratopsian crest and the brain casts of Anchiceratops and Trachodon. *Bulletin of the American Museum of Natural History* 33(33): 539-548.
 - `eberth2012a`: Eberth, D. A.; Braman, D. R. (2012). A revised stratigraphy and depositional history for the Horseshoe Canyon Formation (Upper Cretaceous), southern Alberta plains. *Canadian Journal of Earth Sciences* 49(9): 1053-1086. doi:10.1139/e2012-035
 - `fowler2020a`: Fowler, D. W.; Freedman Fowler, E. A. (2020). Transitional evolutionary forms in chasmosaurine ceratopsid dinosaurs: evidence from the Campanian of New Mexico. *PeerJ* 8: e9251. doi:10.7717/peerj.9251
+
+## Other references
+
+- `mallon2011a`: Mallon, J. C.; Holmes, R. B.; Eberth, D. A.; Ryan, M. J.; Anderson, J. S. (2011). Variation in the skull of Anchiceratops (Dinosauria: Ceratopsidae) from the Horseshoe Canyon Formation (Upper Cretaceous) of Alberta. *Journal of Vertebrate Paleontology* 31(5): 1047-1071. doi:10.1080/02724634.2011.601484

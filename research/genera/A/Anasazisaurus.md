@@ -1,5 +1,20 @@
 # *Anasazisaurus*
 
+## Which diagnosis does *Anasazisaurus* carry?
+
+*2026-12-24*
+
+**Conclusion.** The revised diagnosis of the species by Prieto-Márquez (2013), with `described_in: prieto-márquez2013c`. The paper moves the species to *Kritosaurus* but keeps it and rejects none of its characters. Two of its three autapomorphies are kept as such. The crest isn't unique, because a later paper reports the same one in *Kritosaurus navajovius*. Governs `diagnostic_features` and `described_in` on [*Anasazisaurus*](../../../genera/A/Anasazisaurus.yml).
+
+**Evidence.**
+- prieto-márquez2013c, p. 13 of the advance copy: "Saurolophine hadrosaurid of the genus *Kritosaurus* possessing the following autapomorphies".
+- longrich2024b, p. 21: "In *Kritosaurus navajovius*, *Kritosaurus* (*Anasazisaurus*) *horneri*, and, to a lesser degree, in *Naashoibitosaurus ostromi*, this crest is posteriorly extended".
+
+**Ruled out.**
+- *The one character of Lucas and colleagues (2006).* The later diagnosis includes it, as part of the crest.
+
+**Open.** Whether *K. navajovius* has a crest. Prieto-Márquez (2013) finds no unambiguous evidence of one.
+
 ## Is *Anasazisaurus horneri* valid?
 
 *2026-10-24*
@@ -35,5 +50,6 @@
 ## References
 
 - `prieto-márquez2013c`: Prieto-Márquez, A. (2013). Skeletal morphology of Kritosaurus navajovius (Dinosauria: Hadrosauridae) from the Late Cretaceous of the North American south-west, with an evaluation of the phylogenetic systematics and biogeography of Kritosaurini. *Journal of Systematic Palaeontology* 12(2): 133-175. doi:10.1080/14772019.2013.770417
+- `longrich2024b`: Longrich, N. R.; Ramírez-Velasco, A. A.; Kirkland, J.; Bermúdez Torres, A. E.; Serrano-Brañas, C. I. (2024). Coahuilasaurus lipani, a New Kritosaurin Hadrosaurid from the Upper Campanian Cerro Del Pueblo Formation, Northern Mexico. *Diversity* 16(9). doi:10.3390/d16090531
 - `lucas2006b`: Lucas, S. G.; Spielmann, J. A.; Sullivan, R. M.; Hunt, A. P.; Gates, T. (2006). Anasazisaurus, a hadrosaurian dinosaur from the Upper Cretaceous of New Mexico. *New Mexico Museum of Natural History and Science Bulletin*.
 - `hunt1993a`: Hunt, A. P.; Lucas, S. G. (1993). Cretaceous vertebrates of New Mexico. *New Mexico Museum of Natural History and Science Bulletin* 2: 77-91.
