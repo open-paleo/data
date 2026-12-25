@@ -1,5 +1,21 @@
 # *Bashanosaurus*
 
+## Which diagnosis does *Bashanosaurus* carry?
+
+*2026-12-25*
+
+**Conclusion.** That of Dai and colleagues (2022). Four of its five autapomorphies stay. Two later papers report parapophyses on stalks in other stegosaurs. Governs `diagnostic_features` on [*Bashanosaurus*](../../../genera/B/Bashanosaurus.yml).
+
+**Evidence.**
+- dai2022b, p. 2 of the article: "differs from all other stegosaurs by possession of the following autapomorphies".
+- li2024a, p. 7: in *Baiyinosaurus* the parapophysis is "elevated on a short stalk".
+- yao2026b, p. 12: *Baiyinosaurus*, *Huayangosaurus* and *Bashanosaurus* "exhibit parapophyses borne on elevated stalks".
+
+**Ruled out.**
+- *The stalks as an autapomorphy because of their height.* Yao and colleagues (p. 11) still use the high stalks to tell *Guanganosaurus* apart, but not the other two genera.
+
+**Open.** Nothing.
+
 ## What stage does *Bashanosaurus* take?
 
 *2026-10-12*
@@ -36,4 +52,6 @@
 ## References
 
 - `dai2022b`: Dai, H.; Li, N.; Maidment, S. C. R.; Wei, G.; Zhou, Y.; Hu, X.; Ma, Q.; Wang, X.; Hu, H.; Peng, G. (2022). New stegosaurs from the Middle Jurassic Lower Member of the Shaximiao Formation of Chongqing, China. *Journal of Vertebrate Paleontology* 41(5). doi:10.1080/02724634.2021.1995737
+- `li2024a`: Li, N.; Maidment, S. C. R.; Li, D.; You, H.; Peng, G. (2024). A new stegosaur (Dinosauria: Ornithischia) from the Middle Jurassic of Gansu Province, China. *Scientific Reports* 14(1). doi:10.1038/s41598-024-66280-x
+- `yao2026b`: Yao, X.; Xu, X.; Wang, X. (2026). A new transitional stegosaur from the Upper Jurassic of the Sichuan Basin, south-western China. *Journal of Systematic Palaeontology* 24(2): 2767674. doi:10.1080/14772019.2026.2767674
 - `dai2020a`: Dai, H.; Benson, R.; Hu, X.; Ma, Q.; Tan, C.; Li, N.; Xiao, M.; Hu, H.; Zhou, Y.; Wei, Z.; Zhang, F.; Jiang, S.; Li, D.; Peng, G.; Yu, Y.; Xu, X. (2020). A new possible megalosauroid theropod from the Middle Jurassic Xintiangou Formation of Chongqing, People's Republic of China and its implication for early tetanuran evolution. *Scientific Reports* 10(1). doi:10.1038/s41598-019-56959-x

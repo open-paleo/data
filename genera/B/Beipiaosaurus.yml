@@ -14,13 +14,17 @@ appearance:
     - feather crest
   integument: feathered
 diagnostic_features:
-  - Shorter and more bulbous tooth crowns than other therizinosauroids
-  - Tridactyl pes with a splint-like proximal first metatarsal (metatarsal I
-    does not contact the tarsus)
-  - Shallow anterior iliac process
-  - Long manus approximately 10% longer than the femur
-  - Elongated lateral articular surface on the palmar side of manual phalanx I-1
-  - Proximally compressed metatarsals III and IV
+  - Elongated joint surface on the lateral side of the first bone of the thumb.
+  - S-shaped obturator process of the ischium, with its far end bent downward.
+  - Ischial boot about twice as deep from front to back as the lower part of the
+    shaft.
+  - Last four dorsal vertebrae fused together (putative autapomorphy).
+  - Pygostyle made up of as many as seven caudal vertebrae (putative
+    autapomorphy).
+  - Prominent triangular flange on the lower outer side of metacarpal I
+    (putative autapomorphy).
+  - Low ridge on the front of the femoral shaft that runs up from the medial
+    condyle (not unique).
 identifiers:
   - source: pbdb
     id: "68240"
@@ -67,6 +71,7 @@ species:
         min: 27
         max: 50
     erected_in: xu1999b
+    described_in: zanno2010a
 notable_specimens:
   - specimen_id: [STM 31-1]
     institution: STM
@@ -82,6 +87,8 @@ notable_specimens:
     references: [li2014b]
 references:
   - id: xu1999b
+  - id: zanno2010a
+    notes: Revises the diagnosis.
   - id: wang2016a
     notes: Raises the Jianshangou to member rank and places the Sihetun
       exposures that produced the holotype within it.

@@ -1,5 +1,22 @@
 # *Beipiaosaurus*
 
+## Which diagnosis does *Beipiaosaurus* carry?
+
+*2026-12-25*
+
+**Conclusion.** The revised diagnosis of Zanno (2010), the latest one read. Three of its four autapomorphies stay. The paper reports the ridge of the femur in several oviraptorosaurs, so it isn't unique. The three characters that the paper hedges are tentative. Governs `diagnostic_features` and `described_in: zanno2010a` on [*Beipiaosaurus*](../../../genera/B/Beipiaosaurus.yml).
+
+**Evidence.**
+- zanno2010a, p. 515: "A therizinosaurian bearing the following autapomorphies".
+- zanno2010a, p. 516, on the ridge: "also present on several oviraptorosaurians, but not on more basal therizinosaurians".
+- liao2026a, p. 31: "see Supplemental materials 2 for revised diagnoses of *B. inexpectus*".
+
+**Ruled out.**
+- *The eight characters of Xu and colleagues (1999).* Zanno (2010) keeps only the joint surface of the thumb and calls the others primitive.
+- *The proportions and curvature of the second hand claw, the deep mandibular fenestra and the frontal process.* Liao and colleagues (2026) find them in *Kayrasaurus* too.
+
+**Open.** The supplement of Liao and colleagues (2026), which holds a newer diagnosis, was not read. Neither were Liao and Xu (2019), on the skull, and Liao and colleagues (2021), on the skeleton.
+
 ## Which member of the Yixian Formation is the *Beipiaosaurus* holotype from?
 
 *2026-08-15*
@@ -32,6 +49,8 @@
 
 ## References
 
+- `zanno2010a`: Zanno, L. E. (2010). A taxonomic and phylogenetic re-evaluation of Therizinosauria (Dinosauria: Maniraptora). *Journal of Systematic Palaeontology* 8(4): 503-543. doi:10.1080/14772019.2010.488045
+- `liao2026a`: Liao, C. C.; Freimuth, W. J.; Zanno, L. E.; Xu, X. (2026). A new therizinosaur from the Early Cretaceous Jehol Biota and ecomorphological patterns among early therizinosaurians. *Journal of Systematic Palaeontology* 24(2): 2710287. doi:10.1080/14772019.2026.2710287
 - `xu1999b`: Xu, X.; Tang, Z. L.; Wang, X. L. (1999). A therizinosauroid dinosaur with integumentary structures from China. *Nature* 399(6734): 350-354. doi:10.1038/20670
 - `wang2016a`: Wang, Y.; Olsen, P. E.; Sha, J.; Yao, X.; Liao, H.; Pan, Y.; Kinney, S.; Zhang, X.; Rao, X. (2016). Stratigraphy, correlation, depositional environments, and cyclicity of the Early Cretaceous Yixian and ?Jurassic-Cretaceous Tuchengzi formations in the Sihetun area (NE China) based on three continuous cores. *Palaeogeography, Palaeoclimatology, Palaeoecology*.
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.

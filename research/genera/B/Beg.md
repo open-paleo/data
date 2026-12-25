@@ -1,5 +1,21 @@
 # *Beg*
 
+## Which diagnosis does *Beg* carry?
+
+*2026-12-25*
+
+**Conclusion.** That of Yu and colleagues (2020), with five autapomorphies. The two characters that the diagnosis lists after them form the combination. Governs `diagnostic_features` on [*Beg*](../../../genera/B/Beg.yml).
+
+**Evidence.**
+- yu2020a, p. 2: "possessing the following autapomorphies".
+- yu2020a, p. 3: "*Beg* is the only known taxon with four premaxillary teeth".
+
+**Ruled out.**
+- *The antorbital fossa as an autapomorphy.* The description calls its outline unique among basal ceratopsians, but the diagnosis lists it apart from the autapomorphies.
+- *The four premaxillary teeth as a character that isn't unique.* The holotype of *Auroraceratops* seems to have four on one side, but Morschhauser and colleagues (2018) advise skepticism, and all other specimens have three.
+
+**Open.** The description has a deep groove on the underside of the jugal, not a pit. The paper doesn't state whether they are the same.
+
 ## Does *Beg* take the upper part of the Ulaanoosh Formation?
 
 *2026-10-12*
@@ -49,3 +65,7 @@
 
 - `yu2020a`: Yu, C.; Prieto-Márquez, A.; Chinzorig, T.; Badamkhatan, Z.; Norell, M. (2020). A neoceratopsian dinosaur from the Early Cretaceous of Mongolia and the early evolution of Ceratopsia. *Communications Biology* 3: 499:1-8. doi:10.1038/s42003-020-01222-7
 - `paul2024a`: Paul, G. S. (2024). The Princeton Field Guide to Dinosaurs (3rd ed.). Princeton University Press.
+
+## Other references
+
+- `morschhauser2018b`: Morschhauser, E. M.; Li, D.; You, H.; Dodson, P. (2018). Cranial anatomy of the basal neoceratopsian Auroraceratops rugosus (Ornithischia: Ceratopsia) from the Yujingzi Basin, Gansu Province, China. *Journal of Vertebrate Paleontology* 38(sup1): 36-68. doi:10.1080/02724634.2017.1399136
