@@ -1,5 +1,22 @@
 # *Bagaceratops*
 
+## Which diagnosis does *Bagaceratops* carry?
+
+*2026-12-25*
+
+**Conclusion.** That of Czepiński (2019), with four autapomorphies. The three further features that the paper shares out among other protoceratopsids form the combination. Fused nasals also occur in Ceratopsidae, but there they fuse during growth, while here even the smallest specimens have them. Governs `diagnostic_features` and `described_in: czepiński2019a` on [*Bagaceratops*](../../../genera/B/Bagaceratops.yml).
+
+**Evidence.**
+- czepiński2019a, p. 11: "I confirm the following set of distinct features listed earlier".
+- czepiński2019a, p. 11, on the long gap and the missing angular process: "features seen only in a few specimens of *Protoceratops* spp."
+- czepiński2020a, p. 486, on the nasals: "in the latter the nasal fusion occurs during the ontogeny".
+
+**Ruled out.**
+- *The presence of the accessory fenestra as a combination character.* *Breviceratops* has one too; the autapomorphy is its size, form and contact.
+- *The diagnoses of* Gobiceratops *and* Magnirostris. Czepiński sinks both and rejects their characters.
+
+**Open.** Nothing.
+
 ## Which synonym blocks are *Platyceratops*, *Magnirostris*, *Lamaceratops*, *Gobiceratops* and their type species placed under?
 
 *2026-12-07*
@@ -40,8 +57,9 @@
 
 ## References
 
-- `makovicky2006a`: Makovicky, P. J.; Norell, M. A. (2006). Yamaceratops dorngobiensis, a New Primitive Ceratopsian (Dinosauria: Ornithischia) from the Cretaceous of Mongolia. *American Museum Novitates* 3530: 1-42. doi:10.1206/0003-0082(2006)3530[1:ydanpc]2.0.co;2
 - `czepiński2019a`: Czepiński, Ł. (2019). Ontogeny and variation of a protoceratopsid dinosaur Bagaceratops rozhdestvenskyi from the Late Cretaceous of the Gobi Desert. *Historical Biology* 32: 1394-1421. doi:10.1080/08912963.2019.1593404
+- `czepiński2020a`: Czepiński, Ł. (2020). New protoceratopsid specimens improve the age correlation of the Upper Cretaceous Gobi Desert strata. *Acta Palaeontologica Polonica* 65(3): 481-497. doi:10.4202/app.00701.2019
+- `makovicky2006a`: Makovicky, P. J.; Norell, M. A. (2006). Yamaceratops dorngobiensis, a New Primitive Ceratopsian (Dinosauria: Ornithischia) from the Cretaceous of Mongolia. *American Museum Novitates* 3530: 1-42. doi:10.1206/0003-0082(2006)3530[1:ydanpc]2.0.co;2
 - `ishikawa2023a`: Ishikawa, H.; Tsuihiji, T.; Manabe, M. (2023). Furcatoceratops elucidans, a new centrosaurine (Ornithischia: Ceratopsidae) from the upper Campanian Judith River Formation, Montana, USA. *Cretaceous Research* 151. doi:10.1016/j.cretres.2023.105660
 - `alifanov2003b`: Alifanov, V. R. (2003). Two new dinosaurs of the infraorder Neoceratopsia (Ornithischia) from the Upper Cretaceous of the Nemegt depression, Mongolian People's Republic. *Paleontological Journal* 37(5): 524-534.
 - `alifanov2008a`: Alifanov, V. R. (2008). The tiny horned dinosaur Gobiceratops minutus gen. et sp. nov. (Bagaceratopidae, Neoceratopsia) from the Upper Cretaceous of Mongolia. *Paleontological Journal* 42: 621-633.

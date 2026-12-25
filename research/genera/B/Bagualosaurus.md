@@ -1,5 +1,22 @@
 # *Bagualosaurus*
 
+## Which diagnosis does *Bagualosaurus* carry?
+
+*2026-12-25*
+
+**Conclusion.** That of Pretto and colleagues (2018), with two autapomorphies and the other eleven characters in one combination. Governs `diagnostic_features` on [*Bagualosaurus*](../../../genera/B/Bagualosaurus.yml).
+
+**Evidence.**
+- pretto2018a, p. 4: "with a unique combination of features, including (\* = autapomorphies)".
+- pretto2018a, p. 25, on the roof of the hip socket: "rather unique among sauropodomorphs, with only one potential analogue".
+- pretto2018a, p. 26, on the groove: "not seen in any other of the compared taxa".
+
+**Ruled out.**
+- *The hip socket as a character that isn't unique.* The analogue, an unnamed ilium from the Elliot Formation, is only a possible one.
+- *Dropping the straight lower margin of the hip socket.* Novas and colleagues (2021, p. 31) write only that it seems slightly more notched than in some relatives.
+
+**Open.** The supporting information, which holds additional diagnostic features, was not read.
+
 ## On what does the Alemoa Member rest for *Bagualosaurus agudoensis*?
 
 *2026-08-13*
