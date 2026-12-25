@@ -1,5 +1,21 @@
 # *Agustinia*
 
+## Which characters of *Agustinia* are autapomorphies?
+
+*2026-12-24*
+
+**Conclusion.** All three of the revised diagnosis of Bellardini and colleagues (2022). Governs `diagnostic_features` on [*Agustinia*](../../../genera/A/Agustinia.yml).
+
+**Evidence.**
+- bellardini2022b, p. 2412: the validity of the species "is supported by the following autapomorphies and a unique combination of morphological traits".
+- bellardini2022b, p. 2413, caption of Figure 4: "New morphological features proposed as autapomorphies of *Agustinia*", of all three.
+
+**Ruled out.**
+- *The laminae of metatarsal I as a combination character.* Bellardini and colleagues (2025, p. 13) mention "thin longitudinal crests seen in *Lavocatisaurus* and *Agustinia*", but on the lateral surfaces of the bone. The laminae of the diagnosis are on the anterior and posterior surfaces, and the 2022 paper (p. 2426) reports only the posterior one in *Lavocatisaurus*.
+- *The osteoderms and other characters of Bonaparte (1999).* Bellardini and colleagues (2022) reject all of them.
+
+**Open.** Nothing.
+
 ## Where on Cerro de los Leones was the *Agustinia* holotype found?
 
 *2026-08-11*
@@ -18,6 +34,6 @@
 
 ## References
 
+- `bellardini2022b`: Bellardini, F.; Coria, R. A.; Windholz, G. J.; Martinelli, A. G.; Baiano, M. A. (2022). Revisiting the Early Cretaceous sauropod Agustinia ligabuei (Dinosauria: Diplodocoidea) from southern Neuquén Basin (Patagonia, Argentina), with implications on the early evolution of rebbachisaurids. *Historical Biology* 35(12). doi:10.1080/08912963.2022.2142911
 - `bonaparte1999c`: Bonaparte, J. F. (1999). An armoured sauropod from the Aptian of northern Patagonia, Argentina. In *Proceedings of the Second Gondwanan Dinosaur Symposium (Tomida, Y.; Rich, T. H.; Vickers-Rich, P., eds.)*, pp. 1-12. *National Science Museum Monographs* 15.
 - `martinelli2007b`: Martinelli, A. G.; Garrido, A. C.; Forasiepi, A. M.; Paz, E. R.; Gurovich, Y. (2007). Notes on fossil remains from the Early Cretaceous Lohan Cura Formation, Neuquén Province, Argentina. *Gondwana Research* 11(4): 537-552.
-- `bellardini2022b`: Bellardini, F.; Coria, R. A.; Windholz, G. J.; Martinelli, A. G.; Baiano, M. A. (2022). Revisiting the Early Cretaceous sauropod Agustinia ligabuei (Dinosauria: Diplodocoidea) from southern Neuquén Basin (Patagonia, Argentina), with implications on the early evolution of rebbachisaurids. *Historical Biology* 35(12). doi:10.1080/08912963.2022.2142911

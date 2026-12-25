@@ -1,5 +1,25 @@
 # *Aeolosaurus*
 
+## Which diagnoses do *Aeolosaurus* and its two species carry?
+
+*2026-12-24*
+
+**Conclusion.** The genus takes the diagnosis of Casal and colleagues (2007), *A. rionegrinus* the emended diagnosis printed by Santucci and Filippi (2022), and *A. colhuehuapensis* the diagnosis of its naming paper. Neither character of the genus is an autapomorphy now, because later papers report both in other titanosaurs. One character of *A. colhuehuapensis*, the lamina below the prespinal lamina, is an autapomorphy. Governs `diagnostic_features` on the genus and both species, and `described_in` on *A. rionegrinus*, of [*Aeolosaurus*](../../../genera/A/Aeolosaurus.yml).
+
+**Evidence.**
+- casal2007a, p. 55: the modified diagnosis of the genus, drawn up for these two species (translated).
+- mocho2024a, p. 7, on the postzygapophyses of *Qunkasaura*: "located at the level of the anterior articular surface".
+- saegusa2014a, p. 52, on the double facets of the chevrons, which it reports in many sauropods: "its taxonomic value is not certain".
+- casal2007a, p. 58: the deep fossa and the lamina are "considerados autapomorfías de *Aeolosaurus colhuehuapensis*".
+- filippi2011a, p. 5, on the fossae of *Petrobrasaurus*: "Another taxon that presents similar fossae is *Aeolosaurus colhuehuapensis*".
+- santucci2022a, p. 377: "*A. rionegrinus* is defined by the following characteristics".
+
+**Ruled out.**
+- *The genus diagnosis of Santucci and De Arruda-Campos (2011), as Santucci and Filippi (2022) report it.* It was drawn up to include *A. maximus*, now the type species of *Arrudatitan*.
+- *The shorter prezygapophyses and the more inclined postzygapophyses of* A. colhuehuapensis. Neither is in a diagnosis of the species.
+
+**Open.** Santucci and De Arruda-Campos (2011), the source of the diagnosis of *A. rionegrinus*, and Powell (1987), which names the genus, were not read.
+
 ## Is the *Aeolosaurus rionegrinus* holotype MJG-R 1 or MPCA 27174?
 
 *2026-08-01*
@@ -18,6 +38,15 @@
 
 ## References
 
+- `casal2007a`: Casal, G.; Martínez, R. D.; Luna, M.; Sciutto, J. C.; Lamanna, M. C. (2007). Aeolosaurus colhuehuapensis sp. nov. (Sauropoda, Titanosauria) de la Formación Bajo Barreal, Cretácico superior de Argentina. *Revista Brasileira de Paleontologia* 10(1): 53-62. doi:10.4072/rbp.2007.1.05
+- `mocho2024a`: Mocho, P.; Escaso, F.; Marcos-Fernández, F.; Páramo, A.; Sanz, J. L.; Vidal, D.; Ortega, F. (2024). A Spanish saltasauroid titanosaur reveals Europe as a melting pot of endemic and immigrant sauropods in the Late Cretaceous. *Communications Biology* 7(1). doi:10.1038/s42003-024-06653-0
+- `saegusa2014a`: Saegusa, H.; Ikeda, T. (2014). A new titanosauriform sauropod (Dinosauria: Saurischia) from the Lower Cretaceous of Hyogo, Japan. *Zootaxa* 3848(1). doi:10.11646/zootaxa.3848.1.1
+- `filippi2011a`: Filippi, L. S.; Canudo, J. I.; Salgado, J. L.; Garrido, A.; García, R.; Cerda, I. A.; Otero, A. (2011). A new sauropod titanosaur from the Plottier Formation (Upper Cretaceous) of Patagonia (Argentina). *Geologica Acta* 9(1): 1-12. doi:10.1344/105.000001648
 - `santucci2022a`: Santucci, R. M.; Filippi, L. S. (2022). Last titans: Titanosaurs from the Campanian–Maastrichtian age. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 341-391. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_10
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
+
+## Other references
+
+- `santucci2011a`: Santucci, R. M.; De Arruda-Campos, A. C. (2011). A new sauropod (Macronaria, Titanosauria) from the Adamantina Formation, Bauru Group, Upper Cretaceous of Brazil and the phylogenetic relationships of Aeolosaurini. *Zootaxa* 3085(1): 1-33. doi:10.11646/zootaxa.3085.1.1
+- `powell1987a`: Powell, J. E. (1987). The Late Cretaceous fauna of Los Alamitos, Patagonia, Argentina part VI-the titanosaurids. *Revista del Museo Argentina de Ciencias Naturales "Bernardino Rivadavia" e Instituto Nacional de Investigacion de las Ciencias Naturales: Paleontología* 3(3): 147-153.

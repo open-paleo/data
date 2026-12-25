@@ -1,5 +1,20 @@
 # *Aerosteon*
 
+## Which diagnosis does *Aerosteon* carry?
+
+*2026-12-24*
+
+**Conclusion.** The emended diagnosis of Carrano and colleagues (2012), with `described_in: carrano2012a`. Both its characters are putative autapomorphies. Governs `diagnostic_features` and `described_in` on [*Aerosteon*](../../../genera/A/Aerosteon.yml).
+
+**Evidence.**
+- carrano2012a, p. 222: "our emended diagnosis comprises two probable autapomorphies that are absent in all other allosauroids, including a likely sister taxon of *Aerosteon*, *Megaraptor*".
+
+**Ruled out.**
+- *The diagnosis of Sereno and colleagues (2008).* Carrano and colleagues (2012) find most of its characters in other allosauroids, or unable to be compared.
+- *The two fossae of the coracoid as a combination character.* Later papers report the lower fossa in other megaraptorids (porfiri2018a, p. 313), but none of those read reports the pair.
+
+**Open.** Aranciaga Rolando and colleagues (2021), an osteology of the species, was not read. It may give a later diagnosis.
+
 ## Which formation is the *Aerosteon* holotype from, the Anacleto or the Plottier?
 
 *2026-08-11*
@@ -39,10 +54,14 @@
 
 ## References
 
-- `sereno2008b`: Sereno, P. C.; Martínez, R. N.; Wilson, J. A.; Varricchio, D. J.; Alcober, O. A.; Larsson, H. C. E. (2008). Evidence for Avian Intrathoracic Air Sacs in a New Predatory Dinosaur from Argentina. *PLoS ONE* 3(9): e3303. doi:10.1371/journal.pone.0003303
 - `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `porfiri2018a`: Porfiri, J. D.; Juárez Valieri, R. D.; Santos, D. D. D.; Lamanna, M. C. (2018). A new megaraptoran theropod dinosaur from the Upper Cretaceous Bajo de la Carpa Formation of northwestern Patagonia. *Cretaceous Research* 89: 302-319. doi:10.1016/j.cretres.2018.03.014
+- `sereno2008b`: Sereno, P. C.; Martínez, R. N.; Wilson, J. A.; Varricchio, D. J.; Alcober, O. A.; Larsson, H. C. E. (2008). Evidence for Avian Intrathoracic Air Sacs in a New Predatory Dinosaur from Argentina. *PLoS ONE* 3(9): e3303. doi:10.1371/journal.pone.0003303
 - `ibiricu2025a`: Ibiricu, L. M.; Lamanna, M. C.; Álvarez, B. N.; Cerda, I. A.; Caglianone, J. L.; Cardozo, N. V.; Luna, M.; Martínez, R. D. (2025). Latest Cretaceous megaraptorid theropod dinosaur sheds light on megaraptoran evolution and palaeobiology. *Nature Communications* 16(1). doi:10.1038/s41467-025-63793-5
 - `novas2013a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Porfiri, J.; Canale, J. I. (2013). Evolution of the carnivorous dinosaurs during the Cretaceous: The evidence from Patagonia. *Cretaceous Research* 45: 174-215.
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `garrido2010a`: Garrido, A. C. (2010). Estratigrafía del Grupo Neuquén, Cretácico Superior de la Cuenca Neuquina (Argentina): nueva propuesta de ordenamiento litoestratigráfico [Stratigraphy of the Neuquén Group, Upper Cretaceous of the Neuquén Basin (Argentina): a new proposal for lithostratigraphic arrangement]. *Revista del Museo Argentino de Ciencias Naturales, Nueva Serie* 12(2): 121-177. doi:10.22179/REVMACN.12.239
+
+## Other references
+
+- `aranciagarolando2021b`: Aranciaga Rolando, A.; Méndez, A.; Canale, J.; Novas, F. (2021). Osteology of Aerosteon riocoloradensis (Sereno et al. 2008) a large megaraptoran (Dinosauria: Theropoda) from the Upper Cretaceous of Argentina. *Historical Biology* 34(2): 226-282. doi:10.1080/08912963.2021.1910816
