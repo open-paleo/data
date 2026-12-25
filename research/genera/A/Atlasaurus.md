@@ -1,5 +1,22 @@
 # *Atlasaurus*
 
+## Which characters of *Atlasaurus* are autapomorphies?
+
+*2026-12-24*
+
+**Conclusion.** Eight. Six come from Monbaron and colleagues (1999) and two from the list of unique autapomorphies in D'Emic (2012). The proportions of the supratemporal fenestra aren't unique. Governs `diagnostic_features` on [*Atlasaurus*](../../../genera/A/Atlasaurus.yml).
+
+**Evidence.**
+- monbaron1999a, p. 520: "Autapomorphies include", then six, the first of which joins two characters of the supratemporal fenestra.
+- upchurch2004a, p. 306: "many of these, such as "supratemporal fenestrae twice as wide as long" and "combined width of paroccipital processes 50% of estimated length of mandible," are not unique derived features".
+- d'emic2012b, p. 667: "Features listed without a number following them are unique autapomorphies and are absent from the data matrix". The five of *Atlasaurus* have no number, so none comes from the phylogenetic analysis.
+
+**Ruled out.**
+- *The width of the paroccipital processes as a character that isn't unique.* Upchurch and colleagues reject it without naming another animal, and the later list has it as unique.
+- *An ulna 115% longer than the tibia.* The diagnosis prints this, but the ratio in the paper (p. 521) is 1.15.
+
+**Open.** Läng (2008), on the sauropods of the Middle Jurassic, was not read.
+
 ## Is the *Atlasaurus* holotype from the Tilougguit Formation?
 
 *2026-08-13*
@@ -19,4 +36,10 @@
 ## References
 
 - `monbaron1999a`: Monbaron, M.; Russell, D. A.; Taquet, P. (1999). Atlasaurus imelakei n.g., n.sp., a brachiosaurid-like sauropod from the Middle Jurassic of Morocco alen. *Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science* 329(7): 519-526. doi:10.1016/s1251-8050(00)80026-9
+- `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
+- `d'emic2012b`: D'Emic, M. D. (2012). The early evolution of titanosauriform sauropod dinosaurs. *Zoological Journal of the Linnean Society* 166: 624-671. doi:10.1111/j.1096-3642.2012.00853.x
 - `jenny1981a`: Jenny, J.; Le Marrec, A.; Monbaron, M. (1981). Les Couches rouges du Jurassique moyen du Haut Atlas central (Maroc) : corrélations lithostratigraphiques, éléments de datations et cadre tectono-sédimentaire [Middle Jurassic red beds of the Central High Atlas (Morocco): lithostratigraphic correlations, dating elements and tectono-sedimentary framework]. *Bulletin de la Société Géologique de France*, série 7, 23(6): 627-639. doi:10.2113/gssgfbull.S7-XXIII.6.627
+
+## Other references
+
+- `läng2008a`: Läng, É. (2008). Les Cétiosaures (Dinosauria, Sauropoda) et les sauropodes du Jurassique moyen: révision systématique, nouvelles découvertes et implications phylogénétiques. Museum National D'Histoire Naturelle.

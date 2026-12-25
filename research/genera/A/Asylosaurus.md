@@ -1,5 +1,22 @@
 # *Asylosaurus*
 
+## Which characters diagnose *Asylosaurus*?
+
+*2026-12-24*
+
+**Conclusion.** The three autapomorphies of Galton (2007), and a combination entry with the characters that Galton lists as plesiomorphies. Governs `diagnostic_features` on [*Asylosaurus*](../../../genera/A/Asylosaurus.yml).
+
+**Evidence.**
+- galton2007a, p. 560: the diagnosis, in two lists.
+- galton2007a, p. 536: "The transverse width of distal carpal I at 11.7 mm (by 11.5 mm) is less than the width of metacarpal I at 16.6 mm". The diagnosis prints "distal tarsal I" and "metatarsal I", which is a slip, since the holotype has no foot bones.
+- martínez2009a, p. 158, on *Adeopapposaurus*: "The first distal carpal is narrower transversely than metacarpal I, differing from the wider distal carpal of other basal sauropodomorphs except *Asylosaurus*".
+
+**Ruled out.**
+- *The rejection of the three autapomorphies.* Ballell and colleagues (2020) make it their case for calling the species "a taxon of highly questionable validity".
+- *The narrow carpal as an autapomorphy.* Galton finds it in no other basal sauropodomorph, but *Adeopapposaurus* has it.
+
+**Open.** The last figure of the phalangeal formula. The bone isn't preserved, and Galton (p. 536) gives the formula as probable.
+
 ## Which quarry, and which unit, did the *Asylosaurus* holotype come from?
 
 *2026-08-12*
@@ -19,3 +36,8 @@
 ## References
 
 - `galton2007a`: Galton, P. M. (2007). Notes on the remains of archosaurian reptiles, mostly basal sauropodomorph dinosaurs, from the 1834 fissure fill (Rhaetian, Upper Triassic) at Clifton in Bristol, southwest England. *Revue de Paléobiologie* 26(2): 505-591.
+- `martínez2009a`: Martínez, R. N. (2009). Adeopapposaurus mognai, gen. et sp. nov. (Dinosauria: Sauropodomorpha), with comments on adaptations of basal Sauropodomorpha. *Journal of Vertebrate Paleontology* 29(1): 142-164. doi:10.1671/039.029.0102
+
+## Other references
+
+- `ballell2020a`: Ballell, A.; Rayfield, E. J.; Benton, M. J. (2020). Osteological redescription of the Late Triassic sauropodomorph dinosaur Thecodontosaurus antiquus based on new material from Tytherington, southwestern England. *Journal of Vertebrate Paleontology* 40(2): e1770774. doi:10.1080/02724634.2020.1770774

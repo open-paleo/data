@@ -1,5 +1,20 @@
 # *Astrophocaudia*
 
+## Are the caudal articulations of *Astrophocaudia* unique?
+
+*2026-12-24*
+
+**Conclusion.** Yes, in the form that D'Emic (2012) gives. Several titanosauriforms have hyposphene-hypantrum articulations in the caudal vertebrae, but no paper read reports planar ones set off from the zygapophyses in another animal. Governs `diagnostic_features` on [*Astrophocaudia*](../../../genera/A/Astrophocaudia.yml).
+
+**Evidence.**
+- d'emic2012c, p. 4: "anterior-middle caudal vertebrae with planar hyposphene–hypantrum articulations set off from zygapophyses".
+- averianov2018b, p. 148: *Volgatitan* "differs from all sauropods except *Astrophocaudia* and *Epachthosaurus* by hyposphene-hypantrum articulations in anterior caudal vertebrae".
+
+**Ruled out.**
+- *The articulations as a character that isn't unique.* What the later papers share is the presence of the joint, not its form.
+
+**Open.** Nothing.
+
 ## Where was the *Astrophocaudia* holotype found, and whose coordinate does the record carry?
 
 *2026-08-12*
@@ -33,5 +48,6 @@
 ## References
 
 - `d'emic2012c`: D'Emic, M. D. (2012). Revision of the sauropod dinosaurs of the Lower Cretaceous Trinity Group, southern USA, with the description of a new genus. *Journal of Systematic Palaeontology* 11(6): 707-726. doi:10.1080/14772019.2012.667446
+- `averianov2018b`: Averianov, A.; Efimov, V. (2018). The oldest titanosaurian sauropod of the Northern Hemisphere. *Biological Communications* 63(3): 145-162. doi:10.21638/spbu03.2018.301
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
