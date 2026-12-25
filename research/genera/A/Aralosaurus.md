@@ -1,5 +1,23 @@
 # *Aralosaurus*
 
+## Which diagnosis does *Aralosaurus* carry?
+
+*2026-12-24*
+
+**Conclusion.** The characters of Godefroit and colleagues (2004) that two later papers report, until that paper can be read. They form one combination entry. The missing flange of the prefrontal is added as an autapomorphy from Prieto-Márquez and colleagues (2013). Governs `diagnostic_features` on [*Aralosaurus*](../../../genera/A/Aralosaurus.yml).
+
+**Evidence.**
+- bell2013a, p. 272: "Godefroit et al. (2004b) rediagnosed *Aralosaurus* as a basal lambeosaurine citing a suite of primitive characters", then four.
+- prieto-márquez2010c, p. 500: two more, credited to the same paper, on the nasals and the maxilla.
+- prieto-márquez2013a, p. 1: *Canardia* "differs from all other hadrosaurids, except *Aralosaurus tuberiferus*, in having maxilla with prominent subrectangular rostrodorsal flange".
+- prieto-márquez2013a, p. 9: "A dorsomedial flange is present in all hadrosaurids [2,48], with the exception of *Aralosaurus tuberiferus*".
+
+**Ruled out.**
+- *The diagnosis of Rozhdestvensky (1968).* It marks no character and compares the animal with hadrosaurines. The 2004 diagnosis replaces it.
+- *A hollow crest.* Prieto-Márquez (2010) gives the crest as hollow, but Sues and Averianov (2009, p. 2554) find that the animal "actually lacks a hollow supracranial crest". The entry has only a crest.
+
+**Open.** What the full diagnosis of 2004 contains.
+
 ## Is the *Aralosaurus* holotype from the Beleutinsk or the Bostobe Formation?
 
 *2026-08-12*
@@ -34,7 +52,15 @@
 
 ## References
 
+- `bell2013a`: Bell, P. R.; Brink, K. S. (2013). Kazaklambia convincens comb. nov., a primitive juvenile lambeosaurine from the Santonian of Kazakhstan. *Cretaceous Research* 45: 265-274. doi:10.1016/j.cretres.2013.05.003
+- `prieto-márquez2010c`: Prieto-Márquez, A. (2010). Global phylogeny of Hadrosauridae (Dinosauria: Ornithopoda) using parsimony and Bayesian methods. *Zoological Journal of the Linnean Society* 159(2): 435-502. doi:10.1111/j.1096-3642.2009.00617.x
+- `prieto-márquez2013a`: Prieto-Márquez, A.; Dalla Vecchia, F. M.; Gaete, R.; Galobart, À. (2013). Diversity, Relationships, and Biogeography of the Lambeosaurine Dinosaurs from the European Archipelago, with Description of the New Aralosaurin Canardia garonnensis. *PLoS ONE* 8(7): e69835. doi:10.1371/journal.pone.0069835
 - `rozhdestvensky1968a`: Rozhdestvensky, A. K. (1968). Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]. In *[Upper Paleozoic and Mesozoic Amphibians and Reptiles] (Tatarinov, L. P. et al., eds.)*, pp. 97-141. Akademia Nauk SSSR, Moscow.
 - `nessov1997a`: Nessov, L. A. (1997). Nemorskie pozvonochnye melovogo perioda Severnoi Yevrazii [Cretaceous nonmarine vertebrates of northern Eurasia]. *Institute for Scientific Research on the Earth's Crust, St. Petersburg State University, St. Petersburg*: 1-218.
 - `averianov2007a`: Averianov, A. O.; Sues, H. D. (2007). A new troodontid (Dinosauria: Theropoda) from the Cenomanian of Uzbekistan, with a review of troodontid records from the territories of the former Soviet Union. *Journal of Vertebrate Paleontology* 27(1): 87-98. doi:10.1671/0272-4634(2007)27[87:antdtf]2.0.co;2
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
+
+## Other references
+
+- `godefroit2004a`: Godefroit, P.; Alifanov, V.; Bolotsky, Y. (2004). A re-appraisal of Aralosaurus tuberiferus (Dinosauria, Hadrosauridae) from the Late Cretaceous of Kazakhstan. *Bulletin de l'Institut royal des Sciences naturelles de Belgique, Sciences de la Terre* 74(Suppl.): 139-154.
+- `sues2009a`: Sues, H. D.; Averianov, A. (2009). A new basal hadrosauroid dinosaur from the Late Cretaceous of Uzbekistan and the early radiation of duck-billed dinosaurs. *Proceedings of the Royal Society B: Biological Sciences* 276(1667): 2549-2555. doi:10.1098/rspb.2009.0229
