@@ -1,5 +1,23 @@
 # *Apatosaurus*
 
+## Which characters of *Apatosaurus* and its species are autapomorphies?
+
+*2026-12-24*
+
+**Conclusion.** One of the genus, none of *A. ajax* and eleven of *A. louisae*. Tschopp and colleagues (2015) call all 35 characters autapomorphies, but give for each the group in which it is unique. Those unique only within Apatosaurinae are told apart from little more than *Brontosaurus*, so they form the combination entries. Governs `diagnostic_features` on the genus and both species of [*Apatosaurus*](../../../genera/A/Apatosaurus.yml).
+
+**Evidence.**
+- tschopp2015a, p. 251: the lists include "additional traits found to be unique at least within the respective higher-level clade (Apatosaurinae or Diplodocinae)".
+- tschopp2015a, p. 251, on the asterisks: they mark "Autapomorphies found only in one specimen, but not preserved in others". They don't separate autapomorphies from other characters.
+- tschopp2015a, p. 195, on the characters of the genus: only two "are unique within Apatosaurinae (187-1, 368-0)", the horizontal lamina and the straight scapular blade.
+- moore2020a, p. 78, on the horizontal lamina: a similar strut in "*Mamenchisaurus*, *Camarasaurus*, *Limaysaurus* and *Apatosaurus louisae*".
+
+**Ruled out.**
+- *The prezygodiapophyseal lamina of the genus as an autapomorphy.* The diagnosis calls it unique within Diplodocidae, but p. 195 leaves it out of the characters unique even within Apatosaurinae.
+- *The process on the cervical ribs of* A. louisae *as a combination character.* The paper (p. 194) finds it in other apatosaurine specimens, but they belong to the same species.
+
+**Open.** How many of the characters of the skull belong to *A. louisae* alone. The paper (p. 255) warns that many "could actually also characterize the genus *Apatosaurus*, or all apatosaurines", because only one skull is known.
+
 ## Where was the *Apatosaurus ajax* holotype found?
 
 *2026-08-12*
@@ -18,5 +36,6 @@
 
 ## References
 
-- `marsh1877c`: Marsh, O. C. (1877). Notice of new dinosaurian reptiles from the Jurassic formation. *American Journal of Science* s3-14(84): 514-516. doi:10.2475/ajs.s3-14.84.514
 - `tschopp2015a`: Tschopp, E.; Mateus, O.; Benson, R. B. J. (2015). A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (Dinosauria, Sauropoda). *PeerJ* 3: e857. doi:10.7717/peerj.857
+- `moore2020a`: Moore, A. J.; Upchurch, P.; Barrett, P. M.; Clark, J. M.; Xu, X. (2020). Osteology of Klamelisaurus gobiensis (Dinosauria, Eusauropoda) and the evolutionary history of Middle-Late Jurassic Chinese sauropods. *Journal of Systematic Palaeontology* 18(16): 1299-1393. doi:10.1080/14772019.2020.1759706
+- `marsh1877c`: Marsh, O. C. (1877). Notice of new dinosaurian reptiles from the Jurassic formation. *American Journal of Science* s3-14(84): 514-516. doi:10.2475/ajs.s3-14.84.514

@@ -1,5 +1,21 @@
 # *Antarctosaurus*
 
+## Which diagnosis does *Antarctosaurus* carry?
+
+*2026-12-24*
+
+**Conclusion.** The modified diagnosis of *A. wichmannianus* by Powell (2003), with `described_in: powell2003a`, as one combination entry, together with the three characters of the femur that the same page gives for the genus. The outline of the tibia is added as an autapomorphy from Mannion and Otero (2012). Governs `diagnostic_features` and `described_in` on [*Antarctosaurus*](../../../genera/A/Antarctosaurus.yml).
+
+**Evidence.**
+- powell2003a, p. 45: the diagnoses of the genus and the species, which mark no character.
+- mannion2012a, p. 623, on the tibia: "the autapomorphically subcircular distal end of that of *Antarctosaurus*".
+
+**Ruled out.**
+- *The outline of the tibia as a character that isn't unique.* Díez Díaz and colleagues (2013, p. 15) report a tibia in *Lirainosaurus* that isn't widened either, but call its outline subquadrangular.
+- *The description of Huene (1929).* The modified diagnosis replaces it, and it takes some characters from a second species, *A. giganteus*.
+
+**Open.** Whether the skull, the lower jaw and the skeleton belong to one animal. Upchurch and colleagues (2004) and Wilson and Upchurch (2003) doubt it; Apesteguía (2004) defends it, because *Bonitasaura* has a similar jaw.
+
 ## Is the Antarctosaurus wichmannianus holotype MACN 6904 or 6804?
 
 *2026-10-04*
@@ -35,6 +51,7 @@
 ## References
 
 - `powell2003a`: Powell, J. E. (2003). Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects. *Records of the Queen Victoria Museum*, new series, 111: 1-173.
+- `mannion2012a`: Mannion, P. D.; Otero, A. (2012). A reappraisal of the Late Cretaceous Argentinean sauropod dinosaur Argyrosaurus superbus, with a description of a new titanosaur genus. *Journal of Vertebrate Paleontology* 32(3): 614-638. doi:10.1080/02724634.2012.660898
 - `wilson2003b`: Wilson, J. A.; Upchurch, P. (2003). A revision of Titanosaurus Lydekker (Dinosauria - Sauropoda), the first dinosaur genus with a 'Gondwanan' distribution. *Journal of Systematic Palaeontology* 1(3): 125-160. doi:10.1017/S1477201903001044
 - `curryrogers2014a`: Curry Rogers, K.; Wilson, J. A. (2014). Vahiny depereti, gen. et sp. nov., a new titanosaur (Dinosauria, Sauropoda) from the Upper Cretaceous Maevarano Formation, Madagascar. *Journal of Vertebrate Paleontology* 34(3): 606-617. doi:10.1080/02724634.2013.822874
 - `mannion2019b`: Mannion, P. D.; Upchurch, P.; Jin, X.; Zheng, W. (2019). New information on the Cretaceous sauropod dinosaurs of Zhejiang Province, China: impact on Laurasian titanosauriform phylogeny and biogeography. *Royal Society Open Science* 6(8): 191057. doi:10.1098/rsos.191057
@@ -48,3 +65,9 @@
 - `gonzálezriga2003a`: González Riga, B. J. (2003). A new titanosaur (Dinosauria, Sauropoda) from the Upper Cretaceous of Mendoza Province, Argentina. *Ameghiniana* 40(2): 155-172.
 - `leanza2004a`: Leanza, H. A.; Apesteguía, S.; Novas, F. E.; de la Fuente, M. S. (2004). Cretaceous terrestrial beds from the Neuquén Basin (Argentina) and their tetrapod assemblages. *Cretaceous Research* 25(1): 61-87.
 - `bonaparte1979c`: Bonaparte, J. F.; Gasparini, Z. (1979). Los saurópodos de los grupos Neuquén y Chubut, y sus relaciones cronológicas [The Sauropods of the Neuquén and Chubut Groups and their Chronological Relations]. *Actas del VII Congreso Geológico Argentino* 2: 393-406.
+
+## Other references
+
+- `díezdíaz2013a`: Díez Díaz, V.; Pereda-Suberbiola, X.; Sanz, J. L. (2013). Appendicular skeleton and dermal armour of the Late Cretaceous titanosaur Lirainosaurus astibiae (Dinosauria: Sauropoda) from Spain. *Palaeontologia Electronica* 16(2): 19A. doi:10.26879/350
+- `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
+- `apesteguía2004a`: Apesteguía, S. (2004). Bonitasaura salgadoi gen. et sp. nov.: a beaked sauropod from the Late Cretaceous of Patagonia. *Naturwissenschaften* 91(10): 493-497. doi:10.1007/s00114-004-0560-6
