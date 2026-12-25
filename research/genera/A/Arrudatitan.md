@@ -1,5 +1,21 @@
 # *Arrudatitan*
 
+## Are the characters of *Arrudatitan* autapomorphies?
+
+*2026-12-24*
+
+**Conclusion.** All four that Silva Junior and colleagues (2022) list. The asterisk in the diagnosis marks the one that is new, not the only autapomorphy. Governs `diagnostic_features` on [*Arrudatitan*](../../../genera/A/Arrudatitan.yml).
+
+**Evidence.**
+- silvajunior2022b, p. 6: "with the following autapomorphies – new autapomorphy indicated with an asterisk (*); the others were proposed by Santucci and Arruda-Campos (2011)".
+
+**Ruled out.**
+- *The four as tentative.* The paper (p. 5) adds that they "may reveal to be synapomorphies of a given subset of *Aeolosaurini*", but the diagnosis has them without a reservation.
+- *The thick lamina of the cervical vertebrae as a character that isn't unique.* Machado and colleagues (2013, p. 317) report one in *Brasilotitan*, but Silva Junior and colleagues list that genus among those whose two laminae are alike.
+- *The list in Santucci and Filippi (2022).* It repeats the diagnosis of 2011 and doesn't mention *Arrudatitan*.
+
+**Open.** Santucci and Arruda-Campos (2011), who named the species, was not read.
+
 ## Where is the *Arrudatitan* type locality?
 
 *2026-08-12*
@@ -17,3 +33,9 @@
 ## References
 
 - `silvajunior2022b`: Silva Junior, J. C. G.; Martinelli, A. G.; Iori, F. V.; Marinho, T. S.; Hechenleitner, E. M.; Langer, M. C. (2022). Reassessment of Aeolosaurus maximus, a titanosaur dinosaur from the Late Cretaceous of Southeastern Brazil. *Historical Biology* 34(3): 403-411. doi:10.1080/08912963.2021.1920016
+
+## Other references
+
+- `machado2013a`: Machado, E. B.; Avilla, L. dos S.; Nava, W. R.; Campos, D. de A.; Kellner, A. W. A. (2013). A new titanosaur sauropod from the Late Cretaceous of Brazil. *Zootaxa* 3701(3): 301. doi:10.11646/zootaxa.3701.3.1
+- `santucci2022a`: Santucci, R. M.; Filippi, L. S. (2022). Last titans: Titanosaurs from the Campanian–Maastrichtian age. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 341-391. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_10
+- `santucci2011a`: Santucci, R. M.; De Arruda-Campos, A. C. (2011). A new sauropod (Macronaria, Titanosauria) from the Adamantina Formation, Bauru Group, Upper Cretaceous of Brazil and the phylogenetic relationships of Aeolosaurini. *Zootaxa* 3085(1): 1-33. doi:10.11646/zootaxa.3085.1.1

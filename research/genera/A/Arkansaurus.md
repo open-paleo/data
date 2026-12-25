@@ -1,5 +1,20 @@
 # *Arkansaurus*
 
+## Which character of *Arkansaurus* is an autapomorphy?
+
+*2026-12-24*
+
+**Conclusion.** The strong curvature of the toe claws. Hunt and Quinn (2018) place it in a combination, but find it in no other ornithomimosaur. The other characters form the combination entry, and the ovoid outline is given for the three metatarsals together. Governs `diagnostic_features` on [*Arkansaurus*](../../../genera/A/Arkansaurus.yml).
+
+**Evidence.**
+- hunt2018a, p. e1421209-2: "pedal unguals more strongly ventrally curved distally than any other ornithomimosaur".
+- hunt2018a, p. e1421209-2: "The proximal surface of MTs II–IV is ovoid in shape when articulated".
+
+**Ruled out.**
+- *An ovoid joint surface on each metatarsal.* The diagnosis can be read that way, but the description (p. e1421209-8) gives each bone another outline.
+
+**Open.** Nothing.
+
 ## Why does the *Arkansaurus* holotype stop at group rank?
 
 *2026-09-15*
