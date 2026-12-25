@@ -1,5 +1,21 @@
 # *Alcovasaurus*
 
+## Which diagnosis does *Alcovasaurus* carry?
+
+*2026-12-24*
+
+**Conclusion.** That of Galton and Carpenter (2016), with `described_in: galton2016a`. Its five autapomorphies are kept, and the sacral ribs, which it lists apart from them, are marked as not unique. Governs `diagnostic_features` and `described_in` on [*Alcovasaurus*](../../../genera/A/Alcovasaurus.yml).
+
+**Evidence.**
+- galton2016a, p. 189: the five autapomorphies, then "Also differs from Morrison *Stegosaurus stenops*, *S. ungulatus* and *Hesperosaurus mjosi* in having six pairs of sacral ribs".
+- sánchez-fenollosa2024a, p. 22, which keeps the genus: the holotype has "some characters in the posterior caudal vertebrae and in the posterior pair of dermal caudal spines shared with *D. armatus*". It doesn't name them.
+
+**Ruled out.**
+- *The diagnosis of Costa and Mateus (2019), repeated by Costa (2026).* Both papers place the species in *Miragaia*. They find the characters of the tail vertebrae, and the length of the spines, in *Miragaia* specimens, which is part of their case for sinking the genus.
+- *The six characters listed by Sánchez-Fenollosa and colleagues (2024).* They separate the holotype from *Dacentrurus armatus* and aren't given as a diagnosis.
+
+**Open.** Which characters of the tail Sánchez-Fenollosa and colleagues (2024) find in *Dacentrurus armatus*. Those would no longer be autapomorphies.
+
 ## Where does *Alcovasaurus* sit within Stegosauridae?
 
 *2026-10-23*
@@ -35,9 +51,15 @@
 
 ## References
 
+- `galton2016a`: Galton, P. M.; Carpenter, K. (2016). The plated dinosaur Stegosaurus longispinus Gilmore, 1914 (Dinosauria: Ornithischia; Upper Jurassic, western USA), type species of Alcovasaurus n. gen. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 279(2): 185-208. doi:10.1127/njgpa/2016/0551
+- `sánchez-fenollosa2024a`: Sánchez-Fenollosa, S.; Escaso, F.; Cobos, A. (2024). A new specimen of Dacentrurus armatus Owen, 1875 (Ornithischia: Thyreophora) from the Upper Jurassic of Spain and its taxonomic relevance in the European stegosaurian diversity. *Zoological Journal of the Linnean Society* 203(3): zlae074. doi:10.1093/zoolinnean/zlae074
 - `sánchez-fenollosa2025a`: Sánchez-Fenollosa, S.; Cobos, A. (2025). New insights into the phylogeny and skull evolution of stegosaurian dinosaurs: an extraordinary cranium from the European Late Jurassic (Dinosauria: Stegosauria). *Vertebrate Zoology* 75: 165-189. doi:10.3897/vz.75.e146618
 - `maidment2020a`: Maidment, S. C. R.; Raven, T. J.; Ouarhache, D.; Barrett, P. M. (2020). North Africa's first stegosaur: Implications for Gondwanan thyreophoran dinosaur diversity. *Gondwana Research* 77: 82-97. doi:10.1016/j.gr.2019.07.007
 - `raven2023a`: Raven, T. J.; Barrett, P. M.; Joyce, C. B.; Maidment, S. C. R. (2023). The phylogenetic relationships and evolutionary history of the armoured dinosaurs (Ornithischia: Thyreophora). *Journal of Systematic Palaeontology* 21(1): 2205433. doi:10.1080/14772019.2023.2205433
 - `raven2017a`: Raven, T. J.; Maidment, S. C. R. (2017). A new phylogeny of Stegosauria (Dinosauria, Ornithischia). *Palaeontology* 60(3): 401-408. doi:10.1111/pala.12291
 - `gilmore1914b`: Gilmore, C. W. (1914). Osteology of the armored Dinosauria in the United States National Museum, with special reference to the genus Stegosaurus. *United States National Museum Bulletin* 89: 1-143.
-- `galton2016a`: Galton, P. M.; Carpenter, K. (2016). The plated dinosaur Stegosaurus longispinus Gilmore, 1914 (Dinosauria: Ornithischia; Upper Jurassic, western USA), type species of Alcovasaurus n. gen. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 279(2): 185-208. doi:10.1127/njgpa/2016/0551
+
+## Other references
+
+- `costa2019a`: Costa, F.; Mateus, O. (2019). Dacentrurine stegosaurs (Dinosauria): A new specimen of Miragaia longicollum from the Late Jurassic of Portugal resolves taxonomical validity and shows the occurrence of the clade in North America. *PLOS ONE* 14(11): e0224263. doi:10.1371/journal.pone.0224263
+- `costa2026a`: Costa, F. (2026). Dacentrurine Stegosaurs in North America: New Occurrences from the Upper Jurassic of USA (Morrison Formation). *Diversity* 18(3): 143. doi:10.3390/d18030143
