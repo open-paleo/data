@@ -1,5 +1,27 @@
 # *Albertosaurus*
 
+## Which diagnosis does *Albertosaurus* carry? (revisited)
+
+*2026-12-25*
+
+Supersedes the 2026-12-24 entry.
+
+**Conclusion.** The revised diagnosis of *A. sarcophagus* by Carr (2010), who restudies the type series. The two characters of the palatine are given as autapomorphies. The other two occur in other tyrannosaurids and form the combination entry. Governs `diagnostic_features` and `described_in: carr2010b` on [*Albertosaurus*](../../../genera/A/Albertosaurus.yml).
+
+**Evidence.**
+- carr2010b, p. 1218: the revised diagnosis, with four characters and no marks.
+- carr2010b, p. 1223: "the posterior pneumatic recess of the palatine is apomorphically large and the interfenestral strut of the maxilla is narrow".
+- carr2010b, p. 1219: "the apomorphically deep choanal process".
+- carr2010b, p. 1221, on the recess of the lacrimal: "This feature is present in almost all adult tyrannosaurines".
+- carr2010b, p. 1220, on the bar of the maxilla: it "is diagnostic for specimens that are significantly smaller than adult *T. rex*".
+
+**Ruled out.**
+- *The diagnosis of Carpenter (1992).* Carr finds that of the characters proposed since 1905 only the narrow bar of the maxilla is valid.
+- *The choanal process as a character that isn't unique.* Carr and colleagues (2005, p. 127) report a deep one in a juvenile *Daspletosaurus*, but Carr (2010) returns to the bone and has it as apomorphic.
+- *The three features that Voris and colleagues (2022) tabulate.* They serve to identify specimens. Two are also given for other tyrannosaurids in the same paper, and the third, a steep front margin of the maxilla, isn't called unique.
+
+**Open.** Currie (2003), on the skulls, was not read. Some of its characters can't be seen in the type series.
+
 ## Which diagnosis does *Albertosaurus* carry?
 
 *2026-12-24*
@@ -21,13 +43,13 @@
 
 ## References
 
+- `carr2010b`: Carr, T. D. (2010). A taxonomic assessment of the type series of Albertosaurus sarcophagus and the identity of Tyrannosauridae (Dinosauria, Coelurosauria) in the Albertosaurus bonebed from the Horseshoe Canyon Formation (Campanian–Maastrichtian, Late Cretaceous). *Canadian Journal of Earth Sciences* 47(9): 1213-1226. doi:10.1139/e10-035
 - `carpenter1992a`: Carpenter, K. (1992). Tyrannosaurids (Dinosauria) of Asia and North America. In *Aspects of Nonmarine Cretaceous Geology*, pp. 250-268. China Ocean Press, Beijing.
 - `brochu2003a`: Brochu, C. R. (2003). Osteology of Tyrannosaurus rex: insights from a nearly complete skeleton and high-resolution computed tomographic analysis of the skull. *Society of Vertebrate Paleontology Memoirs* 7: 1-138. doi:10.2307/3889334
 - `doyon2026a`: Doyon, J. A.; Brown, C. M.; Therrien, F.; Currie, P. J. (2026). Evidence for dromaeosaurid scavenging on Albertosaurus (Dinosauria: Tyrannosauridae). *Journal of Paleontology*: 1-21. doi:10.1017/jpa.2026.10269
 
 ## Other references
 
-- `carr2010b`: Carr, T. D. (2010). A taxonomic assessment of the type series of Albertosaurus sarcophagus and the identity of Tyrannosauridae (Dinosauria, Coelurosauria) in the Albertosaurus bonebed from the Horseshoe Canyon Formation (Campanian–Maastrichtian, Late Cretaceous). *Canadian Journal of Earth Sciences* 47(9): 1213-1226. doi:10.1139/e10-035
 - `currie2003b`: Currie, P. J. (2003). Cranial anatomy of tyrannosaurid dinosaurs from the Late Cretaceous of Alberta, Canada. *Acta Palaeontologica Polonica* 48(2): 191-226.
 - `mallon2019a`: Mallon, J. C.; Bura, J. R.; Schumann, D.; Currie, P. J. (2019). A problematic tyrannosaurid (Dinosauria: Theropoda) skeleton and its implications for tyrannosaurid diversity in the Horseshoe Canyon Formation (Upper Cretaceous) of Alberta. *The Anatomical Record* 303(4): 673-690. doi:10.1002/ar.24199
 - `voris2022a`: Voris, J. T.; Zelenitsky, D. K.; Therrien, F.; Ridgely, R. C.; Currie, P. J.; Witmer, L. M. (2022). Two exceptionally preserved juvenile specimens of Gorgosaurus libratus (Tyrannosauridae, Albertosaurinae) provide new insight into the timing of ontogenetic changes in tyrannosaurids. *Journal of Vertebrate Paleontology* 41(6): e2041651. doi:10.1080/02724634.2021.2041651
@@ -35,3 +57,4 @@
 - `currie2003a`: Currie, P. J.; Hurum, J. H.; Sabath, K. (2003). Skull structure and evolution in tyrannosaurid dinosaurs. *Acta Palaeontologica Polonica* 48(2): 227-234.
 - `holtz2004b`: Holtz, T. R. (2004). Tyrannosauroidea. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 111-136. University of California Press, Berkeley.
 - `osborn1905a`: Osborn, H. F. (1905). Tyrannosaurus and other Cretaceous carnivorous dinosaurs. *Bulletin of the American Museum of Natural History* 21(14): 259-265. doi:10.5281/zenodo.814935
+- `carr2005a`: Carr, T. D.; Williamson, T. E.; Schwimmer, D. R. (2005). A new genus and species of tyrannosauroid from the Late Cretaceous (Middle Campanian) Demopolis Formation of Alabama. *Journal of Vertebrate Paleontology* 25(1): 119-143. doi:10.1671/0272-4634(2005)025[0119:angaso]2.0.co;2

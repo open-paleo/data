@@ -1,5 +1,18 @@
 # *Ampelosaurus*
 
+## Does the study of titanosaur teeth change the diagnosis of *Ampelosaurus*?
+
+*2026-12-25*
+
+**Conclusion.** No, it supports it. Díez Díaz and colleagues (2013) confirm the form of the teeth and find it in none of the other three titanosaurs they compare. Governs `diagnostic_features` on [*Ampelosaurus*](../../../genera/A/Ampelosaurus.yml).
+
+**Evidence.**
+- díezdíaz2013b (read as the article in press, with its own page numbers), p. 5: "the axis is cylindrical with thin mesial and distal expansions, which run through all the crown length and stop at its base".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Ampelosaurus* carry?
 
 *2026-12-24*
@@ -30,11 +43,11 @@
 
 ## References
 
+- `díezdíaz2013b`: Díez Díaz, V.; Tortosa, T.; Le Loeuff, J. (2013). Sauropod diversity in the Late Cretaceous of southwestern Europe: The lessons of odontology. *Annales de Paléontologie* 99(2): 119-129. doi:10.1016/j.annpal.2012.12.002
 - `leloeuff2005a`: Le Loeuff, J. (2005). Osteology of Ampelosaurus atacis (Titanosauria) from southern France. In *Thunder-Lizards: The Sauropodomorph Dinosaurs*, pp. 115-137. Indiana University Press, Bloomington.
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
 
 ## Other references
 
-- `díezdíaz2013b`: Díez Díaz, V.; Tortosa, T.; Le Loeuff, J. (2013). Sauropod diversity in the Late Cretaceous of southwestern Europe: The lessons of odontology. *Annales de Paléontologie* 99(2): 119-129. doi:10.1016/j.annpal.2012.12.002
 - `díezdíaz2021a`: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X. (2021). A new titanosaur (Dinosauria: Sauropoda) from the Upper Cretaceous of Velaux-La-Bastide Neuve (southern France). *Historical Biology* 33(11): 2998-3017. doi:10.1080/08912963.2020.1841184
 - `leloeuff1995a`: Le Loeuff, J. (1995). Ampelosaurus atacis (nov, gen., nov. sp.), un nouveau Titanosauridae (Dinosauria, Sauropoda) du Crétacé supérieur de la Haute Vallée de l'Aude (France) [Ampelosaurus atacis (nov, gen., nov. sp.), a new titanosaurid (Dinosauria, Sauropoda) from the Upper Cretaceous of the Upper Aude Valley (France)]. *Comptes Rendus de l'Académie des Sciences à Paris, Série IIa* 321: 693-699.

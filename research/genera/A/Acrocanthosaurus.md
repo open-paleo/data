@@ -1,5 +1,23 @@
 # *Acrocanthosaurus*
 
+## Does the diagnosis of the skull add to that of *Acrocanthosaurus*?
+
+*2026-12-25*
+
+**Conclusion.** Yes, one character. Eddy and Clarke (2011) revise the diagnosis of the skull with nine. The knob on the surangular is added as an autapomorphy. The rest stays as in the entry of 2026-12-24. Governs `diagnostic_features` on [*Acrocanthosaurus*](../../../genera/A/Acrocanthosaurus.yml).
+
+**Evidence.**
+- eddy2011a, p. 49: "Primary characters have an autapomorphic character state unique to *Acrocanthosaurus atokensis* within Allosauroidea". The knob is one of four.
+- eddy2011a, p. 1: "presence of a knob on the lateral surangular shelf; enlarged posterior surangular foramen; supraoccipital protruding as a double-boss posterior to the nuchal crest; and pneumatic recess within the medial surface of the quadrate".
+
+**Ruled out.**
+- *The enlarged foramen of the surangular.* Chure and Loewen (2020, p. 47) find it no larger than usual.
+- *The recess of the quadrate.* Eddy and Clarke score it the same in *Mapusaurus*, *Giganotosaurus* and *Aerosteon*.
+- *The double boss as an autapomorphy.* It is already in the combination entry, and Eddy and Clarke (p. 27) find a folded wedge in some *Allosaurus*.
+- *The five other characters.* The paper calls them ancillary, with a wider distribution.
+
+**Open.** Whether the nasal lacks an extension of the antorbital fossa. Eddy and Clarke (pp. 6–7) have the nasal border the fossa, and find foramina in it.
+
 ## Which diagnosis does *Acrocanthosaurus* carry?
 
 *2026-12-24*
@@ -56,6 +74,7 @@
 
 ## References
 
+- `eddy2011a`: Eddy, D. R.; Clarke, J. A. (2011). New Information on the Cranial Anatomy of Acrocanthosaurus atokensis and Its Implications for the Phylogeny of Allosauroidea (Dinosauria: Theropoda). *PLoS ONE* 6(3): e17932. doi:10.1371/journal.pone.0017932
 - `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `d'emic2012a`: D'Emic, M. D.; Melstrom, K. M.; Eddy, D. R. (2012). Paleobiology and geographic range of the large-bodied Cretaceous theropod dinosaur Acrocanthosaurus atokensis. *Palaeogeography, Palaeoclimatology, Palaeoecology* 333-334: 13-23. doi:10.1016/j.palaeo.2012.03.003
 - `carrano2024a`: Carrano, M. T. (2024). First definitive record of Acrocanthosaurus (Theropoda: Carcharodontosauridae) in the Lower Cretaceous of eastern North America. *Cretaceous Research* 157: 105814. doi:10.1016/j.cretres.2023.105814
@@ -66,6 +85,6 @@
 
 ## Other references
 
-- `eddy2011a`: Eddy, D. R.; Clarke, J. A. (2011). New Information on the Cranial Anatomy of Acrocanthosaurus atokensis and Its Implications for the Phylogeny of Allosauroidea (Dinosauria: Theropoda). *PLoS ONE* 6(3): e17932. doi:10.1371/journal.pone.0017932
 - `harris1998a`: Harris, J. D. (1998). A reanalysis of Acrocanthosaurus atokensis, its phylogenetic status, and paleobiogeographic implications, based on a new specimen from Texas. *New Mexico Museum of Natural History and Science Bulletin* 13: 1-75.
 - `rauhut2011a`: Rauhut, O. W. M. (2011). Theropod dinosaurs from the Late Jurassic of Tendaguru (Tanzania). *Special Papers in Palaeontology* 86: 195-239.
+- `chure2020a`: Chure, D. J.; Loewen, M. A. (2020). Cranial anatomy of Allosaurus jimmadseni, a new species from the lower part of the Morrison Formation (Upper Jurassic) of Western North America. *PeerJ* 8: e7803. doi:10.7717/peerj.7803

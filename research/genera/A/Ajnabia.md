@@ -1,5 +1,19 @@
 # *Ajnabia*
 
+## Does the doubt about its placement change the diagnosis of *Ajnabia*?
+
+*2026-12-25*
+
+**Conclusion.** No. Rozadilla and colleagues (2021) question the referral to Lambeosaurinae, because the bone is worn, but reject no character. Governs `diagnostic_features` on [*Ajnabia*](../../../genera/A/Ajnabia.yml).
+
+**Evidence.**
+- rozadilla2021b, p. 13: "several characters that sustain this referral are obscured by the abraded nature of the material (e.g., shape and position of ascending and premaxillary processes, posterior ridge of the jugal tubercle)".
+- rozadilla2021b, p. 13: "It appears to be clear that *Ajnabia* is a hadrosauroid, but its referral to Lambeosaurinae should be taken cautiously."
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Ajnabia* carry?
 
 *2026-12-24*
@@ -31,11 +45,11 @@
 
 ## References
 
+- `rozadilla2021b`: Rozadilla, S.; Agnolín, F.; Manabe, M.; Tsuihiji, T.; Novas, F. E. (2021). Ornithischian remains from the Chorrillo Formation (Upper Cretaceous), southern Patagonia, Argentina, and their implications on ornithischian paleobiogeography in the Southern Hemisphere. *Cretaceous Research* 125: 104881. doi:10.1016/j.cretres.2021.104881
 - `longrich2021a`: Longrich, N. R.; Pereda-Suberbiola, X.; Pyron, R. A.; Jalil, N. E. (2021). The first duckbill dinosaur (Hadrosauridae: Lambeosaurinae) from Africa and the role of oceanic dispersal in dinosaur biogeography. *Cretaceous Research* 120: 104678. doi:10.1016/j.cretres.2020.104678
 - `sabaj2020a`: Sabaj, M. H. (2020). Codes for natural history collections in ichthyology and herpetology. *Copeia* 108(3): 593-669. doi:10.1643/ASIHCODONS2020
 
 ## Other references
 
-- `rozadilla2021b`: Rozadilla, S.; Agnolín, F.; Manabe, M.; Tsuihiji, T.; Novas, F. E. (2021). Ornithischian remains from the Chorrillo Formation (Upper Cretaceous), southern Patagonia, Argentina, and their implications on ornithischian paleobiogeography in the Southern Hemisphere. *Cretaceous Research* 125: 104881. doi:10.1016/j.cretres.2021.104881
 - `longrich2024a`: Longrich, N. R.; Pereda-Suberbiola, X.; Bardet, N.; Jalil, N. E. (2024). A new small duckbilled dinosaur (Hadrosauridae: Lambeosaurinae) from Morocco and dinosaur diversity in the late Maastrichtian of North Africa. *Scientific Reports* 14(1). doi:10.1038/s41598-024-53447-9
 - `longrich2025a`: Longrich, N. R.; Pereda-Suberbiola, X.; Bardet, N.; Jalil, N. E. (2025). A new hadrosaurid dinosaur from the late Maastrichtian Phosphates of Morocco provides evidence for an African radiation of lambeosaurines. *Gondwana Research* 145: 142-151. doi:10.1016/j.gr.2025.05.006

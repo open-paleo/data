@@ -1,5 +1,18 @@
 # *Abelisaurus*
 
+## Does the study of abelisaurid braincases change the diagnosis of *Abelisaurus*?
+
+*2026-12-25*
+
+**Conclusion.** No. Paulina-Carabajal (2011) gives no diagnosis, and mentions neither the flange of the quadratojugal nor the bump on the edge of the skull roof. It describes another feature, the raised parietal on the midline. Governs `diagnostic_features` on [*Abelisaurus*](../../../genera/A/Abelisaurus.yml).
+
+**Evidence.**
+- paulina-carabajal2011a, p. 794: the description of the skull roof.
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Abelisaurus* carry?
 
 *2026-12-24*
@@ -53,6 +66,7 @@
 
 ## References
 
+- `paulina-carabajal2011a`: Paulina-Carabajal, A. (2011). Braincases of abelisaurid theropods from the Upper Cretaceous of north Patagonia. *Palaeontology* 54(4): 793-806. doi:10.1111/j.1475-4983.2011.01055.x
 - `carrano2008a`: Carrano, M. T.; Sampson, S. D. (2008). The Phylogeny of Ceratosauria (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 6(2): 183-236. doi:10.1017/S1477201907002246
 - `gianechini2015a`: Gianechini, F. A.; Apesteguía, S.; Landini, W.; Finotti, F.; Juárez Valieri, R. D.; Zandonai, F. (2015). New abelisaurid remains from the Anacleto Formation (Upper Cretaceous), Patagonia, Argentina. *Cretaceous Research* 54: 1-16.
 - `bonaparte1985b`: Bonaparte, J. F.; Novas, F. E. (1985). Abelisaurus comahuensis, n.g., n.sp., Carnosauria del Crétacico Tardio de Patagonia [Abelisaurus comahuensis, n.g., n.sp., Carnosauria from the Late Cretaceous of Patagonia]. *Ameghiniana* 21: 259-265.
@@ -61,7 +75,3 @@
 - `sabaj2020a`: Sabaj, M. H. (2020). Codes for natural history collections in ichthyology and herpetology. *Copeia* 108(3): 593-669. doi:10.1643/ASIHCODONS2020
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.
-
-## Other references
-
-- `paulina-carabajal2011a`: Paulina-Carabajal, A. (2011). Braincases of abelisaurid theropods from the Upper Cretaceous of north Patagonia. *Palaeontology* 54(4): 793-806. doi:10.1111/j.1475-4983.2011.01055.x

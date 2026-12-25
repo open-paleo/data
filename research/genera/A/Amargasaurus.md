@@ -1,5 +1,20 @@
 # *Amargasaurus*
 
+## Does the redescribed braincase add to the diagnosis of *Amargasaurus*?
+
+*2026-12-25*
+
+**Conclusion.** Yes, one character. Paulina Carabajal and colleagues (2014) print no diagnosis, but find the position of an opening for a cranial nerve in no other sauropod. It is added as an autapomorphy. The rest of the diagnosis stays that of Salgado and Bonaparte (1991). Governs `diagnostic_features` and `described_in: paulina-carabajal2014a` on [*Amargasaurus*](../../../genera/A/Amargasaurus.yml).
+
+**Evidence.**
+- paulina-carabajal2014a, p. 873: "Unlike in other sauropods, this foramen is posterior to the foramen magnum".
+- paulina-carabajal2014a, p. 876: in other sauropods "the internal opening for CN XII always lies in front of the edge of the foramen magnum".
+
+**Ruled out.**
+- *The small pit in the axis.* The paper (p. 877) contrasts it only with other dicraeosaurids.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Amargasaurus* carry?
 
 *2026-12-24*
@@ -22,11 +37,11 @@
 
 ## References
 
+- `paulina-carabajal2014a`: Paulina Carabajal, A.; Carballido, J. L.; Currie, P. J. (2014). Braincase, neuroanatomy, and neck posture of Amargasaurus cazaui (Sauropoda, Dicraeosauridae) and its implications for understanding head posture in sauropods. *Journal of Vertebrate Paleontology* 34(4): 870-882. doi:10.1080/02724634.2014.838174
 - `salgado1991a`: Salgado, L.; Bonaparte, J. F. (1991). Un nuevo sauropodo Dicraeosauridae, Amargasaurus cazaui gen. et sp. nov., de la Formacion La Amarga, Neocomiano de la Provincia del Neuquén, Argentina [A new dicraeosaurid sauropod, Amargasaurus cazaui gen. et sp. nov., from the La Amarga Formation, Neocomian of Neuquén Province, Argentina]. *Ameghiniana* 28(3-4): 333-346.
 - `coria2019a`: Coria, R. A.; Windholz, G. J.; Ortega, F.; Currie, P. J. (2019). A new dicraeosaurid sauropod from the Lower Cretaceous (Mulichinco Formation, Valanginian, Neuquén Basin) of Argentina. *Cretaceous Research* 93: 33-48. doi:10.1016/j.cretres.2018.08.019
 
 ## Other references
 
-- `paulina-carabajal2014a`: Paulina Carabajal, A.; Carballido, J. L.; Currie, P. J. (2014). Braincase, neuroanatomy, and neck posture of Amargasaurus cazaui (Sauropoda, Dicraeosauridae) and its implications for understanding head posture in sauropods. *Journal of Vertebrate Paleontology* 34(4): 870-882. doi:10.1080/02724634.2014.838174
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
 - `gallina2019a`: Gallina, P. A.; Apesteguía, S.; Canale, J. I.; Haluza, A. (2019). A new long-spined dinosaur from Patagonia sheds light on sauropod defense system. *Scientific Reports* 9(1). doi:10.1038/s41598-018-37943-3

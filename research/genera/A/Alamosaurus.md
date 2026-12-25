@@ -1,5 +1,28 @@
 # *Alamosaurus*
 
+## Which diagnosis does *Alamosaurus* carry? (revisited)
+
+*2026-12-25*
+
+Supersedes the 2026-12-24 entry.
+
+**Conclusion.** The revised diagnosis of Tykoski and Fiorillo (2016). Three of its six characters are given as autapomorphies. The other three are reported in other titanosaurs and form the combination entry. Governs `diagnostic_features` and `described_in: tykoski2016a` on [*Alamosaurus*](../../../genera/A/Alamosaurus.yml).
+
+**Evidence.**
+- tykoski2016a, pp. 342–343: the revised diagnosis, which marks no character.
+- tykoski2016a, p. 342, on the diagnosis of Lehman and Coulson (2002): "Many of the features cited by them are now known to have a wider distribution among titanosaurs".
+- tykoski2016a, p. 348, on the divided fossa of the cervical vertebrae: it "appears to be unique among titanosaurs, and is recognized here as an autapomorphy".
+- d'emic2012b, p. 667: "Features listed without a number following them are unique autapomorphies". The depression on the first caudal vertebra and the edges of the scapular blade are among them.
+- d'emic2011b, p. 1077: the two processes of the scapula are also in *Neuquensaurus australis*, and the blade that is thicker ventrally is "also present in the North Horn Formation specimen and in the Argentine titanosaur *Pitekunsaurus*".
+- d'emic2011b, p. 1077: "the dorsal edge of the blade is nearly straight, whereas the ventral edge is slightly expanded distally". D'Emic (2012, p. 671) cites this paper but prints the two edges the other way round.
+
+**Ruled out.**
+- *The diagnosis of Paul (2025).* It separates the species from *Utetitan*, which the record keeps as a possible synonym.
+- *The foramina of the first caudal vertebra as an autapomorphy.* Tykoski and Fiorillo (p. 353) call them one, but Cerda and colleagues (2021) report foramina in the anterior caudal vertebrae of other titanosaurs.
+- *The pneumatic ilium.* D'Emic (2012) lists it for *Euhelopus* too, and the later diagnosis leaves it out.
+
+**Open.** The divided fossa is known only in two specimens from Texas, which share no cervical vertebra with the holotype. Fronimos and Lehman (2014), on further Texas specimens, was not read.
+
 ## Which diagnosis does *Alamosaurus* carry?
 
 *2026-12-24*
@@ -38,8 +61,10 @@
 
 ## References
 
-- `lehman2002a`: Lehman, T. M.; Coulson, A. B. (2002). A juvenile specimen of the sauropod Alamosaurus sanjuanensis from the Upper Cretaceous of Big Bend National Park, Texas. *Journal of Paleontology* 76(1): 156-172. doi:10.1017/s0022336000017431
+- `tykoski2016a`: Tykoski, R. S.; Fiorillo, A. R. (2016). An articulated cervical series of Alamosaurus sanjuanensis Gilmore, 1922 (Dinosauria, Sauropoda) from Texas: new perspective on the relationships of North America's last giant sauropod. *Journal of Systematic Palaeontology* 15(5): 339-364. doi:10.1080/14772019.2016.1183150
 - `d'emic2012b`: D'Emic, M. D. (2012). The early evolution of titanosauriform sauropod dinosaurs. *Zoological Journal of the Linnean Society* 166: 624-671. doi:10.1111/j.1096-3642.2012.00853.x
+- `d'emic2011b`: D'Emic, M. D.; Wilson, J. A.; Williamson, T. E. (2011). A sauropod dinosaur pes from the latest Cretaceous of North America and the validity of Alamosaurus sanjuanensis (Sauropoda, Titanosauria). *Journal of Vertebrate Paleontology* 31(5): 1072-1079. doi:10.1080/02724634.2011.595856
+- `lehman2002a`: Lehman, T. M.; Coulson, A. B. (2002). A juvenile specimen of the sauropod Alamosaurus sanjuanensis from the Upper Cretaceous of Big Bend National Park, Texas. *Journal of Paleontology* 76(1): 156-172. doi:10.1017/s0022336000017431
 - `gonzálezriga2018a`: González Riga, B. J.; Mannion, P. D.; Poropat, S. F.; Ortiz David, L. D.; Coria, J. P. (2018). Osteology of the Late Cretaceous Argentinean sauropod dinosaur Mendozasaurus neguyelap: implications for basal titanosaur relationships. *Zoological Journal of the Linnean Society* 184(1): 136-181. doi:10.1093/zoolinnean/zlx103
 - `gilmore1922a`: Gilmore, C. W. (1922). A new sauropod dinosaur from the Ojo Alamo Formation of New Mexico. *Smithsonian Miscellaneous Collections* 72(34): 1-9.
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
@@ -47,6 +72,5 @@
 
 ## Other references
 
-- `d'emic2011b`: D'Emic, M. D.; Wilson, J. A.; Williamson, T. E. (2011). A sauropod dinosaur pes from the latest Cretaceous of North America and the validity of Alamosaurus sanjuanensis (Sauropoda, Titanosauria). *Journal of Vertebrate Paleontology* 31(5): 1072-1079. doi:10.1080/02724634.2011.595856
-- `tykoski2016a`: Tykoski, R. S.; Fiorillo, A. R. (2016). An articulated cervical series of Alamosaurus sanjuanensis Gilmore, 1922 (Dinosauria, Sauropoda) from Texas: new perspective on the relationships of North America's last giant sauropod. *Journal of Systematic Palaeontology* 15(5): 339-364. doi:10.1080/14772019.2016.1183150
 - `paul2025a`: Paul, G. S. (2025). Stratigraphic and anatomical evidence for multiple titanosaurid dinosaur taxa in the Late Cretaceous (Campanian-Maastrichtian) of southwestern North America. *Geology of the Intermountain West* 12: 201-220. doi:10.31711/giw.v12.pp201-220
+- `cerda2021a`: Cerda, I.; Zurriaguz, V. L.; Carballido, J. L.; González, R.; Salgado, L. (2021). Osteology, paleohistology and phylogenetic relationships of Pellegrinisaurus powelli (Dinosauria: Sauropoda) from the Upper Cretaceous of Argentinean Patagonia. *Cretaceous Research* 128. doi:10.1016/j.cretres.2021.104957
