@@ -1,5 +1,22 @@
 # *Bellusaurus*
 
+## Which diagnosis does *Bellusaurus* carry?
+
+*2026-12-25*
+
+**Conclusion.** The emended diagnosis of Moore and colleagues (2018), whose five autapomorphies are all in the skull. A sixth, on the vertebrae, is added from the comparisons of the same paper, which call it a likely autapomorphy. Governs `diagnostic_features` and `described_in: moore2018a` on [*Bellusaurus*](../../../genera/B/Bellusaurus.yml).
+
+**Evidence.**
+- moore2018a, p. 7: the emended diagnosis covers "Cranial features only".
+- moore2018a, p. 8, on the forked lamina: "likely a postcranial autapomorphy of *Bellusaurus*".
+- upchurch2004a, p. 306: the diagnosis of Dong (1990) has no genuine autapomorphies.
+
+**Ruled out.**
+- *The characters of Dong (1990).* The list describes the skeleton in general terms, such as small size and spoon-shaped teeth.
+- *The trough of the pterygoid as a tentative autapomorphy.* The description (p. 31) hedges it, because *Camarasaurus* and *Europasaurus* have a very weak one, but the diagnosis has it without a reservation.
+
+**Open.** The monograph of Mo (2013), which probably diagnoses the rest of the skeleton, was not read. All known bones are from young animals, and Moore and colleagues (2023) suspect that the genus is a juvenile of another sauropod.
+
 ## Does Dong's "Wucaiwan Fm." put the *Bellusaurus* quarry in the lower Shishugou?
 
 *2026-08-13*
@@ -47,8 +64,9 @@
 
 ## References
 
-- `dong1990a`: Dong, Z. (1990). Sauropoda from the Kelamaili region of the Junggar Basin, Xinjiang Autonomous Region. *Vertebrata PalAsiatica* 28(1): 43-58.
 - `moore2018a`: Moore, A. J.; Mo, J.; Clark, J. M.; Xu, X. (2018). Cranial anatomy of Bellusaurus sui (Dinosauria: Eusauropoda) from the Middle-Late Jurassic Shishugou Formation of northwest China and a review of sauropod cranial ontogeny. *PeerJ* 6. doi:10.7717/peerj.4881
+- `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
+- `dong1990a`: Dong, Z. (1990). Sauropoda from the Kelamaili region of the Junggar Basin, Xinjiang Autonomous Region. *Vertebrata PalAsiatica* 28(1): 43-58.
 - `moore2023a`: Moore, A. J.; Barrett, P. M.; Upchurch, P.; Liao, C. C.; Ye, Y.; Hao, B.; Xu, X. (2023). Re-assessment of the Late Jurassic eusauropod Mamenchisaurus sinocanadorum Russell and Zheng, 1993, and the evolution of exceptionally long necks in mamenchisaurids. *Journal of Systematic Palaeontology* 21(1). doi:10.1080/14772019.2023.2171818
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.

@@ -1,5 +1,19 @@
 # *Berthasaura*
 
+## Which diagnosis does *Berthasaura* carry?
+
+*2026-12-25*
+
+**Conclusion.** That of de Souza and colleagues (2021), with six autapomorphies and the other five characters in one combination. Governs `diagnostic_features` on [*Berthasaura*](../../../genera/B/Berthasaura.yml).
+
+**Evidence.**
+- desouza2021a, p. 2: "autapomorphies are marked with an asterisk".
+
+**Ruled out.**
+- *The toothless jaws as an autapomorphy.* The text calls them unique among ceratosaurs, but the diagnosis doesn't mark them, and adults of *Limusaurus* are toothless too.
+
+**Open.** Nothing.
+
 ## Does Arai and Dias-Brito's Goioerê placement move *Berthasaura*?
 
 *2026-10-09*
@@ -35,6 +49,6 @@
 
 ## References
 
+- `desouza2021a`: de Souza, G. A.; Soares, M. B.; Weinschütz, L. C.; Wilner, E.; Lopes, R. T.; de Araújo, O. M. O.; Kellner, A. W. A. (2021). The first edentulous ceratosaur from South America. *Scientific Reports* 11(1). doi:10.1038/s41598-021-01312-4
 - `arai2023a`: Arai, M.; Dias-Brito, D. (2023). Supersequência Bauru (Cretáceo da Bacia do Paraná): revisão estratigráfica com base em dados paleontológicos recentes [The Bauru Supersequence (Cretaceous of the Paraná Basin): stratigraphic revision based on recent paleontological data]. *Derbyana* 44: e800. doi:10.14295/derb.v44.800
 - `langer2019a`: Langer, M. C.; Martins, N. de O.; Manzig, P. C.; Ferreira, G. de S.; Marsola, J. C. de A.; Fortes, E.; Lima, R.; Sant'ana, L. C. F.; Vidal, L. da S.; Lorençato, R. H. da S.; Ezcurra, M. D. (2019). A new desert-dwelling dinosaur (Theropoda, Noasaurinae) from the Cretaceous of south Brazil. *Scientific Reports* 9(1). doi:10.1038/s41598-019-45306-9
-- `desouza2021a`: de Souza, G. A.; Soares, M. B.; Weinschütz, L. C.; Wilner, E.; Lopes, R. T.; de Araújo, O. M. O.; Kellner, A. W. A. (2021). The first edentulous ceratosaur from South America. *Scientific Reports* 11(1). doi:10.1038/s41598-021-01312-4
