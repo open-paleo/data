@@ -1,5 +1,22 @@
 # *Bambiraptor*
 
+## Which diagnosis does *Bambiraptor* carry?
+
+*2026-12-25*
+
+**Conclusion.** The list of Burnham and colleagues (2000), as one combination, since it marks no character as unique. The two characters of the coracoid are left out, because Turner and colleagues (2012) put them down to damage, and the tooth count of the maxilla is corrected. The long frontal is added from the provisional diagnosis of Turner and colleagues. Governs `diagnostic_features` on [*Bambiraptor*](../../../genera/B/Bambiraptor.yml).
+
+**Evidence.**
+- turner2012a, p. 55: "The only difference between Bambiraptor and Saurornitholestes is the proportional length of the frontal, which is longer in Bambiraptor than in Saurornitholestes."
+- turner2012a, p. 56, on the coracoid: "Both the left and right coracoids are damaged".
+- currie2004a, p. 127: the maxilla of the holotype has 12 tooth positions. Burnham and colleagues give nine.
+
+**Ruled out.**
+- *The frontal alone.* The diagnosis of 2012 is provisional, compares the animal with one other genus, and calls the difference possibly a matter of age.
+- *Any character as an autapomorphy.* Burnham (2004) reports the foramina of the jugal in *Deinonychus*, and the original paper finds the process of the ischium in four other genera.
+
+**Open.** Whether the genus is distinct from *Saurornitholestes*. No paper read sinks it, but Powers and colleagues (2020) find their results consistent with that.
+
 ## What is the Bambiraptor holotype's number?
 
 *2026-10-04*
@@ -33,8 +50,13 @@
 
 ## References
 
-- `burnham2000a`: Burnham, D. A.; Derstler, K. L.; Currie, P. J.; Bakker, R. T.; Zhou, Z.; Ostrom, J. H. (2000). Remarkable new birdlike dinosaur (Theropoda: Maniraptora) from the Upper Cretaceous of Montana. *University of Kansas Paleontological Contributions* 13: 1-14. doi:10.17161/pcns.1808.3761
 - `turner2012a`: Turner, A. H.; Makovicky, P. J.; Norell, M. A. (2012). A Review of Dromaeosaurid Systematics and Paravian Phylogeny. *Bulletin of the American Museum of Natural History* 371: 1-206. doi:10.1206/748.1
+- `currie2004a`: Currie, P. J.; Varricchio, D. J. (2004). A new dromaeosaurid from the Horseshoe Canyon Formation (Upper Cretaceous) of Alberta, Canada. In *Feathered Dragons: Studies on the Transition from Dinosaurs to Birds (Currie, P. J.; Koppelhus, E. B.; Shugar, M. A.; Wright, J. L., eds.)*, pp. 112-132. Indiana University Press, Bloomington.
+- `burnham2000a`: Burnham, D. A.; Derstler, K. L.; Currie, P. J.; Bakker, R. T.; Zhou, Z.; Ostrom, J. H. (2000). Remarkable new birdlike dinosaur (Theropoda: Maniraptora) from the Upper Cretaceous of Montana. *University of Kansas Paleontological Contributions* 13: 1-14. doi:10.17161/pcns.1808.3761
 - `burnham2004a`: Burnham, D. A. (2004). New information on Bambiraptor feinbergi (Theropoda: Dromaeosauridae) from the Late Cretaceous of Montana. In *Feathered Dragons: Studies on the Transition from Dinosaurs to Birds (Currie, P. J.; Koppelhus, E. B.; Shugar, M. A.; Wright, J. L., eds.)*, pp. 67-111. Indiana University Press, Bloomington.
 - `norell2006a`: Norell, M. A.; Clark, J. M.; Turner, A. H.; Makovicky, P. J.; Barsbold, R.; Rowe, T. (2006). A new dromaeosaurid theropod from Ukhaa Tolgod (Ömnögov, Mongolia). *American Museum Novitates* 3545(1): 1-51. doi:10.1206/0003-0082(2006)3545[1:andtfu]2.0.co;2
 - `turner2021a`: Turner, A. H.; Montanari, S.; Norell, M. A. (2021). A New Dromaeosaurid from the Late Cretaceous Khulsan Locality of Mongolia. *American Museum Novitates* 2020(3965): 1-46. doi:10.1206/3965.1
+
+## Other references
+
+- `powers2020a`: Powers, M. J.; Sullivan, C.; Currie, P. J. (2020). Re-examining ratio based premaxillary and maxillary characters in Eudromaeosauria (Dinosauria: Theropoda): Divergent trends in snout morphology between Asian and North American taxa. *Palaeogeography, Palaeoclimatology, Palaeoecology* 547: 109704. doi:10.1016/j.palaeo.2020.109704

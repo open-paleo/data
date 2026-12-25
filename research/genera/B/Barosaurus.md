@@ -1,5 +1,21 @@
 # *Barosaurus*
 
+## Which diagnosis does *Barosaurus* carry?
+
+*2026-12-25*
+
+**Conclusion.** Those of the genus and of *B. lentus* in Tschopp and colleagues (2015), together, since the genus has one diagnosable species. That makes 15 characters. The eight that are unique among diplodocids or diplodocoids, or without a stated limit, are autapomorphies. The combination has those that are unique only among diplodocines, one that the paper includes provisionally, and two that *Ardetosaurus* shares. Governs `diagnostic_features` on [*Barosaurus*](../../../genera/B/Barosaurus.yml).
+
+**Evidence.**
+- tschopp2015a, p. 251: the lists include traits "unique at least within the respective higher-level clade (Apatosaurinae or Diplodocinae)".
+- tschopp2015a, p. 251: an asterisk marks "Autapomorphies found only in one specimen, but not preserved in others", so it doesn't separate autapomorphies from other characters.
+- vanderlinden2024a, pp. 57-61: *Ardetosaurus* shares the long posterior cervical vertebrae and the short postzygapophyses.
+
+**Ruled out.**
+- *The diagnosis of McIntosh (2005).* Tschopp and colleagues (p. 261) find its characters in *Kaatedocus* or *Supersaurus* too.
+
+**Open.** Tschopp and colleagues (p. 262) warn that some characters of *B. lentus* differ in two other specimens of the genus. Melstrom and colleagues (2016) and Hanik and colleagues (2017), on juveniles, were not read.
+
 ## Is the *Barosaurus lentus* holotype YPM 429 or AMNH 6341?
 
 *2026-08-01*
@@ -17,5 +33,10 @@
 ## References
 
 - `tschopp2015a`: Tschopp, E.; Mateus, O.; Benson, R. B. J. (2015). A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (Dinosauria, Sauropoda). *PeerJ* 3: e857. doi:10.7717/peerj.857
+- `vanderlinden2024a`: van der Linden, T. T. P.; Tschopp, E.; Sookias, R. B.; Wallaard, J. J. W.; Holwerda, F. M.; Schulp, A. S. (2024). A new diplodocine sauropod from the Morrison Formation, Wyoming, USA. *Palaeontologia Electronica*. doi:10.26879/1380
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
+
+## Other references
+
+- `mcintosh2005a`: McIntosh, J. S. (2005). The genus Barosaurus (Marsh). In *Thunder-Lizards: The Sauropodomorph Dinosaurs*, pp. 38-77. Indiana University Press, Bloomington.

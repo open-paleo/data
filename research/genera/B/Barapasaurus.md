@@ -1,5 +1,21 @@
 # *Barapasaurus*
 
+## Which diagnosis does *Barapasaurus* carry?
+
+*2026-12-25*
+
+**Conclusion.** The amended diagnosis of Bandyopadhyay and colleagues (2010), with its one autapomorphy. The diagnosis adds 34 other characters, many of them common to sauropods. The combination has the ones that the abstract of the same paper picks out to characterize the genus. Governs `diagnostic_features` and `described_in: bandyopadhyay2010a` on [*Barapasaurus*](../../../genera/B/Barapasaurus.yml).
+
+**Evidence.**
+- bandyopadhyay2010a, p. 541: "a unique combination of characters including at least one autapomorphy, the slit-like opening of the neural canal of the dorsal vertebrae".
+- bandyopadhyay2010a, p. 542, on the teeth: "coarse tubercles mostly on posterior carina".
+
+**Ruled out.**
+- *All 34 characters.* The rest, such as slender limbs, an ulna with three branches at its upper end and a coracoid with a foramen, describe many sauropods.
+- *The slit as a character that isn't unique.* *Perijasaurus* has a recessed floor of the neural canal, but no slit (Rincón and colleagues 2022).
+
+**Open.** McPhee and colleagues (2016, p. 34) note that the bone bed hasn't been shown to hold only one species.
+
 ## Is *Barapasaurus* a eusauropod?
 
 *2026-10-21*
@@ -50,11 +66,13 @@
 
 ## References
 
+- `bandyopadhyay2010a`: Bandyopadhyay, S.; Gillette, D. D.; Ray, S.; Sengupta, D. P. (2010). Osteology of Barapasaurus tagorei (Dinosauria: Sauropoda) from the Early Jurassic of India. *Palaeontology* 53(3): 533-569. doi:10.1111/j.1475-4983.2010.00933.x
 - `wilson2002a`: Wilson, J. A. (2002). Sauropod dinosaur phylogeny: critique and cladistic analysis. *Zoological Journal of the Linnean Society* 136(2): 215-275. doi:10.1046/j.1096-3642.2002.00029.x
 - `wilson1998a`: Wilson, J. A.; Sereno, P. C. (1998). Early evolution and higher-level phylogeny of sauropod dinosaurs. *Memoir (Society of Vertebrate Paleontology)* 5: 1-68. doi:10.2307/3889325
-- `bandyopadhyay2010a`: Bandyopadhyay, S.; Gillette, D. D.; Ray, S.; Sengupta, D. P. (2010). Osteology of Barapasaurus tagorei (Dinosauria: Sauropoda) from the Early Jurassic of India. *Palaeontology* 53(3): 533-569. doi:10.1111/j.1475-4983.2010.00933.x
 - `jain1975a`: Jain, S. L.; Kutty, T. S.; Roy-Chowdhury, T.; Chatterjee, S. (1975). The sauropod dinosaur from the Lower Jurassic Kota Formation of India. *Proceedings of the Royal Society of London A* 188: 221-228. doi:10.1098/rspb.1975.0014
 
 ## Other references
 
 - `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4
+- `rincón2022a`: Rincón, A. F.; Raad Pájaro, D. A.; Jiménez Velandia, H. F.; Ezcurra, M. D.; Wilson Mantilla, J. A. (2022). A sauropod from the Lower Jurassic La Quinta Formation (Dept. Cesar, Colombia) and the initial diversification of eusauropods at low latitudes. *Journal of Vertebrate Paleontology* 42(1). doi:10.1080/02724634.2021.2077112
+- `mcphee2016a`: McPhee, B. W.; Upchurch, P.; Mannion, P. D.; Sullivan, C.; Butler, R. J.; Barrett, P. M. (2016). A revision of Sanpasaurus yaoi Young, 1944 from the Early Jurassic of China, and its relevance to the early evolution of Sauropoda (Dinosauria). *PeerJ* 4: e2578. doi:10.7717/peerj.2578
