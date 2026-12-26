@@ -1,5 +1,19 @@
 # *Banji*
 
+## Does the study of *Oksoko* change the diagnosis of *Banji*?
+
+*2026-12-25*
+
+**Conclusion.** No. Funston (2024) uses three of the five characters, the step of the crest, the long naris and the fossa of the pterygoid, to tell *Banji* from *Oksoko*, and rejects none. It also doubts the long naris of *Corythoraptor*, but other young oviraptorids have a long one, so the naris stays in the combination. Governs `diagnostic_features` on [*Banji*](../../../genera/B/Banji.yml).
+
+**Evidence.**
+- funston2024b, p. 9: the naris is smaller "in *Rinchenia mongoliensis* and probably *Corythoraptor jacobsi*".
+- cau2024a, p. vi: a long naris is widespread among immature coelurosaurs.
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Banji* carry?
 
 *2026-12-25*
@@ -19,9 +33,10 @@
 
 ## References
 
+- `funston2024b`: Funston, G. F. (2024). Osteology of the two-fingered oviraptorid Oksoko avarsan (Theropoda: Oviraptorosauria). *Zoological Journal of the Linnean Society* 202(3): zlae011. doi:10.1093/zoolinnean/zlae011
+- `cau2024a`: Cau, A. (2024). A Unified Framework for Predatory Dinosaur Macroevolution. *Bollettino della Società Paleontologica Italiana* 63(1): 1-19. doi:10.4435/BSPI.2024.08
 - `xu2010d`: Xu, X.; Han, F. L. (2010). A new oviraptorid dinosaur (Theropoda: Oviraptorosauria) from the Upper Cretaceous of China. *Vertebrata PalAsiatica* 48(1): 11-18.
 - `wei2013a`: Wei, X.; Pu, H.; Xu, L.; Liu, D.; Lü, J. (2013). A new oviraptorid dinosaur (Theropoda: Oviraptorosauria) from the Late Cretaceous of Jiangxi Province, southern China. *Acta Geologica Sinica (English Edition)* 87(4): 899-904. doi:10.1111/1755-6724.12098
-- `cau2024a`: Cau, A. (2024). A Unified Framework for Predatory Dinosaur Macroevolution. *Bollettino della Società Paleontologica Italiana* 63(1): 1-19. doi:10.4435/BSPI.2024.08
 
 ## Other references
 

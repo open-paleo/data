@@ -1,5 +1,24 @@
 # *Bonitasaura*
 
+## Which diagnosis does *Bonitasaura* carry? (revisited)
+
+*2026-12-25*
+
+Supersedes the earlier entry of the same date.
+
+**Conclusion.** The revised diagnosis of Gallina and Apesteguía (2015), with ten characters and seven asterisks. Six of the seven stay as autapomorphies. The branching laminae of the tail are also in *Patagotitan*, so they join the combination. Governs `diagnostic_features` and `described_in: gallina2015b` on [*Bonitasaura*](../../../genera/B/Bonitasaura.yml).
+
+**Evidence.**
+- gallina2015b, p. e924957-2: "autapomorphies marked with an asterisk".
+- carballido2017a, p. 5: *Patagotitan* has laminae of this kind, "a character previously proposed as an autapomorphy of Bonitasaura".
+
+**Ruled out.**
+- *The toothless edge of the dentary as a character that isn't unique.* Calvo and González Riga (2019) report a sharp edge in *Brasilotitan*. Gallina and Apesteguía (2011, p. 52) see a similar one in four other titanosaurs, but shorter and without the vascular openings.
+- *The straight rim of the frontal and the paired fossae as autapomorphies.* The authors call each one elsewhere in the two papers, but the diagnosis doesn't mark them.
+- *The number of tooth sockets.* Both later diagnoses leave it out.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Bonitasaura* carry?
 
 *2026-12-25*
@@ -32,12 +51,10 @@
 
 ## References
 
+- `gallina2015b`: Gallina, P. A.; Apesteguía, S. (2015). Postcranial anatomy of Bonitasaura salgadoi (Sauropoda, Titanosauria) from the Late Cretaceous of Patagonia. *Journal of Vertebrate Paleontology* 35(3): e924957. doi:10.1080/02724634.2014.924957
+- `carballido2017a`: Carballido, J. L.; Pol, D.; Otero, A.; Cerda, I. A.; Salgado, L.; Garrido, A. C.; Ramezani, J.; Cúneo, N. R.; Krause, J. M. (2017). A new giant titanosaur sheds light on body mass evolution among sauropod dinosaurs. *Proceedings of the Royal Society B: Biological Sciences* 284(1860): 20171219. doi:10.1098/rspb.2017.1219
 - `apesteguía2004a`: Apesteguía, S. (2004). Bonitasaura salgadoi gen. et sp. nov.: a beaked sauropod from the Late Cretaceous of Patagonia. *Naturwissenschaften* 91(10): 493-497. doi:10.1007/s00114-004-0560-6
 - `calvo2019a`: Calvo, J. O.; González Riga, B. (2019). Baalsaurus mansillai gen. et sp. nov. a new titanosaurian sauropod (Late Cretaceous) from Neuquén, Patagonia, Argentina. *Anais da Academia Brasileira de Ciências* 91(suppl 2). doi:10.1590/0001-3765201820180661
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
 - `gallina2015a`: Gallina, P. A.; Otero, A. (2015). Reassessment of Laplatasaurus araukanicus (Sauropoda: Titanosauria) from the Upper Cretaceous of Patagonia, Argentina. *Ameghiniana* 52(5): 487-501. doi:10.5710/AMGH.08.06.2015.2911
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
-
-## Other references
-
-- `carballido2017a`: Carballido, J. L.; Pol, D.; Otero, A.; Cerda, I. A.; Salgado, L.; Garrido, A. C.; Ramezani, J.; Cúneo, N. R.; Krause, J. M. (2017). A new giant titanosaur sheds light on body mass evolution among sauropod dinosaurs. *Proceedings of the Royal Society B: Biological Sciences* 284(1860): 20171219. doi:10.1098/rspb.2017.1219

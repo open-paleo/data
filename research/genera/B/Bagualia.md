@@ -1,5 +1,19 @@
 # *Bagualia*
 
+## Is the extra lamina of the neck unique to *Bagualia*?
+
+*2026-12-25*
+
+**Conclusion.** No, so it moves to the combination. Gomez and colleagues (2024) mark the accessory lamina below the posterior centrodiapophyseal lamina as an autapomorphy, but the same authors report it in two other sauropods. The rest of the diagnosis stays. Governs `diagnostic_features` on [*Bagualia*](../../../genera/B/Bagualia.yml).
+
+**Evidence.**
+- gomez2021a, p. 17: "This is an uncommon lamina, which has previously been described in the rebbachisaurid *Nigersaurus*", and in *Europasaurus*.
+
+**Ruled out.**
+- *The lamina inside the spinodiapophyseal fossa as a character that isn't unique.* The paper (p. 51) reports accessory laminae in that fossa in other sauropods, but not below the epipophyseal-prezygapophyseal lamina.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Bagualia* carry?
 
 *2026-12-25*
@@ -19,6 +33,7 @@
 
 ## References
 
+- `gomez2021a`: Gomez, K. L.; Carballido, J. L.; Pol, D. (2021). The axial skeleton of Bagualia alba (Dinosauria: Eusauropoda) from the Early Jurassic of Patagonia. *Palaeontologia Electronica* 24(3): a37. doi:10.26879/1176
 - `gomez2024a`: Gomez, K. L.; Carballido, J. L.; Pol, D. (2024). Cranial anatomy of Bagualia alba (Dinosauria, Eusauropoda) from the Early Jurassic of Patagonia and the implications for sauropod cranial evolution. *Journal of Systematic Palaeontology* 22(1): 2400471. doi:10.1080/14772019.2024.2400471
 
 ## Other references

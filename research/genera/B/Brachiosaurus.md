@@ -1,5 +1,20 @@
 # *Brachiosaurus*
 
+## Does the study of the Colorado bones change the diagnosis of *Brachiosaurus*?
+
+*2026-12-25*
+
+**Conclusion.** No. D'Emic and Carrano (2020) print no diagnosis. They reject the tubercle of the ilium again, which isn't in the entry, and find the upright neural spines and the straight femur more widely, which are combination characters. Governs `diagnostic_features` on [*Brachiosaurus*](../../../genera/B/Brachiosaurus.yml).
+
+**Evidence.**
+- d'emic2020a, p. 755: the tubercle is "a fragment of a sacral rib in the B. altithorax holotype".
+- d'emic2020a, p. 755, on the spines and the femur: "a broader phylogenetic distribution".
+
+**Ruled out.**
+- *Characters of the skull from Felch Quarry.* The paper (p. 736) refers it to the species only tentatively, because it shares no bones with the holotype.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Brachiosaurus* carry?
 
 *2026-12-25*
@@ -21,6 +36,7 @@
 
 ## References
 
+- `d'emic2020a`: D'Emic, M. D.; Carrano, M. T. (2020). Redescription of Brachiosaurid Sauropod Dinosaur Material From the Upper Jurassic Morrison Formation, Colorado, USA. *The Anatomical Record* 303(4): 732-758. doi:10.1002/ar.24198
 - `taylor2009a`: Taylor, M. P. (2009). A re-evaluation of Brachiosaurus altithorax Riggs 1903 (Dinosauria, Sauropoda) and its generic separation from Giraffatitan brancai (Janensch 1914). *Journal of Vertebrate Paleontology* 29(3): 787-806. doi:10.1671/039.029.0309
 - `d'emic2012b`: D'Emic, M. D. (2012). The early evolution of titanosauriform sauropod dinosaurs. *Zoological Journal of the Linnean Society* 166: 624-671. doi:10.1111/j.1096-3642.2012.00853.x
 

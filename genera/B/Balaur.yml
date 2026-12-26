@@ -20,19 +20,24 @@ locomotion: bipedal
 paleoenvironment:
   - fluvial
 diagnostic_features:
-  - Fused carpometacarpus with reduced splint-like metacarpal III only 30% the
-    mediolateral width of metacarpal II, digit III nonfunctional
-  - Extremely retroverted pubes and ischia with long axes nearly horizontal,
-    associated with enlarged cuppedicus fossa on laterally everted pubic
-    peduncle
-  - Fused metatarsus (metatarsals II-V fused across much of their lengths),
-    tarsometatarsus substantially wider than distal tibiotarsus
-  - Enlarged functional first pedal digit with hyperextensive ungual (second
-    largest in foot), giving the animal a double set of raptorial claws
-  - Hypertrophied coracoid tubercle projecting anteriorly and laterally as a
-    conical projection that obscures the coracoid foramen in lateral view
-  - Sinuous ridge on lateral surface of distal humerus extending for one-third
-    the length of the bone, unique among all theropods
+  - Curved ridge on the lateral side of the humerus that runs along the lower
+    third of the bone.
+  - Prominent ridge on the medial side of the lower half of the humerus.
+  - Ulna with a flattened front surface that is divided by a lengthwise ridge.
+  - Metacarpal III that touches metacarpal II at its lower end, below an
+    overhanging ridge on metacarpal II.
+  - Obturator tuberosity of the ischium in the form of a large, thin flange that
+    touches or almost touches the pubis.
+  - Tarsometatarsus 1.5 times as wide as the lower end of the tibiotarsus.
+  - First toe with enlarged bones but a small metatarsal I.
+  - Unique combination of a greatly enlarged tubercle on the coracoid; a fused
+    carpometacarpus; a reduced, splint-like metacarpal III; metacarpals I and II
+    whose lower joint surfaces don't extend onto the extensor side; a claw on
+    the second finger with a Y-shaped groove on each side; a third finger
+    reduced to small nubs without joints; metatarsals II to V that are fused at
+    their upper ends; robust ridges on the extensor side of metatarsals II to
+    IV; metatarsals II and III whose lower joints aren't pulley-shaped and are
+    narrower than the end of the bone; and a short, hook-like metatarsal V.
 appearance:
   features:
     - sickle claw
@@ -77,6 +82,7 @@ species:
         min: 15
         max: 15
     erected_in: csiki2010b
+    described_in: brusatte2013c
 notable_specimens:
   - specimen_id: [FGGUB R.1580, FGGUB R.1581, FGGUB R.1582, FGGUB R.1583, FGGUB R.1584, FGGUB R.1585]
     institution: LPB-RO
@@ -89,6 +95,8 @@ notable_specimens:
     references: [csiki2010b]
 references:
   - id: csiki2010b
+  - id: brusatte2013c
+    notes: Describes the skeleton and emends the diagnosis.
   - id: jones2026c
     notes: Source of the hip height estimate, and the appearance features.
   - id: pei2020a

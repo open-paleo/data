@@ -1,5 +1,24 @@
 # *Buitreraptor*
 
+## Which diagnosis does *Buitreraptor* carry? (revisited)
+
+*2026-12-25*
+
+Supersedes the earlier entry of the same date.
+
+**Conclusion.** For the skeleton, the revised diagnosis of Gianechini and colleagues (2018), with 15 characters and three asterisks. It's limited to the postcranium, so the characters of the skull stay those of Turner and colleagues (2012). The long hand is one of its combination characters, so the finger isn't an autapomorphy of its own any more. Governs `diagnostic_features` and `described_in: gianechini2018a` on [*Buitreraptor*](../../../genera/B/Buitreraptor.yml).
+
+**Evidence.**
+- gianechini2018a, p. 4: "autapomorphies marked with an asterisk", under a heading that limits the diagnosis to postcranial characters.
+- turner2012a, p. 71: the diagnosis with the characters of the skull.
+- turner2012a, p. 44: *Tsaagan* also has a large maxillary fenestra.
+
+**Ruled out.**
+- *The outward rim of the ilium as a character that isn't unique.* The paper (p. 37) finds a rim turned outward in *Mahakala* too, but less strongly.
+- *The furcula as an autapomorphy.* The 2018 diagnosis takes the asterisk away, since *Bambiraptor* may have the foramina.
+
+**Open.** Gianechini and colleagues (2017), on the skull, was not read and holds a later diagnosis of it.
+
 ## Which diagnosis does *Buitreraptor* carry?
 
 *2026-12-25*
@@ -20,6 +39,7 @@
 
 ## References
 
+- `gianechini2018a`: Gianechini, F. A.; Makovicky, P. J.; Apesteguía, S.; Cerda, I. (2018). Postcranial skeletal anatomy of the holotype and referred specimens of Buitreraptor gonzalezorum Makovicky, Apesteguía and Agnolín 2005 (Theropoda, Dromaeosauridae), from the Late Cretaceous of Patagonia. *PeerJ* 6: e4558. doi:10.7717/peerj.4558
 - `turner2012a`: Turner, A. H.; Makovicky, P. J.; Norell, M. A. (2012). A Review of Dromaeosaurid Systematics and Paravian Phylogeny. *Bulletin of the American Museum of Natural History* 371: 1-206. doi:10.1206/748.1
 - `makovicky2005a`: Makovicky, P. J.; Apesteguía, S.; Agnolín, F. L. (2005). The earliest dromaeosaurid theropod from South America. *Nature* 437(7061): 1007-1011. doi:10.1038/nature03996
 - `depalma2015a`: DePalma, R. A.; Burnham, D. A.; Martin, L. D.; Larson, P. L.; Bakker, R. T. (2015). The first giant raptor (Theropoda: Dromaeosauridae) from the Hell Creek Formation. *The University of Kansas Paleontological Contributions* 14: 1-16. doi:10.17161/paleo.1808.18764

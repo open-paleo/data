@@ -1,5 +1,26 @@
 # *Beipiaosaurus*
 
+## Which diagnosis does *Beipiaosaurus* carry? (revisited)
+
+*2026-12-25*
+
+Supersedes the earlier entry of the same date.
+
+**Conclusion.** The revised diagnosis of Liao and colleagues (2026), with twelve characters. It marks none as unique, but Zanno (2010), Liao and Xu (2019) and Liao and colleagues (2021) call all of them autapomorphies among therizinosaurs. Eight are entered as such. The other four are known in other coelurosaurs, so they form the combination. Governs `diagnostic_features` and `described_in: liao2026a` on [*Beipiaosaurus*](../../../genera/B/Beipiaosaurus.yml).
+
+**Evidence.**
+- liao2026a, supplemental materials 2: the diagnosis, in which an asterisk marks "newly emphasized features".
+- liao2021a, p. 2: "possessing the following autapomorphies among Therizinosauria".
+- liao2021a, p. 24: the two characters of the ilium are also found in oviraptorids, early ornithomimids and other coelurosaurs.
+- zanno2010a, p. 516, on the ridge of the femur: "also present on several oviraptorosaurians".
+- hattori2021a, p. 72: fused last caudal vertebrae are also in *Deinocheirus* and several oviraptorosaurs.
+
+**Ruled out.**
+- *The process of the frontal and the short second hand claw.* The 2026 diagnosis drops both, because *Kayrasaurus* has them.
+- *"Up to seven" vertebrae in the pygostyle, as a count.* Liao and colleagues (2021, p. 10) describe five.
+
+**Open.** Liao and colleagues (2021) describe the four dorsal vertebrae as joined in life position, without calling them fused.
+
 ## Which diagnosis does *Beipiaosaurus* carry?
 
 *2026-12-25*
@@ -49,9 +70,15 @@
 
 ## References
 
-- `zanno2010a`: Zanno, L. E. (2010). A taxonomic and phylogenetic re-evaluation of Therizinosauria (Dinosauria: Maniraptora). *Journal of Systematic Palaeontology* 8(4): 503-543. doi:10.1080/14772019.2010.488045
 - `liao2026a`: Liao, C. C.; Freimuth, W. J.; Zanno, L. E.; Xu, X. (2026). A new therizinosaur from the Early Cretaceous Jehol Biota and ecomorphological patterns among early therizinosaurians. *Journal of Systematic Palaeontology* 24(2): 2710287. doi:10.1080/14772019.2026.2710287
+- `liao2021a`: Liao, C. C.; Zanno, L. E.; Wang, S.; Xu, X. (2021). Postcranial osteology of Beipiaosaurus inexpectus (Theropoda: Therizinosauria). *PLOS ONE* 16(9): e0257913. doi:10.1371/journal.pone.0257913
+- `zanno2010a`: Zanno, L. E. (2010). A taxonomic and phylogenetic re-evaluation of Therizinosauria (Dinosauria: Maniraptora). *Journal of Systematic Palaeontology* 8(4): 503-543. doi:10.1080/14772019.2010.488045
+- `hattori2021a`: Hattori, S.; Kawabe, S.; Imai, T.; Shibata, M.; Miyata, K.; Xu, X.; Azuma, Y. (2021). Osteology of Fukuivenator paradoxus: a bizarre maniraptoran theropod from the Early Cretaceous of Fukui, Japan. *Memoir of the Fukui Prefectural Dinosaur Museum* 20: 1-82.
 - `xu1999b`: Xu, X.; Tang, Z. L.; Wang, X. L. (1999). A therizinosauroid dinosaur with integumentary structures from China. *Nature* 399(6734): 350-354. doi:10.1038/20670
 - `wang2016a`: Wang, Y.; Olsen, P. E.; Sha, J.; Yao, X.; Liao, H.; Pan, Y.; Kinney, S.; Zhang, X.; Rao, X. (2016). Stratigraphy, correlation, depositional environments, and cyclicity of the Early Cretaceous Yixian and ?Jurassic-Cretaceous Tuchengzi formations in the Sihetun area (NE China) based on three continuous cores. *Palaeogeography, Palaeoclimatology, Palaeoecology*.
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.
+
+## Other references
+
+- `liao2019a`: Liao, C. C.; Xu, X. (2019). Cranial osteology of Beipiaosaurus inexpectus (Theropoda: Therizinosauria). *Vertebrata PalAsiatica* 57(2): 117-132. doi:10.19615/j.cnki.1000-3118.190115
