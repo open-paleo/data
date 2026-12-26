@@ -1,5 +1,21 @@
 # *Camelotia*
 
+## Which diagnosis does *Camelotia* carry?
+
+*2026-12-25*
+
+**Conclusion.** The three characters of Galton (1985), as one combination, since the diagnosis marks none. The sheet-like form of the lesser trochanter is added from Galton and Upchurch (2004). They call it an autapomorphy, but on the same page they give a sheet-like trochanter to all Melanorosauridae. Governs `diagnostic_features` on [*Camelotia*](../../../genera/C/Camelotia.yml).
+
+**Evidence.**
+- galton1985a, p. 675: "Large melanorosaurid in which", followed by the three characters.
+- galton2004a, p. 251: "An autapomorphy is the large, sheetlike cranial trochanter."
+- galton2004a, p. 251, among the characters of Melanorosauridae: "the cranial trochanter develops into a prominent sheetlike structure".
+
+**Ruled out.**
+- *The trapezoidal tibia and the diagonal crest of the femur.* Moser (2003) uses them only to tell the animal from *Plateosaurus*.
+
+**Open.** Galton (1998), a study of the *Camelotia* material that may emend the diagnosis, was not read.
+
 ## Where does *Camelotia* sit among sauropodiforms?
 
 *2026-10-15*
@@ -50,9 +66,14 @@
 ## References
 
 - `galton1985a`: Galton, P. M. (1985). Notes on the Melanorosauridae, a family of large Prosauropod Dinosaurs (Saurischia: Sauropodomorpha). *Geobios* 18(5): 671-676. doi:10.1016/s0016-6995(85)80065-6
+- `galton2004a`: Galton, P. M.; Upchurch, P. (2004). Prosauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 232-258. University of California Press, Berkeley.
 - `pol2011b`: Pol, D.; Garrido, A.; Cerda, I. A. (2011). A New Sauropodomorph Dinosaur from the Early Jurassic of Patagonia and the Origin and Evolution of the Sauropod-type Sacrum. *PLoS ONE* 6(1): e14572. doi:10.1371/journal.pone.0014572
 - `mcphee2014a`: McPhee, B. W.; Yates, A. M.; Choiniere, J. N.; Abdala, F. (2014). The complete anatomy and phylogenetic relationships of Antetonitrus ingenipes (Sauropodiformes, Dinosauria): implications for the origins of Sauropoda. *Zoological Journal of the Linnean Society* 171(1): 151-205. doi:10.1111/zoj.12127
 - `rauhut2020a`: Rauhut, O. W. M.; Holwerda, F. M.; Furrer, H. (2020). A derived sauropodiform dinosaur and other sauropodomorph material from the Late Triassic of Canton Schaffhausen, Switzerland. *Swiss Journal of Geosciences* 113(1). doi:10.1186/s00015-020-00360-8
 - `barrett2024b`: Barrett, P. M.; Choiniere, J. N. (2024). Melanorosaurus readi Haughton, 1924 (Dinosauria, Sauropodomorpha) from the Late Triassic of South Africa: osteology and designation of a lectotype. *Journal of Vertebrate Paleontology* 44(1): e2337802. doi:10.1080/02724634.2024.2337802
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
+
+## Other references
+
+- `moser2003a`: Moser, M. (2003). Plateosaurus engelhardti Meyer, 1837 (Dinosauria: Sauropodomorpha) aus dem Feuerletten (Mittelkeuper; Obertrias) von Bayern. *Zitteliana Reihe B* 24: 3-186.

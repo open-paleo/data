@@ -1,5 +1,20 @@
 # *Campananeyen*
 
+## Which diagnosis does *Campananeyen* carry?
+
+*2026-12-25*
+
+**Conclusion.** The diagnosis of Lerzo and colleagues (2025), with six characters. Four have an asterisk and are autapomorphies. The other two are reported in relatives, so they form the combination. Governs `diagnostic_features` on [*Campananeyen*](../../../genera/C/Campananeyen.yml).
+
+**Evidence.**
+- lerzo2025b, p. 1796: "is characterised by (*indicates unambiguous autapomorphic characters)".
+- lerzo2025b, p. 1802: the foramen "opens anterior to the crista prootica as occurs in *Sidersaura*".
+- lerzo2025b, p. 1803, on the upper arm of the sacral processes: "a novel structure within sauropod dinosaurs".
+
+**Ruled out.** Nothing.
+
+**Open.** The diagnosis places the arm on the transverse processes "in the ilium", while the abstract places it on those of the sacrum. The entry follows the abstract.
+
 ## Is "Mupaleo" the name of the *Campananeyen* holotype's site?
 
 *2026-08-14*

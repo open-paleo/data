@@ -1,5 +1,28 @@
 # *Carcharodontosaurus*
 
+## Which diagnosis does *Carcharodontosaurus* carry?
+
+*2026-12-25*
+
+**Conclusion.** For the genus, the diagnosis of Carrano and colleagues (2012), without its two characters of the cervical vertebrae. Ibrahim and colleagues (2020) refer those vertebrae to *Spinosaurus*. The two characters of the braincase are reported in other carcharodontosaurids, so they form a combination. For the species, the diagnoses of Brusatte and Sereno (2007), with characters since found in relatives in the combination. For *C. saharicus*, two characters of the maxilla are added from Paterna and Cau (2022). Governs `diagnostic_features` on the genus and both species on [*Carcharodontosaurus*](../../../genera/C/Carcharodontosaurus.yml).
+
+**Evidence.**
+- carrano2012a, p. 225: "Allosauroid theropod with", followed by four characters.
+- ibrahim2020a, p. 167: Sereno and colleagues (1996) and Brusatte and Sereno (2007) "incorrectly referred stout, broad cervicodorsal centra from Morocco and Niger to *Carcharodontosaurus*".
+- paterna2022a, p. 5: the diagnosis of the genus "lacks unambiguous autapomorphies".
+- brusatte2007a, pp. 904-905: the diagnoses of the two species. The abstract calls the four characters of *C. iguidensis* autapomorphies.
+- paterna2022a, p. 4: the wavy margin and the bulges "are unique to *C. saharicus* among allosauroids".
+- sereno2008a, p. 29: *Mapusaurus* and *C. saharicus* "have an everted and swollen ventral margin".
+- chiarenza2016a, p. 8: *C. saharicus* and *Giganotosaurus* share the deep joint of the frontal and the shelf over the supratemporal fossa.
+- averianov2025c, p. 214: *Shaochilong* and *C. iguidensis* "both have a reduced antorbital fossa".
+
+**Ruled out.**
+- *The grooved outer surface of the maxilla, for the genus.* It is in the diagnosis of 2007, but not in that of 2012, and Paterna and Cau report it in *Meraxes*.
+- *The enamel wrinkles of* C. saharicus. The paper that lists them (p. 904) finds them "problematic as a diagnostic character", since most carcharodontosaurids have them.
+- *The curved crest in the supratemporal fossa of* C. saharicus. Brusatte and Sereno name it only under *C. iguidensis*, and Kellermann and colleagues (2025) call it "a problematic character".
+
+**Open.** The fossa of the laterosphenoid is on a braincase found about 3 km from the holotype of *C. iguidensis*. Chiarenza and Cau (2016) provisionally exclude that braincase from the species, while the analyses of Kellermann and colleagues support the referral.
+
 ## Which paper named *Carcharodontosaurus saharicus*?
 
 *2026-11-11*
@@ -47,9 +70,19 @@
 
 ## References
 
+- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
+- `ibrahim2020a`: Ibrahim, N.; Sereno, P. C.; Varricchio, D. J.; Martill, D. M.; Dutheil, D. B.; Unwin, D. M.; Baidder, L.; Larsson, H. C. E.; Zouhri, S.; Kaoukaya, A. (2020). Geology and paleontology of the Upper Cretaceous Kem Kem Group of eastern Morocco. *ZooKeys* 928: 1-216. doi:10.3897/zookeys.928.47517
+- `paterna2022a`: Paterna, A.; Cau, A. (2022). New giant theropod material from the Kem Kem Compound Assemblage (Morocco) with implications on the diversity of the mid-Cretaceous carcharodontosaurids from North Africa. *Historical Biology* 35(11): 1-9. doi:10.1080/08912963.2022.2131406
+- `brusatte2007a`: Brusatte, S. L.; Sereno, P. C. (2007). A new species of Carcharodontosaurus (Dinosauria: Theropoda) from the Cenomanian of Niger and a revision of the genus. *Journal of Vertebrate Paleontology* 27(4): 902-916. doi:10.1671/0272-4634(2007)27[902:ANSOCD]2.0.CO;2
+- `sereno2008a`: Sereno, P. C.; Brusatte, S. L. (2008). Basal Abelisaurid and Carcharodontosaurid Theropods from the Lower Cretaceous Elrhaz Formation of Niger. *Acta Palaeontologica Polonica* 53(1): 15-46. doi:10.4202/app.2008.0102
+- `chiarenza2016a`: Chiarenza, A. A.; Cau, A. (2016). A large abelisaurid (Dinosauria, Theropoda) from Morocco and comments on the Cenomanian theropods from North Africa. *PeerJ* 4: e1754. doi:10.7717/peerj.1754
+- `averianov2025c`: Averianov, A. O.; Kuzmin, I. T.; Skutschas, P. P.; Sues, H. D. (2025). First record of Carcharodontosauridae (Dinosauria, Theropoda) in the Upper Cretaceous Khodzhakul Formation of Uzbekistan. *Journal of Paleontology*: 1-13. doi:10.1017/jpa.2025.1
 - `depéret1925a`: Depéret, C.; Savornin, J. (1925). Sur la découverte d'une faune de vertébrés albiens à Timimoun (Sahara occidental) [On the discovery of a fauna of Albian vertebrates at Timimoun (western Sahara)]. *Comptes Rendus Hebdomadaires des Séances de l'Académie des Sciences* 181: 1108-1111.
 - `stromer1931a`: Stromer, E. (1931). Ergebnisse der Forschungsreisen Prof. E. Stromers in den Wüsten Ägyptens. II. Wirbeltier-Reste der Baharîjestufe (unterstes Cenoman). 10. Ein Skelett-Rest von Carcharodontosaurus nov. gen [Results of Prof. E. Stromer's research expeditions in the deserts of Egypt. II. Vertebrate remains of the Baharîje Stage (lowermost Cenomanian). 10. A skeletal remain of Carcharodontosaurus nov. gen.]. *Abhandlungen der Bayerischen Akademie der Wissenschaften Mathematisch-naturwissenschaftliche Abteilung, Neue Folge* 9: 1-23.
-- `brusatte2007a`: Brusatte, S. L.; Sereno, P. C. (2007). A new species of Carcharodontosaurus (Dinosauria: Theropoda) from the Cenomanian of Niger and a revision of the genus. *Journal of Vertebrate Paleontology* 27(4): 902-916. doi:10.1671/0272-4634(2007)27[902:ANSOCD]2.0.CO;2
 - `depéret1928a`: Depéret, C.; Savornin, J. (1928). La faune de reptiles et de poissons albiens de Timimoun (Sahara algérien) [The Albian reptile and fish fauna of Timimoun (Algerian Sahara)]. *Bulletin de la Société Géologique de France* 27: 257-265.
-- `ibrahim2020a`: Ibrahim, N.; Sereno, P. C.; Varricchio, D. J.; Martill, D. M.; Dutheil, D. B.; Unwin, D. M.; Baidder, L.; Larsson, H. C. E.; Zouhri, S.; Kaoukaya, A. (2020). Geology and paleontology of the Upper Cretaceous Kem Kem Group of eastern Morocco. *ZooKeys* 928: 1-216. doi:10.3897/zookeys.928.47517
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
+
+## Other references
+
+- `sereno1996a`: Sereno, P. C.; Dutheil, D. B.; Iarochene, M.; Larsson, H. C. E.; Lyon, G. H.; Magwene, P. M.; Sidor, C. A.; Varricchio, D. J.; Wilson, J. A. (1996). Predatory Dinosaurs from the Sahara and Late Cretaceous Faunal Differentiation. *Science* 272(5264): 986-991. doi:10.1126/science.272.5264.986
+- `kellermann2025a`: Kellermann, M.; Cuesta, E.; Rauhut, O. W. M. (2025). Re-evaluation of the Bahariya Formation carcharodontosaurid (Dinosauria: Theropoda) and its implications for allosauroid phylogeny. *PLOS ONE* 20(1): e0311096. doi:10.1371/journal.pone.0311096
