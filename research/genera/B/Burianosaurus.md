@@ -1,5 +1,19 @@
 # *Burianosaurus*
 
+## Which diagnosis does *Burianosaurus* carry?
+
+*2026-12-25*
+
+**Conclusion.** That of Madzia and colleagues (2017), five characters of the femur as one combination. Governs `diagnostic_features` on [*Burianosaurus*](../../../genera/B/Burianosaurus.yml).
+
+**Evidence.**
+- madzia2017a, p. 4: "distinguished from all other non-ankylopollexian ornithopods via the following unique combination of characters".
+
+**Ruled out.**
+- *The deep groove between the condyles as an autapomorphy.* The paper (p. 8) calls it a local autapomorphy in one of its analyses, but the diagnosis reports a similar groove in *Elrhazosaurus*.
+
+**Open.** Fonseca and colleagues (2024, p. 41) place the animal in Ankylopollexia, outside the group that the combination compares it with.
+
 ## Do the Korycany Beds have member rank?
 
 *2026-10-07*
@@ -37,12 +51,13 @@
 
 ## References
 
+- `madzia2017a`: Madzia, D.; Boyd, C. A.; Mazuch, M. (2017). A basal ornithopod dinosaur from the Cenomanian of the Czech Republic. *Journal of Systematic Palaeontology* 16(11): 967-979. doi:10.1080/14772019.2017.1371258
 - `čech2011a`: Čech, S. (2011). Palaeogeography and stratigraphy of the Bohemian Cretaceous Basin (Czech Republic) – an overview. *Geologické výzkumy na Moravě a ve Slezsku*: 18-21.
 - `caracciolo2009a`: Caracciolo, L.; Le Pera, E.; Muto, F.; Perri, F. (2009). Sandstone petrology and mudstone geochemistry of the Peruc–Korycany Formation (Bohemian Cretaceous Basin, Czech Republic). *International Geology Review* 53(9): 1003-1031. doi:10.1080/00206810903429011
 - `fejfar2005a`: Fejfar, O.; Košťák, M.; Kvaček, J.; Mazuch, M.; Moučka, M. (2005). First Cenomanian dinosaur from Central Europe (Czech Republic). *Acta Palaeontologica Polonica* 50(2): 295-300.
-- `madzia2017a`: Madzia, D.; Boyd, C. A.; Mazuch, M. (2017). A basal ornithopod dinosaur from the Cenomanian of the Czech Republic. *Journal of Systematic Palaeontology* 16(11): 967-979. doi:10.1080/14772019.2017.1371258
 - `svoboda1989a`: Svoboda, P. (1989). Korelace svrchnocenomanských marinních sedimentů mezi Kralupy nad Vltavou a Slaným [Correlation of Upper Cenomanian marine sediments between Kralupy nad Vltavou and Slaný]. *Bohemia Centralis* 18: 41-58.
 
 ## Other references
 
 - `čech1980a`: Čech, S.; Klein, V.; Kříž, J.; Valečka, J. (1980). Revision of the Upper Cretaceous stratigraphy of the Bohemian Cretaceous Basin. *Věstník Českého geologického ústavu* 55: 277-296.
+- `fonseca2024a`: Fonseca, A. O.; Reid, I. J.; Venner, A.; Duncan, R. J.; Garcia, M. S.; Müller, R. T. (2024). A comprehensive phylogenetic analysis on early ornithischian evolution. *Journal of Systematic Palaeontology* 22: 2346577. doi:10.1080/14772019.2024.2346577
