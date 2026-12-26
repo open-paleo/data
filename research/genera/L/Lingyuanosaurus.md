@@ -7,7 +7,7 @@
 **Conclusion.** Yes. Every analysis that includes it recovers it within Therizinosauroidea, more derived than *Beipiaosaurus*, though with low support. Governs `parent: Therizinosauroidea` on [*Lingyuanosaurus sihedangensis*](../../../genera/L/Lingyuanosaurus.yml).
 
 **Evidence.**
-- yao2019a, Results: "The strict consensus of the most parsimonious trees placed Lingyuanosaurus within Terizinosauroidea, in a position between early-branching therizinosaurs such as Falcarius, Jianchangosaurus and Beipiaosaurus and late-branching the[rizinosaurs]".
+- yao2019a, Results: "The strict consensus of the most parsimonious trees placed Lingyuanosaurus within Therizinosauroidea, in a position between early-branching therizinosaurs such as Falcarius, Jianchangosaurus and Beipiaosaurus and late-branching the[rizinosaurs]".
 - kobayashi2022a, Fig. 6, p. 7: the same order, with *Lingyuanosaurus* above *Beipiaosaurus*.
 - liao2026a, Fig. 12, p. 29: *Lingyuanosaurus* within the node labelled Therizinosauroidea, above *Beipiaosaurus*.
 
