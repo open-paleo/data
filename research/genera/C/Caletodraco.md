@@ -1,5 +1,20 @@
 # *Caletodraco*
 
+## Which diagnosis does *Caletodraco* carry?
+
+*2026-12-25*
+
+**Conclusion.** The one autapomorphy of Buffetaut and colleagues (2024). The other two characters of the diagnosis are given as features of Furileusauria, so they are left out. Governs `diagnostic_features` on [*Caletodraco*](../../../genera/C/Caletodraco.yml).
+
+**Evidence.**
+- buffetaut2024a, p. 181: "differing from previously known furileusaurians by the following autapomorphy".
+- buffetaut2024a, p. 188: the outline of the process "distinguishes it from all previously described furileusaurians".
+
+**Ruled out.**
+- *The round hollow on the ilium.* No other abelisaurid is known to have one, but the paper (p. 184) thinks it may come from disease or damage.
+
+**Open.** Nothing.
+
 ## Which unit is the Caletodraco holotype from?
 
 *2026-09-30*

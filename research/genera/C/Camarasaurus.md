@@ -1,5 +1,26 @@
 # *Camarasaurus*
 
+## Which diagnosis does *Camarasaurus* carry?
+
+*2026-12-25*
+
+**Conclusion.** For the genus, the six characters of Upchurch and colleagues (2004), taken over from Wilson and Sereno (1998), who list them as autapomorphies. Four stay as such. The direction of the ischium and the contact between the quadratojugal and squamosal are reported in other sauropods, so they form the combination. For *C. lewisi*, the revised diagnosis of McIntosh and colleagues (1996). Its chevrons are the only character that the paper calls unique among all sauropods. Governs `diagnostic_features` on the genus and on *C. lewisi* on [*Camarasaurus*](../../../genera/C/Camarasaurus.yml).
+
+**Evidence.**
+- upchurch2004a, p. 306: "*Camarasaurus* is diagnosed by", followed by the six characters. It prints "rostral ramus of the quadrate", where Wilson and Sereno have the quadratojugal.
+- wilson1998a, p. 20: the same six under the heading "Autapomorphies".
+- mocho2014a, p. 903: *Lourinhasaurus* shares the direction of the ischium.
+- xu2006c, p. 24: "Many titanosaurs also have relatively posteriorly directed ischial blade".
+- mcintosh1996b, p. 75: the revised diagnosis of *C. lewisi*.
+- mcintosh1996b, p. 93, on the chevrons: they differ from those of the other three species, "as well as from all other known sauropods".
+
+**Ruled out.**
+- *The description of Cope (1877).* It gives features that most sauropods have, such as hollow vertebrae.
+- *The list of D'Emic (2012) as the diagnosis.* It's an appendix of autapomorphies. Four that it gives as unique come from Wilson (2002), who found them in other sauropods or in the analysis only.
+- *The deep clefts of* C. lewisi *as an autapomorphy.* The paper finds them unique only among the species of the genus.
+
+**Open.** *C. grandis*, *C. lentus* and *C. supremus* have no headed diagnosis in the papers read. McIntosh (1990), Ikejiri (2004) and Woodruff and Foster (2017), who may diagnose them or the genus, were not read.
+
 ## Which synonym blocks are *Caulodon* and its species placed under?
 
 *2026-12-07*
@@ -69,10 +90,14 @@
 
 ## References
 
+- `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
+- `wilson1998a`: Wilson, J. A.; Sereno, P. C. (1998). Early evolution and higher-level phylogeny of sauropod dinosaurs. *Memoir (Society of Vertebrate Paleontology)* 5: 1-68. doi:10.2307/3889325
+- `mocho2014a`: Mocho, P.; Royo-Torres, R.; Ortega, F. (2014). Phylogenetic reassessment of Lourinhasaurus alenquerensis, a basal Macronaria (Sauropoda) from the Upper Jurassic of Portugal. *Zoological Journal of the Linnean Society* 170(4): 875-916. doi:10.1111/zoj.12113
+- `xu2006c`: Xu, X.; Zhang, X.; Tan, Q.; Zhao, X.; Tan, L. (2006). A new titanosaurian sauropod from Late Cretaceous of Nei Mongol, China. *Acta Geologica Sinica (English Edition)* 80(1): 20-26. doi:10.1111/j.1755-6724.2006.tb00790.x
+- `mcintosh1996b`: McIntosh, J. S.; Miller, W. E.; Stadtman, K. L.; Gillette, D. D. (1996). The osteology of Camarasaurus lewisi (Jensen, 1988). *Brigham Young University Geology Studies* 41: 73-115.
 - `cope1877d`: Cope, E. D. (1877). On reptilian remains from the Dakota Beds of Colorado. *Proceedings of the American Philosophical Society* 17(100): 193-196.
 - `osborn1921a`: Osborn, H. F.; Mook, C. C. (1921). Camarasaurus, Amphicoelias and other sauropods of Cope. *Memoirs of the American Museum of Natural History, New Series* 3(3): 249-387.
 - `mcintosh1990a`: McIntosh, J. S. (1990). Sauropoda. In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 345-401. University of California Press, Berkeley.
-- `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
 - `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
 - `carpenter2018b`: Carpenter, K.; Galton, P. M. (2018). A photo documentation of bipedal ornithischian dinosaurs from the Upper Jurassic Morrison Formation, USA. *Geology of the Intermountain West* 5: 167-207. doi:10.31711/giw.v5.pp167-207
 - `marsh1877c`: Marsh, O. C. (1877). Notice of new dinosaurian reptiles from the Jurassic formation. *American Journal of Science* s3-14(84): 514-516. doi:10.2475/ajs.s3-14.84.514
@@ -80,3 +105,9 @@
 - `mcintosh1996a`: McIntosh, J. S.; Miles, C. A.; Cloward, K. C.; Parker, J. R. (1996). A new nearly complete skeleton of Camarasaurus. *Bulletin of Gunma Museum of Natural History* 1: 1-87.
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
 - `marsh1889b`: Marsh, O. C. (1889). Notice of new American Dinosauria. *American Journal of Science* 37(220): 331-336. doi:10.2475/ajs.s3-37.220.331
+
+## Other references
+
+- `cope1877b`: Cope, E. D. (1877). On a gigantic saurian from the Dakota epoch of Colorado. *Paleontological Bulletin* 25: 5-10.
+- `d'emic2012b`: D'Emic, M. D. (2012). The early evolution of titanosauriform sauropod dinosaurs. *Zoological Journal of the Linnean Society* 166: 624-671. doi:10.1111/j.1096-3642.2012.00853.x
+- `wilson2002a`: Wilson, J. A. (2002). Sauropod dinosaur phylogeny: critique and cladistic analysis. *Zoological Journal of the Linnean Society* 136(2): 215-275. doi:10.1046/j.1096-3642.2002.00029.x
