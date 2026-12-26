@@ -1,5 +1,24 @@
 # Nanxiong Formation and the Ganzhou Basin
 
+## Does the Nanxiong Basin literature bear out a wholly Cretaceous Nanxiong, and which rank came first?
+
+*2026-12-25*
+
+**Conclusion.** Supersedes one **Ruled out** line of the 2026-09-30 entry, "*A Paleocene Nanxiong Group*": a Paleocene top is now recorded, as one side of a dispute. That line rested on the chart of Zhao and colleagues (1991), which keeps the group in the Upper Cretaceous. Zhao and colleagues (2017), the same team, place the end of the Cretaceous inside the Pingling Formation, the top of their Nanxiong Group, with five egg species above it, and the later papers read do not name that placement. The full account is in the [Nanxiong](../stratigraphy/n/nanxiong.md) note. On rank, the 2026-09-30 line "*Rank as a dated change*" stands: both ranks are printed in papers of the same years. What changes is the order of first use. Zhang and Tong (1963) use group rank for the unit as they restrict it, and formation rank appears from Zheng and colleagues (1973) on in the papers read, so group rank is the earlier of the two. Governs `period`, `stages` and `dispute` on [Nanxiong](../../stratigraphy/n/nanxiong.yml), and the account of rank in its `narrative`.
+
+**Evidence.**
+- zhao2017a, p. 1874: "其余的属于长形蛋科的5个蛋种则越过K/Pg交界继续生存到古新世早期" [the other five egg species, of the Elongatoolithidae, crossed the K/Pg boundary and lived on into the early Paleocene].
+- zhao2017a, p. 1875, Fig. 6, read from the image: a band labeled K/Pg at about CGD 57–78 m, inside the Pingling Formation, with 古新统 [Paleocene] above it.
+- zhang1963a, p. 257: "所以把南雄羣下部的砂砾岩归到南雄羣" [so the sandy conglomerates of the lower Nanxiong Group are assigned to the Nanxiong Group].
+- zheng1973a, p. 25: the Luofozhai Formation's "与下伏南雄组的接触关系为假整合" [contact with the underlying Nanxiong Formation is a disconformity].
+- buck2004a, p. 116: "We believe that the upper 101 m of the Nanxiong Formation is Tertiary in age."
+- clyde2010a, p. 133: "Later, Buck et al. (2004) accepted the Stets placement but argued that the dinosaur remains above that level were reworked"; p. 139: "Clearly, the traditional Zhao K/Pg boundary placement correlates more closely with the globally recognized K/Pg boundary."
+
+**Ruled out.**
+- *A Paleocene top from Buck and colleagues (2004).* Clyde and colleagues (2010) reject that placement by name; the Danian rests on Zhao and colleagues (2017).
+
+**Open.** Nothing beyond the **Open** lines of the [Nanxiong](../stratigraphy/n/nanxiong.md) note.
+
 ## Does Yao and colleagues' Zhoutian list move *Jiangxisaurus* or *Gannansaurus*?
 
 *2026-10-06*
@@ -38,6 +57,11 @@
 
 ## References
 
+- `zhao2017a`: Zhao, Z. K.; Ye, J.; Wang, Q. (2017). 南雄盆地白垩纪-古近纪交界恐龙灭绝和哺乳动物复苏 [Dinosaur extinction and subsequent mammalian recovery during the Cretaceous-Paleogene (K/Pg) transition in the Nanxiong Basin]. *Chinese Science Bulletin* 62: 1869-1881. doi:10.1360/N972016-00886
+- `zhang1963a`: Zhang, Y. P.; Tong, Y. S. (1963). Subdivision of "redbeds" of Nanhsiung Basin, Kwangtung. *Vertebrata PalAsiatica* 7(3): 249-262.
+- `zheng1973a`: Zheng, J. J.; Tang, Y. J.; Qiu, Z. X.; Ye, X. K. (1973). Notes on the Upper Cretaceous-Lower Tertiary of the Nanhsiung Basin, N. Kwangtung. *Vertebrata PalAsiatica* 11(1): 18-28.
+- `buck2004a`: Buck, B. J.; Hanson, A. D.; Hengst, R. A.; Hu, S. (2004). "Tertiary dinosaurs" in the Nanxiong Basin, southern China, are reworked from the Cretaceous. *The Journal of Geology* 112(1): 111-118.
+- `clyde2010a`: Clyde, W. C.; Ting, S.; Snell, K. E.; Bowen, G. J.; Tong, Y.; Koch, P. L.; Li, Q.; Wang, Y. (2010). New paleomagnetic and stable isotope results from the Nanxiong Basin, China: implications for the K/T boundary and the timing of Paleocene mammalian turnover. *The Journal of Geology* 118(2): 131-143.
 - `yao2026a`: Yao, H.; Qiu, W.; Yu, J.; Yang, L.; Wang, H.; Cao, S.; Zhao, K.; Xu, M.; Shi, G.; Lou, F.; Zeng, C.; Lu, P.; Wu, R.; Xu, X.; Han, F.; Xing, H. (2026). A new saurolophine hadrosaurid (Dinosauria: Ornithopoda) from the Upper Cretaceous of South China, providing further support for the possible Asian origin of Brachylophosaurini. *Journal of Systematic Palaeontology* 24(1): 2635569. doi:10.1080/14772019.2026.2635569
 - `lü2013a`: Lü, J.; Yi, L.; Zhong, H.; Wei, X. (2013). A New Oviraptorosaur (Dinosauria: Oviraptorosauria) from the Late Cretaceous of Southern China and Its Paleoecological Implications. *PLoS ONE* 8(11): e80557. doi:10.1371/journal.pone.0080557
 - `lü2013c`: Lü, J.; Yi, L.; Zhong, H.; Wei, X. (2013). A new somphospondylan sauropod (Dinosauria, Titanosauriformes) from the Late Cretaceous of Ganzhou, Jiangxi Province of southern China. *Acta Geologica Sinica (English Edition)* 87(3): 678-685. doi:10.1111/1755-6724.12079

@@ -1,5 +1,20 @@
 # Dalangshan
 
+## Which Pingling does Zhang (1984) match with Member 2 of the Dalangshan?
+
+*2026-12-25*
+
+**Conclusion.** Supersedes the wording of the 2026-11-23 entry where it names the correlative of Member 2 as "the Pingling of the Nanxiong Basin": the correlative is the Pingling Member of the Shanghu Formation, which lies above the Nanxiong, and not the Pingling Formation at the top of the Nanxiong Group that the registry holds. Zhang and colleagues (2013) state that the two share only about 8 m of beds. The Maastrichtian conclusion stands, because it rests on Zhang's own sentence that Member 2 is of the very latest Late Cretaceous. Governs nothing new on [Dalangshan](../../../stratigraphy/d/dalangshan.yml).
+
+**Evidence.**
+- zhang1984a, p. 38: "大塱山组一段与南雄组浈水段相当，二段与上湖组坪岭段对比。" [Member 1 of the Dalangshan Formation is equivalent to the Zhenshui Member of the Nanxiong Formation, and Member 2 is correlated with the Pingling Member of the Shanghu Formation.]
+- zhang1984a, p. 38: "大塱山组二段与上湖组坪岭段相当，时代应属晚白垩世最晚期" [Member 2 of the Dalangshan Formation is equivalent to the Pingling Member of the Shanghu Formation, and its age should be the very latest Late Cretaceous].
+- zhang2013a, p. 443: the "坪岭组" [Pingling Formation] and the 坪岭段 [Pingling Member] "仅有近 8 m 厚的地层重叠,地层含义几乎完全不同" [overlap by only about 8 m of strata and mean almost entirely different things].
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Do Zhang's members of the Nanxiong Formation need entries?
 
 *2026-11-27*
@@ -33,8 +48,9 @@
 
 ## References
 
-- `xing2024b`: Xing, L.; Liang, Z.; Zhang, K.; Wang, D.; Zhang, X.; Persons, W. S., IV; Ren, Z.; Liang, Z.; Xian, M.; Zeng, Q. (2024). Large theropod teeth from the Upper Cretaceous of Guangdong Province, Southern China. *Cretaceous Research* 161: 105914. doi:10.1016/j.cretres.2024.105914
 - `zhang1984a`: Zhang, X. Q. (1984). On the subdivision and correlation of the Cretaceous system of Sanshui basin of Guangdong. *Experimental Petroleum Geology*: 32-40.
+- `zhang2013a`: Zhang, X. Q.; Zhang, X. M.; Hou, M. C.; Li, G.; Li, H. M. (2013). Lithostratigraphic subdivision of red beds in Nanxiong Basin, Guangdong, China. *Journal of Stratigraphy* 37(4): 441-451.
+- `xing2024b`: Xing, L.; Liang, Z.; Zhang, K.; Wang, D.; Zhang, X.; Persons, W. S., IV; Ren, Z.; Liang, Z.; Xian, M.; Zeng, Q. (2024). Large theropod teeth from the Upper Cretaceous of Guangdong Province, Southern China. *Cretaceous Research* 161: 105914. doi:10.1016/j.cretres.2024.105914
 
 ## Other references
 
