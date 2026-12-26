@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-26T05:01:13.091Z
+  built_at: 2026-12-26T11:25:42.616Z
   clade_count: 187
-  commit: cc21541c15a14746820c4c3ca1bf55d1a74ea829
+  commit: 700358fb7f463053cc3f6a4ffdba663c1adbeb90
   genus_count: 1437
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.11
-  version: 2026.12.26
+  version: 2026.12.26.2
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -46696,12 +46696,8 @@ genera:
       - fluvial
       - coastal
     diagnostic_features:
-      - Depression on posteroventral margin of symphysis is not hourglass shaped (unlike some Caenagnathus specimens)
-      - No circular pit or notch in dentary for reception of anterior tip of prearticular
-      - Fluting on lingual margin of occlusal edge less distinct, with no tooth-like apical projections on ridges
-      - First anterior occlusal groove relatively larger; first pair of lateral occlusal ridges do not meet ventrally to separate it from symphysial shelf concavity
-      - No second anterior occlusal groove and no tubercles on midline or at base of first lateral occlusal ridge
-      - Lateral groove narrower and deeper; no foramina in floor of midline depression of symphysial shelf
+      - Large, oval front groove on the biting surface of the fused dentaries, almost level with the trough-like upper surface of the symphysis.
+      - Unique combination of a symphyseal shelf without lengthwise vascular grooves on its upper surface; a dentary without a prominent flange or shelf on its lateral side; and a femur with a finger-like anterior trochanter that a deep cleft separates from the greater trochanter.
     appearance:
       integument: feathered
       evidence: direct
@@ -46753,6 +46749,7 @@ genera:
             min: 1
             max: 1
         erected_in: currie1993a
+        described_in: hao2026a
         type_specimen:
           specimen_id:
             - CCMGE 401/12457
@@ -46773,6 +46770,13 @@ genera:
         issue: "10"
         pages: 2255-2272
         doi: 10.1139/e93-196
+      - id: hao2026a
+        authors: Hao, M. Z.; Xu, X.
+        year: 2026
+        title: A new Caenagnathasia specimen from the Upper Cretaceous Iren Dabasu Formation of Erenhot, Nei Mongol, China
+        journal: Vertebrata PalAsiatica
+        doi: 10.19615/j.cnki.2096-9899.261112
+        notes: Describes a further specimen and revises the diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -46796,7 +46800,7 @@ genera:
       - Caenagnathidae
     authors: Currie, P. J.; Godfrey, S. J.; Nessov, L.
     described: 1993
-    description: Caenagnathasia is a genus of caenagnathid theropod dinosaur named by Currie and colleagues in 1993. It lived during the Turonian stage of the Late Cretaceous in what is now Uzbekistan, in the Bissekty Formation. Its only species is Caenagnathasia martinsoni. It was described from an anterior region of fused dentaries. Caenagnathasia was a bipedal omnivore estimated at about 0.6 meters long.
+    description: Caenagnathasia is a genus of caenagnathid theropod dinosaur named by Currie and colleagues in 1993. It lived during the Turonian stage of the Late Cretaceous in what is now Uzbekistan, in the Bissekty Formation. Its only species is Caenagnathasia martinsoni. It was described from an anterior region of fused dentaries. Hao and Xu redescribed it in 2026. Caenagnathasia was a bipedal omnivore estimated at about 0.6 meters long.
   Caenagnathus:
     genus: Caenagnathus
     parent: Caenagnathidae
@@ -46810,13 +46814,9 @@ genera:
     appearance:
       integument: feathered
     diagnostic_features:
-      - No teeth present
-      - Dentaries fused at symphysis; pars symphysis relatively long and broad
-      - Rami parallel throughout their length
-      - Mandibular fossa large, elongate with flattened-oval shape, extending 60 mm posteriorly from its anterior border
-      - Articular surface large, oval, and convex with a ridged axis parallel to the direction of the ramus
-      - Mandibular processes (internal, external, and posterior) short and fairly stout, subcircular and horizontal
-      - Anterior tip of the dentary (occlusal beak tip) not upturned
+      - Claw of the second finger with a groove between its upper joint surface and the flexor tubercle, which the claw of the first finger lacks.
+      - Lengthwise ridge under the pubic peduncle of the ilium that fits into a hollow on the pubis.
+      - Unique combination of a long symphysis of the dentaries; a low joint ridge for the quadrate on the lower jaw; a large bump at the rear of the upper end of metatarsal II; an ilium that is low above the hip socket, with a rounded lower edge on the preacetabular blade and a slanting lower edge on the pubic peduncle; and pubes that are fairly straight from the front, which makes their upper end narrow.
     identifiers:
       - source: pbdb
         id: "38558"
@@ -46863,6 +46863,7 @@ genera:
           material: Complete lower jaw (mandible) except for the ventral border of the right ramus
           completeness: partial
         erected_in: sternberg1940a
+        described_in: funston2020b
         authors: Sternberg, R. M.
         described: 1940
     references:
@@ -46926,7 +46927,7 @@ genera:
       - Caenagnathidae
     authors: Sternberg, R. M.
     described: 1940
-    description: Caenagnathus (meaning "recent jaw") is a genus of caenagnathid theropod dinosaur named by Sternberg in 1940. It lived during the Campanian stage of the Late Cretaceous in what is now Canada, in the Dinosaur Park Formation. Its only species is Caenagnathus collinsi. It was described from a complete lower jaw except for the ventral border of the right ramus. Caenagnathus was a bipedal omnivore.
+    description: Caenagnathus (meaning "recent jaw") is a genus of caenagnathid theropod dinosaur named by Sternberg in 1940. It lived during the Campanian stage of the Late Cretaceous in what is now Canada, in the Dinosaur Park Formation. Its only species is Caenagnathus collinsi. It was described from a complete lower jaw except for the ventral border of the right ramus. Funston redescribed it in 2020. Caenagnathus was a bipedal omnivore.
   Caieiria:
     genus: Caieiria
     parent: Aeolosaurini
@@ -46938,11 +46939,8 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Caudal vertebrae with robust and dorsoventrally expanded transverse processes, almost half the centrum height
-      - Anterior caudal vertebrae with a deep postzygapophyseal centrodiapophyseal fossa expanding anteromedially on the dorsal margin of the neural arch
-      - Anteriorly extended caudal prezygapophyses with wide (dorsoventrally expanded) articular faces, about 70% of centrum length in middle caudal vertebrae
-      - Caudal neural spines lean gently anteriorly or stand nearly vertical (contrasting with posteriorly leaning spines in Baurutitan britoi)
-      - Lateral faces of centra more deeply excavated than at similar serial position in closely related taxa; deep muscular scar on lateral face of 2nd caudal vertebra
+      - Transverse processes of the caudal vertebrae that are robust and expanded from top to bottom, almost half as tall as the centrum, even in the middle of the tail.
+      - Deep postzygapophyseal centrodiapophyseal fossa on the anterior caudal vertebrae that extends forward and inward along the upper margin of the neural arch.
     appearance:
       integument: scaled
       evidence: inferred
@@ -47068,12 +47066,10 @@ genera:
       - lacustrine
       - forested
     diagnostic_features:
-      - Accessory fenestra posteroventral to the promaxillary fenestra in the maxilla
-      - Lacrimal with prominent dorsolaterally oriented crests (robust, horn-shaped fourth process projecting laterally then curving dorsally)
-      - Robust dentary with anterior tip dorsoventrally deeper than its midsection
-      - Short ilium (<50% of femoral length, compared to considerably >50% in other theropods)
-      - Forelimb proportionally short (~60% hindlimb length) yet forearm bones (ulna and radius) longer than humerus
-      - Tail feathers with asymmetrical vanes on mid-series rectrices forming a broad tail surface area; caudal series only ~2.5× femoral length
+      - Extra fenestra in the maxilla, below and behind the promaxillary fenestra.
+      - Lacrimal with a prominent crest that points up and to the side.
+      - Robust dentary whose front end is deeper than its middle.
+      - Ilium less than half as long as the femur.
     appearance:
       features:
         - feather crest
@@ -47402,9 +47398,7 @@ genera:
     paleoenvironment:
       - marine
     diagnostic_features:
-      - Transverse process of first caudal vertebra with a short anterior spine and a rounded, expanded fan-shaped semicircular posterodistal margin — unlike any other known furileusaurian
-      - Distally expanded transverse process of first caudal vertebra with a convex posterior distal margin and a hook-like anterodistal process
-      - Transverse process of first caudal vertebra orientated dorsally at ~45° to neural spine, with broad shaft slightly curved posteriorly
+      - Transverse process of the first caudal vertebra with a short spine at the front and an expanded, fan-shaped rear outer margin that forms a half circle.
     appearance:
       integument: scaled
       evidence: inferred
@@ -47525,12 +47519,7 @@ genera:
       integument: scaled
       evidence: inferred
     diagnostic_features:
-      - Greater trochanter proportionally narrow
-      - Lesser trochanter expanded anteroposteriorly and flattened transversely, forming a thin sheet
-      - Distal end of femur unexpanded
-      - Anterior intercondylar groove shallow
-      - Fourth trochanter positioned more proximally than in Camptosaurus dispar
-      - Greater trochanter does not underlap the lesser trochanter, unlike Camptosaurus dispar
+      - Unique combination of a femur with a broad anterior trochanter that is flattened from side to side; a shallow groove between the condyles on the front of its lower end; and a slightly concave inner surface at the lower end.
     identifiers:
       - source: pbdb
         id: "38747"
@@ -47581,6 +47570,7 @@ genera:
           institution: Natural History Museum
           material: A left femur
         erected_in: galton1980a
+        described_in: ruiz-omeñaca2007a
         authors: Galton, P. M.
         described: 1980
     references:
@@ -47650,7 +47640,7 @@ genera:
       - Dryosauridae
     authors: Galton, P. M.
     described: 1980
-    description: Callovosaurus (meaning "Callovian lizard") is a genus of dryosaurid ornithopod dinosaur named by Galton in 1980. It lived during the Callovian stage of the Middle Jurassic in what is now the United Kingdom, in the Oxford Clay. Its only species is Callovosaurus leedsi. It was described from a left femur. Callovosaurus was a bipedal herbivore estimated at about 2.5 meters long. Aspects of its classification are disputed.
+    description: Callovosaurus (meaning "Callovian lizard") is a genus of dryosaurid ornithopod dinosaur named by Galton in 1980. It lived during the Callovian stage of the Middle Jurassic in what is now the United Kingdom, in the Oxford Clay. Its only species is Callovosaurus leedsi. It was described from a left femur. Ruiz-Omeñaca and colleagues redescribed it in 2007. Callovosaurus was a bipedal herbivore estimated at about 2.5 meters long. Aspects of its classification are disputed.
   Calvarius:
     genus: Calvarius
     parent: Styracosterna
@@ -47662,10 +47652,10 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Metatarsal IV maximum length/mediolateral width at mid-length ratio greater than nine.
-      - Segment distal to medial flange longer than combined length of medial flange and proximal extent of metatarsal.
-      - Prominent medial flange that is dorsoplantarly compressed and with a prominent plantar component in its medioplantar projection.
-      - Relatively enlarged medially projected dorsomedial corner of distal surface.
+      - Very slender metatarsal IV, more than nine times as long as it is wide at the middle.
+      - Metatarsal IV whose part below the medial flange is longer than the rest of the bone.
+      - Prominent, flattened medial flange on metatarsal IV that points inward and toward the sole.
+      - Enlarged upper inner corner on the lower end of metatarsal IV that projects inward.
     appearance:
       integument: scaled
       evidence: inferred
@@ -47778,12 +47768,11 @@ genera:
       - fluvial
       - lacustrine
     diagnostic_features:
-      - Dorsal vertebral centra hollow with two large internal chambers separated by a thin longitudinal median septum, communicating with exterior via a large lateral foramen below the diapophysis base.
-      - Neural arches extraordinarily elevated with neural spines set transversely to the vertebral axis; spine of anterior dorsal strongly emarginate/bifurcate.
-      - Cervical centra very elongate, exceeding proportions known in other Dinosauria and Crocodilia, with a deep linear lateral foramen running most of the centrum length.
-      - Anterior zygapophyses of neural arches separated by a deep median fissure; posterior zygapophyses united, bearing a pendant hyposphen that locks into the anterior fissure of the succeeding vertebra.
-      - Scapula relatively very large (1.517 m long) with a prominent mesoscapular process absent in Cetiosaurus; sacrum short, only four coossified centra.
-      - Caudal vertebrae amphicoelous and lacking the lateral pneumatic fossae present in dorsal centra; composed of finely spongy rather than hollow bone.
+      - Lacrimal whose long axis points up and forward.
+      - Quadratojugal with a short front branch that doesn't reach beyond the front of the infratemporal fenestra.
+      - Groove on the lower jaw that runs down and forward from the surangular foramen to the lower edge of the dentary.
+      - Fibula with a tall scar for the tibia.
+      - Unique combination of a quadratojugal that touches the squamosal, and an ischial blade that points backward so that its long axis passes through the pubic peduncle.
     appearance:
       integument: scaled
       evidence: inferred
@@ -48000,14 +47989,8 @@ genera:
             min: 9100
             max: 13600
         diagnostic_features:
-          - Presacral neural spines bifid except the atlas/axis and the last dorsal, the cleft persisting from cervical 3 through dorsal 11 (ending in the mid-dorsal region in other species).
-          - Cleft in the dorsal neural spines V-shaped rather than U-shaped, extending farther posteriorly than in other species.
-          - Prominent pre-epipophyseal ridges on the cervical postzygapophyses; suprapostzygapophyseal laminae not confluent with the epipophyses.
-          - Anterior iliac processes rotated ventrally 18-20 degrees below the axis of the vertebral column.
-          - Diagonal bone-struts connecting the metapophyseal spurs of the second and third sacral neural spines to supracostal plates on the third and fourth sacral ribs.
-          - Sacrocostal plate more strongly developed than in other species, even in very aged individuals.
-          - Chevron heads with two articular surfaces of unequal orientation (anterior facet horizontal, posterior sloping about 60 degrees posteroventrally); anterior caudal chevrons about one-third longer than in C. supremus.
-          - Forelimb more slender than in C. lentus, similar to that of C. grandis.
+          - Chevrons with a horizontal joint surface at the front and one that slopes down at about 60° at the rear.
+          - Unique combination of very deep, narrow, V-shaped clefts in the neural spines from the third cervical to the 11th dorsal vertebra; an ilium that is turned about 20° from the axis of the sacrum; strongly developed ossified ligaments in the rear of the back and the sacrum; large, rectangular prezygapophyses and postzygapophyses; and chevrons that are strongly bridged over by bone at the top.
         erected_as: Cathetosaurus lewisi
         erected_in: jensen1988a
         described_in: mcintosh1996b
@@ -48264,9 +48247,7 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Extremely broad tibia proximal end with anteroposterior/mediolateral axis ratio of 2.8, the highest of any theropod
-      - Deep narrow longitudinal groove placed anterolaterally to the crista fibularis on the medial tibial surface, giving the tibial shaft a g-shaped cross section
-      - Chevron with a deep broad longitudinal groove along the full length of the shaft on both anterior and posterior sides, arising from a fossa below the haemal canal
+      - Unique combination of a surangular with a prominent, rough bump on its lateral side, beside the jaw joint; dorsal vertebrae with prezygapophyseal facets that are concave from side to side; middle caudal vertebrae with long, rod-like neural spines that bend slightly forward at the top; and posterior caudal vertebrae whose postzygapophyses project backward and are joined to the neural spine by a web of bone.
     appearance:
       integument: scaled
       evidence: inferred
@@ -48311,6 +48292,7 @@ genera:
             min: 3
             max: 3
         erected_in: sánchez-hernández2014a
+        described_in: rauhut2025a
         type_specimen:
           specimen_id:
             - MPG-KPC1
@@ -48430,7 +48412,7 @@ genera:
       - Spinosauridae
     authors: Sánchez-Hernández, B.; Benton, M. J.
     described: 2014
-    description: Camarillasaurus (meaning "Camarillas lizard") is a genus of spinosaurid theropod dinosaur of uncertain placement within Spinosauridae named by Sánchez-Hernández and Benton in 2014. It lived during the Barremian stage of the Early Cretaceous in what is now Spain, in the Camarillas Formation. Its only species is Camarillasaurus cirugedae. Camarillasaurus was a bipedal carnivore estimated at about 3 meters long. Aspects of its classification are disputed.
+    description: Camarillasaurus (meaning "Camarillas lizard") is a genus of spinosaurid theropod dinosaur of uncertain placement within Spinosauridae named by Sánchez-Hernández and Benton in 2014. It lived during the Barremian stage of the Early Cretaceous in what is now Spain, in the Camarillas Formation. Its only species is Camarillasaurus cirugedae. Rauhut and colleagues redescribed it in 2025. Camarillasaurus was a bipedal carnivore estimated at about 3 meters long. Aspects of its classification are disputed.
   Camelotia:
     genus: Camelotia
     parent: Sauropodiformes
@@ -48442,9 +48424,7 @@ genera:
       summary: |
         Galton (1985) referred Camelotia borealis to Melanorosauridae, a family later analyses do not recover. Recent analyses place it among sauropodiforms near the origin of Sauropoda, but not consistently: Barrett and colleagues (2024) recover it either as sister to Melanorosaurus or to Lessemsauridae, and Pol and colleagues (2011), McPhee and colleagues (2014) and Rauhut and colleagues (2020) find it unstable, a result Pol and colleagues trace to missing data. It is placed at Sauropodiformes incertae sedis.
     diagnostic_features:
-      - Height exceeds length for centra of the posterior dorsal and anterior caudal vertebrae
-      - Lesser trochanter extends close to proximal end of femur
-      - Proximal end of tibia only slightly expanded anteroposteriorly relative to the shaft
+      - Unique combination of rear dorsal and front caudal vertebrae whose centra are taller than they are long; a large, sheet-like lesser trochanter that extends close to the upper end of the femur; and a tibia whose upper end is only slightly longer from front to back than its shaft.
     appearance:
       integument: scaled
       evidence: inferred
@@ -48565,6 +48545,14 @@ genera:
         pages: e2337802
         doi: 10.1080/02724634.2024.2337802
         notes: Recovers Camelotia either as sister to the Melanorosaurus lectotype or as sister to Lessemsauridae.
+      - id: galton2004a
+        authors: Galton, P. M.; Upchurch, P.
+        year: 2004
+        title: Prosauropoda
+        book: The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 232-258
+        notes: Calls the sheet-like lesser trochanter an autapomorphy.
     taxonomy:
       - Life
       - Animalia
@@ -48597,12 +48585,11 @@ genera:
       integument: scaled
       evidence: inferred
     diagnostic_features:
-      - Underdeveloped crista prootica (autapomorphy)
-      - Foramen for cranial nerve VII opens anterior to the crista prootica
-      - Paraoccipital process internally hollow (autapomorphy)
-      - Extremely broad lateral expansion of the quadrate fossa (autapomorphy)
-      - Medial hemicondyle of the quadrate at least twice the size of the lateral hemicondyle
-      - Dorsal alar arm of the transverse processes of the ilium (autapomorphy)
+      - Weakly developed crista prootica on the braincase.
+      - Hollow paroccipital processes.
+      - Quadrate fossa that is extremely broad from side to side.
+      - Sacral transverse processes with a wing-like upper arm where they meet the ilium.
+      - Unique combination of an opening for the seventh cranial nerve in front of the crista prootica, and a quadrate whose inner condyle is at least twice as large as the outer one.
     identifiers:
       - source: pbdb
         id: "496269"
@@ -48803,11 +48790,7 @@ genera:
       - fluvial
       - lacustrine
     diagnostic_features:
-      - Cervical vertebrae all opisthocoelous, unlike Laosaurus
-      - Pubis broad and thin in front of acetabulum, directed well forward
-      - Sacral vertebrae unfused, not from immaturity
-      - Ischium expanded distally with extensive surface for union with fellow
-      - Femur longer than tibia
+      - Unique combination of a scapula with a fairly straight upper margin; an ilium with a straight upper margin that thickens toward the platform for the M. iliocaudalis; a postacetabular process that tapers to a point, with a break in slope along its upper margin; and a prepubic process that isn't expanded and has a concave upper margin.
     appearance:
       integument: scaled
       evidence: inferred
@@ -48928,7 +48911,18 @@ genera:
         volume: "2783"
         issue: "1"
         doi: 10.11646/zootaxa.2783.1.4
-        notes: Places the Quarry 13 material in the Salt Wash Member of the Morrison Formation.
+        notes: Gives the latest diagnosis, and places the Quarry 13 material in the Salt Wash Member of the Morrison Formation.
+      - id: carpenter2015a
+        authors: Carpenter, K.; Lamanna, M. C.
+        year: 2015
+        title: "The braincase assigned to the ornithopod dinosaur Uteodon McDonald, 2011, reassigned to Dryosaurus Marsh, 1894: implications for iguanodontian morphology and taxonomy"
+        journal: Annals of Carnegie Museum
+        publisher: Carnegie Museum of Natural History
+        volume: "83"
+        issue: "2"
+        pages: 149-165
+        doi: 10.2992/007.083.0201
+        notes: Finds that the shapes of the acromion and of the end of the ischium vary within the species.
     taxonomy:
       - Life
       - Animalia
@@ -48960,13 +48954,6 @@ genera:
     locomotion: quadrupedal
     paleoenvironment:
       - fluvial
-    diagnostic_features:
-      - Maxilla with exactly 7 alveoli only; 2.5 cm of bone without alveoli behind last alveolus
-      - Alveolar diameters decrease posteriorly from 13-14 mm to 7 mm; labial border slopes deeply, lingual much higher
-      - Maxilla height 10.5 cm above first alveolus, decreasing posteriorly; slightly convex longitudinally
-      - Large oval vascular perforation on outer surface above first alveolus, followed by five more openings of decreasing size
-      - Anterior apophysis directed forward, deeply and concavely excavated, with serrated suture for premaxilla articulation
-      - Dental crown intermediate between spatulate Camarasaurus and styliform Diplodocus; surface with peach-stone-like roughnesses
     appearance:
       integument: scaled
       evidence: inferred
@@ -48987,7 +48974,7 @@ genera:
         etymology: Named for Florentino Ameghino, the renowned Argentine naturalist and paleontologist.
         pronunciation:
           phonetic: ah-meh-GEE-no-ie
-        status: valid
+        status: nomen dubium
         type_species: true
         period:
           name:
@@ -49039,6 +49026,29 @@ genera:
         book: Die Familien der rezenten und fossilen Amphibien und Reptilien
         publisher: Meisenbach, Bamberg
         notes: In German. Replacement name Campylodoniscus erected for the preoccupied Campylodon Huene, 1929.
+      - id: powell2003a
+        authors: Powell, J. E.
+        year: 2003
+        title: "Revision of South American Titanosaurid dinosaurs: palaeobiological, palaeobiogeographical and phylogenetic aspects"
+        journal: Records of the Queen Victoria Museum
+        series: new series
+        volume: "111"
+        pages: 1-173
+        notes: Reassesses the maxilla and calls the species a nomen dubium.
+      - id: upchurch2004a
+        authors: Upchurch, P.; Barrett, P. M.; Dodson, P.
+        year: 2004
+        title: Sauropoda
+        book: The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
+        publisher: University of California Press, Berkeley
+        pages: 259-322
+        notes: Lists the species among the nomina dubia.
+      - id: novas2009b
+        authors: Novas, F. E.
+        year: 2009
+        title: The Age of Dinosaurs in South America
+        publisher: Indiana University Press, Bloomington
+        notes: Calls the species a nomen vanum.
     taxonomy:
       - Life
       - Animalia
@@ -49058,7 +49068,7 @@ genera:
       - Sauropoda
     authors: Kuhn, O.
     described: 1961
-    description: Campylodoniscus is a genus of sauropod dinosaur named by Kuhn in 1961. It lived during the Cenomanian to Turonian stages of the Late Cretaceous in what is now Argentina, in the Chubut Group. Its only species is Campylodoniscus ameghinoi, first named Campylodon ameghinoi. Campylodoniscus was a quadrupedal herbivore.
+    description: Campylodoniscus is a genus of sauropod dinosaur, now considered a nomen dubium, named by Kuhn in 1961. It lived during the Cenomanian to Turonian stages of the Late Cretaceous in what is now Argentina, in the Chubut Group. Its only species is Campylodoniscus ameghinoi, first named Campylodon ameghinoi. Campylodoniscus was a quadrupedal herbivore.
   Canardia:
     genus: Canardia
     parent: Lambeosaurinae
@@ -49070,10 +49080,7 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Maxilla with prominent subrectangular rostrodorsal flange that rises vertically above rostroventral process, shared only with Aralosaurus tuberiferus
-      - Ectopterygoid shelf subhorizontal (parallel to caudal segment of tooth row), distinguishing it from Aralosaurus tuberiferus
-      - Prefrontal with dorsomedial flange, absent in Aralosaurus tuberiferus
-      - Prefrontal with narrow rostroventral process, in contrast to broad process of Aralosaurus tuberiferus
+      - Unique combination of a maxilla whose front upper corner rises as a tall, almost rectangular flange; a shelf for the ectopterygoid that is parallel to the rear of the tooth row; and a prefrontal with a flange on its upper inner side and a narrow lower front process.
     appearance:
       integument: scaled
       evidence: inferred
@@ -49194,10 +49201,7 @@ genera:
       integument: scaled
       evidence: inferred
     diagnostic_features:
-      - Pronounced grooved sculpturing covering nearly the entire lateral surface of the maxilla
-      - Large internal carotid and paracondylar pneumatocoels (pneumatic recesses)
-      - Deep, funnel-shaped basisphenoid fossa
-      - Postaxial cervical centra low and very broad (nearly twice centrum height), with a reniform posterior articular face and a very well-developed ventral keel that is as deep as the centrum in some vertebrae
+      - Unique combination of large air-filled recesses around the internal carotid artery and beside the occipital condyle, and a deep, funnel-shaped basisphenoid recess.
     identifiers:
       - source: pbdb
         id: "38576"
@@ -49258,6 +49262,11 @@ genera:
           material: Partial cranium lacking the premaxillae, squamosals, quadratojugals, quadrates, and most of the palate.
           completeness: partial
         erected_as: Megalosaurus saharicus
+        diagnostic_features:
+          - Deep fossa that faces downward between the inner wall of the maxilla and its anteromedial process.
+          - Maxilla with a clearly wavy lower margin, which projects at each tooth socket.
+          - Lower outer surface of the maxilla that bulges at each tooth socket.
+          - Unique combination of a maxilla on which the lower margin of the antorbital fossa projects outward; a deep suture between the lacrimal and the frontal; and a supratemporal fossa whose anteromedial corner is roofed by a shelf of bone.
         erected_in: depéret1925a
         described_in: brusatte2007a
         authors: Depéret, C.; Savornin, J.
@@ -49297,12 +49306,10 @@ genera:
           institution: Musée National Boubou Hama
           material: Left maxilla, missing most of the ascending ramus and the posterior end of the main body, and all erupted teeth.
         diagnostic_features:
-          - External antorbital fossa on the maxilla very reduced, restricted to a small area near the maxillary fenestra.
-          - Anteromedial process of the maxilla broadly arched toward the midline and not overhanging a deep ventral fossa (present in C. saharicus).
-          - Prominent horizontal crest on the medial aspect of the maxillary body.
-          - Deeply invaginated fossa on the anterior surface of the laterosphenoid ala of the braincase.
-          - Ventral margin of the maxilla nearly straight in lateral view, lacking the laterally protruding antorbital fossa rim of C. saharicus.
-          - Enamel wrinkles on the tooth crowns less numerous and confined mainly to the base of the distal carina, less developed than in C. saharicus.
+          - Anteromedial process of the maxilla that arches broadly toward the midline.
+          - Prominent horizontal crest on the inner side of the maxilla.
+          - Deep, pocket-like fossa on the front of the laterosphenoid.
+          - Very reduced antorbital fossa on the maxilla, limited to the area near the maxillary fenestra (not unique).
         erected_in: brusatte2007a
         authors: Brusatte, S. L.; Sereno, P. C.
         described: 2007
@@ -49387,6 +49394,27 @@ genera:
         pages: e0311096
         doi: 10.1371/journal.pone.0311096
         notes: Re-evaluation supports excluding a Bahariya taxon from Carcharodontosaurus sensu stricto.
+      - id: carrano2012a
+        authors: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D.
+        year: 2012
+        title: "The phylogeny of Tetanurae (Dinosauria: Theropoda)"
+        journal: Journal of Systematic Palaeontology
+        publisher: Informa UK Limited
+        volume: "10"
+        issue: "2"
+        pages: 211-300
+        doi: 10.1080/14772019.2011.630927
+        notes: Gives the latest diagnosis of the genus.
+      - id: paterna2022a
+        authors: Paterna, A.; Cau, A.
+        year: 2022
+        title: New giant theropod material from the Kem Kem Compound Assemblage (Morocco) with implications on the diversity of the mid-Cretaceous carcharodontosaurids from North Africa
+        journal: Historical Biology
+        volume: "35"
+        issue: "11"
+        pages: 1-9
+        doi: 10.1080/08912963.2022.2131406
+        notes: Finds no unambiguous autapomorphy of the genus, and calls two characters of the maxilla unique to C. saharicus.
     taxonomy:
       - Life
       - Animalia
@@ -49556,9 +49584,10 @@ genera:
       integument: scaled
       evidence: inferred
     diagnostic_features:
-      - Rostral ramus of the jugal completely co-ossified to the maxilla, forming a single bone unit
-      - Supraorbital bone articulates solely with the lachrymal, with no contact with the prefrontal
-      - Trilobated shape of the dorsal border of the ascending process of the supraoccipital
+      - Front branch of the jugal completely fused to the maxilla, so that the two form a single bone (putative autapomorphy).
+      - Supraorbital that meets only the lacrimal, without touching the prefrontal.
+      - Ascending process of the supraoccipital with a three-lobed upper margin.
+      - Unique combination of a tall, narrow ascending process of the maxilla that is set far back; a weak, triangular bump on the concave front margin of the postorbital; a long front branch of the jugal with nearly parallel, level margins; a robust, tall jugal process of the lacrimal; and roughly triangular processes of the frontals that meet the underside of the nasals.
     identifiers:
       - source: pbdb
         id: "519173"
@@ -49655,10 +49684,11 @@ genera:
       integument: scaled
       evidence: direct
     diagnostic_features:
-      - Skull short and tall with a deep, narrow snout and prominent supraorbital (frontal) horns
-      - Orbit divided into two parts, an upper rounded section projected anterolaterally for the eye and a lower laterally projected section
-      - Supratemporal opening small, with a high posterior wall formed by the parietal and squamosal and a low lateral border
-      - Forelimbs greatly reduced, with very short, stout radius and ulna that bear large convex distal ends
+      - Very short skull with a very deep snout.
+      - Extra air opening in the ascending ramus of the maxilla, above the promaxillary fenestra.
+      - Large, cone-shaped horns on the frontals, above the orbits.
+      - Very robust humerus.
+      - Extremely short, stout radius and ulna with large, convex lower ends, and a large process for the ulna on the radius (not unique).
     identifiers:
       - source: pbdb
         id: "54533"
@@ -49731,6 +49761,22 @@ genera:
         title: The Princeton Field Guide to Dinosaurs (3rd ed.)
         publisher: Princeton University Press
         notes: Source of the appearance features.
+      - id: carrano2008a
+        authors: Carrano, M. T.; Sampson, S. D.
+        year: 2008
+        title: "The Phylogeny of Ceratosauria (Dinosauria: Theropoda)"
+        journal: Journal of Systematic Palaeontology
+        volume: "6"
+        issue: "2"
+        pages: 183-236
+        doi: 10.1017/S1477201907002246
+        notes: Gives the latest diagnosis.
+      - id: novas2009b
+        authors: Novas, F. E.
+        year: 2009
+        title: The Age of Dinosaurs in South America
+        publisher: Indiana University Press, Bloomington
+        notes: Lists the robust humerus among the autapomorphies.
     taxonomy:
       - Life
       - Animalia
@@ -49768,10 +49814,7 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Ilium with an elongate and dorsoventrally narrow posterior blade
-      - Narrow ridge on the lateral margin extending from the anterodorsal margin of the acetabulum to the anterodorsal anterior spine
-      - Highly reduced brevis fossa
-      - Semicircular margin dorsal to the acetabulum
+      - Unique combination of a sharp ridge on the ilium from the middle of the supraacetabular crest to the preacetabular process; a preacetabular process that is more than twice as long as it is deep, but much shorter than the postacetabular process; no antitrochanter in the acetabulum; rough areas of limited extent on the front and rear processes of the ilium; and a supraacetabular crest that forms a half circle from the side.
     appearance:
       integument: unknown
     identifiers:
@@ -49814,6 +49857,7 @@ genera:
             min: 50
             max: 50
         erected_in: hunt1998a
+        described_in: baron2018c
         type_specimen:
           specimen_id:
             - UMMP 8870
@@ -49854,7 +49898,7 @@ genera:
         issue: "3"
         pages: e1645682
         doi: 10.1080/02724634.2019.1645682
-        notes: Treats Caseosaurus crosbyensis as a nomen dubium, following the apomorphy-based identification of its holotype to Dinosauriformes.
+        notes: Reports both the nomen dubium reading and the revalidation of Baron and Williams, and leaves the question open.
       - id: novas2021a
         authors: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C.
         year: 2021
@@ -49879,7 +49923,7 @@ genera:
       - Herrerasauria
     authors: Hunt, A. P.; Lucas, S. G.; Heckert, A. B.; Sullivan, R. M.; Lockley, M. G.
     described: 1998
-    description: Caseosaurus is a genus of herrerasaurian saurischian dinosaur named by Hunt and colleagues in 1998. It lived during the Carnian to Norian stages of the Late Triassic in what is now the United States, in the Tecovas Formation. Its only species is Caseosaurus crosbyensis. It was described from isolated hip bone, ~141 mm. Caseosaurus was a bipedal carnivore estimated at about 2 meters long. Aspects of its classification are disputed.
+    description: Caseosaurus is a genus of herrerasaurian saurischian dinosaur named by Hunt and colleagues in 1998. It lived during the Carnian to Norian stages of the Late Triassic in what is now the United States, in the Tecovas Formation. Its only species is Caseosaurus crosbyensis. It was described from isolated hip bone, ~141 mm. Baron and Williams redescribed it in 2018. Caseosaurus was a bipedal carnivore estimated at about 2 meters long. Aspects of its classification are disputed.
   Cathartesaura:
     genus: Cathartesaura
     parent: Limaysaurinae
@@ -231560,15 +231604,63 @@ stratigraphy:
   Doushan:
     rank: formation
     parent: Qingshan
-    description: The Doushan Formation is a formation of the Qingshan Group in Shandong, China, dated to the Aptian stage of the Early Cretaceous. The dinosaur Psittacosaurus is known from it.
+    description: |
+      The Doushan Formation is a formation of the Qingshan Group in Shandong, China, dated to the Early Cretaceous. The dinosaur Psittacosaurus is known from it.
+
+      The name is used for the red conglomerate and sandstone at Doushan village, northwest of Laiyang, that lie above the volcanic rocks of the Qingshan Group and hold the type specimens of Psittacosaurus sinensis and Psittacosaurus youngi. Hu and colleagues (2001), who credit the name to Cheng and colleagues (1995), and Fang and colleagues (1998) place the formation in the Qingshan Group. Liu and colleagues (1994) and Zhang and Liu (1996) instead put the same beds in the Linjiazhuang Formation, at the base of the Wangshi Group. The age comes from Psittacosaurus and from pollen, which give the Early Cretaceous. Dates of 119 to 121 million years often quoted for the formation (Gao and Cheng, 1999; Averianov and colleagues, 2006) were measured by Hu and colleagues (1982) on andesite of the Qingshan Group, not on the formation itself.
     period:
       name:
         - Early Cretaceous
-      stage:
-        - Aptian
-      from_ma: 121.4
-      to_ma: 113.2
     references:
+      - id: hu2001a
+        authors: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S.
+        year: 2001
+        title: Shantungosaurus giganteus
+        publisher: Geological Publishing House, Beijing
+        pages: 1-116
+        notes: |
+          Places the formation in the Qingshan Group and dates it Early Cretaceous from Psittacosaurus and pollen.
+      - id: fang1998a
+        authors: Fang, X. S.; Pang, Q. Q.; Cheng, Z. W.
+        year: 1998
+        title: 山东沂沭地区白垩纪地层的新观察 [New Observations of Cretaceous Strata in the Yi-shu Region, Shandong]
+        journal: 地质论评 [Geological Review]
+        volume: "44"
+        issue: "3"
+        pages: 302-308
+        doi: 10.16509/j.georeview.1998.03.014
+        notes: |
+          Measures the section at Doushan village, above andesite of the Qingshan Group and below the Wangshi Group, and reports Early Cretaceous pollen from the formation.
+      - id: cheng1995a
+        authors: Cheng, Z.; Hu, C.; Fang, X.
+        year: 1995
+        title: "Cretaceous stratigraphy and vertebrate faunal sequence in Laiyang-Zhucheng basin, Shandong, China: as a candidate stratotype of non-marine Cretaceous"
+        book: Sixth Symposium on Mesozoic Terrestrial Ecosystems and Biota, Short Papers (Sun, A.; Wang, Y., eds.)
+        publisher: China Ocean Press, Beijing
+        pages: 97-100
+        notes: |
+          Credited with the name by Hu and colleagues (2001).
+      - id: hu1982a
+        authors: Hu, H. G.; Hu, S. L.; Wang, S. S.; Zhu, M.
+        year: 1982
+        title: On the ages of Jurassic and Cretaceous volcanic rocks by radiometric dating
+        journal: Acta Geologica Sinica
+        volume: "56"
+        issue: "4"
+        pages: 315-323
+        notes: |
+          Takes 121 and 119 Ma, measured on andesite, as the age of the Qingshan Group, and does not name the formation.
+      - id: gao1999a
+        authors: Gao, K.; Cheng, Z. W.
+        year: 1999
+        title: A new lizard from the Lower Cretaceous of Shandong, China
+        journal: Journal of Vertebrate Paleontology
+        volume: "19"
+        issue: "3"
+        pages: 456-465
+        doi: 10.1080/02724634.1999.10011158
+        notes: |
+          Places its lizard in the formation, at the top of the Qingshan Group, and gives the formation the dates of Hu and colleagues (1982).
       - id: averianov2006a
         authors: Averianov, A. O.; Voronkevich, A. V.; Leshchinskiy, S. V.; Fayngertz, A. V.
         year: 2006
@@ -231580,7 +231672,16 @@ stratigraphy:
         pages: 359-395
         doi: 10.1017/S1477201906001933
         notes: |
-          Places it "in the upper part of Qingshan Group in Shandong Province, China", gives radiometric dates of 119 to 121 Ma, and argues that "This time interval is within the Aptian ..., not Barremian, as was thought by Gao & Cheng (1999) with reference to the same stratigraphic charts".
+          Repeats the dates of 119 to 121 Ma for the formation and places them in the Aptian.
+      - id: averianov2000a
+        authors: Averianov, A. O.; Skutschas, P. P.
+        year: 2000
+        title: A eutherian mammal from the Early Cretaceous of Russia and biostratigraphy of the Asian Early Cretaceous vertebrate assemblages
+        journal: Lethaia
+        volume: "33"
+        pages: 330-340
+        notes: |
+          Places the formation in the Qingshan Group above the Shuimutou Formation, for which it reports a K–Ar date of 122 Ma after Cheng and colleagues (1995).
       - id: sereno2010a
         authors: Sereno, P. C.
         year: 2010
@@ -231590,50 +231691,32 @@ stratigraphy:
         pages: 21-58
         notes: |
           Gives the Psittacosaurus sinensis type horizon as "Qingshan Group, Doushan Formation; Doushan village, 5 km northwest of Laiyang, Shandong Province".
-      - id: gao1999a
-        authors: Gao, K.; Cheng, Z. W.
-        year: 1999
-        title: A new lizard from the Lower Cretaceous of Shandong, China
-        journal: Journal of Vertebrate Paleontology
-        volume: "19"
-        issue: "3"
-        pages: 456-465
-        doi: 10.1080/02724634.1999.10011158
-        notes: |
-          Gives the horizon of its lizard as the Doushan Formation, the top of the Qingshan Group, at Doushan Village near Laiyang, and reads its dates of 119 to 121 Ma as Barremian.
-      - id: averianov2000a
-        authors: Averianov, A. O.; Skutschas, P. P.
-        year: 2000
-        title: A eutherian mammal from the Early Cretaceous of Russia and biostratigraphy of the Asian Early Cretaceous vertebrate assemblages
-        journal: Lethaia
-        volume: "33"
-        pages: 330-340
-        notes: |
-          Places the Doushan in the Qingshan Group with the Shuimutou Formation, which lies "between the Doushan and Zhujiazhuang formations, both containing remains of Psittacosaurus" and "has a K/Ar date 122 Ma (early Aptian; Cheng et al. 1995)". The early Aptian label belongs to the older chart; on the ICS chart v2024/12, 122 Ma is late Barremian and dates the underlying unit.
-      - id: hu1982a
-        authors: Hu, H. G.; Hu, S. L.; Wang, S. S.; Zhu, M.
-        year: 1982
-        title: On the ages of Jurassic and Cretaceous volcanic rocks by radiometric dating
-        journal: Acta Geologica Sinica
-        pages: 315-323
-        notes: |
-          The K-Ar dates of 119 to 121 Ma for the Doushan Formation that Gao and Cheng (1999) cite.
       - id: harland1990a
         authors: Harland, W. B.; Armstrong, R. L.; Cox, A. V.; Craig, L. E.; Smith, A. G.; Smith, D. G.
         year: 1990
         title: A Geologic Time Scale 1989
         publisher: Cambridge University Press, Cambridge
         notes: |
-          The time scale on which Gao and Cheng (1999) read the Qingshan Group dates as Barremian.
-      - id: cheng1995a
-        authors: Cheng, Z.; Hu, C.; Fang, X.
-        year: 1995
-        title: "Cretaceous stratigraphy and vertebrate faunal sequence in Laiyang-Zhucheng basin, Shandong, China: as a candidate stratotype of non-marine Cretaceous"
-        book: Sixth Symposium on Mesozoic Terrestrial Ecosystems and Biota, Short Papers (Sun, A.; Wang, Y., eds.)
-        publisher: China Ocean Press, Beijing
-        pages: 97-100
+          The time scale on which Gao and Cheng (1999) placed the dates in the Barremian.
+      - id: liu1994a
+        authors: Liu, M. W.; Luan, H. Y.; Chi, P. X.; Xu, L. J.
+        year: 1994
+        title: 山东省侏罗—白垩纪岩石地层清理意见 [Proposals for the revision of the Jurassic–Cretaceous lithostratigraphy of Shandong Province]
+        journal: 山东地质 [Shandong Geology]
+        volume: "10"
+        issue: supplement
         notes: |
-          Cited by Gao and colleagues (1999) and Averianov and colleagues (2000) for the Doushan Formation and the Shuimutou K-Ar date.
+          Puts the beds with Psittacosaurus at Laiyang in the Linjiazhuang Formation of the Wangshi Group.
+      - id: zhang1996a
+        authors: Zhang, Z. Q.; Liu, M. W. (eds.)
+        year: 1996
+        title: 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]
+        series: 全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]
+        volume: "37"
+        publisher: China University of Geosciences Press, Wuhan
+        also_cited_as: *a3
+        notes: |
+          Lists Psittacosaurus sinensis from the Linjiazhuang Formation of the Wangshi Group.
   Dzharakuduk:
     rank: formation
     description: The Dzharakuduk Formation is a formation in Navoiy, Uzbekistan, dated to the Cenomanian stage of the Late Cretaceous. The dinosaur Urbacodon is known from it.
@@ -235984,15 +236067,35 @@ stratigraphy:
     rank: formation
     parent: Wangshi
     lithology: brick-red and purplish-red fine sandstone and siltstone, with sandy conglomerate interbeds
-    description: The Hongtuya Formation is a formation of the Wangshi Group in Shandong, China, dated to the Campanian stage of the Late Cretaceous. It consists mainly of brick-red and purplish-red fine sandstone and siltstone, with sandy conglomerate interbeds. Dinosaurs known from it include Tsintaosaurus, Tanius, Chingkankousaurus, Laiyangosaurus and 5 other genera.
+    description: |
+      The Hongtuya Formation is a formation of the Wangshi Group in Shandong, China, dated to the Cenomanian to Maastrichtian stages of the Late Cretaceous. It consists mainly of brick-red and purplish-red fine sandstone and siltstone, with sandy conglomerate interbeds. Dinosaurs known from it include Tsintaosaurus, Tanius, Chingkankousaurus, Laiyangosaurus and 5 other genera.
+
+      Liu and colleagues (1994) named the formation for Hongtuya, in Laiyang, for the brick-red sandstone and conglomerate above the Xingezhuang Formation, the beds that hold the hadrosaurs of Laiyang and the bonebeds of Zhucheng. Around Zhucheng and Jiaozhou it includes flows of basalt, the Shijiatun Member, which Ji (2017) raises to a formation of its own at the top of the Wangshi Group. Hu and colleagues (2001) do not use the name: they divide the same beds at Laiyang into a Jiangjunding and a Jingangkou Formation and place the Shantungosaurus quarry at Zhucheng in the Xingezhuang Formation below. The basalt has been dated several times, at about 73.5 million years at Daxizhuang (Yan and colleagues, 2003) and between about 80 and 73.5 million years in a borehole near Jiaozhou (Li and colleagues, 2018), and An and colleagues (2015) found that the bone beds of Zhucheng are no older than about 77 million years. Those results place the formation in the Campanian, where Hu and colleagues (2001) had dated its dinosaur beds from the Cenomanian to the Campanian by the evolutionary grade of their hadrosaurs.
     period:
       name:
         - Late Cretaceous
       stage:
+        - Cenomanian
+        - Turonian
+        - Coniacian
+        - Santonian
         - Campanian
-      from_ma: 83.6
-      to_ma: 72.2
+        - Maastrichtian
+      from_ma: 100.5
+      to_ma: 66
+    dispute:
+      summary: |
+        The older limit is disputed: Cenomanian or Campanian. Hu and colleagues (2001) date the beds with Shantungosaurus at Zhucheng Cenomanian to Turonian, not Campanian, and the beds with Tanius sinensis at Laiyang Coniacian to Santonian, from the evolutionary grade of the hadrosaurs. An and colleagues (2015) find a youngest zircon of 77.3 Ma in the Zhucheng bone beds and conclude that the formation was deposited during the Campanian, and Xing and colleagues (2014) give Shantungosaurus a middle to late Campanian age. Neither paper names the older dates.
     references:
+      - id: liu1994a
+        authors: Liu, M. W.; Luan, H. Y.; Chi, P. X.; Xu, L. J.
+        year: 1994
+        title: 山东省侏罗—白垩纪岩石地层清理意见 [Proposals for the revision of the Jurassic–Cretaceous lithostratigraphy of Shandong Province]
+        journal: 山东地质 [Shandong Geology]
+        volume: "10"
+        issue: supplement
+        notes: |
+          Names the formation, with an informal Shijiatun basalt member around Zhucheng and Jiaozhou.
       - id: zhang1996a
         authors: Zhang, Z. Q.; Liu, M. W. (eds.)
         year: 1996
@@ -236002,7 +236105,7 @@ stratigraphy:
         publisher: China University of Geosciences Press, Wuhan
         also_cited_as: *a3
         notes: |
-          Adopts it as the third of the Wangshi Group's five formations, named by Liu Mingwei and colleagues in 1994, with its holostratotype at Guliu, Laiyang. Source of the lithology.
+          Adopts the formation, merges the Shijiatun Formation into it and lists the hadrosaurs of Laiyang and Zhucheng from it. Source of the lithology.
       - id: an2015a
         authors: An, W.; Kuang, H. W.; Liu, Y. Q.; Peng, N.; Xu, K. M.; Xu, H.; Zhang, P.; Wang, K. B.; Chen, S. Q.; Zhang, Y. X.
         year: 2015
@@ -236013,7 +236116,116 @@ stratigraphy:
         pages: 72-99
         doi: 10.1016/j.jop.2015.11.002
         notes: |
-          The formation "was deposited during the Campanian", from a 77.3 Ma maximum depositional age for "the dinosaur bone beds of the Hongtuya Formation"; the paper also places it in "the Late Cretaceous Wangshi Group" and says it "was deposited in the latest Cretaceous".
+          Concludes that the formation was deposited during the Campanian, from a youngest zircon of 77.3 Ma in the Zhucheng bone beds and the 73.5 Ma basalt above them.
+      - id: xing2014b
+        authors: Xing, H.; Zhao, X.; Wang, K.; Li, D.; Chen, S.; Mallon, J. C.; Zhang, Y.; Xu, X.
+        year: 2014
+        title: "Comparative osteology and phylogenetic relationship of Edmontosaurus and Shantungosaurus (Dinosauria: Hadrosauridae) from the Upper Cretaceous of North America and East Asia"
+        journal: Acta Geologica Sinica (English Edition)
+        volume: "88"
+        issue: "6"
+        pages: 1623-1652
+        doi: 10.1111/1755-6724.12334
+        notes: |
+          Gives Shantungosaurus, from the lower and middle members, a middle to late Campanian age, and charts the Jiangjunding beds across the Campanian–Maastrichtian line.
+      - id: hu2001a
+        authors: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S.
+        year: 2001
+        title: Shantungosaurus giganteus
+        publisher: Geological Publishing House, Beijing
+        pages: 1-116
+        notes: |
+          Dates the Shantungosaurus beds Cenomanian to Turonian, the Tanius sinensis beds Coniacian to Santonian and the Tsintaosaurus beds Campanian, under other formation names.
+      - id: li2018b
+        authors: Li, Y. J.; He, H. Y.; Deng, C. L.; Pan, Y. X.; Ji, Q.; Wang, C. S.; Zheng, D. W.; Zhu, R. X.
+        year: 2018
+        title: "40Ar/39Ar dating results from the Shijiatun Formation, Jiaolai Basin: New age constraints on the Cretaceous terrestrial volcanic-sedimentary sequence of China"
+        journal: Cretaceous Research
+        volume: "86"
+        pages: 251-260
+        doi: 10.1016/j.cretres.2018.03.003
+        notes: |
+          Dates six basalt flows in a borehole near Jiaozhou from 79.7 to 73.5 Ma, middle to late Campanian, in beds it calls the Shijiatun Formation.
+      - id: yan2003a
+        authors: Yan, J.; Chen, J. F.; Xie, Z.; Zhou, T. X.
+        year: 2003
+        title: "Mantle xenoliths from Late Cretaceous basalt in eastern Shandong Province: New constraint on the timing of lithospheric thinning in eastern China"
+        journal: Chinese Science Bulletin
+        volume: "48"
+        issue: "19"
+        pages: 2139-2144
+        doi: 10.1360/03wd0066
+        notes: |
+          Dates the basalt at Daxizhuang at 73.5 ± 0.3 Ma and places it in the formation.
+      - id: yan2005b
+        authors: Yan, J.; Chen, J. F.; Xie, Z.; Gao, T. S.; Foland, K. A.; Zhang, X. D.; Liu, M. W.
+        year: 2005
+        title: 鲁东晚白垩世玄武岩及其中幔源包体的岩石学和地球化学研究 [Studies on petrology and geochemistry of the Late Cretaceous basalts and mantle-derived xenoliths from eastern Shandong]
+        journal: Acta Petrologica Sinica
+        volume: "21"
+        pages: 99-112
+        notes: |
+          Dates the same basalt at 73.2 ± 0.3 Ma.
+      - id: meng2006a
+        authors: Meng, F. C.; Li, T. F.; Xue, H. M.; Liu, F. L.; Xu, Z. Q.
+        year: 2006
+        title: "胶莱盆地晚白垩世不同地幔源区的两种基性岩浆——诸城玄武岩和胶州玄武岩的对比 [Two serials of basic magmas from different mantle sources of Late Cretaceous in east Shandong province, China: A comparative study on basalts from Zhucheng and Jiaozhou]"
+        journal: Acta Petrologica Sinica
+        volume: "22"
+        issue: "6"
+        pages: 1644-1656
+        notes: |
+          Gives K–Ar ages of 76.2 Ma for the basalt at Zhucheng and 71.9 Ma for the basalt at Jiaozhou.
+      - id: zhang2020b
+        authors: Zhang, B.; Liu, S. F.; Lin, C. F.; Wang, Y.; Wang, Z. H.; Fang, M.; Shen, W. J.
+        year: 2020
+        title: Provenance of the Late Cretaceous sediments in Jiaolai Basin, Eastern China, and its tectonic implications
+        journal: International Geology Review
+        doi: 10.1080/00206814.2020.1737840
+        notes: |
+          Source of the Maastrichtian. Dates the formation Campanian to early Maastrichtian.
+      - id: liu2010a
+        authors: Liu, Y. Q.; Kuang, H. W.; Peng, N.; Ji, S. A.; Wang, X. R.; Chen, S. Q.; Zhang, Y. X.; Xu, H.
+        year: 2010
+        title: 鲁东诸城地区晚白垩世恐龙集群埋藏地沉积相与埋藏学初步研究 [Sedimentary Facies and Taphonomy of Late Cretaceous Deaths of Dinosaur, Zhucheng, Eastern Shandong]
+        journal: 地质论评 [Geological Review]
+        volume: "56"
+        issue: "4"
+        pages: 457-468
+        doi: 10.16509/j.georeview.2010.04.001
+        notes: |
+          Dates the formation and the top of the Xingezhuang Formation Campanian.
+      - id: ji2017b
+        authors: Ji, Q.
+        year: 2017
+        title: 鲁东地区白垩纪地层格架及白垩系与古近系分界问题的探讨 [On the Cretaceous stratigraphic framework and the Cretaceous–Paleogene boundary of Eastern Shandong Province]
+        journal: 地质学刊 [Journal of Geology]
+        volume: "41"
+        issue: "1"
+        pages: 1-25
+        doi: 10.3969/j.issn.1674-3636.2017.01.1
+        notes: |
+          Raises the Shijiatun basalt member to a formation above the Hongtuya.
+      - id: liu2003a
+        authors: Liu, M. W.; Zhang, Q. Y.; Song, W. Q.
+        year: 2003
+        title: 山东省白垩纪岩石地层序列与火山岩系地层划分 [Division of the Cretaceous lithostratigraphic and volcanic sequences of Shandong]
+        journal: 地层学杂志 [Journal of Stratigraphy]
+        volume: "27"
+        issue: "3"
+        pages: 247-253
+        notes: |
+          Reports a K–Ar age of 85.52 Ma for a basalt layer in the formation.
+      - id: xu2019a
+        authors: Xu, K. M.; Li, G.; Ning, Z. G.; Wang, Y. P.; Qin, J.; Zhang, F. Z.; Li, X. Z.; Zhu, X. Q.
+        year: 2019
+        title: "Field excursion introduction for IGCP 679 1st International Symposium: progress in Cretaceous geology in Shandong Province, China"
+        journal: Open Journal of Geology
+        volume: "9"
+        pages: 722-725
+        doi: 10.4236/ojg.2019.910085
+        notes: |
+          Places the dinosaur sites of Zhucheng in the lower part of the formation and charts it from the Cenomanian to the Maastrichtian.
       - id: yao2026a
         authors: Yao, H.; Qiu, W.; Yu, J.; Yang, L.; Wang, H.; Cao, S.; Zhao, K.; Xu, M.; Shi, G.; Lou, F.; Zeng, C.; Lu, P.; Wu, R.; Xu, X.; Han, F.; Xing, H.
         year: 2026
@@ -236025,7 +236237,7 @@ stratigraphy:
         pages: "2635569"
         doi: 10.1080/14772019.2026.2635569
         notes: |
-          Narrows it to "middle to late Campanian".
+          Gives the formation as middle to late Campanian, with a query.
       - id: zhang2019a
         authors: Zhang, J.; Wang, X.; Wang, Q.; Jiang, S.; Cheng, X.; Li, N.; Qiu, R.
         year: 2019
@@ -236036,7 +236248,7 @@ stratigraphy:
         issue: suppl 2
         doi: 10.1590/0001-3765201720160920
         notes: |
-          Follows Hu and colleagues (2001), whose Jiangjunding and Jingangkou formations divide the beds the province places in the Hongtuya, and notes that Yan and Chen (2005) "obtained an isotope age of 73 Ma for the Jingangkou Formation (which they called the Hongtuya Formation) based on a basalt sample from the town of Daxizhuang in Jiaozhou City". The age is relayed, with no method or level given.
+          Uses the formation names of Hu and colleagues (2001) and relays an age of 73 Ma for the basalt at Daxizhuang.
       - id: borinder2021a
         authors: Borinder, N. H.; Poropat, S. F.; Campione, N. E.; Wigren, T.; Kear, B. P.
         year: 2021
@@ -236048,25 +236260,7 @@ stratigraphy:
         pages: e1914642
         doi: 10.1080/02724634.2021.1914642
         notes: |
-          Places the Hongtuya beneath the Jiangjunding Formation, which it gives as upper Campanian–lower Maastrichtian, and relays a radiometric date of 72.9–73.5 Ma from the uppermost Hongtuya after Yan and colleagues (2005).
-      - id: xu2019a
-        authors: Xu, K. M.; Li, G.; Ning, Z. G.; Wang, Y. P.; Qin, J.; Zhang, F. Z.; Li, X. Z.; Zhu, X. Q.
-        year: 2019
-        title: "Field excursion introduction for IGCP 679 1st International Symposium: progress in Cretaceous geology in Shandong Province, China"
-        journal: Open Journal of Geology
-        volume: "9"
-        pages: 722-725
-        doi: 10.4236/ojg.2019.910085
-        notes: |
-          A field-trip note from the Shandong Institute of Geological Survey that visits "the Hongtuya Formation of the Wangshi Group between Jiangjuding and Jingangkou", the dinosaur sites of Zhucheng lying in the lower part of the formation, and orders the group Linjiazhuang, Xingezhuang, Hongtuya and Jiaozhou.
-      - id: hu2001a
-        authors: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S.
-        year: 2001
-        title: Shantungosaurus giganteus
-        publisher: Geological Publishing House, Beijing
-        pages: 1-116
-        notes: |
-          Divides the beds into its own Jiangjunding Formation, about 1,000 m at Laiyang with Tanius sinensis, and a Jingangkou Formation about 680 m thick with Tsintaosaurus, above a Xingezhuang Formation that holds Shantungosaurus at Longgujian; the scheme follows a 1995 revision and does not use the Hongtuya.
+          Gives the Jiangjunding beds as upper Campanian to lower Maastrichtian, after Xing and colleagues (2014).
       - id: prieto-márquez2013b
         authors: Prieto-Márquez, A.; Wagner, J. R.
         year: 2013
@@ -236078,7 +236272,7 @@ stratigraphy:
         pages: e82268
         doi: 10.1371/journal.pone.0082268
         notes: |
-          Gives the Tsintaosaurus bonebed near Chingkankou as "Lower Campanian ... Jingangkou Formation, Wangshi Group", the beds the province places in the Hongtuya.
+          Gives the Tsintaosaurus bonebed as lower Campanian, in the Jingangkou Formation.
       - id: buffetaut1995a
         authors: Buffetaut, E.
         year: 1995
@@ -236089,7 +236283,7 @@ stratigraphy:
         pages: 683-692
         doi: 10.1017/S0016756800018914
         notes: |
-          Records Young's (1958) placement of the locality that yielded the Tanius type "in the lower part of the Wangshi Group, below the Jingangkou" locality.
+          Reports that Young (1958) placed the locality of the Tanius type in the lower part of the Wangshi Group.
       - id: yan2005a
         authors: Yan, J.; Chen, J. F.
         year: 2005
@@ -236099,14 +236293,7 @@ stratigraphy:
         issue: "3"
         pages: 9-13
         notes: |
-          Puts the 73 Ma Daxizhuang basalt only in the Wangshi Group, taking the date from earlier work, and relays a K–Ar age of 70 Ma for the Hongtuya from the provincial lithostratigraphy.
-      - id: yan2005b
-        authors: Yan, J.; Chen, J. F.; Xie, Z.; Gao, T. S.; Foland, K. A.; Zhang, X. D.; Liu, M. W.
-        year: 2005
-        title: "[Studies on petrology and geochemistry of the Late Cretaceous basalts and mantle-derived xenoliths from eastern Shandong]"
-        journal: Acta Petrologica Sinica
-        volume: "21"
-        pages: 99-112
+          Places the basalt at Daxizhuang only in the Wangshi Group and relays a K–Ar age of 70 Ma for the formation.
       - id: young1958a
         authors: Young, C. C.
         year: 1958
@@ -236115,15 +236302,6 @@ stratigraphy:
         volume: "142"
         issue: "16"
         pages: 1-138
-      - id: xing2014b
-        authors: Xing, H.; Zhao, X.; Wang, K.; Li, D.; Chen, S.; Mallon, J. C.; Zhang, Y.; Xu, X.
-        year: 2014
-        title: "Comparative osteology and phylogenetic relationship of Edmontosaurus and Shantungosaurus (Dinosauria: Hadrosauridae) from the Upper Cretaceous of North America and East Asia"
-        journal: Acta Geologica Sinica (English Edition)
-        volume: "88"
-        issue: "6"
-        pages: 1623-1652
-        doi: 10.1111/1755-6724.12334
       - id: tan1923a
         authors: Tan, H. C.
         year: 1923
@@ -239387,7 +239565,10 @@ stratigraphy:
     variants:
       - Hüren Dukh
     lithology: coarse-grained and pebbly sandstone, with mudstone
-    description: The Khuren Dukh Formation is a formation in Dundgovi, Mongolia, dated to the Aptian to Albian stages of the Early Cretaceous. It consists mainly of coarse-grained and pebbly sandstone, with mudstone. It is also known as the Hüren Dukh. Dinosaurs known from it include Altirhinus, Choyrodon, Harpymimus and Zavacephale.
+    description: |
+      The Khuren Dukh Formation is a formation in Dundgovi, Mongolia, dated to the Aptian to Albian stages of the Early Cretaceous. It consists mainly of coarse-grained and pebbly sandstone, with mudstone. It is also known as the Hüren Dukh. Dinosaurs known from it include Altirhinus, Choyrodon, Harpymimus and Zavacephale.
+
+      Ito and colleagues (2006) named the formation for the upper part of the fill of the Choyr Basin, south of the town of Choyr in south-eastern Mongolia. Its sandstone and mudstone crop out at the Khuren Dukh locality, the source of the iguanodontian Altirhinus and the ornithomimosaur Harpymimus. Before the formation had a name of its own, the beds went under the names of units defined far to the south-east. Shuvalov (1974) and Novodvorskaya (1974) matched them to the upper part of the Dzunbain Formation, Martinson (1982) placed them in the Khukhtyk Formation, and Hicks and colleagues (1999) attributed them to the Shinekhudag Formation. The age rests on fossils. Novodvorskaya (1974) gave the lower beds with iguanodonts a late Neocomian age, after the dinosaur assemblages of Rozhdestvensky (1971). Shuvalov (1974) and Martinson (1982) read the freshwater molluscs as Aptian to Albian, and Bratseva and Novodvorskaya (1975) read the pollen of the uppermost layer the same way. Norman (1998) took the iguanodontids to show a late Aptian to early Albian age, and Averianov and Skutschas (2000) placed the locality in the middle to late Aptian. Khand and colleagues (2000) gave the beds a Hauterivian to Barremian age, after the ostracods of Matsukawa and colleagues (1997). Hicks and colleagues (1999) and Nichols and colleagues (2006) found angiosperm pollen through the section and dated it middle to late Albian.
     period:
       name:
         - Early Cretaceous
@@ -239396,6 +239577,9 @@ stratigraphy:
         - Albian
       from_ma: 121.4
       to_ma: 100.5
+    dispute:
+      summary: |
+        The older limit is disputed: Aptian or Albian. Shuvalov (1974) and Martinson (1982) date the freshwater molluscs Aptian to Albian, Norman (1998) takes the iguanodontids as late Aptian to early Albian, and Averianov and Skutschas (2000) place the locality in the middle to late Aptian. Hicks and colleagues (1999) find the pollen no older than middle to late Albian, and Nichols and colleagues (2006) date the formation middle to late Albian from it.
     references:
       - id: ito2006a
         authors: Ito, M.; Matsukawa, M.; Saito, T.; Nichols, D. J.
@@ -239408,18 +239592,76 @@ stratigraphy:
         pages: 226-240
         doi: 10.1016/j.cretres.2005.11.005
         notes: |
-          Erects the formation for the Choyr Basin strata earlier mapped as the Shinekhudag Formation, and relays an age of Aptian–Albian or middle–late Albian. It credits Nichols and colleagues (2006) with "late Albian", narrower than the middle to late Albian they give the formation. Source of the lithology.
-      - id: makovicky2006a
-        authors: Makovicky, P. J.; Norell, M. A.
-        year: 2006
-        title: "Yamaceratops dorngobiensis, a New Primitive Ceratopsian (Dinosauria: Ornithischia) from the Cretaceous of Mongolia"
-        journal: American Museum Novitates
-        publisher: American Museum of Natural History (BioOne sponsored)
-        volume: "3530"
-        pages: 1-42
-        doi: 10.1206/0003-0082(2006)3530[1:ydanpc]2.0.co;2
+          Names the formation for strata of the Choyr Basin earlier mapped as the Shinekhudag Formation. Source of the lithology.
+      - id: shuvalov1974a
+        authors: Shuvalov, V. F.
+        year: 1974
+        title: O geologicheskom stroenii i vozraste mestonakhozhdenii Khobur i Khuren-Dukh [On the geological structure and age of the Khobur and Khuren-Dukh localities]
+        journal: Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya
+        volume: "1"
+        pages: 296-304
         notes: |
-          Reports that the Khuren Dukh beds "have been interpreted as Aptian–early Albian in age" but "have also been dated as Barremian" by Shuvalov (2000). Shuvalov (2000) gives the Hüren Dukh succession as Aptian-Albian and dates no Khuren Dukh beds to the Barremian, so the attribution adds no stage.
+          Measures the section at the locality and dates it Aptian to Albian from freshwater molluscs.
+      - id: novodvorskaya1974a
+        authors: Novodvorskaya, I. M.
+        year: 1974
+        title: Тафономия местонахождения нижнемеловых позвоночных Хурэн-Дух [Taphonomy of the Lower Cretaceous vertebrate locality of Khuren-Dukh]
+        journal: Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya
+        volume: "1"
+        pages: 305-313
+        notes: |
+          Assigns the beds to the Dzunbain Formation and gives the lower beds a late Neocomian age after Rozhdestvensky (1971).
+      - id: bratseva1975a
+        authors: Bratseva, G. M.; Novodvorskaya, I. M.
+        year: 1975
+        title: Споры и пыльца из нижнемеловых отложений местонахождения Хурэн-Дух, МНР [Spores and pollen from the Lower Cretaceous deposits of the Khuren-Dukh locality, Mongolian People's Republic]
+        journal: Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya
+        volume: "2"
+        pages: 205-209
+        notes: |
+          Dates the pollen of the top layer of the section Aptian to Albian.
+      - id: martinson1982a
+        authors: Martinson, G. G.
+        year: 1982
+        title: "Molluscs from the Upper Cretaceous of Mongolia: taxonomy, stratigraphy and taphonomy"
+        journal: Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya
+        volume: "17"
+        pages: 5-25
+        notes: |
+          Places molluscs from the locality in the Khukhtyk Formation, Aptian to Albian.
+      - id: norman1998a
+        authors: Norman, D. B.
+        year: 1998
+        title: "On Asian ornithopods (Dinosauria: Ornithischia). 3. A new species of iguanodontid dinosaur"
+        journal: Zoological Journal of the Linnean Society
+        publisher: Oxford University Press (OUP)
+        volume: "122"
+        issue: 1-2
+        pages: 291-348
+        doi: 10.1111/j.1096-3642.1998.tb02533.x
+        notes: |
+          Takes the locality as late Aptian to early Albian from its iguanodontids.
+      - id: averianov2000a
+        authors: Averianov, A. O.; Skutschas, P. P.
+        year: 2000
+        title: A eutherian mammal from the Early Cretaceous of Russia and biostratigraphy of the Asian Early Cretaceous vertebrate assemblages
+        journal: Lethaia
+        volume: "33"
+        pages: 330-340
+        notes: |
+          Places the locality in the middle to late Aptian, in a sequence of vertebrate localities.
+      - id: hicks1999a
+        authors: Hicks, J. F.; Brinkman, D. L.; Nichols, D. J.; Watabe, M.
+        year: 1999
+        title: Paleomagnetic and palynologic analyses of Albian to Santonian strata at Bayn Shireh, Burkhant, and Khuren Dukh, eastern Gobi Desert, Mongolia
+        journal: Cretaceous Research
+        publisher: Elsevier BV
+        volume: "20"
+        issue: "6"
+        pages: 829-850
+        doi: 10.1006/cres.1999.0188
+        notes: |
+          Finds the pollen of the section no older than middle to late Albian, and re-reads the pollen list of Bratseva and Novodvorskaya (1975) as Albian.
       - id: nichols2006a
         authors: Nichols, D. J.; Matsukawa, M.; Ito, M.
         year: 2006
@@ -239430,7 +239672,28 @@ stratigraphy:
         pages: 241-251
         doi: 10.1016/j.cretres.2005.11.004
         notes: |
-          Takes a "latest Early Cretaceous (Albian) age for the Khuren Dukh Formation" from Asteropollis asteroides pollen, recovered in samples from its informal middle member, and says the pollen's co-occurrence with Tricolpites "confirms the age of the Khuren Dukh Formation as middle to late Albian".
+          Dates the formation middle to late Albian from Asteropollis and tricolpate pollen.
+      - id: khand2000a
+        authors: Khand, Y.; Badamgarav, D.; Ariunchimeg, Y.; Barsbold, R.
+        year: 2000
+        title: Cretaceous System in Mongolia and its depositional environments
+        book: Cretaceous Environments of Asia (Okada, H.; Mateer, N. J., eds). Developments in Palaeontology and Stratigraphy 17
+        publisher: Elsevier, Amsterdam
+        volume: "17"
+        pages: 49-79
+        notes: |
+          Gives the beds, as the Shinekhudag Formation, a Hauterivian to Barremian age after Matsukawa and colleagues (1997).
+      - id: makovicky2006a
+        authors: Makovicky, P. J.; Norell, M. A.
+        year: 2006
+        title: "Yamaceratops dorngobiensis, a New Primitive Ceratopsian (Dinosauria: Ornithischia) from the Cretaceous of Mongolia"
+        journal: American Museum Novitates
+        publisher: American Museum of Natural History (BioOne sponsored)
+        volume: "3530"
+        pages: 1-42
+        doi: 10.1206/0003-0082(2006)3530[1:ydanpc]2.0.co;2
+        notes: |
+          Credits a Barremian age to Shuvalov (2000), who gives none.
       - id: shuvalov2000a
         authors: Shuvalov, V. F.
         year: 2000
@@ -239439,7 +239702,28 @@ stratigraphy:
         publisher: Cambridge University Press, Cambridge
         pages: 256-278
         notes: |
-          Spells the locality Huren Dukh, and gives no Barremian for it. Three independent lines all agree on the same span: "Iguanodon orientalis is similar to a specimen previously described from the Khamaryn Khural region ... from the Aptian-Albian", "The molluscs are characteristic of the Aptian-Albian", and the spore-pollen assemblage. So it supports the Aptian and Albian only.
+          Dates the Hüren Dukh succession Aptian to Albian. Source of the variant.
+      - id: matsukawa1997a
+        authors: Matsukawa, M.; Nagata, H.; Taketani, Y.; Khanda, Y.; Khosbajar, P.; Badamgarav, D.; Obata, I.
+        year: 1997
+        title: Dinosaur bearing Lower Cretaceous deposits in the Choir Basin, S.E. Mongolia stratigraphy and sedimentary environments
+        journal: Journal of the Geological Society of the Philippines
+        volume: "52"
+        issue: 3-4
+        pages: 99-114
+        notes: |
+          Source of the Hauterivian to Barremian ostracod age, as Hicks and colleagues (1999) report. Not read.
+      - id: rozhdestvensky1971a
+        authors: Rozhdestvensky, A. K.
+        year: 1971
+        title: Изучение динозавров Монголии и их роль в расчленении континентального мезозоя [A study of the dinosaurs of Mongolia and their role in the subdivision of the continental Mesozoic]
+        book: Фауна мезозоя и кайнозоя Западной Монголии [Fauna of the Mesozoic and Cenozoic of Western Mongolia]
+        series: Trudy Sovmestnaya Sovetsko-Mongol'skaya Nauchno-Issledovatel'skaya Geologicheskaya Ekspeditsiya
+        publisher: Наука, Москва
+        volume: "3"
+        pages: 21-32
+        notes: |
+          Source of the late Neocomian age, as Novodvorskaya (1974) reports. Not read.
   Kimmeridge Clay:
     rank: formation
     parent: Ancholme
@@ -246554,6 +246838,8 @@ stratigraphy:
         year: 1982
         title: On the ages of Jurassic and Cretaceous volcanic rocks by radiometric dating
         journal: Acta Geologica Sinica
+        volume: "56"
+        issue: "4"
         pages: 315-323
         notes: |
           Relays an age of 70.5 million years for a granite porphyry that intrudes the formation.
@@ -251633,7 +251919,17 @@ stratigraphy:
         pages: 359-395
         doi: 10.1017/S1477201906001933
         notes: |
-          Places the Doushan Formation "in the upper part of Qingshan Group in Shandong Province, China", radiometrically dated at 119 to 121 Ma and so within the Aptian.
+          Places the Doushan Formation "in the upper part of Qingshan Group in Shandong Province, China".
+      - id: hu1982a
+        authors: Hu, H. G.; Hu, S. L.; Wang, S. S.; Zhu, M.
+        year: 1982
+        title: On the ages of Jurassic and Cretaceous volcanic rocks by radiometric dating
+        journal: Acta Geologica Sinica
+        volume: "56"
+        issue: "4"
+        pages: 315-323
+        notes: |
+          Takes 121 and 119 Ma, from whole-rock ages on andesite, as the age of the group.
       - id: sereno2010a
         authors: Sereno, P. C.
         year: 2010
@@ -259983,41 +260279,148 @@ stratigraphy:
           On charophytes, dates beds assigned to the formation in basins on the Shiwandashan Basin's northern margin Early–Middle Jurassic, against an early Early Jurassic Wangmen in the basin itself.
   Wangshi:
     rank: group
+    variants:
+      - Wangshih
     lithology: red clastic rocks
-    description: The Wangshi Group is a group in Shandong, China, dated to the Coniacian to Maastrichtian stages of the Early Cretaceous and the Late Cretaceous. It consists mainly of red clastic rocks. It includes the Hongtuya Formation. Dinosaurs known from it include Tsintaosaurus, Tanius, Anomalipes, Chingkankousaurus and 9 other genera.
+    description: |
+      The Wangshi Group is a group in Shandong, China, dated to the Aptian to Selandian stages of the Early Cretaceous, the Late Cretaceous and the Paleocene. It consists mainly of red clastic rocks. It is also known as the Wangshih. It includes the Hongtuya Formation. Dinosaurs known from it include Tsintaosaurus, Tanius, Anomalipes, Chingkankousaurus and 9 other genera.
+
+      Tan Xichou named the beds in 1923 for Wangshi village near Laiyang, in eastern Shandong: red sandstone, conglomerate and claystone that have since yielded the hadrosaurs of Laiyang and the bonebeds of Zhucheng. The Regional Geology of Shandong (1991) treats the unit as a formation of three members. Liu and colleagues (1994) and Zhang and Liu (1996) make it a group of five formations, the Linjiazhuang, Xingezhuang, Hongtuya, Jingangkou and Jiaozhou. Other authors draw its limits differently. Hu and colleagues (2001) divide it into the Xingezhuang, Jiangjunding, Jingangkou and Changwangpu formations. Liu and colleagues (2003) move the two lowest formations to the Dasheng Group, the name Li and Zhao (1992) gave to red beds of the Yishu fault zone that had been mapped as Wangshi. Ji (2017) places the Jiaozhou Formation above the group. The age has been drawn from dinosaurs, ostracods, pollen and dated basalt. Rozhdestvensky (1968) placed the unit in the Coniacian to Santonian from the hadrosaur Tanius, and Hu and colleagues (2001) spread its formations from the Cenomanian to the Maastrichtian. Authors who include beds with Psittacosaurus at the base carry the group down into the Early Cretaceous, and those who include the Jiaozhou Formation, inside which the end of the Cretaceous is placed, carry it up into the Paleocene.
     period:
       name:
         - Early Cretaceous
         - Late Cretaceous
+        - Paleocene
       stage:
+        - Aptian
+        - Albian
+        - Cenomanian
+        - Turonian
         - Coniacian
         - Santonian
         - Campanian
         - Maastrichtian
-      from_ma: 89.8
-      to_ma: 66
+        - Danian
+        - Selandian
+      from_ma: 121.4
+      to_ma: 59.24
     dispute:
       summary: |
-        The age of the lower part is disputed. Xu and colleagues (2019), correlating the Linjiazhuang and Xingezhuang formations with the Malanggou and Tianjialou formations, hold that "The lower part of the Wangshi Group should be assigned to the upper Lower Cretaceous", and the provincial lithostratigraphy (Zhang and Liu, 1996) dates the basal Linjiazhuang Formation Early Cretaceous on Psittacosaurus; Yu and colleagues (2018) and Brusatte and colleagues (2013) give the group an Upper Cretaceous age.
+        The older limit is disputed: Aptian, Cenomanian or Coniacian. Xu and colleagues (2019) assign the lower part of the group to the upper Lower Cretaceous and chart its lowest formation in the late Aptian, and Zhang and Liu (1996) date the basal Linjiazhuang Formation Early Cretaceous from Psittacosaurus. Hu and colleagues (2001) keep the whole group in the Late Cretaceous, beginning in the Cenomanian with the beds that hold Shantungosaurus. The Regional Geology of Shandong (1991) dates the ostracods of the unit Coniacian to Maastrichtian.
     references:
-      - id: yu2018a
-        authors: Yu, Y.; Wang, K.; Chen, S.; Sullivan, C.; Wang, S.; Wang, P.; Xu, X.
-        year: 2018
-        title: A new caenagnathid dinosaur from the Upper Cretaceous Wangshi Group of Shandong, China, with comments on size variation among oviraptorosaurs
-        journal: Scientific Reports
-        publisher: Springer Science and Business Media LLC
-        volume: "8"
-        issue: "1"
-        doi: 10.1038/s41598-018-23252-2
-        notes: Gives group rank and an Upper Cretaceous age for the Shandong beds.
-      - id: brusatte2013a
-        authors: Brusatte, S. L.; Hone, D. W. E.; Xu, X.
-        year: 2013
-        title: Phylogenetic revision of Chingkankousaurus fragilis, a forgotten tyrannosauroid specimen from the Late Cretaceous of China
-        book: Tyrannosaurid Paleobiology
-        publisher: Indiana University Press, Bloomington
+      - id: tan1923a
+        authors: Tan, H. C.
+        year: 1923
+        title: New research on the Mesozoic and early Tertiary geology in Shantung
+        journal: Bulletin of the Geological Survey of China
+        volume: "5"
+        issue: "2"
+        pages: 95-135
         notes: |
-          Calls it a series and dates it "Campanian-?Maastrichtian", citing Weishampel and colleagues (2004) and Zhao and colleagues (2008).
+          Named the beds, as the Regional Geology of Shandong (1991) reports.
+      - id: shandong1991a
+        authors: Bureau of Geology and Mineral Resources of Shandong Province
+        year: 1991
+        title: 山东省区域地质志 [Regional Geology of Shandong Province]
+        publisher: Geological Publishing House, Beijing
+        notes: |
+          Treats the unit as a formation of three members and dates its ostracods Coniacian to Maastrichtian.
+      - id: liu1994a
+        authors: Liu, M. W.; Luan, H. Y.; Chi, P. X.; Xu, L. J.
+        year: 1994
+        title: 山东省侏罗—白垩纪岩石地层清理意见 [Proposals for the revision of the Jurassic–Cretaceous lithostratigraphy of Shandong Province]
+        journal: 山东地质 [Shandong Geology]
+        volume: "10"
+        issue: supplement
+        notes: |
+          Makes the unit a group of five formations, with the Linjiazhuang at the base and the Jiaozhou at the top.
+      - id: zhang1996a
+        authors: Zhang, Z. Q.; Liu, M. W. (eds.)
+        year: 1996
+        title: 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]
+        series: 全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]
+        volume: "37"
+        publisher: China University of Geosciences Press, Wuhan
+        also_cited_as: *a3
+        notes: |
+          Adopts the group of five formations and dates it Early Cretaceous to Paleocene. Source of the lithology.
+      - id: hu2001a
+        authors: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S.
+        year: 2001
+        title: Shantungosaurus giganteus
+        publisher: Geological Publishing House, Beijing
+        pages: 1-116
+        notes: |
+          Divides the group into four formations, dated from the Cenomanian to the Maastrichtian, and keeps all of it in the Late Cretaceous.
+      - id: liu2003a
+        authors: Liu, M. W.; Zhang, Q. Y.; Song, W. Q.
+        year: 2003
+        title: 山东省白垩纪岩石地层序列与火山岩系地层划分 [Division of the Cretaceous lithostratigraphic and volcanic sequences of Shandong]
+        journal: 地层学杂志 [Journal of Stratigraphy]
+        volume: "27"
+        issue: "3"
+        pages: 247-253
+        notes: |
+          Moves the Linjiazhuang and Xingezhuang formations to the Dasheng Group, which leaves a Late Cretaceous to Paleocene group.
+      - id: li1992a
+        authors: Li, Q. P.; Zhao, F. J.
+        year: 1992
+        title: 山东下白垩统大盛群的建立及时代对比 [Establishment and age correlation of the Lower Cretaceous Dasheng Group of Shandong]
+        journal: 山东地质 [Shandong Geology]
+        volume: "8"
+        issue: "2"
+        pages: 13-28
+        notes: |
+          Separates the red beds of the Yishu fault zone from the unit as the Early Cretaceous Dasheng Group.
+      - id: ji2017b
+        authors: Ji, Q.
+        year: 2017
+        title: 鲁东地区白垩纪地层格架及白垩系与古近系分界问题的探讨 [On the Cretaceous stratigraphic framework and the Cretaceous–Paleogene boundary of Eastern Shandong Province]
+        journal: 地质学刊 [Journal of Geology]
+        volume: "41"
+        issue: "1"
+        pages: 1-25
+        doi: 10.3969/j.issn.1674-3636.2017.01.1
+        notes: |
+          Places the Jiaozhou Formation above the group and the end of the Cretaceous inside that formation.
+      - id: xu2019a
+        authors: Xu, K. M.; Li, G.; Ning, Z. G.; Wang, Y. P.; Qin, J.; Zhang, F. Z.; Li, X. Z.; Zhu, X. Q.
+        year: 2019
+        title: "Field excursion introduction for IGCP 679 1st International Symposium: progress in Cretaceous geology in Shandong Province, China"
+        journal: Open Journal of Geology
+        volume: "9"
+        pages: 722-725
+        doi: 10.4236/ojg.2019.910085
+        notes: |
+          Assigns the lower part of the group to the upper Lower Cretaceous and charts the group from the late Aptian to the Selandian.
+      - id: zhang2020b
+        authors: Zhang, B.; Liu, S. F.; Lin, C. F.; Wang, Y.; Wang, Z. H.; Fang, M.; Shen, W. J.
+        year: 2020
+        title: Provenance of the Late Cretaceous sediments in Jiaolai Basin, Eastern China, and its tectonic implications
+        journal: International Geology Review
+        doi: 10.1080/00206814.2020.1737840
+        notes: |
+          Source of the Selandian. Dates the top formation late Maastrichtian to Selandian.
+      - id: xi2021a
+        authors: Xi, D. P.; Sun, L. X.; Qin, Z. H.; Li, G. B.; Li, G.; Wan, X. Q.
+        year: 2021
+        title: Lithostratigraphic subdivision and correlation of the Cretaceous in China
+        journal: Journal of Stratigraphy
+        volume: "45"
+        issue: "3"
+        pages: 375-401
+        doi: 10.19839/j.cnki.dcxzz.2021.0030
+        notes: |
+          Keeps the provincial division and gives the group a possible late Albian to early Danian age.
+      - id: rozhdestvensky1968a
+        authors: Rozhdestvensky, A. K.
+        year: 1968
+        title: Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]
+        book: "[Upper Paleozoic and Mesozoic Amphibians and Reptiles] (Tatarinov, L. P. et al., eds.)"
+        publisher: Akademia Nauk SSSR, Moscow
+        pages: 97-141
+        notes: |
+          Places the unit in the Coniacian to Santonian from the hadrosaur Tanius, against a Cenomanian age.
       - id: buffetaut1995a
         authors: Buffetaut, E.
         year: 1995
@@ -260028,17 +260431,61 @@ stratigraphy:
         pages: 683-692
         doi: 10.1017/S0016756800018914
         notes: |
-          Relays two readings. After Sloan, as quoted by Dong (1992), "the Wangshi 'Formation' may range in age from Coniacian to Maastrichtian"; after Chen (1983), "the upper part of the Wangshi Group may be correlated with the 'Belly River or Edmonton beds of North America', which means Campanian to Maastrichtian, while the lower part may be early Late Cretaceous in age".
-      - id: xu2019a
-        authors: Xu, K. M.; Li, G.; Ning, Z. G.; Wang, Y. P.; Qin, J.; Zhang, F. Z.; Li, X. Z.; Zhu, X. Q.
-        year: 2019
-        title: "Field excursion introduction for IGCP 679 1st International Symposium: progress in Cretaceous geology in Shandong Province, China"
-        journal: Open Journal of Geology
-        volume: "9"
-        pages: 722-725
-        doi: 10.4236/ojg.2019.910085
+          Dates part of the group Campanian from Pinacosaurus, and relays the ages of Dong (1992) and Chen (1983).
+      - id: chen1983a
+        authors: Chen, P. J.
+        year: 1983
+        title: A survey of the non-marine Cretaceous in China
+        journal: Cretaceous Research
+        volume: "4"
+        pages: 123-143
         notes: |
-          Places the lower part of the group in the Early Cretaceous: "The lower part of the Wangshi Group should be assigned to the upper Lower Cretaceous." It correlates the Malanggou and Tianjialou formations with the Linjiazhuang and Xingezhuang formations of the lower Wangshi Group.
+          Compares the upper part with the Belly River or Edmonton beds and calls the lower part possibly early Late Cretaceous.
+      - id: dong1992a
+        authors: Dong, Z.
+        year: 1992
+        title: Dinosaurian Faunas of China
+        publisher: China Ocean Press, Beijing
+        isbn: 978-3-540-52084-9
+      - id: brusatte2013a
+        authors: Brusatte, S. L.; Hone, D. W. E.; Xu, X.
+        year: 2013
+        title: Phylogenetic revision of Chingkankousaurus fragilis, a forgotten tyrannosauroid specimen from the Late Cretaceous of China
+        book: Tyrannosaurid Paleobiology
+        publisher: Indiana University Press, Bloomington
+        notes: |
+          Gives the unit as Campanian to questionably Maastrichtian, after earlier works.
+      - id: borinder2021a
+        authors: Borinder, N. H.; Poropat, S. F.; Campione, N. E.; Wigren, T.; Kear, B. P.
+        year: 2021
+        title: Postcranial osteology of the basally branching hadrosauroid dinosaur Tanius sinensis from the Upper Cretaceous Wangshi Group of Shandong, China
+        journal: Journal of Vertebrate Paleontology
+        publisher: Taylor and Francis
+        volume: "41"
+        issue: "1"
+        pages: e1914642
+        doi: 10.1080/02724634.2021.1914642
+        notes: |
+          Dates the Jiangjunding Formation, within the group, upper Campanian to lower Maastrichtian.
+      - id: yu2018a
+        authors: Yu, Y.; Wang, K.; Chen, S.; Sullivan, C.; Wang, S.; Wang, P.; Xu, X.
+        year: 2018
+        title: A new caenagnathid dinosaur from the Upper Cretaceous Wangshi Group of Shandong, China, with comments on size variation among oviraptorosaurs
+        journal: Scientific Reports
+        publisher: Springer Science and Business Media LLC
+        volume: "8"
+        issue: "1"
+        doi: 10.1038/s41598-018-23252-2
+        notes: Gives group rank and an Upper Cretaceous age for the Shandong beds.
+      - id: zhao2008a
+        authors: Zhao, Q.; Xu, X.; Jia, C.; Dong, Z.
+        year: 2008
+        title: Order Saurischia
+        book: The Chinese Fossil Reptiles and Their Kin (Li, J.; Wu, X.; Zhang, F., eds.)
+        publisher: Science Press, Beijing
+        pages: 279-335
+        notes: |
+          Uses formation rank and gives the Late Cretaceous, in a distribution line for Chingkankousaurus.
       - id: weishampel2004b
         authors: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R.
         year: 2004
@@ -260055,18 +260502,6 @@ stratigraphy:
         volume: "16"
         issue: "4"
         pages: 225-228
-      - id: borinder2021a
-        authors: Borinder, N. H.; Poropat, S. F.; Campione, N. E.; Wigren, T.; Kear, B. P.
-        year: 2021
-        title: Postcranial osteology of the basally branching hadrosauroid dinosaur Tanius sinensis from the Upper Cretaceous Wangshi Group of Shandong, China
-        journal: Journal of Vertebrate Paleontology
-        publisher: Taylor and Francis
-        volume: "41"
-        issue: "1"
-        pages: e1914642
-        doi: 10.1080/02724634.2021.1914642
-        notes: |
-          Treats the unit at group rank and dates a formation within it: material comes from "Upper Cretaceous (upper Campanian-lower Maastrichtian) sediments in the Jiangjunding Formation, which is a subunit of the Wangshi Group". It also records a radiometric tie on the unit beneath, "A radiometric date of 72.9-73.5 Ma ... from the uppermost section of the underlying Hongtuya Formation".
       - id: zhang2019a
         authors: Zhang, J.; Wang, X.; Wang, Q.; Jiang, S.; Cheng, X.; Li, N.; Qiu, R.
         year: 2019
@@ -260076,49 +260511,6 @@ stratigraphy:
         volume: "91"
         issue: suppl 2
         doi: 10.1590/0001-3765201720160920
-      - id: zhao2008a
-        authors: Zhao, Q.; Xu, X.; Jia, C.; Dong, Z.
-        year: 2008
-        title: Order Saurischia
-        book: The Chinese Fossil Reptiles and Their Kin (Li, J.; Wu, X.; Zhang, F., eds.)
-        publisher: Science Press, Beijing
-        pages: 279-335
-        notes: |
-          Uses formation rank and gives only the epoch, in a distribution line: Chingkankousaurus fragilis from "Laiyang, Shandong Wangshi Formation Late Cretaceous". The name appears once in the paper, so it is a listing rather than a treatment, and the rank follows the older usage, as in Rozhdestvensky (1968).
-      - id: chen1983a
-        authors: Chen, P. J.
-        year: 1983
-        title: A survey of the non-marine Cretaceous in China
-        journal: Cretaceous Research
-        volume: "4"
-        pages: 123-143
-        notes: |
-          Dates the group's upper part, with its hadrosaurian fauna, to the age of the Belly River or Edmonton beds, and the lower part, on its invertebrates, as "early Late Cretaceous".
-      - id: dong1992a
-        authors: Dong, Z.
-        year: 1992
-        title: Dinosaurian Faunas of China
-        publisher: China Ocean Press, Beijing
-        isbn: 978-3-540-52084-9
-      - id: rozhdestvensky1968a
-        authors: Rozhdestvensky, A. K.
-        year: 1968
-        title: Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]
-        book: "[Upper Paleozoic and Mesozoic Amphibians and Reptiles] (Tatarinov, L. P. et al., eds.)"
-        publisher: Akademia Nauk SSSR, Moscow
-        pages: 97-141
-        notes: |
-          Coniacian to Santonian on hadrosaur evidence: Tanius is morphologically a later form than Bactrosaurus, so placing the unit in the Cenomanian below the Iren Dabasu Formation "is hardly proper", and "the most likely location of the Wangshih Formation is, as the layer with Jaxartosaurus, in the Coniacian–Santonian interval".
-      - id: zhang1996a
-        authors: Zhang, Z. Q.; Liu, M. W. (eds.)
-        year: 1996
-        title: 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]
-        series: 全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]
-        volume: "37"
-        publisher: China University of Geosciences Press, Wuhan
-        also_cited_as: *a3
-        notes: |
-          The provincial lithostratigraphy adopts it as a group named by Tan Xichou in 1923, red clastic rocks above the Qingshan or Dasheng Group and below the Wutu Group, of five formations from the base: "Linjiazhuang Formation, Xingezhuang Formation, Hongtuya Formation, Jingangkou Formation, and Jiaozhou Formation" (translated), its age Early Cretaceous to Paleocene. Source of the lithology.
   Wapiti:
     rank: formation
     description: The Wapiti Formation is a formation in Alberta, Canada, dated to the Campanian to Maastrichtian stages of the Late Cretaceous. Dinosaurs known from it include Pachyrhinosaurus and Boreonykus.
