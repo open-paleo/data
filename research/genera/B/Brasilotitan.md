@@ -1,5 +1,20 @@
 # *Brasilotitan*
 
+## Which diagnosis does *Brasilotitan* carry?
+
+*2026-12-25*
+
+**Conclusion.** That of Machado and colleagues (2013), with four autapomorphies and a combination of five characters. Santucci and Filippi (2022) repeat it unchanged. Governs `diagnostic_features` on [*Brasilotitan*](../../../genera/B/Brasilotitan.yml).
+
+**Evidence.**
+- machado2013a, p. 303: "can further be distinguished from other titanosaurs by the following combination of characters".
+- santucci2022a, pp. 361-362: the same nine characters, with asterisks on the first four.
+
+**Ruled out.**
+- *The V-shaped laminae as a character that isn't unique.* The paper (p. 313) reports a V in *Kaatedocus* too, but with an angle of about 45°, so the entry gives the angle.
+
+**Open.** The paper claims the autapomorphies only among titanosaurs.
+
 ## Does Bandeira and colleagues' sentence place the *Brasilotitan* holotype in the Presidente Prudente Formation? (revisited)
 
 *2026-10-12*
@@ -48,10 +63,10 @@
 
 ## References
 
-- `bandeira2016a`: Bandeira, K. L. N.; Medeiros Simbras, F.; Batista Machado, E.; de Almeida Campos, D.; Oliveira, G. R.; Kellner, A. W. A. (2016). A New Giant Titanosauria (Dinosauria: Sauropoda) from the Late Cretaceous Bauru Group, Brazil. *PLOS ONE* 11(10): e0163373. doi:10.1371/journal.pone.0163373
-- `fernandes2000a`: Fernandes, L. A.; Coimbra, A. M. (2000). Revisão estratigráfica da parte oriental da Bacia Bauru (Neocretáceo) [Stratigraphic review of the eastern portion of the Bauru Basin (Neocretaceous)]. *Revista Brasileira de Geociências* 30(4): 717-728. doi:10.25249/0375-7536.2000304717728
 - `machado2013a`: Machado, E. B.; Avilla, L. dos S.; Nava, W. R.; Campos, D. de A.; Kellner, A. W. A. (2013). A new titanosaur sauropod from the Late Cretaceous of Brazil. *Zootaxa* 3701(3): 301. doi:10.11646/zootaxa.3701.3.1
 - `santucci2022a`: Santucci, R. M.; Filippi, L. S. (2022). Last titans: Titanosaurs from the Campanian–Maastrichtian age. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 341-391. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_10
+- `bandeira2016a`: Bandeira, K. L. N.; Medeiros Simbras, F.; Batista Machado, E.; de Almeida Campos, D.; Oliveira, G. R.; Kellner, A. W. A. (2016). A New Giant Titanosauria (Dinosauria: Sauropoda) from the Late Cretaceous Bauru Group, Brazil. *PLOS ONE* 11(10): e0163373. doi:10.1371/journal.pone.0163373
+- `fernandes2000a`: Fernandes, L. A.; Coimbra, A. M. (2000). Revisão estratigráfica da parte oriental da Bacia Bauru (Neocretáceo) [Stratigraphic review of the eastern portion of the Bauru Basin (Neocretaceous)]. *Revista Brasileira de Geociências* 30(4): 717-728. doi:10.25249/0375-7536.2000304717728
 - `poropat2023a`: Poropat, S. F.; Mannion, P. D.; Rigby, S. L.; Duncan, R. J.; Pentland, A. H.; Bevitt, J. J.; Sloan, T.; Elliott, D. A. (2023). A nearly complete skull of the sauropod dinosaur Diamantinasaurus matildae from the Upper Cretaceous Winton Formation of Australia and implications for the early evolution of titanosaurs. *Royal Society Open Science* 10(4): 221618. doi:10.1098/rsos.221618
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.

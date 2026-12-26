@@ -1,5 +1,20 @@
 # *Brontosaurus*
 
+## Which diagnosis does *Brontosaurus* carry?
+
+*2026-12-25*
+
+**Conclusion.** Those of Tschopp and colleagues (2015) for the genus and for *B. excelsus*, together as one combination, since the genus has one species here. The paper calls all the characters autapomorphies, but gives the group in which each is unique. All but one are unique only among Apatosaurinae, a small group. The missing tubercle is given as unique among diplodocids, but a specimen of *B. parvus* lacks it too. Governs `diagnostic_features` on [*Brontosaurus*](../../../genera/B/Brontosaurus.yml).
+
+**Evidence.**
+- tschopp2015a, p. 251: the lists include traits "unique at least within the respective higher-level clade (Apatosaurinae or Diplodocinae)".
+- tschopp2015a, p. 240, on the tubercle: "some specimens do not show such a tubercle", among them UW 15556, which the paper refers to *B. parvus*.
+
+**Ruled out.**
+- *The line on the front of the femur in* B. excelsus. Mocho and colleagues (2023, p. 255) call it a local autapomorphy, but report it in saltasaurines too.
+
+**Open.** The same paper also keeps *B. parvus* and *B. yahnahpin*, each with a diagnosis of its own. If they are added, only the four characters of the genus stay on it: the base of the dorsal neural spines, the two of the scapula, and the proportions of the astragalus.
+
 ## Which quarry is the *Brontosaurus excelsus* holotype from?
 
 *2026-08-14*
@@ -33,7 +48,11 @@
 
 ## References
 
-- `mcintosh1975a`: McIntosh, J. S.; Berman, D. S. (1975). Description of the palate and lower jaw of the sauropod dinosaur Diplodocus (Reptilia: Saurischia) with remarks on the nature of the skull of Apatosaurus. *Journal of Paleontology* 49(1): 187-199.
 - `tschopp2015a`: Tschopp, E.; Mateus, O.; Benson, R. B. J. (2015). A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (Dinosauria, Sauropoda). *PeerJ* 3: e857. doi:10.7717/peerj.857
+- `mcintosh1975a`: McIntosh, J. S.; Berman, D. S. (1975). Description of the palate and lower jaw of the sauropod dinosaur Diplodocus (Reptilia: Saurischia) with remarks on the nature of the skull of Apatosaurus. *Journal of Paleontology* 49(1): 187-199.
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
+
+## Other references
+
+- `mocho2023a`: Mocho, P.; Escaso, F.; Gasulla, J. M.; Galobart, À.; Poza, B.; Santos-Cubedo, A.; Sanz, J. L.; Ortega, F. (2023). New sauropod dinosaur from the Lower Cretaceous of Morella (Spain) provides new insights on the evolutionary history of Iberian somphospondylan titanosauriforms. *Zoological Journal of the Linnean Society* 201(1): 214-268. doi:10.1093/zoolinnean/zlad124
