@@ -1,20 +1,81 @@
 # Wangshi
 
-## What does Chen (1983) base the ages of the Wangshi Group's two parts on?
+## How old is the Wangshi Group?
 
-*2026-11-23*
+*2026-12-25*
 
-**Conclusion.** On different faunas. Chen (1983) calls the group Late Cretaceous red beds whose hadrosaurian fauna occurs in the upper part, and on that fauna correlates the upper part with the Belly River or Edmonton beds of North America; the lower part, on its ostracods, pelecypods, gastropods and conchostracans, "may be early Late Cretaceous in age". This gives the basis of the Chen reading that the 2026-10-10 entry already weighs, and changes none of its stages. Governs `stages` and `period` on [Wangshi](../../../stratigraphy/w/wangshi.yml) only through that entry, which stands.
+**Conclusion.** Aptian to Selandian, across the Early Cretaceous, the Late Cretaceous and the Paleocene, with a `dispute` over the older limit. The group is taken on the provincial limits, from the Linjiazhuang Formation to the Jiaozhou Formation (see the entry on what the group takes in). Several sources date the group as a whole, or every formation they place in it, so the stages are theirs and the ages of single formations are not added on top. The Regional Geology of Shandong (1991) dates the ostracods of the unit Coniacian to Maastrichtian. Rozhdestvensky (1968) argues from the grade of *Tanius* for the Coniacian to Santonian; his "most likely" is a confidence word on a conclusion he argues himself. Hu and colleagues (2001) date each of their four formations in one sentence, from Cenomanian–Turonian at the base to Maastrichtian at the top, and keep the whole group in the Late Cretaceous. Buffetaut (1995) dates part of the group Campanian from *Pinacosaurus*, which he identifies, and an age for part of a unit is a claim about the unit. The Danian comes from the Jiaozhou Formation: Zhang and Liu (1996) draw the line between the Cretaceous and the Paleocene inside it in their own table and date its middle and upper parts Paleocene, and Liu and colleagues (1994), Ji (2017) and Xu and colleagues (2019) place the boundary inside the same formation. A source that places the boundary between two epochs inside a unit gives the first stage of the later epoch. The Selandian is from Zhang and colleagues (2020), who date the top formation of their division "late Maastrichtian to Selandian"; they print the stage names without a citation, where the range in Ma they give the group cites four works, so the stage names are the authors' own claim. The Aptian and Albian are from Fig. 2 of Xu and colleagues (2019), the provincial survey's chart of the basin, which draws the Linjiazhuang Formation in the uppermost part of the Aptian row and the Xingezhuang Formation in the Albian row. Their text assigns the lower part of the group to the upper Lower Cretaceous, which agrees with the chart, and a stage that describing authors give a unit in their own chart is a claim where nothing they write contradicts it. The older limit is a dispute because these sources date the same lower beds differently: Early Cretaceous in Xu and colleagues (2019) and Zhang and Liu (1996), Cenomanian in Hu and colleagues (2001), and no older than Coniacian in the Regional Geology (1991). None of those datings is rejected by name in the papers read. The younger limit is not disputed: the Jiaozhou Formation of Ji (2017) lies above his group, which is a difference of definition and is told in the `narrative`. Governs `period`, `stages` and `dispute` on [Wangshi](../../../stratigraphy/w/wangshi.yml).
 
 **Evidence.**
-- chen1983a, p. 138: "The Late Cretaceous Wangshi Group of E Shandong, composed of red beds, is well-known for its hadrosaurian fauna, which occurs in the upper part of this group"; "Accordingly, the upper part of the Wangshi Group may correspond to the Belly River beds or Edmonton beds of Northern America."
-- chen1983a, pp. 138–139: "The lower part of the Wangshi Group yields" ostracods, pelecypods and gastropods "and conchostracans. It may be early Late Cretaceous in age."
-- chen1983a, p. 128: the faunal overview lists "the Wangshi Formation of E Shandong" among the localities of the upper Upper Cretaceous Titanosauridae-Hadrosauridae fauna.
+- shandong1991a, p. 188: "因此，鲁东王氏组的介形类化石应属于晚白垩世，相当于康尼亚克—马斯特里赫特期。" [The ostracod fossils of the Wangshi Formation of eastern Shandong should therefore belong to the Late Cretaceous, equivalent to the Coniacian–Maastrichtian.]
+- rozhdestvensky1968a, translation, p. 48: "To assign this formation to the Cenomanian below the Iren Dabasu Formation (Lull, Wright, 1942) with the remains of *Bactrosaurus* is hardly proper"; "the most likely location of the Wangshih Formation is, as the layer with *Jaxartosaurus*, in the Coniacian–Santonian interval."
+- hu2001a, p. 111: "王氏群下部辛格庄组的时代相当塞诺曼(cenomanian)—土伦期(turonian)，中部将军顶组相当科尼亚克(coniacian)—桑顿期(santonian)，上部金刚口组相当坎潘期(campanian)" [the Xingezhuang Formation in the lower Wangshi Group is Cenomanian–Turonian, the Jiangjunding Formation in the middle Coniacian–Santonian, the Jingangkou Formation in the upper part Campanian]; the Changwangpu Formation at the top is inferred to be Maastrichtian in the same sentence.
+- hu2001a, p. 111: "故本文仍将整个王氏群归入晚白垩世" [so this work still assigns the whole Wangshi Group to the Late Cretaceous].
+- buffetaut1995a, p. 690: "the occurrence of this genus of ankylosaurid in the Wangshi Group of Shandong would suggest that part of the latter group is probably Campanian in age, too."
+- zhang1996a, Table 7-2, read from the page: in the column for the book's own scheme, the line between E₁ and K₂ falls inside the Jiaozhou Formation; the Jingangkou, Hongtuya and Xingezhuang formations lie in K₂ and the Linjiazhuang Formation in K₁.
+- zhang1996a, p. 241: the Jiaozhou Formation is "为一跨时单位，下部属晚白垩世，中、上部属古新世" [a time-transgressive unit, the lower part Late Cretaceous, the middle and upper parts Paleocene]; p. 242: "在正层型剖面上首次发现白垩系和第三系连续沉积" [continuous Cretaceous and Tertiary deposition was found for the first time on the holostratotype section].
+- zhang1996a, p. 246: "该动物群发现于王氏群林家庄组" [this fauna was found in the Linjiazhuang Formation of the Wangshi Group], of *Psittacosaurus*; "*Psittacosaurus* 目前仍是早白垩世的标准化石" [*Psittacosaurus* is still a standard fossil of the Early Cretaceous].
+- zhang1996a, p. 320, Appendix I, row 118: Wangshi Group, "K<sub>1</sub>—E<sub>1</sub>".
+- liu1994a, p. 65: "在鲁东莱阳和诸城本组内发现早白垩世的 *Psittacosaurus*，说明王氏群底部延入了早白垩世。" [The Early Cretaceous *Psittacosaurus* has been found in this formation at Laiyang and Zhucheng, which shows that the base of the Wangshi Group extends into the Early Cretaceous], of the Linjiazhuang Formation.
+- liu1994a, p. 66: of the Jiaozhou Formation, "认为中一上部的时代为古新世早期" [the middle and upper part is considered early Paleocene].
+- ji2017b, p. 22: "白垩-古近系界线应置于胶州组内部，大致在 172—148 层的地层中。" [The Cretaceous–Paleogene boundary should be placed inside the Jiaozhou Formation, roughly in beds 172–148.]
+- xu2019a, p. 722, abstract: "The lower part of the Wangshi Group should be assigned to the upper Lower Cretaceous."; "An Ir anomaly recovered in the lower Jiaozhou Formation suggests that the Cretaceous/Palaeogene boundary would be in the interval between 537.3 - 537.4 m in the borehole JK1."
+- xu2019a, p. 724: "The Malanggou and Tianjialou formations are correlated with the Linjiazhuang and Xingezhuang formations of the lower Wangshi Group, and are assigned to the upper Lower Cretaceous".
+- xu2019a, p. 724, Fig. 2, read from the page: the Malanggou and Linjiazhuang formations are drawn in the uppermost part of the Aptian row, the Tianjialou and Xingezhuang formations in the Albian row, the Hongtuya Formation from about the 100.5 Ma line to just below the 66.0 Ma line, and the Jiaozhou Formation across that line through the Danian and Selandian rows.
+- zhang2020b, p. 13: "The source during the deposition of the Jingangkou Fm in the late Maastrichtian to Selandian (ca. 69–60 Ma) was mainly the Jiaobei terrane on the north side of the basin".
+- zhang2020b, p. 2: the basin fill includes the "Wangshi Group (ca. 85–60 Ma) (Yan et al. 2005; He et al. 2015; An et al. 2016; Li et al. 2018)".
+- xi2021a, p. 383: of the group, "时代可能为早白垩世阿尔布期晚期—古新世丹麦期早期" [its age is possibly late Albian of the Early Cretaceous to early Danian of the Paleocene].
+- chen1983a, p. 138: "the upper part of the Wangshi Group may correspond to the Belly River beds or Edmonton beds of Northern America."; p. 139, of the lower part: "It may be early Late Cretaceous in age."
+- chen1983a, p. 128: the faunal overview lists "the Wangshi Formation of E Shandong" among the localities of the Titanosauridae-Hadrosauridae fauna.
+- buffetaut1995a, p. 685: "According to Sloan (quoted by Dong, 1992), the Wangshi 'Formation' may range in age from Coniacian to Maastrichtian."
+- brusatte2013a, p. 3: the unit is "Campanian-?Maastrichtian".
+- hong1999a, p. 88: "Two fission track zircon ages, 82.4 ± 3.5 and 81.8 ± 3.6 Ma, were obtained from andesitic to rhyoliticsilicic tuffs in the Wangshi Group of the Mazhan Basin (Miyata *et al.* 1997)."
+- zhang2020b, p. 11: "5.1.1. Linjiazhuang Fm (ca. 85-84 Ma)"; p. 14: "The maximum deposition age of Linjiazhuang is generally believed to be ca. 85 Ma, based on geochronologic, sedimentary and structural studies (Zhang et al. 2003, 2008; Song et al. 2015; Li and Hou 2018)."
 
 **Ruled out.**
-- *Formation rank on Chen (1983, p. 128).* The faunal overview writes "Wangshi Formation", but the regional account that describes the unit and divides it into an upper and a lower part calls it a group throughout; under the rule on slips that their own document contradicts in [evidence](../../../rules/evidence.md), the overview's word is not a reading of the rank.
+- *Late Cretaceous stages alone, from Coniacian to Maastrichtian.* The range that the Regional Geology (1991) prints is one claim among several. Hu and colleagues (2001) begin the group in the Cenomanian, and on the provincial limits the group holds rock that Zhang and Liu (1996) and Xu and colleagues (2019) date Early Cretaceous and Paleocene.
+- *No stage from the lower part in Xu and colleagues (2019).* Their text has only "upper Lower Cretaceous", part of an epoch. Their chart draws the two lower formations against the Aptian and Albian rows, and the text does not contradict it.
+- *A stage from the two parts in Chen (1983).* The upper part "may correspond" to North American beds and the lower part "may be early Late Cretaceous". An age given only with "may" is not a claim, and "early Late Cretaceous" names part of an epoch.
+- *Late Albian to early Danian from Xi and colleagues (2021).* Printed with "possibly", so it adds no stage.
+- *Coniacian to Maastrichtian from Sloan.* Buffetaut (1995) relays it from Dong (1992), and a relayed age is not the relaying paper's claim. The same range now has a published claim of its own, in the Regional Geology (1991).
+- *Campanian to Maastrichtian from the labels.* Brusatte and colleagues (2013) give "Campanian-?Maastrichtian" and cite two earlier works for it. A label, and both stages are already given.
+- *Formation rank from Chen (1983, p. 128).* The faunal overview has "Wangshi Formation", but the regional account that describes the unit and divides it in two calls it a group throughout; under the rule on slips that their own document contradicts in [evidence](../../../rules/evidence.md), the overview's word is not a reading of the rank.
+- *A stage from the fission-track dates of the Mazhan Basin.* The dated tuffs are in a "Wangshi Group" inside the Yishu fault zone, whose red beds Li and Zhao (1992) took out of the unit, and no paper read places those tuffs in a formation of the Laiyang or Zhucheng sections. Beds that the sources do not firmly assign to the unit add no stage. By number the two dates are Campanian, which the group has.
+- *A Santonian base from the 85 Ma of Zhang and colleagues (2020).* They cite four works for it, so it is a relayed number, and the Santonian is already given.
+- *The Early Cretaceous of the Dasheng Group.* Li and Zhao (1992) date it Early Cretaceous, but it is another unit in every scheme read that keeps the two apart.
 
-**Open.** Nothing.
+**Open.**
+- Which formation of the Laiyang and Zhucheng sections, if any, the dated tuffs of the Mazhan Basin belong to. Hong and Miyata (1999) correlate the basin fill with the group at Laiyang without naming a formation.
+- Dong (1992) was not read, so whether Sloan's communication also covers a division into three members is unknown.
+- *Micropachycephalosaurus*, *Anomalipes*, *Ischioceratops* and *Zhuchengceratops* are filed at group level with the Campanian. Which of the group's stages each takes is left to the species.
+
+## Which rocks does the Wangshi Group take in?
+
+*2026-12-25*
+
+**Conclusion.** Those of the provincial scheme: the group runs from the Linjiazhuang Formation at the base to the Jiaozhou Formation at the top, as Liu and colleagues (1994) set it up and Zhang and Liu (1996) adopt it. Answers the **Open** line of the 2026-10-23 entry, on the definitions of Liu and colleagues (1994). Three other sets of limits are in use in the papers read. Hu and colleagues (2001) and Fang and colleagues (1998) begin the group at the Xingezhuang Formation, and Hu and colleagues end it at the Changwangpu. Liu and colleagues (2003) abandon the Linjiazhuang and Xingezhuang formations, move their beds to the Dasheng Group and begin the group at the Hongtuya. Ji (2017) keeps the Linjiazhuang at the base, raises the Shijiatun basalt to a formation at the top of the group and places the Jiaozhou Formation above it. Where the registry does not settle what a unit is, the latest paper that defines or revises it decides; the registry already holds the provincial scheme, and the latest synthesis read, Xi and colleagues (2021), divides the group the same way, as does the chart of Xu and colleagues (2019). Two bodies of rock lie outside the unit on these limits. The *Psittacosaurus* beds at Doushan, which the provincial scheme places in the Linjiazhuang Formation, are the registry's [Doushan](../../../stratigraphy/d/doushan.yml), filed under the Qingshan, and a member that the registry records under another parent is outside the unit. The red beds of the Yishu fault zone, mapped as Wangshi until Li and Zhao (1992) separated them as the Dasheng Group, are outside it in the schemes read that keep the two groups apart. "Wangshih" is a variant, another romanization, printed by Rozhdestvensky (1968). "Wang-shih" differs from the name only by a hyphen, and "Wangshieh", "Wangshin" and "Wanshi" are misprints, so none of them is a variant. Governs `variants` and the `narrative` on [Wangshi](../../../stratigraphy/w/wangshi.yml), and the limits on which its `stages` are read.
+
+**Evidence.**
+- shandong1991a, p. 174: Tan, in 1923, named the beds at Wangshi village, Laiyang, above his Qingshan beds, "命名为"王氏系"" [named the "Wangshi Series"]; p. 180: "王氏组按岩性分为三段" [the Wangshi Formation is divided by lithology into three members].
+- liu1994a, p. 64: "将张应组、史家屯组、安家沟组合并，修订为红土崖组；把史家屯组作为一非正式段置于红土崖组内，其上为胶州组，新建金岗口组。" [the Zhangying, Shijiatun and Anjiagou formations are merged and revised as the Hongtuya Formation; the Shijiatun Formation is placed in the Hongtuya Formation as an informal member, with the Jiaozhou Formation above, and the Jingangkou Formation is newly set up.]
+- zhang1996a, p. 233: the group "From bottom to top it comprises the Linjiazhuang Formation, Xingezhuang Formation, Hongtuya Formation, Jingangkou Formation, and Jiaozhou Formation" (translated).
+- hu2001a, p. 111: the sentence that dates the Xingezhuang, Jiangjunding, Jingangkou and Changwangpu formations in turn, as the lower, middle, upper and top parts of the group.
+- fang1998a, p. 306: the beds at Siqiancun are "区域上与莱阳—诸城地区王氏群底部的辛格庄组相当" [regionally equivalent to the Xingezhuang Formation at the base of the Wangshi Group in the Laiyang–Zhucheng area].
+- liu2003a, p. 249: "将王氏群解体,只保留红土崖组、金岗口组、胶州组,时代归于晚白垩世至古新世" [the Wangshi Group is broken up, keeping only the Hongtuya, Jingangkou and Jiaozhou formations, of Late Cretaceous to Paleocene age]; "废弃林家庄组、辛格庄组,相应地层归于寺前村组、孟疃组,并入大盛群,时代属于早白垩世。" [the Linjiazhuang and Xingezhuang formations are abandoned, and their beds go to the Siqiancun and Mengtuan formations of the Dasheng Group, of Early Cretaceous age.]
+- liu2003a, p. 249: "大盛群与王氏群的界线应在红土崖组的底界" [the boundary between the Dasheng and Wangshi groups should be at the base of the Hongtuya Formation].
+- ji2017b, p. 20: "故将原来的史家屯玄武岩段提升为史家屯组" [so the former Shijiatun basalt member is raised to the Shijiatun Formation]; p. 1, abstract: the Shijiatun Formation "位于王氏群顶部" [lies at the top of the Wangshi Group]; p. 22: the boundary lies "胶州组内部" [inside the Jiaozhou Formation].
+- xi2021a, p. 383: "王氏群自下而上分为林家庄组(马朗沟组)、辛格庄组(田家楼组)、红土崖组和胶州组" [the Wangshi Group is divided, from bottom to top, into the Linjiazhuang Formation (Malanggou Formation), Xingezhuang Formation (Tianjialou Formation), Hongtuya Formation and Jiaozhou Formation].
+- li1992a, p. 13: "并根据岩石组合特征新建岩石地层单位——大盛群" [and on the rock assemblage a new lithostratigraphic unit is set up, the Dasheng Group], for beds whose fossils differ from those of "山东上白垩统王氏组" [the Upper Cretaceous Wangshi Formation of Shandong].
+- rozhdestvensky1968a, translation, p. 48: "the Wangshih Formation".
+
+**Ruled out.**
+- *The limits of Liu and colleagues (2003).* Beginning the group at the Hongtuya would take the Early Cretaceous out of it. The two syntheses read that came after, Xu and colleagues (2019) and Xi and colleagues (2021), keep the Linjiazhuang and Xingezhuang formations in the group.
+- *The limits of Ji (2017).* Placing the Jiaozhou Formation above the group would take the Paleocene out of it. Xi and colleagues (2021), who cite Ji for the boundary, still list the Jiaozhou as the group's top formation.
+- *The Doushan as a part of the group.* The provincial scheme places its beds in the Linjiazhuang Formation, but the papers that use the name Doushan place it in the Qingshan Group; see [Doushan](../d/doushan.md).
+
+**Open.**
+- Tan (1923) was not read; its naming of the unit is known from the Regional Geology of Shandong (1991) and later accounts.
+- Li and Zhao (1992) was read in a copy that breaks off before the end of its discussion.
 
 ## Which scheme does the registry follow for the Wangshi Group's formations, and where are the Laiyang dinosaur beds?
 
@@ -36,48 +97,28 @@
 
 **Open.** *Micropachycephalosaurus*, from a "red earth cliff southwest of Laiyang Railway Station", is not placed by the provincial volume and stays at group level. Liu Mingwei and colleagues' 1994 definitions have not been read.
 
-## What stages does the Wangshi Group take on its published readings?
-
-*2026-10-10*
-
-**Conclusion.** Coniacian to Maastrichtian, the same range the registry already held, now resting on published readings rather than Sloan's personal communication. Rozhdestvensky's Coniacian–Santonian and the Campanian–Maastrichtian of the group-level sources make the union; the Early Cretaceous in `period` comes from Xu and colleagues' "upper Lower Cretaceous", which names no stage. This settles the Open line of the 2026-10-04 entry. Governs `stages` and `period` on [Wangshi](../../../stratigraphy/w/wangshi.yml).
-
-**Evidence.**
-- rozhdestvensky1968a, translation, p. 48: "the most likely location of the Wangshih Formation is, as the layer with Jaxartosaurus, in the Coniacian–Santonian interval", on *Tanius* being a later form than *Bactrosaurus*.
-- brusatte2013a: the unit is "Campanian-?Maastrichtian".
-- chen1983a, p. 138: "the upper part of the Wangshi Group may correspond to the Belly River beds or Edmonton beds of Northern America"; buffetaut1995a, p. 685, reads this as "Campanian to Maastrichtian".
-- borinder2021a, p. e1914642-3: the Jiangjunding Formation, within the group, ranges "from the upper Campanian to lower Maastrichtian".
-- xu2019a, abstract: "The lower part of the Wangshi Group should be assigned to the upper Lower Cretaceous."
-
-**Ruled out.**
-- *Campanian–Maastrichtian alone.* Rozhdestvensky's "most likely" qualifies his own conclusion from the hadrosaur evidence, which is a reading, not a passing possibility.
-- *A stage from Chen's lower part or Xu's lower part.* "Early Late Cretaceous" and "upper Lower Cretaceous" name parts of epochs, not stages.
-
-**Open.** Nothing.
-
-## Is there a published source for a Coniacian to Maastrichtian age for the Wangshi?
-
-*2026-10-04*
-
-**Conclusion.** No. The range goes back to a personal communication from Sloan reported by Dong (1992); it is one unpublished opinion, not a dating. The registry's stages for the Wangshi, Coniacian to Maastrichtian, match that range exactly and need re-deciding on the published readings. Governs `stages` on [Wangshi](../../../stratigraphy/w/wangshi.yml).
-
-**Evidence.**
-- buffetaut1995a, p. 685: "According to Sloan (quoted by Dong, 1992), the Wangshi 'Formation' may range in age from Coniacian to Maastrichtian."
-- Dong (1992, pp. 128–129), read only as a search snippet: "…suggested that it could be divided into three members from Coniacian to Maastrichtian in age (Sloan pers. comm.)". The only Sloan in Dong's bibliography is "Sloan R E (1969) Cretaceous and Paleocene terrestrial communities of western North America" (p. 182).
-
-**Ruled out.**
-- *Sloan (1969) as the source.* That paper is about North America.
-
-**Open.** The published readings to weigh instead: Rozhdestvensky (1968), Coniacian–Santonian; Chen (1983), upper part Campanian–Maastrichtian and lower part "early Late Cretaceous"; Borinder and colleagues (2021), late Campanian–early Maastrichtian for the Jiangjunding Formation; Xu and colleagues (2019), lower part late Early Cretaceous. Dong (1992) has not been read beyond the snippet, so whether Sloan's communication also covers the three-member division is unknown.
-
 ## References
 
-- `chen1983a`: Chen, P. J. (1983). A survey of the non-marine Cretaceous in China. *Cretaceous Research* 4: 123-143.
-- `zhang1996a`: Zhang, Z. Q.; Liu, M. W. (eds.) (1996). 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]. *全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]* 37. China University of Geosciences Press, Wuhan.
-- `xi2021a`: Xi, D. P.; Sun, L. X.; Qin, Z. H.; Li, G. B.; Li, G.; Wan, X. Q. (2021). Lithostratigraphic subdivision and correlation of the Cretaceous in China. *Journal of Stratigraphy* 45(3): 375-401. doi:10.19839/j.cnki.dcxzz.2021.0030
-- `xu2019a`: Xu, K. M.; Li, G.; Ning, Z. G.; Wang, Y. P.; Qin, J.; Zhang, F. Z.; Li, X. Z.; Zhu, X. Q. (2019). Field excursion introduction for IGCP 679 1st International Symposium: progress in Cretaceous geology in Shandong Province, China. *Open Journal of Geology* 9: 722-725. doi:10.4236/ojg.2019.910085
-- `hu2001a`: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S. (2001). Shantungosaurus giganteus. Geological Publishing House, Beijing.
+- `shandong1991a`: Bureau of Geology and Mineral Resources of Shandong Province (1991). 山东省区域地质志 [Regional Geology of Shandong Province]. Geological Publishing House, Beijing.
 - `rozhdestvensky1968a`: Rozhdestvensky, A. K. (1968). Gadrozavry Kazakhstana [Hadrosaurs of Kazakhstan]. In *[Upper Paleozoic and Mesozoic Amphibians and Reptiles] (Tatarinov, L. P. et al., eds.)*, pp. 97-141. Akademia Nauk SSSR, Moscow.
-- `brusatte2013a`: Brusatte, S. L.; Hone, D. W. E.; Xu, X. (2013). Phylogenetic revision of Chingkankousaurus fragilis, a forgotten tyrannosauroid specimen from the Late Cretaceous of China. In *Tyrannosaurid Paleobiology*. Indiana University Press, Bloomington.
+- `hu2001a`: Hu, C. Z.; Cheng, Z. W.; Pang, Q. Q.; Fang, X. S. (2001). Shantungosaurus giganteus. Geological Publishing House, Beijing.
 - `buffetaut1995a`: Buffetaut, E. (1995). An ankylosaurid dinosaur from the Upper Cretaceous of Shandong (China). *Geological Magazine* 132(6): 683-692. doi:10.1017/S0016756800018914
+- `zhang1996a`: Zhang, Z. Q.; Liu, M. W. (eds.) (1996). 山东省岩石地层 [Stratigraphy (Lithostratigraphic) of Shandong Province]. *全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]* 37. China University of Geosciences Press, Wuhan.
+- `liu1994a`: Liu, M. W.; Luan, H. Y.; Chi, P. X.; Xu, L. J. (1994). 山东省侏罗—白垩纪岩石地层清理意见 [Proposals for the revision of the Jurassic–Cretaceous lithostratigraphy of Shandong Province]. *山东地质 [Shandong Geology]* 10(supplement).
+- `ji2017b`: Ji, Q. (2017). 鲁东地区白垩纪地层格架及白垩系与古近系分界问题的探讨 [On the Cretaceous stratigraphic framework and the Cretaceous–Paleogene boundary of Eastern Shandong Province]. *地质学刊 [Journal of Geology]* 41(1): 1-25. doi:10.3969/j.issn.1674-3636.2017.01.1
+- `xu2019a`: Xu, K. M.; Li, G.; Ning, Z. G.; Wang, Y. P.; Qin, J.; Zhang, F. Z.; Li, X. Z.; Zhu, X. Q. (2019). Field excursion introduction for IGCP 679 1st International Symposium: progress in Cretaceous geology in Shandong Province, China. *Open Journal of Geology* 9: 722-725. doi:10.4236/ojg.2019.910085
+- `zhang2020b`: Zhang, B.; Liu, S. F.; Lin, C. F.; Wang, Y.; Wang, Z. H.; Fang, M.; Shen, W. J. (2020). Provenance of the Late Cretaceous sediments in Jiaolai Basin, Eastern China, and its tectonic implications. *International Geology Review*. doi:10.1080/00206814.2020.1737840
+- `xi2021a`: Xi, D. P.; Sun, L. X.; Qin, Z. H.; Li, G. B.; Li, G.; Wan, X. Q. (2021). Lithostratigraphic subdivision and correlation of the Cretaceous in China. *Journal of Stratigraphy* 45(3): 375-401. doi:10.19839/j.cnki.dcxzz.2021.0030
+- `chen1983a`: Chen, P. J. (1983). A survey of the non-marine Cretaceous in China. *Cretaceous Research* 4: 123-143.
+- `brusatte2013a`: Brusatte, S. L.; Hone, D. W. E.; Xu, X. (2013). Phylogenetic revision of Chingkankousaurus fragilis, a forgotten tyrannosauroid specimen from the Late Cretaceous of China. In *Tyrannosaurid Paleobiology*. Indiana University Press, Bloomington.
+- `hong1999a`: Hong, J.; Miyata, T. (1999). Strike–slip origin of Cretaceous Mazhan Basin, Tan-Lu Fault Zone, Shandong, east China. *The Island Arc* 8: 80-91.
+- `fang1998a`: Fang, X. S.; Pang, Q. Q.; Cheng, Z. W. (1998). 山东沂沭地区白垩纪地层的新观察 [New Observations of Cretaceous Strata in the Yi-shu Region, Shandong]. *地质论评 [Geological Review]* 44(3): 302-308. doi:10.16509/j.georeview.1998.03.014
+- `liu2003a`: Liu, M. W.; Zhang, Q. Y.; Song, W. Q. (2003). 山东省白垩纪岩石地层序列与火山岩系地层划分 [Division of the Cretaceous lithostratigraphic and volcanic sequences of Shandong]. *地层学杂志 [Journal of Stratigraphy]* 27(3): 247-253.
+- `li1992a`: Li, Q. P.; Zhao, F. J. (1992). 山东下白垩统大盛群的建立及时代对比 [Establishment and age correlation of the Lower Cretaceous Dasheng Group of Shandong]. *山东地质 [Shandong Geology]* 8(2): 13-28.
+
+## Other references
+
+- `dong1992a`: Dong, Z. (1992). Dinosaurian Faunas of China. China Ocean Press, Beijing.
+- `tan1923a`: Tan, H. C. (1923). New research on the Mesozoic and early Tertiary geology in Shantung. *Bulletin of the Geological Survey of China* 5(2): 95-135.
 - `borinder2021a`: Borinder, N. H.; Poropat, S. F.; Campione, N. E.; Wigren, T.; Kear, B. P. (2021). Postcranial osteology of the basally branching hadrosauroid dinosaur Tanius sinensis from the Upper Cretaceous Wangshi Group of Shandong, China. *Journal of Vertebrate Paleontology* 41(1): e1914642. doi:10.1080/02724634.2021.1914642
+- `zhang2019a`: Zhang, J.; Wang, X.; Wang, Q.; Jiang, S.; Cheng, X.; Li, N.; Qiu, R. (2019). A new saurolophine hadrosaurid (Dinosauria: Ornithopoda) from the Upper Cretaceous of Shandong, China. *Anais da Academia Brasileira de Ciências* 91(suppl 2). doi:10.1590/0001-3765201720160920
