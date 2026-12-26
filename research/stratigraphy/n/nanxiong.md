@@ -1,5 +1,18 @@
 # Nanxiong
 
+## Does the registry hold any of the Nanxiong Group's formations?
+
+*2026-12-25*
+
+**Conclusion.** One. Supersedes the clause of the entry on what the Nanxiong takes in, under "*Group rank on the registry entry*", that the registry has no entries for the group's formations: the [Pingling](../p/pingling.md) is the Pingling Formation that Zhao and colleagues (1991) make the top of their Nanxiong Group. It has no `parent`, for the reason given in the Pingling note, and the Nanxiong keeps formation rank because the species cite a formation. Governs nothing new on [Nanxiong](../../../stratigraphy/n/nanxiong.yml).
+
+**Evidence.**
+- zhao1991a, p. 14, English summary: "The Nanxiong Group consists of the Yuanpu and Pingling Formations."
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## How old is the Nanxiong?
 
 *2026-12-25*
@@ -124,9 +137,9 @@
 
 ## References
 
+- `zhao1991a`: Zhao, Z. K.; Ye, J.; Li, H. M.; Zhao, Z. H.; Yan, Z. (1991). Extinction of the dinosaurs across the Cretaceous-Tertiary boundary in Nanxiong Basin, Guangdong Province. *Vertebrata PalAsiatica* 29(1): 1-20.
 - `zhang1984a`: Zhang, X. Q. (1984). On the subdivision and correlation of the Cretaceous system of Sanshui basin of Guangdong. *Experimental Petroleum Geology*: 32-40.
 - `li2010f`: Li, G.; Hirano, H.; Batten, D. J.; Wan, X. Q.; Willems, H.; Zhang, X. Q. (2010). Biostratigraphic significance of spinicaudatans from the Upper Cretaceous Nanxiong Group in Guangdong, South China. *Cretaceous Research* 31: 387-395.
-- `zhao1991a`: Zhao, Z. K.; Ye, J.; Li, H. M.; Zhao, Z. H.; Yan, Z. (1991). Extinction of the dinosaurs across the Cretaceous-Tertiary boundary in Nanxiong Basin, Guangdong Province. *Vertebrata PalAsiatica* 29(1): 1-20.
 - `zhao2017a`: Zhao, Z. K.; Ye, J.; Wang, Q. (2017). 南雄盆地白垩纪-古近纪交界恐龙灭绝和哺乳动物复苏 [Dinosaur extinction and subsequent mammalian recovery during the Cretaceous-Paleogene (K/Pg) transition in the Nanxiong Basin]. *Chinese Science Bulletin* 62: 1869-1881. doi:10.1360/N972016-00886
 - `clyde2010a`: Clyde, W. C.; Ting, S.; Snell, K. E.; Bowen, G. J.; Tong, Y.; Koch, P. L.; Li, Q.; Wang, Y. (2010). New paleomagnetic and stable isotope results from the Nanxiong Basin, China: implications for the K/T boundary and the timing of Paleocene mammalian turnover. *The Journal of Geology* 118(2): 131-143.
 - `buck2004a`: Buck, B. J.; Hanson, A. D.; Hengst, R. A.; Hu, S. (2004). "Tertiary dinosaurs" in the Nanxiong Basin, southern China, are reworked from the Cretaceous. *The Journal of Geology* 112(1): 111-118.
