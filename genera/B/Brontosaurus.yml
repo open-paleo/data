@@ -42,7 +42,8 @@ synonyms:
       (2015) as a synonym of Brontosaurus.
   - name: Eobrontosaurus
     type: junior subjective
-    reason: Erected by Bakker (1998) for material originally referred to Apatosaurus yahnahpin; now generally placed in Brontosaurus yahnahpin.
+    reason: Erected by Bakker (1998) for Apatosaurus yahnahpin. Tschopp and
+      colleagues (2015) treated it as a synonym of Brontosaurus.
 species:
   - name: Brontosaurus excelsus
     etymology: "From Latin 'excelsus' meaning 'mighty'."
@@ -152,6 +153,67 @@ species:
     erected_as: Elosaurus parvus
     erected_in: peterson1902a
     described_in: tschopp2015a
+  - name: Brontosaurus yahnahpin
+    etymology: "From Sioux 'mah-koo yah-nahpin', meaning 'breast necklace', the
+      ceremonial breastplate of hair pipe bone worn by the Lakota Sioux, which the
+      belly ribs of the holotype resembled as they lay in the ground. Only the
+      last half of the word is used."
+    pronunciation:
+      phonetic: wah-NAH-pee
+    status: valid
+    type_species: false
+    period:
+      name:
+        - Late Jurassic
+      stage:
+        - Kimmeridgian
+    location:
+      country: US
+      region: US-WY
+      locality: Bertha Quarry, Como Bluff
+      formation: Morrison
+      part: lower
+    type_specimen:
+      specimen_id: [TATE 001]
+      specimen_type: holotype
+      institution: TATE
+      nickname: Bertha
+      material: Partly articulated skeleton, with cervical, dorsal and caudal
+        vertebrae, dorsal ribs, the left scapula and coracoid, part of the right
+        scapula, both sternal plates, nine pairs of belly ribs identified as
+        gastralia or as ossified sternal ribs, the left humerus, radius, ulna and
+        metacarpals, part of a pubis, a fibula, the left astragalus, and
+        metatarsals and a toe bone of the left foot.
+      completeness: partial
+    size:
+      hip_height_m:
+        min: 4.1
+        max: 4.1
+      length_m:
+        min: 19
+        max: 19
+      weight_kg:
+        min: 14000
+        max: 14000
+    diagnostic_features:
+      - Longest metacarpal at least 0.4 times as long as the radius.
+      - Lower joint surface of the first metatarsal at a right angle to the shaft.
+      - Unique combination of forked neural spines with gently rounded inner
+        surfaces on the anterior dorsal vertebrae; middle and posterior dorsal
+        neural spines that are triangular from the side, about twice as wide at
+        the base as at the tip; a lamina on the front of the anterior caudal
+        neural spines without a thickened front rim; a coracoid with a rounded
+        lower front margin; a radius whose lower end is less than 1.8 times as
+        wide as its midshaft; and a first metatarsal at least as long as the
+        fifth.
+    synonyms:
+      - name: Eobrontosaurus yahnahpin
+        type: reassigned
+        reason: Bakker (1998) erected Eobrontosaurus for Apatosaurus yahnahpin.
+          Tschopp and colleagues (2015) moved the species to Brontosaurus.
+    erected_as: Apatosaurus yahnahpin
+    erected_in: filla1994a
+    described_in: tschopp2015a
 notable_specimens:
   - specimen_id: [UW 15556]
     institution: UWBM
@@ -184,7 +246,7 @@ references:
   - id: jones2026b
     notes: Source of the hip height estimate, and the appearance features.
   - id: bakker1998a
-    notes: Erected Eobrontosaurus for material referred to Apatosaurus yahnahpin.
+    notes: Erects Eobrontosaurus for Apatosaurus yahnahpin.
   - id: peterson1902a
     notes: Names Elosaurus parvus and describes its holotype.
   - id: upchurch2004b
@@ -201,6 +263,23 @@ references:
     notes: Provides the etymology of the genus name.
   - id: molina-pérez2020a
     notes: Provides the etymologies of B. excelsus and B. parvus. Source of the
-      hip height and the lower length and mass estimates of B. parvus.
+      hip height and the lower length and mass estimates of B. parvus, and of
+      the size of B. yahnahpin.
   - id: paul2024a
     notes: Source of the upper length and mass estimates of B. parvus.
+  - id: filla1994a
+    notes: Names Apatosaurus yahnahpin, describes its holotype and is the source
+      of the nickname Bertha.
+  - id: upchurch2004a
+    notes: Takes B. yahnahpin to be probably a synonym of Camarasaurus.
+  - id: taylor2011a
+    notes: Reports, from a personal communication by Ray Wilhite, that the
+      holotype of B. yahnahpin is distinct from Camarasaurus and Apatosaurus.
+  - id: vanderlinden2025a
+    notes: Lists B. yahnahpin among the apatosaurines, and calls its exact
+      position uncertain.
+  - id: foster2003a
+    notes: Places the Bertha Quarry in the eastern part of Como Bluff.
+  - id: tschopp2012b
+    notes: Groups the belly ribs of B. yahnahpin with bones it identifies as
+      sternal ribs.

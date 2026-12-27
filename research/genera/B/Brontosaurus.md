@@ -1,5 +1,90 @@
 # *Brontosaurus*
 
+## Is *Brontosaurus yahnahpin* a valid species?
+
+*2026-12-26*
+
+**Conclusion.** Yes. Tschopp and colleagues (2015) are the first to include the holotype in a phylogenetic analysis. They find it an apatosaurine, distinct as a species but not as a genus, and van der Linden and colleagues (2025) list it as a species of *Brontosaurus*. Governs `status: valid` on [*Brontosaurus yahnahpin*](../../../genera/B/Brontosaurus.yml), and *Eobrontosaurus* under the genus's `synonyms`.
+
+**Evidence.**
+- tschopp2015a, p. 192: "Whereas this is not enough for generic separation, it is sufficient for specific distinction."
+- tschopp2015a, p. 214: "Tate-001 is consistently recovered as apatosaurine diplodocid".
+- vanderlinden2025a, p. 15: "the exact phylogenetic position of *B. yahnahpin* is not certain, but it seems to be unambiguously apatosaurine."
+
+**Ruled out.**
+- *A synonym of* Camarasaurus. Upchurch, Barrett and Dodson (2004, p. 307) call *Eobrontosaurus* "probably a junior subjective synonym", because its shoulder, humerus and neck vertebrae look alike and its neck ribs are long. Taylor and colleagues (2011, p. 92) answer that this "was not based on the identification of any shared apomorphies", and Tschopp and colleagues place the skeleton in Apatosaurinae.
+- *A genus of its own.* Bakker (1998) erected *Eobrontosaurus* on the shoulder and the long neck ribs. Tschopp and colleagues (p. 258) could not confirm the ribs, and find the other two characters in other apatosaurines.
+
+**Open.** Tschopp and colleagues (p. 214) know of no detailed description of the skeleton, and took many of their measurements from photographs.
+
+## Which diagnosis does *Brontosaurus yahnahpin* carry, and does it fit the genus's?
+
+*2026-12-26*
+
+**Conclusion.** The eight characters of Tschopp and colleagues (2015). The paper calls them all autapomorphies, but gives six as unique only among Apatosaurinae, a small group, and those form the combination entry. The length of the metacarpals is unique among Diplodocoidea and the joint of the first metatarsal among Flagellicaudata, so each stands alone. The genus keeps its four characters. The holotype has the deep astragalus, and the papers read don't report whether it has the other three: the long base of the posterior dorsal neural spines, and the hollow and the rounded expansion of the scapula. Governs `diagnostic_features` on [*Brontosaurus yahnahpin*](../../../genera/B/Brontosaurus.yml) and on the genus.
+
+**Evidence.**
+- tschopp2015a, p. 258: "a ratio of the longest metacarpal to radius length of 0.40 or greater (399-1*, unique among Diplodocoidea)".
+- tschopp2015a, p. 258: "the distal articular surface of the metatarsal I being perpendicular to the axis of the shaft (462-1*, unique among Flagellicaudata)".
+- tschopp2015a, Table S55: the left astragalus is 0.90 times as long as it is wide. The genus's character is at least 0.55.
+
+**Ruled out.**
+- *Only the four characters the paper's discussion accepts.* It counts four "ambiguous autapomorphies" as valid (p. 214), and Table S128 marks the triangular neural spines and the rounded coracoid invalid, because another apatosaurine shares them. The paper's formal diagnosis lists all eight. It gives the spines as shared with *Amphicoelias altus* (p. 251), which some of its trees place in Apatosaurinae. In a combination the two need not be unique.
+- *The characters of Filla and Redman (1994) and Bakker (1998).* The later diagnosis replaces them. Of theirs, it keeps only the rounded coracoid.
+
+**Open.** The asterisks mark characters that other specimens don't preserve, so the comparison with *B. excelsus* and *B. parvus* is incomplete.
+
+## Where is the *Brontosaurus yahnahpin* holotype from, and how old is it?
+
+*2026-12-26*
+
+**Conclusion.** The Bertha Quarry at Como Bluff, in the lower part of the Morrison Formation, Kimmeridgian. Governs `location.locality: Bertha Quarry, Como Bluff`, `location.part: lower`, the absence of `location.coordinates`, and `period.stage: [Kimmeridgian]` on [*Brontosaurus yahnahpin*](../../../genera/B/Brontosaurus.yml).
+
+**Evidence.**
+- filla1994a, p. 160: "About fifteen meters below the base of the Brushy Basin Member of the Morrison Formation; very close to the level of Marsh Quarry 13".
+- filla1994a, p. 160: "Exact location is kept secret because of the danger of vandalism".
+- tschopp2015a, p. 258: "Bertha Quarry, Como Bluff, Albany County, Wyoming. Lower Morrison Formation, Kimmeridgian."
+
+**Ruled out.**
+- *Tithonian.* Tschopp and colleagues' Table 2 (p. 7) gives "Kimmeridgian/Tithonian; low in Morrison Form." Their account of the species gives the Kimmeridgian alone, and a table counts only where the text doesn't contradict it.
+- *41.89° N, 105.98° W.* The Paleobiology Database gives this position. Filla and Redman withhold the site, and no paper read prints a coordinate.
+
+**Open.** Maidment (2024, p. 6) reports the species from two time slices, B3 and C6, and doesn't identify the specimens.
+
+## Which bones make up the *Brontosaurus yahnahpin* holotype?
+
+*2026-12-26*
+
+**Conclusion.** Those Filla and Redman (1994) list, from a quarry still being dug, with the tail, hand, hindlimb and foot bones that Tschopp and colleagues (2015) measure. The belly ribs are recorded under both identifications. Governs `type_specimen.material` on [*Brontosaurus yahnahpin*](../../../genera/B/Brontosaurus.yml).
+
+**Evidence.**
+- filla1994a, p. 159: "left scapula-coracoid, left humerus, left radius and ulna, partial right scapula, 10 ribs (six removed), 7 partial dorsal vertebrae, 3 cervical vertebrae, one partial pubis, left and right sternal plates, and 9 pairs of gastralia."
+- tschopp2015a, Tables S38, S39, S47, S54, S55, S56 and S58: measurements of anterior and middle caudal vertebrae, the metacarpals, the fibula, the astragalus, metatarsals I and V and a phalanx of the fourth toe.
+- tschopp2012b, p. 323: sternal ribs are reported "maybe from the holotype of Eobrontosaurus yahnahpin".
+- tschopp2012b, pp. 326-327, Table 2: "Tate 001" is listed under the paper's morphotypes C and E, first identified as "gastralia".
+- tschopp2012b, p. 335, Fig. 12: "SR, sternal ribs (morphotypes C and E)".
+
+**Ruled out.**
+- *Gastralia alone.* Tschopp and Mateus (2012) group the bones with those they identify as sternal ribs, but allow that the shortest may be intercostal elements (p. 334), and call the origin of these bones "hotly debated" (p. 323).
+- *PALEON 001.* Mannion and colleagues (2011) print this number for a specimen of *Eobrontosaurus*. The naming paper and every other paper read that numbers the holotype print Tate 001.
+
+**Open.** Claessens (2004), who questioned gastralia in sauropods, was not read.
+
+## What does the name *yahnahpin* mean, and how is it said?
+
+*2026-12-26*
+
+**Conclusion.** It is the last half of the Sioux name for a breastplate, "mah-koo yah-nahpin", and is said `wah-NAH-pee`. Filla and Redman (1994) state both. Governs `etymology` and `pronunciation.phonetic` on [*Brontosaurus yahnahpin*](../../../genera/B/Brontosaurus.yml).
+
+**Evidence.**
+- filla1994a, p. 161: "In the Sioux language, the breast plate is called mah-koo yah-nahpin, which literally means "breast necklace"."
+- filla1994a, p. 159: "pronounced wah-nah'-pee".
+
+**Ruled out.**
+- *`yah-NAH-pin`.* This follows the spelling, but a pronunciation stated in the naming paper decides the syllables. The "w" and the missing "n" are in the print, not an error of the copy.
+
+**Open.** The paper doesn't explain why the pronunciation differs from the spelling.
+
 ## Is *Brontosaurus parvus* a valid species?
 
 *2026-12-26*
@@ -127,6 +212,8 @@
 
 - `tschopp2015a`: Tschopp, E.; Mateus, O.; Benson, R. B. J. (2015). A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (Dinosauria, Sauropoda). *PeerJ* 3: e857. doi:10.7717/peerj.857
 - `vanderlinden2025a`: van der Linden, T. T. P.; Taylor, M. P.; Campbell, A.; Curtice, B. D.; Dederichs, R.; Lerzo, L. N.; Whitlock, J. A.; Woodruff, D. C.; Tschopp, E. (2025). Introduction to Diplodocoidea. *Palaeontologia Electronica* 28(2): a27. doi:10.26879/1506
+- `filla1994a`: Filla, B. J.; Redman, P. D. (1994). Apatosaurus yahnahpin: a preliminary description of a new species of diplodocid dinosaur from the Late Jurassic Morrison Formation of southern Wyoming, the first sauropod dinosaur found with a complete set of "belly ribs". In *The Dinosaurs of Wyoming*, pp. 159-178. Wyoming Geological Association.
+- `tschopp2012b`: Tschopp, E.; Mateus, O. (2012). Clavicles, interclavicles, gastralia, and sternal ribs in sauropod dinosaurs: new reports from Diplodocidae and their morphological, functional and evolutionary implications. *Journal of Anatomy* 222(3): 321-340. doi:10.1111/joa.12012
 - `mcintosh1981a`: McIntosh, J. S. (1981). Annotated catalogue of the dinosaurs (Reptilia, Archosauria) in the collections of Carnegie Museum of Natural History. *Bulletin of Carnegie Museum of Natural History* 18: 1-67. doi:10.5962/p.228597
 - `carpenter1994b`: Carpenter, K.; McIntosh, J. S. (1994). Upper Jurassic sauropod babies from the Morrison Formation. In *Dinosaur Eggs and Babies*, pp. 265-278. Cambridge University Press, Cambridge.
 - `foster2003a`: Foster, J. R. (2003). Paleoecological analysis of the vertebrate fauna of the Morrison Formation (Upper Jurassic), Rocky Mountain region, U.S.A. *New Mexico Museum of Natural History and Science Bulletin* 23: 1-95.
@@ -137,6 +224,11 @@
 
 ## Other references
 
+- `taylor2011a`: Taylor, M. P.; Wedel, M. J.; Cifelli, R. L. (2011). A New Sauropod Dinosaur from the Lower Cretaceous Cedar Mountain Formation, Utah, USA. *Acta Palaeontologica Polonica* 56(1): 75-98. doi:10.4202/app.2010.0073
+- `bakker1998a`: Bakker, R. T. (1998). Dinosaur mid-life crisis: the Jurassic-Cretaceous transition in Wyoming and Colorado. *New Mexico Museum of Natural History and Science Bulletin* 14: 67-77.
+- `mannion2011a`: Mannion, P. D.; Upchurch, P.; Mateus, O.; Barnes, R. N.; Jones, M. E. H. (2011). New information on the anatomy and systematic position of Dinheirosaurus lourinhanensis (Sauropoda: Diplodocoidea) from the Late Jurassic of Portugal, with a review of European diplodocoids. *Journal of Systematic Palaeontology* 10(3): 521-551. doi:10.1080/14772019.2011.595432
+- `maidment2024a`: Maidment, S. C. R. (2024). Diversity through time and space in the Upper Jurassic Morrison Formation, western U.S.A. *Journal of Vertebrate Paleontology* 43(5): e2326027. doi:10.1080/02724634.2024.2326027
+- `claessens2004a`: Claessens, L. P. A. M. (2004). Dinosaur gastralia; origin, morphology, and function. *Journal of Vertebrate Paleontology* 24(1): 89-106. doi:10.1671/a1116-8
 - `mocho2023a`: Mocho, P.; Escaso, F.; Gasulla, J. M.; Galobart, À.; Poza, B.; Santos-Cubedo, A.; Sanz, J. L.; Ortega, F. (2023). New sauropod dinosaur from the Lower Cretaceous of Morella (Spain) provides new insights on the evolutionary history of Iberian somphospondylan titanosauriforms. *Zoological Journal of the Linnean Society* 201(1): 214-268. doi:10.1093/zoolinnean/zlad124
 - `mcintosh1990a`: McIntosh, J. S. (1990). Sauropoda. In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 345-401. University of California Press, Berkeley.
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
