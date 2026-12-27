@@ -1,9 +1,9 @@
 {
   "_metadata": {
     "attribution": "Open Paleo contributors",
-    "built_at": "2026-12-27T05:01:18.570Z",
+    "built_at": "2026-12-27T05:02:49.284Z",
     "clade_count": 187,
-    "commit": "5aad4496ec9a087ba214e190f8938151badf8991",
+    "commit": "d98b66d23b2e73eebf7e8fdd6e603cb30541bdb9",
     "genus_count": 1438,
     "license": "CC-BY-4.0",
     "paleogeography": {
@@ -12,7 +12,7 @@
       "license": "CC-BY-3.0-AU"
     },
     "schema_version": "0.4.11",
-    "version": "2026.12.27"
+    "version": "2026.12.27.2"
   },
   "timescale": {
     "chart": "ICS International Chronostratigraphic Chart v2024/12",
@@ -36073,7 +36073,7 @@
       ],
       "authors": "Marsh, O. C.",
       "described": 1877,
-      "description": "Apatosaurus (meaning \"deceptive lizard\") is a genus of apatosaurine sauropod dinosaur named by Marsh in 1877. It lived during the Kimmeridgian to Tithonian stages of the Late Jurassic in what is now the United States, in the Morrison Formation. It contains 2 species, of which Apatosaurus ajax is the type species. It was described from a nearly complete skeleton in excellent preservation. Tschopp and colleagues redescribed it in 2015. Apatosaurus grandis, first named in Apatosaurus, is now Camarasaurus grandis. Apatosaurus was a quadrupedal herbivore estimated at 21 to 23 meters long."
+      "description": "Apatosaurus (meaning \"deceptive lizard\") is a genus of apatosaurine sauropod dinosaur named by Marsh in 1877. It lived during the Kimmeridgian to Tithonian stages of the Late Jurassic in what is now the United States, in the Morrison Formation. It contains 2 species, of which Apatosaurus ajax is the type species. It was described from a nearly complete skeleton in excellent preservation. Tschopp and colleagues redescribed it in 2015. Species first named in Apatosaurus that now belong to other genera include Brontosaurus yahnahpin and Camarasaurus grandis. Apatosaurus was a quadrupedal herbivore estimated at 21 to 23 meters long."
     },
     "Appalachiosaurus": {
       "genus": "Appalachiosaurus",
@@ -57816,7 +57816,7 @@
         {
           "name": "Eobrontosaurus",
           "type": "junior subjective",
-          "reason": "Erected by Bakker (1998) for material originally referred to Apatosaurus yahnahpin; now generally placed in Brontosaurus yahnahpin."
+          "reason": "Erected by Bakker (1998) for Apatosaurus yahnahpin. Tschopp and colleagues (2015) treated it as a synonym of Brontosaurus."
         }
       ],
       "species": [
@@ -57964,6 +57964,85 @@
           "described_in": "tschopp2015a",
           "authors": "Peterson, O. A.; Gilmore, C. W.",
           "described": 1902
+        },
+        {
+          "name": "Brontosaurus yahnahpin",
+          "etymology": "From Sioux 'mah-koo yah-nahpin', meaning 'breast necklace', the ceremonial breastplate of hair pipe bone worn by the Lakota Sioux, which the belly ribs of the holotype resembled as they lay in the ground. Only the last half of the word is used.",
+          "pronunciation": {
+            "phonetic": "wah-NAH-pee"
+          },
+          "status": "valid",
+          "type_species": false,
+          "period": {
+            "name": [
+              "Late Jurassic"
+            ],
+            "stage": [
+              "Kimmeridgian"
+            ],
+            "from_ma": 154.8,
+            "to_ma": 149.2
+          },
+          "location": {
+            "country": "US",
+            "region": "Wyoming",
+            "locality": "Bertha Quarry, Como Bluff",
+            "formation": "Morrison",
+            "part": "lower",
+            "region_code": "US-WY",
+            "part_of": "formation",
+            "paleocoordinates": {
+              "latitude": 30.0041,
+              "longitude": -40.9287,
+              "latitude_present": 42.9998,
+              "longitude_present": -107.5523,
+              "age_ma": 152,
+              "model": "GOLONKA",
+              "model_plate_id": 101,
+              "approximate": true
+            }
+          },
+          "type_specimen": {
+            "specimen_id": [
+              "TATE 001"
+            ],
+            "specimen_type": "holotype",
+            "institution": "Tate Geological Museum, Casper College",
+            "nickname": "Bertha",
+            "material": "Partly articulated skeleton, with cervical, dorsal and caudal vertebrae, dorsal ribs, the left scapula and coracoid, part of the right scapula, both sternal plates, nine pairs of belly ribs identified as gastralia or as ossified sternal ribs, the left humerus, radius, ulna and metacarpals, part of a pubis, a fibula, the left astragalus, and metatarsals and a toe bone of the left foot.",
+            "completeness": "partial"
+          },
+          "size": {
+            "hip_height_m": {
+              "min": 4.1,
+              "max": 4.1
+            },
+            "length_m": {
+              "min": 19,
+              "max": 19
+            },
+            "weight_kg": {
+              "min": 14000,
+              "max": 14000
+            }
+          },
+          "diagnostic_features": [
+            "Longest metacarpal at least 0.4 times as long as the radius.",
+            "Lower joint surface of the first metatarsal at a right angle to the shaft.",
+            "Unique combination of forked neural spines with gently rounded inner surfaces on the anterior dorsal vertebrae; middle and posterior dorsal neural spines that are triangular from the side, about twice as wide at the base as at the tip; a lamina on the front of the anterior caudal neural spines without a thickened front rim; a coracoid with a rounded lower front margin; a radius whose lower end is less than 1.8 times as wide as its midshaft; and a first metatarsal at least as long as the fifth."
+          ],
+          "synonyms": [
+            {
+              "name": "Eobrontosaurus yahnahpin",
+              "type": "reassigned",
+              "reason": "Bakker (1998) erected Eobrontosaurus for Apatosaurus yahnahpin. Tschopp and colleagues (2015) moved the species to Brontosaurus."
+            }
+          ],
+          "erected_as": "Apatosaurus yahnahpin",
+          "erected_in": "filla1994a",
+          "described_in": "tschopp2015a",
+          "authors": "Filla, B. J.; Redman, P. D.",
+          "described": 1994
         }
       ],
       "notable_specimens": [
@@ -58059,7 +58138,7 @@
           "publisher": "New Mexico Museum of Natural History and Science",
           "volume": "14",
           "pages": "67-77",
-          "notes": "Erected Eobrontosaurus for material referred to Apatosaurus yahnahpin."
+          "notes": "Erects Eobrontosaurus for Apatosaurus yahnahpin."
         },
         {
           "id": "peterson1902a",
@@ -58136,7 +58215,7 @@
           "title": "Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs",
           "publisher": "Princeton University Press",
           "isbn": "978-0-691-19069-3",
-          "notes": "Provides the etymologies of B. excelsus and B. parvus. Source of the hip height and the lower length and mass estimates of B. parvus."
+          "notes": "Provides the etymologies of B. excelsus and B. parvus. Source of the hip height and the lower length and mass estimates of B. parvus, and of the size of B. yahnahpin."
         },
         {
           "id": "paul2024a",
@@ -58145,6 +58224,79 @@
           "title": "The Princeton Field Guide to Dinosaurs (3rd ed.)",
           "publisher": "Princeton University Press",
           "notes": "Source of the upper length and mass estimates of B. parvus."
+        },
+        {
+          "id": "filla1994a",
+          "authors": "Filla, B. J.; Redman, P. D.",
+          "year": 1994,
+          "title": "Apatosaurus yahnahpin: a preliminary description of a new species of diplodocid dinosaur from the Late Jurassic Morrison Formation of southern Wyoming, the first sauropod dinosaur found with a complete set of \"belly ribs\"",
+          "book": "The Dinosaurs of Wyoming",
+          "publisher": "Wyoming Geological Association",
+          "pages": "159-178",
+          "notes": "Names Apatosaurus yahnahpin, describes its holotype and is the source of the nickname Bertha."
+        },
+        {
+          "id": "upchurch2004a",
+          "authors": "Upchurch, P.; Barrett, P. M.; Dodson, P.",
+          "year": 2004,
+          "title": "Sauropoda",
+          "book": "The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)",
+          "publisher": "University of California Press, Berkeley",
+          "pages": "259-322",
+          "notes": "Takes B. yahnahpin to be probably a synonym of Camarasaurus."
+        },
+        {
+          "id": "taylor2011a",
+          "authors": "Taylor, M. P.; Wedel, M. J.; Cifelli, R. L.",
+          "year": 2011,
+          "title": "A New Sauropod Dinosaur from the Lower Cretaceous Cedar Mountain Formation, Utah, USA",
+          "journal": "Acta Palaeontologica Polonica",
+          "publisher": "Polska Akademia Nauk Instytut Paleobiologii (Institute of Paleobiology, Polish Academy of Sciences)",
+          "volume": "56",
+          "issue": "1",
+          "pages": "75-98",
+          "doi": "10.4202/app.2010.0073",
+          "notes": "Reports, from a personal communication by Ray Wilhite, that the holotype of B. yahnahpin is distinct from Camarasaurus and Apatosaurus."
+        },
+        {
+          "id": "vanderlinden2025a",
+          "authors": "van der Linden, T. T. P.; Taylor, M. P.; Campbell, A.; Curtice, B. D.; Dederichs, R.; Lerzo, L. N.; Whitlock, J. A.; Woodruff, D. C.; Tschopp, E.",
+          "year": 2025,
+          "title": "Introduction to Diplodocoidea",
+          "journal": "Palaeontologia Electronica",
+          "volume": "28",
+          "issue": "2",
+          "pages": "a27",
+          "doi": "10.26879/1506",
+          "notes": "Lists B. yahnahpin among the apatosaurines, and calls its exact position uncertain."
+        },
+        {
+          "id": "foster2003a",
+          "authors": "Foster, J. R.",
+          "year": 2003,
+          "title": "Paleoecological analysis of the vertebrate fauna of the Morrison Formation (Upper Jurassic), Rocky Mountain region, U.S.A.",
+          "journal": "New Mexico Museum of Natural History and Science Bulletin",
+          "publisher": "New Mexico Museum of Natural History and Science",
+          "volume": "23",
+          "pages": "1-95",
+          "notes": "Places the Bertha Quarry in the eastern part of Como Bluff."
+        },
+        {
+          "id": "tschopp2012b",
+          "authors": "Tschopp, E.; Mateus, O.",
+          "year": 2012,
+          "title": "Clavicles, interclavicles, gastralia, and sternal ribs in sauropod dinosaurs: new reports from Diplodocidae and their morphological, functional and evolutionary implications",
+          "journal": "Journal of Anatomy",
+          "volume": "222",
+          "issue": "3",
+          "pages": "321-340",
+          "doi": "10.1111/joa.12012",
+          "also_cited_as": [
+            {
+              "year": 2013
+            }
+          ],
+          "notes": "Groups the belly ribs of B. yahnahpin with bones it identifies as sternal ribs."
         }
       ],
       "taxonomy": [
@@ -58175,7 +58327,7 @@
       ],
       "authors": "Marsh, O. C.",
       "described": 1879,
-      "description": "Brontosaurus (meaning \"thunder lizard\") is a genus of apatosaurine sauropod dinosaur named by Marsh in 1879. It lived during the Kimmeridgian to Tithonian stages of the Late Jurassic in what is now the United States, in the Morrison Formation. It contains 2 species, of which Brontosaurus excelsus is the type species. It was described from partial remains including sacrum, ilium, lumbar vertebrae, and caudal vertebrae. Tschopp and colleagues redescribed it in 2015. Brontosaurus was a quadrupedal herbivore estimated at 19 to 23 meters long. Aspects of its classification are disputed."
+      "description": "Brontosaurus (meaning \"thunder lizard\") is a genus of apatosaurine sauropod dinosaur named by Marsh in 1879. It lived during the Kimmeridgian to Tithonian stages of the Late Jurassic in what is now the United States, in the Morrison Formation. It contains 3 species, of which Brontosaurus excelsus is the type species. It was described from partial remains including sacrum, ilium, lumbar vertebrae, and caudal vertebrae. Tschopp and colleagues redescribed it in 2015. Brontosaurus was a quadrupedal herbivore estimated at 19 to 23 meters long. Aspects of its classification are disputed."
     },
     "Brontotholus": {
       "genus": "Brontotholus",
