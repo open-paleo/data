@@ -189,6 +189,7 @@ A limit is the oldest or the youngest age that a unit can have. It isn't the age
   - The exception is a source that places the boundary between two epochs inside the unit, as with the end of the Cretaceous within the Scollard Formation. The beds just above that boundary belong to the first stage of the later epoch, so we record that stage.
   - A span alone ("late Campanian to Paleocene") isn't enough, because the unit may have a gap at the boundary.
   - Example: the top formation of the [Yezo](../research/stratigraphy/y/yezo.md) Group reaches the Paleocene, but no source places the end of the Cretaceous inside it, so the group's stages stop at the Maastrichtian.
+  - Example: the [Prince Creek](../research/stratigraphy/p/prince-creek.md) is given as "Campanian to Paleocene", and coal beds near its top are dated early Paleocene from pollen. Neither names a stage, so they give the Paleocene alone. Its Danian comes from a drill core, where the end of the Cretaceous was found inside sands that a later paper places in the formation.
 - **A stage boundary inside the unit.** A source that places a stage boundary inside the unit gives both of the stages it names.
   - Where the source names only the stage on one side ("the base of the Aptian passes through the unit"), record the older stage as well. The unit reaches below the boundary, and the source doesn't state how far.
   - Don't treat that older stage as the unit's oldest. If another source dates the unit older still, keep those stages too.
