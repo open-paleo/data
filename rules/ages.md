@@ -287,6 +287,7 @@ A limit is the oldest or the youngest age that a unit can have. It isn't the age
 - The same test applies where a source names an epoch that doesn't contain the epochs of the unit's stages. Don't resolve the conflict by choosing a side.
 - Where a limit rules out a stage that another source gives, record the disagreement as a `dispute`, unless step 6 removes the stage.
 - A relayed age or a relayed limit makes no `dispute` until you've read the original. Mention it in the research entry.
+  - Example: Averianov and colleagues (2021) write that the [Murtoi](../research/stratigraphy/m/murtoi.md) "has traditionally been dated as Berriasian–Hauterivian". That made no `dispute` with the Barremian–Aptian from its vertebrates until we read Skoblo and Lyamina (2001), who give the formation that age.
 - **Writing the `dispute` summary.** Open by naming the limit that is disputed and its age: "The older, Santonian, limit is disputed", not "The older limit is contested".
   - Give what each named paper states. Don't write that no paper rejects, dates or supports something ("no later paper rejects either"), because we may not have the paper that does.
   - In a research entry, limit a statement like that to the papers read: "neither is rejected in the papers read".
