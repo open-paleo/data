@@ -120,6 +120,6 @@ End it with the co-author line the session's commit instructions give. **Hard st
 ## Failure handling
 
 - **Bootstrap fails** (network down, PBDB unavailable): retry once, then show the error. Don't go on to Step 3.
-- **A reader fails**: `corpus extract run` reports it in its JSON. Show the error and ask whether to run it again.
+- **A reader fails**: `corpus extract run` reports it in its JSON. Show the error and ask whether to run it again. A paper refused for damaged table pages isn't run again as it stands: ask the user whether to have it repaired first or read as it is.
 - **Validation fails after promote**: revert with `git restore genera/<Letter>/<Genus>.yml`, show the errors, and ask how to proceed.
 - **Push rejected**: rebase on `origin/main`, validate and push again. If the rebase conflicts, stop and ask.

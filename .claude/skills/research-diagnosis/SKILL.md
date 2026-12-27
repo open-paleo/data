@@ -57,7 +57,7 @@ The coordinator can't ask the user anything. Where a step leaves something open 
    bash .claude/skills/research-diagnosis/read-batch.sh <run-folder> tail
    ```
 
-   Check that the readings started. The script prints one line for each genus and fails when any of them failed: 4 means that some papers failed, 1 that nothing was stored, and 3 that the usage limit refused a call. On 3, stop and return the reset time.
+   Check that the readings started. The script prints one line for each genus and fails when any of them failed: 4 means that some papers failed, 1 that nothing was stored, and 3 that the usage limit refused a call. On 3, stop and return the reset time. A paper with damaged table pages that nobody has repaired is refused, and its error names the pages, the repair command and the cost. Don't work around it. List each refused paper with its pages for the user, and ask whether to have the corpus session repair it first or to read it as it is. For a paper the user says to read as it is, run it alone with `--key K --ignore-damaged-tables`. Never pass that flag with `--keys-file`, where it covers every paper on the list. Carry on with the papers that were read.
 5. **Follow what the readings show.**
    - Read again at full depth every tail paper that prints a diagnosis, or that changes or rejects a character.
    - Read a paper that a statement cites for rejecting or emending a character. Run its reference entry through `corpus lookup --reference`.

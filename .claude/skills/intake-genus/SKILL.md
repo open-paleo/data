@@ -138,6 +138,6 @@ Never rename files in the corpus. The corpus session renames them when it picks 
 ## Failure handling
 
 - **Bootstrap fails** (network down, PBDB unavailable): retry once, then show the error. Don't go on to Step 3.
-- **A reader fails**: `corpus extract run` reports it in its JSON. Show the error and ask whether to run it again.
+- **A reader fails**: `corpus extract run` reports it in its JSON. Show the error and ask whether to run it again. A paper refused for damaged table pages isn't run again as it stands: ask the user whether to have it repaired first or read as it is.
 - **Validation fails after promote**: leave the file in place, show the errors, and ask whether to fix in place or revert (`git restore` and `rm` of the new files).
 - **Push rejected**: rebase on `origin/main`, validate and push again. If the rebase conflicts, stop and ask.
