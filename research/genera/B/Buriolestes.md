@@ -1,5 +1,27 @@
 # *Buriolestes*
 
+## Which diagnosis does *Buriolestes* carry? (revisited)
+
+*2026-12-27*
+
+Supersedes the entry of 2026-12-25 on the diagnosis.
+
+**Conclusion.** The diagnosis of Cabreira and colleagues (2016), now with the full differential diagnosis of its supplement, and the nine characters of Müller and colleagues (2018). The projection of the tibia is still the only autapomorphy. The supplement lists 16 characters and calls none of them unique. Fourteen join the combination, two of them merged with a character of the 2018 list: the large skull and the serrated teeth. Governs `diagnostic_features` on [*Buriolestes*](../../../genera/B/Buriolestes.yml).
+
+**Evidence.**
+- cabreira2016a, p. 3091: "a full differential diagnosis is provided in the Supplemental Experimental Procedures".
+- cabreira2016a, Supplemental Experimental Procedures, p. 5: "differs from post-Carnian members of the group for the presence of a straight ventral margin of the acetabulum".
+- müller2018b, p. 52: "they reveal a unique combination of features among coeval sauropodomorph taxa".
+
+**Ruled out.**
+- *The inclined tip of the lower jaw and the long deltopectoral crest.* The supplement gives them as signs that the animal is a sauropodomorph, so the whole group shares them.
+- *The supplement's list in place of the 2018 one.* The 2018 list is the later of the two and covers both known skeletons, while the supplement rests on the holotype.
+- *The seven changes in the supplement's apomorphy list.* They come from its phylogenetic analysis and change with the tree.
+- *Dropping the projection of the tibia.* Novas and colleagues (2021, p. 24) write that most of a group of unusual traits, this one among them, are primitive, but not which ones.
+- *Dropping the gap between the teeth.* Cabreira and colleagues find none, but Müller and colleagues report it in both specimens.
+
+**Open.** Whether the crest and the swelling on the fibula are one feature under two descriptions. Moro and colleagues (2023), on a third specimen, was not read.
+
 ## Which diagnosis does *Buriolestes* carry?
 
 *2026-12-25*
@@ -37,4 +59,5 @@
 
 ## Other references
 
+- `moro2023a`: Moro, D.; Damke, L. V. S.; Müller, R. T.; Kerber, L.; Pretto, F. A. (2023). An unusually robust specimen attributed to Buriolestes schultzi (Dinosauria: Sauropodomorpha) from the Late Triassic of southern Brazil. *The Anatomical Record* 307(4): 1025-1059. doi:10.1002/ar.25319
 - `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 1-45. doi:10.1016/j.jsames.2021.103341

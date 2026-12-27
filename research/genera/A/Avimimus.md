@@ -1,5 +1,20 @@
 # *Avimimus*
 
+## Does the bonebed at Iren Dabasu change the diagnosis of *Avimimus*?
+
+*2026-12-27*
+
+**Conclusion.** No. Funston and colleagues (2019) identify the animals only as avimimids and give no diagnosis, so their bones aren't evidence for a character of *Avimimus*. Governs `diagnostic_features` on [*Avimimus*](../../../genera/A/Avimimus.yml), which stays as it was.
+
+**Evidence.**
+- funston2019b, p. 3: "Gen. et sp. indet."
+- funston2019b, p. 17: "too incomplete to confidently erect a new taxon".
+
+**Ruled out.**
+- *Limiting the fused ankle and foot to grown animals.* The paper finds both fusions incomplete in young avimimids (pp. 8 and 9). The diagnosis of Funston and colleagues (2018) gives them without an age, and the young bones aren't identified as *Avimimus*.
+
+**Open.** Averianov and Lopatin (2022), on an avimimid from central Asia, was not read. It could report the fused fibula in another animal.
+
 ## Which characters diagnose *Avimimus* and its species?
 
 *2026-12-24*
@@ -21,12 +36,14 @@
 
 ## References
 
+- `funston2019b`: Funston, G. F.; Currie, P. J.; Ryan, M. J.; Dong, Z. M. (2019). Birdlike growth and mixed-age flocks in avimimids (Theropoda, Oviraptorosauria). *Scientific Reports* 9(1): 18816. doi:10.1038/s41598-019-55038-5
 - `funston2018a`: Funston, G. F.; Mendonca, S. E.; Currie, P. J.; Barsbold, R. (2018). Oviraptorosaur anatomy, diversity and ecology in the Nemegt Basin. *Palaeogeography, Palaeoclimatology, Palaeoecology* 494: 101-120. doi:10.1016/j.palaeo.2017.10.023
 - `hao2024a`: Hao, M.; Li, Z.; Wang, Z.; Wang, S.; Ma, F.; Qinggele; King, J. L.; Pei, R.; Zhao, Q.; Xu, X. (2024). A new oviraptorosaur from the Lower Cretaceous Miaogou Formation of western Inner Mongolia, China. *Cretaceous Research* 167: 106023. doi:10.1016/j.cretres.2024.106023
 - `arbour2014b`: Arbour, V. M.; Currie, P. J.; Badamgarav, D. (2014). The ankylosaurid dinosaurs of the Upper Cretaceous Baruungoyot and Nemegt formations of Mongolia. *Zoological Journal of the Linnean Society* 172(3): 631-652. doi:10.1111/zoj.12185
 
 ## Other references
 
+- `averianov2022e`: Averianov, A. O.; Lopatin, A. V. (2022). First discovery of theropod dinosaurs of the family Avimimidae in the Late Cretaceous of Central Asia. *Doklady Earth Sciences* 506(2): 775-777. doi:10.1134/s1028334x22700210
 - `kurzanov1981a`: Kurzanov, S. M. (1981). O neobuchnykh teropodakh iz verkhnego mela MNR [An unusual theropod from the Upper Cretaceous of Mongolia]. *Fossil Reptiles of Mongolia. Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya, Trudy [The Joint Soviet-Mongolian Paleontological Expedition, Transactions]* 24: 39-50.
 - `csiki2010b`: Csiki, Z.; Vremir, M.; Brusatte, S. L.; Norell, M. A. (2010). An aberrant island-dwelling theropod dinosaur from the Late Cretaceous of Romania. *Proceedings of the National Academy of Sciences* 107(35): 15357-15361. doi:10.1073/pnas.1006970107
 - `słowiak2024a`: Słowiak, J.; Brusatte, S. L.; Szczygielski, T. (2024). Reassessment of the enigmatic Late Cretaceous theropod dinosaur, Bagaraatan ostromi. *Zoological Journal of the Linnean Society* 202(3). doi:10.1093/zoolinnean/zlad169
