@@ -9,25 +9,17 @@ dispute:
 pronunciation:
   phonetic: BRON-to-SOR-us
   ipa: /ˌbrɒntəˈsɔːrəs/
-etymology: "From Greek bronte (βροντή) meaning 'thunder' and Greek sauros (σαῦρος) meaning 'lizard'. Full meaning: 'thunder lizard'."
+etymology: "From Greek, meaning 'thunder lizard'."
 diet: herbivore
 locomotion: quadrupedal
 paleoenvironment:
   - fluvial
   - lacustrine
 diagnostic_features:
-  - Unique combination of forked neural spines without a tubercle between their
-    branches on the posterior cervical and anterior dorsal vertebrae; posterior
-    dorsal neural spines whose base is longer than it is wide; middle dorsal
-    ribs whose tuberculum continues the straight line of the shaft; middle and
-    posterior caudal neural spines whose tops end about straight above the
-    postzygapophyses; a scapula that is hollowed out behind the acromial ridge,
-    with a rounded expansion near the far end of its acromial edge; an ilium
-    whose blade is at least 0.4 times as tall above the pubic peduncle as it is
-    long, with its highest point in front of the base of that peduncle; a large
-    nutrient foramen on the front of the femur, at the middle of the shaft; and
-    an astragalus that is at least 0.55 times as long as it is wide and has no
-    shelf under the lower end of the fibula.
+  - Unique combination of posterior dorsal neural spines whose base is longer
+    than it is wide; a scapula that is hollowed out behind the acromial ridge,
+    with a rounded expansion near the far end of its acromial edge; and an
+    astragalus that is at least 0.55 times as long as it is wide.
 appearance:
   features:
     - dorsal sail
@@ -45,13 +37,15 @@ identifiers:
 synonyms:
   - name: Elosaurus
     type: junior subjective
-    reason: Originally described as Elosaurus parvus by Peterson and Gilmore (1902); reassigned to Apatosaurus in 1994 and ultimately to Brontosaurus parvus by Tschopp and colleagues (2015).
+    reason: Erected by Peterson and Gilmore (1902) for Elosaurus parvus. McIntosh
+      (1981) treated it as a synonym of Apatosaurus, and Tschopp and colleagues
+      (2015) as a synonym of Brontosaurus.
   - name: Eobrontosaurus
     type: junior subjective
     reason: Erected by Bakker (1998) for material originally referred to Apatosaurus yahnahpin; now generally placed in Brontosaurus yahnahpin.
 species:
   - name: Brontosaurus excelsus
-    etymology: "From Latin 'excelsus' meaning 'lofty' or 'elevated', likely referring to the great stature of the animal."
+    etymology: "From Latin 'excelsus' meaning 'mighty'."
     pronunciation:
       phonetic: ek-SEL-sus
     status: valid
@@ -85,17 +79,96 @@ species:
       weight_kg:
         min: 14000
         max: 20000
+    diagnostic_features:
+      - Unique combination of forked neural spines without a tubercle between
+        their branches on the posterior cervical and anterior dorsal vertebrae;
+        middle dorsal ribs whose tuberculum continues the straight line of the
+        shaft; middle and posterior caudal neural spines whose tops end about
+        straight above the postzygapophyses; an ilium whose blade is at least
+        0.4 times as tall above the pubic peduncle as it is long, with its
+        highest point in front of the base of that peduncle; a large nutrient
+        foramen on the front of the femur, at the middle of the shaft; and an
+        astragalus with no shelf under the lower end of the fibula.
     erected_in: marsh1879a
+    described_in: tschopp2015a
+  - name: Brontosaurus parvus
+    etymology: "From Latin 'parvus' meaning 'small'."
+    pronunciation:
+      phonetic: PAR-vus
+    status: valid
+    type_species: false
+    period:
+      name:
+        - Late Jurassic
+      stage:
+        - Kimmeridgian
+    location:
+      country: US
+      region: US-WY
+      locality: Sheep Creek, Quarry E
+      formation: Morrison
+      part: middle
+    type_specimen:
+      specimen_id: [CM 566]
+      specimen_type: holotype
+      institution: CM
+      material: Partial skeleton of a small juvenile, with incomplete neural arches
+        of a cervical and a dorsosacral vertebra, one sacral centrum, three
+        incomplete right dorsal ribs, the right scapula, both humeri, the right
+        ulna, the upper end of the left pubis, the right femur and the left
+        fibula.
+      completeness: partial
+    size:
+      hip_height_m:
+        min: 4.1
+        max: 4.1
+      length_m:
+        min: 19
+        max: 22
+      weight_kg:
+        min: 14000
+        max: 15000
+    diagnostic_features:
+      - Greatly reduced spinoprezygapophyseal laminae on the posterior dorsal
+        vertebrae.
+      - Unique combination of undivided cervical neural spines that widen to the
+        sides toward their tops; a neural spine on the axis that ends in front
+        of the facets of the postzygapophyses; an extra lamina on the side of
+        the posterior cervical vertebrae, joining the postzygodiapophyseal and
+        spinoprezygapophyseal laminae; a narrow, V-shaped base to the notch in
+        the forked neural spines of the anterior dorsal vertebrae; middle dorsal
+        neural arches less than 2.1 times as tall above the postzygapophyses as
+        below them; a distinct bump or spur on top of the transverse processes
+        of the middle and posterior dorsal vertebrae, not developed in the
+        juvenile holotype; anterior caudal centra without irregularly placed
+        foramina on the underside; and a femur that is nearly round in cross
+        section.
+    synonyms:
+      - name: Apatosaurus parvus
+        type: reassigned
+        reason: Upchurch, Tomida and Barrett (2004) moved Elosaurus parvus to
+          Apatosaurus as a separate species. Tschopp and colleagues (2015) moved
+          it to Brontosaurus.
+    erected_as: Elosaurus parvus
+    erected_in: peterson1902a
     described_in: tschopp2015a
 notable_specimens:
   - specimen_id: [UW 15556]
     institution: UWBM
+    species: Brontosaurus parvus
+    former_ids:
+      - from_id: CM 563
+        to_id: UW 15556
+        from_institution: CM
+        to_institution: UWBM
+        reason: rehoused
+        source: tschopp2015a
     category: most-complete
-    significance: "A very well-preserved adult postcranial skeleton bearing many cervical and caudal vertebrae; the most complete definite specimen of the species. Found intermingled with a juvenile skeleton (CM 566) during a Carnegie Museum expedition."
+    significance: "A very well-preserved adult postcranial skeleton bearing many cervical and caudal vertebrae; the most complete definite specimen of the species. Found intermingled with the juvenile holotype (CM 566) during a Carnegie Museum expedition."
     discovered:
       year: 1901
-      by: "William Harlow Reed"
-    references: [tschopp2015a]
+      by: "Charles W. Gilmore"
+    references: [gilmore1936a, mcintosh1981a, tschopp2015a]
   - specimen_id: [AMNH 460]
     institution: AMNH
     species: Brontosaurus excelsus
@@ -113,3 +186,21 @@ references:
   - id: bakker1998a
     notes: Erected Eobrontosaurus for material referred to Apatosaurus yahnahpin.
   - id: peterson1902a
+    notes: Names Elosaurus parvus and describes its holotype.
+  - id: upchurch2004b
+    notes: Keeps the species, as Apatosaurus parvus.
+  - id: mcintosh1981a
+    notes: Refers Elosaurus parvus to Apatosaurus excelsus, and records the
+      move of CM 563 to the University of Wyoming.
+  - id: gilmore1936a
+    notes: Describes UW 15556, under its former number CM 563.
+  - id: carpenter1994b
+    notes: Redescribes the holotype of B. parvus, as Apatosaurus excelsus, and is
+      the source of its material.
+  - id: yates2003a
+    notes: Provides the etymology of the genus name.
+  - id: molina-pérez2020a
+    notes: Provides the etymologies of B. excelsus and B. parvus. Source of the
+      hip height and the lower length and mass estimates of B. parvus.
+  - id: paul2024a
+    notes: Source of the upper length and mass estimates of B. parvus.
