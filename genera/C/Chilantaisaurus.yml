@@ -22,13 +22,11 @@ locomotion: bipedal
 paleoenvironment:
   - arid
 diagnostic_features:
-  - Humerus massive and elongate, with humero-femoral ratio of 0.487, much
-    greater than any known carnosaur
-  - Ungual phalanx of digit I especially large, strongly and regularly curved,
-    with concave proximal articular surface
-  - Tibia shorter than femur, with tibio-femoral ratio of 0.80
-  - Metatarsals short and stout relative to femur, not closely appressed, with
-    unreduced metatarsal III shaft
+  - Humerus with a nearly rectangular deltopectoral crest that curves forward
+    and inward, projects almost as far forward as it is long, and has a pitted
+    scar on its front surface.
+  - Humerus whose condyle for the ulna is set obliquely to the lower end of the
+    bone.
 appearance:
   integument: scaled
   evidence: inferred
@@ -86,6 +84,7 @@ species:
         min: 2500
         max: 4000
     erected_in: hu1964a
+    described_in: benson2008d
 references:
   - id: hu1964a
   - id: jones2026c
@@ -110,3 +109,5 @@ references:
   - id: neimongol1991a
     notes: Places the horizon of Chilantaisaurus tashuikouensis in the
       Wulanhushao Formation, which it dates to the early Late Cretaceous.
+  - id: benson2008d
+    notes: Redescribes the type material and revises the diagnosis.
