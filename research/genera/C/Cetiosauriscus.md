@@ -1,5 +1,23 @@
 # *Cetiosauriscus*
 
+## Which brick pit did the *Cetiosauriscus* holotype come from?
+
+*2026-12-28*
+
+Supersedes the 2026-08-15 entry, which found no pit named.
+
+**Conclusion.** Most likely pit No. 2 of the New Peterborough Brick Company, at Fletton, south of Peterborough. Noè and colleagues (2010) match the pit that Alfred Leeds describes in a letter of 1907 to the northernmost of the company's three, and take its number from the map of the time. Governs `location.locality: New Peterborough Brick Company pit No. 2, Fletton` and `location.notes` on [*Cetiosauriscus stewarti*](../../../genera/C/Cetiosauriscus.yml).
+
+**Evidence.**
+- noè2010a, p. 69: "The specimen was recovered from the Fletton area to the south of Peterborough and to the east of the Great Northern Railway in a New Peterborough Brick Company Limited (NPBCL) pit."
+- noè2010a, p. 70: "assuming the OS mapping is accurate and correctly numbers the pits, it appears R3078 was recovered from the northernmost of the three NPBCL pits, which was yard No. 2".
+
+**Ruled out.**
+- *Pit No. 1.* The usual citation, after Leeds (1956). Noè and colleagues find that the family's numbering of the pits contradicts the map.
+- *No pit.* The hedge is about the number of the pit. The paper gives the company and the area without one.
+
+**Open.** The number depends on the map. Leeds (1956) was not read.
+
 ## Which diagnosis does *Cetiosauriscus* carry?
 
 *2026-12-28*
@@ -35,6 +53,7 @@
 
 ## References
 
+- `noè2010a`: Noè, L. F.; Liston, J. J.; Chapman, S. D. (2010). 'Old bones, dry subject': the dinosaurs and pterosaur collected by Alfred Nicholson Leeds of Peterborough, England. *Geological Society, London, Special Publications* 343(1): 49-77. doi:10.1144/sp343.4
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
 - `pol2022a`: Pol, D.; Gomez, K.; Holwerda, F. M.; Rauhut, O. W. M.; Carballido, J. L. (2022). Sauropods from the Early Jurassic of South America and the Radiation of Eusauropoda. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 131-163. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_4
 - `natarajan2026a`: Natarajan, A.; Bhosale, S.; Rakshit, N.; Dasgupta, S. (2026). A new diminutive Jurassic neosauropod from the Kaladongar Formation (Khadir Uplift) of the Kachchh Basin, western India. *Journal of Vertebrate Paleontology*: e2677749. doi:10.1080/02724634.2026.2677749
@@ -45,6 +64,6 @@
 
 ## Other references
 
+- `leeds1956a`: Leeds, E. T. (1956). The Leeds Collection of Fossil Reptiles from the Oxford Clay of Peterborough. British Museum (Natural History) and Basil Blackwell, Oxford.
 - `huene1927b`: Huene, F. V. (1927). Short review of the present knowledge of the Sauropoda. *Memoirs of the Queensland Museum* 9(1): 121-126.
 - `heathcote2002a`: Heathcote, J. (2002). The anatomy and phylogeny of Cetiosauriscus stewarti: a Middle Jurassic sauropod from Peterborough, England. Masters thesis, University of Cambridge.
-- `noè2010a`: Noè, L. F.; Liston, J. J.; Chapman, S. D. (2010). 'Old bones, dry subject': the dinosaurs and pterosaur collected by Alfred Nicholson Leeds of Peterborough, England. *Geological Society, London, Special Publications* 343(1): 49-77. doi:10.1144/sp343.4
