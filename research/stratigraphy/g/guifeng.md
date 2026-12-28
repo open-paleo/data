@@ -84,7 +84,7 @@
 **Evidence.**
 - xi2018a, p. 275: "The Guifeng Group (Hekou, Tangbian and Lianhe Formations), consisting primarily of red beds, yields late Cretaceous ostracodes and dinosaur eggs", with the basalt ages and the age reading credited to "(Wu et al., 2002)".
 - xi2021a, p. 387: the group "consists mainly of red clastic sediments and yields fossils such as Late Cretaceous dinosaur eggs and ostracods" (translated).
-- li2018a, p. 1121, 5.4 Guifeng Group: "Although the precise age of the Guifeng Group remains to be worked out, considering its relationship with the Ganzhou Group and the Huobashan Group in stratigraphy and in basin tectonic evolution, this paper inclines to place it in the early Late Cretaceous" (translated).
+- li2018a, p. 1121, 5.4 Guifeng Group: "Although determining the precise age of the Guifeng Group still requires further work, considering its stratigraphic and basin-tectonic evolutionary relationships with the Ganzhou Group and the Huobashan Group, this paper prefers to place it in the early Late Cretaceous" (translated).
 - li2018a, p. 1130 (the authors' English): the "Hekou and Tangbian formations are contemporaneous heterotopic facies in different environment, likely with lateral superimposition".
 - jin2022a, p. 2, Geological setting: "Vertebrate fossils were also reported from the Nanxiong Formation (= Guifeng Group) that is exposed in the vicinity of the Gannan Basin", among them *Banji long*, *Ganzhousaurus nankangensis*, *Jiangxisaurus ganzhouensis* and *Nankangia jiangxiensis*.
 - jin2022a, p. 7, Locality and Horizon: "Ganzhou railway station (GM30516) and Third High School of Ganxian County (GM30496); Hekou Formation (Upper Cretaceous, Maastrichtian), Guifeng Group".
