@@ -1,5 +1,23 @@
 # *Centrosaurus*
 
+## Which diagnosis does *Centrosaurus* carry?
+
+*2026-12-27*
+
+**Conclusion.** The two amended diagnoses of Ryan and Russell (2005), for the genus and for *C. apertus*, together as one combination on the genus. They wrote the one for the genus to cover *C. brinkmani* as well. Ryan and colleagues (2012) moved that species to *Coronosaurus*, which leaves *C. apertus* as the only one. None of the six characters is marked as unique, and later papers report most of them in other centrosaurines. Governs `diagnostic_features` and `described_in: ryan2005a` on [*Centrosaurus*](../../../genera/C/Centrosaurus.yml).
+
+**Evidence.**
+- ryan2005a, p. 1370: "parietal process 1 (P1) … developed as a large procurving hook".
+- ryan2005a, p. 1371: "Parietal process 3 unmodified from a small, depressed, crescent-shaped epoccipital."
+- ryan2012a, p. 1260: "*Centrosaurus brinkmani* is therefore referred to a new genus, *Coronosaurus brinkmani* (comb. nov.)."
+- mcdonald2010c, p. 163, on the third process: from "a tab-like epoccipital" to "a short spike (e.g., CMN 348)".
+
+**Ruled out.**
+- *Dropping the third process.* McDonald and Horner (2010) find it variable, but Holmes and colleagues (2020, p. 15) see only modest variation and nothing like a spike, and still use it.
+- *The large openings and the wide shape of the frill.* They come from the first descriptions. The amended diagnoses don't use them.
+
+**Open.** How far the hooks and horns vary with age. Frederickson and Tumarkin-Deratzian (2014), on the growth of the skull, was not read. The text of Ryan and colleagues (2012) was read only on the pages that move *C. brinkmani*.
+
 ## Does the *Centrosaurus apertus* holotype take a formation?
 
 *2026-10-12*
@@ -61,9 +79,16 @@
 
 ## References
 
-- `hatcher1907a`: Hatcher, J. B.; Marsh, O. C.; Lull, R. S. (1907). The Ceratopsia. *Monographs of the United States Geological Survey* 49: 1-300.
 - `ryan2005a`: Ryan, M. J.; Russell, A. P. (2005). A new centrosaurine ceratopsid from the Oldman Formation of Alberta and its implications for centrosaurine taxonomy and systematics. *Canadian Journal of Earth Sciences* 42(7): 1369. doi:10.1139/e05-029
+- `ryan2012a`: Ryan, M. J.; Evans, D. C.; Shepherd, K. M. (2012). A new ceratopsid from the Foremost Formation (middle Campanian) of Alberta. *Canadian Journal of Earth Sciences* 49(10): 1251-1262. doi:10.1139/e2012-056
+- `mcdonald2010c`: McDonald, A. T.; Horner, J. R. (2010). New material of "Styracosaurus" ovatus from the Two Medicine Formation of Montana. In *New Perspectives on Horned Dinosaurs: The Royal Tyrrell Museum Ceratopsian Symposium (Ryan, M. J.; Chinnery-Allgeier, B. J.; Eberth, D. A., eds.)*, pp. 156-168. Indiana University Press, Bloomington.
+- `hatcher1907a`: Hatcher, J. B.; Marsh, O. C.; Lull, R. S. (1907). The Ceratopsia. *Monographs of the United States Geological Survey* 49: 1-300.
 - `lambe1902a`: Lambe, L. M. (1902). New genera and species from the Belly River Series (mid-Cretaceous). *Geological Survey of Canada Contributions to Canadian Palaeontology* 3(2): 25-81. doi:10.5281/zenodo.3233762
 - `brown1916a`: Brown, B. (1916). A new crested trachodont dinosaur, Prosaurolophus maximus. *Bulletin of the American Museum of Natural History* 35(37): 701-708.
 - `sternberg1940b`: Sternberg, C. M. (1940). Ceratopsidae from Alberta. *Journal of Paleontology* 14: 468-480.
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
+
+## Other references
+
+- `holmes2020a`: Holmes, R. B.; Persons, W. S.; Singh Rupal, B.; Jawad Qureshi, A.; Currie, P. J. (2020). Morphological variation and asymmetrical development in the skull of Styracosaurus albertensis. *Cretaceous Research* 107: 104308. doi:10.1016/j.cretres.2019.104308
+- `frederickson2014a`: Frederickson, J. A.; Tumarkin-Deratzian, A. R. (2014). Craniofacial ontogeny in Centrosaurus apertus. *PeerJ* 2: e252. doi:10.7717/peerj.252

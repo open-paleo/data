@@ -1,5 +1,21 @@
 # *Cathartesaura*
 
+## Which characters of *Cathartesaura* are unique to it?
+
+*2026-12-27*
+
+**Conclusion.** One of three. Gallina and Apesteguía (2005) call all three characters of their diagnosis autapomorphies in the text. The extra lamina of the neck vertebrae stays one. The two characters of the tail are reported in other rebbachisaurids, so they form the combination entry. Governs `diagnostic_features` on [*Cathartesaura*](../../../genera/C/Cathartesaura.yml).
+
+**Evidence.**
+- gallina2005a, p. 154: "characterized by the following derived features".
+- averianov2021b, p. 11, on the deep fossa between thin and thick bone: "This derived feature is present in" *Cathartesaura*, *Comahuesaurus*, *Demandasaurus*, *Itapeusaurus* and a rebbachisaurid from the Wessex Formation.
+- simón2025a, p. 8: "In Tataouinea hannibalis and Rebbachisaurus garasbae, the spdl fuses to the l.sprl and then both fuse with the l.spol to form the lateral lamina".
+
+**Ruled out.**
+- *Keeping the two characters of the tail because the later papers don't mention the diagnosis.* What counts is that they keep the genus and report the same condition elsewhere.
+
+**Open.** Whether the lamina of the neck occurs in another rebbachisaurid. Haluza and colleagues (2012), on the neck of one from Patagonia, was not read. Neither was Gallina and Otero (2009), on the transverse processes of sauropod tails.
+
 ## Is the *Cathartesaura* holotype from an upper or a lower level at La Buitrera?
 
 *2026-08-15*
@@ -18,3 +34,10 @@
 ## References
 
 - `gallina2005a`: Gallina, P.; Apesteguía, S. (2005). Cathartesaura anaerobica gen. et sp. nov., a new rebbachisaurid (Dinosauria, Sauropoda) from the Huincul Formation (Upper Cretaceous), Río Negro, Argentina. *Revista del Museo Argentino de Ciencias Naturales* 7: 153-166. doi:10.22179/revmacn.7.332
+- `averianov2021b`: Averianov, A.; Sues, H. D. (2021). First rebbachisaurid sauropod dinosaur from Asia. *PLOS ONE* 16(2): e0246620. doi:10.1371/journal.pone.0246620
+- `simón2025a`: Simón, M. E.; Salgado, L. (2025). New rebbachisaurid (Dinosauria, Sauropoda) from the Huincul Formation (upper Cenomanian-Turonian) of Villa El Chocón (Neuquén Province, Argentina). *Cretaceous Research* 173. doi:10.1016/j.cretres.2025.106137
+
+## Other references
+
+- `haluza2012a`: Haluza, A.; Canale, J. I.; Otero, A.; Pérez, L. M.; Scanferla, C. A. (2012). Changes in vertebral laminae across the cervicodorsal transition of a well-preserved rebbachisaurid (Dinosauria, Sauropoda) from the Cenomanian of Patagonia, Argentina. *Journal of Vertebrate Paleontology* 32(1): 219-224. doi:10.1080/02724634.2012.620674
+- `gallina2009a`: Gallina, P. A.; Otero, A. (2009). Anterior caudal transverse processes in sauropod dinosaurs: morphological, phylogenetic and functional aspects. *Ameghiniana* 46(1): 165-176.

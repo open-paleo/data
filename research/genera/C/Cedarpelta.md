@@ -1,5 +1,23 @@
 # *Cedarpelta*
 
+## Which diagnosis does *Cedarpelta* carry?
+
+*2026-12-27*
+
+**Conclusion.** The revised diagnosis of Arbour and Currie (2015), with six characters, in place of the twelve of Carpenter and colleagues (2001). Five are given as unique among ankylosaurs. Four of them stand alone. The horizontal occipital condyle is also reported in *Europelta*, so it joins the ornamentation of the skull in the combination entry. Governs `diagnostic_features` and `described_in: arbour2015a` on [*Cedarpelta*](../../../genera/C/Cedarpelta.yml).
+
+**Evidence.**
+- arbour2015a, online version, p. 15: "basal tubera wedge shaped and project ventrally to a greater extent than any other ankylosaur".
+- kirkland2026a, p. 223, on *Cedarpelta* and *Europelta*: "the occipital condyles extend directly posteriorly from the braincase unlike other ankylosaurs".
+- pond2023a, p. 23, on *Vectipelta*: "In Cedarpelta a similar boss is present on the medial surface near the pubic peduncle".
+
+**Ruled out.**
+- *The basal tubera as a character that isn't unique.* Kirkland and Warner-Cowgill (2026) report tubera fused into one ridge in *Europelta* too, but not that they reach as far down, which is what the diagnosis claims.
+- *The knob on the ischium as a character that isn't unique.* The boss of *Vectipelta* lies below the other peduncle, and Pond and colleagues (2023) still call the one of *Cedarpelta* an autapomorphy.
+- *The characters of 2001 that the revision leaves out,* such as the parallel-sided premaxillae and the six tooth sockets. The later diagnosis replaces them.
+
+**Open.** Whether the quadrate slopes. Kilbourne and Carpenter (2005) describe it as largely perpendicular to the skull, against the diagnoses of 2001 and 2015.
+
 ## Where does *Bilbeyhallorum* sit, and who printed it?
 
 *2026-12-07*
@@ -52,7 +70,14 @@
 
 ## References
 
+- `arbour2015a`: Arbour, V. M.; Currie, P. J. (2015). Systematics, phylogeny and palaeobiogeography of the ankylosaurid dinosaurs. *Journal of Systematic Palaeontology* 14(5): 385-444. doi:10.1080/14772019.2015.1059985
+- `kirkland2026a`: Kirkland, J. I.; Warner-Cowgill, E. (2026). Crosspelta deblieuxi gen. et sp. nov., a new polacanthid (Dinosauria: Ankylosauria) from the Lower Yellow Cat Member of the Cedar Mountain Formation (Lower Cretaceous; Berriasian) of eastern Utah. *Geology of the Intermountain West* 13: 209-263. doi:10.31711/giw.v13.pp209-263
+- `pond2023a`: Pond, S.; Strachan, S. J.; Raven, T. J.; Simpson, M. I.; Morgan, K.; Maidment, S. C. R. (2023). Vectipelta barretti, a new ankylosaurian dinosaur from the Lower Cretaceous Wessex Formation of the Isle of Wight, UK. *Journal of Systematic Palaeontology* 21(1). doi:10.1080/14772019.2023.2210577
 - `burge1999a`: Burge, D. L.; Bird, J. H.; McClelland, B. K.; Cicconetti, M. A. (1999). Comparison of four armored dinosaurs from the Cedar Mountain Formation of eastern Utah. *Journal of Vertebrate Paleontology* 19(3, Supplement): 34A.
 - `carpenter2001a`: Carpenter, K.; Kirkland, J. I.; Burge, D. L.; Bird, J. (2001). Disarticulated skull of a new primitive ankylosaurid from the Lower Cretaceous of eastern Utah. In *The Armored Dinosaurs*, pp. 211-238. Indiana University Press, Bloomington.
 - `kirkland2016a`: Kirkland, J. I.; Suarez, M.; Suarez, C.; Hunt-Foster, R. (2016). The Lower Cretaceous in east-central Utah — the Cedar Mountain Formation and its bounding strata. *Geology of the Intermountain West* 3: 101-228. doi:10.31711/giw.v3.pp101-228
 - `kirkland2007a`: Kirkland, J. I.; Madsen, S. K. (2007). The Lower Cretaceous Cedar Mountain Formation, eastern Utah: the view up an always interesting learning curve. In *Field Guide to Geological Excursions in Southern Utah (Geological Society of America Rocky Mountain Section 2007 Annual Meeting)*, pp. 1-108. *Utah Geological Association Publication* 35.
+
+## Other references
+
+- `kilbourne2005a`: Kilbourne, B.; Carpenter, K. (2005). Redescription of Gargoyleosaurus parkpinorum, a polacanthid ankylosaur from the Upper Jurassic of Albany County, Wyoming. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 237(1): 111-160. doi:10.1127/njgpa/235/2005/111

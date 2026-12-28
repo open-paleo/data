@@ -1,5 +1,20 @@
 # *Ceratocaudia*
 
+## Which characters of *Ceratocaudia* stand alone?
+
+*2026-12-27*
+
+**Conclusion.** Four. Natarajan and colleagues (2026) mark seven of fourteen characters with an asterisk, for autapomorphies. They call three of the seven only locally autapomorphic and name other sauropods that share them, so those three join the combination. Governs `diagnostic_features` on [*Ceratocaudia*](../../../genera/C/Ceratocaudia.yml).
+
+**Evidence.**
+- natarajan2026a, p. 13: "set of unique character combinations (autapomorphies indicated by *)".
+- natarajan2026a, p. 13: "split articular facets on the anterior and middle chevron* (locally autapomorphic; shared with several somphospondylans".
+
+**Ruled out.**
+- *The three local characters as autapomorphies,* the split chevrons, the crest of the fibula and its lower end. A character that other animals have isn't unique, however far apart they are in the tree.
+
+**Open.** Whether the horn-like crest resembles the hook on the tail spines of *Lourinhasaurus* that Mocho and colleagues (2014) describe. No paper read compares the two.
+
 ## Which member of the Kaladongar Formation is the *Ceratocaudia* holotype from?
 
 *2026-08-15*
@@ -19,3 +34,7 @@
 ## References
 
 - `natarajan2026a`: Natarajan, A.; Bhosale, S.; Rakshit, N.; Dasgupta, S. (2026). A new diminutive Jurassic neosauropod from the Kaladongar Formation (Khadir Uplift) of the Kachchh Basin, western India. *Journal of Vertebrate Paleontology*: e2677749. doi:10.1080/02724634.2026.2677749
+
+## Other references
+
+- `mocho2014a`: Mocho, P.; Royo-Torres, R.; Ortega, F. (2014). Phylogenetic reassessment of Lourinhasaurus alenquerensis, a basal Macronaria (Sauropoda) from the Upper Jurassic of Portugal. *Zoological Journal of the Linnean Society* 170(4): 875-916. doi:10.1111/zoj.12113
