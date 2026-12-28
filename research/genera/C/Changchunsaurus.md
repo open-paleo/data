@@ -1,5 +1,23 @@
 # *Changchunsaurus*
 
+## Which diagnosis does *Changchunsaurus* carry?
+
+*2026-12-28*
+
+**Conclusion.** The revised diagnosis of Jin and colleagues (2010), with three characters, in place of the description of Zan and colleagues (2005). The paper heads them as autapomorphies but calls them only potentially so in its comments. Barta and Norell (2021) confirm the groove of the dentary, so that one is firm. They find the thickened edge of the dentary in *Haya* too, so it isn't unique. The opening in the palate stays tentative. Governs `diagnostic_features` and `described_in: jin2010a` on [*Changchunsaurus*](../../../genera/C/Changchunsaurus.yml).
+
+**Evidence.**
+- jin2010a, p. 197: "characterized by the following autapomorphies".
+- jin2010a, p. 198: "Here we identify three features as potentially autapomorphic".
+- barta2021a, p. 40: "The shared presence of this feature with *Haya* means it is no longer autapomorphic for *Changchunsaurus*".
+- barta2021a, p. 40, on the groove of the dentary: "this feature remains autapomorphic for *Changchunsaurus*".
+
+**Ruled out.**
+- *All three as firm autapomorphies.* Butler and colleagues (2011) repeat the diagnosis without the hedge, and credit it to the paper that has it.
+- *The bumpy boss of the jugal, five premaxillary teeth and other characters of 2005.* The later diagnosis replaces them. Its authors write that the earlier one summarized the skull and didn't try to pick out unique features.
+
+**Open.** The diagnosis covers only the skull.
+
 ## What places the *Changchunsaurus* holotype in the upper part of the Quantou Formation?
 
 *2026-08-15*
@@ -19,5 +37,7 @@
 
 ## References
 
+- `jin2010a`: Jin, L. Y.; Chen, J.; Zan, S. Q.; Butler, R. J.; Godefroit, P. (2010). Cranial anatomy of the small ornithischian dinosaur Changchunsaurus parvus from the Quantou Formation (Cretaceous: Aptian–Cenomanian) of Jilin Province, northeastern China. *Journal of Vertebrate Paleontology* 30(1): 196-214. doi:10.1080/02724630903412372
+- `barta2021a`: Barta, D. E.; Norell, M. A. (2021). The Osteology of Haya griva (Dinosauria: Ornithischia) from the Late Cretaceous of Mongolia. *Bulletin of the American Museum of Natural History* 445(1): 1-112. doi:10.1206/0003-0090.445.1.1
 - `zan2005a`: Zan, S. Q.; Chen, J.; Jin, L. Y.; Li, T. (2005). A primitive ornithopod from the Early Cretaceous Quantou Formation of central Jilin, China. *Vertebrata PalAsiatica* 43(3): 182-193.
 - `butler2011a`: Butler, R. J.; Jin, L.; Chen, J.; Godefroit, P. (2011). The postcranial osteology and phylogenetic position of the small ornithischian dinosaur Changchunsaurus parvus from the Quantou Formation (Cretaceous: Aptian–Cenomanian) of Jilin Province, north-eastern China. *Palaeontology* 55(3): 667-683. doi:10.1111/j.1475-4983.2011.01046.x

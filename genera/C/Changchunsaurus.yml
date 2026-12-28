@@ -10,16 +10,14 @@ paleoenvironment:
   - fluvial
   - lacustrine
 diagnostic_features:
-  - Jugal boss projects laterally near ventral margin of orbit with nubble
-    (scaly) surface texture, not seen in any other known ornithopod
-  - Predentary ventral process distinctly longer than lateral process, with
-    bilobate end of ventral process
-  - Longitudinal concave (median groove) present along midline suture of nasal
-  - Quadratojugal triangular (equilateral) with no quadrate foramen
-  - Five premaxillary teeth with only a very short edentulous anterior portion
-    of premaxilla
-  - Enamel on cheek tooth crowns distributed symmetrically on both buccal and
-    lingual faces
+  - Slit-like opening on the midline of the bony palate of the premaxillae,
+    level with the third and fourth teeth, with a foramen on each side (putative
+    autapomorphy).
+  - Groove that runs along the outer surface of the rear half of the dentary and
+    onto the inner surface of the coronoid process.
+  - Thickened, slightly rough upper outer surface of the dentary beside its
+    first three teeth, continuous with a beveled surface on the predentary (not
+    unique).
 appearance:
   features:
     - keratinous beak
@@ -74,9 +72,16 @@ species:
         min: 0.1
         max: 0.1
     erected_in: zan2005a
+    described_in: jin2010a
 references:
   - id: zan2005a
   - id: paul2024a
     notes: Source of the mass estimate.
   - id: jones2026a
     notes: Source of the hip height estimate, and the appearance features.
+  - id: butler2011a
+    notes: Describes the skeleton behind the skull and repeats the diagnosis.
+  - id: jin2010a
+    notes: Redescribes the skull and revises the diagnosis.
+  - id: barta2021a
+    notes: Reports one character of the diagnosis in Haya.

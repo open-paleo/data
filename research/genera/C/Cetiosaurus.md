@@ -1,5 +1,29 @@
 # *Cetiosaurus*
 
+## Which diagnosis does *Cetiosaurus* carry?
+
+*2026-12-28*
+
+**Conclusion.** The seven characters of Upchurch, Barrett and Dodson (2004). They go back to Upchurch and Martin (2002), who list all seven as autapomorphies in a study of the skeleton from Rutland. Upchurch and Martin (2003), on the type material, repeat five. Three stand alone: the tongue-like processes of the tail, the hollows in the middle back vertebrae and, as a tentative one, the process on the twelfth neck vertebra. Papers that keep the genus report the other four in more sauropods, so they form the combination entry. Governs `diagnostic_features` on [*Cetiosaurus*](../../../genera/C/Cetiosaurus.yml).
+
+**Evidence.**
+- upchurch2002a, p. 1053: "marks those autapomorphies observed in both the type material and that from Rutland".
+- upchurch2002a, p. 1058, on the neck: "no other sauropod possesses such a process on any of the cervicals, and the anterior projection is therefore tentatively regarded as an autapomorphy of *Cetiosaurus*".
+- upchurch2002a, p. 1059, on the hollows of the middle back vertebrae: "a unique condition which represents an autapomorphy of the genus".
+- upchurch2004a, p. 301: "*Cetiosaurus* is diagnosed by many features".
+- vanderlinden2024a, p. 51, on the ilium: "the triangular fossa, formerly considered to be an autapomorphy of *Cetiosaurus oxoniensis* (Upchurch and Martin, 2003), present in most diplodocines".
+- holwerda2021a, p. 635, on the lost lamina: its absence is "interpreted as an apomorphic character uniting the cetiosaurids".
+- holwerda2021a, p. 616, on the tail: the rims "are an autapomorphy in *Cetiosaurus*".
+
+**Ruled out.**
+- *The five characters of 2003 alone.* The account of 2004 is later, is by the same first author and keeps all seven.
+- *The general characters that open the diagnosis of 2002,* such as short neck vertebrae and undivided spines. The diagnoses of 2003 and 2004 leave them out.
+- *The pyramid-shaped spines and the flattened chevrons as autapomorphies.* Raveloson and colleagues (2019) report the first in *Lapparentosaurus*, and van der Linden and colleagues (2024) report flattened chevrons in *Demandasaurus*, *Europatitan* and *Giraffatitan*.
+- *The hollows of the back vertebrae as a character that isn't unique.* Rincón and colleagues (2022) report hollows that nearly meet in three other sauropods, but in the front of the back. Holwerda and colleagues (2021, p. 638) call the openings of *Patagosaurus* only "possibly shared" with *Cetiosaurus*.
+- *The tongue-like processes as a character that isn't unique.* *Patagosaurus* has weaker rims, on an anterior tail vertebra.
+
+**Open.** Whether the skeleton from Rutland is the same species. The process on the neck is known only from it. Holwerda and colleagues (2021, p. 634) write that it "might be a slightly more derived, separate taxon", after Läng (2008), a thesis that was not read.
+
 ## Which unit is the *Cetiosaurus oxoniensis* lectotype from, and where does its coordinate come from?
 
 *2026-08-15*
@@ -32,7 +56,16 @@
 
 ## References
 
+- `upchurch2002a`: Upchurch, P.; Martin, J. (2002). The Rutland Cetiosaurus: the anatomy and relationships of a Middle Jurassic British sauropod dinosaur. *Palaeontology* 45(6): 1049-1074. doi:10.1111/1475-4983.00275
+- `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
+- `vanderlinden2024a`: van der Linden, T. T. P.; Tschopp, E.; Sookias, R. B.; Wallaard, J. J. W.; Holwerda, F. M.; Schulp, A. S. (2024). A new diplodocine sauropod from the Morrison Formation, Wyoming, USA. *Palaeontologia Electronica*. doi:10.26879/1380
+- `holwerda2021a`: Holwerda, F. M.; Rauhut, O. W. M.; Pol, D. (2021). Osteological revision of the holotype of the Middle Jurassic sauropod dinosaur Patagosaurus fariasi Bonaparte, 1979 (Sauropoda, Cetiosauridae). *Geodiversitas* 43(16): 575-643. doi:10.5252/geodiversitas2021v43a16
 - `upchurch2003a`: Upchurch, P.; Martin, J. (2003). The anatomy and taxonomy of Cetiosaurus (Saurischia, Sauropoda) from the Middle Jurassic of England. *Journal of Vertebrate Paleontology* 23(1): 208-231. doi:10.1671/0272-4634(2003)23[208:TAATOC]2.0.CO;2
 - `phillips1871a`: Phillips, J. (1871). Geology of Oxford and the Valley of the Thames. Clarendon Press.
-- `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
+
+## Other references
+
+- `rincón2022a`: Rincón, A. F.; Raad Pájaro, D. A.; Jiménez Velandia, H. F.; Ezcurra, M. D.; Wilson Mantilla, J. A. (2022). A sauropod from the Lower Jurassic La Quinta Formation (Dept. Cesar, Colombia) and the initial diversification of eusauropods at low latitudes. *Journal of Vertebrate Paleontology* 42(1). doi:10.1080/02724634.2021.2077112
+- `raveloson2019a`: Raveloson, M. L. T.; Clark, N. D. L.; Rasoamiaramana, A. H. (2019). New Information on the Madagascan Middle Jurassic Sauropod Lapparentosaurus madagascariensis. *Geosciences* 9(12): 498. doi:10.3390/geosciences9120498
+- `läng2008a`: Läng, É. (2008). Les Cétiosaures (Dinosauria, Sauropoda) et les sauropodes du Jurassique moyen: révision systématique, nouvelles découvertes et implications phylogénétiques. Museum National D'Histoire Naturelle.
