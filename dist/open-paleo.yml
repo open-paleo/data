@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-28T05:01:14.619Z
+  built_at: 2026-12-28T13:53:02.110Z
   clade_count: 187
-  commit: af835c10ac0c27ee6cde1d1b48685060528ae9c6
+  commit: d1bd51c6ad1553a3da4bf46258cf13810c748bc6
   genus_count: 1438
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.11
-  version: 2026.12.28
+  version: 2026.12.28.2
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -243211,15 +243211,181 @@ stratigraphy:
   Los Llanos:
     rank: formation
     lithology: sandstone
-    description: The Los Llanos Formation is a formation in La Rioja, Argentina, dated to the Campanian stage of the Late Cretaceous. It consists mainly of sandstone. The dinosaur Vitosaura is known from it.
+    description: |
+      The Los Llanos Formation is a formation in La Rioja, Argentina, dated to the Hauterivian to Maastrichtian stages of the Early Cretaceous and the Late Cretaceous. It consists mainly of sandstone. The dinosaur Vitosaura is known from it.
+
+      The formation is a thin cover of pale calcareous sandstone and conglomerate with stacked fossil soils, found in scattered outcrops on older rocks around the Sierra de Los Llanos, the Sierra de Velasco and neighboring ranges of La Rioja Province, in northwestern Argentina. Bodenbender (1911) named it the "Estratos de los Llanos de La Rioja" and placed it, with a question mark, in the Upper Cretaceous. Fossil mammals were later found in beds of San Luis Province that had been given the same name, and geologists carried their Miocene or Pliocene age north to La Rioja. Zuzek (1978), who found nothing in the Chamical area to date the beds, gave them to the early Pliocene on that correlation, and Limarino and colleagues (2008) gave them a late Miocene to Pliocene age. Ezpeleta and colleagues (2006) and Dávila and colleagues (2007) argued for the Miocene from the change of climate recorded in the beds and from their likeness to dated units farther west. Tauber (2007) then described dinosaur eggshell from the Sanagasta Valley and dated the beds Campanian to Maastrichtian from the kind of shell. Fiorelli and colleagues (2011) described the geology of the nesting ground there, which lies among the deposits of fossil hot springs, and gave the beds and the formation a Hauterivian to Aptian age from the chemistry of the rock. At Tama, on the western side of the Sierra de Los Llanos, the fossil soils have since yielded titanosaur egg clutches, described by Hechenleitner and colleagues (2016), titanosaur bones, described by Hechenleitner and colleagues (2018), the notosuchian Llanosuchus, named by Fiorelli and colleagues (2016), and the abelisaurid Vitosaura, named by Jiménez Velandia and colleagues (2025). Ostracods and charophytes from a lake bed there were given as Late Cretaceous by Carignano and colleagues (2013) and as probably Campanian by De Sosa Tomas and colleagues (2017). Hechenleitner and colleagues (2014) argued from these fossils that the formation is Cretaceous and not Miocene. Dávila and Lithgow-Bertelloni (2014) accepted a Cretaceous age for the fossil beds at Sanagasta and Tama and held the other fossil soils under the name to be Cenozoic.
     period:
       name:
+        - Early Cretaceous
         - Late Cretaceous
       stage:
+        - Hauterivian
+        - Barremian
+        - Aptian
+        - Albian
+        - Cenomanian
+        - Turonian
+        - Coniacian
+        - Santonian
         - Campanian
-      from_ma: 83.6
-      to_ma: 72.2
+        - Maastrichtian
+      from_ma: 132.6
+      to_ma: 66
+    dispute:
+      summary: |
+        The older, Hauterivian, limit is disputed. It rests on the egg beds of the Sanagasta Valley, whose chemistry Fiorelli and colleagues (2011) match to a cycle of hot-spring activity in the Sierras Pampeanas dated elsewhere to about 134 to 117 million years ago; from that they give the nesting site and the formation a Hauterivian to Aptian age. Tauber (2007) dates the same beds Campanian to Maastrichtian from the eggshell, which he assigns to a type known only from that interval. At Tama, De Sosa Tomas and colleagues (2017) give the levels with charophytes and ostracods as Late Cretaceous and more probably Campanian, and Hechenleitner and colleagues (2018) take the microfossils to suggest a Campanian age for the formation. Leuzinger and colleagues (2021) find a Late Cretaceous age more likely for the Sanagasta beds, on the microfossils from Tama.
     references:
+      - id: bodenbender1911a
+        authors: Bodenbender, G.
+        year: 1911
+        title: Constitución geológica de la parte meridional de La Rioja y regiones limítrofes, República Argentina
+        journal: Boletín de la Academia Nacional de Ciencias (Córdoba)
+        volume: "19"
+        issue: "1"
+        pages: 5-220
+        notes: |
+          Names the "Estratos de los Llanos de La Rioja" and places them, with a question mark, in the Upper Cretaceous.
+      - id: zuzek1978a
+        authors: Zuzek, A. B.
+        year: 1978
+        title: Descripción geológica de la Hoja 18f, Chamical, provincia de La Rioja
+        journal: Boletín del Servicio Geológico Nacional
+        volume: "161"
+        pages: 1-34
+        notes: |
+          Maps the formation around Chamical, Tama included, and gives it to the early Pliocene by correlation with the mammal beds of San Luis.
+      - id: ezpeleta2006a
+        authors: Ezpeleta, M.; Dávila, F. M.; Astini, R. A.
+        year: 2006
+        title: "Estratigrafía y paleoambientes de la Formación Los Llanos (La Rioja): una secuencia condensada miocena en el antepaís fragmentado andino central"
+        journal: Revista de la Asociación Geológica Argentina
+        volume: "61"
+        issue: "2"
+        pages: 171-186
+        notes: |
+          Divides the formation into two members and argues for a middle Miocene age from the change of climate between them.
+      - id: dávila2007a
+        authors: Dávila, F. M.; Astini, R. A.; Jordan, T. E.; Gehrels, G.; Ezpeleta, M.
+        year: 2007
+        title: Miocene forebulge development previous to broken foreland partitioning in the southern Central Andes, west-central Argentina
+        journal: Tectonics
+        volume: "26"
+        pages: TC5016
+        doi: 10.1029/2007TC002118
+        notes: |
+          Suggests a Miocene age by correlation and reports detrital zircons no younger than the Middle Triassic.
+      - id: tauber2007a
+        authors: Tauber, A. A.
+        year: 2007
+        title: Primer yacimiento de huevos de dinosaurios (Cretácico Superior) de la provincia de La Rioja, Argentina
+        journal: Ameghiniana
+        volume: "44"
+        issue: "1"
+        pages: 11-28
+        notes: |
+          Describes eggshell of Sphaerovum erbeni from the Sanagasta Valley and dates the beds Campanian to Maastrichtian from it.
+      - id: limarino2008a
+        authors: Limarino, C. O.; Page, S. M.; Caselli, A.; Net, L.; Litvak, V.; Pieters, P.; Lyons, P.
+        year: 2008
+        title: Hoja Geológica 3166-I, Chamical, provincias de La Rioja y San Juan
+        journal: Boletín del Instituto de Geología y Recursos Minerales, Servicio Geológico Minero Argentino
+        volume: "257"
+        pages: 1-67
+        notes: |
+          Joins the overlying Calchaqueño beds to the formation in the Chamical sheet and gives it a late Miocene to Pliocene age.
+      - id: fiorelli2011a
+        authors: Fiorelli, L. E.; Grellet-Tinner, G.; Alasino, P. H.; Argañaraz, E.
+        year: 2011
+        also_cited_as:
+          - year: 2012
+        title: The geology and palaeoecology of the newly discovered Cretaceous neosauropod hydrothermal nesting site in Sanagasta (Los Llanos Formation), La Rioja, northwest Argentina
+        journal: Cretaceous Research
+        volume: "35"
+        pages: 94-117
+        doi: 10.1016/j.cretres.2011.12.002
+        notes: |
+          Gives the Sanagasta nesting site and the formation a Hauterivian to Aptian age from the chemistry of the egg beds.
+      - id: carignano2013a
+        authors: Carignano, A. P.; Hechenleitner, E. M.; Fiorelli, L. E.
+        year: 2013
+        title: Hallazgo de ostrácodos (Crustacea) cretácicos continentales en la Formación Los Llanos, localidad de Tama, La Rioja
+        journal: Ameghiniana
+        volume: "50"
+        issue: 6, Suplemento
+        pages: R39
+        notes: |
+          Reports ostracods from Tama and infers a Late Cretaceous age.
+      - id: hechenleitner2014a
+        authors: Hechenleitner, E. M.; Fiorelli, L. E.; Larrovere, M. A.; Grellet-Tinner, G.; Carignano, A. P.
+        year: 2014
+        title: Comment on "Dynamic topography in South America" by Federico M. Dávila & Carolina Lithgow-Bertelloni
+        journal: Journal of South American Earth Sciences
+        volume: "50"
+        pages: 93-94
+        doi: 10.1016/j.jsames.2013.12.003
+        notes: |
+          Argues from the fossils at Sanagasta and Tama for a Cretaceous rather than a Miocene age.
+      - id: dávila2014a
+        authors: Dávila, F. M.; Lithgow-Bertelloni, C.
+        year: 2014
+        title: Reply to comment on "dynamic topography in South America" by Hechenleitnera, Fiorelli, Larrovere, Grellet-Tinnera, and Carignano
+        journal: Journal of South American Earth Sciences
+        volume: "50"
+        pages: 95-96
+        doi: 10.1016/j.jsames.2013.12.002
+        notes: |
+          Accepts a Cretaceous age for the fossil beds at Sanagasta and Tama and holds the other fossil soils to be Cenozoic.
+      - id: fiorelli2016a
+        authors: Fiorelli, L. E.; Leardi, J. M.; Hechenleitner, E. M.; Pol, D.; Basilici, G.; Grellet-Tinner, G.
+        year: 2016
+        title: A new Late Cretaceous crocodyliform from the western margin of Gondwana (La Rioja Province, Argentina)
+        journal: Cretaceous Research
+        volume: "60"
+        pages: 194-209
+        doi: 10.1016/j.cretres.2015.12.003
+        notes: |
+          Names Llanosuchus from Tama and calls the Cenozoic age given by correlation very doubtful.
+      - id: hechenleitner2016a
+        authors: Hechenleitner, E. M.; Fiorelli, L. E.; Grellet-Tinner, G.; Leuzinger, L.; Basilici, G.; Taborda, J. R. A.; de la Vega, S. R.; Bustamante, C. A.
+        year: 2016
+        title: A new Upper Cretaceous titanosaur nesting site from La Rioja (NW Argentina), with implications for titanosaur nesting strategies
+        journal: Palaeontology
+        volume: "59"
+        issue: "3"
+        pages: 433-446
+        doi: 10.1111/pala.12234
+        notes: |
+          Describes the egg clutches at Tama, and the angular unconformity that ends the formation there.
+      - id: desosatomas2017a
+        authors: De Sosa Tomas, A.; Carignano, A. P.; Fiorelli, L. E.; Hechenleitner, E. M.
+        year: 2017
+        title: Carofitas del Cretácico Tardío de la Formación Los Llanos, La Rioja. Reporte preliminar
+        book: V Jornadas de las Ciencias de la Tierra Dr. Eduardo Musacchio, Libro de Resúmenes
+        publisher: Edupa
+        pages: 34-36
+        notes: |
+          Reports charophytes from one level at Tama and gives the level as Late Cretaceous, more probably Campanian.
+      - id: hechenleitner2018a
+        authors: Hechenleitner, E. M.; Fiorelli, L. E.; Martinelli, A. G.; Grellet-Tinner, G.
+        year: 2018
+        title: Titanosaur dinosaurs from the Upper Cretaceous of La Rioja province, NW Argentina
+        journal: Cretaceous Research
+        volume: "85"
+        pages: 42-59
+        doi: 10.1016/j.cretres.2018.01.006
+        notes: |
+          Describes titanosaur bones from Tama and takes the microfossils to suggest a Campanian age.
+      - id: leuzinger2021a
+        authors: Leuzinger, L.; Bernasconi, S. M.; Vennemann, T.; Luz, Z.; Vonlanthen, P.; Ulianov, A.; Baumgartner-Mora, C.; Hechenleitner, E. M.; Fiorelli, L. E.; Alasino, P. H.
+        year: 2021
+        title: "Life and reproduction of titanosaurians: Isotopic hallmark of mid-palaeolatitude eggshells and its significance for body temperature, diet, and nesting"
+        journal: Chemical Geology
+        volume: "583"
+        pages: "120452"
+        doi: 10.1016/j.chemgeo.2021.120452
+        notes: |
+          Finds a Late Cretaceous age more likely than an Early Cretaceous one for the Sanagasta beds, on the microfossils from Tama.
       - id: jiménezvelandia2025a
         authors: Jiménez Velandia, H.; Ezcurra, M. D.; Hechenleitner, E. M.; Basilici, G.; Martinelli, A. G.; Fiorelli, L. E.
         year: 2025
@@ -243231,7 +243397,7 @@ stratigraphy:
         pages: 505-527
         doi: 10.5710/amgh.24.09.2025.3653
         notes: |
-          Describes Vitosaura from a paleosol of the Tama pedotype, about 28 m above the Patquía Formation, at the Tama locality, "in outcrops of the Campanian Los Llanos Formation". Source of the lithology.
+          Describes Vitosaura from a fossil soil about 28 m above the Patquía Formation at Tama and repeats the Campanian age. Source of the lithology.
   Los Molles:
     rank: formation
     description: The Los Molles Formation is a formation in Neuquén, Argentina, dated to the Toarcian to Bajocian stages of the Early Jurassic and the Middle Jurassic. The dinosaur Isaberrysaura is known from it.
