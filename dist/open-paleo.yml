@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-29T05:01:23.884Z
+  built_at: 2026-12-29T13:18:02.132Z
   clade_count: 187
-  commit: 4863cb6151140d573a8293bdbcbdf01cf42b908a
+  commit: 872d782e1d56d24f0cb2fedc447e51f95b1e167a
   genus_count: 1438
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.11
-  version: 2026.12.29
+  version: 2026.12.29.2
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -55564,12 +55564,12 @@ genera:
       - fluvial
       - lacustrine
     diagnostic_features:
-      - Anterodorsal process of maxilla dorsoventrally broad with length-to-height ratio of 1, dorsal margin reaching and extending along ventral bony naris
-      - Nasal possessing a low rise on dorsal surface positioned at posterior extent of nasal fenestra, with dorsoventrally thickened bone on posterior surface below the dorsal rise
-      - Elongate, hypertrophied external narial fenestra with nasals comprising only a small portion of posteroventral margin
-      - Lacrimal bearing rounded anterior margin and lobate shape in lateral view
-      - Predentary with series of paired foramina below oral margin throughout lateral length of element, and flattened articulation surface across entire ventral margin
-      - Surangular displays two deep osteological folds on lateral surface ventral to second foramen
+      - Nasal with a low rise on its upper surface, level with the rear end of the nasal fenestra.
+      - Lacrimal with a rounded front edge and a lobe-like outline in side view.
+      - Predentary with a flattened surface for the dentaries along its whole lower edge.
+      - Predentary with a row of paired foramina below the oral margin, along the whole length of its side.
+      - Two deep folds on the outer surface of the surangular, below the second foramen (putative autapomorphy).
+      - Unique combination of a maxilla whose anterodorsal process is as deep as it is long and runs along part of the lower edge of the bony naris, with a horizontal upper edge behind it; an expanded lower end of the lateral process of the premaxilla; thickened bone on the rear surface of the nasal below the rise; a very large, elongate external naris, with the nasals forming only a small part of its lower rear edge; an antorbital fenestra; a squamosal process of the postorbital that is bent up and backward; a quadrate notch at the middle of the bone's height; an opisthotic process that wraps over onto the rear face of the supraoccipital; a dentary bent downward at its front end; and a prepubic process that is bent downward.
     appearance:
       features:
         - nasal crest
@@ -55696,11 +55696,9 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Proximal caudals without median notch separating the postzygapophyses
-      - Femoral lateral surface with deep and large fossa immediately below the trochanteric shelf (autapomorphy)
-      - Metatarsal II with strongly dorsoventrally asymmetric distal condyles (autapomorphy)
-      - Ilium with strongly posteriorly developed postacetabular process
-      - Incipiently perforated acetabulum
+      - Fibula with a long, rough scar on the inner surface of its upper end, next to the front edge of the shaft.
+      - Metatarsal II whose two distal condyles differ strongly in height.
+      - Unique combination of an ilium whose postacetabular process projects far backward; an acetabulum that is only slightly open in its iliac part; a supraacetabular crest that projects little to the side but is strongly concave where it faces the acetabulum; and a femur whose lateral condyle is smaller than the medial one.
     appearance:
       integument: scaled
       evidence: inferred
@@ -55761,6 +55759,7 @@ genera:
             min: 2
             max: 2
         erected_in: ezcurra2010a
+        described_in: martínez2012a
         authors: Ezcurra, M. D.
         described: 2010
     references:
@@ -55781,6 +55780,16 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25023-6
         notes: Source of the mass and hip height estimates.
+      - id: martínez2012a
+        authors: Martínez, R. N.; Apaldetti, C.; Abelín, D.
+        year: 2012
+        title: Basal sauropodomorphs from the Ischigualasto Formation
+        journal: Journal of Vertebrate Paleontology
+        volume: "32"
+        issue: sup1
+        pages: 51-69
+        doi: 10.1080/02724634.2013.819361
+        notes: Redescribes the holotype and revises the diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -55796,7 +55805,7 @@ genera:
       - Saturnaliidae
     authors: Ezcurra, M. D.
     described: 2010
-    description: Chromogisaurus is a genus of saturnaliid sauropodomorph dinosaur named by Ezcurra in 2010. It lived during the Carnian stage of the Late Triassic in what is now Argentina, in the Ischigualasto Formation. Its only species is Chromogisaurus novasi. Chromogisaurus was a bipedal herbivore estimated at about 2 meters long.
+    description: Chromogisaurus is a genus of saturnaliid sauropodomorph dinosaur named by Ezcurra in 2010. It lived during the Carnian stage of the Late Triassic in what is now Argentina, in the Ischigualasto Formation. Its only species is Chromogisaurus novasi. Martínez and colleagues redescribed it in 2012. Chromogisaurus was a bipedal herbivore estimated at about 2 meters long.
   Chuandongocoelurus:
     genus: Chuandongocoelurus
     parent: Tetanurae
@@ -55809,6 +55818,8 @@ genera:
     paleoenvironment:
       - fluvial
       - lacustrine
+    diagnostic_features:
+      - Unique combination of an ilium whose pubic peduncle is much larger than the ischiadic one and about 1.34 times as long as it is wide; a vertical buttress on the inner side of the front face of the tibia, just above the ankle; and a femoral head that is turned about 45° forward and inward and slopes downward.
     appearance:
       integument: scaled
       evidence: inferred
@@ -55841,7 +55852,7 @@ genera:
           to_ma: 154.8
         location:
           country: CN
-          locality: Chuandong
+          locality: Laoshangou, Jinji Commune, Kaijiang County
           region: Sichuan
           formation: Shaximiao
           part: lower
@@ -55861,7 +55872,10 @@ genera:
             - CCG 20010
           specimen_type: holotype
           institution: Chengdu University of Technology
+          material: Three sacral vertebrae, with dorsal and caudal vertebrae from in front of and behind them; three incomplete pelvic bones; a nearly complete right hindlimb and a small part of the left one.
+          completeness: partial
         erected_in: he1984a
+        described_in: carrano2012a
         authors: He, X.
         described: 1984
     references:
@@ -55871,6 +55885,17 @@ genera:
         title: The Vertebrate Fossils of Sichuan
         publisher: Sichuan Scientific and Technological Publishing House, Chengdu
         pages: 1-168
+      - id: carrano2012a
+        authors: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D.
+        year: 2012
+        title: "The phylogeny of Tetanurae (Dinosauria: Theropoda)"
+        journal: Journal of Systematic Palaeontology
+        publisher: Informa UK Limited
+        volume: "10"
+        issue: "2"
+        pages: 211-300
+        doi: 10.1080/14772019.2011.630927
+        notes: Reviews the species on the holotype alone and gives a character combination that may diagnose it.
     taxonomy:
       - Life
       - Animalia
@@ -55888,7 +55913,7 @@ genera:
       - Tetanurae
     authors: He, X.
     described: 1984
-    description: Chuandongocoelurus is a genus of tetanuran theropod dinosaur named by He in 1984. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. Its only species is Chuandongocoelurus primitivus. Chuandongocoelurus was a bipedal carnivore.
+    description: Chuandongocoelurus is a genus of tetanuran theropod dinosaur named by He in 1984. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. Its only species is Chuandongocoelurus primitivus. Carrano and colleagues redescribed it in 2012. Chuandongocoelurus was a bipedal carnivore.
   Chuanjiesaurus:
     genus: Chuanjiesaurus
     parent: Mamenchisauridae
@@ -55901,12 +55926,8 @@ genera:
       - fluvial
       - lacustrine
     diagnostic_features:
-      - Cervical vertebrae relatively long and opisthocoelous, with well-developed but shallow pleurocoels and low neural spines.
-      - Anterior caudals procoelous; posteriorly the posterior condyle weakens and centra become gently amphicoelous.
-      - Caudal neural spines alter in morphology from baton-shaped to plate-shaped; haemal spines bifid.
-      - Proximal scapula conspicuously broadened; proximal coracoid oval.
-      - Ilium relatively large and nearly semicircular, with well-developed pubic peduncle located anterior to the midline and a weak iliac peduncle.
-      - Forelimb/hind limb index 0.83/1; ulna/humerus index 0.65/1; tibia/femur index 0.65/1.
+      - Neural spines of the anterior caudal vertebrae 1.2 to 1.4 times as tall as their centra.
+      - Unique combination of caudal transverse processes that continue to the 15th vertebra; anterior caudal centra with a ball at the rear about 0.44 times as long as the mean radius of the front face; a scapula whose acromial end is 3 times as deep as the narrowest part of the blade; and a humerus 0.77 times as long as the femur, with an ulna 0.68 times and a radius 0.62 times as long as the humerus.
     appearance:
       features:
         - elongate neck
@@ -55966,6 +55987,7 @@ genera:
           material: Relatively complete postcranial skeleton (nine cervical vertebrae, 17 caudals, two ribs, one haemal arch, left and right scapulacoracoids, ?humerus, both radii and ulnae, right ilium, left pubis and ischium, both femora, tibiae, fibulae, and a single ungual phalanx); skull and dorsal vertebrae missing.
           completeness: partial
         erected_in: fang2000a
+        described_in: ren2020a
         authors: Fang, X.; Long, Q.; Lu, L.; Zhang, Z.; Pan, S.; Wang, Y.; Li, X.; Cheng, Z.
         described: 2000
     references:
@@ -55989,6 +56011,17 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25023-6
         notes: Source of the hip height estimate, and the appearance features.
+      - id: ren2020a
+        authors: Ren, X. X.; Sekiya, T.; Wang, T.; Yang, Z. W.; You, H. L.
+        year: 2020
+        title: "A revision of the referred specimen of Chuanjiesaurus anaensis Fang et al., 2000: a new early branching mamenchisaurid sauropod from the Middle Jurassic of China"
+        journal: Historical Biology
+        publisher: Informa UK Limited
+        volume: "33"
+        issue: "9"
+        pages: 1872-1887
+        doi: 10.1080/08912963.2020.1747450
+        notes: Moves the referred skeleton to Analong and revises the diagnosis on the holotype.
     taxonomy:
       - Life
       - Animalia
@@ -56011,7 +56044,7 @@ genera:
       - Mamenchisauridae
     authors: Fang, X.; Long, Q.; Lu, L.; Zhang, Z.; Pan, S.; Wang, Y.; Li, X.; Cheng, Z.
     described: 2000
-    description: Chuanjiesaurus is a genus of mamenchisaurid sauropod dinosaur named by Fang and colleagues in 2000. It lived during the Bajocian stage of the Middle Jurassic in what is now China, in the Chuanjie Formation. Its only species is Chuanjiesaurus anaensis. Chuanjiesaurus was a quadrupedal herbivore estimated at about 25 meters long.
+    description: Chuanjiesaurus is a genus of mamenchisaurid sauropod dinosaur named by Fang and colleagues in 2000. It lived during the Bajocian stage of the Middle Jurassic in what is now China, in the Chuanjie Formation. Its only species is Chuanjiesaurus anaensis. Ren and colleagues redescribed it in 2020. Chuanjiesaurus was a quadrupedal herbivore estimated at about 25 meters long.
   Chuanqilong:
     genus: Chuanqilong
     parent: Ankylosauridae
@@ -56023,12 +56056,9 @@ genera:
     paleoenvironment:
       - lacustrine
     diagnostic_features:
-      - Glenoid fossa for quadrate situated at same level as the dentary tooth row (unlike all other ankylosaurians in which it lies ventral to the tooth row).
-      - Distally tapering ischium with constriction at midshaft length (unique among ankylosaurians).
-      - Slender, wedge-like lacrimal forming rostral margin of orbit.
-      - Long, slender retroarticular process.
-      - Ratio of humerus to femur length = 0.88, notably higher than most known ankylosaurians.
-      - Width of proximal humerus is half the length of the humeral shaft (ratio ~0.50, distinct from Liaoningosaurus at 0.38).
+      - Jaw joint level with the tooth row of the dentary.
+      - Ischium that tapers toward its lower end and is narrowed at the middle of the shaft.
+      - Unique combination of a long retroarticular process; a slender, wedge-like lacrimal; a humerus 0.88 times as long as the femur, with an upper end half as wide as the shaft is long; and nearly triangular unguals.
     appearance:
       features:
         - body armor
@@ -56141,9 +56171,11 @@ genera:
       integument: scaled
       evidence: inferred
     diagnostic_features:
-      - One or more caudosacral vertebrae with articular faces lying in different planes, a condition not described in other sauropods
-      - Pleurocoels on the caudosacral vertebrae
-      - Complete, unforked prespinal lamina on the posterior dorsal vertebrae
+      - Anterior dorsal vertebrae with a stout pillar on the midline, hollowed by air spaces, between the neural canal and the lower edge of the intraprezygapophyseal lamina.
+      - Middle dorsal vertebrae with large, deep pleurocoels that contain three inner laminae.
+      - Metacarpal I with a distal condyle that is expanded backward.
+      - Metacarpal III with a flange on the inner side of its lower end.
+      - Unique combination of anterior dorsal vertebrae with a medial centroprezygapophyseal lamina that forms the lower inner edge of a nearly rectangular fossa; anterior caudal centra that are flat to slightly concave in front and flat at the rear; a scapular blade that isn't expanded at its end and is D-shaped in cross section; a fairly slender humerus with a square upper outer corner and distal condyles that don't point forward; an ischium with a large lower blade, notched below the pubic peduncle; and a femur that is flattened from front to back.
     identifiers:
       - source: pbdb
         id: "38688"
@@ -56206,7 +56238,7 @@ genera:
             min: 12000
             max: 12000
         erected_in: delcorro1975a
-        described_in: salgado1993a
+        described_in: carballido2011b
         authors: del Corro, G.
         described: 1975
     references:
@@ -56244,6 +56276,25 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25023-6
         notes: Source of the hip height estimate.
+      - id: carballido2011b
+        authors: Carballido, J. L.; Pol, D.; Cerda, I.; Salgado, L.
+        year: 2011
+        title: "The osteology of Chubutisaurus insignis del Corro, 1975 (Dinosauria: Neosauropoda) from the 'middle' Cretaceous of central Patagonia, Argentina"
+        journal: Journal of Vertebrate Paleontology
+        volume: "31"
+        issue: "1"
+        pages: 93-110
+        doi: 10.1080/02724634.2011.539651
+        notes: Redescribes the holotype with new material from its quarry, and emends the diagnosis.
+      - id: d'emic2012b
+        authors: D'Emic, M. D.
+        year: 2012
+        title: The early evolution of titanosauriform sauropod dinosaurs
+        journal: Zoological Journal of the Linnean Society
+        volume: "166"
+        pages: 624-671
+        doi: 10.1111/j.1096-3642.2012.00853.x
+        notes: Adds two autapomorphies of the metacarpals.
     taxonomy:
       - Life
       - Animalia
@@ -56270,7 +56321,7 @@ genera:
       - Somphospondyli
     authors: del Corro, G.
     described: 1975
-    description: Chubutisaurus (meaning "Chubut lizard") is a genus of somphospondylan sauropod dinosaur named by del Corro in 1975. It lived during the Albian to Cenomanian stages of the Early Cretaceous and the Late Cretaceous in what is now Argentina, in the Cerro Barcino Formation. Its only species is Chubutisaurus insignis. Salgado redescribed it in 1993. Chubutisaurus was a quadrupedal herbivore estimated at about 23 meters long.
+    description: Chubutisaurus (meaning "Chubut lizard") is a genus of somphospondylan sauropod dinosaur named by del Corro in 1975. It lived during the Albian to Cenomanian stages of the Early Cretaceous and the Late Cretaceous in what is now Argentina, in the Cerro Barcino Formation. Its only species is Chubutisaurus insignis. Carballido and colleagues redescribed it in 2011. Chubutisaurus was a quadrupedal herbivore estimated at about 23 meters long.
   Chucarosaurus:
     genus: Chucarosaurus
     parent: Colossosauria
@@ -56282,12 +56333,9 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Ischium with very short and robust iliac peduncle with a poorly developed neck (autapomorphy)
-      - Tibia with articular surface for ascending process of astragalus strongly extended anteriorly, separated from rest of bone by a notch (autapomorphy)
-      - Humerus with proximally convex humeral head separated from major tubercle by a well-defined concavity
-      - Femur with epicondyle extremely developed laterally, close to the lateral condyle
-      - Femur with fourth trochanter located in the proximal third of the femur
-      - Tibia with cnemial crest prominent and medially curved but dorsoventrally short
+      - Ischium with a very short, robust iliac peduncle that has a poorly developed neck.
+      - Tibia whose surface for the ascending process of the astragalus extends far forward and is separated from the rest of the bone by a notch.
+      - Unique combination of a humerus with a convex head set off from the major tubercle by a distinct hollow, a square upper outer corner, a bulge for the coracobrachialis muscle in the fossa on the upper front surface, a slightly S-shaped upper edge that is higher on the inner side, an undivided radial condyle, and an outer edge that is almost straight for 75% of its length; an ischium whose contact for the pubis is longer than the pubic peduncle is from front to back; a femur with an epicondyle that projects far to the side, close to the lateral condyle, and a head that rises above the greater trochanter; and a tibia with a prominent, inwardly curved but short cnemial crest.
     appearance:
       integument: scaled
       evidence: inferred
@@ -56406,11 +56454,7 @@ genera:
       - fluvial
       - lacustrine
     diagnostic_features:
-      - Dorsal and caudal vertebrae amphiplatyan; four sacral plus one robust dorsosacral vertebrae completely fused with fenestrated dorsal surface
-      - Armor thick and large, consisting of both spinous plates and pear-shaped dorsal plates with constricted acute apex and expanded transverse base
-      - Femoral shaft tubular, straight, and lacks a fourth trochanter; femur-tibia ratio approximately 1.26 (proportionally long tibia)
-      - Astragalus and calcaneum completely fused to distal tibia and fibula
-      - Dentition small and slender in tight alignment but not superimposed; crowns asymmetrical and crescentic with weak enamel and inconspicuous denticles
+      - Unique combination of sacral ribs that are all angled strongly backward and outward, and anterior iliac processes that diverge little from the midline of the body.
     appearance:
       features:
         - dermal plates
@@ -56479,6 +56523,7 @@ genera:
             min: 4
             max: 4
         erected_in: dong1983a
+        described_in: maidment2006a
         authors: Dong, Z.; Zhou, S.; Zhang, H.
         described: 1983
     notable_specimens:
@@ -56535,6 +56580,17 @@ genera:
         pages: 401-408
         doi: 10.1111/pala.12291
         notes: Recovered Chungkingosaurus in a basal clade with Huayangosaurus in their stegosaur phylogeny.
+      - id: maidment2006a
+        authors: Maidment, S. C. R.; Wei, G.
+        year: 2006
+        title: A review of the Late Jurassic stegosaurs (Dinosauria, Stegosauria) from the People's Republic of China
+        journal: Geological Magazine
+        publisher: Cambridge University Press (CUP)
+        volume: "143"
+        issue: "5"
+        pages: 621-634
+        doi: 10.1017/s0016756806002500
+        notes: Redescribes the holotype, revises the diagnosis and removes the referred specimens.
     taxonomy:
       - Life
       - Animalia
@@ -56551,7 +56607,7 @@ genera:
       - Stegosauria
     authors: Dong, Z.; Zhou, S.; Zhang, H.
     described: 1983
-    description: Chungkingosaurus (meaning "Chongqing lizard") is a genus of stegosaur dinosaur of uncertain placement named by Dong and colleagues in 1983. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. Its only species is Chungkingosaurus jiangbeiensis. Chungkingosaurus was a quadrupedal herbivore estimated at about 4 meters long. Aspects of its classification are disputed.
+    description: Chungkingosaurus (meaning "Chongqing lizard") is a genus of stegosaur dinosaur of uncertain placement named by Dong and colleagues in 1983. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. Its only species is Chungkingosaurus jiangbeiensis. Maidment and Wei redescribed it in 2006. Chungkingosaurus was a quadrupedal herbivore estimated at about 4 meters long. Aspects of its classification are disputed.
   Cienciargentina:
     genus: Cienciargentina
     parent: Rebbachisauridae
@@ -56566,12 +56622,7 @@ genera:
       integument: scaled
       evidence: inferred
     diagnostic_features:
-      - Cervical epipophyses absent
-      - Dorsal centra amphicoelous to slightly opisthocoelous anteriorly and slightly opisthocoelous posteriorly; mid and posterior dorsals with an intrapostzygapophyseal lamina supporting the postzygapophyses, an accessory spinodiapophyseal lamina, and a spinoparapophyseal lamina on the posterior neural arches
-      - Anterior caudal vertebrae with the spinoprezygapophyseal lamina more robust than the spinopostzygapophyseal lamina, and transverse processes bearing a full suite of diapophyseal laminae (anterior and posterior centrodiapophyseal, prezygodiapophyseal, and postzygodiapophyseal)
-      - Posterior caudal vertebrae with the neural spine strongly displaced posteriorly and a length-to-height ratio of 5 or greater
-      - Forked chevrons lacking anterior and posterior projections
-      - Ischium with a constriction (neck) in the iliac peduncle and an ischial tuberosity; femoral head dorsally directed, rising well above the level of the greater trochanter
+      - Unique combination of cervical vertebrae without epipophyses, the posterior ones with a single pleurocoel on each side; anterior dorsal centra that are amphicoelous to slightly opisthocoelous and posterior ones that are slightly opisthocoelous; posterior dorsal neural spines that are long from front to back; middle and posterior dorsal vertebrae with an intrapostzygapophyseal lamina below the postzygapophyses and an accessory spinodiapophyseal lamina; a spinoparapophyseal lamina on the posterior dorsal vertebrae; slightly procoelous first caudal vertebrae; anterior caudal vertebrae whose lateral lamina forms from two laminae that fuse halfway up the neural spine, with the spinoprezygapophyseal lamina stouter than the spinopostzygapophyseal one, and with all four diapophyseal laminae on the transverse processes; posterior caudal vertebrae at least 5 times as long as they are tall, with the neural spine set far back; forked chevrons without front and rear projections; an ischium with a neck in its iliac peduncle and an ischial tuberosity; and a femoral head that points upward, well above the greater trochanter.
     identifiers:
       - source: pbdb
         id: "507183"
@@ -57008,12 +57059,10 @@ genera:
     paleoenvironment:
       - arid
     diagnostic_features:
-      - Anterodorsally sloping occiput and quadrate (if braincase positioned horizontally)
-      - Parietal much longer along the midline than the frontal, reaching nearly to the level of the anterior end of the orbit
-      - Ascending process of the jugal perpendicular to the horizontal ramus rather than extending posterodorsally
-      - Ascending process of the premaxilla vertical rather than sloping posterodorsally
-      - Cervical vertebrae more elongate (approximately twice as long as they are wide)
-      - Ischia form a symphysis distally
+      - Parietal that is much longer on the midline than the frontal and reaches forward nearly to the level of the front of the orbit.
+      - Elongate cervical vertebrae, about twice as long as they are wide.
+      - Foremost cervical vertebrae with pleurocoels so large that they pierce the whole centrum from side to side (putative autapomorphy).
+      - Unique combination of an occiput and quadrate that slope up and forward; a jugal whose ascending process stands at a right angle to the rest of the bone; a nearly circular external naris; a premaxilla with a vertical ascending process; a tall nasal with many air spaces; a short skull and mandible; frontals and parietals without a convex crest; and a metacarpal I that isn't very broad.
     appearance:
       features:
         - hollow cranial crest
@@ -57078,6 +57127,7 @@ genera:
             min: 75
             max: 110
         erected_in: clark2001a
+        described_in: clark2002a
         authors: Clark, J. M.; Norell, M. A.; Barsbold, R.
         described: 2001
     notable_specimens:
@@ -57157,6 +57207,16 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25021-2
         notes: Source of the hip height estimate, and the appearance features.
+      - id: clark2002a
+        authors: Clark, J. M.; Norell, M. A.; Rowe, T.
+        year: 2002
+        title: Cranial anatomy of Citipati osmolskae (Theropoda, Oviraptorosauria), and a reinterpretation of the holotype of Oviraptor philoceratops
+        journal: American Museum Novitates
+        publisher: American Museum of Natural History
+        issue: "3364"
+        pages: 1-24
+        doi: 10.1206/0003-0082(2002)364<0001:CAOCOT>2.0.CO;2
+        notes: Describes the skull of the holotype and gives the latest diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -57181,7 +57241,7 @@ genera:
       - Citipatiinae
     authors: Clark, J. M.; Norell, M. A.; Barsbold, R.
     described: 2001
-    description: Citipati is a genus of citipatiine theropod dinosaur named by Clark and colleagues in 2001. It lived during the Campanian stage of the Late Cretaceous in what is now Mongolia, in the Djadokhta Formation. Its only species is Citipati osmolskae. Citipati was a bipedal omnivore estimated at 2.5 to 2.9 meters long. Well-known specimens include "Big Mama" and "Big Auntie".
+    description: Citipati is a genus of citipatiine theropod dinosaur named by Clark and colleagues in 2001. It lived during the Campanian stage of the Late Cretaceous in what is now Mongolia, in the Djadokhta Formation. Its only species is Citipati osmolskae. Clark and colleagues redescribed it in 2002. Citipati was a bipedal omnivore estimated at 2.5 to 2.9 meters long. Well-known specimens include "Big Mama" and "Big Auntie".
   Citipes:
     genus: Citipes
     parent: Caenagnathidae
@@ -57195,9 +57255,7 @@ genera:
       - fluvial
       - coastal
     diagnostic_features:
-      - Distal tarsals III and IV coossified with each other and proximal metatarsus at maturity
-      - Metatarsals II and IV lacking posteriorly protruding proximal ends (in contrast to Elmisaurus rarus)
-      - Metatarsal III with prominent cruciate ridges on posterior surface
+      - Unique combination of distal tarsals III and IV that are fused to each other and to the metatarsus in adults; metatarsals II and IV whose upper ends don't stick out at the rear; and a metatarsal III with prominent crossed ridges on its rear surface.
     appearance:
       integument: feathered
       evidence: inferred
@@ -249714,16 +249772,96 @@ stratigraphy:
           Cited by Niebuhr (2014) as the basis for the first description of the Painten Formation.
   Paja:
     rank: formation
-    description: The Paja Formation is a formation in Boyacá Department, Colombia, dated to the Barremian to Aptian stages of the Early Cretaceous. The dinosaur Padillasaurus is known from it.
+    description: |
+      The Paja Formation is a formation in Boyacá Department, Colombia, dated to the Hauterivian to Albian stages of the Early Cretaceous. The dinosaur Padillasaurus is known from it.
+
+      The formation is a succession of black marine shale and claystone with calcareous concretions and, in places, gypsum, in the Eastern Cordillera of Colombia. It takes its name from Quebrada La Paja, a stream that enters the Río Sogamoso in Santander. Morales (1958) gave the bank of that stream as its typical exposure, and Montoya Arenas (2019) measured 288 m of rock there. Etayo-Serna (1965, 1968) mapped the formation south to Villa de Leiva, in Boyacá, where it is thicker and has three informal members: lower black shales, variegated claystones with gypsum, and claystones with hollow nodules. The middle member there has yielded plesiosaurs, ichthyosaurs and turtles, reviewed by Noè and Gómez-Pérez (2020), and the sauropod Padillasaurus, which Carballido and colleagues (2015) dated to the Barremian from the ammonites found with it. The formation is not of one age throughout. At Villa de Leiva the lower member holds Hauterivian ammonites. At the type section, and at Barichara, where Patarroyo (1997) collected ammonites from the lowest 10 m, the base is early Barremian. Morales (1958) found the base to be Aptian farther north in the Middle Magdalena Valley, and Gaona-Narváez and colleagues (2013) dated it early Aptian at Curití, where it lies above a gap in the record. The top is late Aptian at Villa de Leiva and at Barichara, and Montoya Arenas (2019) dated the highest beds of the type section early Albian. Guerrero (2002) placed the lower member at Villa de Leiva in a new unit, the Villa de Leiva Formation, which leaves the Paja there Barremian and Aptian. Noè and Gómez-Pérez (2020) and Patarroyo (2020) keep the member in the Paja.
     period:
       name:
         - Early Cretaceous
       stage:
+        - Hauterivian
         - Barremian
         - Aptian
-      from_ma: 125.77
-      to_ma: 113.2
+        - Albian
+      from_ma: 132.6
+      to_ma: 100.5
     references:
+      - id: morales1958a
+        authors: Morales, L. G.
+        year: 1958
+        title: General geology and oil occurrences of Middle Magdalena Valley, Colombia
+        book: Habitat of Oil (Weeks, L. G., ed.)
+        publisher: American Association of Petroleum Geologists, Tulsa
+        pages: 641-695
+        notes: |
+          Gives the typical exposure at Quebrada La Paja on the Río Sogamoso, and dates the formation Barremian and Aptian in the south and Aptian in the north from ammonites.
+      - id: etayo-serna1965a
+        authors: Etayo-Serna, F.
+        year: 1965
+        also_cited_as:
+          - year: 1968
+        title: Sinopsis estratigráfica de la región de Villa de Leiva y zonas próximas
+        journal: Boletín de Geología
+        volume: "21"
+        pages: 19-32
+        notes: |
+          Describes the three members at Villa de Leiva and dates them late Hauterivian, early Barremian to late Aptian, and late Aptian.
+      - id: etayo-serna1968a
+        authors: Etayo-Serna, F.
+        year: 1968
+        title: El Sistema Cretáceo en la región de Villa de Leiva y zonas próximas
+        journal: Geología Colombiana
+        volume: "5"
+        pages: 5-74
+        notes: |
+          Dates the lower member Hauterivian from Olcostephanus and places the local base of the Barremian low in the middle member.
+      - id: renzoni1981a
+        authors: Renzoni, G.
+        year: 1981
+        title: Geología del Cuadrángulo J-12, Tunja
+        journal: Boletín Geológico
+        volume: "24"
+        issue: "2"
+        notes: |
+          Maps the formation in the Tunja quadrangle and names a sandy member low in it.
+      - id: patarroyo1997a
+        authors: Patarroyo, P.
+        year: 1997
+        title: Barremiano inferior en la base de la Formación Paja, Barichara, Santander - Colombia
+        journal: Geología Colombiana
+        volume: "22"
+        pages: 135-138
+        notes: |
+          Dates the lowest 10 m at Barichara early Barremian, and the formation there up to the late Aptian.
+      - id: guerrero2002a
+        authors: Guerrero, J.
+        year: 2002
+        title: "A proposal on the classification of systems tracts: application to the allostratigraphy and sequence stratigraphy of the Cretaceous Colombian Basin. Part 1: Berriasian to Hauterivian"
+        journal: Geología Colombiana
+        volume: "27"
+        pages: 3-25
+        notes: |
+          Places the lower member at Villa de Leiva in a new Villa de Leiva Formation, of late Hauterivian age.
+      - id: guerrero2002b
+        authors: Guerrero, J.
+        year: 2002
+        title: "A proposal on the classification of systems tracts: application to the allostratigraphy and sequence stratigraphy of the Cretaceous Colombian Basin. Part 2: Barremian to Maastrichtian"
+        journal: Geología Colombiana
+        volume: "27"
+        pages: 27-49
+        notes: |
+          Restricts the formation at Villa de Leiva to the two upper members, Barremian and Aptian.
+      - id: gaona-narváez2013a
+        authors: Gaona-Narváez, T.; Maurrasse, F. J. M. R.; Etayo-Serna, F.
+        year: 2013
+        title: Geochemistry, palaeoenvironments and timing of Aptian organic-rich beds of the Paja Formation (Curití, Eastern Cordillera, Colombia)
+        journal: Geological Society, London, Special Publications
+        volume: "382"
+        pages: 31-48
+        doi: 10.1144/SP382.6
+        notes: |
+          Dates the base at Curití early Aptian from ammonites and carbon isotopes, above a gap in the record.
       - id: carballido2015a
         authors: Carballido, J. L.; Pol, D.; Parra Ruge, M. L.; Padilla Bernal, S.; Páramo-Fonseca, M. E.; Etayo-Serna, F.
         year: 2015
@@ -249734,7 +249872,53 @@ stratigraphy:
         issue: "5"
         doi: 10.1080/02724634.2015.980505
         notes: |
-          Gives the Padillasaurus horizon as "marine sediments of the Paja Formation (Barremian), close to the locality of Villa de Leiva", Colombia.
+          Places Padillasaurus in the middle member near Villa de Leiva and dates it Barremian from the ammonites found with it.
+      - id: montoyaarenas2019a
+        authors: Montoya Arenas, D. M.
+        year: 2019
+        title: "Formación La Paja: descripción de la sección tipo. Influencia de los tapices microbiales en su génesis"
+        book: Estudios geológicos y paleontológicos sobre el Cretácico en la región del embalse del río Sogamoso, Valle Medio del Magdalena (Etayo-Serna, F., ed.)
+        series: Compilación de los Estudios Geológicos Oficiales en Colombia
+        volume: "23"
+        pages: 55-156
+        publisher: Servicio Geológico Colombiano, Bogotá
+        notes: |
+          Describes the type section, 288 m thick, and dates it Barremian to early Albian from ammonites.
+      - id: etayo-serna2019a
+        authors: Etayo-Serna, F.; Guzmán-Ospitia, G.
+        year: 2019
+        title: "Formación Rosa Blanca: subdivisión de la Formación y propuesta de Neoestratotipo. Sección laguna El Sapo, vereda El Carrizal, municipio de Zapatoca, departamento de Santander"
+        book: Estudios geológicos y paleontológicos sobre el Cretácico en la región del embalse del río Sogamoso, Valle Medio del Magdalena (Etayo-Serna, F., ed.)
+        series: Compilación de los Estudios Geológicos Oficiales en Colombia
+        volume: "23"
+        pages: 1-54
+        publisher: Servicio Geológico Colombiano, Bogotá
+        notes: |
+          Treats limestones with Barremian ammonites, earlier placed in the Rosa Blanca Formation, as lateral facies of the formation.
+      - id: noè2020a
+        authors: Noè, L. F.; Gómez-Pérez, M.
+        year: 2020
+        title: "Plesiosaurs, palaeoenvironments, and the Paja Formation Lagerstätte of central Colombia: an overview"
+        book: The Geology of Colombia, Volume 2 Mesozoic (Gómez, J.; Pinilla-Pachon, A. O., eds.)
+        series: Publicaciones Geológicas Especiales
+        volume: "36"
+        pages: 441-483
+        publisher: Servicio Geológico Colombiano, Bogotá
+        doi: 10.32685/pub.esp.36.2019.13
+        notes: |
+          Reviews the formation and its marine reptiles at Villa de Leiva, with three members, and reports that the Villa de Leiva Formation has not been widely adopted.
+      - id: patarroyo2020a
+        authors: Patarroyo, P.
+        year: 2020
+        title: "Barremian deposits of Colombia: a special emphasis on marine successions"
+        book: The Geology of Colombia, Volume 2 Mesozoic (Gómez, J.; Pinilla-Pachon, A. O., eds.)
+        series: Publicaciones Geológicas Especiales
+        volume: "36"
+        pages: 403-439
+        publisher: Servicio Geológico Colombiano, Bogotá
+        doi: 10.32685/pub.esp.36.2019.12
+        notes: |
+          Gives the formation at Villa de Leyva as Hauterivian to Aptian and reviews its Barremian ammonites.
       - id: bellardini2022a
         authors: Bellardini, F.; Coria, R. A.; Pino, D. A.; Windholz, G. J.; Baiano, M. A.; Martinelli, A. G.
         year: 2022
@@ -249745,7 +249929,7 @@ stratigraphy:
         pages: 1333-1393
         doi: 10.1093/zoolinnean/zlac003
         notes: |
-          Reports the same postcranial elements as "found in the Barremian-Aptian outcrops of the Colombian Paja Formation".
+          Repeats the Barremian–Aptian age from Carballido and colleagues (2015).
   Paluxy:
     rank: formation
     parent: Trinity
