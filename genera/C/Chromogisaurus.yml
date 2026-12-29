@@ -8,13 +8,14 @@ locomotion: bipedal
 paleoenvironment:
   - fluvial
 diagnostic_features:
-  - Proximal caudals without median notch separating the postzygapophyses
-  - Femoral lateral surface with deep and large fossa immediately below the
-    trochanteric shelf (autapomorphy)
-  - Metatarsal II with strongly dorsoventrally asymmetric distal condyles
-    (autapomorphy)
-  - Ilium with strongly posteriorly developed postacetabular process
-  - Incipiently perforated acetabulum
+  - Fibula with a long, rough scar on the inner surface of its upper end, next
+    to the front edge of the shaft.
+  - Metatarsal II whose two distal condyles differ strongly in height.
+  - Unique combination of an ilium whose postacetabular process projects far
+    backward; an acetabulum that is only slightly open in its iliac part; a
+    supraacetabular crest that projects little to the side but is strongly
+    concave where it faces the acetabulum; and a femur whose lateral condyle is
+    smaller than the medial one.
 appearance:
   integument: scaled
   evidence: inferred
@@ -64,7 +65,10 @@ species:
         min: 2.0
         max: 2.0
     erected_in: ezcurra2010a
+    described_in: martínez2012a
 references:
   - id: ezcurra2010a
   - id: jones2026b
     notes: Source of the mass and hip height estimates.
+  - id: martínez2012a
+    notes: Redescribes the holotype and revises the diagnosis.

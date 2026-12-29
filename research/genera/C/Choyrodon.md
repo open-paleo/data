@@ -1,5 +1,21 @@
 # *Choyrodon*
 
+## Which characters diagnose *Choyrodon*?
+
+*2026-12-28*
+
+**Conclusion.** The sixteen that Gates and colleagues (2018) give, seven of them marked as autapomorphies. Two of the seven join the combination, because the same paper reports them in other iguanodontians: the horizontal upper edge of the maxilla and the opisthotic process that wraps over the supraoccipital. The folds of the surangular are entered as putative. Governs `diagnostic_features` on [*Choyrodon*](../../../genera/C/Choyrodon.yml).
+
+**Evidence.**
+- gates2018a, p. 9: "the dorsal surface of the maxilla is horizontal, a condition similar to Proa".
+- gates2018a, p. 21, on the opisthotic: "such overlap is seen on Jintasaurus".
+- gates2018a, p. 29, on the surangular: "Until new evidence arises we consider this feature an autapomorphy".
+
+**Ruled out.**
+- *The opisthotic process as an autapomorphy.* A list on p. 40 of the same paper calls it "not observed on other iguanodontians to date", which its own description contradicts.
+
+**Open.** Whether the antorbital fenestra is a sign of youth. Gates and colleagues can't rule that out.
+
 ## Which Khuren Dukh site is the *Choyrodon* holotype from?
 
 *2026-08-15*

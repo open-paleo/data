@@ -8,17 +8,17 @@ locomotion: bipedal
 paleoenvironment:
   - arid
 diagnostic_features:
-  - Anterodorsally sloping occiput and quadrate (if braincase positioned
-    horizontally)
-  - Parietal much longer along the midline than the frontal, reaching nearly to
-    the level of the anterior end of the orbit
-  - Ascending process of the jugal perpendicular to the horizontal ramus rather
-    than extending posterodorsally
-  - Ascending process of the premaxilla vertical rather than sloping
-    posterodorsally
-  - Cervical vertebrae more elongate (approximately twice as long as they are
-    wide)
-  - Ischia form a symphysis distally
+  - Parietal that is much longer on the midline than the frontal and reaches
+    forward nearly to the level of the front of the orbit.
+  - Elongate cervical vertebrae, about twice as long as they are wide.
+  - Foremost cervical vertebrae with pleurocoels so large that they pierce the
+    whole centrum from side to side (putative autapomorphy).
+  - Unique combination of an occiput and quadrate that slope up and forward; a
+    jugal whose ascending process stands at a right angle to the rest of the
+    bone; a nearly circular external naris; a premaxilla with a vertical
+    ascending process; a tall nasal with many air spaces; a short skull and
+    mandible; frontals and parietals without a convex crest; and a metacarpal I
+    that isn't very broad.
 appearance:
   features:
     - hollow cranial crest
@@ -72,6 +72,7 @@ species:
         min: 75
         max: 110
     erected_in: clark2001a
+    described_in: clark2002a
 notable_specimens:
   - nickname: "Big Mama"
     specimen_id: [IGM 100/979]
@@ -106,3 +107,5 @@ references:
   - id: norell2018a
   - id: jones2026c
     notes: Source of the hip height estimate, and the appearance features.
+  - id: clark2002a
+    notes: Describes the skull of the holotype and gives the latest diagnosis.

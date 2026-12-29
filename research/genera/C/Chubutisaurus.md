@@ -1,5 +1,22 @@
 # *Chubutisaurus*
 
+## Which diagnosis does *Chubutisaurus* carry?
+
+*2026-12-28*
+
+**Conclusion.** The emended diagnosis of Carballido and colleagues (2011), with two characters of the metacarpals that D'Emic (2012) adds as unique. One of its three autapomorphies, the medial lamina below the prezygapophyses, was later found in a South African vertebra, so it joins the combination. The other combination characters are those by which the authors set the genus apart from related sauropods. Governs `diagnostic_features` and `described_in: carballido2011b` on [*Chubutisaurus*](../../../genera/C/Chubutisaurus.yml).
+
+**Evidence.**
+- carballido2011b, p. 95: "Large titanosauriform sauropod characterized by the following autapomorphies".
+- d'emic2012b, p. 667: "Features listed without a number following them are unique autapomorphies".
+- mcphee2016b, p. 234, on the lamina in the vertebra AM 6125: "currently only recognized within the anterior dorsal vertebrae of the somphospondylan Chubutisaurus".
+
+**Ruled out.**
+- *The fused laminae of the neural spine.* Carballido and colleagues suggest them as a further autapomorphy, but "prefer not to include it", because the bone is poorly preserved.
+- *The characters of Salgado (1993).* Salgado gave them as tentative, until a better diagnosis could be made, and the emended diagnosis doesn't keep them.
+
+**Open.** Nothing.
+
 ## Was Del Corro's *Chubutisaurus* paper published in 1974 or 1975?
 
 *2026-10-18*
@@ -60,6 +77,9 @@
 
 ## References
 
+- `carballido2011b`: Carballido, J. L.; Pol, D.; Cerda, I.; Salgado, L. (2011). The osteology of Chubutisaurus insignis del Corro, 1975 (Dinosauria: Neosauropoda) from the 'middle' Cretaceous of central Patagonia, Argentina. *Journal of Vertebrate Paleontology* 31(1): 93-110. doi:10.1080/02724634.2011.539651
+- `d'emic2012b`: D'Emic, M. D. (2012). The early evolution of titanosauriform sauropod dinosaurs. *Zoological Journal of the Linnean Society* 166: 624-671. doi:10.1111/j.1096-3642.2012.00853.x
+- `mcphee2016b`: McPhee, B. W.; Mannion, P. D.; de Klerk, W. J.; Choiniere, J. N. (2016). High diversity in the sauropod dinosaur fauna of the Lower Cretaceous Kirkwood Formation of South Africa: implications for the Jurassic-Cretaceous transition. *Cretaceous Research* 59: 228-248. doi:10.1016/j.cretres.2015.11.006
 - `delcorro1975a`: del Corro, G. (1975). Un nuevo sauropodo del Cretácico Superior [A new sauropod from the Upper Cretaceous]. *Actas del Primer Congreso Argentino de Paleontologia y Bioestratigrafia* 2: 229-240.
 - `rauhut2003d`: Rauhut, O. W. M.; Cladera, G.; Vickers-Rich, P.; Rich, T. H. (2003). Dinosaur remains from the Lower Cretaceous of the Chubut Group, Argentina. *Cretaceous Research* 24(5): 487-497. doi:10.1016/S0195-6671(03)00067-3
 - `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
