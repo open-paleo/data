@@ -1,5 +1,21 @@
 # *Corythoraptor*
 
+## Which characters diagnose *Corythoraptor*?
+
+*2026-12-29*
+
+**Conclusion.** Those of Lü and colleagues (2017), as the one combination they give. The length of the neck against the trunk is left out, because the trunk can't be measured. Governs `diagnostic_features` on [*Corythoraptor*](../../../genera/C/Corythoraptor.yml).
+
+**Evidence.**
+- lü2017a, p. 2: "An oviraptorosaurian dinosaur with the following unique combination of characters".
+- lü2017a, p. 6: "Only the first six dorsal vertebrae are exposed, thus the total number of the dorsal vertebrae is not determined."
+
+**Ruled out.**
+- *A neck twice as long as the trunk.* The diagnosis gives this ratio, which needs a complete trunk.
+- *The crest as an autapomorphy.* Lü and colleagues list it only in the combination, and Funston and colleagues (2018) describe a "tall, cassowary-like crest" in *Rinchenia* too.
+
+**Open.** Whether the naris is as long as described. Funston (2024) thinks that it is probably smaller.
+
 ## Is *Corythoraptor* the adult of *Banji*?
 
 *2026-10-20*
@@ -24,4 +40,6 @@
 
 ## Other references
 
+- `funston2018a`: Funston, G. F.; Mendonca, S. E.; Currie, P. J.; Barsbold, R. (2018). Oviraptorosaur anatomy, diversity and ecology in the Nemegt Basin. *Palaeogeography, Palaeoclimatology, Palaeoecology* 494: 101-120. doi:10.1016/j.palaeo.2017.10.023
+- `funston2024b`: Funston, G. F. (2024). Osteology of the two-fingered oviraptorid Oksoko avarsan (Theropoda: Oviraptorosauria). *Zoological Journal of the Linnean Society* 202(3): zlae011. doi:10.1093/zoolinnean/zlae011
 - `funston2020a`: Funston, G. F.; Chinzorig, T.; Tsogtbaatar, K.; Kobayashi, Y.; Sullivan, C.; Currie, P. J. (2020). A new two-fingered dinosaur sheds light on the radiation of Oviraptorosauria. *Royal Society Open Science* 7(10): 201184. doi:10.1098/rsos.201184

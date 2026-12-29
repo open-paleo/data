@@ -1,5 +1,21 @@
 # *Crichtonpelta*
 
+## Which diagnosis does *Crichtonpelta* carry?
+
+*2026-12-29*
+
+**Conclusion.** The revised diagnosis of Yang and colleagues (2017), with six characters. They list all six as a combination, but call the upturned tip of the quadratojugal horn autapomorphic in the text, as Arbour and Currie (2015) do, so it stands on its own. Governs `diagnostic_features` and `described_in: yang2017a` on [*Crichtonpelta*](../../../genera/C/Crichtonpelta.yml).
+
+**Evidence.**
+- yang2017a, p. 782: "Differing from all other ankylosaurs in possessing the following unique combination of characters".
+- yang2017a, p. 783: "as well as the autapomorphic dorsally directed apex of quadratojugal horn".
+- arbour2015a, p. 23: "One autapomorphy is present in *Crichtonpelta*".
+
+**Ruled out.**
+- *The proportions of the jugal and the squamosal horns.* Arbour and Currie compare them with *Pinacosaurus*, *Gobisaurus* and *Shamosaurus*, and the revision of 2017 leaves them out.
+
+**Open.** Nothing.
+
 ## Is the coordinate Arbour and Currie print for *Crichtonpelta* the holotype's?
 
 *2026-08-17*
@@ -19,6 +35,7 @@
 
 ## References
 
+- `yang2017a`: Yang, J.; You, H.; Xie, L.; Zhou, H. (2017). A new specimen of Crichtonpelta benxiensis (Dinosauria: Ankylosaurinae) from the mid-Cretaceous of Liaoning Province, China. *Acta Geologica Sinica (English Edition)* 91(3): 781-790. doi:10.1111/1755-6724.13308
+- `arbour2015a`: Arbour, V. M.; Currie, P. J. (2015). Systematics, phylogeny and palaeobiogeography of the ankylosaurid dinosaurs. *Journal of Systematic Palaeontology* 14(5): 385-444. doi:10.1080/14772019.2015.1059985
 - `lü2007b`: Lü, J.; Ji, Q.; Gao, Y.; Li, Z. (2007). A New Species of the Ankylosaurid Dinosaur Crichtonsaurus (Ankylosauridae: Ankylosauria) from the Cretaceous of Liaoning Province, China. *Acta Geologica Sinica (English Edition)* 81(6): 883-897. doi:10.1111/j.1755-6724.2007.tb01010.x
 - `dong2002a`: Dong, Z. (2002). A new armored dinosaur (Ankylosauria) from Beipiao Basin, Liaoning Province, northeastern China. *Vertebrata PalAsiatica* 40(4): 276-285.
-- `arbour2015a`: Arbour, V. M.; Currie, P. J. (2015). Systematics, phylogeny and palaeobiogeography of the ankylosaurid dinosaurs. *Journal of Systematic Palaeontology* 14(5): 385-444. doi:10.1080/14772019.2015.1059985

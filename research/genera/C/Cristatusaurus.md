@@ -1,5 +1,21 @@
 # *Cristatusaurus*
 
+## Which characters diagnose *Cristatusaurus*?
+
+*2026-12-29*
+
+**Conclusion.** Those of Taquet and Russell (1998), the only formal diagnosis, given as one combination because they mark none as unique. It is a comparison with *Spinosaurus maroccanus*. The evenly spaced tooth sockets of the premaxilla are left out, because the type specimen has a gap there. Governs `diagnostic_features` on [*Cristatusaurus*](../../../genera/C/Cristatusaurus.yml).
+
+**Evidence.**
+- taquet1998a, p. 350: "Differential diagnosis".
+- lacerda2022a, p. 2103, on the type: "has a small diastema between the fourth and fifth premaxillary alveoli".
+
+**Ruled out.**
+- *The features by which Lacerda and colleagues (2022) set it apart.* They don't present them as a diagnosis, and caution that they may come from age or individual variation.
+- *The low, convex palate as an autapomorphy.* Lacerda and colleagues credit this to Sales and Schultz (2017), who report the same condition in *Baryonyx* and *Oxalaia*.
+
+**Open.** Whether the characters set it apart from *Suchomimus*. Sales and Schultz find the crest on the premaxilla in both.
+
 ## Is *Cristatusaurus* a valid genus, and is it a baryonychine?
 
 *2026-10-19*
@@ -52,11 +68,11 @@
 
 ## References
 
+- `taquet1998a`: Taquet, P.; Russell, D. A. (1998). New data on spinosaurid dinosaurs from the early cretaceous of the Sahara. *Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science* 327(5): 347-353. doi:10.1016/s1251-8050(98)80054-2
+- `lacerda2022a`: Lacerda, M. B. S.; Grillo, O. N.; Romano, P. S. R. (2022). Rostral morphology of Spinosauridae (Theropoda, Megalosauroidea): premaxilla shape variation and a new phylogenetic inference. *Historical Biology* 34(11): 2089-2109. doi:10.1080/08912963.2021.2000974
 - `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `sales2017a`: Sales, M. A. F.; Schultz, C. L. (2017). Spinosaur taxonomy and evolution of craniodental features: Evidence from Brazil. *PLOS ONE* 12(11): e0187070. doi:10.1371/journal.pone.0187070
-- `lacerda2022a`: Lacerda, M. B. S.; Grillo, O. N.; Romano, P. S. R. (2022). Rostral morphology of Spinosauridae (Theropoda, Megalosauroidea): premaxilla shape variation and a new phylogenetic inference. *Historical Biology* 34(11): 2089-2109. doi:10.1080/08912963.2021.2000974
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
-- `taquet1998a`: Taquet, P.; Russell, D. A. (1998). New data on spinosaurid dinosaurs from the early cretaceous of the Sahara. *Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science* 327(5): 347-353. doi:10.1016/s1251-8050(98)80054-2
 - `galton1982a`: Galton, P. M.; Taquet, P. (1982). Valdosaurus, a hypsilophodontid dinosaur from the Lower Cretaceous of Europe and Africa. *Geobios* 15(2): 147-159.
 - `sereno1999a`: Sereno, P. C.; Beck, A. L.; Dutheil, D. B.; Larsson, H. C. E.; Lyon, G. H.; Moussa, B.; Sadleir, R. W.; Sidor, C. A.; Varricchio, D. J.; Wilson, G. P.; Wilson, J. A. (1999). Cretaceous Sauropods from the Sahara and the Uneven Rate of Skeletal Evolution Among Dinosaurs. *Science* 286(5443): 1342-1347. doi:10.1126/science.286.5443.1342
 - `taquet1976a`: Taquet, P. (1976). Géologie et paléontologie du gisement de Gadoufaoua (Aptien du Niger). *Cahiers de Paléontologie*.

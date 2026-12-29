@@ -10,13 +10,16 @@ locomotion: bipedal
 paleoenvironment:
   - arid
 diagnostic_features:
-  - Cranium lacking a pronounced crest
-  - Premaxilla with a vertical anterior margin
-  - Maxilla with a large accessory antorbital fenestra
-  - Nasals with three dorsal fenestrae per side
-  - Postorbital extending nearly to the bottom of the orbit
-  - Parietal with a low sagittal crest
-  - Enlarged first manual digit
+  - Nasals with three openings on the upper surface of each side.
+  - Tall nuchal crest across the parietal that rises above the skull roof, so
+    that the top and rear of the skull meet at about 90° (putative
+    autapomorphy).
+  - Unique combination of a skull without a tall crest; a premaxilla with a
+    vertical front edge; a maxilla with a large accessory antorbital fenestra; a
+    postorbital that reaches nearly to the bottom of the orbit; a parietal with
+    a low sagittal crest; an enlarged first finger; a scapula with a small
+    acromion; a tibia with a weak cnemial crest that points forward and outward;
+    and metatarsals that aren't fused at their upper ends.
 appearance:
   features:
     - keratinous beak
@@ -68,7 +71,7 @@ species:
         min: 1.0
         max: 2.0
     erected_in: barsbold1986a
-    described_in: funston2018a
+    described_in: foster2025a
 references:
   - id: barsbold1986a
     notes: In German.
@@ -79,3 +82,5 @@ references:
   - id: jones2026c
     notes: Source of the mass and hip height estimates, and the appearance
       features.
+  - id: foster2025a
+    notes: Describes two more skeletons and gives the latest diagnosis.

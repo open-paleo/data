@@ -1,5 +1,22 @@
 # *Conchoraptor*
 
+## Which diagnosis does *Conchoraptor* carry?
+
+*2026-12-29*
+
+**Conclusion.** The diagnosis of Foster and colleagues (2025), who mark four of their eleven characters as autapomorphies. Two of the four join the combination, because other oviraptorids have them: the large accessory antorbital fenestra and the long postorbital. The tall nuchal crest is entered as putative, since the text calls it only a potential autapomorphy. Governs `diagnostic_features` and `described_in: foster2025a` on [*Conchoraptor*](../../../genera/C/Conchoraptor.yml).
+
+**Evidence.**
+- foster2025a, p. 54: "we can contribute a more comprehensive diagnosis of *Conchoraptor*".
+- foster2025a, p. 51, on the nuchal crest: "we identify a potentially novel cranial autapomorphy of *Conchoraptor*".
+- fanti2012a, p. 5, on the postorbital: "*Citipati* is unusual in that the jugal process extends to the ventral margin of the orbit".
+- clark2002a, p. 17, on *Oviraptor*: "A large accessory antorbital fenestra is present".
+
+**Ruled out.**
+- *The long postorbital and the accessory fenestra as autapomorphies.* Foster and colleagues take both from Funston and colleagues (2018), and neither paper discusses the earlier reports in other genera.
+
+**Open.** Nothing.
+
 ## Is the *Conchoraptor* holotype from the Baruungoyot Formation or the "Red Beds of Hermiin Tsav"?
 
 *2026-08-06*
@@ -32,6 +49,9 @@
 
 ## References
 
+- `foster2025a`: Foster, W.; Norell, M. A.; Balanoff, A. M. (2025). Two new specimens of Conchoraptor gracilis (Theropoda: Oviraptorosauria) from the Late Cretaceous of Mongolia. *American Museum Novitates* 4033: 1-66. doi:10.1206/4033.1
+- `fanti2012a`: Fanti, F.; Currie, P. J.; Badamgarav, D.; Lalueza-Fox, C. (2012). New specimens of Nemegtomaia from the Baruungoyot and Nemegt Formations (Late Cretaceous) of Mongolia. *PLOS ONE* 7(2): e31330. doi:10.1371/journal.pone.0031330
+- `clark2002a`: Clark, J. M.; Norell, M. A.; Rowe, T. (2002). Cranial anatomy of Citipati osmolskae (Theropoda, Oviraptorosauria), and a reinterpretation of the holotype of Oviraptor philoceratops. *American Museum Novitates*: 1-24. doi:10.1206/0003-0082(2002)364<0001:CAOCOT>2.0.CO;2
 - `funston2018a`: Funston, G. F.; Mendonca, S. E.; Currie, P. J.; Barsbold, R. (2018). Oviraptorosaur anatomy, diversity and ecology in the Nemegt Basin. *Palaeogeography, Palaeoclimatology, Palaeoecology* 494: 101-120. doi:10.1016/j.palaeo.2017.10.023
 - `osmólska2004a`: Osmólska, H.; Currie, P. J.; Barsbold, R. (2004). Oviraptorosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 165-183. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0010
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.

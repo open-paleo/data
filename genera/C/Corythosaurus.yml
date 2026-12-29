@@ -11,16 +11,15 @@ paleoenvironment:
   - fluvial
   - coastal
 diagnostic_features:
-  - Skull short with a high anterior helmet-like crest formed by nasals,
-    prefrontals, and frontals
-  - Nasals not separated in front by premaxillaries (unique among known
-    hadrosaur genera at time of description)
-  - Narial opening small; mouth narrow with elongate expanded portion of
-    premaxillary in front of nares
-  - Integument composed of low polygonal non-imbricating tuberculate scales on
-    sides, back, and tail, with rows of conical limpet-like scales on belly
-  - Prefrontal roughly triangular and less extensive than in Stephanosaurus;
-    apparently forms no part of the orbital border
+  - Lateral process of the premaxilla with a wavy upper edge that slopes up and
+    backward in adults.
+  - Forked nasal that forms a much larger part of the outer surface of the crest
+    than the premaxilla does, at every age.
+  - Unique combination of an elongate lateral process of the premaxilla; a crest
+    whose front edge rises steeply from the snout and whose highest point lies
+    above the orbit in adults; a nasal that is deeply forked at the front, most
+    of all in young animals; and an upper process of the premaxilla that doesn't
+    reach behind the postorbital bar.
 appearance:
   integument: scaled
   evidence: direct
@@ -70,7 +69,16 @@ species:
       skull_length_m:
         min: 0.7
         max: 0.7
+    diagnostic_features:
+      - Unique combination of a large, rounded crest that rises almost
+        vertically, at about 115° to the snout (137° in C. intermedius); a
+        smoothly convex rear edge of the crest without a spur, which overhangs
+        the rear of the skull and touches the squamosals; an upper branch of the
+        premaxilla that stops short of the top of the crest, and a lower branch
+        that is only moderately wide; and a lacrimal that just meets the
+        maxilla.
     erected_in: brown1914b
+    described_in: lull1942a
   - name: Corythosaurus intermedius
     etymology: From Latin 'intermedius' ('intermediate'), for the crest form,
       intermediate between those of Lambeosaurus lambei and Corythosaurus
@@ -105,13 +113,23 @@ species:
         min: 9.35
         max: 9.35
     diagnostic_features:
-      - Crest ascending more gradually from the snout and extending farther back,
-        rather than rising abruptly.
-      - Postero-inferior angle of the crest drawn out into a short, stout
-        process.
+      - Unique combination of a high, short crest that rises from the snout at
+        about 137° (115° in the type species); a rear edge of the crest that is
+        slightly concave and ends in a short, slender spur, without overhanging
+        the rear of the skull or touching the squamosals; an upper branch of the
+        premaxilla that reaches nearly to the top of the crest, and a lower
+        branch that widens strongly above the snout; and a lacrimal that doesn't
+        reach the maxilla.
     erected_in: parks1923a
+    described_in: lull1942a
 references:
   - id: brown1914b
   - id: parks1923a
     notes: Original description of Corythosaurus intermedius on skull ROM 776 from
       the Dinosaur Park Formation of Alberta.
+  - id: evans2005a
+    notes: Revises the diagnosis of the genus.
+  - id: lull1942a
+    notes: Gives the latest formal diagnosis of each species.
+  - id: prieto-márquez2010c
+    notes: Lists the shape of the crest as the difference between the two species.
