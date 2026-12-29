@@ -1,5 +1,24 @@
 # Willow Tank
 
+## What does Bohannon's Lower Cretaceous rest on?
+
+*2026-12-28*
+
+**Conclusion.** Supersedes two statements in the entry below: that Bohannon prints no reason for "Lower Cretaceous", and that his 1983 account was not read. Bohannon (1983) gives the reason. He takes the late Early Cretaceous, Albian, age from the fern *Tempskya* and other fossils, citing Ash and Read (1976), and writes that the K–Ar dates of Fleck (1970) agree with the fossil ages; he then gives the formation as about 98 to 96 million years old and Albian. No field changes. The Albian is already recorded, and this adds no independent claim to it: the fossil age is relayed from Ash and Read (1976), which was not read, and Albian for 98 to 96 million years is a label from the time scale of the day; on the chart of December 2024 those numbers are Cenomanian. Carpenter (1989), a thesis, gives the same Albian on the same fern and the same dates, and a thesis cannot be the only source for an age.
+
+Bohannon (1983) prints Fleck's dates as 96.4 and 98.4, as Fleck does, although his maps of 1981 and 1982 have 98.4 and 98.6. Carpenter (1989) has the slip in the text and in the chart of the Cretaceous units: 98.6 and 98.4. That chart divides the formation into a Basal Conglomerate Member and an Upper Shale Member, the two members of Bonde and colleagues (2008), and draws the Albian–Cenomanian line across the Upper Shale Member, near its top. Bohannon (1983) describes a basal conglomerate under claystone and names no members. Governs nothing on [Willow Tank](../../../stratigraphy/w/willow-tank.yml); it explains the epoch on Bohannon's maps.
+
+**Evidence.**
+- bohannon1983a, p. 130: "The Lower Cretaceous Willow Tank is chiefly claystone deposited in a swamp environment (Ash and Read, 1976)".
+- bohannon1983a, p. 130: the fern *Tempskya* and other fossils "indicate that these beds are late Early Cretaceous (Albian) in age (Ash and Read, 1976)".
+- bohannon1983a, p. 130: "K/Ar age determinations of 96.4 and 98.4 m.y. on biotite from tuffaceous beds in the Willow Tank reported by Fleck (1970, table I) agree with the fossil ages."
+- bohannon1983a, p. 134: "The Willow Tank Formation (around 98 to 96 m.y. old) and the basal white member of the Baseline Sandstone", "both of Albian age".
+- carpenter1989a, p. 17: "Two Potassium-Argon dates on biotite bearing tuff beds, 98.6 and 98.4 Ma, were obtained for the formation (Fleck, 1970)."; the fern and fish teeth "support an Albian age of deposition (Ash and Read, 1976)".
+- carpenter1989a, p. 21, Figure 3: the Willow Tank Formation is a "Basal Conglomerate Member" under an "Upper Shale Member", the second labeled "98.4, 98.6 Ma"; the line between the Albian and the Cenomanian crosses the Upper Shale Member near its top. Read from the page image.
+- carpenter1989a, p. 122: "two potassium-argon dates of 98.4 and 98.6 (Fleck, 1970) confirm an Albian age".
+
+**Open.** Ash and Read (1976) was not read; it is the source of the Albian in both works.
+
 ## What is the age of the Willow Tank Formation?
 
 *2026-12-28*
@@ -52,6 +71,8 @@ The Albian is not superseded. Pape and colleagues (2011) mention an earlier Albi
 
 ## References
 
+- `bohannon1983a`: Bohannon, R. G. (1983). Mesozoic and Cenozoic tectonic development of the Muddy, North Muddy, and northern Black Mountains, Clark County, Nevada. In *Tectonic and Stratigraphic Studies in the Eastern Great Basin (Miller, D. M.; Todd, V. R.; Howard, K. A., eds.)*, pp. 125-148. *Geological Society of America Memoir* 157.
+- `carpenter1989a`: Carpenter, D. G. (1989). Geology of the North Muddy Mountains, Clark County, Nevada and regional structural synthesis: Fold-thrust and basin-range structure in southern Nevada, southwest Utah and northwest Arizona. Masters thesis, Oregon State University.
 - `troyer2006a`: Troyer, R.; Barth, A. P.; Wooden, J. L.; Jacobson, C. (2006). Provenance and timing of Sevier Foreland Basin sediments in the Valley of Fire, southern Nevada, from U-Pb geochronology. *Geological Society of America Abstracts with Programs* 38(7): 369.
 - `pape2011a`: Pape, D. E.; Spell, T. L.; Bonde, J. W.; Fish, B.; Rowland, S. M. (2011). 40Ar/39Ar isotopic dates for the fossiliferous Willow Tank Formation (Cretaceous) in Valley of Fire State Park, Nevada. *Geological Society of America Abstracts with Programs* 43(5): 586.
 - `fleck1970a`: Fleck, R. J. (1970). Tectonic Style, Magnitude, and Age of Deformation in the Sevier Orogenic Belt in Southern Nevada and Eastern California. *Geological Society of America Bulletin* 81: 1705-1720. doi:10.1130/0016-7606(1970)81[1705:TSMAAO]2.0.CO;2
@@ -70,6 +91,5 @@ The Albian is not superseded. Pape and colleagues (2011) mention an earlier Albi
 ## Other references
 
 - `ash1976a`: Ash, S. R.; Read, C. B. (1976). North American species of Tempskya and their stratigraphic significance. *U.S. Geological Survey Professional Paper* 874: 1-40.
-- `bohannon1983a`: Bohannon, R. G. (1983). Mesozoic and Cenozoic tectonic development of the Muddy, North Muddy, and northern Black Mountains, Clark County, Nevada. In *Tectonic and Stratigraphic Studies in the Eastern Great Basin (Miller, D. M.; Todd, V. R.; Howard, K. A., eds.)*, pp. 125-148. *Geological Society of America Memoir* 157.
 - `fleck1967a`: Fleck, R. J. (1967). The magnitude, sequence, and style of deformation in southern Nevada and eastern California. Doctoral thesis, University of California, Berkeley.
 - `longwell1965a`: Longwell, C. R.; Pampeyan, E. H.; Bowyer, B.; Roberts, R. J. (1965). Geology and mineral deposits of Clark County, Nevada. *Nevada Bureau of Mines Bulletin* 62.
