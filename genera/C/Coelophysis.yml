@@ -10,22 +10,10 @@ locomotion: bipedal
 paleoenvironment:
   - fluvial
 diagnostic_features:
-  - Skull long and narrow with an elongate preorbital region bearing a
-    prominent preorbital groove anterior to the orbit, promoting binocular
-    overlap of the visual fields.
-  - Ten cervical vertebrae with elongate, rod-like cervical ribs that overlap
-    up to five consecutive vertebrae posteriorly.
-  - Thirteen dorsal vertebrae; cervical centra amphicoelous with elliptical
-    pleurocoels on the lateral surfaces; pleurocoels absent in dorsals.
-  - Sacrum of five vertebrae; variable fusion of s4-s5 centra constitutes a
-    sexually dimorphic character (gracile-morph specimens unfused; robust-
-    morph fused).
-  - Pubis bears two foramina — an elliptical obturator foramen and a larger
-    accessory 'ceratosaur foramen' medial to it.
-  - V-shaped furcula present, with epicleidial facets near the distal rami
-    tips — the oldest known furcula in any non-avian dinosaur.
-  - Femur midshaft diameter shows an allometric growth constant of ~1.5
-    indicating cursorial adaptation; tibiotarsus longer than femur.
+  - Unique combination of a quadrate whose main body is strongly bowed backward;
+    a jugal with a square front process; a maxilla whose front process isn't
+    offset from the rest of the bone; and a metacarpal I with a full-sized
+    medial condyle at its lower end.
 appearance:
   features:
     - nasal crest
@@ -47,6 +35,7 @@ iczn_cases:
       7224 as the neotype of Coelophysis bauri under the plenary powers, setting
       aside Cope's diagnostically inadequate syntypes and rejecting
       Rioarribasaurus colberti as a junior objective synonym.
+erected_in: cope1889b
 species:
   - name: Coelophysis bauri
     etymology: Honors George Baur, the German-American paleontologist who
@@ -100,7 +89,8 @@ species:
           synonym of Coelophysis and colberti a junior objective synonym of
           bauri. Both were placed on the Official Index of Rejected and
           Invalid Names.
-    erected_in: cope1889b
+    erected_as: Coelurus bauri
+    erected_in: cope1887a
     described_in: rinehart2009a
 notable_specimens:
   - specimen_id: [NMMNH P-44551]
@@ -150,3 +140,8 @@ references:
   - id: cather2013a
   - id: lucas1993a
   - id: schwartz1994a
+  - id: ezcurra2007b
+    notes: Gives the latest diagnosis of the species, from a comparison of skulls.
+  - id: carrano2012a
+    notes: Keeps the species, but finds that it can't be diagnosed by
+      autapomorphies.

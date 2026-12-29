@@ -1,5 +1,22 @@
 # *Compsognathus*
 
+## Which diagnosis does *Compsognathus* carry?
+
+*2026-12-29*
+
+**Conclusion.** The revised diagnosis of Peyer (2006), with five characters. Peyer calls three of them autapomorphies. Only the process on the premaxilla is kept as one, because the other two are reported in other theropods. Governs `diagnostic_features` and `described_in: peyer2006a` on [*Compsognathus*](../../../genera/C/Compsognathus.yml).
+
+**Evidence.**
+- peyer2006a, p. 881, on the process of the premaxilla: "is an autapomorphy for *Compsognathus*".
+- peyer2006a, p. 887: "Opisthocoelous cervical vertebrae are only known for a few coelurosaurs such as *Mononykus* (Perle et al., 1993) and *Shuvuuia*".
+- gishlick2007a, p. 577: "*Scipionyx samniticus* (Fig. 12B; Dal Sasso & Signore, 1998) also possessed a relatively short first metacarpal (30% of MC II)".
+
+**Ruled out.**
+- *A gap behind the premaxillary teeth, after Rauhut (2003).* Peyer couldn't confirm it in the holotype.
+- *A hand with two fingers, after Ostrom (1978).* Peyer, and Gishlick and Gauthier (2007), find a third.
+
+**Open.** Nothing.
+
 ## Which formation is the *Compsognathus longipes* holotype from, when its site is unknown?
 
 *2026-08-17*
@@ -37,6 +54,8 @@
 
 ## References
 
+- `peyer2006a`: Peyer, K. (2006). A reconsideration of Compsognathus from the upper Tithonian of Canjuers, southeastern France. *Journal of Vertebrate Paleontology* 26(4): 879-896. doi:10.1671/0272-4634(2006)26[879:AROCFT]2.0.CO;2
+- `gishlick2007a`: Gishlick, A. D.; Gauthier, J. A. (2007). On the manual morphology of Compsognathus longipes and its bearing on the diagnosis of Compsognathidae. *Zoological Journal of the Linnean Society* 149(4): 569-581. doi:10.1111/j.1096-3642.2007.00269.x
 - `wagner1861a`: Wagner, J. A. (1861). Neue Beiträge zur Kenntniss der urweltlichen Fauna des lithographischen Schiefers [New contributions to the knowledge of the ancient fauna of the lithographic slates]. *Abhandlungen der königlichen bayerische Akademie der Wissenschaft, II Classe* 9(1): 65-124.
 - `ostrom1978a`: Ostrom, J. H. (1978). The osteology of Compsognathus longipes. *Zitteliana* 4: 73-118.
 - `reisdorf2012a`: Reisdorf, A. G.; Wuttke, M. (2012). Re-evaluating Moodie's opisthotonic-posture hypothesis in fossil vertebrates. Part I: reptiles - the taphonomy of the bipedal dinosaurs Compsognathus longipes and Juravenator starki from the Solnhofen Archipelago (Jurassic, Germany). *Palaeobiodiversity and Palaeoenvironments* 92(1): 119-168.
@@ -46,3 +65,7 @@
 - `holtz2004a`: Holtz, T. R.; Molnar, R. E.; Currie, P. J. (2004). Basal Tetanurae. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 71-110. University of California Press, Berkeley.
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.
+
+## Other references
+
+- `rauhut2003b`: Rauhut, O. W. M. (2003). The interrelationships and evolution of basal theropod dinosaurs. *Special Papers in Palaeontology* 69: 1-213.

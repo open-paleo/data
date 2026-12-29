@@ -1,5 +1,20 @@
 # *Coahuilasaurus*
 
+## Which characters diagnose *Coahuilasaurus*?
+
+*2026-12-29*
+
+**Conclusion.** The nineteen that Longrich and colleagues (2024) give, six of them marked as autapomorphies. One of the six, the right-angled corner of the beak, joins the combination, because the same paper reports it in two other hadrosaurids. Governs `diagnostic_features` on [*Coahuilasaurus*](../../../genera/C/Coahuilasaurus.yml).
+
+**Evidence.**
+- longrich2024b, PDF p. 9: "Distinguished by the following unique character combination (* = autapomorphies)."
+- longrich2024b, PDF p. 15, on the corner of the beak: "a similar condition occurs in "*Gryposaurus*" *alsatei* and *Brachylophosaurus canadensis*".
+
+**Ruled out.**
+- *The corner of the beak as an autapomorphy.* The paper contradicts its own asterisk.
+
+**Open.** Nothing.
+
 ## Where is the *Coahuilasaurus* holotype from?
 
 *2026-10-12*

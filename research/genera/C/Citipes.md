@@ -1,5 +1,19 @@
 # *Citipes*
 
+## Who named the species of *Citipes*?
+
+*2026-12-29*
+
+**Conclusion.** Parks (1933), as *Ornithomimus elegans*. Funston (2020) named the genus for it and revised its diagnosis. Governs `erected_in: parks1933a`, `erected_as: Ornithomimus elegans` and `described_in: funston2020b` on *Citipes elegans*, and `erected_in: funston2020b` on [*Citipes*](../../../genera/C/Citipes.yml).
+
+**Evidence.**
+- funston2020b, p. 106: "*Citipes elegans* gen. nov., formerly '*Ornithomimus*', '*Elmisaurus*' or '*Leptorhynchos*' *elegans* (Parks 1933; Currie 1989; Longrich et al. 2013)".
+
+**Ruled out.**
+- *Funston (2020) as the authority of the species.* A species keeps the author who first named it when it moves to another genus.
+
+**Open.** Parks (1933) was not read.
+
 ## Which characters diagnose *Citipes*?
 
 *2026-12-28*
@@ -18,6 +32,7 @@
 
 ## References
 
+- `parks1933a`: Parks, W. A. (1933). New species of dinosaurs and turtles from the Upper Cretaceous formations of Alberta. *University of Toronto Studies, Geological Series* 34: 1-33.
 - `funston2020b`: Funston, G. (2020). Caenagnathids of the Dinosaur Park Formation (Campanian) of Alberta, Canada: anatomy, osteohistology, taxonomy, and evolution. *Vertebrate Anatomy Morphology Palaeontology* 8: 105-153. doi:10.18435/vamp29362
 - `atkins-weltman2024a`: Atkins-Weltman, K. L.; Simon, D. J.; Woodward, H. N.; Funston, G. F.; Snively, E. (2024). A new oviraptorosaur (Dinosauria: Theropoda) from the end-Maastrichtian Hell Creek Formation of North America. *PLOS ONE* 19(1): e0294901. doi:10.1371/journal.pone.0294901
 

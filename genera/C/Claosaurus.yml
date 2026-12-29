@@ -15,14 +15,11 @@ locomotion: facultative
 paleoenvironment:
   - marine
 diagnostic_features:
-  - Only a single row of teeth in use at one time (unlike Hadrosaurus-type
-    multiple rows)
-  - Cervical vertebrae very short and strongly opisthocolian
-  - Fore limbs very small
-  - Seven vertebrae in the sacrum, firmly coossified
-  - Caudal vertebrae longer than wide, tail quite elongate
-  - Ilium intermediate in form between Hadrosaurus and Stegosaurus, with very
-    slender and elongate portion in front of acetabulum
+  - Unique combination of a humerus with a short deltopectoral crest, less than
+    48% of the length of the bone, that has a wide, rounded lower outer corner;
+    and an ilium whose supraacetabular crest is about 75% as wide as the central
+    plate is long, with its lowest point in front of the rear lower corner of
+    the ischial peduncle.
 appearance:
   integument: scaled
   evidence: inferred
@@ -35,6 +32,7 @@ identifiers:
     id: "4823276"
   - source: eol
     id: "4531679"
+erected_in: marsh1890a
 species:
   - name: Claosaurus agilis
     etymology: "From Latin 'agilis' meaning 'agile', referring to the inferred agility of this hadrosauroid dinosaur."
@@ -69,7 +67,9 @@ species:
       hip_height_m:
         min: 1.6
         max: 1.6
-    erected_in: marsh1890a
+    erected_as: Hadrosaurus agilis
+    erected_in: marsh1872a
+    described_in: prieto-márquez2011b
     type_specimen:
       specimen_id: [YPM 1190]
       specimen_type: holotype
@@ -92,3 +92,5 @@ references:
   - id: everhart2006a
     notes: >
       Cited by Prieto-Márquez (2011) for the Late Coniacian age of the holotype's beds.
+  - id: marsh1872a
+    notes: Names the species, as Hadrosaurus agilis.

@@ -12,12 +12,11 @@ paleoenvironment:
   - marine
   - coastal
 diagnostic_features:
-  - Elongated, slender skull with long, slender snout portion
-  - Extraordinarily long and arch-like neck after the manner of a bird, with
-    approximately 10-11 cervical vertebrae
-  - Short forelimbs only half as long as hind limbs
-  - Extraordinarily long lower legs, three times as long as forearm
-  - Very long and robust hind feet with five digits
+  - Premaxilla with a process that points down at the rear end of its body.
+  - Unique combination of opisthocoelous cervical vertebrae; a metacarpal I less
+    than a third as long as metacarpal II; a short thumb that reaches no farther
+    than the end of the first phalanx of the second finger; and a femur without
+    a fourth trochanter.
 appearance:
   integument: feathered
   evidence: inferred
@@ -73,7 +72,7 @@ species:
         min: 1
         max: 4
     erected_in: wagner1861a
-    described_in: ostrom1978a
+    described_in: peyer2006a
     synonyms:
       - name: Compsognathus corallestris
         type: junior subjective
@@ -92,3 +91,6 @@ references:
   - id: jones2026c
     notes: Source of the hip height estimate.
   - id: bidar1972a
+  - id: peyer2006a
+    notes: Redescribes the French specimen, compares it with the holotype and
+      revises the diagnosis.

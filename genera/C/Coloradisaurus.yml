@@ -9,16 +9,22 @@ paleoenvironment:
   - arid
 diet: herbivore
 diagnostic_features:
-  - Antorbital region clearly shorter than in Plateosaurus-Lufengosaurus, with
-    proportionally long frontals
-  - Antorbital fenestra partially beneath the orbit, with pronounced dorsal
-    maxillary process
-  - Orbit proportionally large, with sclerotic ring
-  - Mandibular symphysis and posterior half of mandible shorter than in
-    Plateosaurus
-  - Cervical vertebrae low and long, bearing long, thin cervical ribs
-  - Occipital region with forward inclination of the dorsal surface, more
-    dorsally projected than in Plateosaurus
+  - Circular supratemporal fenestrae.
+  - Deep fossa on the underside of the basisphenoid, bounded on each side by a
+    tall, thin sheet of bone.
+  - Triangular sheets of bone that run from the basipterygoid processes to the
+    lower side edges of the parasphenoid rostrum.
+  - Deep hollow on the front of the pubic apron, facing upward, with a sharply
+    defined lower edge.
+  - Pubic apron that is semicircular in cross section, with a deep trough along
+    its rear surface.
+  - Astragalus with a pyramid-shaped process at its inner rear corner, almost as
+    high as the ascending process.
+  - Unique combination of a short snout, with frontals longer than the nasals;
+    an antorbital fossa whose lower rear corner reaches below the orbit; a broad
+    ascending process of the maxilla; a small tab-like process on the inner side
+    of the retroarticular process; low, elongate cervical vertebrae; and a tibia
+    whose lower end slopes at the inner rear corner to face backward and down.
 appearance:
   integument: scaled
   evidence: inferred
@@ -37,6 +43,7 @@ synonyms:
     reason: Erected by Bonaparte (1978) for Coloradia brevis and preoccupied by
       Coloradia Blake, 1863. Lambert (1983) printed Coloradisaurus in its place,
       and Galton (1990) credits the replacement name to him.
+erected_in: lambert1983a
 species:
   - name: Coloradisaurus brevis
     etymology: "From Latin 'brevis' meaning 'short'."
@@ -75,7 +82,9 @@ species:
       weight_kg:
         min: 70
         max: 70
+    erected_as: Coloradia brevis
     erected_in: bonaparte1978a
+    described_in: apaldetti2014a
 references:
   - id: bonaparte1978a
   - id: jones2026b
@@ -83,3 +92,7 @@ references:
   - id: lambert1983a
   - id: galton1990a
   - id: olshevsky1991a
+  - id: apaldetti2012a
+    notes: Describes the postcranial skeleton and revises the diagnosis.
+  - id: apaldetti2014a
+    notes: Redescribes the skull of the holotype and gives the latest diagnosis.

@@ -1,5 +1,20 @@
 # *Coahuilaceratops*
 
+## Which characters diagnose *Coahuilaceratops*?
+
+*2026-12-29*
+
+**Conclusion.** Those of Loewen and colleagues (2010): two autapomorphies, and a combination that includes the features by which they set it apart from other chasmosaurines. The backward slope of the premaxillary strut is part of their first autapomorphy, but they report it in three other animals, so only the twist and the ridge are kept as unique. Governs `diagnostic_features` on [*Coahuilaceratops*](../../../genera/C/Coahuilaceratops.yml).
+
+**Evidence.**
+- loewen2010a, PDF p. 5, on the slope: "otherwise found only in *Chasmosaurus irvinensis*, *Anchiceratops* and *Arrhinoceratops*".
+- fowler2020a-supplemental-info-2, PDF p. 5: "the premaxillary strut is heavily damaged and might not be caudally inclined".
+
+**Ruled out.**
+- *The features of the premaxilla that the paper describes outside its diagnosis,* such as the flange and its facet. They are observations of the bone, and the diagnosis doesn't use them.
+
+**Open.** Whether the strut slopes backward in life, since the bone is damaged.
+
 ## What stage does *Coahuilaceratops* take?
 
 *2026-10-12*
@@ -34,5 +49,6 @@
 ## References
 
 - `loewen2010a`: Loewen, M. A.; Sampson, S. D.; Lund, E. K.; Farke, A. A.; Aguillón-Martínez, M. C.; de Leon, C. A.; Rodríguez-de la Rosa, R. A.; Getty, M. A.; Eberth, D. A. (2010). Horned dinosaurs (Ornithischia: Ceratopsia) from the Upper Cretaceous (Campanian) Cerro del Pueblo Formation, Coahuila, Mexico. In *New Perspectives on Horned Dinosaurs: The Royal Tyrrell Museum Ceratopsian Symposium (Ryan, M. J.; Chinnery-Allgeier, B. J.; Eberth, D. A., eds.)*, pp. 99-116. Indiana University Press, Bloomington.
+- `fowler2020a`: Fowler, D. W.; Freedman Fowler, E. A. (2020). Transitional evolutionary forms in chasmosaurine ceratopsid dinosaurs: evidence from the Campanian of New Mexico. *PeerJ* 8: e9251. doi:10.7717/peerj.9251
 - `rivera-sylva2017a`: Rivera-Sylva, H. E.; Frey, E.; Stinnesbeck, W.; Guzmán-Gutiérrez, J. R.; González-González, A. H. (2017). Mexican ceratopsids: Considerations on their diversity and biogeography. *Journal of South American Earth Sciences* 75: 66-73. doi:10.1016/j.jsames.2017.01.008
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
