@@ -1,5 +1,18 @@
 # *Yamanasaurus*
 
+## What do Hungerbühler and colleagues (2002) give for the 66.9 Ma date?
+
+*2026-12-29*
+
+**Conclusion.** Supersedes one statement in the 2026-09-30 entry below: that Hungerbühler and colleagues (2002), the source of the date, have not been read. The date is a zircon fission-track date of 66.9 ± 5.8 Ma from a dacite of the Sacapalca Formation, which they place beneath the Río Playas Formation under an angular unconformity; they suggest an early and/or middle Eocene age for the Río Playas itself. The date is therefore from the unit beneath, as the entry below concluded, and Apesteguía and colleagues (2020) place the dated rocks in the Bramaderos Unit. No field changes. The formation's age, and the disagreement between this age and the Late Cretaceous of Apesteguía and colleagues (2020), are in [Río Playas](../../stratigraphy/r/río-playas.md). Governs nothing new on [*Yamanasaurus lojaensis*](../../../genera/Y/Yamanasaurus.yml).
+
+**Evidence.**
+- hungerbühler2002a, p. 79: "A dacite yielded a ZFT age of 66.9 ± 5.8 Ma (latest Maastrichtian to earliest Paleocene)", in the paragraph on the Sacapalca Formation.
+- hungerbühler2002a, p. 85: "The Río Playas Fm. overlies the upper Cretaceous to Paleocene Casanga, Naranjo and Sacapalca Fms. with an angular unconformity".
+- hungerbühler2002a, p. 85: "The stratigraphic relationships suggest an early and/or middle Eocene age for the Rio Playas Fm."
+
+**Open.** Nothing on the date. The stage stays open as in the entry below.
+
 ## Which unit and age is the Yamanasaurus holotype from?
 
 *2026-09-30*
@@ -33,6 +46,7 @@
 
 ## References
 
+- `hungerbühler2002a`: Hungerbühler, D.; Steinmann, M.; Winkler, W.; Seward, D.; Egüez, A.; Peterson, D. E.; Helg, U.; Hammer, C. (2002). Neogene stratigraphy and Andean geodynamics of southern Ecuador. *Earth-Science Reviews* 57: 75-124. doi:10.1016/S0012-8252(01)00071-X
 - `apesteguía2020a`: Apesteguía, S.; Soto Luzuriaga, J. E.; Gallina, P. A.; Granda, J. T.; Guamán Jaramillo, G. A. (2020). The first dinosaur remains from the Cretaceous of Ecuador. *Cretaceous Research* 108: 104345. doi:10.1016/j.cretres.2019.104345
 - `santucci2022a`: Santucci, R. M.; Filippi, L. S. (2022). Last titans: Titanosaurs from the Campanian–Maastrichtian age. In *South American Sauropodomorph Dinosaurs: Record, Diversity and Evolution*, pp. 341-391. *Springer Earth System Sciences*. Springer International Publishing. doi:10.1007/978-3-030-95959-3_10
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
