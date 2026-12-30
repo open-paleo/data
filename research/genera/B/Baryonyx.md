@@ -1,5 +1,20 @@
 # *Baryonyx*
 
+## Is the nasal crest of *Baryonyx* different from that of its relatives?
+
+*2026-12-29*
+
+**Conclusion.** In one detail. Barker and colleagues (2021) find the upper rear edge of the cross-shaped process straight in *Baryonyx* and curved in *Riparovenator*. They don't propose it as a character of *Baryonyx*, so the combination stays as it is. Governs `diagnostic_features` on [*Baryonyx*](../../../genera/B/Baryonyx.yml).
+
+**Evidence.**
+- barker2021a, p. 8: the process requires "refinement to take into account differing morphologies".
+- barker2021a, Supplementary Appendix 1, character 17: "Nasal, cruciform process, shape of posterodorsal margin".
+
+**Ruled out.**
+- *The straight edge as part of the diagnosis.* The table lists the character under *Riparovenator*, and the state in *Suchomimus* and *Ceratosuchops* is unknown.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Baryonyx* carry?
 
 *2026-12-25*
@@ -51,6 +66,7 @@
 
 ## References
 
+- `barker2021a`: Barker, C. T.; Hone, D. W. E.; Naish, D.; Cau, A.; Lockwood, J. A. F.; Foster, B.; Clarkin, C. E.; Schneider, P.; Gostling, N. J. (2021). New spinosaurids from the Wessex Formation (Early Cretaceous, UK) and the European origins of Spinosauridae. *Scientific Reports* 11(1). doi:10.1038/s41598-021-97870-8
 - `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
 - `sereno2022a`: Sereno, P. C.; Myhrvold, N.; Henderson, D. M.; Fish, F. E.; Vidal, D.; Baumgart, S. L.; Keillor, T. M.; Formoso, K. K.; Conroy, L. L. (2022). Spinosaurus is not an aquatic dinosaur. *eLife* 11: e80092. doi:10.7554/eLife.80092
 - `mateus2022a`: Mateus, O.; Estraviz-López, D. (2022). A new theropod dinosaur from the early cretaceous (Barremian) of Cabo Espichel, Portugal: Implications for spinosaurid evolution. *PLOS ONE* 17(2): e0262614. doi:10.1371/journal.pone.0262614
@@ -62,4 +78,3 @@
 - `sereno1998b`: Sereno, P. C.; Beck, A. L.; Dutheil, D. B.; Gado, B.; Larsson, H. C. E.; Lyon, G. H.; Marcot, J. D.; Rauhut, O. W. M.; Sadleir, R. W.; Sidor, C. A.; Varricchio, D. D.; Wilson, G. P.; Wilson, J. A. (1998). A Long-Snouted Predatory Dinosaur from Africa and the Evolution of Spinosaurids. *Science* 282(5392): 1298-1302. doi:10.1126/science.282.5392.1298
 - `mateus2011b`: Mateus, O.; Araújo, R.; Natário, C.; Castanhinha, R. (2011). A new specimen of the theropod dinosaur Baryonyx from the early Cretaceous of Portugal and taxonomic validity of Suchosaurus. *Zootaxa* 2827: 54-68. doi:10.11646/zootaxa.2827.1.3
 - `evers2015a`: Evers, S. W.; Rauhut, O. W. M.; Milner, A. C.; McFeeters, B.; Allain, R. (2015). A reappraisal of the morphology and systematic position of the theropod dinosaur Sigilmassasaurus from the "middle" Cretaceous of Morocco. *PeerJ* 3: e1323. doi:10.7717/peerj.1323
-- `barker2021a`: Barker, C. T.; Hone, D. W. E.; Naish, D.; Cau, A.; Lockwood, J. A. F.; Foster, B.; Clarkin, C. E.; Schneider, P.; Gostling, N. J. (2021). New spinosaurids from the Wessex Formation (Early Cretaceous, UK) and the European origins of Spinosauridae. *Scientific Reports* 11(1). doi:10.1038/s41598-021-97870-8

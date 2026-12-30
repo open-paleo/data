@@ -1,5 +1,23 @@
 # *Camarasaurus*
 
+## Which species of *Camarasaurus* have high neural arches?
+
+*2026-12-29*
+
+**Conclusion.** Only *C. grandis*. McIntosh (1990) compares the type specimens and finds the pedicels of the dorsal vertebrae low in *C. lentus* and *C. supremus*. *C. supremus* stays without a diagnosis. Governs the entry on the neural arch in the `diagnostic_features` of *C. lentus* on [*Camarasaurus*](../../../genera/C/Camarasaurus.yml).
+
+**Evidence.**
+- mcintosh1990b, p. 64: "they are low and "normal" in *C. lentus* (YPM 1910), *C. supremus* (AMNH 5760, AMNH 5761)".
+- mcintosh1990b, p. 64: "size would appear to be the only character that separates *C. supremus* from Marsh's "*Morosaurus*" *lentus*".
+- woodruff2017a, p. 48: *C. supremus* "has wide neural arches similar to *C*. *lentus*".
+
+**Ruled out.**
+- *Large size as the diagnosis of* C. supremus. McIntosh adds that age plays a prominent part in the range of sizes.
+- *Wide arches with expanded spines on the tail as the diagnosis of* C. supremus. Woodruff and Foster (2017, p. 50) find that both features grade from one species into the next.
+- *The oval foramen magnum as a character of the genus.* Woodruff and Foster (p. 11) suggest it only as a possibility, and only among the sauropods of the Morrison.
+
+**Open.** Nothing beyond the 2026-12-25 entry.
+
 ## Which diagnosis does *Camarasaurus* carry?
 
 *2026-12-25*
@@ -90,6 +108,8 @@
 
 ## References
 
+- `mcintosh1990b`: McIntosh, J. S. (1990). Species determination in sauropod dinosaurs with tentative suggestions for their classification. In *Dinosaur Systematics: Approaches and Perspectives (Carpenter, K.; Currie, P. J., eds.)*, pp. 53-70. Cambridge University Press. doi:10.1017/CBO9780511608377.007
+- `woodruff2017a`: Woodruff, D. C.; Foster, J. R. (2017). The first specimen of Camarasaurus (Dinosauria: Sauropoda) from Montana: The northernmost occurrence of the genus. *PLOS ONE* 12(5): e0177423. doi:10.1371/journal.pone.0177423
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
 - `wilson1998a`: Wilson, J. A.; Sereno, P. C. (1998). Early evolution and higher-level phylogeny of sauropod dinosaurs. *Memoir (Society of Vertebrate Paleontology)* 5: 1-68. doi:10.2307/3889325
 - `mocho2014a`: Mocho, P.; Royo-Torres, R.; Ortega, F. (2014). Phylogenetic reassessment of Lourinhasaurus alenquerensis, a basal Macronaria (Sauropoda) from the Upper Jurassic of Portugal. *Zoological Journal of the Linnean Society* 170(4): 875-916. doi:10.1111/zoj.12113

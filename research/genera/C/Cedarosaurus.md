@@ -1,5 +1,18 @@
 # *Cedarosaurus*
 
+## Does the foot of *Tastavinsaurus* change the diagnosis of *Cedarosaurus*?
+
+*2026-12-29*
+
+**Conclusion.** No. Royo-Torres and colleagues (2012) give *Tastavinsaurus* a fifth metatarsal with a greatly expanded upper end, the opposite of the condition in *Cedarosaurus*. Governs `diagnostic_features` on [*Cedarosaurus*](../../../genera/C/Cedarosaurus.yml).
+
+**Evidence.**
+- royo-torres2012a, p. 65: "The proximal end of metatarsal V is greatly expanded (three times the width of the distal end)."
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing beyond the 2026-12-27 entry.
+
 ## Which diagnosis does *Cedarosaurus* carry?
 
 *2026-12-27*
@@ -53,6 +66,7 @@
 
 ## References
 
+- `royo-torres2012a`: Royo-Torres, R.; Alcalá, L.; Cobos, A. (2012). A new specimen of the Cretaceous sauropod Tastavinsaurus sanzi from El Castellar (Teruel, Spain), and a phylogenetic analysis of the Laurasiformes. *Cretaceous Research* 34: 61-83. doi:10.1016/j.cretres.2011.10.005
 - `d'emic2012c`: D'Emic, M. D. (2012). Revision of the sauropod dinosaurs of the Lower Cretaceous Trinity Group, southern USA, with the description of a new genus. *Journal of Systematic Palaeontology* 11(6): 707-726. doi:10.1080/14772019.2012.667446
 - `d'emic2016a`: D'Emic, M. D.; Foreman, B. Z.; Jud, N. A. (2016). Anatomy, systematics, paleoenvironment, growth, and age of the sauropod dinosaur Sonorasaurus thompsoni from the Cretaceous of Arizona, USA. *Journal of Paleontology* 90(1): 102-132. doi:10.1017/jpa.2015.67
 - `mocho2023a`: Mocho, P.; Escaso, F.; Gasulla, J. M.; Galobart, À.; Poza, B.; Santos-Cubedo, A.; Sanz, J. L.; Ortega, F. (2023). New sauropod dinosaur from the Lower Cretaceous of Morella (Spain) provides new insights on the evolutionary history of Iberian somphospondylan titanosauriforms. *Zoological Journal of the Linnean Society* 201(1): 214-268. doi:10.1093/zoolinnean/zlad124
@@ -65,7 +79,3 @@
 - `joeckel2023a`: Joeckel, R. M.; Suarez, C. A.; McLean, N. M.; Möller, A.; Ludvigson, G. A.; Suarez, M. B.; Kirkland, J. I.; Andrew, J.; Kiessling, S.; Hatzell, G. A. (2023). Berriasian–Valanginian geochronology and carbon-isotope stratigraphy of the Yellow Cat Member, Cedar Mountain Formation, eastern Utah, USA. *Geosciences* 13(2): 32. doi:10.3390/geosciences13020032
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
-
-## Other references
-
-- `royo-torres2012a`: Royo-Torres, R.; Alcalá, L.; Cobos, A. (2012). A new specimen of the Cretaceous sauropod Tastavinsaurus sanzi from El Castellar (Teruel, Spain), and a phylogenetic analysis of the Laurasiformes. *Cretaceous Research* 34: 61-83. doi:10.1016/j.cretres.2011.10.005

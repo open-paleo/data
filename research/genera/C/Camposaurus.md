@@ -1,5 +1,24 @@
 # *Camposaurus*
 
+## Which diagnosis does *Camposaurus* carry?
+
+*2026-12-29*
+
+**Conclusion.** The emended diagnosis of Ezcurra and Brusatte (2011), drawn up from the holotype, which has three characters. The paper marks two as autapomorphies. The astragalus stays one. The ridge on the tibia is reported in *Dilophosaurus* and *Ceratosaurus*, so it joins the third character in the combination. Governs `diagnostic_features` and `described_in: ezcurra2011a` on [*Camposaurus*](../../../genera/C/Camposaurus.yml).
+
+**Evidence.**
+- ezcurra2011a, p. 764: "distinguished from other dinosauriforms by the following combination of apomorphies (autapomorphies with asterisk)".
+- ezcurra2011a, p. 764, on the astragalus: "convergently acquired by the nondinosaur dinosauromorph Silesaurus".
+- ezcurra2011a, p. 768: *Camposaurus arizonensis* is "a valid, diagnostic taxon, and not a nomen dubium".
+- marsh2020a, p. 81, on *Dilophosaurus*: "A longitudinal ridge is present on the lateral surface of the distal end of the tibia like that found in" *Camposaurus* and *Ceratosaurus*.
+
+**Ruled out.**
+- *The astragalus as a character that isn't unique.* Ezcurra and Brusatte (p. 768) find the same form in two more specimens, but these are unnamed and could belong to the genus.
+- *The ridge as an autapomorphy.* Ezcurra and Brusatte (p. 766) give *Dilophosaurus* a less pronounced edge there. Marsh and Rowe (2020), who describe that genus in full, find a ridge like that of *Camposaurus*.
+- *The diagnosis of Hunt and colleagues (1998).* It compares the animal with *Coelophysis* and its relatives, and two further features come from bones that can't be tied to the holotype.
+
+**Open.** Whether the unnamed coelophysoid from the Hayden Quarry, which has both characters of the tibia, belongs to *Camposaurus*.
+
 ## What stages does *Camposaurus* take?
 
 *2026-10-12*
@@ -36,6 +55,8 @@
 
 ## References
 
+- `ezcurra2011a`: Ezcurra, M. D.; Brusatte, S. L. (2011). Taxonomic and phylogenetic reassessment of the early neotheropod dinosaur Camposaurus arizonensis from the Late Triassic of North America. *Palaeontology* 54(4): 763-772. doi:10.1111/j.1475-4983.2011.01069.x
+- `marsh2020a`: Marsh, A. D.; Rowe, T. B. (2020). A comprehensive anatomical and phylogenetic evaluation of Dilophosaurus wetherilli (Dinosauria, Theropoda) with descriptions of new specimens from the Kayenta Formation of northern Arizona. *Journal of Paleontology* 94(S78): 1-103. doi:10.1017/jpa.2020.14
 - `hunt1998a`: Hunt, A. P.; Lucas, S. G.; Heckert, A. B.; Sullivan, R. M.; Lockley, M. G. (1998). Late Triassic dinosaurs from the western United States. *Geobios* 31(4): 511-531. doi:10.1016/s0016-6995(98)80123-x
 - `nesbitt2007a`: Nesbitt, S. J.; Irmis, R. B.; Parker, W. G. (2007). A critical re-evaluation of the Late Triassic dinosaur taxa of North America. *Journal of Systematic Palaeontology* 5(2): 209-243. doi:10.1017/S1477201907002040
 - `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 1-45. doi:10.1016/j.jsames.2021.103341

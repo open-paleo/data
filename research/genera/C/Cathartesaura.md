@@ -1,5 +1,20 @@
 # *Cathartesaura*
 
+## Is the extra lamina of the neck of *Cathartesaura* known in another animal?
+
+*2026-12-29*
+
+**Conclusion.** Not in a named one. Haluza and colleagues (2012) compare a lamina of the specimen MMCH-Pv 49 with it. That specimen is an unnamed rebbachisaurid from the Huincul Formation, which also holds *Cathartesaura*, so it could belong to the genus. The lamina stays an autapomorphy. Governs `diagnostic_features` on [*Cathartesaura*](../../../genera/C/Cathartesaura.yml).
+
+**Evidence.**
+- haluza2012a, p. 220: "This lamina is comparable with the accessory lamina (AL2) described for *Cathartesaura anaerobica*".
+- gallina2005a, p. 155, on AL2: "It is here considered as an autapomorphy of *Cathartesaura.*"
+- haluza2012a, p. 219: the specimen is "gen. et sp. indet."
+
+**Ruled out.** Nothing.
+
+**Open.** Which genus MMCH-Pv 49 belongs to. If it is a different one, the lamina isn't unique. Gallina and Otero (2009), on the transverse processes of sauropod tails, was not read.
+
 ## Which characters of *Cathartesaura* are unique to it?
 
 *2026-12-27*
@@ -33,11 +48,11 @@
 
 ## References
 
+- `haluza2012a`: Haluza, A.; Canale, J. I.; Otero, A.; Pérez, L. M.; Scanferla, C. A. (2012). Changes in vertebral laminae across the cervicodorsal transition of a well-preserved rebbachisaurid (Dinosauria, Sauropoda) from the Cenomanian of Patagonia, Argentina. *Journal of Vertebrate Paleontology* 32(1): 219-224. doi:10.1080/02724634.2012.620674
 - `gallina2005a`: Gallina, P.; Apesteguía, S. (2005). Cathartesaura anaerobica gen. et sp. nov., a new rebbachisaurid (Dinosauria, Sauropoda) from the Huincul Formation (Upper Cretaceous), Río Negro, Argentina. *Revista del Museo Argentino de Ciencias Naturales* 7: 153-166. doi:10.22179/revmacn.7.332
 - `averianov2021b`: Averianov, A.; Sues, H. D. (2021). First rebbachisaurid sauropod dinosaur from Asia. *PLOS ONE* 16(2): e0246620. doi:10.1371/journal.pone.0246620
 - `simón2025a`: Simón, M. E.; Salgado, L. (2025). New rebbachisaurid (Dinosauria, Sauropoda) from the Huincul Formation (upper Cenomanian-Turonian) of Villa El Chocón (Neuquén Province, Argentina). *Cretaceous Research* 173. doi:10.1016/j.cretres.2025.106137
 
 ## Other references
 
-- `haluza2012a`: Haluza, A.; Canale, J. I.; Otero, A.; Pérez, L. M.; Scanferla, C. A. (2012). Changes in vertebral laminae across the cervicodorsal transition of a well-preserved rebbachisaurid (Dinosauria, Sauropoda) from the Cenomanian of Patagonia, Argentina. *Journal of Vertebrate Paleontology* 32(1): 219-224. doi:10.1080/02724634.2012.620674
 - `gallina2009a`: Gallina, P. A.; Otero, A. (2009). Anterior caudal transverse processes in sauropod dinosaurs: morphological, phylogenetic and functional aspects. *Ameghiniana* 46(1): 165-176.

@@ -1,5 +1,20 @@
 # *Citipes*
 
+## Do the two young skeletons add to the diagnosis of *Citipes*?
+
+*2026-12-29*
+
+**Conclusion.** No. Therrien and colleagues (2023) refer the skeletons to *C. elegans* by four features of the foot. They give the features to identify the specimens, not as a new diagnosis, and call none of them unique. Governs `diagnostic_features` on [*Citipes*](../../../genera/C/Citipes.yml).
+
+**Evidence.**
+- therrien2023a, Supplementary Materials, p. 4: "Both individuals can be unequivocally referred to the caenagnathid *Citipes elegans* based on the presence of the following characteristics".
+- funston2020b, p. 127, on the ridge of metatarsal IV: "the condition in *Elmisaurus rarus* and *Citipes elegans* gen. nov."
+
+**Ruled out.**
+- *The groove on the front of metatarsal III as an autapomorphy.* The caption of Fig. S2 (p. 9) calls it diagnostic of the species, but not unique to it.
+
+**Open.** Nothing beyond the 2026-12-28 entry.
+
 ## Who named the species of *Citipes*?
 
 *2026-12-29*
@@ -32,11 +47,11 @@
 
 ## References
 
-- `parks1933a`: Parks, W. A. (1933). New species of dinosaurs and turtles from the Upper Cretaceous formations of Alberta. *University of Toronto Studies, Geological Series* 34: 1-33.
+- `therrien2023a`: Therrien, F.; Zelenitsky, D. K.; Tanaka, K.; Voris, J. T.; Erickson, G. M.; Currie, P. J.; DeBuhr, C. L.; Kobayashi, Y. (2023). Exceptionally preserved stomach contents of a young tyrannosaurid reveal an ontogenetic dietary shift in an iconic extinct predator. *Science Advances* 9(49): eadi0505. doi:10.1126/sciadv.adi0505
 - `funston2020b`: Funston, G. (2020). Caenagnathids of the Dinosaur Park Formation (Campanian) of Alberta, Canada: anatomy, osteohistology, taxonomy, and evolution. *Vertebrate Anatomy Morphology Palaeontology* 8: 105-153. doi:10.18435/vamp29362
+- `parks1933a`: Parks, W. A. (1933). New species of dinosaurs and turtles from the Upper Cretaceous formations of Alberta. *University of Toronto Studies, Geological Series* 34: 1-33.
 - `atkins-weltman2024a`: Atkins-Weltman, K. L.; Simon, D. J.; Woodward, H. N.; Funston, G. F.; Snively, E. (2024). A new oviraptorosaur (Dinosauria: Theropoda) from the end-Maastrichtian Hell Creek Formation of North America. *PLOS ONE* 19(1): e0294901. doi:10.1371/journal.pone.0294901
 
 ## Other references
 
 - `funston2021a`: Funston, G. F.; Currie, P. J.; Tsogtbaatar, C.; Khishigjav, T.; Dececchi, T. A. (2021). A partial oviraptorosaur skeleton suggests low caenagnathid diversity in the Late Cretaceous Nemegt Formation of Mongolia. *PLoS ONE* 16(7): e0254564. doi:10.1371/journal.pone.0254564
-- `therrien2023a`: Therrien, F.; Zelenitsky, D. K.; Tanaka, K.; Voris, J. T.; Erickson, G. M.; Currie, P. J.; DeBuhr, C. L.; Kobayashi, Y. (2023). Exceptionally preserved stomach contents of a young tyrannosaurid reveal an ontogenetic dietary shift in an iconic extinct predator. *Science Advances* 9(49): eadi0505. doi:10.1126/sciadv.adi0505

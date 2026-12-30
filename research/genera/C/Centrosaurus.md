@@ -1,5 +1,19 @@
 # *Centrosaurus*
 
+## At what age does *Centrosaurus* show its diagnostic features?
+
+*2026-12-29*
+
+**Conclusion.** Not in the youngest animals. Frederickson and Tumarkin-Deratzian (2014) find that the first two pairs of frill processes take their diagnostic form only at a later stage of growth. The diagnosis describes grown animals and stays as it is. Governs `diagnostic_features` on [*Centrosaurus*](../../../genera/C/Centrosaurus.yml).
+
+**Evidence.**
+- frederickson2014a, p. 17: "This growth stage represents the first stage at which a specimen possesses the diagnostic characteristics of *Centrosaurus apertus*."
+- frederickson2014a, p. 17: "Prior to this stage, the parietal processes are small and uncurved."
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing beyond the 2026-12-27 entry.
+
 ## Which diagnosis does *Centrosaurus* carry?
 
 *2026-12-27*
@@ -79,6 +93,7 @@
 
 ## References
 
+- `frederickson2014a`: Frederickson, J. A.; Tumarkin-Deratzian, A. R. (2014). Craniofacial ontogeny in Centrosaurus apertus. *PeerJ* 2: e252. doi:10.7717/peerj.252
 - `ryan2005a`: Ryan, M. J.; Russell, A. P. (2005). A new centrosaurine ceratopsid from the Oldman Formation of Alberta and its implications for centrosaurine taxonomy and systematics. *Canadian Journal of Earth Sciences* 42(7): 1369. doi:10.1139/e05-029
 - `ryan2012a`: Ryan, M. J.; Evans, D. C.; Shepherd, K. M. (2012). A new ceratopsid from the Foremost Formation (middle Campanian) of Alberta. *Canadian Journal of Earth Sciences* 49(10): 1251-1262. doi:10.1139/e2012-056
 - `mcdonald2010c`: McDonald, A. T.; Horner, J. R. (2010). New material of "Styracosaurus" ovatus from the Two Medicine Formation of Montana. In *New Perspectives on Horned Dinosaurs: The Royal Tyrrell Museum Ceratopsian Symposium (Ryan, M. J.; Chinnery-Allgeier, B. J.; Eberth, D. A., eds.)*, pp. 156-168. Indiana University Press, Bloomington.
@@ -91,4 +106,3 @@
 ## Other references
 
 - `holmes2020a`: Holmes, R. B.; Persons, W. S.; Singh Rupal, B.; Jawad Qureshi, A.; Currie, P. J. (2020). Morphological variation and asymmetrical development in the skull of Styracosaurus albertensis. *Cretaceous Research* 107: 104308. doi:10.1016/j.cretres.2019.104308
-- `frederickson2014a`: Frederickson, J. A.; Tumarkin-Deratzian, A. R. (2014). Craniofacial ontogeny in Centrosaurus apertus. *PeerJ* 2: e252. doi:10.7717/peerj.252

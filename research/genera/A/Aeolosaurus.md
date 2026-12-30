@@ -1,5 +1,20 @@
 # *Aeolosaurus*
 
+## Does the diagnosis of 2011 change that of *Aeolosaurus*?
+
+*2026-12-29*
+
+**Conclusion.** No. Santucci and Arruda-Campos (2011) give *A. rionegrinus* the same three characters that Santucci and Filippi (2022) print. Their diagnosis of the genus was drawn up to include *A. maximus*, now the type species of *Arrudatitan*. Governs `diagnostic_features` on [*Aeolosaurus*](../../../genera/A/Aeolosaurus.yml).
+
+**Evidence.**
+- santucci2011a, p. 6, on *A. rionegrinus*: "Titanosaur with the following unique association of characteristics".
+- santucci2011a, p. 5: the genus diagnosis, with prezygapophyses that curve downward and chevrons with double facets.
+
+**Ruled out.**
+- *Dropping the position of the postzygapophyses from the genus.* The paper (p. 23) finds that it "seems to vary along the caudal series". The finding is part of its case for *A. maximus*, which lacks the feature.
+
+**Open.** Powell (1987), which names the genus, was not read.
+
 ## Which diagnoses do *Aeolosaurus* and its two species carry?
 
 *2026-12-24*
@@ -38,6 +53,7 @@
 
 ## References
 
+- `santucci2011a`: Santucci, R. M.; De Arruda-Campos, A. C. (2011). A new sauropod (Macronaria, Titanosauria) from the Adamantina Formation, Bauru Group, Upper Cretaceous of Brazil and the phylogenetic relationships of Aeolosaurini. *Zootaxa* 3085(1): 1-33. doi:10.11646/zootaxa.3085.1.1
 - `casal2007a`: Casal, G.; Martínez, R. D.; Luna, M.; Sciutto, J. C.; Lamanna, M. C. (2007). Aeolosaurus colhuehuapensis sp. nov. (Sauropoda, Titanosauria) de la Formación Bajo Barreal, Cretácico superior de Argentina. *Revista Brasileira de Paleontologia* 10(1): 53-62. doi:10.4072/rbp.2007.1.05
 - `mocho2024a`: Mocho, P.; Escaso, F.; Marcos-Fernández, F.; Páramo, A.; Sanz, J. L.; Vidal, D.; Ortega, F. (2024). A Spanish saltasauroid titanosaur reveals Europe as a melting pot of endemic and immigrant sauropods in the Late Cretaceous. *Communications Biology* 7(1). doi:10.1038/s42003-024-06653-0
 - `saegusa2014a`: Saegusa, H.; Ikeda, T. (2014). A new titanosauriform sauropod (Dinosauria: Saurischia) from the Lower Cretaceous of Hyogo, Japan. *Zootaxa* 3848(1). doi:10.11646/zootaxa.3848.1.1
@@ -48,5 +64,4 @@
 
 ## Other references
 
-- `santucci2011a`: Santucci, R. M.; De Arruda-Campos, A. C. (2011). A new sauropod (Macronaria, Titanosauria) from the Adamantina Formation, Bauru Group, Upper Cretaceous of Brazil and the phylogenetic relationships of Aeolosaurini. *Zootaxa* 3085(1): 1-33. doi:10.11646/zootaxa.3085.1.1
 - `powell1987a`: Powell, J. E. (1987). The Late Cretaceous fauna of Los Alamitos, Patagonia, Argentina part VI-the titanosaurids. *Revista del Museo Argentina de Ciencias Naturales "Bernardino Rivadavia" e Instituto Nacional de Investigacion de las Ciencias Naturales: Paleontología* 3(3): 147-153.

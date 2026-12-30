@@ -2,17 +2,19 @@
 
 ## How many autapomorphies does *Anteavis* have?
 
-*2026-12-24*
+*2026-12-29*
 
-**Conclusion.** The six that the diagnosis prints, although its introduction announces eight. Governs `diagnostic_features` on [*Anteavis*](../../../genera/A/Anteavis.yml).
+**Conclusion.** Eight. The extended diagnosis in the Supplementary Information of the naming paper marks eight characters with an asterisk, which matches the number that the paper announces. The other characters form the combination. Governs `diagnostic_features` on [*Anteavis*](../../../genera/A/Anteavis.yml).
 
 **Evidence.**
 - martínez2025a, p. 2239: "including at least the following eight autapomorphies". Six entries follow.
+- martínez2025a, Supplementary Information, p. 7: "autapomorphies indicated with an asterisk".
+- martínez2025a, Supplementary Information, p. 8: the eight, among them the "thin groove delineating the fibular facet from the posterior fossa in the astragalus".
 
 **Ruled out.**
 - *The two openings of the pubis as a character that isn't unique.* The paper (p. 3 of the article) compares them with those of coelophysoids, but the diagnosis rests on their being similar in size.
 
-**Open.** The Supplementary Information of the paper was not read. Its section 4 gives the full list of apomorphies, and may hold the other two autapomorphies.
+**Open.** Nothing.
 
 ## References
 
