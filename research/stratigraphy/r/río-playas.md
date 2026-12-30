@@ -37,9 +37,9 @@ The Cretaceous claim and the Paleogene claims are about the same beds, and neith
 - apesteguía2020a, p. 5: "in rocks of the Bramaderos Unit, indicating an age of 66.9 Ma, corresponding to the late Maastrichtian."; "The overlying unit, the grainy rocks of the Río Playas Formation could attain a similar age."
 - jaillard1996a, p. 134: "Since it overlies beds of middle Campanian or younger age, the Casanga Formation must belong to the late Campanian — Maastrichtian interval".
 - jaillard1996a, p. 139, Fig. 6: "Río Playas" stands opposite the Miocene, above a queried base and a hiatus. Read from the page image.
-- kennerley1973a, key: "Río Playas Formation", under "Tertiary" (translated).
+- kennerley1973a, key: "Formación Río Playas", under "Terciario".
 - santucci2022a, p. 369: "Río Playas Formation, late Maastrichtian (Upper Cretaceous)."
-- valarezocuenca2017a, p. 4: "rests the Río Playas Formation, of the Paleocene–Eocene" (translated).
+- valarezocuenca2017a, p. 4: "descansa la Formación Río Playas del Paleoceno-Eoceno" [rests the Río Playas Formation, of the Paleocene–Eocene].
 
 **Ruled out.**
 - *Campanian to Maastrichtian as an age relayed from earlier works.* Apesteguía and colleagues (2020) credit it to Kennerley (1973) and Jaillard and colleagues (1996). Jaillard and colleagues (1996) give that age to the Casanga Formation and draw the Río Playas far younger. The Maastrichtian is recorded on the authors' own argument from the bones, not on the citation.
@@ -47,7 +47,7 @@ The Cretaceous claim and the Paleogene claims are about the same beds, and neith
 - *66.9 Ma as a date for the formation.* The horizon line of Apesteguía and colleagues (2020) reads "Upper Cretaceous, 66.9 Ma, upper Maastrichtian", and Santucci and Filippi (2022) relay "late Maastrichtian". The date is the fission-track date of the Sacapalca dacite, which Apesteguía and colleagues (2020) place in the Bramaderos Unit; the formation "could attain a similar age" is a possibility.
 - *Cretaceous only.* It needs the Eocene of Hungerbühler and colleagues (2002) and the late Paleocene to Eocene of Valarezo and colleagues (2019) removed. The "contra" of Apesteguía and colleagues (2020) presents no data against the first and does not name the second.
 - *Paleogene only.* It needs the Late Cretaceous of Apesteguía and colleagues (2020) removed. They argue for it from bones they describe from the formation, and none of the papers read rejects it.
-- *The Maastrichtian fauna of Baldock (1982).* It comes from "conglomerates, black shales (and volcanics)" (translated) of a member wider than the restricted formation, and the rock that held the fauna is not identified. Kennerley and Almeida (1973) report a Maastrichtian microfauna from black shales of the Río Playas under the Alamor Group; that the two are the same fauna is not stated in either work.
+- *The Maastrichtian fauna of Baldock (1982).* It comes from "conglomerados, lutitas negras (y volcánicos)" of a member wider than the restricted formation, and the rock that held the fauna is not identified. Kennerley and Almeida (1973) report a Maastrichtian microfauna from black shales of the Río Playas under the Alamor Group; that the two are the same fauna is not stated in either work.
 - *Tertiary, from Kennerley and Almeida (1973).* It is given to a formation that takes in interbedded volcanic rocks, and it names no epoch.
 - *The Miocene.* The chart of Jaillard and colleagues (1996) draws the Río Playas opposite the Miocene, but their text gives these beds no age and leaves their study to a thesis then in preparation, so the chart relays it. The Miocene of the three works that Hungerbühler and colleagues (2002) reject was not read.
 - *Stages from the Paleocene–Eocene of Valarezo Cuenca (2017).* A thesis; the paper published from it, Valarezo and colleagues (2019), governs.
@@ -66,15 +66,15 @@ Apesteguía and colleagues (2020) print "Río Playas Formation (= Casanga Format
 
 **Evidence.**
 - jaillard1996a, p. 134: "The Río Playas Formation was defined by Kennerley (1973) to designate all the non volcanic rocks of the Río Playas area. We propose to restrict this name to the yellow-coloured, coarse-grained conglomerates, sandstones and shales that unconformably overly the undated Red Beds, the Casanga or the Alamor Formations."
-- kennerley1973a, marginal text: "The Río Playas Formation (Tertiary) occupies most of the Río Playas depression west of Catacocha and contains semiconsolidated clays, siltstones, sandstones and conglomerates, with interbedded volcanic rocks" (translated).
-- kennerley1973a, marginal text, under the Alamor Group: "In the outcrop of black shales of the Río Playas, the I. F. P. found a microfauna of Maastrichtian age" (translated).
+- kennerley1973a, marginal text: "La Formación Río Playas (Terciario) ocupa la mayor parte de la depresión del Río Playas al Oeste de Catacocha y contiene arcillas semiconsolidadas, limolitas, areniscas y conglomerados, con rocas volcánicas interestratificadas." [The Río Playas Formation (Tertiary) occupies most of the Río Playas depression west of Catacocha and contains semiconsolidated clays, siltstones, sandstones and conglomerates, with interbedded volcanic rocks.]
+- kennerley1973a, marginal text, under the Alamor Group: "En el afloramiento de lutitas negras del Río Playas, el I. F. P. encontró una microfauna de Edad Maestrichtiana." [In the outcrop of black shales of the Río Playas, the I. F. P. found a microfauna of Maastrichtian age.]
 - kennerley1973c, key and marginal text: no unit of this name is printed.
 - hungerbühler1997a, p. 44: "He called them the Río Playas Group and described clastic sediments with interstratified volcanic rocks."; "Later, Kennerley and Almeida (1973) called the coarse clastic deposits Río Playas Fm."
 - hungerbühler1997a, p. 44: "Kennerley et al. (1973) introduced the name Río Playas Fm. for all sediments which are exposed in the depression, except for some black shales (Casanga Fm.)".
 - hungerbühler1997a, p. 44: "The definition of Jaillard et al. (1996) for the Río Playas Fm. is adapted here."
 - hungerbühler1997a, p. 36: "These white acidic tuffs are also well exposed along the road between the villages of Yamana and San Antonio at the eastern basin margin (Fig. 3.4) and I include them into the Loma Blanca Formation."
-- baldock1982a, section 3.1.11.3, "Miembro Río Playas": "conglomerates, black shales (and volcanics) in the Río Playas area contain a Maastrichtian fauna (Heterohelix, Globigerinelloides, Siphogenerinoides) and probably form another local facies of the upper part of the Yunguilla Formation" (translated).
-- baldock1982a, section 3.1.12: the Sacapalca Group "is also younger than the Río Playas Member of the Yunguilla Formation" (translated).
+- baldock1982a, section 3.1.11.3, "Miembro Río Playas": "conglomerados, lutitas negras (y volcánicos) en el área de Río Playas contienen fauna Maastrichtiense (Heterohelix, Globigerinelloides, Siphogenerinoides) y probablemente constituye otra facies local de la parte superior de la Formación Yunguilla." [conglomerates, black shales (and volcanics) in the Río Playas area contain a Maastrichtian fauna (Heterohelix, Globigerinelloides, Siphogenerinoides) and probably form another local facies of the upper part of the Yunguilla Formation.]
+- baldock1982a, section 3.1.12: the Sacapalca Group "también es más joven que el Miembro Río Playas de la Formación Yunguilla" [is also younger than the Río Playas Member of the Yunguilla Formation].
 - apesteguía2020a, p. 3: "Horizon: Upper Cretaceous, 66.9 Ma, upper Maastrichtian, Río Playas Formation (= Casanga Formation, Jaillard et al., 1999), Alamor-Lancones Basin."
 - apesteguía2020a, p. 4: "New correlations indicate that parts of this unit are the conglomerates and sandstones outcropping in the Yamana and La Cordillera areas, where they are known as Río Playas".
 - jaillard1999a, p. 4 of the author's version: "conglomerates and shales (Casanga Fm) of Maastrichtian age"; p. 14: "the Río Playas succession (Celica, Alamor, Naranjo and Casanga Fms".
