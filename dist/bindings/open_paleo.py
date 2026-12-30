@@ -326,6 +326,9 @@ class Periods(Enum):
 
 
 class Stages(Enum):
+    Priabonian = 'Priabonian'
+    Bartonian = 'Bartonian'
+    Lutetian = 'Lutetian'
     Ypresian = 'Ypresian'
     Thanetian = 'Thanetian'
     Selandian = 'Selandian'

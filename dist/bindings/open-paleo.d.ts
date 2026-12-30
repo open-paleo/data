@@ -122,6 +122,9 @@ export type Periods =
   | "Paleocene"
   | "Eocene";
 export type Stages =
+  | "Priabonian"
+  | "Bartonian"
+  | "Lutetian"
   | "Ypresian"
   | "Thanetian"
   | "Selandian"
