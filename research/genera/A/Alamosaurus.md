@@ -1,5 +1,20 @@
 # *Alamosaurus*
 
+## Is the holotype of *Alamosaurus* diagnostic?
+
+*2026-12-29*
+
+**Conclusion.** Yes. Lucas and Sullivan (2000) could not tell the holotype, a scapula, from those of two South American titanosaurs, and called the species a *nomen dubium*. D'Emic and colleagues (2011) answer them with unique characters of the scapula, which are in the diagnosis. Governs `status: valid` and `diagnostic_features` on [*Alamosaurus*](../../../genera/A/Alamosaurus.yml).
+
+**Evidence.**
+- lucas2000b, p. 150: "strict application of the type concept indicates that *Alamosaurus sanjuanensis* is a *nomen vanum* (*nomen dubium*)".
+- fronimos2014a, p. 883: later authors "argued that *A. sanjuanensis* is a valid taxon differing from other titanosaurs".
+- fronimos2014a, p. 890, on the foramina of the caudal vertebrae: they "also occur in the anterior caudal vertebrae of other derived titanosaurs".
+
+**Ruled out.** Nothing.
+
+**Open.** The divided fossa of the neck is still known only in two specimens from Texas, which share no cervical vertebra with the holotype.
+
 ## Which diagnosis does *Alamosaurus* carry? (revisited)
 
 *2026-12-25*
@@ -61,6 +76,8 @@ Supersedes the 2026-12-24 entry.
 
 ## References
 
+- `lucas2000b`: Lucas, S. G.; Sullivan, R. M. (2000). The sauropod dinosaur Alamosaurus from the Upper Cretaceous of the San Juan Basin, New Mexico. In *Dinosaurs of New Mexico (Lucas, S. G.; Heckert, A. B., eds.)*, pp. 147-156. *New Mexico Museum of Natural History and Science Bulletin* 17.
+- `fronimos2014a`: Fronimos, J. A.; Lehman, T. M. (2014). New specimens of a titanosaur sauropod from the Maastrichtian of Big Bend National Park, Texas. *Journal of Vertebrate Paleontology* 34(4): 883-899. doi:10.1080/02724634.2014.840308
 - `tykoski2016a`: Tykoski, R. S.; Fiorillo, A. R. (2016). An articulated cervical series of Alamosaurus sanjuanensis Gilmore, 1922 (Dinosauria, Sauropoda) from Texas: new perspective on the relationships of North America's last giant sauropod. *Journal of Systematic Palaeontology* 15(5): 339-364. doi:10.1080/14772019.2016.1183150
 - `d'emic2012b`: D'Emic, M. D. (2012). The early evolution of titanosauriform sauropod dinosaurs. *Zoological Journal of the Linnean Society* 166: 624-671. doi:10.1111/j.1096-3642.2012.00853.x
 - `d'emic2011b`: D'Emic, M. D.; Wilson, J. A.; Williamson, T. E. (2011). A sauropod dinosaur pes from the latest Cretaceous of North America and the validity of Alamosaurus sanjuanensis (Sauropoda, Titanosauria). *Journal of Vertebrate Paleontology* 31(5): 1072-1079. doi:10.1080/02724634.2011.595856

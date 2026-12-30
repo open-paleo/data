@@ -1,5 +1,18 @@
 # *Cristatusaurus*
 
+## Do Hendrickx and colleagues (2016) keep *Cristatusaurus*?
+
+*2026-12-29*
+
+**Conclusion.** No. They treat it as a *nomen dubium*, because they find no definite autapomorphy in the holotype. They add that *Suchomimus* is most likely its junior synonym. This is a further view in the dispute, and the status stays disputed. Governs the dispute on [*Cristatusaurus*](../../../genera/C/Cristatusaurus.yml).
+
+**Evidence.**
+- hendrickx2016a, p. 3: "no definitive autapomorphy could be found in the Cristatusaurus holotype and this taxon is here considered as a nomen dubium".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing beyond the 2026-10-19 entry.
+
 ## Which characters diagnose *Cristatusaurus*?
 
 *2026-12-29*
@@ -68,6 +81,7 @@
 
 ## References
 
+- `hendrickx2016a`: Hendrickx, C.; Mateus, O.; Buffetaut, E. (2016). Morphofunctional analysis of the quadrate of Spinosauridae (Dinosauria: Theropoda) and the presence of Spinosaurus and a second spinosaurine taxon in the Cenomanian of North Africa. *PLOS ONE* 11(1): e0144695. doi:10.1371/journal.pone.0144695
 - `taquet1998a`: Taquet, P.; Russell, D. A. (1998). New data on spinosaurid dinosaurs from the early cretaceous of the Sahara. *Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science* 327(5): 347-353. doi:10.1016/s1251-8050(98)80054-2
 - `lacerda2022a`: Lacerda, M. B. S.; Grillo, O. N.; Romano, P. S. R. (2022). Rostral morphology of Spinosauridae (Theropoda, Megalosauroidea): premaxilla shape variation and a new phylogenetic inference. *Historical Biology* 34(11): 2089-2109. doi:10.1080/08912963.2021.2000974
 - `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927

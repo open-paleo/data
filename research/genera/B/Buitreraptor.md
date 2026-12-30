@@ -1,5 +1,20 @@
 # *Buitreraptor*
 
+## Does the study of the teeth change the diagnosis of *Buitreraptor*?
+
+*2026-12-29*
+
+**Conclusion.** No. Gianechini and colleagues (2011) call the flattened teeth probably autapomorphic, which agrees with the diagnosis of 2017. Governs the character of the teeth in `diagnostic_features` on [*Buitreraptor*](../../../genera/B/Buitreraptor.yml).
+
+**Evidence.**
+- gianechini2011a, Abstract: the teeth "exhibit a remarkable labiolingual compression".
+- gianechini2011a, Abstract: "absence of denticles and carinae", as a trait of the unenlagiines.
+
+**Ruled out.**
+- *The figure-eight section and the small size of the teeth as further autapomorphies.* Both are given from a phylogenetic analysis, and the revised diagnosis of 2017, with the same first author, doesn't list them as such.
+
+**Open.** Whether the teeth have a rear cutting edge. The 2011 paper finds none, and the 2017 paper describes one.
+
 ## Which diagnosis does the skull of *Buitreraptor* carry?
 
 *2026-12-27*
@@ -61,6 +76,7 @@ Supersedes the earlier entry of the same date.
 
 ## References
 
+- `gianechini2011a`: Gianechini, F. A.; Makovicky, P. J.; Apesteguía, S. (2011). The teeth of the unenlagiine theropod Buitreraptor from the Cretaceous of Patagonia, Argentina, and the unusual dentition of the Gondwanan dromaeosaurids. *Acta Palaeontologica Polonica* 56(2): 279-290. doi:10.4202/app.2009.0127
 - `gianechini2017a`: Gianechini, F. A.; Makovicky, P. J.; Apesteguía, S. (2017). The cranial osteology of Buitreraptor gonzalezorum Makovicky, Apesteguía, and Agnolín, 2005 (Theropoda, Dromaeosauridae), from the Late Cretaceous of Patagonia, Argentina. *Journal of Vertebrate Paleontology* 37(1): e1255639. doi:10.1080/02724634.2017.1255639
 - `gianechini2018a`: Gianechini, F. A.; Makovicky, P. J.; Apesteguía, S.; Cerda, I. (2018). Postcranial skeletal anatomy of the holotype and referred specimens of Buitreraptor gonzalezorum Makovicky, Apesteguía and Agnolín 2005 (Theropoda, Dromaeosauridae), from the Late Cretaceous of Patagonia. *PeerJ* 6: e4558. doi:10.7717/peerj.4558
 - `turner2012a`: Turner, A. H.; Makovicky, P. J.; Norell, M. A. (2012). A Review of Dromaeosaurid Systematics and Paravian Phylogeny. *Bulletin of the American Museum of Natural History* 371: 1-206. doi:10.1206/748.1
@@ -72,4 +88,3 @@ Supersedes the earlier entry of the same date.
 
 - `brum2021a`: Brum, A. S.; Pêgas, R. V.; Bandeira, K. L. N.; Souza, L. G.; Campos, D. A.; Kellner, A. W. A. (2021). A new unenlagiine (Theropoda, Dromaeosauridae) from the Upper Cretaceous of Brazil. *Papers in Palaeontology* 7(4): 2075-2099. doi:10.1002/spp2.1375
 - `motta2026a`: Motta, M. J.; Aranciaga Rolando, A. M.; Rozadilla, S.; Agnolín, F. L.; Brissón Egli, F.; Álvarez Herrera, G. P.; Chimento, N. R.; Lo Coco, G.; Tsuihiji, T.; Manabe, M.; Pol, D.; Novas, F. E. (2026). New unenlagiid from the Chorrillo Formation (Late Cretaceous, Maastrichtian), SW Patagonia, Argentina. *Journal of Vertebrate Paleontology*. doi:10.1080/02724634.2026.2656456
-- `gianechini2011a`: Gianechini, F. A.; Makovicky, P. J.; Apesteguía, S. (2011). The teeth of the unenlagiine theropod Buitreraptor from the Cretaceous of Patagonia, Argentina, and the unusual dentition of the Gondwanan dromaeosaurids. *Acta Palaeontologica Polonica* 56(2): 279-290. doi:10.4202/app.2009.0127

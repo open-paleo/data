@@ -1,5 +1,19 @@
 # *Arcovenator*
 
+## Are the teeth of *Arcovenator* diagnostic?
+
+*2026-12-29*
+
+**Conclusion.** Only within Abelisauridae, so they stay out of the diagnosis. Hendrickx and colleagues (2020) give several features of the teeth as autapomorphies within that family, from a phylogenetic analysis. Governs `diagnostic_features` on [*Arcovenator*](../../../genera/A/Arcovenator.yml).
+
+**Evidence.**
+- hendrickx2020a, p. 17: the features "are autapomorphies of this taxon within Abelisauridae".
+
+**Ruled out.**
+- *The smaller denticles on the front edge.* The same page reports them in isolated teeth referred to *Majungasaurus* and in others from Brazil.
+
+**Open.** Nothing.
+
 ## Which characters of *Arcovenator* are autapomorphies?
 
 *2026-12-24*
@@ -18,6 +32,7 @@
 
 ## References
 
+- `hendrickx2020a`: Hendrickx, C.; Tschopp, E.; Ezcurra, M. D. (2020). Taxonomic identification of isolated theropod teeth: The case of the shed tooth crown associated with Aerosteon (Theropoda: Megaraptora) and the dentition of Abelisauridae. *Cretaceous Research* 108: 104312. doi:10.1016/j.cretres.2019.104312
 - `tortosa2014a`: Tortosa, T.; Buffetaut, E.; Vialle, N.; Dutour, Y.; Turini, E.; Cheylan, G. (2014). A new abelisaurid dinosaur from the Late Cretaceous of southern France: Palaeobiogeographical implications. *Annales de Paléontologie* 100(1): 63-86. doi:10.1016/j.annpal.2013.10.003
 
 ## Other references

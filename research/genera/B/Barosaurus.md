@@ -1,5 +1,19 @@
 # *Barosaurus*
 
+## Does a young *Barosaurus* show the diagnostic characters?
+
+*2026-12-29*
+
+**Conclusion.** Not all of them. Melstrom and colleagues (2016) refer a juvenile to the genus that has nine dorsal vertebrae, but lacks the long posterior cervical vertebrae and the projection on the prezygodiapophyseal lamina. They put this down to its age, so the diagnosis stays as it is. Governs `diagnostic_features` on [*Barosaurus*](../../../genera/B/Barosaurus.yml).
+
+**Evidence.**
+- melstrom2016a, p. 3: "we attribute these absences to the early ontogenetic stage of this individual".
+- melstrom2016a, p. 3: nine dorsal vertebrae are "a feature shared with only Barosaurus among Morrison Formation sauropods".
+
+**Ruled out.** Nothing.
+
+**Open.** Hanik and colleagues (2017), on another juvenile, was not read.
+
 ## Which diagnosis does *Barosaurus* carry?
 
 *2026-12-25*
@@ -32,6 +46,7 @@
 
 ## References
 
+- `melstrom2016a`: Melstrom, K. M.; D'Emic, M. D.; Chure, D.; Wilson, J. A. (2016). A juvenile sauropod dinosaur from the Late Jurassic of Utah, U.S.A., presents further evidence of an avian style air-sac system. *Journal of Vertebrate Paleontology* 36(4): e1111898. doi:10.1080/02724634.2016.1111898
 - `tschopp2015a`: Tschopp, E.; Mateus, O.; Benson, R. B. J. (2015). A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (Dinosauria, Sauropoda). *PeerJ* 3: e857. doi:10.7717/peerj.857
 - `vanderlinden2024a`: van der Linden, T. T. P.; Tschopp, E.; Sookias, R. B.; Wallaard, J. J. W.; Holwerda, F. M.; Schulp, A. S. (2024). A new diplodocine sauropod from the Morrison Formation, Wyoming, USA. *Palaeontologia Electronica*. doi:10.26879/1380
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.

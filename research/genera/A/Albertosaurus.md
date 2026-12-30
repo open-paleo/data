@@ -1,5 +1,21 @@
 # *Albertosaurus*
 
+## Are the pits in the palate of *Albertosaurus* an autapomorphy?
+
+*2026-12-29*
+
+**Conclusion.** Unsettled, so they stay out of the diagnosis. Currie (2003) finds deep pits for the tips of the lower teeth along the whole palatal shelf of the maxilla, and suggests that they are unique. Carr (2010), whose diagnosis is later, lists them among Currie's characters and finds that the type series doesn't show them. Governs `diagnostic_features` on [*Albertosaurus*](../../../genera/A/Albertosaurus.yml).
+
+**Evidence.**
+- currie2003b, p. 197: the depressions "can be seen along the entire palatal shelf of *A. sarcophagus*", which "seems to be an autapomorphic character".
+- currie2003b, p. 220: "most specimens of *Albertosaurus* have more numerous, deeper pits".
+- carr2010b, p. 1220: "only the characters of the basicranium and occipital condyle can be observed in the type series".
+
+**Ruled out.**
+- *The wide braincase and the direction of the occipital condyle.* Carr (p. 1220) finds both in other tyrannosaurids.
+
+**Open.** Whether another tyrannosaurid has pits along the whole shelf.
+
 ## Which diagnosis does *Albertosaurus* carry? (revisited)
 
 *2026-12-25*
@@ -43,6 +59,7 @@ Supersedes the 2026-12-24 entry.
 
 ## References
 
+- `currie2003b`: Currie, P. J. (2003). Cranial anatomy of tyrannosaurid dinosaurs from the Late Cretaceous of Alberta, Canada. *Acta Palaeontologica Polonica* 48(2): 191-226.
 - `carr2010b`: Carr, T. D. (2010). A taxonomic assessment of the type series of Albertosaurus sarcophagus and the identity of Tyrannosauridae (Dinosauria, Coelurosauria) in the Albertosaurus bonebed from the Horseshoe Canyon Formation (Campanian–Maastrichtian, Late Cretaceous). *Canadian Journal of Earth Sciences* 47(9): 1213-1226. doi:10.1139/e10-035
 - `carpenter1992a`: Carpenter, K. (1992). Tyrannosaurids (Dinosauria) of Asia and North America. In *Aspects of Nonmarine Cretaceous Geology*, pp. 250-268. China Ocean Press, Beijing.
 - `brochu2003a`: Brochu, C. R. (2003). Osteology of Tyrannosaurus rex: insights from a nearly complete skeleton and high-resolution computed tomographic analysis of the skull. *Society of Vertebrate Paleontology Memoirs* 7: 1-138. doi:10.2307/3889334
@@ -50,7 +67,6 @@ Supersedes the 2026-12-24 entry.
 
 ## Other references
 
-- `currie2003b`: Currie, P. J. (2003). Cranial anatomy of tyrannosaurid dinosaurs from the Late Cretaceous of Alberta, Canada. *Acta Palaeontologica Polonica* 48(2): 191-226.
 - `mallon2019a`: Mallon, J. C.; Bura, J. R.; Schumann, D.; Currie, P. J. (2019). A problematic tyrannosaurid (Dinosauria: Theropoda) skeleton and its implications for tyrannosaurid diversity in the Horseshoe Canyon Formation (Upper Cretaceous) of Alberta. *The Anatomical Record* 303(4): 673-690. doi:10.1002/ar.24199
 - `voris2022a`: Voris, J. T.; Zelenitsky, D. K.; Therrien, F.; Ridgely, R. C.; Currie, P. J.; Witmer, L. M. (2022). Two exceptionally preserved juvenile specimens of Gorgosaurus libratus (Tyrannosauridae, Albertosaurinae) provide new insight into the timing of ontogenetic changes in tyrannosaurids. *Journal of Vertebrate Paleontology* 41(6): e2041651. doi:10.1080/02724634.2021.2041651
 - `carr2023a`: Carr, T. D. (2023). A reappraisal of tyrannosauroid fossils from the Iren Dabasu Formation (Coniacian–Campanian), Inner Mongolia, People's Republic of China. *Journal of Vertebrate Paleontology* 42(5): e2199817. doi:10.1080/02724634.2023.2199817
