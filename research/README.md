@@ -199,8 +199,11 @@ would leave the passage hard to find:
 
 The quotation, not the page, is what lets a reader or an agent find the
 passage by searching its own copy. Keep it to the words that carry the claim.
-A non-English source is quoted in English and marked `(translated)`; give the
-page of the original so the passage can be found there.
+A non-English source is quoted in its original wording, followed by an English
+translation in square brackets: `"original" [translation]`. The original is
+what a reader's copy and `corpus quote check` can find. Where only a
+translation was read, quote the English and mark it `(translated)`. Either way,
+give the page of the original.
 
 The `## References` section lists every id cited in the file, one per line,
 with authors, year and title as the reference store gives them. It is
