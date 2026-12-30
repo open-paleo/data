@@ -40,7 +40,7 @@
 **Conclusion.** Cenomanian–Turonian, on palynology and on the 96–90 Ma figure later papers give, which falls in the Cenomanian and Turonian on every chart. Governs `stages: [Cenomanian, Turonian]` on Ganzhou and on the [Zhoutian Formation](../../../stratigraphy/z/zhoutian.yml).
 
 **Evidence.**
-- li2018a, p. 1121: "如果周田组位于茅店组之上，则其沉积时间可能晚于95~90Ma" ("if the Zhoutian Formation lies above the Maodian Formation, its deposition may have been later than 95–90 Ma", translated), a conditional floor.
+- li2018a, p. 1121: "如果周田组位于茅店组之上，则其沉积时间可能晚于95~90Ma" [if the Zhoutian Formation lies above the Maodian Formation, its deposition may have been later than 95–90 Ma], a conditional floor.
 - han2024a, pp. 5, 7: Cenomanian–Turonian palynology, relayed from Li (2017).
 - xing2024a, p. 114: "Turonian–early Coniacian; Upper Cretaceous; 96–90 Ma", credited on p. 115 to "Li et al. 2018; Wu et al. 2020". On the current chart 96 Ma is Cenomanian and 90 Ma Turonian.
 

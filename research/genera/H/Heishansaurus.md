@@ -7,7 +7,7 @@
 **Conclusion.** Yes, with the group's Barremian–Albian range. Dong (2002) names the *Heishansaurus* locality and places the passage's taxa in the Early Cretaceous Xinminpu Group; [*Chiayusaurus*](../C/Chiayusaurus.md), from the same Chia-yü-kuan beds, and [*Peishansaurus*](../P/Peishansaurus.md), from the same sentence, carry it. The Campanian–Maastrichtian the record held rests only on the personal communication the 2026-08-05 entry rejects. Governs `location.group: Xinminpu`, `period: [Early Cretaceous]` and `stage: [Barremian, Aptian, Albian]` on [*Heishansaurus pachycephalus*](../../../genera/H/Heishansaurus.yml), and settles that entry's **Open** line.
 
 **Evidence.**
-- dong2002a, p. 283: "产于嘉峪关北大草滩的 *Heishansaurus pachicephalus*" ("*Heishansaurus pachicephalus*, from Dacaotan north of Jiayuguan", translated); the passage's taxa "均产自河西走廊地区早白垩世新民堡群" ("all come from the Early Cretaceous Xinminpu Group of the Hexi Corridor", translated).
+- dong2002a, p. 283: "产于嘉峪关北大草滩的 *Heishansaurus pachicephalus*" [*Heishansaurus pachicephalus*, from Dacaotan north of Jiayuguan]; the passage's taxa "均产自河西走廊地区早白垩世新民堡群" [all come from the Early Cretaceous Xinminpu Group of the Hexi Corridor].
 - weishampel2004b, p. 598: "Age: Campanian-Maastrichtian (Mateer, pers. comm.)".
 
 **Ruled out.**
@@ -25,7 +25,7 @@
 - bohlin1953a, p. 43: "North-West of Chia-yü-kuan … a small sediment area was investigated during September and the first days of October 1930. Our camp was at Ta-ts'ao-t'an"; the sediments are "to a great extent developed as paper shales in which *Estheria* and *Lycoptera*-like fishes were found". p. 47: the type is "Field nr 60", "the species from Chia-yü-kuan".
 - maryańska1975a, p. 135: lists the unit at Chia Yü Kuan as the informal "Chia Yü Kuan formation", with *Heishansaurus pachycephalus* and *Chiayüsaurus lacustris* in its fauna, and states that "The exact age of these deposits was not determined".
 - weishampel2004b, p. 598, Late Cretaceous, under 48.8 Gansu: "Minhe Formation (Bohlin 1953; Maryanska 1977; Mateer, pers. comm.)", with "?Pachycephalosauria indet. (= *Heishansaurus pachycephalus*)" and "Age: Campanian-Maastrichtian (Mateer, pers. comm.)".
-- dong2002a, p. 283: "产于嘉峪关北大草滩的 *Heishansaurus pachicephalus*" ("*Heishansaurus pachicephalus*, from Dacaotan north of Jiayuguan", translated); Dacaotan is now a reservoir of the Jiuquan Iron and Steel Company. The three ankylosaurs of the passage "均产自河西走廊地区早白垩世新民堡群" ("all come from the Early Cretaceous Xinminpu Group of the Hexi Corridor", translated).
+- dong2002a, p. 283: "产于嘉峪关北大草滩的 *Heishansaurus pachicephalus*" [*Heishansaurus pachicephalus*, from Dacaotan north of Jiayuguan]; Dacaotan is now a reservoir of the Jiuquan Iron and Steel Company. The three ankylosaurs of the passage "均产自河西走廊地区早白垩世新民堡群" [all come from the Early Cretaceous Xinminpu Group of the Hexi Corridor].
 
 **Ruled out.**
 - *Minhe Formation.* Its only source is the compilation entry, and both its formation and its Campanian–Maastrichtian age rest on Mateer's personal communication. Bohlin names no unit, and Dong places the locality in a different, Early Cretaceous unit.

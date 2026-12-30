@@ -42,7 +42,7 @@
 
 **Evidence.**
 - huang2021a, p. 368, Fig. 3, "Jurassic lithostratigraphic correlation chart of China: South China, West China and Tibet Stratigraphic Regions": the 滇中 (Central Yunnan) column runs 一平浪组, 下禄丰组 (Lower Lufeng), 川街组 (Chuanjie), 老罗村组, 麻地山组, 安宁组, 马头山组. The page is a single image; the Chuanjie appears nowhere in the text. Measured against the chart's own ticks, the series boundaries fall at 174.1 and 163.5 Ma (GTS 2012), the Chuanjie top at 166.1 Ma and its base on the 175 Ma line, a round-number line shared by several other columns.
-- huang2021a, p. 366: "西部区(图3)包括准噶尔盆地、塔里木盆地、柴达木盆地、四川盆地、滇中盆地等大型盆地" ("the Western Region (Fig. 3) includes large basins such as the Junggar, Tarim, Qaidam, Sichuan and Central Yunnan basins", translated).
+- huang2021a, p. 366: "西部区(图3)包括准噶尔盆地、塔里木盆地、柴达木盆地、四川盆地、滇中盆地等大型盆地" [the Western Region (Fig. 3) includes large basins such as the Junggar, Tarim, Qaidam, Sichuan and Central Yunnan basins].
 
 **Ruled out.**
 - *Callovian.* The chart puts the Chuanjie top at the Bathonian–Callovian boundary.

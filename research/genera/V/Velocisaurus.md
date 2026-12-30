@@ -8,7 +8,7 @@
 
 **Evidence.**
 - carrano2008a, p. 198: "OCCURRENCE. Campus of the Universidad Nacional del Comahue, Neuquén, Neuquén Province, Argentina; Bajo de la Carpa Formation".
-- bonaparte1991a, title: "Los vertebrados fósiles de la Formación Río Colorado, de la Ciudad de Neuquén y Cercanías" ("from the city of Neuquén and surrounding areas", translated). The title only; the paper has not been read.
+- bonaparte1991a, title: "Los vertebrados fósiles de la Formación Río Colorado, de la Ciudad de Neuquén y Cercanías" [from the city of Neuquén and surrounding areas]. The title only; the paper has not been read.
 - powell2003a, p. 8: *Velocisaurus unicus* is listed in the faunal list for the "Neuquén" locality, where "'Boca del Sapo' is included in the area named 'Neuquen'".
 
 **Ruled out.**
@@ -24,7 +24,7 @@
 **Conclusion.** Santonian, the age of the Bajo de la Carpa Formation adopted by Garrido (2010). Governs `stage: [Santonian]` on *Velocisaurus unicus*.
 
 **Evidence.**
-- garrido2010a, p. 152: the Bajo de la Carpa is "entre los 86 y 83 Ma, situándola dentro del Santoniano … una edad santoniana también es atribuida por Bonaparte (1991)" ("between 86 and 83 Ma, placing it within the Santonian … a Santonian age is also attributed by Bonaparte (1991)", translated).
+- garrido2010a, p. 152: the Bajo de la Carpa is "entre los 86 y 83 Ma, situándola dentro del Santoniano … una edad santoniana también es atribuida por Bonaparte (1991)" [between 86 and 83 Ma, placing it within the Santonian … a Santonian age is also attributed by Bonaparte (1991)].
 - leanza2004a, p. 70: "the abelisauroid Velocisaurus unicus" listed under the Bajo de la Carpa Formation.
 
 **Ruled out.**

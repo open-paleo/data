@@ -47,8 +47,8 @@
 **Conclusion.** Late Turonian–early Coniacian, following Garrido (2010). Governs `stages: [Turonian, Coniacian]` on Portezuelo and on the species whose type horizon is in it.
 
 **Evidence.**
-- garrido2010a, p. 144: "entre el Turoniano Tardío – Coniaciano Temprano, criterio también adoptado en este trabajo" ("between Late Turonian – Early Coniacian, a criterion also adopted in this work", translated). Garrido adopts the age of Hugo and Leanza (2001) and Leanza and colleagues (2004).
-- garrido2010a, p. 144: "Formación Los Bastos (nom. nov.)", placed "por encima de la Fm. Portezuelo" ("above the Portezuelo Fm.", translated). Sierra Barrosa follows on p. 146. Strata that older work could include in a broadly drawn Portezuelo are now separate formations; that the new formations account for the older Santonian readings is an inference, not a statement in the paper.
+- garrido2010a, p. 144: "entre el Turoniano Tardío – Coniaciano Temprano, criterio también adoptado en este trabajo" [between Late Turonian – Early Coniacian, a criterion also adopted in this work]. Garrido adopts the age of Hugo and Leanza (2001) and Leanza and colleagues (2004).
+- garrido2010a, p. 144: "Formación Los Bastos (nom. nov.)", placed "por encima de la Fm. Portezuelo" [above the Portezuelo Fm.]. Sierra Barrosa follows on p. 146. Strata that older work could include in a broadly drawn Portezuelo are now separate formations; that the new formations account for the older Santonian readings is an inference, not a statement in the paper.
 - calvo2004b, p. 565, abstract: "Portezuelo Formation (Upper Turonian-Lower Coniacian)".
 
 **Ruled out.**

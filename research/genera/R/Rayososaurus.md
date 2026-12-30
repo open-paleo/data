@@ -23,7 +23,7 @@
 
 **Evidence.**
 - carballido2010a, p. 496: "This allows us to rule out for a start the Rayoso Formation as the possible unit of origin of the holotype"; "the bonebearing level corresponds to the upper section of the Candeleros Formation".
-- garrido2010a, p. 135: "se asigna a la Fm. Candeleros una edad Cenomaniano Inferior" ("the Candeleros Fm. is assigned a Lower Cenomanian age", translated).
+- garrido2010a, p. 135: "se asigna a la Fm. Candeleros una edad Cenomaniano Inferior" [the Candeleros Fm. is assigned a Lower Cenomanian age].
 
 **Ruled out.**
 - *Aptian.* Upchurch and colleagues (2004) give "Rayoso Formation (Neuquén), Argentina | Aptian" (upchurch2004a, p. 264, Table 13.1). The age goes with the Rayoso attribution, which Carballido and colleagues rule out. Jones (2026) gives "Candeleros Fm., Argentina *Late Cretaceous, Cenomanian*" (jones2026b, p. 378).

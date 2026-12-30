@@ -25,7 +25,7 @@
 **Conclusion.** ZLJ0108; "ZLJ01018" is a misprint in the same paper. Governs `type_specimen.specimen_id: ZLJ0108` on *Xixiposaurus suni*.
 
 **Evidence.**
-- sekiya2010a, p. 7: "正型标本：一件保存有头骨和完整的头后骨。标本号：ZLJ0108" ("Holotype: one specimen preserving the skull and complete postcranium. Specimen number: ZLJ0108", translated); the English summary (p. 14) gives "The holotype (ZLJ0108)".
+- sekiya2010a, p. 7: "正型标本：一件保存有头骨和完整的头后骨。标本号：ZLJ0108" [Holotype: one specimen preserving the skull and complete postcranium. Specimen number: ZLJ0108]; the English summary (p. 14) gives "The holotype (ZLJ0108)".
 - peyredefabrègues2020a, p. 4, Fig. 4: "Xixiposaurus suni (holotype ZLJ0108, modified from Sekiya".
 
 **Ruled out.**

@@ -7,7 +7,7 @@
 **Conclusion.** The record keeps the coordinate the describing paper prints for the type locality, 29°40'S, 53°45'W, and the site name Wald Sanga. Marsola and colleagues (2018) print a precise coordinate for the Waldsanga site, about 4 km from the rounded pair (our calculation), and state that the site yielded the *Saturnalia* types. Governs `location.coordinates` and `location.locality` on [*Saturnalia tupiniquim*](../../../genera/S/Saturnalia.yml).
 
 **Evidence.**
-- langer1999a, p. 515: holotype and paratypes "proviennent de la même localité, à proximité de la ville de Santa Maria … (53°45' W ; 29°40' S)" ("come from the same locality, near the city of Santa Maria", translated).
+- langer1999a, p. 515: holotype and paratypes "proviennent de la même localité, à proximité de la ville de Santa Maria … (53°45' W ; 29°40' S)" [come from the same locality, near the city of Santa Maria].
 - langer1999a, p. 512: "a private piece of land no. 194.5, on BR-509 road, on the outskirts of the city of Santa Maria", "presumably the locality known as 'Wald Sanga', where the type material of the cynodont Gomphodontosuchus brasiliensis Huene and the archosaur Hoplitosuchus raui Huene were excavated".
 - marsola2018a, p. e1531878-2: "Site known as Waldsanga (Huene, 1942; Langer et al., 2007) or Cerro da Alemoa (Da Rosa, 2004, 2015), at coordinates 29°41′51.86″S, 53°46′26.56″W"; "The same site has also yielded the type specimens of the early sauropodomorph Saturnalia tupiniquim (Langer et al., 1999)".
 

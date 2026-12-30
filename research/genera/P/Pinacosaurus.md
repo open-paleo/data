@@ -26,7 +26,7 @@
 
 **Evidence.**
 - penkalski2026a, p. 6, Systematic palaeontology: "*=Syrmosaurus viminocaudus* Maleev, 1952 *=Syrmosaurus viminicaudus* Maleev, 1954", separating the two spellings by year.
-- tumanova1987a, p. 16: "Syrmosaurus viminicaudus: Малеев, 1952, с. 131; 1954, с. 147" ("Syrmosaurus viminicaudus: Maleev, 1952, p. 131; 1954, p. 147", translated), giving the later spelling for the 1952 paper.
+- tumanova1987a, p. 16: "Syrmosaurus viminicaudus: Малеев, 1952, с. 131; 1954, с. 147" [Syrmosaurus viminicaudus: Maleev, 1952, p. 131; 1954, p. 147], giving the later spelling for the 1952 paper.
 - olshevsky1991a, p. 154, lists the 1952 name as *viminocaudus* and the later one as "*Syrmosaurus viminicaudus* Maleev, 1956 [*sic*]".
 
 **Ruled out.**

@@ -8,10 +8,10 @@
 
 **Evidence.**
 - dong1983a, English translation, p. 20: "Specimens: An incomplete skeleton … (V9065.1-23)", under a "Specimens" heading where other taxa have "Type specimen"; the heading difference may be the translator's.
-- dong1984b, p. 69: "原型标本为一具不完整的骨架，缺失头骨，尾椎。化石编号 V 9065。" ("the type specimen is an incomplete skeleton lacking the skull and caudals; specimen number V 9065", translated).
+- dong1984b, p. 69: "原型标本为一具不完整的骨架，缺失头骨，尾椎。化石编号 V 9065。" [the type specimen is an incomplete skeleton lacking the skull and caudals; specimen number V 9065].
 
 **Ruled out.**
-- *The 1983 pelvis as part of V9065.* Dong and colleagues later write that it was "曾误认为是 V 9065 号标本的" ("previously mistaken as belonging to specimen V 9065", translated) and refer it to *Datousaurus* (dong1984b, p. 72).
+- *The 1983 pelvis as part of V9065.* Dong and colleagues later write that it was "曾误认为是 V 9065 号标本的" [previously mistaken as belonging to specimen V 9065] and refer it to *Datousaurus* (dong1984b, p. 72).
 
 **Open.** Whether the 1983 diagnosis's "high and long ilium" rests on that pelvis, since the holotype's ilium is incomplete (dong1983a, English translation, pp. 20–21; our reading). Zhang (1988), on the referred skeleton ZDM T5401, has not been read.
 
@@ -38,7 +38,7 @@
 **Conclusion.** No. The holotype is IVPP V9065, a skeleton without its skull (see the 2026-10-04 entry). Governs `type_specimen.specimen_id: [IVPP V9065]` on [*Shunosaurus lii*](../../../genera/S/Shunosaurus.yml).
 
 **Evidence.**
-- dong1984b, p. 69: "原型标本为一具不完整的骨架，缺失头骨，尾椎。化石编号 V 9065。" ("the type specimen is an incomplete skeleton lacking the skull and caudals; specimen number V 9065", translated).
+- dong1984b, p. 69: "原型标本为一具不完整的骨架，缺失头骨，尾椎。化石编号 V 9065。" [the type specimen is an incomplete skeleton lacking the skull and caudals; specimen number V 9065].
 
 **Ruled out.**
 - *ZG65430.* Molina-Pérez and Larramendi (2020) give "ZG65430 Subadult | Skull" for the species (molina-pérez2020a, p. 250). It is a skull, and the type has none. Jones (2026) gives "IVPP V9065" (jones2026b, p. 376).

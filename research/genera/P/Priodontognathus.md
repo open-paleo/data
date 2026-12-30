@@ -24,7 +24,7 @@
 - seeley1875a, p. 439: "AMONG the few Reptilian fossils collected by the late Dr. Forbes-Young"; "It was in association with bones from the Wealden of Tilgate Forest, but may be of Great Oolite age".
 - seeley1875a, p. 443, discussion: Etheridge regretted "that the locality of this interesting fossil was unknown", suggested "either Calcareous Grit or Coral Rag", and gave "only two points from which it could have come, namely, the Yorkshire coast and Hastings".
 - seeley1893a, p. 57: the executors "presented it to the University of Cambridge in 1861, but I am unable to trace its earlier history"; "There was no evidence of the stratigraphical position of the fossil other than the matrix".
-- hoffstetter1957a, p. 540: "sans provenance connue" ("of no known provenance", translated), listing Great Oolite or Wealden (Seeley), Corallian (Etheridge), Cambridge Greensand (Woodward and Sherborn) and Oxfordian (Hennig), and calling the Calcareous Grit "l'estimation la plus probable" ("the most probable estimate", translated).
+- hoffstetter1957a, p. 540: "sans provenance connue" [of no known provenance], listing Great Oolite or Wealden (Seeley), Corallian (Etheridge), Cambridge Greensand (Woodward and Sherborn) and Oxfordian (Hennig), and calling the Calcareous Grit "l'estimation la plus probable" [the most probable estimate].
 
 **Ruled out.**
 - *A locality from Seeley (1875).* Weishampel and colleagues cite "?Lower Calcareous Grit (Seeley 1875; Galton 1980e)" (weishampel2004b, p. 545), but Seeley gives no locality and the Calcareous Grit is Etheridge's suggestion in the discussion.

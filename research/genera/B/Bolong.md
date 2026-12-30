@@ -40,7 +40,7 @@
 
 **Evidence.**
 - wu2012a, p. 296, Locality and horizon: "Bataigou, Toutai, Yixian County, western Liaoning province, P.R. China. GPS coordinates: N41°36'6.79", E121°7'43.1". Dakangpu Member (equivalent to the Dawangzhangzi Beds) of the middle part of Yixian Formation".
-- wu2010a, p. 128: the naming paper's locality line reads 辽宁省义县头台乡白台沟村 and 义县组大康堡层 ("Baitaigou Village, Toutai Township, Yi County, Liaoning Province"; "Dakangpu Bed of the Yixian Formation", translated).
+- wu2010a, p. 128: the naming paper's locality line reads 辽宁省义县头台乡白台沟村 and 义县组大康堡层 [Baitaigou Village, Toutai Township, Yi County, Liaoning Province; Dakangpu Bed of the Yixian Formation].
 
 **Ruled out.**
 - *The lower Yixian Formation.* Zheng and colleagues (2013) assign the juvenile they refer to the species, ZMNH M8812 from Xitaizhi Village, Ningcheng County, Nei Mongol, to "the lower part of Yixian Formation", and say that "detailed information of the fossil locality remains unclear" (zheng2013b, online-first version, p. 1). That is a different specimen from another province.

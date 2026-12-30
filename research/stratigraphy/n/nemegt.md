@@ -10,7 +10,7 @@
 - gradziński1969a, p. 37: "The fauna in the Upper Nemegt Beds indicates that they are of Campanian or Maastrichtian age."
 - gradziński1977a, p. 295: "The estimated age of the formation is ?upper Campanian and ?lower Maastrichtian; for correlation see below."
 - gradziński1977a, p. 309: "It follows from the foregoing discussion that as „best guesses" the estimated stages are: Djadokhta Formation — ?upper Santonian and/or ?lower Campanian; Barun Goyot Formation — ?middle Campanian; Nemegt Formation — ?upper Campanian and ?lower Maastrichtian."
-- sochava1975a, p. 135: "Исходя из перечисленных выше данных, мы условно проводим границу нижнего и верхнего сенона по подошве нэмэгэтинской свиты." ("On the basis of the data listed above, we tentatively draw the boundary between the Lower and Upper Senonian at the base of the Nemegt Formation", translated).
+- sochava1975a, p. 135: "Исходя из перечисленных выше данных, мы условно проводим границу нижнего и верхнего сенона по подошве нэмэгэтинской свиты." [On the basis of the data listed above, we tentatively draw the boundary between the Lower and Upper Senonian at the base of the Nemegt Formation].
 - gale2020a, p. 1024: the Senonian "is also no longer used, being replaced by four stages, the Coniacian, Santonian, Campanian and Maastrichtian".
 - penkalski2026a, p. 5: "The Nemegt spans the Campanian-Maastrichtian boundary, extending from perhaps 73–70 Ma (Figure 1)."
 - jerzykiewicz1991a, p. 358: "Thus, sediments of the Nemegt Formation were probably deposited sometime during the 8 Ma span of Maastrichtian time, most likely near the middle of the age, at approximately 71 Ma."

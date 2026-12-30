@@ -7,7 +7,7 @@
 **Conclusion.** Huene's (1908) monograph on the European Triassic dinosaurs, as *Teratosaurus minor*, with the genus queried. Yates (2003) combined it with *Efraasia*, which Galton (1973) had erected. Governs `erected_in: huene1908a` and `erected_as: Teratosaurus minor` on *E. minor*, on [*Efraasia*](../../../genera/E/Efraasia.yml).
 
 **Evidence.**
-- huene1908a, p. 174: the heading "(?) Teratosaurus minor n. sp.", and "die Rückenwirbel weichen von den von Sellosaurus bekannten so sehr ab, daß ich die Art zu (?) Teratosaurus stelle" ("the dorsal vertebrae differ so much from those known of *Sellosaurus* that I place the species in (?) *Teratosaurus*", translated).
+- huene1908a, p. 174: the heading "(?) Teratosaurus minor n. sp.", and "die Rückenwirbel weichen von den von Sellosaurus bekannten so sehr ab, daß ich die Art zu (?) Teratosaurus stelle" [the dorsal vertebrae differ so much from those known of *Sellosaurus* that I place the species in (?) *Teratosaurus*].
 - yates2003b: "*Efraasia minor* (Huene, 1908) comb. nov.".
 
 **Ruled out.**

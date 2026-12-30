@@ -102,7 +102,7 @@ Nothing beyond the readings the 2026-10-01 entry rules out.
 
 **Evidence.**
 - li2018a, p. 1130 (the authors' English): "the Guifeng Gr might start in early Late Cretaceous (after~100Ma)".
-- xi2018a, p. 275: "two isotopic ages of 89–86 Ma from the basalt of the Hekou Formation imply that the age of the Guifeng Group might be early to mid-late Cretaceous (Wu et al., 2002)"; xi2021a, p. 387, gives "晚白垩世中晚期" ("middle to late Late Cretaceous", translated), also citing Wu and colleagues (2002). The two Xi papers are therefore one source, not two.
+- xi2018a, p. 275: "two isotopic ages of 89–86 Ma from the basalt of the Hekou Formation imply that the age of the Guifeng Group might be early to mid-late Cretaceous (Wu et al., 2002)"; xi2021a, p. 387, gives "晚白垩世中晚期" [middle to late Late Cretaceous], also citing Wu and colleagues (2002). The two Xi papers are therefore one source, not two.
 
 **Ruled out.**
 - *Maastrichtian–Danian only, from palaeomagnetism.* Xing and colleagues give "Palaeomagnetic studies have dated the Guifeng Group to 71.4–65.0 Ma (Gu 1991; Zuo et al. 1991)" (xing2020b, p. 1), relaying work from the Jitai Basin, not the Ganzhou Basin.

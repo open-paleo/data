@@ -138,7 +138,7 @@ He and colleagues' formal diagnosis lists characters without marking any as uniq
 
 **Evidence.**
 - dong1983a, English translation, p. 55: "In 1979 the authors conducted a documentation of the *M. constructus* type locality which lay approximately 300 m from Mamenchi Ferry, on the right bank of the Jinshajiang (upper Yangzi) River in southeast Yibin Co. which lies stratigraphically in the middle of the Upper Shaximiao Fm."
-- young1954a, p. 365: "馬門溪龍的地層位置，因未作實際觀察，不易確定" ("the stratigraphic position of *Mamenchisaurus* is difficult to determine, as no actual field observation was made", translated); p. 366: the age is "上侏羅紀或下白堊紀" ("Upper Jurassic or Lower Cretaceous", translated).
+- young1954a, p. 365: "馬門溪龍的地層位置，因未作實際觀察，不易確定" [the stratigraphic position of *Mamenchisaurus* is difficult to determine, as no actual field observation was made]; p. 366: the age is "上侏羅紀或下白堊紀" [Upper Jurassic or Lower Cretaceous].
 
 **Ruled out.**
 - *No part, because the describing paper gives none.* Young's silence rests on the absence of fieldwork, which Dong and colleagues supplied.

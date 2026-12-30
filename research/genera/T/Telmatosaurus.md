@@ -23,7 +23,7 @@
 **Conclusion.** 1900, as the store has it. The paper was presented to the Vienna Academy in June 1899, and Nopcsa cites it as 1899, but nothing read shows it was printed that year; Brown (1910) and Weishampel and colleagues (1993) give 1900. Governs `year: 1900` on [nopcsa1900a](../../../references/n/nopcsa1900a.yml).
 
 **Evidence.**
-- nopcsa1900a, p. 555: "Vorgelegt in der Sitzung am 22. Juni 1899" ("Presented at the session of 22 June 1899", translated). The article pages carry no imprint year.
+- nopcsa1900a, p. 555: "Vorgelegt in der Sitzung am 22. Juni 1899" [Presented at the session of 22 June 1899]. The article pages carry no imprint year.
 - nopcsa1903a, p. 94: "the name *Limnosaurus*, which I proposed in 1899".
 - brown1910a, p. 273: "Nopcsa, Denk. Ak. Wien, Vol. LXVIII, 1900, pp. 555–591".
 - weishampel1993a, p. 380: Nopcsa presented the study to the Academy "on 21 June 1899", "but the publication of this work appears not to have been until 1900".

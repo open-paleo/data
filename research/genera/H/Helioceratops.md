@@ -8,7 +8,7 @@
 
 **Evidence.**
 - jin2009a, p. 201: "Locality and horizon: Liufangzi locality, close to Gongzhuling City (Jilin province, China); Quantou Formation (late Early Cretaceous or early Late Cretaceous)".
-- zan2005a, p. 183: the *Changchunsaurus* type locality and horizon is "吉林省公主岭市刘房子镇山前，泉头组上部" ("Shanqian, Liufangzi Town, Gongzhuling City, Jilin Province; upper part of the Quantou Formation", translated).
+- zan2005a, p. 183: the *Changchunsaurus* type locality and horizon is "吉林省公主岭市刘房子镇山前，泉头组上部" [Shanqian, Liufangzi Town, Gongzhuling City, Jilin Province; upper part of the Quantou Formation].
 - butler2011a, p. 668: the quarry that yielded the *Changchunsaurus* holotype "has also yielded the holotype specimen (cranial material) of *Helioceratops brachygnathus*".
 
 **Ruled out.**

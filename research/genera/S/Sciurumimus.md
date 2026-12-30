@@ -20,7 +20,7 @@
 
 **Evidence.**
 - rauhut2012a, p. 11746: "Rygol quarry, near Painten, Bavaria, Germany. Thin-bedded to laminated micritic limestones that are equivalent to the upper part of the Rögling Formation".
-- niebuhr2014a, p. 34, under the Torleite Formation: *Sciurumimus albersdoerferi* "wurde im Steinbruch Rygol bei Painten in der Kieselplattenfazies gefunden" ("was found in the Rygol quarry near Painten in the siliceous platy facies", translated).
+- niebuhr2014a, p. 34, under the Torleite Formation: *Sciurumimus albersdoerferi* "wurde im Steinbruch Rygol bei Painten in der Kieselplattenfazies gefunden" [was found in the Rygol quarry near Painten in the siliceous platy facies].
 - foth2020a, Taxon sampling: "The holotypes of *Sciurumimus albersdoerferi* (BMMS BK 11) and *Juravenator starki* (JME Sch 200) represent both early juvenile theropod dinosaurs from the Torleite Formation (upper Kimmeridgian)".
 
 **Ruled out.**

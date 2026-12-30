@@ -9,8 +9,8 @@ Supersedes the 2026-09-30 entry below, which cited Yu and colleagues' 101.8 Ma b
 **Conclusion.** Not excluded. The 105 Ma Rb-Sr date remains superseded, but the later dating does not rule out a late Albian age for the lower [Jinhua Formation](../../../stratigraphy/j/jinhua.yml), from which the holotype comes. Governs the stages on *Jiangshanosaurus lixianensis*: Albian is not ruled out, pending the unit; see [Jinhua](../../stratigraphy/j/jinhua.md).
 
 **Evidence.**
-- yu2010a, p. 98: "礼贤江山龙产于金华组中,下部玄武岩年龄为(101.8±3.2)Ma" ("Jiangshanosaurus lixianensis comes from the Jinhua Formation, whose lower basalt is 101.8 ± 3.2 Ma", translated), relayed from its reference 19. On the current chart the central value is late Albian (Albian 113.2–100.5 Ma), and the error reaches into the Cenomanian.
-- yu2010a, p. 99: the dinosaur- and egg-bearing strata range "早白垩世晚期 albian 期至晚白垩世早期" ("from the late Early Cretaceous Albian to the early Late Cretaceous", translated).
+- yu2010a, p. 98: "礼贤江山龙产于金华组中,下部玄武岩年龄为(101.8±3.2)Ma" [Jiangshanosaurus lixianensis comes from the Jinhua Formation, whose lower basalt is 101.8 ± 3.2 Ma], relayed from its reference 19. On the current chart the central value is late Albian (Albian 113.2–100.5 Ma), and the error reaches into the Cenomanian.
+- yu2010a, p. 99: the dinosaur- and egg-bearing strata range "早白垩世晚期 albian 期至晚白垩世早期" [from the late Early Cretaceous Albian to the early Late Cretaceous].
 
 **Ruled out.**
 - *The 2026-09-30 reading that Yu and colleagues exclude the Albian.* Mannion and colleagues' "now regarded as early Late Cretaceous in age [63]" (mannion2019b, p. 2) is stronger than Yu and colleagues' own wording.

@@ -21,7 +21,7 @@
 **Conclusion.** Both describing papers print the same number: Zhongyuansaurus (2007) and Ruyangosaurus (2009). The earlier use belongs to [*Zhongyuansaurus luoyangensis*](../../genera/Z/Zhongyuansaurus.yml). For [*Ruyangosaurus giganteus*](../../genera/R/Ruyangosaurus.yml) the printed number is a duplicate, and the record's 41HIII-0003 has no published source. Governs `type_specimen.specimen_id` on both.
 
 **Evidence.**
-- xu2007a, p. 434: "标本保存于河南省地质博物馆(41HIII-0002)" ("the specimen is housed in the Henan Geological Museum (41HIII-0002)", translated).
+- xu2007a, p. 434: "标本保存于河南省地质博物馆(41HIII-0002)" [the specimen is housed in the Henan Geological Museum (41HIII-0002)].
 - lü2009a, p. 2: "The specimen (41HIII-0002) is housed in the Henan Geological Museum."
 
 **Ruled out.**

@@ -8,7 +8,7 @@
 
 **Evidence.**
 - gonzálezriga2013a, p. 4: "Malarguesaurus was found in strata assigned to Los Bastos Formation (early-middle Coniacian)".
-- garrido2010a, p. 144: "Formación Los Bastos (nom. nov.)", placed "por encima de la Fm. Portezuelo" ("above the Portezuelo Fm.", translated).
+- garrido2010a, p. 144: "Formación Los Bastos (nom. nov.)", placed "por encima de la Fm. Portezuelo" [above the Portezuelo Fm.].
 - bellardini2022a, p. 1382: *Malarguesaurus* "was formalized on the basis of several postcranial elements from the Portezuelo Formation (upper Turonian/lower Coniacian), but more recently González Riga & Ortiz David (2014) stated that the holotype was collected from Los Bastos Formation (Coniacian)".
 
 **Ruled out.**

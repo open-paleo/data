@@ -25,7 +25,7 @@
 
 **Evidence.**
 - riabinin1930a, p. 27: the comparative-measurements table heads its *Mandschurosaurus amurensis* column with No. 1644, Museum of the Geological Committee (a table header).
-- riabinin1930a, p. 6: "количество гипса достигло в скелете 35%" ("the amount of plaster in the skeleton reached 35%", translated), quoting his 1925 account; the skeleton "был монтирован в Музее Геологического Комитета" ("was mounted in the Museum of the Geological Committee", translated) in 1925.
+- riabinin1930a, p. 6: "количество гипса достигло в скелете 35%" [the amount of plaster in the skeleton reached 35%], quoting his 1925 account; the skeleton "был монтирован в Музее Геологического Комитета" [was mounted in the Museum of the Geological Committee] in 1925.
 - bolotsky2014a, p. 318: the mount is "on display in the F. N. Chernishev Scientific Research Geological Institute, St. Petersburg".
 
 **Ruled out.**

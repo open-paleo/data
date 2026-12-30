@@ -7,8 +7,8 @@
 **Conclusion.** Nopcsa's paper in volume 68 of the Vienna *Denkschriften* (keyed 1900), as *Mochlodon (?) robustum*; Weishampel and colleagues (2003) erected *Zalmoxes* for it. Governs `erected_in: nopcsa1900a` and `erected_as: Mochlodon robustum` on *Z. robustus*, and the genus-level `erected_in: weishampel2003a`, on [*Zalmoxes*](../../../genera/Z/Zalmoxes.yml).
 
 **Evidence.**
-- nopcsa1900a, p. 579: "An einem ebenfalls in meiner Sammlung befindlichen grossen *Mochlodon*-Unterkiefer, der wohl ebenfalls eine neue Species repräsentirt (*Mochlodon (?) robustum* nov. spec.)" ("On a large *Mochlodon* lower jaw, also in my collection, which probably also represents a new species", translated).
-- nopcsa1902b, p. 149: "und 1899 stellte ich für einen besonders starken *Mochlodon*-Unterkiefer die Species *Mochlodon (?) robustum* auf" ("and in 1899 I established the species *Mochlodon (?) robustum* for a particularly strong *Mochlodon* lower jaw", translated), with a footnote to "Denkschr. d. k. Akad. d. Wiss. Wien 1899, p. 579".
+- nopcsa1900a, p. 579: "An einem ebenfalls in meiner Sammlung befindlichen grossen *Mochlodon*-Unterkiefer, der wohl ebenfalls eine neue Species repräsentirt (*Mochlodon (?) robustum* nov. spec.)" [On a large *Mochlodon* lower jaw, also in my collection, which probably also represents a new species].
+- nopcsa1902b, p. 149: "und 1899 stellte ich für einen besonders starken *Mochlodon*-Unterkiefer die Species *Mochlodon (?) robustum* auf" [and in 1899 I established the species *Mochlodon (?) robustum* for a particularly strong *Mochlodon* lower jaw], with a footnote to "Denkschr. d. k. Akad. d. Wiss. Wien 1899, p. 579".
 
 **Ruled out.**
 - *Nopcsa (1902).* Weishampel and colleagues give "*Mochlodon robustum* (corrected to *robustus*) Nopcsa 1902a *partim*" (weishampel2003a, Synonymy). In that paper Nopcsa cites the name as already established and sinks it into *Mochlodon suessi*; it does not name the species.

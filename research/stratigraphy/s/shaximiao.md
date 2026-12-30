@@ -25,7 +25,7 @@
 - moore2020a, p. 1375 (online-first version, p. 77): "These results imply that taxa from the upper Shaximiao Formation could be as young as Tithonian in age."
 - sánchez-fenollosa2025a, p. 181: "*T. multispinus* (upper Shaximiao Formation, ?Kimmeridgian–?Tithonian, China)"; supplement S1, p. 6 of the file: "?Kimmeridgian–?Tithonian (upper Shaximiao Formation) (Wang et al. 2018, 2019; Zhou et al. 2022)".
 - wang2019c, p. 6: "the overlaying Upper Shaximiao Formation and the aforementioned six Mamenchisaurus species occurred no earlier than the Oxfordian stage."
-- li2010e, p. 1127: "其中最年轻的锆石年龄值 163 Ma 应代表上沙溪庙组沉积的下限" ("the youngest zircon age of 163 Ma should represent the lower limit of deposition of the Upper Shaximiao Formation", translated).
+- li2010e, p. 1127: "其中最年轻的锆石年龄值 163 Ma 应代表上沙溪庙组沉积的下限" [the youngest zircon age of 163 Ma should represent the lower limit of deposition of the Upper Shaximiao Formation].
 - luo2014a, p. 9 of the file: "the times of deposition of the Xujiahe, Qianfoyan, Shaximiao and Penglaizhen Formations are later than 203 ± 2, 166 ± 2, 160 ± 4 and 200 ± 2 Ma, respectively."
 - qian2016a, p. 16 of the file: "the timing of deposition of the Qianfoya and Shaximiao formations were later than 167±5 Ma and 158±7 Ma, respectively."
 - dai2020a, p. 2: "a recent U-Pb dating of the lowest beds of the overlying Shaximiao Formation suggested that the Shaximiao Formation started deposition in late Oxfordian, but that study has not been widely accepted. Furthermore, our newly collected unpublished U-Pb dating data support the traditional view that lower beds of Shaximiao Formation is Middle Jurassic in age."

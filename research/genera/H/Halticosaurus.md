@@ -23,7 +23,7 @@
 **Conclusion.** The Weisser Steinbruch, the sandstone quarry at Pfaffenhofen on the Stromberg. Huene (1908) prints the hill as "Stormberghöhe", a misprint for the Stromberghöhe that Galton (1985) writes for the same 1906 find; Rauhut and Hungerbühler (2000) and Sues and Schoch (2025) name the quarry. Governs `location.locality: Weisser Steinbruch` and the spelling "Stromberghöhe" in `location.notes` on [*Halticosaurus longotarsus*](../../../genera/H/Halticosaurus.yml).
 
 **Evidence.**
-- huene1908a, p. 231: the remains were found "in einem mergeligen Zwischenlager des Stubensandsteins auf der Stormberghöhe bei Pfaffenhofen, SW. von Brackenheim" ("in a marly interlayer of the Stubensandstein on the Stormberghöhe near Pfaffenhofen, SW of Brackenheim", translated), in the summer of 1906, by E. Fraas. The spelling was checked on the page image.
+- huene1908a, p. 231: the remains were found "in einem mergeligen Zwischenlager des Stubensandsteins auf der Stormberghöhe bei Pfaffenhofen, SW. von Brackenheim" [in a marly interlayer of the Stubensandstein on the Stormberghöhe near Pfaffenhofen, SW of Brackenheim], in the summer of 1906, by E. Fraas. The spelling was checked on the page image.
 - galton1985c, Plate 4 caption: "*Halticosaurus longotarsus* v. Huene 1908, part of holotype SMNS 11839 from Middle Stubensandstein of Pfaffenhofen, Stromberghöhe".
 - rauhut2000a, p. 78: "**Occurrence:** Middle Stubensandstein, Weißer Steinbruch, Pfaffenhofen, Baden-Württemberg, Germany".
 - sues2025a, p. 464: "**Type locality.** 'Weisser Steinbruch' near Pfaffenhofen, Heilbronn district, Baden-Württemberg".
@@ -40,7 +40,7 @@
 **Conclusion.** The Löwenstein Formation, the current formation name for the Stubensandstein that Huene (1908) gives. Governs `location.formation: Löwenstein` on [*Halticosaurus longotarsus*](../../../genera/H/Halticosaurus.yml).
 
 **Evidence.**
-- huene1908a, p. 231: the remains came from "einem mergeligen Zwischenlager des Stubensandsteins" ("a marly interlayer of the Stubensandstein", translated).
+- huene1908a, p. 231: the remains came from "einem mergeligen Zwischenlager des Stubensandsteins" [a marly interlayer of the Stubensandstein].
 - sues2025a, p. 464, *Halticosaurus longotarsus*: "Type horizon. Middle Stubensandstein (S2), Löwenstein Formation, Middle Keuper Subgroup".
 - jordan2016a, p. 277: "the German Löwenstein Formation (previously «Stubensandstein»)".
 - jones2026c, p. 493: "Stubensandstein, Germany *Late Triassic, Norian (middle)*".

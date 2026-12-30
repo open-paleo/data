@@ -25,7 +25,7 @@
 
 **Ruled out.**
 - *Campanian.* Tykoski and Rowe (2004) give "Maevarano Formation (Majunga), Madagascar | Campanian" in three rows of their Table 3.1 (tykoski2004a, pp. 49–50), and that chapter is the only source for it. A table row in a reference work does not carry a stage (see [evidence](../../../rules/evidence.md)), and Rogers and colleagues' revision replaced the Campanian four years earlier.
-- *Turonian to lower Senonian.* Huene (1929) gives *Titanosaurus madagascariensis* "del cretáceo superior (Turonense superior hasta Senonense inferior) de Maevarano, en el norte de Madagascar" ("from the Upper Cretaceous (upper Turonian to lower Senonian) of Maevarano, in the north of Madagascar", translated), with a footnote following Lemoine's "Turon hasta Emscher" (huene1929a, p. 88). This is the older range that Krause and colleagues reject.
+- *Turonian to lower Senonian.* Huene (1929) gives *Titanosaurus madagascariensis* "del cretáceo superior (Turonense superior hasta Senonense inferior) de Maevarano, en el norte de Madagascar" [from the Upper Cretaceous (upper Turonian to lower Senonian) of Maevarano, in the north of Madagascar], with a footnote following Lemoine's "Turon hasta Emscher" (huene1929a, p. 88). This is the older range that Krause and colleagues reject.
 - *Coniacian.* Krause and colleagues' only Coniacian is for "the presumably older (Coniacian?) Ankazomihaboka Sandstones of the Mahajanga Basin", after Curry (1997) (krause2007a, p. 10), a different unit.
 
 **Open.** Nothing.

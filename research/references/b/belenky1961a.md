@@ -7,7 +7,7 @@
 **Conclusion.** In the Trudy of Tashkent State University, new series, no. 181 (geological sciences, book 16), pp. 1–183, not as a Samarkand University Press book. Belenky's monograph has not been read; the venue rests on the citations below. Governs `journal`, `volume`, `issue` and `pages` on this entry.
 
 **Evidence.**
-- vereshchagin1979a, p. 507, ref. 122: «Тр. Ташкент. ун-та. Нов. сер.», 1961, вып. 181, геол. науки, кн. 16, с. 1—183 ("Trudy of Tashkent Univ., new ser., 1961, no. 181, geol. sciences, book 16, pp. 1–183", translated).
+- vereshchagin1979a, p. 507, ref. 122: «Тр. Ташкент. ун-та. Нов. сер.», 1961, вып. 181, геол. науки, кн. 16, с. 1—183 [Trudy of Tashkent Univ., new ser., 1961, no. 181, geol. sciences, book 16, pp. 1–183].
 - nessov1997a, first page of the reference list: «Труды Ташкент. ун-та. Нов. сер. 1961. Вып. 181. Геол. науки. Кн. 16. С. 1-183»; nessov1995a, English translation, reference list, gives the same as "Belenky, G. A. 1961".
 - The series numbers run in order of date: no. 63 in 1955 under the Central Asian University (vereshchagin1979a, p. 507, ref. 121), no. 181 in 1961, no. 234 in 1964 (rozhdestvensky1964a, translation, title block) and no. 273 in 1966 (vereshchagin1979a, p. 507, ref. 123).
 

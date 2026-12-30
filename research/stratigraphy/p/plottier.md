@@ -31,7 +31,7 @@
 - musacchio2007a, p. 277: the ostracods confirm "the correlation previously postulated by one of the authors (Musacchio, 2006) between the Plottier Formation and the Adamantine Formation", and "the assignation of this assemblage to the interval Coniacian-Santonian".
 - hugo2001a, p. 2, Abstract: "the upper Turonian-Coniacian Río Neuquén Subgroup including the Portezuelo and Plottier Formations; and the Santonian-lower Campanian Río Colorado Subgroup comprising the Bajo de la Carpa and Anacleto Formations".
 - hugo2001a, p. 5, Cuadro 1: the Plottier stands against the Coniacian and the Portezuelo against the Turonian.
-- hugo2001a, p. 18: "la Formación Plottier se asigna al Coniaciano" ("the Plottier Formation is assigned to the Coniacian", translated).
+- hugo2001a, p. 18: "la Formación Plottier se asigna al Coniaciano" [the Plottier Formation is assigned to the Coniacian].
 - garrido2010a, p. 147: the type locality is "in the vicinity of the city of Plottier", at "S 38° 56' – W 68° 19' 30"" (translated).
 - garrido2010a, p. 148: Musacchio (2006) and Musacchio and Vallati (2007) "attribute to the Plottier Fm. an age within the Coniacian–Santonian interval"; Hugo and Leanza (2001) "place the Plottier Fm. within the Late Coniacian" (translated); Salgado and colleagues (2009) describe the Plottier of the Meseta de Rentería area, "which would also include, according to this new scheme, the Los Bastos and Sierra Barrosa Fms." (translated).
 - filippi2011a, p. 2: the quarry "is located in the mid-high part of the Plottier Formation (Fig. 2), dated by Musacchio and Vallati (2007) on the basis of their non-marine microfossil assemblage to the Coniacian-Santonian interval"; the byline includes A. Garrido.
@@ -52,7 +52,7 @@
 **Conclusion.** Late Coniacian, possibly reaching the early Santonian. Governs `stages: [Coniacian, Santonian]` on Plottier.
 
 **Evidence.**
-- garrido2010a, p. 148: "se considera a esta última edad como la más probable, pudiendo llegar extenderse hasta el Santoniano Temprano" ("this latter age is considered the most probable, potentially extending to the Early Santonian", translated). "This latter age" is Hugo and Leanza's (2001) "dentro del Coniaciano Tardío" ("within the Late Coniacian"), weighed against Musacchio's (2006) and Musacchio and Vallati's (2007) "Coniaciano – Santoniano" from microfossils.
+- garrido2010a, p. 148: "se considera a esta última edad como la más probable, pudiendo llegar extenderse hasta el Santoniano Temprano" [this latter age is considered the most probable, potentially extending to the Early Santonian]. "This latter age" is Hugo and Leanza's (2001) "dentro del Coniaciano Tardío" ("within the Late Coniacian"), weighed against Musacchio's (2006) and Musacchio and Vallati's (2007) "Coniaciano – Santoniano" from microfossils.
 - gonzálezriga2016a, p. 2, Type locality and horizon: "basal-most bed of the Upper Cretaceous (upper Coniacian–lower Santonian, ~86 Ma) Plottier Formation".
 - filippi2011a, p. 2: "from the late part of the Coniacian to the early part of the Santonian; Legarreta and Gulisano, 1989; Cruz et al., 1989".
 

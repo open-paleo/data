@@ -8,7 +8,7 @@
 
 **Evidence.**
 - woodward1901a, p. 179: the jaws were "obtained by Mr. Roth from red sandstone in the Cañadon Grande, Chubut".
-- huene1929a, p. 17: "traído por S. Roth de Laguna Pelada, gobernación del Chubut. El lugar está situado a 44° 30' latitud sur y un poco al este del 70° de longitud. El nuevo mapa de ferrocarriles argentinos indica en ese lugar a Manantial Pelado; quizá esté cerca de éste" ("brought by S. Roth from Laguna Pelada, Chubut governorate. The place lies at 44° 30′ south latitude and a little east of 70° longitude. The new map of Argentine railways shows Manantial Pelado at that place; perhaps it is near it", translated).
+- huene1929a, p. 17: "traído por S. Roth de Laguna Pelada, gobernación del Chubut. El lugar está situado a 44° 30' latitud sur y un poco al este del 70° de longitud. El nuevo mapa de ferrocarriles argentinos indica en ese lugar a Manantial Pelado; quizá esté cerca de éste" [brought by S. Roth from Laguna Pelada, Chubut governorate. The place lies at 44° 30′ south latitude and a little east of 70° longitude. The new map of Argentine railways shows Manantial Pelado at that place; perhaps it is near it].
 - rauhut2004a, p. 894: Huene "even gave approximate coordinates for the locality (44°30' S, slightly east of 70° W)"; "It thus seems most likely that *Genyodectes* was found in the area between Laguna del Mate and Manantial Pelado, some 70 km southwest of the town of Paso de Indios. In fact, a valley with the name Cañadón Grande is situated only some 20 km to the east of the Laguna del Mate, and it seems very likely that the material is derived from this location".
 - rauhut2004a, p. 895, Locality and Horizon: "Cañadón Grande, Departamento Paso de Indios, Chubut Province, Argentina".
 

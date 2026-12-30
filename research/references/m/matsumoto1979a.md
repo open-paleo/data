@@ -8,7 +8,7 @@
 
 **Evidence.**
 - matsumoto1979a, p. 43: 本邦海成白亜系大型化石についての国際対比上の評価 / 松本達郎・小畠郁生, with the English title in a footnote: "Evaluation of ammonites and other fossils from the Cretaceous of Japan for inter-regional correlation."; the paper ends on p. 58.
-- matsumoto1979a, p. 47: 爬虫類化石については本論文の付録として，小畠が要約を示す ("for reptile fossils, Obata gives a summary as an appendix to this paper", translated); p. 53: 付録：爬虫類化石の時代 / 小畠郁生 ("Appendix: the ages of reptile fossils / Obata Ikuwo", translated).
+- matsumoto1979a, p. 47: 爬虫類化石については本論文の付録として，小畠が要約を示す [for reptile fossils, Obata gives a summary as an appendix to this paper]; p. 53: 付録：爬虫類化石の時代 / 小畠郁生 [Appendix: the ages of reptile fossils / Obata Ikuwo].
 - weishampel2004a, p. 740: "Kaseki 29: 43–58. (In Japanese.)"
 
 **Ruled out.**

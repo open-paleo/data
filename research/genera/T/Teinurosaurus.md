@@ -37,7 +37,7 @@
 **Conclusion.** Kimmeridgian, the one stage a source states for the vertebra. Huene's "upper Malm" is an epoch-level phrase and adds no stage. Governs `stage: [Kimmeridgian]` on [*Teinurosaurus sauvagei*](../../../genera/T/Teinurosaurus.yml).
 
 **Evidence.**
-- huene1932a: "einen distalen Schwanzwirbel eines Coelurosauriers aus dem oberen Malm der Gegend von Boulogne-sur-mer" ("a distal caudal vertebra of a coelurosaur from the upper Malm of the Boulogne-sur-mer area", translated); Fig. 6 caption: "aus dem Kimmeridge von Boulogne-sur-mer. Nach Sauvage" ("from the Kimmeridge of Boulogne-sur-mer. After Sauvage", translated).
+- huene1932a: "einen distalen Schwanzwirbel eines Coelurosauriers aus dem oberen Malm der Gegend von Boulogne-sur-mer" [a distal caudal vertebra of a coelurosaur from the upper Malm of the Boulogne-sur-mer area]; Fig. 6 caption: "aus dem Kimmeridge von Boulogne-sur-mer. Nach Sauvage" [from the Kimmeridge of Boulogne-sur-mer. After Sauvage].
 - nopcsa1928c, p. 188, and white1973a give no age.
 
 **Ruled out.**

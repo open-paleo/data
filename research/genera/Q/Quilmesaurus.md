@@ -8,7 +8,7 @@
 
 **Evidence.**
 - coria2001a, p. 4: "Locality: Salitral Ojo de Agua, 40 km south of Roca City, Rio Negro Province, Argentina".
-- juárezvalieri2007a, p. 59: "la localidad Salitral Ojo de Agua, en el centro-norte de la provincia de Río Negro" ("the locality Salitral Ojo de Agua, in the north-center of Río Negro province", translated).
+- juárezvalieri2007a, p. 59: "la localidad Salitral Ojo de Agua, en el centro-norte de la provincia de Río Negro" [the locality Salitral Ojo de Agua, in the north-center of Río Negro province].
 
 **Ruled out.**
 - *Salitral Moreno.* Aranciaga Rolando and colleagues (2020) describe *Quilmesaurus* as "coming from beds of the Allen Formation in Salitral Moreno (a locality very close to the Arriagada Farm that yielded *Niebla*; Coria 2001)" (aranciagarolando2020a, p. 14), citing the paper that gives Salitral Ojo de Agua. Rolando and colleagues (2021), from the same group, place the Arriagada Farm in the area "known as 'Salitral Ojo de Agua'" (aranciagarolando2021a, p. 2) and list the two as separate sites: "Bajo de Santa Rosa, Salitral Moreno and Salitral Ojo de Agua sites" (p. 1). Salitral Moreno is the site of [*Willinakaqe*](../../../genera/W/Willinakaqe.yml).

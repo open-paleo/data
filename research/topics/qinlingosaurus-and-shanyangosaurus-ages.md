@@ -19,8 +19,8 @@
 **Conclusion.** No. The naming paper gives Late Cretaceous for both and no stage; the stages in later compilations do not trace to a source that dates either type horizon. Governs `period: [Late Cretaceous]` with no `stage` on [*Qinlingosaurus luonanensis*](../../genera/Q/Qinlingosaurus.yml) and [*Shanyangosaurus niupanggouensis*](../../genera/S/Shanyangosaurus.yml).
 
 **Evidence.**
-- xue1996a, p. 79: *Qinlingosaurus* from "陕西洛南红土岭，上白垩统红土岭组" ("Hongtuling, Luonan, Shaanxi; Upper Cretaceous Hongtuling Formation", translated).
-- xue1996a, p. 76: *Shanyangosaurus* from "陕西山阳牛膀沟，晚白垩世" ("Niupanggou, Shanyang, Shaanxi; Late Cretaceous", translated), in the "上白垩统山阳组上段" ("upper member of the Upper Cretaceous Shanyang Formation", translated).
+- xue1996a, p. 79: *Qinlingosaurus* from "陕西洛南红土岭，上白垩统红土岭组" [Hongtuling, Luonan, Shaanxi; Upper Cretaceous Hongtuling Formation].
+- xue1996a, p. 76: *Shanyangosaurus* from "陕西山阳牛膀沟，晚白垩世" [Niupanggou, Shanyang, Shaanxi; Late Cretaceous], in the "上白垩统山阳组上段" [upper member of the Upper Cretaceous Shanyang Formation].
 - weishampel2004b, p. 598: "Age: Late Cretaceous (Xue et al. 1996)".
 
 **Ruled out.**

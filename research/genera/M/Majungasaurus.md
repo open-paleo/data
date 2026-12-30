@@ -7,7 +7,7 @@
 **Conclusion.** In a ravine north of Berivotra, with no numbered site. Lavocat (1955) puts the dentary MNHN.MAJ 1 in a ravine two or three kilometers north of the Berivotra hotel. Krause and colleagues (2007) think the distance is overstated, since the Maevarano Formation crops out for only about 1.75 km north of the village, but accept the area and the formation. Governs `location.locality: Ravine north of Berivotra` and `location.formation: Maevarano` on [*Majungasaurus crenatissimus*](../../../genera/M/Majungasaurus.yml).
 
 **Evidence.**
-- lavocat1955a, p. 256: "Le point de découverte est à trois mètres au-dessus du lit d'une rivière, dans un ravin encaissé, à deux ou trois kilomètres au Nord de l'hôtel de Berivotro" ("The point of discovery is three meters above the bed of a river, in a steep-sided ravine, two or three kilometers north of the Berivotro hotel", translated).
+- lavocat1955a, p. 256: "Le point de découverte est à trois mètres au-dessus du lit d'une rivière, dans un ravin encaissé, à deux ou trois kilomètres au Nord de l'hôtel de Berivotro" [The point of discovery is three meters above the bed of a river, in a steep-sided ravine, two or three kilometers north of the Berivotro hotel].
 - krause2007a, p. 2, Type Locality: "This is almost certainly in error because the Maevarano Formation crops out for only approximately 1.75 km immediately north of the village … Yet, despite Lavocat's apparent slight overestimate of the distance, there is no reason to doubt that the specimen came from this general area and from the same rock unit".
 
 **Ruled out.**

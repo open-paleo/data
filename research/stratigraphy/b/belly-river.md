@@ -17,7 +17,7 @@
 - lerbekmo1989a, p. 46: "In south-central and southern Alberta, the total thickness of polarity zone 33 is about 500 m. This is made up of 145 m of lower Horseshoe Canyon Formation", "about 175 m of Bearpaw Formation", "and about 180 m of Belly River"; "The thickness of 500 m for 8 Ma yields an average sedimentation rate of near 60 m/Ma for the upper Campanian and lower Maastrichtian of this area."
 - lillegraven1986a, p. 14: "Because of the proximity of the various Oldman, Judith River, and "Mesaverde" mammalian assemblages to the Campanian-Maastrichtian boundary as now recognized, we can no longer blithely consider them to be Campanian in age. They could represent the late Campanian, early Maastrichtian, or both."
 - maleev1954b, p. 25 of the file (translated): "The Shiregin Gashun horizon corresponds to the middle Cenomanian period and the Belly River Formation in the USA that contain trachodonts and armored dinosaurs."
-- riabinin1930a, p. 7 of the file: "но не ниже Belly River, т е верхов сенона" ("though not lower than Belly River, that is, the top of the Senonian", translated).
+- riabinin1930a, p. 7 of the file: "но не ниже Belly River, т е верхов сенона" [though not lower than Belly River, that is, the top of the Senonian].
 - cspg2010a, p. ?: "Age Interval: Santonian - Campanian (85.8 - 70.6 ma)".
 - rozhdestvensky1968a, p. ?: remains "were found in the Belly River Formation which has been dated to the Campanian and Upper Santonian".
 

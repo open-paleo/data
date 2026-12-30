@@ -7,10 +7,10 @@
 **Conclusion.** Lonco Trapial is a formation, and Cerro Carnerero is one of its members. Governs `rank` on [Lonco Trapial](../../stratigraphy/l/lonco-trapial.yml) and [Cerro Carnerero](../../stratigraphy/c/cerro-carnerero.yml), `parent: Lonco Trapial` on Cerro Carnerero, and `location.formation: Lonco Trapial` with `location.member: Cerro Carnerero` on [*Amygdalodon patagonicus*](../../genera/A/Amygdalodon.yml).
 
 **Evidence.**
-- nullo1975a, p. 142: Lesta and Ferello "definen el Grupo Lonco Trapial con las Formaciones Cajón de Ginebra, Cañadón Puelman y Cerro Carnerero" ("define the Lonco Trapial Group with the formations Cajón de Ginebra, Cañadón Puelman and Cerro Carnerero", translated).
-- nullo1975a, p. 142: the group "debe ser considerada como Formación" ("should be considered a Formation", translated), and "las Formaciones que integraban el Grupo Lonco Trapial deben ser consideradas como miembros" ("the formations that made up the Lonco Trapial Group should be considered members", translated).
+- nullo1975a, p. 142: Lesta and Ferello "definen el Grupo Lonco Trapial con las Formaciones Cajón de Ginebra, Cañadón Puelman y Cerro Carnerero" [define the Lonco Trapial Group with the formations Cajón de Ginebra, Cañadón Puelman and Cerro Carnerero].
+- nullo1975a, p. 142: the group "debe ser considerada como Formación" [should be considered a Formation], and "las Formaciones que integraban el Grupo Lonco Trapial deben ser consideradas como miembros" [the formations that made up the Lonco Trapial Group should be considered members].
 - nullo1975a, p. 142: "Formación Lonco Trapial: Miembro Pampa de Agnia. Miembro Cerro Carnerero. Miembro Cajón de Ginebra."
-- nullo1975a, p. 133, Resumen: "este último se redefine como Formación Lonco Trapial" ("the latter is redefined as the Lonco Trapial Formation", translated).
+- nullo1975a, p. 133, Resumen: "este último se redefine como Formación Lonco Trapial" [the latter is redefined as the Lonco Trapial Formation].
 - cúneo2013a, p. 1269, Regional geology and stratigraphy: "The overlying Lonco Trapial Formation".
 - pol2020a, p. 3, Radioisotopic geochronology: "volcanic and pyroclastic rocks of the Lonco Trapial Formation".
 - zaffarana2020a, p. 2, Introduction: "known as the Lonco Trapial Formation".

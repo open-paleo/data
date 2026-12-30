@@ -51,7 +51,7 @@
 **Conclusion.** Yes. Colombo and Cuevas, who name the Fontllonga Group, place the Cretaceous–Tertiary boundary in the upper third of the Figuerola, so it takes the Danian as well as the Maastrichtian. The group runs from the Maastrichtian into the lower Thanetian. Governs `stages: [Maastrichtian, Danian]`, `period` and `parent: Fontllonga` on [Figuerola](../../../stratigraphy/f/figuerola.yml), and the new [Fontllonga](../../../stratigraphy/f/fontllonga.yml) entry. [*Fylax thyrakolasus*](../../../genera/F/Fylax.yml) stays Maastrichtian on its own dated horizon.
 
 **Evidence.**
-- colombo1993a, p. 15: "ese evento se produce en el tercio superior de la unidad terrígena de la Fm. Figuerola" ("this event occurs in the upper third of the terrigenous unit of the Figuerola Fm.", translated); the deposits formed "entre el Maastrichtiense y el Paleógeno inferior"; p. 30: the section spans "desde el Maastrichtiense inferior a Taneciense inferior", with chron C29r, "donde se sitúa el límite K/T", identified.
+- colombo1993a, p. 15: "ese evento se produce en el tercio superior de la unidad terrígena de la Fm. Figuerola" [this event occurs in the upper third of the terrigenous unit of the Figuerola Fm.]; the deposits formed "entre el Maastrichtiense y el Paleógeno inferior"; p. 30: the section spans "desde el Maastrichtiense inferior a Taneciense inferior", with chron C29r, "donde se sitúa el límite K/T", identified.
 - prieto-márquez2021a, p. 427: the *Fylax* type horizon is "chron C29r within the Figuerola Formation", from "uppermost Maastrichtian strata".
 
 **Ruled out.**

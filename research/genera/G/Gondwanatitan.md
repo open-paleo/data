@@ -8,7 +8,7 @@
 
 **Evidence.**
 - santucci2022a, p. 380: "Álvares Machado, southeastern São Paulo State, Brazil (Cunha et al. 1987; Kellner and Azevedo 1999) … Adamantina Formation, Campanian–early Maastrichtian".
-- fernandes2000a, p. 720: the Vale do Rio do Peixe Formation "Corresponde a grande parte da antiga Formação Adamantina definida por Soares et al. (1980)" ("corresponds to much of the former Adamantina Formation defined by Soares et al. (1980)", translated); p. 726: the Presidente Prudente Formation crops out in the Presidente Prudente region and corresponds to the restricted part of the Taciba lithofacies of Soares and colleagues.
+- fernandes2000a, p. 720: the Vale do Rio do Peixe Formation "Corresponde a grande parte da antiga Formação Adamantina definida por Soares et al. (1980)" [corresponds to much of the former Adamantina Formation defined by Soares et al. (1980)]; p. 726: the Presidente Prudente Formation crops out in the Presidente Prudente region and corresponds to the restricted part of the Taciba lithofacies of Soares and colleagues.
 - santucci2022a, p. 355: for *Austroposeidon* at Presidente Prudente, "Adamantina Formation (=Presidente Prudente Formation)".
 
 **Ruled out.** Nothing.

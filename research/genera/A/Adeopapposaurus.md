@@ -24,7 +24,7 @@
 
 **Evidence.**
 - martínez2009a: PVSJ610 is from the "Upper Pelitic Member (Martínez, 2002b)", "148 m from the base".
-- martínez2011b, p. 96: "Se definieron tres miembros denominados de la base al techo: miembros inferior, medio y superior" ("Three members were defined, named from base to top: lower, middle and upper members", translated); p. 101, under "Miembro medio": "Las facies pelíticas de este miembro albergan una importante paleofauna monoespecífica del dinosaurio sauropodomorfo *Adeopapposaurus mognai*" ("The pelitic facies of this member hold an important monospecific paleofauna of the sauropodomorph dinosaur *Adeopapposaurus mognai*", translated).
+- martínez2011b, p. 96: "Se definieron tres miembros denominados de la base al techo: miembros inferior, medio y superior" [Three members were defined, named from base to top: lower, middle and upper members]; p. 101, under "Miembro medio": "Las facies pelíticas de este miembro albergan una importante paleofauna monoespecífica del dinosaurio sauropodomorfo *Adeopapposaurus mognai*" [The pelitic facies of this member hold an important monospecific paleofauna of the sauropodomorph dinosaur *Adeopapposaurus mognai*].
 
 **Ruled out.**
 - *`part: upper`.* The earlier scheme's name, which its author's later revision replaces.

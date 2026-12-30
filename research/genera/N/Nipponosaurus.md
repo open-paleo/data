@@ -7,7 +7,7 @@
 **Conclusion.** Late Santonian or early Campanian, Matsumoto's reassessment as reported by Obata (1979). Governs `stage: [Santonian, Campanian]` and the upper [Yezo Group](../../../stratigraphy/y/yezo.yml) placement on *Nipponosaurus sachalinensis*.
 
 **Evidence.**
-- matsumoto1979a, p. 58, in Obata's appendix on the ages of reptile fossils (pp. 53–58): "日本竜の産地の層準は，Inoceramus schmidti 帯（K6a2）より下位すなわちInoc. orientalis 帯（K6a1）かそれ以下，つまりカンパニアン下部ないしはサントニアン上部と考えられる" ("the horizon of the Nipponosaurus locality is considered to be below the I. schmidti Zone (K6a2), i.e. the Inoc. orientalis Zone (K6a1) or lower, that is, lower Campanian or upper Santonian", translated). Obata reports it as Matsumoto's judgement after "調査資料を検討する機会を得た" ("had the opportunity to examine the survey data", translated).
+- matsumoto1979a, p. 58, in Obata's appendix on the ages of reptile fossils (pp. 53–58): "日本竜の産地の層準は，Inoceramus schmidti 帯（K6a2）より下位すなわちInoc. orientalis 帯（K6a1）かそれ以下，つまりカンパニアン下部ないしはサントニアン上部と考えられる" [the horizon of the Nipponosaurus locality is considered to be below the I. schmidti Zone (K6a2), i.e. the Inoc. orientalis Zone (K6a1) or lower, that is, lower Campanian or upper Santonian]. Obata reports it as Matsumoto's judgement after "調査資料を検討する機会を得た" [had the opportunity to examine the survey data].
 - suzuki2004a, Locality and Age: "Upper Ammonites Bed; now Upper Yezo Group. Matsumoto and Obata (1979) advocated a late Santonian-early Campanian age". Matsumoto and Obata do not use the name Upper Yezo Group; the equivalence is Suzuki and colleagues'.
 
 **Ruled out.**

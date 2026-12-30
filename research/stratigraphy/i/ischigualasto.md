@@ -33,7 +33,7 @@
 - cox1965a, p. 509: "If Colbert's opinion is nevertheless accepted, it would indicate a Carnian age for the Ischigualasto deposits, from which Reig (1963) has described a carnosaurian and two genera of coelurosaurian saurischians. Such an Upper Triassic date for this fauna is also supported by the presence of a pseudosuchian, Aetosauroides, which Casamiquela (1961) considers to be closely related to Aëtosaurus from the Norian of Germany".
 - cox1965a, p. 510: the Argentinian fauna "has above provisionally been assigned to the Carnian"; "The datings must therefore be regarded as provisional".
 - caselli2001a, p. 175: "a sharp contact with the Ischigualasto Formation was observed. This relationship, which could be clearly seen on the southeastern slope of Cerro Rajado, has been a matter of controversy, apparently varying according to positions in the basin" (translated).
-- caselli2001a, p. 176, Fig. 1: the legend groups "Fm. Los Rastros, Chañares e Ischigualasto" under "Triásico medio" ("Middle Triassic", translated).
+- caselli2001a, p. 176, Fig. 1: the legend groups "Fm. Los Rastros, Chañares e Ischigualasto" under "Triásico medio" [Middle Triassic].
 
 **Ruled out.**
 - *Late Norian for the whole formation.* Shipman's abstract (p. 14) is contradicted by the thesis's own "Carnian (Upper Triassic) Ischigualasto Formation" (p. 26) and its middle Carnian lower half (p. 28). A slip that its own document contradicts is not a reading (see [evidence](../../../rules/evidence.md)).

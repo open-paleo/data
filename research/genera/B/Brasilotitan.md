@@ -23,7 +23,7 @@
 
 **Evidence.**
 - bandeira2016a, p. 17: "This unit has also revealed the presence of two other titanosaurs: *Brasilotitan nemophagus* [7] and *Gondwanatitan faustoi* [32]".
-- fernandes2000a, p. 726: the Presidente Prudente "ocorre nas cotas mais altas dos interflúvios regionais, abaixo das quais aflora a Formação Vale do Rio do Peixe" ("occurs at the highest elevations of the regional interfluvial areas, below which the Vale do Rio do Peixe Formation crops out", translated).
+- fernandes2000a, p. 726: the Presidente Prudente "ocorre nas cotas mais altas dos interflúvios regionais, abaixo das quais aflora a Formação Vale do Rio do Peixe" [occurs at the highest elevations of the regional interfluvial areas, below which the Vale do Rio do Peixe Formation crops out].
 - machado2013a: the holotype is from the "Adamantina Formation".
 
 **Ruled out.**
@@ -40,7 +40,7 @@
 **Evidence.**
 - machado2013a, p. 303, Locality and horizon: "kilometer 571 (22° 07'04S, 51° 26'33W) of the Raposo Tavares state road (SP-270), near Presidente Prudente city … part of the Adamantina Formation".
 - bandeira2016a, p. 17: *Austroposeidon* "was collected in deposits referred to the Presidente Prudente Formation (e.g., [29]). This unit has also revealed the presence of two other titanosaurs: *Brasilotitan nemophagus* [7] and *Gondwanatitan faustoi* [32]".
-- fernandes2000a, p. 726: the Presidente Prudente Formation has "boas exposições nas imediações de Presidente Prudente" ("good exposures in the vicinity of Presidente Prudente", translated), and "ocorre nas cotas mais altas dos interflúvios regionais, abaixo das quais aflora a Formação Vale do Rio do Peixe" ("occurs at the highest elevations of the regional interfluvial areas, below which the Vale do Rio do Peixe Formation crops out", translated).
+- fernandes2000a, p. 726: the Presidente Prudente Formation has "boas exposições nas imediações de Presidente Prudente" [good exposures in the vicinity of Presidente Prudente], and "ocorre nas cotas mais altas dos interflúvios regionais, abaixo das quais aflora a Formação Vale do Rio do Peixe" [occurs at the highest elevations of the regional interfluvial areas, below which the Vale do Rio do Peixe Formation crops out].
 
 **Ruled out.**
 - *Adamantina Formation as a rival reading.* Santucci and Filippi (2022) and Poropat and colleagues (2023) still give the "Adamantina Formation" (santucci2022a, p. 361) and "Adamantina" (poropat2023a, p. 60, Table 12), citing Machado and colleagues for the locality. They carry the describing paper's name forward and give no placement of their own.

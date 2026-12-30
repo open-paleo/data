@@ -26,7 +26,7 @@
 **Conclusion.** Yes, in the Ajoie: the Vabenau, Banné, Courtedoux and Chevenez members of Comment and colleagues (2015). Governs possible member records under Reuchenette, and the placement of [*Amanzia greppini*](../../../genera/A/Amanzia.yml) in the lower formation.
 
 **Evidence.**
-- comment2015a, p. 162: "En Ajoie, la Formation de Reuchenette est subdivisée en quatre membres : le Membre de Vabenau (Comment et al., 2011), le Membre du Banné (Marcou, 1848) … le Membre de Courtedoux (Comment et al., 2011) … et le Membre de Chevenez (nov.)" ("In Ajoie, the Reuchenette Formation is subdivided into four members", translated); the Courtedoux holds "plusieurs niveaux à traces de dinosaures" ("several dinosaur track levels", translated). English abstract, p. 161: "The upper part of the Reuchenette Formation (Upper Kimmeridgian) is the new Chevenez Member."
+- comment2015a, p. 162: "En Ajoie, la Formation de Reuchenette est subdivisée en quatre membres : le Membre de Vabenau (Comment et al., 2011), le Membre du Banné (Marcou, 1848) … le Membre de Courtedoux (Comment et al., 2011) … et le Membre de Chevenez (nov.)" [In Ajoie, the Reuchenette Formation is subdivided into four members]; the Courtedoux holds "plusieurs niveaux à traces de dinosaures" [several dinosaur track levels]. English abstract, p. 161: "The upper part of the Reuchenette Formation (Upper Kimmeridgian) is the new Chevenez Member."
 - schwarz2020a, p. 10: the *Amanzia* quarry is in the "Lower part of the Reuchenette Formation (divisum zone), early Kimmeridgian"; p. 8: "The surfaces at the Combe du Pont are only a couple of meters below the Banné Marls", the track surfaces to which the quarry is correlated.
 
 **Ruled out.**

@@ -103,11 +103,11 @@
 **Conclusion.** Probably the loam pit at Buchenbühl on the Haidberg, south of Heroldsberg, as Moser (2003) concludes, with the qualifier he gives it. Governs `location.locality: Buchenbühl` on [*Plateosaurus engelhardti*](../../../genera/P/Plateosaurus.yml).
 
 **Evidence.**
-- moser2003a, p. 13: "Locus typicus: wahrscheinlich Lehmgrube am Buchenbühl auf dem Haidberg, ca. 2 km S Heroldsberg, NE Nürnberg, Mittelfranken" ("probably a loam pit at Buchenbühl on the Haidberg, about 2 km S of Heroldsberg", translated).
-- moser2003a, p. 17: of the workings on the Haidberg, the *Plateosaurus* conglomerate was exposed "nur in der Lehmgrube am Buchenbühl" ("only in the loam pit at Buchenbühl", translated), and it "erscheint unwahrscheinlich" ("seems unlikely", translated) that Engelhart would have named his locality after Heroldsberg if it lay at the more distant Buchberg.
+- moser2003a, p. 13: "Locus typicus: wahrscheinlich Lehmgrube am Buchenbühl auf dem Haidberg, ca. 2 km S Heroldsberg, NE Nürnberg, Mittelfranken" [probably a loam pit at Buchenbühl on the Haidberg, about 2 km S of Heroldsberg].
+- moser2003a, p. 17: of the workings on the Haidberg, the *Plateosaurus* conglomerate was exposed "nur in der Lehmgrube am Buchenbühl" [only in the loam pit at Buchenbühl], and it "erscheint unwahrscheinlich" [seems unlikely] that Engelhart would have named his locality after Heroldsberg if it lay at the more distant Buchberg.
 
 **Ruled out.**
-- *A quarry between Heroldsberg and Günthersbühl, on the Buchberg.* Dorn (1930) proposed it because the conglomerate is traceable at the Haidberg "nur an einigen Stellen" ("only in a few places", translated), and Haarländer (1966) thought it probable because the conglomerate there swells to 170 cm (moser2003a, p. 15). Moser answers with a *Plateosaurus* vertebra that "ziemlich sicher" ("almost certainly", translated) came from the Buchenbühl conglomerate and bone fragments later found in the pit itself (p. 15), and with the naming argument above.
+- *A quarry between Heroldsberg and Günthersbühl, on the Buchberg.* Dorn (1930) proposed it because the conglomerate is traceable at the Haidberg "nur an einigen Stellen" [only in a few places], and Haarländer (1966) thought it probable because the conglomerate there swells to 170 cm (moser2003a, p. 15). Moser answers with a *Plateosaurus* vertebra that "ziemlich sicher" [almost certainly] came from the Buchenbühl conglomerate and bone fragments later found in the pit itself (p. 15), and with the naming argument above.
 - *Heroldsberg.* It is the nearest town, the name the find was reported under, not the site.
 
 **Open.** Whether the pit is the site. Moser keeps "wahrscheinlich" ("probably") in the type-locality line, and the pit has since been filled in and overgrown (p. 16).

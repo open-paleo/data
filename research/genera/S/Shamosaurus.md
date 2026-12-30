@@ -7,7 +7,7 @@
 **Conclusion.** The holotype is PIN 3779/2, the skull with part of the postcranial skeleton. PIN 3779/1 is a second, partial skull from the same locality, which Tumanova lists under "? *Shamosaurus*". Governs `type_specimen.specimen_id` on [*Shamosaurus scutatus*](../../../genera/S/Shamosaurus.yml).
 
 **Evidence.**
-- tumanova1987a, p. 7, Material: "3779/2 — череп с неполным посткраниальным скелетом и частью панциря. Хамрын-Ус" ("3779/2 — skull with incomplete postcranial skeleton and part of the armor. Khamryn-Us", translated), and under "? Shamosaurus", "3779/1 — часть черепа" ("part of skull", translated).
+- tumanova1987a, p. 7, Material: "3779/2 — череп с неполным посткраниальным скелетом и частью панциря. Хамрын-Ус" [3779/2 — skull with incomplete postcranial skeleton and part of the armor. Khamryn-Us], and under "? Shamosaurus", "3779/1 — часть черепа" [part of skull].
 - arbour2015a, advance-access version, p. 20: "Holotype. PIN 3779/2, skull and partial postcranial skeleton"; "Referred specimens. PIN 3779/1, portion of skull, (Khamryn-Us; Dzun Bayn Formation)".
 
 **Ruled out.**
@@ -23,7 +23,7 @@
 
 **Evidence.**
 - arbour2015a, advance-access version, p. 20: "Khamryn-Us (D Khamareen Us), southeastern Gobi, Mongolia".
-- tumanova1987a, p. 7: Tumanova places localities by part of the Gobi, not by aimag: "Баин-Ширэ, Восточная Гоби" ("Bain-Shire, East Gobi") and "Байшин-Цав, Юго-Восточная Гоби" ("Baishin-Tsav, Southeast Gobi", translated).
+- tumanova1987a, p. 7: Tumanova places localities by part of the Gobi, not by aimag: "Баин-Ширэ, Восточная Гоби" ("Bain-Shire, East Gobi") and "Байшин-Цав, Юго-Восточная Гоби" [Baishin-Tsav, Southeast Gobi].
 
 **Ruled out.**
 - *Ömnögovi (MN-053) from "South Gobi".* Tumanova's distribution line reads "МНР, Южная Гоби" ("Mongolian People's Republic, South Gobi", translated; tumanova1987a, p. 24). Her other Gobi terms on p. 7 are parts of the desert, so "South Gobi" is not the name of the aimag Ömnögovi.

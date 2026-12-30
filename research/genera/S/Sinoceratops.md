@@ -8,8 +8,8 @@
 
 **Evidence.**
 - xu2010e, p. 1632, Type locality and horizon: "Zangjiazhuang, Zhucheng, Shandong Province, China. Upper Cretaceous Wangshi Group".
-- mo2017a, p. 1502: "上白垩统王氏群中上部（红土崖组底部和辛格庄组上部）" ("the middle and upper Upper Cretaceous Wangshi Group (the base of the Hongtuya Formation and the upper part of the Xingezhuang Formation)", translated), for the *Zhuchengtitan* site at Zangjiazhuang, citing Liu and colleagues (2010).
-- wang2020a, p. 959: *Sinankylosaurus* is from "上白垩统王氏群红土崖组下部" ("the lower part of the Hongtuya Formation, Upper Cretaceous Wangshi Group", translated), at Zangjiazhuang.
+- mo2017a, p. 1502: "上白垩统王氏群中上部（红土崖组底部和辛格庄组上部）" [the middle and upper Upper Cretaceous Wangshi Group (the base of the Hongtuya Formation and the upper part of the Xingezhuang Formation)], for the *Zhuchengtitan* site at Zangjiazhuang, citing Liu and colleagues (2010).
+- wang2020a, p. 959: *Sinankylosaurus* is from "上白垩统王氏群红土崖组下部" [the lower part of the Hongtuya Formation, Upper Cretaceous Wangshi Group], at Zangjiazhuang.
 - xing2014b, Systematic Paleontology, *Shantungosaurus giganteus*, Locality and horizon: "Two stratigraphically separate bonebeds with a five-meter-thick interval were recognized at the Zangjiazhuang locality"; "the two bonebeds at the Zangjiazhuang locality are stratigraphically higher and restricted to the middle portion (Liu et al., 2011; Kuang et al., 2013)".
 
 **Ruled out.**

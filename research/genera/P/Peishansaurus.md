@@ -27,7 +27,7 @@
 
 **Evidence.**
 - bohlin1953a, p. 67: "Locality: Ehr-chia-wu-tung in the Peishan north of Yü-men-hsien, Kansu".
-- dong2002a, p. 283: "上述3种甲龙化石均产自河西走廊地区早白垩世新民堡群" ("all three of the above ankylosaurs come from the Early Cretaceous Xinminpu Group of the Hexi Corridor", translated). No formation or stage.
+- dong2002a, p. 283: "上述3种甲龙化石均产自河西走廊地区早白垩世新民堡群" [all three of the above ankylosaurs come from the Early Cretaceous Xinminpu Group of the Hexi Corridor]. No formation or stage.
 - tang2001b, p. 115: the "lower part of the Xinminbao Group are considered to be Late Barremian–Aptian in age, although the middle and upper parts could be as young as Albian". This is about the Mazongshan area and does not name *Peishansaurus*; applying it here is an inference.
 
 **Ruled out.**

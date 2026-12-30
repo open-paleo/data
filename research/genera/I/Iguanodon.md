@@ -91,7 +91,7 @@
 
 **Evidence.**
 - vanbeneden1881a, p. 600: the heading "Sur l'arc pelvien chez les Dinosauriens de Bernissart; par M. G.-A. Boulenger. Rapport de M. P.-J. Van Beneden."
-- vanbeneden1881a, p. 606: "M. Boulenger considère les Iguanodons de Bernissart comme devant former une espèce inconnue jusqu'à ce jour et propose, si les recherches ultérieures le confirment, ajoute-t-il, le nom de *Iguanodon bernissartensis*" ("M. Boulenger considers the Bernissart Iguanodons to form a species unknown until now and proposes, if later research confirms it, he adds, the name *Iguanodon bernissartensis*", translated).
+- vanbeneden1881a, p. 606: "M. Boulenger considère les Iguanodons de Bernissart comme devant former une espèce inconnue jusqu'à ce jour et propose, si les recherches ultérieures le confirment, ajoute-t-il, le nom de *Iguanodon bernissartensis*" [M. Boulenger considers the Bernissart Iguanodons to form a species unknown until now and proposes, if later research confirms it, he adds, the name *Iguanodon bernissartensis*].
 
 **Ruled out.**
 - *Boulenger as the author of the work.* The text is Van Beneden's report; Boulenger is the author of the name it reports, which the record's reference note says.

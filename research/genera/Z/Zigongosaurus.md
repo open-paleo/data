@@ -31,7 +31,7 @@
 **Conclusion.** Wujiaba. "Dam" is not part of the name. Governs `location.locality` on [*Zigongosaurus fuxiensis*](../../../genera/Z/Zigongosaurus.yml).
 
 **Evidence.**
-- dong1977a, p. 307: "自贡伍家坝恐龙动物群" ("the Wujiaba dinosaur fauna of Zigong", translated). The name is written 伍家坝, with 坝 (ba) as its last syllable.
+- dong1977a, p. 307: "自贡伍家坝恐龙动物群" [the Wujiaba dinosaur fauna of Zigong]. The name is written 伍家坝, with 坝 (ba) as its last syllable.
 - dong1983a, English translation, p. 14: "a systematic excavation in the region of Wujiaba Dam, Zigong Co."
 
 **Ruled out.**

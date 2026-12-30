@@ -12,8 +12,8 @@
 - pereda-suberbiola2012a, p. 10: "a taxon considered to be a nomen dubium by Maidment et al. (2008)".
 - raven2018a, p. 30: "indeterminate stegosaurians have been identified in the Lower Cretaceous of Inner Mongolia (previously known as *Wuerhosaurus ordosensis*; Maidment et al., 2008)".
 - hou2017a, p. 1097, English abstract: "①a relatively short anterior iliac process in *W. ordosensis*; ②the anterior iliac process with arched posterior portion of the dorsal margin in *W. ordosensis*, and anterior iliac process with nearly parallel dorsal and ventral margins in *W. homheni*; ③the relatively small angle between anterior iliac processes and midline in *W. ordosensis*. These characteristics further provide the evidence that *W. ordosensis* and *W. homheni* are different species."
-- hou2017a, p. 1101: "鄂尔多斯乌尔禾龙正型标本中仅有右肠骨保存且仅出露为侧面" ("in the holotype of *W. ordosensis* only the right ilium is preserved, and only its lateral side is exposed"; translated).
-- hou2017a, pp. 1101–1102: "平坦乌尔禾龙左右肠骨前突延展方向与中轴线分别呈32°和37°的夹角,略大于" (p. 1101) "鄂尔多斯乌尔禾龙的25°和30°(图4-a、b)" (p. 1102) ("the anterior processes of the left and right ilia of *W. homheni* diverge from the midline at 32° and 37°, slightly greater than the 25° and 30° of *W. ordosensis* (Fig. 4-a, b)"; translated); Fig. 4b is the referred sacrum IG13928 in dorsal view.
+- hou2017a, p. 1101: "鄂尔多斯乌尔禾龙正型标本中仅有右肠骨保存且仅出露为侧面" [in the holotype of *W. ordosensis* only the right ilium is preserved, and only its lateral side is exposed].
+- hou2017a, pp. 1101–1102: "平坦乌尔禾龙左右肠骨前突延展方向与中轴线分别呈32°和37°的夹角,略大于" (p. 1101) "鄂尔多斯乌尔禾龙的25°和30°(图4-a、b)" (p. 1102) [the anterior processes of the left and right ilia of *W. homheni* diverge from the midline at 32° and 37°, slightly greater than the 25° and 30° of *W. ordosensis* (Fig. 4-a, b)]; Fig. 4b is the referred sacrum IG13928 in dorsal view.
 - jia2024a, abstract: "Before this study, there were only four valid taxa from the Cretaceous: *Paranthodon*, *Wuerhosaurus homheni*, *Wuerhosaurus ordosensis* and *Mongolostegus exspectabilis*."
 - paul2024a, p. 271: "*Wuerhosaurus? ordosensis*"; "Whether this is the same taxon as *W. homheni* or a different genus is uncertain."
 - maidment2010a, p. 204: "Maidment et al. (2008) considered that *Wuerhosaurus* was referable to the genus *Stegosaurus*, and referred the material originally described as *Wuerhosaurus ordosensis* to the new combination *Stegosaurus homheni*."
@@ -35,8 +35,8 @@
 - dong1993b, p. 2174: "The new material includes portions of three individuals, the best of which is a series of articulated vertebrae and ribs and a right ilium found near Yang-paul village."
 - dong1993b, p. 2175: "All specimens were collected in the Lower Cretaceous Ejinhoro Formation (Dong 1992) of the Ordos Basin, Inner Mongolia."
 - maidment2008a, p. 384: "Lower Cretaceous Ejinhoro Formation of Yang-Paul, Ordos Basin, Inner Mongolia".
-- hou2017a, p. 1098: "1993年,Dong[15]描述了一件鄂尔多斯地区早白垩世罗汉洞组的剑龙类化石" ("In 1993, Dong described a stegosaur fossil from the Early Cretaceous Luohandong Formation of the Ordos region"; translated).
-- hou2017a, p. 1099: "鄂尔多斯乌尔禾龙正型标本的产地为东胜区泊江海子镇阳坡村" ("the type locality of *Wuerhosaurus ordosensis* is Yangpo Village, Bojianghaizi Town, Dongsheng District"; translated); "笔者对产该剑龙类化石的地层剖面进行了测量" ("we measured the section that yielded this stegosaur fossil"; translated), at Laolonghuozi, where IG13928 was found.
+- hou2017a, p. 1098: "1993年,Dong[15]描述了一件鄂尔多斯地区早白垩世罗汉洞组的剑龙类化石" [In 1993, Dong described a stegosaur fossil from the Early Cretaceous Luohandong Formation of the Ordos region].
+- hou2017a, p. 1099: "鄂尔多斯乌尔禾龙正型标本的产地为东胜区泊江海子镇阳坡村" [the type locality of *Wuerhosaurus ordosensis* is Yangpo Village, Bojianghaizi Town, Dongsheng District]; "笔者对产该剑龙类化石的地层剖面进行了测量" [we measured the section that yielded this stegosaur fossil], at Laolonghuozi, where IG13928 was found.
 
 **Ruled out.**
 - *The Luohandong Formation.* Hou and Ji (2017) attribute it to Dong (1993), who gives the Ejinhoro, and the section they measured is at Laolonghuozi, not at Yangpo. The [Ejinhoro](../../stratigraphy/e/ejinhoro.md) note records that Russell and Zhao (1996) found the Yangpo beds unlike the regional map's Ejinhoro and kept the assignment. Hou and Ji may be following the map's Zhidan Group at Yangpo; that is an inference, and they do not say.

@@ -7,9 +7,9 @@
 **Conclusion.** Wujiaba. Supersedes the 2026-08-31 entry on the neotype's location for the wording of `location.locality` only; the location still follows the neotype, in the upper Shaximiao. The Chinese name is 伍家坝, and its last syllable, 坝 (ba), is what "Dam" translates a second time, as set out in the [*Zigongosaurus* note](../Z/Zigongosaurus.md), whose type is from the same quarry. The English translation of Dong and colleagues (1983) prints both "Wujiaba Dam" and "Wujiaba" for it. Governs `location.locality: Wujiaba, Zigong` on [*Omeisaurus junghsiensis*](../../../genera/O/Omeisaurus.yml).
 
 **Evidence.**
-- dong1977a, p. 307: "自贡伍家坝恐龙动物群" ("the Wujiaba dinosaur fauna of Zigong", translated).
+- dong1977a, p. 307: "自贡伍家坝恐龙动物群" [the Wujiaba dinosaur fauna of Zigong].
 - dong1983a, English translation, p. 14: "a systematic excavation in the region of Wujiaba Dam, Zigong Co."; p. 52, for another species from the quarry: "Wujiaba, Zigong Co."
-- peng2005a, p. 163, for the same species: "四川自贡伍家坝" ("Wujiaba, Zigong, Sichuan", translated).
+- peng2005a, p. 163, for the same species: "四川自贡伍家坝" [Wujiaba, Zigong, Sichuan].
 
 **Ruled out.**
 - *Wujiaba Dam.* It appears in the English translation of Dong and colleagues (1983). The Chinese text of that paper was not read, so that the translator added the word is an inference.

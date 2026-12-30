@@ -8,7 +8,7 @@
 
 **Evidence.**
 - calvo2007c, p. 472: "It comes from the Portezuelo Formation (Coniacian), Neuquén Group."
-- garrido2010a, p. 146: the Sierra Barrosa Formation "fue reconocida en los esquemas originales de Herrero Ducloux (1938, 1939) bajo la denominación de 'Portezuelo Superior'" ("was recognized in the original schemes of Herrero Ducloux (1938, 1939) under the name 'Upper Portezuelo'", translated); for *Macrogryphosaurus gondwanicus*, "se presume que provendría de niveles de esta unidad" ("it is presumed that it would come from levels of this unit", translated).
+- garrido2010a, p. 146: the Sierra Barrosa Formation "fue reconocida en los esquemas originales de Herrero Ducloux (1938, 1939) bajo la denominación de 'Portezuelo Superior'" [was recognized in the original schemes of Herrero Ducloux (1938, 1939) under the name 'Upper Portezuelo']; for *Macrogryphosaurus gondwanicus*, "se presume que provendría de niveles de esta unidad" [it is presumed that it would come from levels of this unit].
 - rozadilla2020a, p. 2, Locality and horizon: "Garrido (2010) … reinterpreted the rocks where Macrogryphosaurus holotype as a unit distinguished from the Portezuelo Formation, and consequently it was named as Sierra Barrosa Formation"; "the stratigraphy of the site where Macrogryphosaurus was unearthed is under revision".
 
 **Ruled out.**

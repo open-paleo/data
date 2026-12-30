@@ -10,7 +10,7 @@
 - dong1979a, English translation, p. 7: "constructing a small reservoir in the Tantou Basin".
 - xu2011b, pp. 213–214: "The Qiupa Formation in Luanchuan County of the Tantou Basin".
 - lü2015b, p. 1: "uppermost Cretaceous of the Tantou Basin in Henan Province"; lü2018a, p. 28: "the Qiupa Formation, Tantou Basin, Henan Province".
-- wei2022a, pp. 2–3: "the Meso-Cenozoic Tantou Basin at the north of Luanchuan County"; xi2021a, p. 385: "秋扒组主要发育于栾川潭头盆地" ("the Qiupa Formation is developed mainly in the Luanchuan Tantou Basin", translated).
+- wei2022a, pp. 2–3: "the Meso-Cenozoic Tantou Basin at the north of Luanchuan County"; xi2021a, p. 385: "秋扒组主要发育于栾川潭头盆地" [the Qiupa Formation is developed mainly in the Luanchuan Tantou Basin].
 - lü2008c (meeting abstract): "the late Late Cretaceous sediments of the Tantou Basin in Luanchuan County".
 
 **Ruled out.**

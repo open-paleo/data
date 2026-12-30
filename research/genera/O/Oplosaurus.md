@@ -8,7 +8,7 @@
 
 **Evidence.**
 - wright1852a, p. 89: "I had the good fortune to meet with a very perfect reptilian tooth in the Wealden clay of Brixton Bay".
-- gervais1852a, p. 263: the genus is for an animal "dont M. Wright a décrit une dent trouvée par lui dans les terrains wéaldiens de l'île de Wight" ("of which Mr. Wright has described a tooth he found in the Wealden beds of the Isle of Wight", translated). The first edition names no bay.
+- gervais1852a, p. 263: the genus is for an animal "dont M. Wright a décrit une dent trouvée par lui dans les terrains wéaldiens de l'île de Wight" [of which Mr. Wright has described a tooth he found in the Wealden beds of the Isle of Wight]. The first edition names no bay.
 - galton1974a, p. 15: *Hypsilophodon* remains "have been found only in Brightstone (= Brixton) Bay".
 
 **Ruled out.**

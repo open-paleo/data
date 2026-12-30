@@ -23,7 +23,7 @@
 **Conclusion.** No single number: the holotype is one individual spread over five lots at the Museo Numantino de Soria (MNS), each element carrying its own sub-number. Governs `type_specimen.specimen_id` (element numbers) and `institution` (Museo Numantino de Soria, not Stuttgart) on *Magnamanus soriaensis*.
 
 **Evidence.**
-- fuentesvidarte2016a, p. 410: the material bears "las siguientes siglas: 2000/132, 2001/122, 2002/95, 2003/69 y 2004/54" ("the following codes", translated), and the abbreviations give "MNS, Museo Numantino de Soria, España"; p. 411: "Holotipo. Esqueleto parcial que comprende…" ("Holotype. Partial skeleton comprising…", translated), with no number; p. 443: "El material estudiado pertenece a un solo individuo adulto" ("The material studied belongs to a single adult individual", translated).
+- fuentesvidarte2016a, p. 410: the material bears "las siguientes siglas: 2000/132, 2001/122, 2002/95, 2003/69 y 2004/54" [the following codes], and the abbreviations give "MNS, Museo Numantino de Soria, España"; p. 411: "Holotipo. Esqueleto parcial que comprende…" [Holotype. Partial skeleton comprising…], with no number; p. 443: "El material estudiado pertenece a un solo individuo adulto" [The material studied belongs to a single adult individual].
 
 **Ruled out.**
 - *A type series.* The paper describes one individual, so the five lots make one holotype.
@@ -39,7 +39,7 @@
 **Conclusion.** No. The lots are accession batches, and the holotype elements carry sub-numbers within them, so the record lists the element numbers the describing paper ties to the holotype. The first lot is 2000/132. Governs `type_specimen.specimen_id` (the MNS element numbers) on [*Magnamanus soriaensis*](../../../genera/M/Magnamanus.yml).
 
 **Evidence.**
-- fuentesvidarte2016a, p. 410: the material bears "las siguientes siglas: 2000/132, 2001/122, 2002/95, 2003/69 y 2004/54" ("the following codes", translated).
+- fuentesvidarte2016a, p. 410: the material bears "las siguientes siglas: 2000/132, 2001/122, 2002/95, 2003/69 y 2004/54" [the following codes].
 
 **Ruled out.**
 - *The five lot numbers as the holotype's ids.* Jones (2026) gives "MNS 2000/132, 2001/122, 2002/95, 2003/69, and 2004/54—partial jaw and skeleton" (jones2026a, p. 405). Lot 2001/122 also holds the *Soriatitan* holotype (see the entry above), so a lot number does not pick out *Magnamanus* material.

@@ -7,7 +7,7 @@
 **Conclusion.** Campanian and Maastrichtian. Matheron places the holotype at the base of the Rognacian, and Tortosa and colleagues (2014) date the upper part of the Lower Rognacian to the late Campanian, so the base is late Campanian or older; Le Loeuff (1993) gives the species as early Maastrichtian. The two readings are joined. Governs `stage: [Campanian, Maastrichtian]` on [*Hypselosaurus priscus*](../../../genera/H/Hypselosaurus.yml), and the stage part of the 2026-08-27 entry's **Open** line.
 
 **Evidence.**
-- matheron1869b, p. 783: "Dans les couches détritiques de la base de l'étage de Rognac : chélonien, grand saurien" ("In the detrital layers at the base of the Rognac stage: chelonian, large saurian", translated).
+- matheron1869b, p. 783: "Dans les couches détritiques de la base de l'étage de Rognac : chélonien, grand saurien" [In the detrital layers at the base of the Rognac stage: chelonian, large saurian].
 - tortosa2014a, p. 66: "Lower Argiles Rutilantes Formation, upper part of the Lower Rognacian, Late Campanian (Cojan and Moreau, 2006)", for the Jas Neuf Sud locality.
 - leloeuff1993a, p. 105: "Early Maastrichtian of the Aix-en-Provence Basin".
 
@@ -23,9 +23,9 @@
 **Conclusion.** No formation is recorded. Matheron (1869) places the type in the detrital layers at the base of his Rognac stage, and Le Loeuff (1993) gives only "Rognac (Aix Basin)". The Aix-en-Provence map notice puts the lower Argiles et grès à Reptiles at the base of the Rognacian (see [Grès à Reptiles](../../topics/grès-à-reptiles.md)), but no source read names the unit at Rognac. Governs the empty `location.formation` on [*Hypselosaurus priscus*](../../../genera/H/Hypselosaurus.yml).
 
 **Evidence.**
-- matheron1869b, p. 783: "Dans les couches détritiques de la base de l'étage de Rognac : chélonien, grand saurien" ("In the detrital layers at the base of the Rognac stage: chelonian, large saurian", translated).
+- matheron1869b, p. 783: "Dans les couches détritiques de la base de l'étage de Rognac : chélonien, grand saurien" [In the detrital layers at the base of the Rognac stage: chelonian, large saurian].
 - leloeuff1993a, p. 110: "In 1869, MATHERON erected the species *Hypselosaurus priscus* for a few scattered bones collected at Rognac (Aix Basin)".
-- catzigras1969a, p. 6: "C8a. Argiles et grès inférieurs à Reptiles (250 à 300 m). Ils forment au Nord de Fuveau, la base de la série rognacienne" ("Lower clays and sandstones with reptiles … They form, north of Fuveau, the base of the Rognacian series", translated), below "C8b. Calcaires de Rognac".
+- catzigras1969a, p. 6: "C8a. Argiles et grès inférieurs à Reptiles (250 à 300 m). Ils forment au Nord de Fuveau, la base de la série rognacienne" [Lower clays and sandstones with reptiles … They form, north of Fuveau, the base of the Rognacian series], below "C8b. Calcaires de Rognac".
 
 **Ruled out.**
 - *The lower Argiles et grès à Reptiles on the strength of the Rousset bones.* The map notice reports that "Dans les environs de Rousset, les grès, souvent pisolithiques, ont livré des ossements de *Rhabdodon priseum* et surtout de *Hypselosaurus priscus*" ("Around Rousset the sandstones, often pisolithic, have yielded bones of *Rhabdodon priseum* and above all of *Hypselosaurus priscus*", translated; catzigras1969a, p. 7). These are bones referred to the species from Rousset, not Matheron's type from Rognac, so they place referred material in the unit and say nothing about the holotype.
