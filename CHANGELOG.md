@@ -9,7 +9,7 @@ later publishes the same day).
 
 ## [Unreleased]
 
-Initial public release. The output schema reaches 0.4.11 through the changes
+Initial public release. The output schema reaches 0.4.12 through the changes
 below, and becomes 1.0.0 when this release is cut.
 
 ### Added
@@ -220,6 +220,11 @@ below, and becomes 1.0.0 when this release is cut.
   number prevails in print or stands in a type designation. Validation now
   checks `former_ids` on `notable_specimens[]` as it does on a type
   specimen. Output schema 0.4.9 → 0.4.10.
+- The Lutetian, Bartonian and Priabonian stages, which complete the Eocene
+  in the `stages` vocabulary, with boundaries from the ICS chart v2024/12
+  the stage table already follows. The table had stopped at the Ypresian,
+  and the Río Playas Formation of Ecuador is given an early or middle Eocene
+  age in part of its literature. Output schema 0.4.11 → 0.4.12.
 
 ### Changed
 - `_metadata.version` names each publish rather than each month: the UTC
