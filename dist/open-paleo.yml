@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2026-12-30T12:32:25.297Z
+  built_at: 2026-12-31T12:52:16.943Z
   clade_count: 187
-  commit: 73d1adcc17920cfe658683caa42e51ccc81e03c2
+  commit: 563fca5d0355585db86387fe2941ddad773b7f9f
   genus_count: 1438
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.12
-  version: 2026.12.30.2
+  version: 2026.12.31
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -22728,9 +22728,9 @@ genera:
       - arid
     diagnostic_features:
       - Cervical postzygapophyses flattened, paddle-shaped in dorsal view, with a pair of strong ridges that run from front to back.
-      - Distal caudal vertebrae more than twice as long as the proximal ones.
+      - Distal caudal vertebrae at least twice as long as the proximal ones.
       - Scapular blade slender and reduced.
-      - Unique combination of amphicoelous cervical centra and a claw on the first finger with a keel along its underside.
+      - Unique combination of cervical centra with flat joint surfaces; an abrupt change from the cervical to the dorsal vertebrae; a sacrum that is only weakly compressed from side to side; anterior caudal vertebrae with neural spines that are weakly developed or absent; a scapular blade that is curved in dorsal view; an ilium with front and rear blades of about equal length; a metatarsal IV that is longer than metatarsal II; and a claw on the first finger with a short keel along its underside.
     appearance:
       features:
         - enlarged manual claws
@@ -22791,7 +22791,7 @@ genera:
             min: 3
             max: 3
         erected_in: bonaparte1991a
-        described_in: novas1996a
+        described_in: chiappe2002a
         authors: Bonaparte, J. F.
         described: 1991
     references:
@@ -22819,6 +22819,14 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25021-2
         notes: Source of the hip height estimate, and the appearance features.
+      - id: chiappe2002a
+        authors: Chiappe, L. M.; Norell, M. A.; Clark, J. M.
+        year: 2002
+        title: "The Cretaceous, short-armed Alvarezsauridae: Mononykus and its kin"
+        book: "Mesozoic Birds: Above the Heads of Dinosaurs (Chiappe, L. M.; Witmer, L. M., eds.)"
+        publisher: University of California Press, Berkeley
+        pages: 87-120
+        notes: Gives the latest diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -22841,7 +22849,7 @@ genera:
       - Alvarezsauridae
     authors: Bonaparte, J. F.
     described: 1991
-    description: Alvarezsaurus (meaning "Don Gregorio Alvarez") is a genus of alvarezsaurid theropod dinosaur named by Bonaparte in 1991. It lived during the Santonian stage of the Late Cretaceous in what is now Argentina, in the Bajo de la Carpa Formation. Its only species is Alvarezsaurus calvoi. Novas redescribed it in 1996. Alvarezsaurus was a bipedal carnivore estimated at 1 to 1.4 meters long.
+    description: Alvarezsaurus (meaning "Don Gregorio Alvarez") is a genus of alvarezsaurid theropod dinosaur named by Bonaparte in 1991. It lived during the Santonian stage of the Late Cretaceous in what is now Argentina, in the Bajo de la Carpa Formation. Its only species is Alvarezsaurus calvoi. Chiappe and colleagues redescribed it in 2002. Alvarezsaurus was a bipedal carnivore estimated at 1 to 1.4 meters long.
   Alxasaurus:
     genus: Alxasaurus
     parent: Therizinosauroidea
@@ -25330,6 +25338,7 @@ genera:
       - lacustrine
       - forested
     diagnostic_features:
+      - Short pterygoid, only slightly longer than the quadrate is tall.
       - Unique combination of a nostril that extends back to the front border of the antorbital fossa; a large, round maxillary fenestra and a smaller, oval promaxillary fenestra; a T-shaped lacrimal with a short process for the prefrontal; a large foramen on the lateral side of the quadrate; a row of foramina in a horizontal groove on the dentary; about 28 caudal vertebrae, the posterior ones with a groove along each side; chevrons in the middle and rear of the tail that fork at the front and are about half as long as their vertebrae; a flat scapula without a distinct acromion; a tubercle on the lateral side of the coracoid; a deltopectoral crest about a quarter as long as the humerus; an ulna only slightly thicker than the radius; an ilium with a clear supraacetabular crest, cuppedicus fossa and brevis fossa, and a peduncle for the pubis that is wider than the one for the ischium; a pubis that points down and forward and bends backward near its end; a tibiotarsus about 1.5 times as long as the femur; an astragalus that isn't fused to the tibia; a metatarsal III that is pinched at its upper end; and a claw on the second toe that is only slightly larger than the others.
     appearance:
       features:
@@ -25511,6 +25520,14 @@ genera:
         issue: "1"
         doi: 10.1038/ncomms2389
         notes: Places the Yaolugou locality in the Tiaojishan Formation.
+      - id: wang2025b
+        authors: Wang, M.; Wang, X.; Zheng, X.; Zhou, Z.
+        year: 2025
+        title: "Cranial anatomy of Anchiornis huxleyi (Theropoda: Paraves) sheds new light on bird skull evolution"
+        journal: Vertebrata PalAsiatica
+        volume: "63"
+        pages: 20-42
+        notes: Describes the skull from CT scans and adds the short pterygoid.
     taxonomy:
       - Life
       - Animalia
@@ -27088,6 +27105,7 @@ genera:
       - Expanded deltopectoral crest on the humerus.
       - Hand claws that are straight, widened from side to side and flat on the underside.
       - Metacarpals I and III both longer than metacarpal II.
+      - Third finger whose first two bones are together longer than the third one (putative autapomorphy).
       - Large epicondyles on the humerus (not unique).
     appearance:
       features:
@@ -27180,6 +27198,14 @@ genera:
         title: The Princeton Field Guide to Dinosaurs (3rd ed.)
         publisher: Princeton University Press
         notes: Source of the appearance features.
+      - id: kobayashi2006a
+        authors: Kobayashi, Y.; Barsbold, R.
+        year: 2006
+        title: Ornithomimids from the Nemegt Formation of Mongolia
+        journal: Journal of the Paleontological Society of Korea
+        volume: "22"
+        pages: 195-207
+        notes: Compares the species with other ornithomimosaurs and adds possible unique features of the forelimb.
     taxonomy:
       - Life
       - Animalia
@@ -29284,7 +29310,7 @@ genera:
       - lacustrine
     diagnostic_features:
       - Prefrontal without a dorsomedial flange.
-      - Unique combination of nasals that end in front of the orbits, and rise well ahead of them to form part of a crest; a contact between the nasals and frontals that runs straight across the skull; frontals that form part of the margin of the orbit; a fontanelle between the nasals and frontals; and a well-developed curved crest along the side of the premaxillary shelf, which makes the maxilla trapezoidal from the side.
+      - Unique combination of nasals that rise far in front of the orbits to form part of a crest; a well-developed curved crest along the side of the rear part of the premaxillary shelf, which makes the maxilla trapezoidal from the side; frontals that form part of the margin of the orbit; and horizontal prefrontals that take no part in the side wall of the crest.
     appearance:
       features:
         - hollow cranial crest
@@ -29344,6 +29370,7 @@ genera:
           material: Incomplete skull.
           completeness: partial
         erected_in: rozhdestvensky1968a
+        described_in: godefroit2004a
         authors: Rozhdestvensky, A. K.
         described: 1968
     references:
@@ -29373,6 +29400,7 @@ genera:
         volume: "74"
         issue: Suppl.
         pages: 139-154
+        notes: Describes the holotype again and emends the diagnosis.
       - id: bell2013a
         authors: Bell, P. R.; Brink, K. S.
         year: 2013
@@ -29427,7 +29455,7 @@ genera:
       - Lambeosaurinae
     authors: Rozhdestvensky, A. K.
     described: 1968
-    description: Aralosaurus (meaning "Aral Sea lizard") is a genus of lambeosaurine ornithopod dinosaur named by Rozhdestvensky in 1968. It lived during the Santonian to Campanian stages of the Late Cretaceous in what is now Kazakhstan, in the Bostobe Formation. Its only species is Aralosaurus tuberiferus. It was described from an incomplete skull. Aralosaurus was a facultatively bipedal herbivore estimated at about 8 meters long.
+    description: Aralosaurus (meaning "Aral Sea lizard") is a genus of lambeosaurine ornithopod dinosaur named by Rozhdestvensky in 1968. It lived during the Santonian to Campanian stages of the Late Cretaceous in what is now Kazakhstan, in the Bostobe Formation. Its only species is Aralosaurus tuberiferus. It was described from an incomplete skull. Godefroit and colleagues redescribed it in 2004. Aralosaurus was a facultatively bipedal herbivore estimated at about 8 meters long.
   Aratasaurus:
     genus: Aratasaurus
     parent: Coelurosauria
@@ -35591,6 +35619,10 @@ genera:
     diagnostic_features:
       - Rear process of the lacrimal that flares out horizontally above the orbit.
       - Postorbital without a dorsomedial process for the joint with the frontal.
+      - Low maxilla with a long part in front of the antorbital fenestra, about 40% of the length of the bone.
+      - Frontal with a long, thin anteromedial process that sets off a deep notch for the lacrimal.
+      - Posterior cervical vertebrae with very large parapophyses that extend to the side beyond the front joint surface of the centrum.
+      - Anterior dorsal vertebrae with a robust, strongly widened table at the tip of the neural spine.
       - First bone of the fourth toe with an upper end that is taller than it is wide, and narrower than the lower end.
       - Unique combination of a highly pneumatic lacrimal whose descending process curves strongly forward; a postorbital with an extremely reduced process for the squamosal; small, conical, fluted teeth without serrations; a humerus slightly less than half as long as the femur; and a narrow second bone of the second toe beside an extremely robust bone of the fourth toe.
     appearance:
@@ -35659,6 +35691,7 @@ genera:
             min: 300
             max: 520
         erected_in: novas2009a
+        described_in: motta2025b
         authors: Novas, F. E.; Pol, D.; Canale, J. I.; Porfiri, J. D.; Calvo, J. O.
         described: 2009
     references:
@@ -35689,6 +35722,16 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25021-2
         notes: Source of the hip height estimate, and the appearance features.
+      - id: motta2025b
+        authors: Motta, M. J.; Novas, F. E.
+        year: 2025
+        title: "Osteology of Austroraptor cabazai (Paraves: Theropoda): a southern gigantic unenlagiid from the Late Cretaceous of Patagonia"
+        journal: Historical Biology
+        volume: "38"
+        issue: "6"
+        pages: 2019-2141
+        doi: 10.1080/08912963.2025.2537843
+        notes: Describes the skeleton in full and emends the autapomorphies.
     taxonomy:
       - Life
       - Animalia
@@ -35714,7 +35757,7 @@ genera:
       - Unenlagiinae
     authors: Novas, F. E.; Pol, D.; Canale, J. I.; Porfiri, J. D.; Calvo, J. O.
     described: 2009
-    description: Austroraptor is a genus of unenlagiine theropod dinosaur named by Novas and colleagues in 2009. It lived during the Maastrichtian stage of the Late Cretaceous in what is now Argentina, in the Allen Formation. Its only species is Austroraptor cabazai. Austroraptor was a bipedal carnivore estimated at 5 to 6 meters long.
+    description: Austroraptor is a genus of unenlagiine theropod dinosaur named by Novas and colleagues in 2009. It lived during the Maastrichtian stage of the Late Cretaceous in what is now Argentina, in the Allen Formation. Its only species is Austroraptor cabazai. Motta and Novas redescribed it in 2025. Austroraptor was a bipedal carnivore estimated at 5 to 6 meters long.
   Austrosaurus:
     genus: Austrosaurus
     parent: Somphospondyli
@@ -38978,6 +39021,7 @@ genera:
       - Neural spine of the first caudal vertebrae at least 1.5 times as tall as the centrum.
       - Middle caudal centra with a flat lower margin and rounded sides.
       - Last caudal ribs on the 15th to 17th caudal vertebrae.
+      - Posterior dorsal vertebrae with an extra lamina that rises up and forward from the front edge of the spinodiapophyseal lamina.
       - Unique combination of posterior cervical centra more than 2.6 times as long as they are tall; postzygapophyses that end in front of the rear edge of the centrum on the posterior cervical vertebrae; anterior dorsal centra without a keel; a prespinal lamina without a thickened front rim on the anterior caudal vertebrae; a hollow under the caudal centra that deepens toward the rear; a femoral head whose highest point lies outward, above the main part of the shaft; and an astragalus less than 1.6 times as wide as it is long.
     appearance:
       features:
@@ -39119,6 +39163,17 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25023-6
         notes: Source of the hip height estimate, and the appearance features.
+      - id: hanik2017a
+        authors: Hanik, G. M.; Lamanna, M. C.; Whitlock, J. A.
+        year: 2017
+        title: "A juvenile specimen of Barosaurus Marsh, 1890 (Sauropoda: Diplodocidae) from the Upper Jurassic Morrison Formation of Dinosaur National Monument, Utah, USA"
+        journal: Annals of Carnegie Museum
+        volume: "84"
+        issue: "3"
+        pages: 253-263
+        publisher: Carnegie Museum of Natural History
+        doi: 10.2992/007.084.0301
+        notes: Describes a juvenile and adds an autapomorphy of the dorsal vertebrae.
     taxonomy:
       - Life
       - Animalia
@@ -42594,9 +42649,13 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Very wide notch in the rear margin of the scapula.
-      - Ilium fused to the pubis.
-      - Unique combination of middle dorsal vertebrae with spinopostzygapophyseal laminae that end abruptly above the postzygapophyses; a coracoid whose lower part bends strongly inward and has many fine grooves; and a scapula that is fused to the coracoid.
+      - Dorsal vertebrae with small, flange-like extensions on the inner side of the postzygapophyseal facets.
+      - Caudal vertebra from the front to middle part of the tail with two crests on each side of the centrum, one above the other.
+      - Outer surface of the scapula marked with striations and bumps.
+      - Scapular blade that is kidney-shaped in cross-section.
+      - Small, slightly concave, triangular surface on the inner side of the lower end of the pubic shaft.
+      - Enlarged ischial peduncle of the pubis.
+      - Unique combination of a scapula that is fused to the coracoid; an elliptical coracoid foramen; and a coracoid whose lower part bends strongly inward.
     appearance:
       integument: feathered
       evidence: direct
@@ -42651,6 +42710,7 @@ genera:
             min: 43
             max: 72
         erected_in: agnolín2012a
+        described_in: meso2026a
         type_specimen:
           specimen_id:
             - MPCA-PV 1290
@@ -42687,6 +42747,17 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25021-2
         notes: Source of the hip height estimate.
+      - id: meso2026a
+        authors: Meso, J. G.; Makovicky, P.; Pol, D.; Canale, J. I.; Salgado, L.; Garrido, A.
+        year: 2026
+        title: New anatomical observations on the anatomy and disparity of Bonapartenykus ultimus (Coelurosauria, Alvarezsauria, Patagonykinae) from the Late Cretaceous of Patagonia
+        journal: Historical Biology
+        volume: "38"
+        issue: "9"
+        pages: 3503-3530
+        publisher: Informa UK Limited
+        doi: 10.1080/08912963.2026.2630866
+        notes: Describes the species again and revises its diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -42710,7 +42781,7 @@ genera:
       - Patagonykinae
     authors: Agnolín, F. L.; Powell, J. E.; Novas, F. E.; Kundrát, M.
     described: 2012
-    description: Bonapartenykus (meaning "José F. Bonaparte") is a genus of patagonykine theropod dinosaur named by Agnolín and colleagues in 2012. It lived during the Maastrichtian stage of the Late Cretaceous in what is now Argentina, in the Allen Formation. Its only species is Bonapartenykus ultimus. Bonapartenykus was a bipedal carnivore estimated at 2.5 to 3.3 meters long.
+    description: Bonapartenykus (meaning "José F. Bonaparte") is a genus of patagonykine theropod dinosaur named by Agnolín and colleagues in 2012. It lived during the Maastrichtian stage of the Late Cretaceous in what is now Argentina, in the Allen Formation. Its only species is Bonapartenykus ultimus. Meso and colleagues redescribed it in 2026. Bonapartenykus was a bipedal carnivore estimated at 2.5 to 3.3 meters long.
   Bonapartesaurus:
     genus: Bonapartesaurus
     parent: Saurolophinae
@@ -47472,10 +47543,7 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Cervical vertebrae shorter than those of Coelurus (C. daviesi)
-      - All cervicals probably opisthocœlous (vs. amphicœlous middle and posterior cervicals in Coelurus)
-      - Cervical vertebrae with pneumatic foramina, indicating highly pneumatic skeleton
-      - Characteristic brown coloration distinguishing them from black-stained Coelurus daviesi and Aristosuchus pusillus types
+      - Unique combination of cervical centra with a gently convex front joint surface and a deeply concave rear one; a shallow groove between the parapophyses that runs along less than half of the underside of the centrum; slender diapophyses that project well to the side and are blocky and rectangular in end view; postzygapophyses that aren't joined by a web of bone above the neural canal; and no grooves or pits on the rear side of the parapophyses.
     appearance:
       integument: unknown
     identifiers:
@@ -47524,6 +47592,7 @@ genera:
             max: 3.5
         erected_as: Calamospondylus foxi
         erected_in: lydekker1889d
+        described_in: makovicky2026a
         type_specimen:
           specimen_id:
             - NHMUK PV R 901
@@ -47551,6 +47620,23 @@ genera:
         issue: 1-4
         pages: 41-44
         doi: 10.1144/gsl.jgs.1891.047.01-04.06
+      - id: makovicky2026a
+        authors: Makovicky, P. J.; Mitchell, J. S.; Meso, J. G.; Gianechini, F. A.; Cerda, I.; Apesteguía, S.
+        year: 2026
+        title: Argentine fossil rewrites evolutionary history of a baffling dinosaur clade
+        journal: Nature
+        doi: 10.1038/s41586-026-10194-3
+        notes: The Supplementary Information describes both vertebrae again and compares them with other small theropods.
+      - id: naish2022a
+        authors: Naish, D.; Cau, A.
+        year: 2022
+        title: The osteology and affinities of Eotyrannus lengi, a tyrannosauroid theropod from the Wealden Supergroup of southern England
+        journal: PeerJ
+        publisher: PeerJ
+        volume: "10"
+        pages: e12727
+        doi: 10.7717/peerj.12727
+        notes: Compares the vertebrae with those of Eotyrannus.
     taxonomy:
       - Life
       - Animalia
@@ -47571,7 +47657,7 @@ genera:
       - Tyrannosauroidea
     authors: Lydekker, R.
     described: 1891
-    description: Calamosaurus (meaning "reed lizard") is a genus of tyrannosauroid theropod dinosaur named by Lydekker in 1891. It lived during the Barremian stage of the Early Cretaceous in what is now the United Kingdom, in the Wessex Formation. Its only species is Calamosaurus foxi, first named Calamospondylus foxi. It was described from two associated cervical vertebrae. Calamosaurus was a bipedal carnivore estimated at about 3.5 meters long.
+    description: Calamosaurus (meaning "reed lizard") is a genus of tyrannosauroid theropod dinosaur named by Lydekker in 1891. It lived during the Barremian stage of the Early Cretaceous in what is now the United Kingdom, in the Wessex Formation. Its only species is Calamosaurus foxi, first named Calamospondylus foxi. It was described from two associated cervical vertebrae. Makovicky and colleagues redescribed it in 2026. Calamosaurus was a bipedal carnivore estimated at about 3.5 meters long.
   Calamospondylus:
     genus: Calamospondylus
     parent: Coelurosauria
@@ -61227,7 +61313,7 @@ genera:
     parent: Spinosauridae
     dispute:
       summary: |
-        Cristatusaurus lapparenti is known from fragmentary premaxillae and jaw pieces from the same formation as Suchomimus tenerensis. Carrano and colleagues (2012) treat it as an indeterminate baryonychine that almost certainly represents the same animal as Suchomimus. Hendrickx and colleagues (2016) find no definite autapomorphy in the holotype and treat the name as a nomen dubium. Sales and Schultz (2017) note differences with possible taxonomic significance but leave its validity open. Lacerda and colleagues (2022), comparing the premaxillae morphometrically and including both genera in a phylogenetic analysis, find it a valid species distinct from Suchomimus and Baryonyx, and recover it as the earliest-diverging spinosaurid, outside Baryonychinae.
+        Cristatusaurus lapparenti is known from fragmentary premaxillae and jaw pieces from the same formation as Suchomimus tenerensis. Buffetaut and Ouaja (2002) find no significant difference from Baryonyx and treat the name as a junior synonym of that genus. Carrano and colleagues (2012) treat it as an indeterminate baryonychine that almost certainly represents the same animal as Suchomimus. Hendrickx and colleagues (2016) find no definite autapomorphy in the holotype and treat the name as a nomen dubium. Sales and Schultz (2017) note differences with possible taxonomic significance but leave its validity open. Lacerda and colleagues (2022), comparing the premaxillae morphometrically and including both genera in a phylogenetic analysis, find it a valid species distinct from Suchomimus and Baryonyx, and recover it as the earliest-diverging spinosaurid, outside Baryonychinae.
     pronunciation:
       phonetic: kris-TAY-tuh-SOR-us
     etymology: From Latin 'cristatus' meaning 'crested' and Greek 'sauros' meaning 'lizard', referring to the crested skull of this spinosaurid dinosaur.
@@ -61318,6 +61404,17 @@ genera:
         pages: 211-300
         doi: 10.1080/14772019.2011.630927
         notes: Considered Cristatusaurus an indeterminate baryonychine that almost certainly represents the same animal as Suchomimus.
+      - id: buffetaut2002a
+        authors: Buffetaut, E.; Ouaja, M.
+        year: 2002
+        title: A new specimen of Spinosaurus (Dinosauria, Theropoda) from the Lower Cretaceous of Tunisia, with remarks on the evolutionary history of the Spinosauridae
+        journal: Bulletin de la Société Géologique de France
+        volume: "173"
+        issue: "5"
+        pages: 415-421
+        publisher: EDP Sciences
+        doi: 10.2113/173.5.415
+        notes: Treated Cristatusaurus as a junior synonym of Baryonyx.
       - id: hendrickx2016a
         authors: Hendrickx, C.; Mateus, O.; Buffetaut, E.
         year: 2016
