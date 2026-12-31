@@ -1,5 +1,22 @@
 # *Dakotadon*
 
+## Which diagnosis does *Dakotadon* carry?
+
+*2026-12-31*
+
+**Conclusion.** The emended diagnosis of Boyd and Pagnac (2015). Its two autapomorphies are tentative, because the authors expect that some may prove more widespread. The other characters form the combination, except for one that the paper itself rejects. Governs `diagnostic_features` and `described_in: boyd2015b` on [*Dakotadon*](../../../genera/D/Dakotadon.yml).
+
+**Evidence.**
+- boyd2015b, p. 8: "some of these characters may latter be found to be more widely distributed".
+- boyd2015b, p. 9: "differentiated from all non-hadrosauriform ankylopollexians by the following unique combination of characters".
+
+**Ruled out.**
+- *A dentary without a gap in front of the teeth.* It is the first character of the combination, but the paper (p. 12) finds that it varies between the two sides of the holotype, "excluding its use as a diagnostic feature".
+- *The characters of Paul (2008).* Boyd and Pagnac (p. 12) find that "none of the proposed autapomorphies" diagnose the species.
+- *Referring the species to* Iguanodon. Norman (2015) finds no valid reason for the genus, but judges only the diagnosis of 2008.
+
+**Open.** Nothing.
+
 ## Which member of the Lakota Formation is the Dakotadon holotype from?
 
 *2026-09-30*
@@ -53,3 +70,8 @@
 - `sohn1979a`: Sohn, I. G. (1979). Nonmarine ostracodes in the Lakota Formation (Lower Cretaceous) from South Dakota and Wyoming. *United States Geological Survey Professional Paper* 1069: 1-24.
 - `norman2004a`: Norman, D. B. (2004). Basal Iguanodontia. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 413-437. University of California Press, Berkeley.
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
+
+## Other references
+
+- `paul2008a`: Paul, G. S. (2008). A revised taxonomy of the iguanodont dinosaur genera and species. *Cretaceous Research* 29(2): 192-216. doi:10.1016/j.cretres.2007.04.009
+- `norman2015a`: Norman, D. B. (2015). On the history, osteology, and systematic position of the Wealden (Hastings group) dinosaur Hypselospinus fittoni (Iguanodontia: Styracosterna). *Zoological Journal of the Linnean Society* 173: 92-189. doi:10.1111/zoj.12193

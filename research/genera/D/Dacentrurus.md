@@ -1,5 +1,25 @@
 # *Dacentrurus*
 
+## Which diagnosis does *Dacentrurus* carry?
+
+*2026-12-31*
+
+**Conclusion.** The emended diagnosis of the holotype by Sánchez-Fenollosa and colleagues (2024), with four characters. Two of the ilium stay as autapomorphies. The short caudal spines and the expanded pubis are also in a specimen of *Miragaia*, which has a record of its own, so they form the combination. Governs `diagnostic_features` and `described_in: sánchez-fenollosa2024a` on [*Dacentrurus*](../../../genera/D/Dacentrurus.yml).
+
+**Evidence.**
+- sánchez-fenollosa2024a, p. 3: "Emended holotype diagnosis", followed by the four characters.
+- sánchez-fenollosa2024a, p. 21, on the caudal spines: also in "several Iberian specimens referred here as *D. armatus*, including MG 4863". Costa and Mateus (2019) describe MG 4863 as *Miragaia longicollum*.
+- sánchez-fenollosa2024a, p. 22, on the pubis: ML 433-A and MG 4863 have the expanded end too.
+- sánchez-fenollosa2024a, p. 18, on the short process of the ilium: "this character can distinguish *D. armatus* from other stegosaurian taxa".
+
+**Ruled out.**
+- *The eleven autapomorphies of Sánchez-Fenollosa and Cobos (2025).* That diagnosis (p. 170) includes *Miragaia longicollum* in the species. Seven of the characters come from other specimens, and the holotype doesn't preserve the parts.
+- *The four autapomorphies of Costa and Mateus (2019).* The straight ischium is also in *Yanbeilong*, and the two of the neck rest on one damaged vertebra, according to the later study (p. 17).
+- *The smooth curve of the ilium as a character that isn't unique.* Costa and Mateus report it in *Hesperosaurus*. The later study (p. 18) finds an abrupt curve in the other stegosaurs, from the same description of that genus.
+- *The characters of Owen (1875).* They compare the animal with reptiles known at the time.
+
+**Open.** Whether *Miragaia* is the same animal. Costa and colleagues (2025), on MG 4863, was not read.
+
 ## What stage does *Dacentrurus* take?
 
 *2026-10-12*
@@ -51,7 +71,14 @@
 
 ## References
 
+- `sánchez-fenollosa2024a`: Sánchez-Fenollosa, S.; Escaso, F.; Cobos, A. (2024). A new specimen of Dacentrurus armatus Owen, 1875 (Ornithischia: Thyreophora) from the Upper Jurassic of Spain and its taxonomic relevance in the European stegosaurian diversity. *Zoological Journal of the Linnean Society* 203(3): zlae074. doi:10.1093/zoolinnean/zlae074
 - `galton1985d`: Galton, P. M. (1985). British plated dinosaurs (Ornithischia, Stegosauridae). *Journal of Vertebrate Paleontology* 5(3): 211-254. doi:10.1080/02724634.1985.10011859
 - `sánchez-fenollosa2025a`: Sánchez-Fenollosa, S.; Cobos, A. (2025). New insights into the phylogeny and skull evolution of stegosaurian dinosaurs: an extraordinary cranium from the European Late Jurassic (Dinosauria: Stegosauria). *Vertebrate Zoology* 75: 165-189. doi:10.3897/vz.75.e146618
 - `maidment2008a`: Maidment, S. C. R.; Norman, D. B.; Barrett, P. M.; Upchurch, P. (2008). Systematics and phylogeny of Stegosauria (Dinosauria: Ornithischia). *Journal of Systematic Palaeontology* 6(4): 367-407. doi:10.1017/S1477201908002459
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
+
+## Other references
+
+- `costa2019a`: Costa, F.; Mateus, O. (2019). Dacentrurine stegosaurs (Dinosauria): A new specimen of Miragaia longicollum from the Late Jurassic of Portugal resolves taxonomical validity and shows the occurrence of the clade in North America. *PLOS ONE* 14(11): e0224263. doi:10.1371/journal.pone.0224263
+- `costa2025a`: Costa, F.; Maidment, S. C. R.; Sequero, C.; Crespo, V. D. (2025). Miragaia longicollum MG 4863: New fossil and historical evidence from the most complete stegosaur from Europe. *Comunicações Geológicas* 112: 35-58.
+- `owen1875a`: Owen, R. (1875). Monographs on the fossil Reptilia of the Mesozoic formations. Part II (Genera Bothriospondylus, Cetiosaurus, Omosaurus). Printed for the Palaeontographical Society.

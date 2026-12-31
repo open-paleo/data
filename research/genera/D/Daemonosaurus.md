@@ -1,5 +1,21 @@
 # *Daemonosaurus*
 
+## Which characters diagnose *Daemonosaurus*?
+
+*2026-12-31*
+
+**Conclusion.** Those of the revised diagnosis by Nesbitt and Sues (2020). The four that it marks are only potential autapomorphies. The other eight form the combination. Governs `diagnostic_features` and `described_in: nesbitt2020a` on [*Daemonosaurus*](../../../genera/D/Daemonosaurus.yml).
+
+**Evidence.**
+- nesbitt2020a, p. 153: "potential autapomorphies marked with asterisks".
+- srivastava2026a, p. 6, on the depression of the neck vertebra: "it is not clear whether *Daemonosaurus chauliodus* has the exact same condition" as *Tawa* and *Chindesaurus*.
+
+**Ruled out.**
+- *The axis without a ridge as an autapomorphy.* The description (p. 170) calls it one, but the diagnosis leaves it unmarked.
+- *An antorbital fenestra about the size of the external naris.* Sues and colleagues (2011) give it as a possible autapomorphy. The revised diagnosis leaves it out.
+
+**Open.** Which of the characters come from the animal's young age. Nesbitt and Sues (p. 174) can't tell.
+
 ## Which member of the Chinle Formation is the *Daemonosaurus* holotype from?
 
 *2026-08-17*
@@ -18,6 +34,7 @@
 
 ## References
 
-- `sues2011a`: Sues, H. D.; Nesbitt, S. J.; Berman, D. S.; Henrici, A. C. (2011). A late-surviving basal theropod dinosaur from the latest Triassic of North America. *Proceedings of the Royal Society B: Biological Sciences* 278(1723): 3459-3464. doi:10.1098/rspb.2011.0410
 - `nesbitt2020a`: Nesbitt, S. J.; Sues, H. D. (2020). The osteology of the early-diverging dinosaur Daemonosaurus chauliodus (Archosauria: Dinosauria) from the Coelophysis Quarry (Triassic: Rhaetian) of New Mexico and its relationships to other early dinosaurs. *Zoological Journal of the Linnean Society* 191: 150-179. doi:10.1093/zoolinnean/zlaa080
+- `srivastava2026a`: Srivastava, S.; Nesbitt, S. J. (2026). A new taxon of saurischian dinosaur from the Coelophysis Quarry of New Mexico, USA (Triassic: latest Norian or Rhaetian) highlights herrerasaurian diversity in the latest Triassic. *Papers in Palaeontology* 12(2). doi:10.1002/spp2.70069
+- `sues2011a`: Sues, H. D.; Nesbitt, S. J.; Berman, D. S.; Henrici, A. C. (2011). A late-surviving basal theropod dinosaur from the latest Triassic of North America. *Proceedings of the Royal Society B: Biological Sciences* 278(1723): 3459-3464. doi:10.1098/rspb.2011.0410
 - `novas2021a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Müller, R. T.; Martinelli, A. G.; Langer, M. C. (2021). Review of the fossil record of early dinosaurs from South America, and its phylogenetic implications. *Journal of South American Earth Sciences* 110: 1-45. doi:10.1016/j.jsames.2021.103341

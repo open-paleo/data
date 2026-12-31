@@ -1,5 +1,21 @@
 # *Dasosaurus*
 
+## Which characters of *Dasosaurus* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** One, tentatively, the tubercle on the claws of the foot. The diagnosis of Mayer and colleagues (2026) is a comparison in two parts, against *Garumbatitan* and, for the features shared with that genus, against other titanosauriforms. Together they form the combination. Governs `diagnostic_features` on [*Dasosaurus*](../../../genera/D/Dasosaurus.yml).
+
+**Evidence.**
+- mayer2026a, p. 7: "can be differentiated from its sister taxon *Ga. morellensis* based on the following unique set of features".
+- mayer2026a, p. 21, on the tubercles: "representing a putative autapomorphy of *D. tocantinensis*".
+
+**Ruled out.**
+- *The tubercle on the first two claws only.* The diagnosis gives it so, but the description (p. 21) has it on "All ungual phalanges".
+- *A shallow concavity below the uppermost ridge of the caudal vertebrae.* The diagnosis calls it shallower than in *Garumbatitan*, and the description (p. 9) deep. The entry leaves the depth out.
+
+**Open.** Nothing.
+
 ## Is the *Dasosaurus* site in the Itapecuru or the Codó Formation?
 
 *2026-08-17*

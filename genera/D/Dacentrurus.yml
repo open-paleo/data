@@ -9,23 +9,12 @@ locomotion: quadrupedal
 paleoenvironment:
   - marine
 diagnostic_features:
-  - Humerus remarkably broad relative to length, especially at proximal half,
-    with an unusually prominent anconal tuberosity and ridge (tricipital crest)
-    absent or rudimentary in all other dinosaurs described by Owen.
-  - Deep anconal depression at distal expansion of humerus, exceeding that of
-    any other known Dinosaurian, Crocodilian, or Lacertian humerus.
-  - Osseous dermal spine obliquely truncate at base with coarse marginal
-    notching and paired vascular channels; elliptical in cross-section with
-    central medullary canal; provision for attachment stronger than in
-    Hylaeosaurus.
-  - Ilium with distinctive superacetabular plate and ridge continuing onto outer
-    surface of antacetabular prolongation, imparting a triedral form to that
-    part of the bone.
-  - Ischium extremely slender (styliform) relative to its length, with no
-    process crossing the obturator interspace between ischium and pubis.
-  - Pubis contributing no discernible share to the acetabular cavity; proximal
-    end articulating only with the ischium, not with the ilium (Crocodilian
-    character).
+  - Preacetabular process of the ilium that is wide and short.
+  - Preacetabular process with a broad base, which passes in a smooth curve into
+    the front edge of the plate formed by the sacrum.
+  - Unique combination of anterior caudal vertebrae with short neural spines
+    whose tips are widened and rounded; and a front end of the pubis that is
+    expanded upward and downward.
 appearance:
   features:
     - dermal plates
@@ -88,6 +77,7 @@ species:
         max: 1.8
     erected_as: Omosaurus armatus
     erected_in: owen1875a
+    described_in: sánchez-fenollosa2024a
 references:
   - id: owen1875a
     notes: Original description, as Omosaurus armatus.
@@ -107,3 +97,6 @@ references:
     notes: Gives the type locality as the brick-pit of Swindon Brick and Tile
       Co. at the foot of Old Swindon Hill, with a grid reference; says the
       exact horizon is not known.
+  - id: sánchez-fenollosa2024a
+    notes: Emends the diagnosis of the holotype, and proposes Miragaia longicollum as
+      a junior synonym.

@@ -1,5 +1,21 @@
 # *Daanosaurus*
 
+## Which diagnosis does *Daanosaurus* carry?
+
+*2026-12-31*
+
+**Conclusion.** That of Peng and colleagues (2005), a book on the dinosaurs of Zigong that is later than the naming paper and extends its diagnosis. It marks no character as unique, so all of them form one combination. Governs `diagnostic_features` and `described_in: peng2005a` on [*Daanosaurus*](../../../genera/D/Daanosaurus.yml).
+
+**Evidence.**
+- peng2005a, p. 229: "Medium-sized sauropod recognized by", followed by the characters.
+- moore2023a, p. 30, on the forked cervical ribs: they appear "to be unique to a subset of Late Jurassic Chinese taxa", *Bellusaurus* and *Mamenchisaurus youngi* among them.
+
+**Ruled out.**
+- *Chevrons with a closed canal.* The English summary gives "penetrative canals". The Chinese text of the same book and Ye and colleagues (2005) both give the canal as not closed.
+- *Dropping the short cervical centra and the unforked spines.* Moore and colleagues (2023, p. 46) suggest that they reflect the young age of the animal, but keep the genus.
+
+**Open.** Whether the animal is a young mamenchisaurid of a kind already named.
+
 ## Was the *Daanosaurus* holotype found in Da'an District?
 
 *2026-08-17*
@@ -33,6 +49,8 @@
 
 ## References
 
+- `peng2005a`: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S. (2005). Zìgòng dìqū zhū luó jì kǒnglóng dòngwù qún [Jurassic Dinosaur Faunas in Zigong]. People's Publishing House, Sichuan Publishing Group.
+- `moore2023a`: Moore, A. J.; Barrett, P. M.; Upchurch, P.; Liao, C. C.; Ye, Y.; Hao, B.; Xu, X. (2023). Re-assessment of the Late Jurassic eusauropod Mamenchisaurus sinocanadorum Russell and Zheng, 1993, and the evolution of exceptionally long necks in mamenchisaurids. *Journal of Systematic Palaeontology* 21(1). doi:10.1080/14772019.2023.2171818
 - `ye2005a`: Ye, Y.; Gao, Y. H.; Jiang, S. (2005). A new genus of sauropod from Zigong, Sichuan. *Vertebrata PalAsiatica* 43(3): 175-181.
 - `sánchez-fenollosa2025a`: Sánchez-Fenollosa, S.; Cobos, A. (2025). New insights into the phylogeny and skull evolution of stegosaurian dinosaurs: an extraordinary cranium from the European Late Jurassic (Dinosauria: Stegosauria). *Vertebrate Zoology* 75: 165-189. doi:10.3897/vz.75.e146618
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
