@@ -1,5 +1,19 @@
 # *Dzharacursor*
 
+## Which characters diagnose *Dzharacursor*?
+
+*2026-12-31*
+
+**Conclusion.** The 17 in the diagnosis by Averianov and Sues (2024), which gives them as a combination. Governs `diagnostic_features` on [*Dzharacursor*](../../../genera/D/Dzharacursor.yml).
+
+**Evidence.**
+- averianov2024b, p. 4: "Differs from all other known ornithomimosaurs by the combination of the following features".
+
+**Ruled out.**
+- *The three autapomorphies in the discussion.* The paper (p. 9) takes them from its phylogenetic analysis and leaves them out of the diagnosis. Sues and Averianov (2016, p. 106) find one of them, the divided fossae of the dorsal vertebrae, in three other genera.
+
+**Open.** Whether all the bones belong to one species. The characters rest on isolated bones referred to it, and the holotype is a femur.
+
 ## Which site and catalogue number belong to the *Dzharacursor* holotype?
 
 *2026-08-21*
@@ -18,5 +32,9 @@
 
 ## References
 
-- `nessov1995a`: Nessov, L. A. (1995). Dinozavri severnoi Yevrazii: Novye dannye o sostave kompleksov, ekologii i paleobiogeografii [Dinosaurs of northern Eurasia: new data about assemblages, ecology, and paleobiogeography]. *Institute for Scientific Research on the Earth's Crust, St. Petersburg State University, St. Petersburg*: 1-156.
 - `averianov2024b`: Averianov, A. O.; Sues, H. D. (2024). A new ornithomimid theropod from the Upper Cretaceous Bissekty Formation of Uzbekistan. *Journal of Vertebrate Paleontology* 44(3). doi:10.1080/02724634.2024.2433759
+- `nessov1995a`: Nessov, L. A. (1995). Dinozavri severnoi Yevrazii: Novye dannye o sostave kompleksov, ekologii i paleobiogeografii [Dinosaurs of northern Eurasia: new data about assemblages, ecology, and paleobiogeography]. *Institute for Scientific Research on the Earth's Crust, St. Petersburg State University, St. Petersburg*: 1-156.
+
+## Other references
+
+- `sues2016b`: Sues, H. D.; Averianov, A. (2016). Ornithomimidae (Dinosauria: Theropoda) from the Bissekty Formation (Upper Cretaceous: Turonian) of Uzbekistan. *Cretaceous Research* 57: 90-110. doi:10.1016/j.cretres.2015.07.012

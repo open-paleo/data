@@ -8,16 +8,10 @@ locomotion: bipedal
 paleoenvironment:
   - marine
 diagnostic_features:
-  - Deep groove on dorsal surface of jugal process of maxilla containing
-    numerous pneumatic foramina.
-  - Array of small foramina (~11, ~2 mm diameter) in ventral part of articular
-    surface of maxilla for premaxilla.
-  - Enlarged, subcircular third dentary alveolus with subcylindrical, anteriorly
-    inclined anterior dentary teeth.
-  - Anterior Meckelian foramen located almost directly anterior to the posterior
-    Meckelian foramen.
-  - Prominent lip bounding the Meckelian groove ventrally, anterior to the
-    Meckelian fossa.
+  - Maxilla with a deep groove along the top of the jugal process that contains
+    many pneumatic foramina.
+  - Maxilla with an array of small foramina on the lower part of its joint
+    surface for the premaxilla.
 appearance:
   integument: scaled
   evidence: inferred
@@ -32,6 +26,7 @@ synonyms:
   - name: Walkersaurus
     type: nomen nudum
     reason: Proposed by Welles and Powell in the 1970s for the species now placed in Duriavenator; never formally published.
+erected_in: benson2008a
 species:
   - name: Duriavenator hesperis
     etymology: "From Ancient Greek 'hesperos' meaning 'the West' or 'western', reflecting that the specimen came from the western part of the area studied at the time."
@@ -62,7 +57,9 @@ species:
       weight_kg:
         min: 1000
         max: 1000
-    erected_in: benson2008a
+    erected_as: Megalosaurus hesperis
+    erected_in: waldman1974a
+    described_in: benson2008a
     type_specimen:
       specimen_id: [NHMUK PV R 332]
       specimen_type: holotype
@@ -74,3 +71,5 @@ references:
   - id: benson2008a
   - id: jones2026c
     notes: Source of the hip height estimate.
+  - id: waldman1974a
+    notes: Names the species, as Megalosaurus hesperis.

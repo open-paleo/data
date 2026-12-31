@@ -1,5 +1,21 @@
 # *Dyoplosaurus*
 
+## Which diagnosis does *Dyoplosaurus* carry?
+
+*2026-12-31*
+
+**Conclusion.** The revised one by Penkalski (2018), the latest in the papers read. It lists seven characters and a body length, and marks none as unique, so they form one combination. Governs `diagnostic_features` and `described_in: penkalski2018a` on [*Dyoplosaurus*](../../../genera/D/Dyoplosaurus.yml).
+
+**Evidence.**
+- penkalski2018a, p. 265: "two sacrocaudals and a variably fused cd 1 (sc3); overall synsacral count 4-3-2".
+- penkalski2018a, p. 292, on the direction of the sacral ribs: "one dubious character".
+
+**Ruled out.**
+- *The forward direction of the third sacral ribs.* Arbour and Currie (2013, p. 31) keep it. Penkalski, who also keeps the genus, finds the pelvis of the holotype distorted and both ribs largely reconstructed.
+- *The six further differences in the 2018 diagnosis.* They separate the animal from *Euoplocephalus tutus* only.
+
+**Open.** The angle of the caudal zygapophyses. Penkalski (2018) gives 90°, and an earlier paper by the same author (2013, p. 623) gives 120-150° for the same skeleton.
+
 ## Where was the *Dyoplosaurus* holotype found, and is the site Happy Jack Ferry?
 
 *2026-08-21*
@@ -18,6 +34,11 @@
 
 ## References
 
-- `arbour2009a`: Arbour, V. M.; Burns, M. E.; Sissons, R. L. (2009). A redescription of the ankylosaurid dinosaur Dyoplosaurus acutosquameus Parks, 1924 (Ornithischia: Ankylosauria) and a revision of the genus. *Journal of Vertebrate Paleontology* 29(4): 1117-1135. doi:10.1671/039.029.0405
 - `penkalski2018a`: Penkalski, P. (2018). Revised systematics of the armoured dinosaur Euoplocephalus and its allies. *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 287(3): 261-306. doi:10.1127/njgpa/2018/0717
+- `arbour2009a`: Arbour, V. M.; Burns, M. E.; Sissons, R. L. (2009). A redescription of the ankylosaurid dinosaur Dyoplosaurus acutosquameus Parks, 1924 (Ornithischia: Ankylosauria) and a revision of the genus. *Journal of Vertebrate Paleontology* 29(4): 1117-1135. doi:10.1671/039.029.0405
 - `nopcsa1928a`: Nopcsa, B. F. (1928). Palaeontological notes on reptiles. *Geologica Hungarica, Series Palaeontologica* 1(1): 1-84.
+
+## Other references
+
+- `arbour2013a`: Arbour, V. M.; Currie, P. J. (2013). Euoplocephalus tutus and the diversity of ankylosaurid dinosaurs in the Late Cretaceous of Alberta, Canada, and Montana, USA. *PLOS ONE* 8(5): e62421. doi:10.1371/journal.pone.0062421
+- `penkalski2013a`: Penkalski, P. (2013). A new ankylosaurid from the late Cretaceous Two Medicine Formation of Montana, USA. *Acta Palaeontologica Polonica*. doi:10.4202/app.2012.0125

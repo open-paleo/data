@@ -8,6 +8,9 @@ diet: herbivore
 locomotion: quadrupedal
 paleoenvironment:
   - marine
+diagnostic_features:
+  - Unique combination of a long, slender humerus; and a deltopectoral crest
+    that extends almost halfway down its shaft.
 appearance:
   integument: scaled
   evidence: inferred
@@ -20,6 +23,7 @@ identifiers:
     id: "8494174"
   - source: eol
     id: "47459334"
+erected_in: barrett2010a
 species:
   - name: Duriatitan humerocristatus
     etymology: "From Latin 'humerus' (upper arm bone) and 'cristatus' (crested),
@@ -53,7 +57,8 @@ species:
       specimen_id: [ NHMUK PV OR 44635 ]
       specimen_type: holotype
       institution: NHMUK
-    erected_in: barrett2010a
+    erected_as: Ceteosaurus humerocristatus
+    erected_in: hulke1874a
 references:
   - id: barrett2010a
   - id: jones2026b
@@ -62,3 +67,5 @@ references:
     notes: Gives the holotype's provenance as Weymouth, Dorset.
   - id: upchurch2003a
     notes: Restates the Weymouth provenance and the Kimmeridge Clay horizon.
+  - id: hulke1874a
+    notes: Names the species, as Ceteosaurus humero-cristatus.
