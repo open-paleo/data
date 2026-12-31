@@ -27,7 +27,7 @@
 - you2019a, p. 32: the Zhiluo has a "冲刷接触" [scour contact] with the underlying Yan'an Formation's No. 1 coal.
 
 **Ruled out.**
-- *A stage from You and colleagues (2019).* The study gives no stage. "Bathonian–early Oxfordian" for the Zhiluo appears first in Dai and colleagues (2022, dai2022a, p. 26, citing You and colleagues) and is repeated by Ren and colleagues (2023, ren2023a, p. 5), who also give "Bathonian-Callovian" (p. 2). Mannion and colleagues (2025) pair "Bathonian–Callovian … Zhiluo Formation (You et al., 2019)" with an "Aalenian … Yan'an Formation" (mannion2025a, p. 40), which differs from Xu and colleagues' late Toarcian–Bajocian. These stage values are attributions to You and colleagues, not their statements.
+- *A stage from You and colleagues (2019).* The study gives no stage. "Bathonian–early Oxfordian" for the Zhiluo appears first in Dai and colleagues (2022, dai2022a, p. 26, citing You and colleagues) and is repeated by Ren and colleagues (2023, ren2023a, p. 5), who also give "Bathonian-Callovian" (p. 2). Mannion and Moore (2025) pair "Bathonian–Callovian … Zhiluo Formation (You et al., 2019)" with an "Aalenian … Yan'an Formation" (mannion2025a, p. 40), which differs from Xu and colleagues' late Toarcian–Bajocian. These stage values are attributions to You and colleagues, not their statements.
 - *You Hai-Lu as author.* The study is by You Shuisheng and colleagues of the Sichuan regional survey (you2019a, p. 31).
 
 **Open.** Which formation. You and colleagues (2019, p. 31) record three views, Yan'an, Zhiluo and Anding, with a minority extending the beds into the Cretaceous. A stage for the Zhiluo quarry level has not been published.

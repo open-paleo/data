@@ -4,7 +4,7 @@
 
 *2026-12-31*
 
-**Conclusion.** Disputed. Tschopp and colleagues (2015) move the species to *Supersaurus*, and several later papers follow. Mannion and colleagues (2025) answer them and keep the genus. The papers read don't doubt the species. Governs `status` and `dispute` on [*Dinheirosaurus*](../../../genera/D/Dinheirosaurus.yml).
+**Conclusion.** Disputed. Tschopp and colleagues (2015) move the species to *Supersaurus*, and several later papers follow. Mannion and Moore (2025) answer them and keep the genus. The papers read don't doubt the species. Governs `status` and `dispute` on [*Dinheirosaurus*](../../../genera/D/Dinheirosaurus.yml).
 
 **Evidence.**
 - mannion2011a, abstract: "Redescription demonstrates its validity on the basis of three autapomorphies".

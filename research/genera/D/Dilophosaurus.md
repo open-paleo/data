@@ -16,7 +16,7 @@
 - *The crests as a character that isn't unique.* Marsh and Rowe (p. 98) find "similar crest construction" in *Sinosaurus* and *Monolophosaurus*. Carrano and colleagues (2012, p. 230) take the crest as "apomorphic in shape but not presence", and the entry gives its form.
 - *The stepped neck spines as a character that isn't unique.* Marsh and Rowe (p. 41) find them in *Sarahsaurus* too, which isn't a theropod.
 
-**Open.** Whether the specimen UCMP 77270, which shows several of the characters best, is the same animal. Hendrickx and colleagues (2014) doubt it, and Marsh and Rowe don't.
+**Open.** Whether the specimen UCMP 77270, which shows several of the characters best, is the same animal. Hendrickx and Mateus (2014) doubt it, and Marsh and Rowe don't.
 
 ## Who named *Dilophosaurus wetherilli*?
 
