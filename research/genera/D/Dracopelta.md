@@ -1,5 +1,20 @@
 # *Dracopelta*
 
+## Which diagnosis does *Dracopelta* carry?
+
+*2026-12-31*
+
+**Conclusion.** The original one by Galton (1980), the latest in the papers read. It lists five kinds of armor and marks none as unique, so they form one combination. Governs `diagnostic_features` on [*Dracopelta*](../../../genera/D/Dracopelta.yml).
+
+**Evidence.**
+- galton1980b, p. 452: "dermal armor of the thoracic region consists of", followed by the five kinds.
+- galton1980b, p. 454: the paired round scutes "are similar to those of *Hoplitosaurus*".
+
+**Ruled out.**
+- *A nomen dubium without a diagnosis.* Carpenter (2001, p. 458) lists it among names that can't be diagnosed, without discussing a character. Russo and Mateus (2021) and the other papers read keep it.
+
+**Open.** Galton (1983), Pereda Suberbiola and colleagues (2005), and Russo and Mateus (2023) were not read. Any of them may revise the diagnosis.
+
 ## Which number identifies the Dracopelta holotype?
 
 *2026-10-04*
@@ -74,3 +89,10 @@
 - `antunes2003a`: Antunes, M. T.; Mateus, O. (2003). Dinosaurs of Portugal. *Comptes Rendus Palevol* 2(1): 77-95. doi:10.1016/s1631-0683(03)00003-4
 - `vickaryous2004a`: Vickaryous, M. K.; Maryańska, T.; Weishampel, D. B. (2004). Ankylosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 363-392. University of California Press, Berkeley.
 - `mateus2009b`: Mateus, O.; Milàn, J. (2009). A diverse Upper Jurassic dinosaur ichnofauna from central-west Portugal. *Lethaia* 43: 245-257. doi:10.1111/j.1502-3931.2009.00190.x
+
+## Other references
+
+- `carpenter2001d`: Carpenter, K. (2001). Phylogenetic analysis of the Ankylosauria. In *The Armored Dinosaurs*, pp. 455-483. Indiana University Press, Bloomington.
+- `galton1983c`: Galton, P. M. (1983). Armoured dinosaurs (Ornithischia: Ankylosauria) from the Middle and Upper Jurassic of Europe. *Palaeontographica Abteilung A* 182: 1-25.
+- `pereda-suberbiola2005a`: Pereda Suberbiola, X.; Dantas, P.; Galton, P. M.; Sanz, J. L. (2005). Autopodium of the holotype of Dracopelta zbyszewskii (Dinosauria, Ankylosauria) and its type horizon and locality (Upper Jurassic: Tithonian, western Portugal). *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 235(2): 175-196. doi:10.1127/njgpa/235/2005/175
+- `russo2023a`: Russo, J.; Mateus, O. (2023). Review of Dracopelta zbyszewskii, an ankylosaur from the Upper Jurassic of Portugal. *The Anatomical Record* 306(Supplement 1): 221-223.

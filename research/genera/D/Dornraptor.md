@@ -1,5 +1,22 @@
 # *Dornraptor*
 
+## Which characters diagnose *Dornraptor*?
+
+*2026-12-31*
+
+**Conclusion.** Twelve of the thirteen in the diagnosis by Baron (2024). Two of the three marked as "potential autapomorphies" stand alone, with the hedge. The paper itself finds the third, the bulbous fibular crest, in other theropods. Governs `diagnostic_features` on [*Dornraptor*](../../../genera/D/Dornraptor.yml).
+
+**Evidence.**
+- baron2024a, p. 6: "the following unique combination of characteristics (*mark potential autapomorphies)".
+- baron2024a, p. 4, on the fibular crest: "This same expansion appears in *Allosaurus fragilis, Dilophosaurus wetherilli, Megalosaurus bucklandi*".
+
+**Ruled out.**
+- *The low trochanteric shelf.* The diagnosis lists it, but the description (p. 5) finds that the femur "lacks the trochanteric shelf seen in many other theropods".
+- *An anterior trochanter that is blade-like and set off by a cleft.* The description (p. 5) calls it broadened but "not complete aliform", and the entry follows that.
+- *The condyles at the lower end of the tibia.* The diagnosis prints "distal end", but only the upper part of the bone is preserved.
+
+**Open.** Whether the referred femur, the only bone with the foramen, belongs to the species. It shares no part with the holotype, and Benson (2010, p. 141) calls it indeterminate.
+
 ## Is the *Dornraptor* holotype from the Blue Lias or the Charmouth Mudstone Formation?
 
 *2026-08-20*
@@ -19,3 +36,7 @@
 
 - `baron2024a`: Baron, M. G. (2024). A new name for old bones: A reassessment of Early Jurassic theropod remains from Dorset, England. *Palaeontologia Electronica* 27(1): 1-12. doi:10.26879/1346
 - `norman2020a`: Norman, D. B. (2020). Scelidosaurus harrisonii from the Early Jurassic of Dorset, England: the dermal skeleton. *Zoological Journal of the Linnean Society* 190(1): 1-53. doi:10.1093/zoolinnean/zlz085
+
+## Other references
+
+- `benson2010b`: Benson, R. B. J. (2010). The osteology of Magnosaurus nethercombensis (Dinosauria, Theropoda) from the Bajocian (Middle Jurassic) of the United Kingdom and a re-examination of the oldest records of tetanurans. *Journal of Systematic Palaeontology* 8(1): 131-146. doi:10.1080/14772011003603515

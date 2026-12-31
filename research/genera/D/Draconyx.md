@@ -1,5 +1,20 @@
 # *Draconyx*
 
+## Is the inner margin of the tibia concave in *Draconyx*?
+
+*2026-12-31*
+
+**Conclusion.** The paper contradicts itself, so the character is left out. The other six characters of the emended diagnosis by Rotatori and colleagues (2022) form the combination. Governs `diagnostic_features` on [*Draconyx*](../../../genera/D/Draconyx.yml).
+
+**Evidence.**
+- rotatori2022a, p. 129: the diagnosis, with a "concave medial margin of proximal epiphysis of the tibia".
+- rotatori2022a, p. 139, where the bone is described: the margin "is convex, as is typical of many iguandontians".
+
+**Ruled out.**
+- *The concave margin.* The description of the bone is preferred to the diagnosis, and it compares the margin with two other animals that differ.
+
+**Open.** Rotatori and colleagues (2025), who analyze the animal again, was not read.
+
 ## Is the *Draconyx loureiroi* holotype from the Praia Azul or the Santa Rita Member?
 
 *2026-12-23*
@@ -19,7 +34,11 @@
 
 ## References
 
+- `rotatori2022a`: Rotatori, F. M.; Moreno-Azanza, M.; Mateus, O. (2022). Reappraisal and new material of the holotype of Draconyx loureiroi (Ornithischia: Iguanodontia) provide insights on the tempo and modo of evolution of thumb-spiked dinosaurs. *Zoological Journal of the Linnean Society* 195(1): 125-156. doi:10.1093/zoolinnean/zlab113
 - `mateus2001a`: Mateus, O.; Telles Antunes, M. (2001). Draconyx loureiroi, a new camptosauridae (Dinosauria, Ornithopoda) from the Late Jurassic of Lourinhã, Portugal. *Annales de Paléontologie* 87(1): 61-73. doi:10.1016/s0753-3969(01)88003-4
 - `burigo2024a`: Burigo, A.; Mateus, O. (2024). Allosaurus europaeus (Theropoda: Allosauroidea) revisited and taxonomy of the genus. *Diversity* 17(1): 29. doi:10.3390/d17010029
 - `mateus2017a`: Mateus, O.; Dinis, J.; Cunha, P. P. (2017). The Lourinhã Formation: the Upper Jurassic to lowermost Cretaceous of the Lusitanian Basin, Portugal - landscapes where dinosaurs walked. *Ciências da Terra - Earth Sciences Journal* 19(1): 75-97. doi:10.21695/cterra/esj.v19i1.355
-- `rotatori2022a`: Rotatori, F. M.; Moreno-Azanza, M.; Mateus, O. (2022). Reappraisal and new material of the holotype of Draconyx loureiroi (Ornithischia: Iguanodontia) provide insights on the tempo and modo of evolution of thumb-spiked dinosaurs. *Zoological Journal of the Linnean Society* 195(1): 125-156. doi:10.1093/zoolinnean/zlab113
+
+## Other references
+
+- `rotatori2025a`: Rotatori, F. M.; Escaso, F.; Camilo, B.; Bertozzo, F.; Malafaia, E.; Mateus, O.; Mocho, P.; Ortega, F.; Moreno-Azanza, M. (2025). Evidence of large-sized ankylopollexian dinosaurs (Ornithischia: Iguanodontia) in the Upper Jurassic of Portugal. *Journal of Systematic Palaeontology* 23(1): 2470789. doi:10.1080/14772019.2025.2470789
