@@ -1,5 +1,23 @@
 # *Dilophosaurus*
 
+## Which characters of *Dilophosaurus* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** Six of the eight that Marsh and Rowe (2020) find in no other theropod. The process of the surangular is also reported in *Sinosaurus* and the short mandibular fenestra in *Coelophysis*, so both join the 17 characters of the combination. Governs `diagnostic_features` on [*Dilophosaurus*](../../../genera/D/Dilophosaurus.yml).
+
+**Evidence.**
+- marsh2020a, p. 96: "the only theropod dinosaur to have these skeletal features", followed by eight.
+- marsh2020a, p. 96: "exhibits a unique combination of character states", followed by 17.
+- zhang2023a, p. 13, on *Sinosaurus*: "similar structure as the pyramidal process found in *D. wetherilli*".
+- ezcurra2007b, p. 199: *Coelophysis bauri* resembles *Dilophosaurus* in "a reduced external mandibular fenestra".
+
+**Ruled out.**
+- *The crests as a character that isn't unique.* Marsh and Rowe (p. 98) find "similar crest construction" in *Sinosaurus* and *Monolophosaurus*. Carrano and colleagues (2012, p. 230) take the crest as "apomorphic in shape but not presence", and the entry gives its form.
+- *The stepped neck spines as a character that isn't unique.* Marsh and Rowe (p. 41) find them in *Sarahsaurus* too, which isn't a theropod.
+
+**Open.** Whether the specimen UCMP 77270, which shows several of the characters best, is the same animal. Hendrickx and colleagues (2014) doubt it, and Marsh and Rowe don't.
+
 ## Who named *Dilophosaurus wetherilli*?
 
 *2026-11-21*
@@ -46,7 +64,14 @@
 
 ## References
 
+- `marsh2020a`: Marsh, A. D.; Rowe, T. B. (2020). A comprehensive anatomical and phylogenetic evaluation of Dilophosaurus wetherilli (Dinosauria, Theropoda) with descriptions of new specimens from the Kayenta Formation of northern Arizona. *Journal of Paleontology* 94(S78): 1-103. doi:10.1017/jpa.2020.14
+- `zhang2023a`: Zhang, Z. C.; Wang, T.; You, H. L. (2023). A new specimen of Sinosaurus triassicus (Dinosauria: Theropoda) from the Early Jurassic of Lufeng, Yunnan, China. *Historical Biology* 36(4): 857-871. doi:10.1080/08912963.2023.2190760
+- `ezcurra2007b`: Ezcurra, M. D. (2007). The cranial anatomy of the coelophysoid theropod Zupaysaurus rougieri from the Upper Triassic of Argentina. *Historical Biology* 19(2): 185-202. doi:10.1080/08912960600861467
 - `welles1954a`: Welles, S. P. (1954). New Jurassic dinosaur from the Kayenta formation of Arizona. *Geological Society of America Bulletin* 65(6): 591-598. doi:10.1130/0016-7606(1954)65[591:NJDFTK]2.0.CO;2
 - `welles1970a`: Welles, S. P. (1970). Dilophosaurus (Reptilia: Saurischia), a new name for a dinosaur. *Journal of Paleontology* 44(5): 989.
-- `marsh2020a`: Marsh, A. D.; Rowe, T. B. (2020). A comprehensive anatomical and phylogenetic evaluation of Dilophosaurus wetherilli (Dinosauria, Theropoda) with descriptions of new specimens from the Kayenta Formation of northern Arizona. *Journal of Paleontology* 94(S78): 1-103. doi:10.1017/jpa.2020.14
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.
+
+## Other references
+
+- `carrano2012a`: Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. (2012). The phylogeny of Tetanurae (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 10(2): 211-300. doi:10.1080/14772019.2011.630927
+- `hendrickx2014a`: Hendrickx, C.; Mateus, O. (2014). Torvosaurus gurneyi n. sp., the largest terrestrial predator from Europe, and a proposed terminology of the maxilla anatomy in nonavian theropods. *PLoS ONE* 9(3): e88905. doi:10.1371/journal.pone.0088905

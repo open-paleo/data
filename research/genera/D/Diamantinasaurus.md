@@ -1,5 +1,22 @@
 # *Diamantinasaurus*
 
+## Which characters of *Diamantinasaurus* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** Eight of the eleven that Beeston and colleagues (2024) call autapomorphies in their revised diagnosis. Three are reported in other titanosaurs. They form the combination with the two "local autapomorphies", which the paper defines as present in distant relatives too. Governs `diagnostic_features` and `described_in: beeston2024a` on [*Diamantinasaurus*](../../../genera/D/Diamantinasaurus.yml).
+
+**Evidence.**
+- beeston2024a, p. 94: "can be diagnosed on the basis of the following autapomorphies"; p. 6: the definition of a local autapomorphy.
+- poropat2014a, p. 1023, on the forked laminae: "also present on the middleposterior dorsal vertebrae of the lithostrotians Malawisaurus and Jiangshanosaurus".
+- poropat2021a, p. 643: the axis of *Saltasaurus* has an elongation of 1.41.
+- díezdíaz2025a, p. 44, on the ridge of the humerus: "present in some other titanosaur taxa (e.g. Diamantinasaurus, Epachthosaurus, Rapetosaurus and Saltasaurus".
+
+**Ruled out.**
+- *The features of the scapula, femur, fibula and astragalus in earlier diagnoses.* Beeston and colleagues (pp. 81-87) attribute some to damage and find the others in other sauropods.
+
+**Open.** Whether the skull AODF 906 belongs to the species. The ridge on the quadrate rests mainly on it, and the analysis of Beeston and colleagues places it closer to *Savannasaurus*.
+
 ## Does the printed Elderslie Station coordinate give the position of the *Diamantinasaurus* holotype?
 
 *2026-08-19*
@@ -51,9 +68,11 @@
 
 ## References
 
-- `hocknull2009a`: Hocknull, S. A.; White, M. A.; Tischler, T. R.; Cook, A. G.; Calleja, N. D.; Sloan, T.; Elliott, D. A. (2009). New Mid-Cretaceous (Latest Albian) Dinosaurs from Winton, Queensland, Australia. *PLoS ONE* 4(7): e6190. doi:10.1371/journal.pone.0006190
 - `beeston2024a`: Beeston, S. L.; Poropat, S. F.; Mannion, P. D.; Pentland, A. H.; Enchelmaier, M. J.; Sloan, T.; Elliott, D. A. (2024). Reappraisal of sauropod dinosaur diversity in the Upper Cretaceous Winton Formation of Queensland, Australia, through 3D digitisation and description of new specimens. *PeerJ* 12: e17180. doi:10.7717/peerj.17180
+- `poropat2014a`: Poropat, S. F.; Upchurch, P.; Mannion, P. D.; Hocknull, S. A.; Kear, B. P.; Sloan, T.; Sinapius, G. H. K.; Elliot, D. A. (2014). Revision of the sauropod dinosaur Diamantinasaurus matildae Hocknull et al. 2009 from the mid-Cretaceous of Australia: Implications for Gondwanan titanosauriform dispersal. *Gondwana Research* 27(3): 995-1033. doi:10.1016/j.gr.2014.03.014
 - `poropat2021a`: Poropat, S. F.; Kundrát, M.; Mannion, P. D.; Upchurch, P.; Tischler, T. R.; Elliott, D. A. (2021). Second specimen of the Late Cretaceous Australian sauropod dinosaur Diamantinasaurus matildae provides new anatomical information on the skull and neck of early titanosaurs. *Zoological Journal of the Linnean Society* 192: 610-674. doi:10.1093/zoolinnean/zlaa173
+- `díezdíaz2025a`: Díez Díaz, V.; Mannion, P. D.; Csiki-Sava, Z.; Upchurch, P. (2025). Revision of Romanian sauropod dinosaurs reveals high titanosaur diversity and body-size disparity on the latest Cretaceous Haţeg Island, with implications for titanosaurian biogeography. *Journal of Systematic Palaeontology* 23(1). doi:10.1080/14772019.2024.2441516
+- `hocknull2009a`: Hocknull, S. A.; White, M. A.; Tischler, T. R.; Cook, A. G.; Calleja, N. D.; Sloan, T.; Elliott, D. A. (2009). New Mid-Cretaceous (Latest Albian) Dinosaurs from Winton, Queensland, Australia. *PLoS ONE* 4(7): e6190. doi:10.1371/journal.pone.0006190
 - `hocknull2021a`: Hocknull, S. A.; Wilkinson, M.; Lawrence, R. A.; Konstantinov, V.; Mackenzie, S.; Mackenzie, R. (2021). A new giant sauropod, Australotitan cooperensis gen. et sp. nov., from the mid-Cretaceous of Australia. *PeerJ* 9: e11317. doi:10.7717/peerj.11317
 - `rigby2022a`: Rigby, S. L.; Poropat, S. F.; Mannion, P. D.; Pentland, A. H.; Sloan, T.; Rumbold, S. J.; Webster, C. B.; Elliott, D. A. (2022). A juvenile Diamantinasaurus matildae (Dinosauria: Titanosauria) from the Upper Cretaceous Winton Formation of Queensland, Australia, with implications for sauropod ontogeny. *Journal of Vertebrate Paleontology* 41(6): e2047991. doi:10.1080/02724634.2021.2047991
 - `poropat2025a`: Poropat, S. F.; Tosolini, A. M. P.; Beeston, S. L.; Enchelmaier, M. J.; Pentland, A. H.; Mannion, P. D.; Upchurch, P.; Chin, K.; Korasidis, V. A.; Bell, P. R.; Enriquez, N. J.; Holman, A. I.; Brosnan, L. M.; Elson, A. L.; Tripp, M.; Scarlett, A. G.; Godel, B.; Madden, R. H. C.; Rickard, W. D. A.; Bevitt, J. J.; Tischler, T. R.; Croxford, T. L. M.; Sloan, T.; Elliott, D. A.; Grice, K. (2025). Fossilized gut contents elucidate the feeding habits of sauropod dinosaurs. *Current Biology* 35(11): 2597-2613.e7. doi:10.1016/j.cub.2025.04.053
