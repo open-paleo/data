@@ -1,5 +1,20 @@
 # *Dryptosaurus*
 
+## Which diagnosis does *Dryptosaurus* carry?
+
+*2026-12-31*
+
+**Conclusion.** The one by Sancarlo and Paul (2026), with eight items. The straight femur has an asterisk and stands alone, and the others form the combination. One further character that Carr (2023) lists is added. Governs `diagnostic_features` on [*Dryptosaurus*](../../../genera/D/Dryptosaurus.yml).
+
+**Evidence.**
+- sancarlo2026a, p. 24: the diagnosis; p. 22, on the asterisk: "distinctive characters/apomorphies (indicated with an*)".
+- carr2023a, p. 61: "The ventromedial heel of MTT IV is absent"; such characters "appear to be unique to each taxon", but need testing.
+
+**Ruled out.**
+- *The characters of Cope (1866).* They are a long description, not a diagnosis.
+
+**Open.** Brusatte and colleagues (2011), who describe the holotype again, was not read and may have a diagnosis with other characters.
+
 ## Which formation is the *Dryptosaurus* holotype from?
 
 *2026-08-20*
@@ -18,7 +33,13 @@
 
 ## References
 
+- `sancarlo2026a`: Sancarlo, F.; Paul, G. S. (2026). The taxonomics of the lithe basal eutyrannosaur genera and species of late Maastrichtian western North America. *ZooNova* 54: 1-65. doi:10.5281/zenodo.22944014
+- `carr2023a`: Carr, T. D. (2023). A reappraisal of tyrannosauroid fossils from the Iren Dabasu Formation (Coniacian–Campanian), Inner Mongolia, People's Republic of China. *Journal of Vertebrate Paleontology* 42(5): e2199817. doi:10.1080/02724634.2023.2199817
 - `cope1866a`: Cope, E. D. (1866). Discovery of a gigantic dinosaur in the Cretaceous of New Jersey. *Proceedings of the Academy of Natural Sciences of Philadelphia* 18: 275-279.
 - `baird1979a`: Baird, D.; Horner, J. R. (1979). Cretaceous dinosaurs of North Carolina. *Brimleyana* 2: 1-28.
 - `gallagher1993a`: Gallagher, W. B. (1993). The Cretaceous/Tertiary mass extinction event in the northern Atlantic Coastal Plain. *The Mosasaur* 5: 75-154.
 - `weishampel2004b`: Weishampel, D. B.; Barrett, P. M.; Coria, R. A.; Le Loeuff, J.; Xu, X.; Zhao, X.; Sahni, A.; Gomani, E. M. P.; Noto, C. R. (2004). Dinosaur distribution. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 517-606. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0027
+
+## Other references
+
+- `brusatte2011a`: Brusatte, S. L.; Benson, R. B. J.; Norell, M. A. (2011). The anatomy of Dryptosaurus aquilunguis (Dinosauria: Theropoda) and a review of its tyrannosauroid affinities. *American Museum Novitates*: 1-53. doi:10.1206/3717.2

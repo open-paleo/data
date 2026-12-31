@@ -1,5 +1,20 @@
 # *Dracoraptor*
 
+## Which characters of *Dracoraptor* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** Its paper doesn't settle that. Martill and colleagues (2016) introduce five characters as autapomorphies and plesiomorphies together, without marking which are which, so they form one combination. Governs `diagnostic_features` on [*Dracoraptor*](../../../genera/D/Dracoraptor.yml).
+
+**Evidence.**
+- martill2016a, p. 10: "the following autapomorphies and unique combination of plesiomorphies".
+- martill2016a, p. 34: "it also retains plesiomorphic conditions, such as three teeth in the premaxilla".
+
+**Ruled out.**
+- *The process on distal tarsal IV as an autapomorphy.* The paper doesn't call it one. Dal Sasso and colleagues (2018, p. 48) find the form of the bone in "other basal neotheropods" too.
+
+**Open.** Nothing.
+
 ## What stages does *Dracoraptor* take?
 
 *2026-10-14*
@@ -39,3 +54,7 @@
 - `simms2004d`: Simms, M. J. (2004). The Mendip and South Wales massifs. In *British Lower Jurassic Stratigraphy*, pp. 111-156. *Geological Conservation Review Series* 30. Joint Nature Conservation Committee, Peterborough.
 - `simms2004b`: Simms, M. J.; Page, K. N.; Hodges, P. (2004). British Lower Jurassic stratigraphy: an introduction. In *British Lower Jurassic Stratigraphy*, pp. 1-51. *Geological Conservation Review Series* 30. Joint Nature Conservation Committee, Peterborough.
 - `hillebrandt2013a`: Hillebrandt, A. von; Krystyn, L.; Kürschner, W. M.; Bonis, N. R.; Ruhl, M.; Richoz, S.; Schobben, M. A. N.; Urlichs, M.; Bown, P. R.; Kment, K.; McRoberts, C. A.; Simms, M.; Tomašových, A. (2013). The Global Stratotype Sections and Point (GSSP) for the base of the Jurassic System at Kuhjoch (Karwendel Mountains, Northern Calcareous Alps, Tyrol, Austria). *Episodes* 36(3): 162-198. doi:10.18814/epiiugs/2013/v36i3/001
+
+## Other references
+
+- `dalsasso2018a`: Dal Sasso, C.; Maganuco, S.; Cau, A. (2018). The oldest ceratosaurian (Dinosauria: Theropoda), from the Lower Jurassic of Italy, sheds light on the evolution of the three-fingered hand of birds. *PeerJ* 6: e5976. doi:10.7717/peerj.5976

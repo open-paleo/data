@@ -1,5 +1,22 @@
 # *Dromaeosaurus*
 
+## Which characters of *Dromaeosaurus* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** Two of the fifteen in the revised diagnosis by Turner and colleagues (2012), the twisting carina and the missing recess. Both have an asterisk. The other thirteen form the combination. Governs `diagnostic_features` and `described_in: turner2012a` on [*Dromaeosaurus*](../../../genera/D/Dromaeosaurus.yml).
+
+**Evidence.**
+- turner2012a, p. 60: "diagnosed by the following combination of characters and autapomorphies".
+- turner2012a, p. 113: the twisting carinae "remain an autapomorphy for *Dromaeosaurus albertensis*".
+- sues2014a, p. 237, on the basipterygoid recess: "present in all dromaeosaurids coded except *Dromaeosaurus*".
+
+**Ruled out.**
+- *The twisting carina as a character that isn't unique.* Han and colleagues (2011, p. 115) find it on some teeth of tyrannosauroids and allosauroids, but "characteristic of the entire dentition" only here.
+- *The number of maxillary teeth as an autapomorphy.* Currie (1995) calls it one. The later diagnosis doesn't mark it.
+
+**Open.** Nothing.
+
 ## Is the *Dromaeosaurus albertensis* holotype from the Oldman or the Dinosaur Park Formation?
 
 *2026-08-20*
@@ -23,7 +40,12 @@
 
 ## References
 
+- `turner2012a`: Turner, A. H.; Makovicky, P. J.; Norell, M. A. (2012). A Review of Dromaeosaurid Systematics and Paravian Phylogeny. *Bulletin of the American Museum of Natural History* 371: 1-206. doi:10.1206/748.1
+- `sues2014a`: Sues, H. D.; Averianov, A. (2014). Dromaeosauridae (Dinosauria: Theropoda) from the Bissekty Formation (Upper Cretaceous: Turonian) of Uzbekistan and the phylogenetic position of Itemirus medullaris Kurzanov, 1976. *Cretaceous Research* 51: 225-240. doi:10.1016/j.cretres.2014.06.007
 - `matthew1922a`: Matthew, W. D.; Brown, B. (1922). The family Deinodontidae, with notice of a new genus from the Cretaceous of Alberta. *Bulletin of the American Museum of Natural History* 46(6): 367-385. doi:10.5281/zenodo.1048848
 - `colbert1969a`: Colbert, E. H.; Russell, D. A. (1969). The small Cretaceous dinosaur Dromaeosaurus. *American Museum Novitates* 2380: 1-49.
 - `currie1995a`: Currie, P. J. (1995). New information on the anatomy and relationships of Dromaeosaurus albertensis (Dinosauria: Theropoda). *Journal of Vertebrate Paleontology* 15(3): 576-591. doi:10.1080/02724634.1995.10011250
-- `turner2012a`: Turner, A. H.; Makovicky, P. J.; Norell, M. A. (2012). A Review of Dromaeosaurid Systematics and Paravian Phylogeny. *Bulletin of the American Museum of Natural History* 371: 1-206. doi:10.1206/748.1
+
+## Other references
+
+- `han2011a`: Han, F.; Clark, J. M.; Xu, X.; Sullivan, C.; Choiniere, J.; Hone, D. W. E. (2011). Theropod teeth from the Middle-Upper Jurassic Shishugou Formation of northwest Xinjiang, China. *Journal of Vertebrate Paleontology* 31(1): 111-126. doi:10.1080/02724634.2011.546291
