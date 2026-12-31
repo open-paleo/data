@@ -12,8 +12,9 @@ diagnostic_features:
   - Unique combination of armor on the trunk that consists of very small,
     separate, flat scutes; small, paired, round plates near the midline, with a
     raised center and rim; very long plates toward the front and side; narrow,
-    overlapping plates higher on the side that don't project; and overlapping
-    plates along the side that project outward.
+    overlapping plates higher on the side that don't project; and overlapping,
+    flattened plates along the side that project outward, each with an S-curved
+    inner surface and a rounded outer edge.
 appearance:
   features:
     - osteoderms
@@ -76,6 +77,7 @@ species:
         min: 300
         max: 300
     erected_in: galton1980b
+    described_in: galton1983c
 references:
   - id: galton1980b
   - id: jones2026a
@@ -84,3 +86,5 @@ references:
     notes: Field revisit that fixes the type locality at Praia da Assenta
       Sul and prints its coordinates. Assigns MG 5787 and MG 3 to one
       individual and recommends a single number, MG 3, for the holotype.
+  - id: galton1983c
+    notes: Describes the holotype in full and revises the diagnosis.
