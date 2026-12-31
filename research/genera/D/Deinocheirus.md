@@ -1,5 +1,38 @@
 # *Deinocheirus*
 
+## Which characters diagnose *Deinocheirus*?
+
+*2026-12-31*
+
+**Conclusion.** The three that Lee and colleagues (2014) call unique in their description of two nearly complete skeletons. No formal diagnosis was used. The latest one, by Norman (1990), rests on the forelimbs alone, and later papers contradict most of it. Governs `diagnostic_features` and `described_in: lee2014a` on [*Deinocheirus*](../../../genera/D/Deinocheirus.yml).
+
+**Evidence.**
+- lee2014a, p. 258, on the sacral vertebrae: the two laminae "form a unique V-shape in lateral view".
+- lee2014a, p. 259, on the femoral head: "has never been reported, to our knowledge, in any other dinosaur".
+- lee2014a, p. 259, on the claws of the foot: "a unique shape that has never been reported, to our knowledge, in any other theropod dinosaur".
+- kobayashi2006a, p. 203: the crest of the humerus is weak and the scapula is long in other ornithomimosaurs too.
+
+**Ruled out.**
+- *The five characters of Norman (1990).* They include a robust deltopectoral crest, which Makovicky and colleagues (2004) find reduced, and claw tubercles that Lee and colleagues use for the whole family.
+- *The furcula and the pygostyle.* Lee and colleagues (p. 260) find them new for ornithomimosaurs, but known in many other theropods.
+
+**Open.** The Supplementary Information of Lee and colleagues (2014) was not read and may hold a diagnosis.
+
+## Who named *Deinocheirus mirificus*?
+
+*2026-12-31*
+
+**Conclusion.** Osmólska and Roniewicz (1970), genus and species together. Governs `erected_in: osmólska1970a` on [*Deinocheirus*](../../../genera/D/Deinocheirus.yml).
+
+**Evidence.**
+- osmólska1970a, p. 7: "Genus *Deinocheirus* n. gen."
+- osmólska1970a, p. 8: "*Deinocheirus mirificus* n. sp."
+
+**Ruled out.**
+- *Kielan-Jaworowska (1969).* An article on the expeditions that found the animal. No paper read credits it with the name.
+
+**Open.** Kielan-Jaworowska (1969) was not read.
+
 ## Does the *Deinocheirus* type locality have a site number within Altan Uul III?
 
 *2026-08-17*
@@ -35,8 +68,15 @@
 
 ## References
 
+- `lee2014a`: Lee, Y. N.; Barsbold, R.; Currie, P. J.; Kobayashi, Y.; Lee, H. J.; Godefroit, P.; Escuillié, F. O.; Chinzorig, T. (2014). Resolving the long-standing enigmas of a giant ornithomimosaur Deinocheirus mirificus. *Nature* 515(7526): 257-260. doi:10.1038/nature13874
+- `kobayashi2006a`: Kobayashi, Y.; Barsbold, R. (2006). Ornithomimids from the Nemegt Formation of Mongolia. *Journal of the Paleontological Society of Korea* 22: 195-207.
 - `osmólska1970a`: Osmólska, H.; Roniewicz, E. (1970). Deinocheiridae, a new family of theropod dinosaurs. *Palaeontologia Polonica* 21: 5-19.
 - `gradziński1969a`: Gradziński, R.; Kaźmierczak, J.; Lefeld, J. (1969). Geographical and geological data from the Polish-Mongolian Palaeontological Expeditions. *Palaeontologia Polonica* 19: 33-82.
-- `lee2014a`: Lee, Y. N.; Barsbold, R.; Currie, P. J.; Kobayashi, Y.; Lee, H. J.; Godefroit, P.; Escuillié, F. O.; Chinzorig, T. (2014). Resolving the long-standing enigmas of a giant ornithomimosaur Deinocheirus mirificus. *Nature* 515(7526): 257-260. doi:10.1038/nature13874
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
+
+## Other references
+
+- `norman1990b`: Norman, D. B. (1990). Problematic Theropoda: "Coelurosaurs". In *The Dinosauria (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 280-305. University of California Press, Berkeley.
+- `makovicky2004a`: Makovicky, P. J.; Kobayashi, Y.; Currie, P. J. (2004). Ornithomimosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 137-150. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0008
+- `kielan-jaworowska1969a`: Kielan-Jaworowska, Z. (1969). Fossils from the Gobi desert. *Science Journal* 5(1): 32-38.

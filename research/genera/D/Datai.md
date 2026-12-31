@@ -1,5 +1,21 @@
 # *Datai*
 
+## Which characters of *Datai* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** One, the double cheek horn. The diagnosis of Xing and colleagues (2024) sets it apart from a "unique combination" of six others, and the description calls it unique. Governs `diagnostic_features` on [*Datai*](../../../genera/D/Datai.yml).
+
+**Evidence.**
+- xing2024a, p. 115: "An ankylosaurine with dual jugal/quadratojugal horns", then "a unique combination of the following characters".
+- xing2024a, p. 118: "unique for having two jugal/quadratojugal horns".
+
+**Ruled out.**
+- *The throat armor as an autapomorphy.* The abstract calls it autapomorphic, but the diagnosis has it in the combination.
+- *The states in the paper's Table 2.* They come from the phylogenetic analysis.
+
+**Open.** Which bones carry the ornament. Penkalski (2025) identifies several of the plates as separate bones.
+
 ## What stages does *Datai* take?
 
 *2026-10-09*
@@ -20,3 +36,7 @@
 ## References
 
 - `xing2024a`: Xing, L.; Niu, K.; Mallon, J.; Miyashita, T. (2024). A new armored dinosaur with double cheek horns from the early Late Cretaceous of southeastern China. *Vertebrate Anatomy Morphology Palaeontology* 11. doi:10.18435/vamp29396
+
+## Other references
+
+- `penkalski2025a`: Penkalski, P. (2025). The ankylosaurid neomorphic skull elements. *Cretaceous Research* 166: 106020. doi:10.1016/j.cretres.2024.106020

@@ -9,6 +9,13 @@ diet: herbivore
 locomotion: bipedal
 paleoenvironment:
   - fluvial
+diagnostic_features:
+  - Third to fifth sacral vertebrae with an extra lamina in front of the
+    spinodiapophyseal lamina that meets it at the diapophysis, so that the two
+    form a V in lateral view.
+  - Femoral head with a prominent hook at its inner rear corner and a dome-like
+    tubercle on its front edge.
+  - Claws of the foot that are bluntly cut off at the tip instead of tapering.
 appearance:
   features:
     - elongate forelimbs
@@ -60,7 +67,8 @@ species:
       skull_length_m:
         min: 1.0
         max: 1.0
-    erected_in: kielan-jaworowska1969a
+    erected_in: osmólska1970a
+    described_in: lee2014a
 notable_specimens:
   - specimen_id: [MPC-D 100/127]
     institution: MPC
@@ -83,3 +91,5 @@ references:
   - id: jones2026c
     notes: Source of the appearance features.
   - id: lee2014a
+  - id: osmólska1970a
+    notes: Names the genus and species, on the shoulder girdle and forelimbs.

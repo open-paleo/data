@@ -1,5 +1,21 @@
 # *Delapparentia*
 
+## Which diagnosis does *Delapparentia* carry while its validity is disputed?
+
+*2026-12-31*
+
+**Conclusion.** The emended diagnosis of Gasca and colleagues (2015), in full. Other papers reject or share all but one of its characters, but only as part of the case against the genus, and no paper that retains it drops one. Governs `diagnostic_features` and `described_in: gasca2015a` on [*Delapparentia*](../../../genera/D/Delapparentia.yml).
+
+**Evidence.**
+- gasca2015a, p. 59: "characterized by a single autapomorphy", the tall spine of the axis, and a "unique combination" of six more.
+- poole2022a, p. 59, on the axis: it is "clearly broken cranially, so the length in this specimen cannot be determined". The paper finds the genus inadequately diagnosed.
+- verdú2017a, p. 34: the diagnosis "leaves it indistinguishable from *I. bernissartensis* or *I. galvensis*".
+
+**Ruled out.**
+- *The diagnosis of Ruiz-Omeñaca (2011).* Gasca and colleagues (p. 60) keep none of its characters in the original sense.
+
+**Open.** Verdú and colleagues (2017), on variation in *Iguanodon bernissartensis*, was not read.
+
 ## Which unit and province is the *Delapparentia* holotype from, and on which side of Galve is La Maca 3?
 
 *2026-08-19*
@@ -21,5 +37,11 @@
 
 ## References
 
-- `ruiz-omeñaca2011a`: Ruiz-Omeñaca, J. I. (2011). Delapparentia turolensis nov. gen et sp., un nuevo dinosaurio iguanodontoideo (Ornithischia: Ornithopoda) en el Cretácico Inferior de Galve. *Estudios Geológicos* 67(1): 83-110. doi:10.3989/egeol.40276.124
 - `gasca2015a`: Gasca, J. M.; Moreno-Azanza, M.; Ruiz-Omeñaca, J. I.; Canudo, J. I. (2015). New material and phylogenetic position of the basal iguanodont dinosaur Delapparentia turolensis from the Barremian (Early Cretaceous) of Spain. *Journal of Iberian Geology* 41(1). doi:10.5209/rev_jige.2015.v41.n1.48655
+- `poole2022a`: Poole, K. E. (2022). Phylogeny of iguanodontian dinosaurs and the evolution of quadrupedality. *Palaeontologia Electronica* 25(3): a30. doi:10.26879/702
+- `verdú2017a`: Verdú, F. J.; Royo-Torres, R.; Cobos, A.; Alcalá, L. (2017). New systematic and phylogenetic data about the early Barremian Iguanodon galvensis (Ornithopoda: Iguanodontoidea) from Spain. *Historical Biology* 30(4): 437-474. doi:10.1080/08912963.2017.1287179
+- `ruiz-omeñaca2011a`: Ruiz-Omeñaca, J. I. (2011). Delapparentia turolensis nov. gen et sp., un nuevo dinosaurio iguanodontoideo (Ornithischia: Ornithopoda) en el Cretácico Inferior de Galve. *Estudios Geológicos* 67(1): 83-110. doi:10.3989/egeol.40276.124
+
+## Other references
+
+- `verdú2017b`: Verdú, F. J.; Godefroit, P.; Royo-Torres, R.; Cobos, A.; Alcalá, L. (2017). Individual variation in the postcranial skeleton of the Early Cretaceous Iguanodon bernissartensis (Dinosauria: Ornithopoda). *Cretaceous Research* 74: 65-86. doi:10.1016/j.cretres.2017.02.006
