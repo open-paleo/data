@@ -1,5 +1,21 @@
 # *Anserimimus*
 
+## Do the proportions of the forelimb diagnose *Anserimimus*?
+
+*2026-12-31*
+
+**Conclusion.** One of three, as a tentative character, the proportions of the third finger. Kobayashi and Barsbold (2006) confirm the diagnosis of the naming paper and add three possible unique features. Governs `diagnostic_features` on [*Anserimimus*](../../../genera/A/Anserimimus.yml).
+
+**Evidence.**
+- kobayashi2006a, p. 199: "the diagnoses in the original paper are still valid".
+- kobayashi2006a, p. 199: "additional possible unique features of *Anserimimus planinychus*".
+- kobayashi2006a, p. 201, on the third finger: the sum of its first two bones is shorter than the third "in *Gallimimus* and other ornithomimosaurs, but it is longer in *Anserimimus*".
+
+**Ruled out.**
+- *The long forelimb and the long radius.* The paper gives both as greater than in most ornithomimosaurs, not in all.
+
+**Open.** Barsbold (1988), the naming paper, was not read.
+
 ## Does the study of ornithomimosaur hands add to the diagnosis of *Anserimimus*?
 
 *2026-12-25*
@@ -32,6 +48,7 @@
 
 ## References
 
+- `kobayashi2006a`: Kobayashi, Y.; Barsbold, R. (2006). Ornithomimids from the Nemegt Formation of Mongolia. *Journal of the Paleontological Society of Korea* 22: 195-207.
 - `chinzorig2018a`: Chinzorig, T.; Kobayashi, Y.; Tsogtbaatar, K.; Currie, P. J.; Takasaki, R.; Tanaka, T.; Iijima, M.; Barsbold, R. (2018). Ornithomimosaurs from the Nemegt Formation of Mongolia: manus morphological variation and diversity. *Palaeogeography, Palaeoclimatology, Palaeoecology* 494: 91-100. doi:10.1016/j.palaeo.2017.10.031
 - `bronowicz2011a`: Bronowicz, R. (2011). New material of a derived ornithomimosaur from the Upper Cretaceous Nemegt Formation of Mongolia. *Acta Palaeontologica Polonica* 56(3): 477-488. doi:10.4202/app.2009.1123
 - `makovicky2004a`: Makovicky, P. J.; Kobayashi, Y.; Currie, P. J. (2004). Ornithomimosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 137-150. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0008
@@ -40,4 +57,3 @@
 ## Other references
 
 - `barsbold1988a`: Barsbold, R. (1988). A new Late Cretaceous ornithomimid from the Mongolian People's Republic. *Paleontological Journal* 1988(1): 122-125.
-- `kobayashi2006a`: Kobayashi, Y.; Barsbold, R. (2006). Ornithomimids from the Nemegt Formation of Mongolia. *Journal of the Paleontological Society of Korea* 22: 195-207.

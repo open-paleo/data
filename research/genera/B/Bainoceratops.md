@@ -1,5 +1,18 @@
 # *Bainoceratops*
 
+## Does the variation of *Protoceratops* cover *Bainoceratops*?
+
+*2026-12-31*
+
+**Conclusion.** Not according to Tereshchenko (2018), who studies the neck vertebrae of *Protoceratops* and keeps *Bainoceratops* apart. The paper doesn't revise the diagnosis. Governs `diagnostic_features` on [*Bainoceratops*](../../../genera/B/Bainoceratops.yml).
+
+**Evidence.**
+- tereshchenko2018a, p. 430: *Bainoceratops efremovi* "is related to *Udanoceratops tschizhovi* Kurzanov, 1992 and *Leptoceratops gracilis* Brown, 1914 rather than *Protoceratops andrewsi*".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Bainoceratops* carry?
 
 *2026-12-25*
@@ -18,5 +31,6 @@
 
 ## References
 
+- `tereshchenko2018a`: Tereshchenko, V. S. (2018). On polymorphism of Protoceratops andrewsi Granger et Gregory, 1923 (Protoceratopidae, Neoceratopsia). *Paleontological Journal* 52(4): 429-444. doi:10.1134/s0031030118040135
 - `tereshchenko2003a`: Tereshchenko, V. S.; Alifanov, V. R. (2003). Bainoceratops efremovi, a new protoceratopid dinosaur (Protoceratopidae, Neoceratopsia) from the Bain-Dzak locality (south Mongolia). *Paleontological Journal* 37(3): 293-302.
 - `makovicky2006a`: Makovicky, P. J.; Norell, M. A. (2006). Yamaceratops dorngobiensis, a New Primitive Ceratopsian (Dinosauria: Ornithischia) from the Cretaceous of Mongolia. *American Museum Novitates* 3530: 1-42. doi:10.1206/0003-0082(2006)3530[1:ydanpc]2.0.co;2

@@ -1,5 +1,18 @@
 # *Byronosaurus*
 
+## Does the full description change the diagnosis of *Byronosaurus*?
+
+*2026-12-31*
+
+**Conclusion.** No. Makovicky and colleagues (2003) name three characters that separate it from other troodontids, and all three are in the combination already. Their list is given as a selection, so the opening through the bar of the maxilla stays. Governs `diagnostic_features` on [*Byronosaurus*](../../../genera/B/Byronosaurus.yml).
+
+**Evidence.**
+- makovicky2003a, p. 3: "can be distinguished from all other troodontids by the possession of several derived characters, including teeth lacking serrations".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Byronosaurus* carry?
 
 *2026-12-25*
@@ -20,6 +33,7 @@
 
 ## References
 
+- `makovicky2003a`: Makovicky, P. J.; Norell, M. A.; Clark, J. M.; Rowe, T. E. (2003). Osteology and relationships of Byronosaurus jaffei (Theropoda: Troodontidae). *American Museum Novitates* 3402: 1-32. doi:10.1206/0003-0082(2003)402<0001:oarobj>2.0.co;2
 - `norell2000a`: Norell, M. A.; Makovicky, P. J.; Clark, J. M. (2000). A new troodontid theropod from Ukhaa Tolgod, Mongolia. *Journal of Vertebrate Paleontology* 20(1): 7-11. doi:10.1671/0272-4634(2000)020[0007:anttfu]2.0.co;2
 - `averianov2007a`: Averianov, A. O.; Sues, H. D. (2007). A new troodontid (Dinosauria: Theropoda) from the Cenomanian of Uzbekistan, with a review of troodontid records from the territories of the former Soviet Union. *Journal of Vertebrate Paleontology* 27(1): 87-98. doi:10.1671/0272-4634(2007)27[87:antdtf]2.0.co;2
 - `xu2011c`: Xu, X.; Tan, Q.; Sullivan, C.; Han, F.; Xiao, D. (2011). A Short-Armed Troodontid Dinosaur from the Upper Cretaceous of Inner Mongolia and Its Implications for Troodontid Evolution. *PLoS ONE* 6(9): e22916. doi:10.1371/journal.pone.0022916

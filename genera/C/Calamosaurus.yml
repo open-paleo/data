@@ -8,13 +8,13 @@ locomotion: bipedal
 paleoenvironment:
   - fluvial
 diagnostic_features:
-  - Cervical vertebrae shorter than those of Coelurus (C. daviesi)
-  - All cervicals probably opisthocœlous (vs. amphicœlous middle and posterior
-    cervicals in Coelurus)
-  - Cervical vertebrae with pneumatic foramina, indicating highly pneumatic
-    skeleton
-  - Characteristic brown coloration distinguishing them from black-stained
-    Coelurus daviesi and Aristosuchus pusillus types
+  - Unique combination of cervical centra with a gently convex front joint
+    surface and a deeply concave rear one; a shallow groove between the
+    parapophyses that runs along less than half of the underside of the centrum;
+    slender diapophyses that project well to the side and are blocky and
+    rectangular in end view; postzygapophyses that aren't joined by a web of
+    bone above the neural canal; and no grooves or pits on the rear side of the
+    parapophyses.
 appearance:
   integument: unknown
 identifiers:
@@ -53,6 +53,7 @@ species:
         max: 3.5
     erected_as: Calamospondylus foxi
     erected_in: lydekker1889d
+    described_in: makovicky2026a
     type_specimen:
       specimen_id: [NHMUK PV R 901]
       specimen_type: holotype
@@ -62,3 +63,8 @@ species:
 references:
   - id: lydekker1889d
   - id: lydekker1891a
+  - id: makovicky2026a
+    notes: The Supplementary Information describes both vertebrae again and
+      compares them with other small theropods.
+  - id: naish2022a
+    notes: Compares the vertebrae with those of Eotyrannus.

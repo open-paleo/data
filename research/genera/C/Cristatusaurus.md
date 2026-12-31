@@ -1,5 +1,18 @@
 # *Cristatusaurus*
 
+## Is *Cristatusaurus* a synonym of *Baryonyx*?
+
+*2026-12-31*
+
+**Conclusion.** One study holds so. Buffetaut and Ouaja (2002) find the premaxillae alike and refer the material to *Baryonyx* sp. This is a further view in the dispute, and the status stays disputed. Governs the dispute on [*Cristatusaurus*](../../../genera/C/Cristatusaurus.yml).
+
+**Evidence.**
+- buffetaut2002a, p. 419: "Cristatusaurus should be considered as a junior synonym of Baryonyx".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing beyond the 2026-10-19 entry.
+
 ## Do Hendrickx and colleagues (2016) keep *Cristatusaurus*?
 
 *2026-12-29*
@@ -81,6 +94,7 @@
 
 ## References
 
+- `buffetaut2002a`: Buffetaut, E.; Ouaja, M. (2002). A new specimen of Spinosaurus (Dinosauria, Theropoda) from the Lower Cretaceous of Tunisia, with remarks on the evolutionary history of the Spinosauridae. *Bulletin de la Société Géologique de France* 173(5): 415-421. doi:10.2113/173.5.415
 - `hendrickx2016a`: Hendrickx, C.; Mateus, O.; Buffetaut, E. (2016). Morphofunctional analysis of the quadrate of Spinosauridae (Dinosauria: Theropoda) and the presence of Spinosaurus and a second spinosaurine taxon in the Cenomanian of North Africa. *PLOS ONE* 11(1): e0144695. doi:10.1371/journal.pone.0144695
 - `taquet1998a`: Taquet, P.; Russell, D. A. (1998). New data on spinosaurid dinosaurs from the early cretaceous of the Sahara. *Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science* 327(5): 347-353. doi:10.1016/s1251-8050(98)80054-2
 - `lacerda2022a`: Lacerda, M. B. S.; Grillo, O. N.; Romano, P. S. R. (2022). Rostral morphology of Spinosauridae (Theropoda, Megalosauroidea): premaxilla shape variation and a new phylogenetic inference. *Historical Biology* 34(11): 2089-2109. doi:10.1080/08912963.2021.2000974

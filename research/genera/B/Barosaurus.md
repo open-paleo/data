@@ -1,5 +1,20 @@
 # *Barosaurus*
 
+## Does the extra lamina of the dorsal vertebrae diagnose *Barosaurus*?
+
+*2026-12-31*
+
+**Conclusion.** Yes. Hanik and colleagues (2017) find it in a juvenile and in the adult skeletons, and propose it as a new autapomorphy. Governs the entry on the posterior dorsal vertebrae in `diagnostic_features` on [*Barosaurus*](../../../genera/B/Barosaurus.yml).
+
+**Evidence.**
+- hanik2017a, p. 261: "we recognize a novel autapomorphy of the genus".
+- hanik2017a, p. 259: the lamina is "otherwise consistently present only in the diplodocid *Barosaurus*".
+
+**Ruled out.**
+- *The lamina as a character that isn't unique.* The paper (p. 259) finds a similar one "very rarely" in other diplodocids, on one side of a single vertebra of *Diplodocus* and in one apatosaurine. It isn't their normal condition.
+
+**Open.** Nothing.
+
 ## Does a young *Barosaurus* show the diagnostic characters?
 
 *2026-12-29*
@@ -46,6 +61,7 @@
 
 ## References
 
+- `hanik2017a`: Hanik, G. M.; Lamanna, M. C.; Whitlock, J. A. (2017). A juvenile specimen of Barosaurus Marsh, 1890 (Sauropoda: Diplodocidae) from the Upper Jurassic Morrison Formation of Dinosaur National Monument, Utah, USA. *Annals of Carnegie Museum* 84(3): 253-263. doi:10.2992/007.084.0301
 - `melstrom2016a`: Melstrom, K. M.; D'Emic, M. D.; Chure, D.; Wilson, J. A. (2016). A juvenile sauropod dinosaur from the Late Jurassic of Utah, U.S.A., presents further evidence of an avian style air-sac system. *Journal of Vertebrate Paleontology* 36(4): e1111898. doi:10.1080/02724634.2016.1111898
 - `tschopp2015a`: Tschopp, E.; Mateus, O.; Benson, R. B. J. (2015). A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (Dinosauria, Sauropoda). *PeerJ* 3: e857. doi:10.7717/peerj.857
 - `vanderlinden2024a`: van der Linden, T. T. P.; Tschopp, E.; Sookias, R. B.; Wallaard, J. J. W.; Holwerda, F. M.; Schulp, A. S. (2024). A new diplodocine sauropod from the Morrison Formation, Wyoming, USA. *Palaeontologia Electronica*. doi:10.26879/1380

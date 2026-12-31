@@ -1,5 +1,18 @@
 # *Bahariasaurus*
 
+## Does Rauhut (1995) diagnose *Bahariasaurus*?
+
+*2026-12-31*
+
+**Conclusion.** No. The paper diagnoses only the family Carcharodontosauridae, in which it places the genus. Governs `diagnostic_features` on [*Bahariasaurus*](../../../genera/B/Bahariasaurus.yml).
+
+**Evidence.**
+- rauhut1995b, p. 370, on a triangular coracoid as a possible character of the family: known "only for *Bahariasaurus*" (translated).
+
+**Ruled out.** Nothing.
+
+**Open.** Motta and colleagues (2016, p. 247) suggest that the two dorsal vertebrae of the type may be caudal vertebrae.
+
 ## Which diagnosis does *Bahariasaurus* carry?
 
 *2026-12-25*
@@ -19,6 +32,7 @@
 
 ## References
 
+- `rauhut1995b`: Rauhut, O. W. M. (1995). Zur systematischen Stellung der afrikanischen Theropoden Carcharodontosaurus Stromer 1931 und Bahariasaurus Stromer 1934. *Berliner Geowissenschaftliche Abhandlungen, E* 16: 357-375.
 - `stromer1934a`: Stromer, E. (1934). Ergebnisse der Forschungsreisen Prof. E. Stromers in den Wüsten Ägyptens. II. Wirbeltierreste der Baharîje-Stufe (unterstes Cenoman). 13. Dinosauria [Results of the expeditions of Professor E. Stromer in the Egyptian deserts. II. Vertebrate animal remains from the Baharîje bed (lowest Cenomanian). 13. Dinosauria]. *Abhandlungen der Bayerischen Akademie der Wissenschaften Mathematisch-naturwissenschaftliche Abteilung, Neue Folge* 22: 1-79.
 - `carrano2008a`: Carrano, M. T.; Sampson, S. D. (2008). The Phylogeny of Ceratosauria (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 6(2): 183-236. doi:10.1017/S1477201907002246
 - `cau2025a`: Cau, A.; Paterna, A. (2025). Beyond the Stromer's Riddle: the impact of lumping and splitting hypotheses on the systematics of the giant predatory dinosaurs from northern Africa. *Italian Journal of Geosciences* 144(2): 162-185. doi:10.3301/IJG.2025.10

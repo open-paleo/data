@@ -1,5 +1,18 @@
 # *Bagualosaurus*
 
+## Does the supplement change the diagnosis of *Bagualosaurus*?
+
+*2026-12-31*
+
+**Conclusion.** No. The Supporting Information of Pretto and colleagues (2018) compares the animal with its relatives one at a time. It confirms the flat roof of the hip socket, and the features that it adds each separate the genus from only some of them. Governs `diagnostic_features` on [*Bagualosaurus*](../../../genera/B/Bagualosaurus.yml).
+
+**Evidence.**
+- pretto2018a, Supporting Information: the crest is "distinctly flared laterally, forming a dorsal surface of the acetabulum which is flat".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Bagualosaurus* carry?
 
 *2026-12-25*

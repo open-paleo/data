@@ -1,5 +1,19 @@
 # *Carnotaurus*
 
+## Is the hand of *Carnotaurus* diagnostic?
+
+*2026-12-31*
+
+**Conclusion.** Unsettled, so it stays out of the diagnosis. Ruiz and colleagues (2011) give several proportions of the hand as further autapomorphies. Novas and colleagues (2013) reply that most of the hand is still covered by rock, and doubt one of the bones. Governs `diagnostic_features` on [*Carnotaurus*](../../../genera/C/Carnotaurus.yml).
+
+**Evidence.**
+- ruiz2011a, p. 1271: "a series of additional autapomorphies of C. sastrei". Two follow, on the length of the finger bones and the number of bones in the third finger.
+- novas2013a, p. 3: "most elements of the hand are still obscured by matrix, thus impeding reconstruction of the morphology of the hand of Carnotaurus".
+
+**Ruled out.** Nothing.
+
+**Open.** The form of the hand, until the specimen is fully prepared.
+
 ## Which diagnosis does *Carnotaurus* carry?
 
 *2026-12-29*
@@ -40,6 +54,8 @@
 
 ## References
 
+- `ruiz2011a`: Ruiz, J.; Torices, A.; Serrano, H.; López, V. (2011). The hand structure of Carnotaurus sastrei (Theropoda, Abelisauridae): implications for hand diversity and evolution in abelisaurids. *Palaeontology* 54(6): 1271-1277. doi:10.1111/j.1475-4983.2011.01091.x
+- `novas2013a`: Novas, F. E.; Agnolín, F. L.; Ezcurra, M. D.; Porfiri, J.; Canale, J. I. (2013). Evolution of the carnivorous dinosaurs during the Cretaceous: The evidence from Patagonia. *Cretaceous Research* 45: 174-215.
 - `cerroni2021a`: Cerroni, M. A.; Canale, J. I.; Novas, F. E. (2021). The skull of Carnotaurus sastrei Bonaparte 1985 revisited: insights from craniofacial bones, palate and lower jaw. *Historical Biology* 33(10): 2444-2485. doi:10.1080/08912963.2020.1802445
 - `carrano2008a`: Carrano, M. T.; Sampson, S. D. (2008). The Phylogeny of Ceratosauria (Dinosauria: Theropoda). *Journal of Systematic Palaeontology* 6(2): 183-236. doi:10.1017/S1477201907002246
 - `novas2009b`: Novas, F. E. (2009). The Age of Dinosaurs in South America. Indiana University Press, Bloomington.

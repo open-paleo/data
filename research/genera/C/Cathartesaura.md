@@ -1,5 +1,18 @@
 # *Cathartesaura*
 
+## Does the study of transverse processes change the diagnosis of *Cathartesaura*?
+
+*2026-12-31*
+
+**Conclusion.** No. Gallina and Otero (2009) describe the thin upper bar, strong lower bar and deep fossa as the diagnosis does, and don't call them unique. They stay in the combination. Governs `diagnostic_features` on [*Cathartesaura*](../../../genera/C/Cathartesaura.yml).
+
+**Evidence.**
+- gallina2009a, p. 168: "Both dorsal and ventral bars border a deep triangular fossa between them."
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing beyond the 2026-12-29 entry.
+
 ## Is the extra lamina of the neck of *Cathartesaura* known in another animal?
 
 *2026-12-29*
@@ -48,11 +61,8 @@
 
 ## References
 
+- `gallina2009a`: Gallina, P. A.; Otero, A. (2009). Anterior caudal transverse processes in sauropod dinosaurs: morphological, phylogenetic and functional aspects. *Ameghiniana* 46(1): 165-176.
 - `haluza2012a`: Haluza, A.; Canale, J. I.; Otero, A.; Pérez, L. M.; Scanferla, C. A. (2012). Changes in vertebral laminae across the cervicodorsal transition of a well-preserved rebbachisaurid (Dinosauria, Sauropoda) from the Cenomanian of Patagonia, Argentina. *Journal of Vertebrate Paleontology* 32(1): 219-224. doi:10.1080/02724634.2012.620674
 - `gallina2005a`: Gallina, P.; Apesteguía, S. (2005). Cathartesaura anaerobica gen. et sp. nov., a new rebbachisaurid (Dinosauria, Sauropoda) from the Huincul Formation (Upper Cretaceous), Río Negro, Argentina. *Revista del Museo Argentino de Ciencias Naturales* 7: 153-166. doi:10.22179/revmacn.7.332
 - `averianov2021b`: Averianov, A.; Sues, H. D. (2021). First rebbachisaurid sauropod dinosaur from Asia. *PLOS ONE* 16(2): e0246620. doi:10.1371/journal.pone.0246620
 - `simón2025a`: Simón, M. E.; Salgado, L. (2025). New rebbachisaurid (Dinosauria, Sauropoda) from the Huincul Formation (upper Cenomanian-Turonian) of Villa El Chocón (Neuquén Province, Argentina). *Cretaceous Research* 173. doi:10.1016/j.cretres.2025.106137
-
-## Other references
-
-- `gallina2009a`: Gallina, P. A.; Otero, A. (2009). Anterior caudal transverse processes in sauropod dinosaurs: morphological, phylogenetic and functional aspects. *Ameghiniana* 46(1): 165-176.

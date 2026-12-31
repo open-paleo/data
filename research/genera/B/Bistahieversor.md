@@ -1,5 +1,18 @@
 # *Bistahieversor*
 
+## Does the braincase add to the diagnosis of *Bistahieversor*?
+
+*2026-12-31*
+
+**Conclusion.** No. McKeown and colleagues (2020) find its brain and sinuses nearly identical to those of tyrannosaurids. Governs `diagnostic_features` on [*Bistahieversor*](../../../genera/B/Bistahieversor.yml).
+
+**Evidence.**
+- mckeown2020a, p. 1044: its system "is nearly identical to that of tyrannosaurids like Alioramus, Gorgosaurus, and Tyrannosaurus".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Which diagnosis does *Bistahieversor* carry?
 
 *2026-12-25*
@@ -33,6 +46,7 @@
 
 ## References
 
+- `mckeown2020a`: McKeown, M.; Brusatte, S. L.; Williamson, T. E.; Schwab, J. A.; Carr, T. D.; Butler, I. B.; Muir, A.; Schroeder, K.; Espy, M. A.; Hunter, J. F.; Losko, A. S.; Nelson, R. O.; Gautier, D. C.; Vogel, S. C. (2020). Neurosensory and sinus evolution as tyrannosauroid dinosaurs developed giant size: insight from the endocranial anatomy of Bistahieversor sealeyi. *The Anatomical Record* 303(4): 1043-1059. doi:10.1002/ar.24374
 - `carr2010a`: Carr, T. D.; Williamson, T. E. (2010). Bistahieversor sealeyi, gen. et sp. nov., a new tyrannosauroid from New Mexico and the origin of deep snouts in Tyrannosauroidea. *Journal of Vertebrate Paleontology* 30(1): 1-16. doi:10.1080/02724630903413032
 - `loewen2013a`: Loewen, M. A.; Irmis, R. B.; Sertich, J. J. W.; Currie, P. J.; Sampson, S. D. (2013). Tyrant Dinosaur Evolution Tracks the Rise and Fall of Late Cretaceous Oceans. *PLoS ONE* 8(11): e79420. doi:10.1371/journal.pone.0079420
 - `rivera-sylva2024a`: Rivera-Sylva, H. E.; Longrich, N. R. (2024). A new tyrant dinosaur from the Late Campanian of Mexico reveals a tribe of southern tyrannosaurs. *Fossil Studies* 2(4): 245-272. doi:10.3390/fossils2040012

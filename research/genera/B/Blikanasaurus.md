@@ -1,5 +1,19 @@
 # *Blikanasaurus*
 
+## Does the second specimen change the diagnosis of *Blikanasaurus*?
+
+*2026-12-31*
+
+**Conclusion.** No. Yates (2008) refers a metatarsal to the genus by its small size and robust proportions, and compares it with *Antetonitrus* only. Governs `diagnostic_features` on [*Blikanasaurus*](../../../genera/B/Blikanasaurus.yml).
+
+**Evidence.**
+- yates2008a, p. 41: the metatarsal "differs from *Antetonitrus ingenipes* and shares the following derived similarities with the holotype".
+
+**Ruled out.**
+- *Small size as an autapomorphy.* The paper (p. 41) takes it from a phylogenetic study of size in the group.
+
+**Open.** Nothing beyond the 2026-12-25 entry.
+
 ## Which diagnosis does *Blikanasaurus* carry?
 
 *2026-12-25*
@@ -49,6 +63,7 @@
 
 ## References
 
+- `yates2008a`: Yates, A. M. (2008). A second specimen of Blikanasaurus (Dinosauria: Sauropoda) and the biostratigraphy of the lower Elliot Formation. *Palaeontologia Africana* 43: 39-43.
 - `galton1998b`: Galton, P. M.; Van Heerden, J. (1998). Anatomy of the prosauropod dinosaur Blikanasaurus cromptoni (Upper Triassic, South Africa), with notes on the other tetrapods from the lower Elliot Formation. *Paläontologische Zeitschrift* 72(1-2): 163-177.
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
 - `mcphee2015b`: McPhee, B. W.; Choiniere, J. N.; Yates, A. M.; Viglietti, P. A. (2015). A second species of Eucnemesaurus Van Hoepen, 1920 (Dinosauria, Sauropodomorpha): new information on the diversity and evolution of the sauropodomorph fauna of South Africa's lower Elliot Formation (latest Triassic). *Journal of Vertebrate Paleontology* 35(5): e980504. doi:10.1080/02724634.2015.980504

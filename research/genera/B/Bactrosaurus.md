@@ -1,5 +1,18 @@
 # *Bactrosaurus*
 
+## Do the diagnostic characters of *Bactrosaurus* change with growth?
+
+*2026-12-31*
+
+**Conclusion.** Some do, and the diagnosis stays as it is. Prieto-Márquez (2011) follows the skull and limbs from juvenile to adult, but doesn't discuss the diagnosis. The downturn of the dentary and the crest of the humerus grow stronger with age. Governs `diagnostic_features` on [*Bactrosaurus*](../../../genera/B/Bactrosaurus.yml).
+
+**Evidence.**
+- prieto-márquez2011d, p. 773: "increased ventral deflection of the dentary" and "increased robustness of the deltopectoral crest of the humerus".
+
+**Ruled out.** Nothing.
+
+**Open.** Bolotsky and Godefroit (2004) describe the front process of the jugal as angular, not rounded.
+
 ## Which diagnosis does *Bactrosaurus* carry?
 
 *2026-12-25*
@@ -20,6 +33,7 @@
 
 ## References
 
+- `prieto-márquez2011d`: Prieto-Márquez, A. (2011). Cranial and appendicular ontogeny of Bactrosaurus johnsoni, a hadrosauroid dinosaur from the Late Cretaceous of northern China. *Palaeontology* 54(4): 773-792. doi:10.1111/j.1475-4983.2011.01053.x
 - `godefroit1998a`: Godefroit, P.; Dong, Z. M.; Bultynck, P.; Li, H.; Feng, L. (1998). New Bactrosaurus (Dinosauria: Hadrosauroidea) material from Iren Dabasu (Inner Mongolia, P. R. China). *Bulletin de l'Institut Royal des Sciences Naturelles de Belgique, Sciences de la Terre* 68(supp.): 3-70.
 - `borinder2021a`: Borinder, N. H.; Poropat, S. F.; Campione, N. E.; Wigren, T.; Kear, B. P. (2021). Postcranial osteology of the basally branching hadrosauroid dinosaur Tanius sinensis from the Upper Cretaceous Wangshi Group of Shandong, China. *Journal of Vertebrate Paleontology* 41(1): e1914642. doi:10.1080/02724634.2021.1914642
 
