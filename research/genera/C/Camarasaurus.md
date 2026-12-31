@@ -1,5 +1,22 @@
 # *Camarasaurus*
 
+## Does the thesis of Ikejiri (2004) change the diagnoses of *Camarasaurus*?
+
+*2026-12-31*
+
+**Conclusion.** No. The thesis emends the diagnosis of the genus and diagnoses all four species, but a thesis can't be the only source for a diagnosis. The published study that followed it, Ikejiri and colleagues (2005), gives only the comparison of the species. Governs `diagnostic_features` on the genus and its species on [*Camarasaurus*](../../../genera/C/Camarasaurus.yml).
+
+**Evidence.**
+- ikejiri2004a, p. 27: "Emended Diagnosis", with proportions and general features and no character marked as unique.
+- ikejiri2004a, p. 208: "a tall neural arch with the elevated neural peduncles" is "found only in DS 3-6 of *C. grandis*", which agrees with the record.
+- ikejiri2005a, Abstract: "T-shaped neural spines in anterior caudals are not present in *C. lentus*, but only in *C. supremus* and *C. grandis*".
+
+**Ruled out.**
+- *T-shaped spines on the first caudal vertebrae as a character of* C. supremus *or* C. grandis. The thesis (p. 223) finds them only in males. Woodruff and Foster (2017, p. 50) find that the width of the spines grades from one species into the next.
+- *Dropping the clefts of the neural spines from* C. lewisi. The thesis (p. 209) doubts them, because other specimens of the genus have the cleft in the last dorsal vertebra too. The record has them only in combination.
+
+**Open.** Whether the type of *C. lentus*, a young animal, belongs to *C. grandis*. The thesis (p. 208) suggests it, because the character that separates the two appears only with age.
+
 ## Which species of *Camarasaurus* have high neural arches?
 
 *2026-12-29*
@@ -108,6 +125,8 @@
 
 ## References
 
+- `ikejiri2004a`: Ikejiri, T. (2004). Anatomy of Camarasaurus lentus (Dinosauria: Sauropoda) from the Morrison Formation (Late Jurassic), Thermopolis, central Wyoming, with determination and interpretation of ontogenetic, sexual dimorphic, and individual variation in the genus. Masters thesis, Fort Hays State University. doi:10.58809/gdqx4915
+- `ikejiri2005a`: Ikejiri, T.; Tidwell, V.; Trexler, D. L. (2005). New adult specimens of Camarasaurus lentus highlight ontogenetic variation within the species. In *Thunder-Lizards: The Sauropodomorph Dinosaurs*, pp. 154-179. Indiana University Press, Bloomington.
 - `mcintosh1990b`: McIntosh, J. S. (1990). Species determination in sauropod dinosaurs with tentative suggestions for their classification. In *Dinosaur Systematics: Approaches and Perspectives (Carpenter, K.; Currie, P. J., eds.)*, pp. 53-70. Cambridge University Press. doi:10.1017/CBO9780511608377.007
 - `woodruff2017a`: Woodruff, D. C.; Foster, J. R. (2017). The first specimen of Camarasaurus (Dinosauria: Sauropoda) from Montana: The northernmost occurrence of the genus. *PLOS ONE* 12(5): e0177423. doi:10.1371/journal.pone.0177423
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
@@ -121,7 +140,6 @@
 - `olshevsky1991a`: Olshevsky, G. (1991). A revision of the parainfraclass Archosauria Cope, 1869, excluding the advanced Crocodylia. *Mesozoic Meanderings* 2: 1-196.
 - `carpenter2018b`: Carpenter, K.; Galton, P. M. (2018). A photo documentation of bipedal ornithischian dinosaurs from the Upper Jurassic Morrison Formation, USA. *Geology of the Intermountain West* 5: 167-207. doi:10.31711/giw.v5.pp167-207
 - `marsh1877c`: Marsh, O. C. (1877). Notice of new dinosaurian reptiles from the Jurassic formation. *American Journal of Science* s3-14(84): 514-516. doi:10.2475/ajs.s3-14.84.514
-- `ikejiri2005a`: Ikejiri, T.; Tidwell, V.; Trexler, D. L. (2005). New adult specimens of Camarasaurus lentus highlight ontogenetic variation within the species. In *Thunder-Lizards: The Sauropodomorph Dinosaurs*, pp. 154-179. Indiana University Press, Bloomington.
 - `mcintosh1996a`: McIntosh, J. S.; Miles, C. A.; Cloward, K. C.; Parker, J. R. (1996). A new nearly complete skeleton of Camarasaurus. *Bulletin of Gunma Museum of Natural History* 1: 1-87.
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
 - `marsh1889b`: Marsh, O. C. (1889). Notice of new American Dinosauria. *American Journal of Science* 37(220): 331-336. doi:10.2475/ajs.s3-37.220.331
