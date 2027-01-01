@@ -1,5 +1,23 @@
 # *Euhelopus*
 
+## Which characters of *Euhelopus* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** Three, and one more is tentative. Wilson and Upchurch (2009) give 13 characters without marking any. D'Emic (2012) lists five unique autapomorphies: three stand here, and the other two, of the teeth and the ilium, are found in other sauropods. The hollows of the axis are tentative, as Wilson and Upchurch have them. The rest form the combination. Governs `diagnostic_features` on [*Euhelopus*](../../../genera/E/Euhelopus.yml).
+
+**Evidence.**
+- wilson2009a, p. 205: the diagnosis; p. 223: the air spaces of the ilium are "also known in the titanosaurs *Epachthosaurus*".
+- d'emic2012b, p. 667: "Features listed without a number following them are unique autapomorphies".
+- moore2020a, p. 83: "Euhelopus is not autapomorphic in possessing a single, continuous EPRL throughout the cervical series".
+- lü2013c, p. 7, on the crossed laminae of *Gannansaurus*: "almost identical to those of *Euhelopus*".
+
+**Ruled out.**
+- *The five autapomorphies of D'Emic that carry a number.* They come from the phylogenetic analysis, and change with it.
+- *The buttresses of the teeth as unique.* Wilson and Upchurch (p. 210) report them in teeth from Spain, Thailand and China too.
+
+**Open.** Nothing.
+
 ## Where was the *Euhelopus* holotype collected, and is it from Yantai County?
 
 *2026-08-23*
@@ -52,8 +70,11 @@
 
 ## References
 
-- `wiman1929a`: Wiman, C. (1929). Die Kreide-Dinosaurier aus Shantung [The Cretaceous dinosaurs from Shantung]. *Palaeontologia Sinica, Series C* 6(1): 1-67.
 - `wilson2009a`: Wilson, J. A.; Upchurch, P. (2009). Redescription and reassessment of the phylogenetic affinities of Euhelopus zdanskyi (Dinosauria: Sauropoda) from the Early Cretaceous of China. *Journal of Systematic Palaeontology* 7(2): 199-239. doi:10.1017/S1477201908002691
+- `d'emic2012b`: D'Emic, M. D. (2012). The early evolution of titanosauriform sauropod dinosaurs. *Zoological Journal of the Linnean Society* 166: 624-671. doi:10.1111/j.1096-3642.2012.00853.x
+- `moore2020a`: Moore, A. J.; Upchurch, P.; Barrett, P. M.; Clark, J. M.; Xu, X. (2020). Osteology of Klamelisaurus gobiensis (Dinosauria, Eusauropoda) and the evolutionary history of Middle-Late Jurassic Chinese sauropods. *Journal of Systematic Palaeontology* 18(16): 1299-1393. doi:10.1080/14772019.2020.1759706
+- `lü2013c`: Lü, J.; Yi, L.; Zhong, H.; Wei, X. (2013). A new somphospondylan sauropod (Dinosauria, Titanosauriformes) from the Late Cretaceous of Ganzhou, Jiangxi Province of southern China. *Acta Geologica Sinica (English Edition)* 87(3): 678-685. doi:10.1111/1755-6724.12079
+- `wiman1929a`: Wiman, C. (1929). Die Kreide-Dinosaurier aus Shantung [The Cretaceous dinosaurs from Shantung]. *Palaeontologia Sinica, Series C* 6(1): 1-67.
 - `xu2015b`: Xu, J.; Li, Z. (2015). Middle–Late Mesozoic sedimentary provenances of the Luxi and Jiaolai areas: implications for tectonic evolution of the North China Block. *Journal of Asian Earth Sciences* 111: 284-301. doi:10.1016/j.jseaes.2015.07.008
 - `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
 - `poropat2013a`: Poropat, S. F.; Kear, B. P. (2013). Photographic Atlas and Three-Dimensional Reconstruction of the Holotype Skull of Euhelopus zdanskyi with Description of Additional Cranial Elements. *PLoS ONE* 8(11): e79932. doi:10.1371/journal.pone.0079932

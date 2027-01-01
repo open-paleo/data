@@ -1,5 +1,21 @@
 # *Europelta*
 
+## Which characters of *Europelta* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** Four of the six that Kirkland and colleagues (2013) give. The diagnosis words three of them as unique, those of the quadrate, pubis and tibia, and the description does so for the arch of the sacrum. The other two form the combination. Governs `diagnostic_features` on [*Europelta*](../../../genera/E/Europelta.yml).
+
+**Evidence.**
+- kirkland2013a, p. 8: "The quadrate is shorter and mediolaterally wider than in any other ankylosaur."
+- kirkland2013a, p. 18: the sacrum is "more strongly arched anteroposteriorly than other described ankylosaur sacra".
+- kirkland2013a, p. 13, on the rear edge of the skull: "it is nearly straight or convex in all other nodosaurids".
+
+**Ruled out.**
+- *The quadrate and sacrum as characters that aren't unique.* The paper finds a wide quadrate and an arched sacrum in related European animals too. The entries give their degree.
+
+**Open.** Nothing.
+
 ## How is the AR-1 locality written?
 
 *2026-10-12*
