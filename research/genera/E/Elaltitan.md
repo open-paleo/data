@@ -1,5 +1,20 @@
 # *Elaltitan*
 
+## Do the bones of the ankle diagnose *Elaltitan*?
+
+*2026-12-31*
+
+**Conclusion.** No. Mannion and Otero (2012) diagnose the genus by four characters, two of them in the ankle. Mannion and colleagues (2017) keep the genus, but find that both ankle characters rest on misread bones. Governs `diagnostic_features` on [*Elaltitan*](../../../genera/E/Elaltitan.yml).
+
+**Evidence.**
+- mannion2012a, p. 623: "an unique combination of character states, as well as one autapomorphy (marked by an asterisk)".
+- mannion2017a, p. 55, on the astragalus: "it was misinterpreted, and the deformed ascending process does in fact extend to the posterior margin".
+- mannion2017a, p. 55, on the calcaneum: "it is actually a portion of the distal end of the tibia, adhered to the fibula".
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## What stages does *Elaltitan* take?
 
 *2026-10-12*
@@ -34,5 +49,6 @@
 
 ## References
 
-- `casal2015a`: Casal, G. A.; Allard, J. O.; Foix, N. (2015). Análisis estratigráfico y paleontológico del Cretácico Superior en la Cuenca del Golfo San Jorge: nueva unidad litoestratigráfica para el Grupo Chubut. *Revista de la Asociación Geológica Argentina* 72(1): 77-95.
 - `mannion2012a`: Mannion, P. D.; Otero, A. (2012). A reappraisal of the Late Cretaceous Argentinean sauropod dinosaur Argyrosaurus superbus, with a description of a new titanosaur genus. *Journal of Vertebrate Paleontology* 32(3): 614-638. doi:10.1080/02724634.2012.660898
+- `mannion2017a`: Mannion, P. D.; Allain, R.; Moine, O. (2017). The earliest known titanosauriform sauropod dinosaur and the evolution of Brachiosauridae. *PeerJ* 5: e3217. doi:10.7717/peerj.3217
+- `casal2015a`: Casal, G. A.; Allard, J. O.; Foix, N. (2015). Análisis estratigráfico y paleontológico del Cretácico Superior en la Cuenca del Golfo San Jorge: nueva unidad litoestratigráfica para el Grupo Chubut. *Revista de la Asociación Geológica Argentina* 72(1): 77-95.

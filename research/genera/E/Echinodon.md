@@ -1,5 +1,21 @@
 # *Echinodon*
 
+## Which characters of *Echinodon* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** Four of the six that Sereno (2012) calls autapomorphies. The paper itself describes the other two in *Tianyulong*, so they form the combination. Governs `diagnostic_features` and `described_in: sereno2012a` on [*Echinodon*](../../../genera/E/Echinodon.yml).
+
+**Evidence.**
+- sereno2012a, p. 32: "characterized by the following six autapomorphies".
+- sereno2012a, p. 59, on *Tianyulong*: "the dentary crowns somewhat deeper than opposing maxillary crowns as in *Echinodon*".
+- sereno2012a, pp. 56-58: *Tianyulong* has ten dentary teeth, the first of them canine-like, which leaves nine behind it.
+
+**Ruled out.**
+- *A second canine-like tooth in the maxilla.* Norman and Barrett (2002) allow for one, from Owen's figures. Sereno (p. 43) finds that the specimens show only one.
+
+**Open.** Nothing.
+
 ## Does the *Echinodon* lectotype take the R register letter?
 
 *2026-10-09*
@@ -35,8 +51,8 @@
 
 ## References
 
-- `norman2002a`: Norman, D. B.; Barrett, P. M. (2002). Ornithischian dinosaurs from the Lower Cretaceous (Berriasian) of England. *Special Papers in Palaeontology* 68: 161-189.
 - `sereno2012a`: Sereno, P. C. (2012). Taxonomy, morphology, masticatory function and phylogeny of heterodontosaurid dinosaurs. *ZooKeys* 226: 1-225. doi:10.3897/zookeys.226.2840
+- `norman2002a`: Norman, D. B.; Barrett, P. M. (2002). Ornithischian dinosaurs from the Lower Cretaceous (Berriasian) of England. *Special Papers in Palaeontology* 68: 161-189.
 - `thulborn1973a`: Thulborn, R. A. (1973). Teeth of ornithischian dinosaurs from the Upper Jurassic of Portugal, with description of a hypsilophodontid (Phyllodon henkeli gen. et sp. nov.) from the Guimarota lignite. *Memórias dos Serviços Geológicos de Portugal*, Nova Série, 22: 89-134.
 - `clements1993a`: Clements, R. G. (1993). Type-section of the Purbeck Limestone Group, Durlston Bay, Swanage, Dorset. *Proceedings of the Dorset Natural History and Archaeological Society* 114: 181-206.
 

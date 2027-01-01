@@ -10,15 +10,15 @@ locomotion: bipedal
 paleoenvironment:
   - fluvial
 diagnostic_features:
-  - Metatarsal III visible anteriorly for about 90% of its entire length
-  - Length/width ratio of metatarsus 0.18
-  - Metacarpal I about 2/3 the length of phalanx I of digit I
-  - Digit III of manus markedly thinner than digits I and II, which are equally
-    thick
-  - Ventroposterior portions of manus phalanges distinctly thickened at proximal
-    surfaces
-  - Tarsal 4 with an upward process at lateral margin; cross-section of
-    metatarsus semilunar
+  - Frontal divided by a slot for the nasals.
+  - Metatarsals II and IV with large ridges along the inner and outer rear edges
+    that extend far up the shaft (putative autapomorphy).
+  - Unique combination of a shoulder joint that faces to the side; first and
+    second bones of the second finger of equal length; a tarsometatarsus fused
+    at the top from the distal tarsals and metatarsals II to IV, with a deeply
+    hollow sole and a prominent, three-part bulge behind its upper end; a
+    hook-like process on distal tarsal IV that points up; and a metatarsal II
+    with a straight shaft.
 appearance:
   features:
     - feathered tail
@@ -68,6 +68,7 @@ species:
         min: 0.7
         max: 0.7
     erected_in: osmólska1981a
+    described_in: funston2018a
 references:
   - id: osmólska1981a
   - id: paul2024a
@@ -78,3 +79,5 @@ references:
     notes: Treats ZPAL MgD-I/98, a specimen Osmólska (1981) referred to the
       species, as the holotype, and says its precise site in the Western Sayr
       is not known.
+  - id: funston2021a
+    notes: Adds characters of the metatarsus, and treats Nomingia as a synonym.
