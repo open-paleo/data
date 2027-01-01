@@ -1,5 +1,22 @@
 # *Emausaurus*
 
+## Which characters of *Emausaurus* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** Five of the ten that Haubold (1990) calls autapomorphies in the abstract. Later papers find three others in related animals, and the size and the osteoderms are not distinctive either. These join the other characters of the formal diagnosis in the combination. Governs `diagnostic_features` on [*Emausaurus*](../../../genera/E/Emausaurus.yml).
+
+**Evidence.**
+- haubold1990a, p. 153: the diagnosis, with none marked; abstract: "Autapomorphies of *Emausaurus ernsti* include moderate body size".
+- butler2008b, p. 9: "can be diagnosed by the possession of a large, triangular plate-like palpebral".
+- norman2004d, p. 337: "In both *Emausaurus* and *Scelidosaurus*" the jugal meets the quadratojugal "using two fingerlike processes".
+
+**Ruled out.**
+- *The palpebral as the only character.* Butler and colleagues (2008) give it in a list of the taxa in their analysis, not as a new diagnosis.
+- *The length of the skull and the tendency to walk on four legs.* Both are in the formal diagnosis, but the abstract leaves them out of the autapomorphies, and the skeleton may not be fully grown.
+
+**Open.** Nothing.
+
 ## Which unit holds the *Emausaurus* holotype?
 
 *2026-08-22*
@@ -20,5 +37,8 @@
 
 ## References
 
+- `haubold1990a`: Haubold, H. (1990). Ein neuer Dinosaurier (Ornithischia, Thyreophora) aus dem unteren Jura des nördlichen Mitteleuropa [A New Dinosaur (Ornithischia, Thyreophora) from the Lower Jurassic of Northern Central Europe]. *Revue de Paléobiologie* 9(1): 149-177.
+- `butler2008b`: Butler, R. J.; Upchurch, P.; Norman, D. B. (2008). The phylogeny of the ornithischian dinosaurs. *Journal of Systematic Palaeontology* 6(1): 1-40. doi:10.1017/S1477201907002271
+- `norman2004d`: Norman, D. B.; Witmer, L. M.; Weishampel, D. B. (2004). Basal Thyreophora. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 335-342. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0018
 - `ansorge2025a`: Ansorge, J.; Franz, M.; Götz, A. E.; Obst, K.; Reich, M.; Ruebsam, W.; Schwark, L. (2025). Stratigraphy and palaeoecology of the Toarcian in NE Germany: organo-detrital and detrital sedimentation in response to the productivity of the planktic ecosystem. *PalZ* 100(2): 259-335. doi:10.1007/s12542-025-00718-z
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.

@@ -1,5 +1,21 @@
 # *Elrhazosaurus*
 
+## Does *Elrhazosaurus* keep its diagnosis?
+
+*2026-12-31*
+
+**Conclusion.** Yes. Galton (2009) gives three characters of the femur as a combination. Poole (2022) rejects all three, as part of the case for calling the species a nomen dubium. Governs `diagnostic_features` on [*Elrhazosaurus*](../../../genera/E/Elrhazosaurus.yml).
+
+**Evidence.**
+- galton2009a, p. 239: "has the following combination of characters".
+- poole2022a, p. 60: "is here considered a *nomen dubium*".
+- fonseca2024a, p. 40: the later analysis keeps the genus, in Dryosauridae.
+
+**Ruled out.**
+- *Dropping the characters.* None of the papers read that keep the genus rejects one.
+
+**Open.** Nothing.
+
 ## Is "niveau des Innocents" the *Elrhazosaurus* locality? (revisited)
 
 *2026-10-13*
@@ -47,7 +63,9 @@
 
 ## References
 
-- `galton1982a`: Galton, P. M.; Taquet, P. (1982). Valdosaurus, a hypsilophodontid dinosaur from the Lower Cretaceous of Europe and Africa. *Geobios* 15(2): 147-159.
 - `galton2009a`: Galton, P. M. (2009). Notes on Neocomian (Lower Cretaceous) ornithopod dinosaurs from England - Hypsilophodon, Valdosaurus, "Camptosaurus", "Iguanodon" - and referred specimens from Romania and elsewhere. *Revue de Paléobiologie, Genève* 28(1): 211-273.
+- `poole2022a`: Poole, K. E. (2022). Phylogeny of iguanodontian dinosaurs and the evolution of quadrupedality. *Palaeontologia Electronica* 25(3): a30. doi:10.26879/702
+- `fonseca2024a`: Fonseca, A. O.; Reid, I. J.; Venner, A.; Duncan, R. J.; Garcia, M. S.; Müller, R. T. (2024). A comprehensive phylogenetic analysis on early ornithischian evolution. *Journal of Systematic Palaeontology* 22: 2346577. doi:10.1080/14772019.2024.2346577
+- `galton1982a`: Galton, P. M.; Taquet, P. (1982). Valdosaurus, a hypsilophodontid dinosaur from the Lower Cretaceous of Europe and Africa. *Geobios* 15(2): 147-159.
 - `sereno1999a`: Sereno, P. C.; Beck, A. L.; Dutheil, D. B.; Larsson, H. C. E.; Lyon, G. H.; Moussa, B.; Sadleir, R. W.; Sidor, C. A.; Varricchio, D. J.; Wilson, G. P.; Wilson, J. A. (1999). Cretaceous Sauropods from the Sahara and the Uneven Rate of Skeletal Evolution Among Dinosaurs. *Science* 286(5443): 1342-1347. doi:10.1126/science.286.5443.1342
 - `taquet1998a`: Taquet, P.; Russell, D. A. (1998). New data on spinosaurid dinosaurs from the early cretaceous of the Sahara. *Comptes Rendus de l'Académie des Sciences - Series IIA - Earth and Planetary Science* 327(5): 347-353. doi:10.1016/s1251-8050(98)80054-2

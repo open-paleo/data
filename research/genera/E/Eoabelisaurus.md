@@ -1,5 +1,20 @@
 # *Eoabelisaurus*
 
+## Which characters of *Eoabelisaurus* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** Four of the five that Pol and Rauhut (2012) call autapomorphies. A later paper finds the fifth, the bulging ambiens process, in *Ceratosaurus* too. Governs `diagnostic_features` on [*Eoabelisaurus*](../../../genera/E/Eoabelisaurus.yml).
+
+**Evidence.**
+- pol2012a, p. 2: "with the following autapomorphies".
+- cerroni2022a, p. 27: "the more cranially projecting and bulging ambiens tubercle present in *Ceratosaurus* and *Eoabelisaurus*".
+
+**Ruled out.**
+- *The pubic foramen as a character that isn't unique.* The same paper (p. 7) has a long foramen in *Skorpiovenator*, without its proportions.
+
+**Open.** Nothing.
+
 ## Where does *Eoabelisaurus* sit within Ceratosauria?
 
 *2026-10-09*
@@ -35,6 +50,7 @@
 ## References
 
 - `pol2012a`: Pol, D.; Rauhut, O. W. M. (2012). A Middle Jurassic abelisaurid from Patagonia and the early diversification of theropod dinosaurs. *Proceedings of the Royal Society B: Biological Sciences* 279(1741): 3170-3175. doi:10.1098/rspb.2012.0660
+- `cerroni2022a`: Cerroni, M. A.; Baiano, M. A.; Canale, J. I.; Agnolín, F. L.; Otero, A.; Novas, F. E. (2022). Appendicular osteology of Skorpiovenator bustingorryi (Theropoda, Abelisauridae) with comments on phylogenetic features of abelisaurids. *Journal of Systematic Palaeontology* 20(1): 1-32. doi:10.1080/14772019.2022.2093661
 - `zaher2020a`: Zaher, H.; Pol, D.; Navarro, B. A.; Delcourt, R.; Carvalho, A. B. (2020). An Early Cretaceous theropod dinosaur from Brazil sheds light on the cranial evolution of the Abelisauridae. *Comptes Rendus Palevol*. doi:10.5852/cr-palevol2020v19a6
 - `pol2024a`: Pol, D.; Baiano, M. A.; Černý, D.; Novas, F. E.; Cerda, I. A.; Pittman, M. (2024). A new abelisaurid dinosaur from the end Cretaceous of Patagonia and evolutionary rates among the Ceratosauria. *Cladistics* 40(3): 307-356. doi:10.1111/cla.12583
 - `farke2013a`: Farke, A. A.; Sertich, J. J. W. (2013). An Abelisauroid Theropod Dinosaur from the Turonian of Madagascar. *PLoS ONE* 8(4): e62047. doi:10.1371/journal.pone.0062047
