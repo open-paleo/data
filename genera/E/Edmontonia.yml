@@ -2,9 +2,6 @@ genus: Edmontonia
 parent: Nodosauridae
 pronunciation:
   phonetic: ed-mon-TOHN-ee-uh
-etymology: Named after the Edmonton Formation (now the Horseshoe Canyon
-  Formation) in Alberta, Canada, where it was first found; Edmonton itself is
-  named after Edmonton in London, England
 diet: herbivore
 locomotion: quadrupedal
 paleoenvironment:
@@ -43,9 +40,8 @@ synonyms:
       Chassternbergia among the synonyms of Edmontonia.
 species:
   - name: Edmontonia longiceps
-    etymology: "From Latin 'longus' meaning 'long' and 'caput' (genitive 'capitis',
-      contracted as '-ceps') meaning 'head', referring to the elongated skull of
-      the type specimen."
+    etymology: Refers to the great length of the skull in proportion to those of
+      other Late Cretaceous armored dinosaurs.
     pronunciation:
       phonetic: LONG-i-seps
     status: valid
@@ -63,14 +59,14 @@ species:
       formation: Horseshoe Canyon
     size:
       weight_kg:
-        min: 350
-        max: 350
+        min: 3500
+        max: 3500
       hip_height_m:
         min: 1.5
         max: 1.5
       length_m:
-        min: 6.6
-        max: 6.6
+        min: 6
+        max: 6
     type_specimen:
       specimen_id: [ NMC 8531 ]
       specimen_type: holotype
@@ -81,10 +77,62 @@ species:
       completeness: partial
     erected_in: sternberg1928a
     described_in: livius2026a
+  - name: Edmontonia rugosidens
+    etymology: Refers to the roughened lower part of the tooth crowns.
+    pronunciation:
+      phonetic: roo-GOH-si-denz
+    status: valid
+    type_species: false
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Campanian
+    location:
+      country: US
+      locality: Sec. 16, T. 37 N., R. 8 W., north side of Milk River, Blackfeet
+        Indian Reservation, Glacier County
+      region: US-MT
+      formation: Two Medicine
+      coordinates:
+        - 48.96459
+        - -112.66441
+    size:
+      weight_kg:
+        min: 3700
+        max: 3700
+      length_m:
+        min: 6
+        max: 6
+    diagnostic_features:
+      - Unique combination of a wide palate, no pterygoid foramen, a gracile
+        synsacrum and large lateral spines.
+    type_specimen:
+      specimen_id: [ USNM 11868 ]
+      specimen_type: holotype
+      institution: USNM
+      material: Complete skull, right lower jaw, fused atlas and axis, three other
+        neck vertebrae, ten back vertebrae, the synsacrum, eleven tail vertebrae,
+        seventeen ribs, chevrons, part of the right ilium, both ischia, the right
+        pubis and fifty osteoderms
+      completeness: partial
+    synonyms:
+      - name: Panoplosaurus rugosidens
+        type: reassigned
+        reason: Combination used by Coombs (1978), who sank Edmontonia into
+          Panoplosaurus.
+      - name: Chassternbergia rugosidens
+        type: reassigned
+        reason: Bakker (1988) made the species the type of the subgenus
+          Chassternbergia, and Olshevsky (1991) raised it to a genus as
+          Chassternbergia rugosidens. Carpenter (1990) rejects the subgenus.
+    erected_as: Palaeoscincus rugosidens
+    erected_in: gilmore1930a
+    described_in: livius2026a
 references:
   - id: sternberg1928a
   - id: paul2024a
-    notes: Source of the mass estimate.
+    notes: Source of the length and mass estimates of both species.
   - id: jones2026a
     notes: Source of the hip height estimate, and the appearance features.
   - id: olshevsky1991a
@@ -92,6 +140,19 @@ references:
   - id: bakker1988a
     notes: Reviewed Late Cretaceous nodosaurids, erecting Denversaurus for Edmontonia-grade material.
   - id: livius2026a
-    notes: Gives the holotype's provenance as 11 km northwest of Morrin, distinct
-      from the South Dakota specimen later referred to this species.
+    notes: Places the E. longiceps holotype 11 km northwest of Morrin, apart from
+      the South Dakota specimen later referred to it. Diagnoses E. rugosidens and
+      examines its holotype skull by CT.
   - id: vickaryous2004a
+  - id: gilmore1930a
+    notes: Original description as Palaeoscincus rugosidens on USNM 11868, from
+      the Two Medicine Formation of Montana.
+  - id: carpenter1990a
+    notes: Keeps E. rugosidens as a species of Edmontonia, separates it from E.
+      longiceps by the palate, synsacrum and lateral spines, and rejects the
+      subgenus Chassternbergia.
+  - id: burns2015b
+    notes: Prints the estimated UTM position of the holotype site, the source of
+      its coordinates.
+  - id: coombs1978a
+    notes: Lists the species as Panoplosaurus rugosidens.
