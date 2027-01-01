@@ -2,19 +2,22 @@
 
 ## Which diagnosis does *Dromiceiomimus* carry?
 
-*2026-12-31*
+*2027-01-01*
 
-**Conclusion.** The one by Russell (1972), the latest in the papers read. It marks none of its characters as unique, so they form one combination. Governs `diagnostic_features` on [*Dromiceiomimus*](../../../genera/D/Dromiceiomimus.yml).
+**Conclusion.** The one by Russell (1972), without the long metatarsus. Macdonald and Currie (2019) keep the genus and test the proportions of the legs, and only the metatarsus fails. None of the characters is marked as unique, so they form one combination. Governs `diagnostic_features` on [*Dromiceiomimus*](../../../genera/D/Dromiceiomimus.yml).
 
 **Evidence.**
 - russell1972a, p. 388: "Antilium, tibia, metatarsus, and digit 3 of pes longer relative to femur than in *Ornithomimus* and *Struthiomimus*".
+- macdonald2019a, p. 22: "the metatarsal III-femur ratio (Table 6) does not seem to be diagnostic".
+- macdonald2019a, p. 25: "The tibia/femur ratio, while not highly diagnostic, does distinguish" the genus from *Gallimimus*, *Ornithomimus* and *Struthiomimus*.
 
 **Ruled out.**
-- *Dropping the proportions.* Makovicky and colleagues (2004, p. 147) find that more specimens "revealed no statistical support" for the diagnosis. That is their case for sinking the genus into *Ornithomimus*.
+- *Dropping the other proportions.* Makovicky and colleagues (2004, p. 147) find that more specimens "revealed no statistical support" for the diagnosis. That is their case for sinking the genus into *Ornithomimus*. Macdonald and Currie had too few specimens to test the rest.
+- *The differences of the skull, shoulder and hand in Macdonald and Currie (p. 34).* They come from one referred specimen, and the paper writes only that they "could be significant".
 - *The third metatarsal of the holotype.* Russell (p. 389) takes its form as "an individual abnormality".
 - *The two statements about the hand.* Russell calls it incompletely known and compares it with *Struthiomimus* and *Ornithomimus* only.
 
-**Open.** Macdonald and Currie (2019), who study the validity of the genus, was not read and may replace the diagnosis.
+**Open.** Whether the genus is distinct. Macdonald and Currie note that the lengths of its metacarpals match *Ornithomimus*.
 
 ## How is the type species's epithet spelled, and who is its authority?
 
@@ -52,6 +55,7 @@
 ## References
 
 - `russell1972a`: Russell, D. A. (1972). Ostrich Dinosaurs from the Late Cretaceous of Western Canada. *Canadian Journal of Earth Sciences* 9(4): 375-402. doi:10.1139/e72-031
+- `macdonald2019a`: Macdonald, I.; Currie, P. J. (2019). Description of a partial Dromiceiomimus (Dinosauria: Theropoda) skeleton with comments on the validity of the genus. *Canadian Journal of Earth Sciences* 56(2): 129-157. doi:10.1139/cjes-2018-0162
 - `parks1926a`: Parks, W. A. (1926). Struthiomimus brevetertius — A new species of dinosaur from the Edmonton Formation of Alberta. *Transactions of the Royal Society of Canada, series 3* 20(4): 65-70.
 - `kobayashi2003b`: Kobayashi, Y.; Lü, J. (2003). A new ornithomimid dinosaur with gregarious habits from the Late Cretaceous of China. *Acta Palaeontologica Polonica* 48(2): 235-259. doi:10.5281/zenodo.13315375
 - `serrano-brañas2016a`: Serrano-Brañas, C. I.; Torres-Rodríguez, E.; Reyes-Luna, P. C.; González-Ramírez, I.; González-León, C. (2016). A new ornithomimid dinosaur from the Upper Cretaceous Packard Shale formation (Cabullona Group) Sonora, México. *Cretaceous Research* 58: 49-62. doi:10.1016/j.cretres.2015.08.013
@@ -60,4 +64,3 @@
 ## Other references
 
 - `makovicky2004a`: Makovicky, P. J.; Kobayashi, Y.; Currie, P. J. (2004). Ornithomimosauria. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 137-150. University of California Press, Berkeley. doi:10.1525/california/9780520242098.003.0008
-- `macdonald2019a`: Macdonald, I.; Currie, P. J. (2019). Description of a partial Dromiceiomimus (Dinosauria: Theropoda) skeleton with comments on the validity of the genus. *Canadian Journal of Earth Sciences* 56(2): 129-157. doi:10.1139/cjes-2018-0162

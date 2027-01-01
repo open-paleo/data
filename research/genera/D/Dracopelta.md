@@ -2,19 +2,19 @@
 
 ## Which diagnosis does *Dracopelta* carry?
 
-*2026-12-31*
+*2027-01-01*
 
-**Conclusion.** The one in Galton (1983), the latest in the papers read. It repeats the five kinds of armor of the original diagnosis and adds the form of the plates along the side. It marks none as unique, so they form one combination. Governs `diagnostic_features` and `described_in: galton1983c` on [*Dracopelta*](../../../genera/D/Dracopelta.yml).
+**Conclusion.** The one by Russo and Mateus (2023), with nine autapomorphies. It is printed in a conference abstract, without a full description, but it is the latest diagnosis, and the only one that uses the second skeleton. Governs `diagnostic_features` and `described_in: russo2023a` on [*Dracopelta*](../../../genera/D/Dracopelta.yml).
 
 **Evidence.**
-- galton1983c, p. 17: "Dermal armor of the thoracic region consists of", followed by the five kinds. The plates along the side have "a sinusoidal proximal surface and a circular outline laterally".
-- galton1980b, p. 452: the original diagnosis, without those two features.
-- galton1980b, p. 454: the paired round scutes "are similar to those of *Hoplitosaurus*".
+- russo2023a, p. 222: "we rediagnose *D. zbyszewskii* based on a unique combination of characters, including nine autapomorphies".
+- russo2023a, p. 222, on the second skeleton: it "shares at least six unique characters with the holotype".
 
 **Ruled out.**
-- *A nomen dubium without a diagnosis.* Carpenter (2001, p. 458) lists it among names that can't be diagnosed, without discussing a character. Russo and Mateus (2021) and the other papers read keep it.
+- *The diagnosis of Galton (1983).* It lists five kinds of armor and marks none as unique. The later one describes the armor differently.
+- *A nomen dubium without a diagnosis.* Carpenter (2001, p. 458) lists it among names that can't be diagnosed, without discussing a character. Russo and Mateus and the other papers read keep it.
 
-**Open.** Pereda Suberbiola and colleagues (2005) and Russo and Mateus (2023) were not read. Either may revise the diagnosis.
+**Open.** Whether the full description keeps all nine characters. Pereda Suberbiola and colleagues (2005), on the foot of the holotype, was not read.
 
 ## Which number identifies the Dracopelta holotype?
 
@@ -84,7 +84,7 @@
 
 ## References
 
-- `galton1983c`: Galton, P. M. (1983). Armoured dinosaurs (Ornithischia: Ankylosauria) from the Middle and Upper Jurassic of Europe. *Palaeontographica Abteilung A* 182: 1-25.
+- `russo2023a`: Russo, J.; Mateus, O. (2023). Review of Dracopelta zbyszewskii, an ankylosaur from the Upper Jurassic of Portugal. *The Anatomical Record* 306(Supplement 1): 221-223.
 - `galton1980b`: Galton, P. M. (1980). Partial skeleton of Dracopelta zbyszewskii N. Gen. And N. SP., an ankylosaurian dinosaur from the Upper Jurassic of Portugal. *Geobios* 13(3): 451-457. doi:10.1016/s0016-6995(80)80081-7
 - `russo2021a`: Russo, J.; Mateus, O. (2021). History of the discovery of the ankylosaur Dracopelta zbyszewskii (Upper Jurassic), with new data about the type specimen and its locality. *Comunicações Geológicas* 108(1): 27-34.
 - `jones2026a`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Ornithischians. Princeton University Press.
@@ -96,4 +96,4 @@
 
 - `carpenter2001d`: Carpenter, K. (2001). Phylogenetic analysis of the Ankylosauria. In *The Armored Dinosaurs*, pp. 455-483. Indiana University Press, Bloomington.
 - `pereda-suberbiola2005a`: Pereda Suberbiola, X.; Dantas, P.; Galton, P. M.; Sanz, J. L. (2005). Autopodium of the holotype of Dracopelta zbyszewskii (Dinosauria, Ankylosauria) and its type horizon and locality (Upper Jurassic: Tithonian, western Portugal). *Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen* 235(2): 175-196. doi:10.1127/njgpa/235/2005/175
-- `russo2023a`: Russo, J.; Mateus, O. (2023). Review of Dracopelta zbyszewskii, an ankylosaur from the Upper Jurassic of Portugal. *The Anatomical Record* 306(Supplement 1): 221-223.
+- `galton1983c`: Galton, P. M. (1983). Armoured dinosaurs (Ornithischia: Ankylosauria) from the Middle and Upper Jurassic of Europe. *Palaeontographica Abteilung A* 182: 1-25.

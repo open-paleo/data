@@ -2,21 +2,23 @@
 
 ## Which characters diagnose *Deinocheirus*?
 
-*2026-12-31*
+*2027-01-01*
 
-**Conclusion.** The three that Lee and colleagues (2014) call unique in their description of two nearly complete skeletons. No formal diagnosis was used. The latest one, by Norman (1990), rests on the forelimbs alone, and later papers contradict most of it. Governs `diagnostic_features` and `described_in: lee2014a` on [*Deinocheirus*](../../../genera/D/Deinocheirus.yml).
+**Conclusion.** Those of the emended diagnosis in the supplement of Lee and colleagues (2014), with 41 characters. It calls all of them autapomorphies, but the paper and its supplement report several in other animals, so the word alone doesn't decide. Five stand as autapomorphies: two that the paper calls unknown in any other dinosaur or theropod, and three that are set against all other ornithomimosaurs and are reported in no other animal in the papers read. A sixth, the V-shaped laminae of the sacrum, is called unique in the paper itself. The others form the combination, except the fused scapulocoracoid, which ornithomimosaurs share as a group. Governs `diagnostic_features` and `described_in: lee2014a` on [*Deinocheirus*](../../../genera/D/Deinocheirus.yml).
 
 **Evidence.**
+- lee2014a, supplement, p. 2: "characterized by the following autapomorphies".
 - lee2014a, p. 258, on the sacral vertebrae: the two laminae "form a unique V-shape in lateral view".
 - lee2014a, p. 259, on the femoral head: "has never been reported, to our knowledge, in any other dinosaur".
 - lee2014a, p. 259, on the claws of the foot: "a unique shape that has never been reported, to our knowledge, in any other theropod dinosaur".
-- kobayashi2006a, p. 203: the crest of the humerus is weak and the scapula is long in other ornithomimosaurs too.
+- lee2014a, p. 257, on the cheek: "Similar to *Gallimimus*, the jugal and quadratojugal form an extensive posteroventral lobe".
+- kobayashi2006a, p. 203: the fused scapulocoracoid is a shared character of ornithomimosaurs.
 
 **Ruled out.**
-- *The five characters of Norman (1990).* They include a robust deltopectoral crest, which Makovicky and colleagues (2004) find reduced, and claw tubercles that Lee and colleagues use for the whole family.
-- *The furcula and the pygostyle.* Lee and colleagues (p. 260) find them new for ornithomimosaurs, but known in many other theropods.
+- *All 41 as autapomorphies.* Lee and colleagues (p. 260) find the furcula and the pygostyle in many other theropods, and the supplement (p. 15) finds the ankle unfused in the smaller skeleton.
+- *The diagnosis of Norman (1990).* It rests on the forelimbs alone, and later papers contradict most of it.
 
-**Open.** The Supplementary Information of Lee and colleagues (2014) was not read and may hold a diagnosis.
+**Open.** Whether the characters of the combination that no later paper compares, such as those of the palatine and the ilium, are unique.
 
 ## Who named *Deinocheirus mirificus*?
 

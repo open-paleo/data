@@ -2,7 +2,7 @@
 
 ## Which characters of *Einiosaurus* are unique to it?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** One, the long-based horn on the nose that curves forward. Sampson (1995) marks none of the three characters in the diagnosis. Ryan and Russell (2005) call the horn an autapomorphy. Governs `diagnostic_features` on [*Einiosaurus*](../../../genera/E/Einiosaurus.yml).
 
@@ -11,10 +11,10 @@
 - ryan2005a, p. 1383: "a strongly procurved nasal horn core".
 
 **Ruled out.**
-- *The horn as a character that isn't unique.* Sampson (p. 747) finds forward-curved horns in *Centrosaurus* too, but none as flattened or as strongly curved.
+- *The horn as a character that isn't unique.* Sampson (p. 747) finds forward-curved horns in *Centrosaurus* too, but none as flattened or as strongly curved. Wilson and Scannella (2021, p. 810) agree that it curves less there.
 - *Curved spikes on the parietal.* The diagnosis calls them curved, but the description (p. 753) has them "straight or curve slightly laterally".
 
-**Open.** Wilson and Scannella (2021), who compare young skulls from the same beds, was not read and bears on both horns.
+**Open.** Nothing.
 
 ## References
 

@@ -2,7 +2,7 @@
 
 ## Which characters of *Dreadnoughtus* are unique to it?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** Seven of the eight that Lacovara and colleagues (2014) call autapomorphies. The paddle-shaped chevrons are unique only among titanosaurs, so that entry is marked as not unique. Governs `diagnostic_features` on [*Dreadnoughtus*](../../../genera/D/Dreadnoughtus.yml).
 
@@ -10,12 +10,13 @@
 - lacovara2014a, p. 3: "diagnosed by the following autapomorphies (* = character observable in both known specimens)". The asterisk doesn't mark uniqueness.
 - lacovara2014a, p. 5: the chevrons are unique "Among titanosaurs".
 - gillette1991a, p. 418: *Diplodocus hallorum* has paddle-shaped chevrons.
+- ullmann2016a, abstract: the holotype "exhibits three appendicular autapomorphies", the ridge of the scapula and the two characters of the radius.
 
 **Ruled out.**
 - *The keel as a character that isn't unique.* The paper (p. 5) finds one in *Bonatitan*, but on a caudal vertebra farther back.
 - *The process of the middle caudal spines as a character that isn't unique.* González Riga and colleagues (2018, p. 17) find that of *Epachthosaurus* to be blunt, and that of *Dreadnoughtus* "sharply pointed".
 
-**Open.** Ullmann and Lacovara (2016), on the limbs, and Voegele and colleagues (2017), on the dorsal vertebrae, were not read. Either may change the diagnosis.
+**Open.** Nothing. Voegele and colleagues (2017), on the dorsal vertebrae, add no character.
 
 ## Is the *Dreadnoughtus* holotype from Cerro Fortaleza or from the Cerro Los Hornos site?
 
@@ -66,6 +67,7 @@
 
 - `lacovara2014a`: Lacovara, K. J.; Lamanna, M. C.; Ibiricu, L. M.; Poole, J. C.; Schroeter, E. R.; Ullmann, P. V.; Voegele, K. K.; Boles, Z. M.; Carter, A. M.; Fowler, E. K.; Egerton, V. M.; Moyer, A. E.; Coughenour, C. L.; Schein, J. P.; Harris, J. D.; Martínez, R. D.; Novas, F. E. (2014). A Gigantic, Exceptionally Complete Titanosaurian Sauropod Dinosaur from Southern Patagonia, Argentina. *Scientific Reports* 4(1). doi:10.1038/srep06196
 - `gillette1991a`: Gillette, D. D. (1991). Seismosaurus halli, gen. et sp. nov., a new sauropod dinosaur from the Morrison Formation (Upper Jurassic/Lower Cretaceous) of New Mexico, USA. *Journal of Vertebrate Paleontology* 11(4): 417-433. doi:10.1080/02724634.1991.10011413
+- `ullmann2016a`: Ullmann, P. V.; Lacovara, K. J. (2016). Appendicular osteology of Dreadnoughtus schrani, a giant titanosaurian (Sauropoda, Titanosauria) from the Upper Cretaceous of Patagonia, Argentina. *Journal of Vertebrate Paleontology* 36(6): e1225303. doi:10.1080/02724634.2016.1225303
 - `novas2019a`: Novas, F.; Agnolin, F.; Rozadilla, S.; Aranciaga Rolando, A.; Brissón Egli, F.; Motta, M.; Cerroni, M.; Ezcurra, M.; Martinelli, A.; D´Angelo, J.; Álvarez-Herrera, G.; Gentil, A.; Bogan, S.; Chimento, N.; García Marsà, J. A.; Lo Coco, G.; Miquel, S.; Brito, F.; Vera, E.; Loinaze, V.; Fernandez, M.; Salgado, L. (2019). Paleontological discoveries in the Chorrillo Formation (upper Campanian-lower Maastrichtian, Upper Cretaceous), Santa Cruz Province, Patagonia, Argentina. *Revista del Museo Argentino de Ciencias Naturales* 21: 217-293. doi:10.22179/revmacn.21.655
 - `egerton2013a`: Egerton, V. M.; Novas, F. E.; Dodson, P.; Lacovara, K. (2013). The first record of a neonatal ornithopod dinosaur from Gondwana. *Gondwana Research* 23(1): 268-271. doi:10.1016/j.gr.2012.08.010
 - `sickmann2018a`: Sickmann, Z. T.; Schwartz, T. M.; Graham, S. A. (2018). Refining stratigraphy and tectonic history using detrital zircon maximum depositional age: an example from the Cerro Fortaleza Formation, Austral Basin, southern Patagonia. *Basin Research* 30(4): 708-729. doi:10.1111/bre.12272
@@ -75,5 +77,4 @@
 ## Other references
 
 - `gonzálezriga2018a`: González Riga, B. J.; Mannion, P. D.; Poropat, S. F.; Ortiz David, L. D.; Coria, J. P. (2018). Osteology of the Late Cretaceous Argentinean sauropod dinosaur Mendozasaurus neguyelap: implications for basal titanosaur relationships. *Zoological Journal of the Linnean Society* 184(1): 136-181. doi:10.1093/zoolinnean/zlx103
-- `ullmann2016a`: Ullmann, P. V.; Lacovara, K. J. (2016). Appendicular osteology of Dreadnoughtus schrani, a giant titanosaurian (Sauropoda, Titanosauria) from the Upper Cretaceous of Patagonia, Argentina. *Journal of Vertebrate Paleontology* 36(6): e1225303. doi:10.1080/02724634.2016.1225303
 - `voegele2017a`: Voegele, K. K.; Lamanna, M. C.; Lacovara, K. J. (2017). Osteology of the dorsal vertebrae of the giant titanosaurian sauropod dinosaur Dreadnoughtus schrani from the Late Cretaceous of Argentina. *Acta Palaeontologica Polonica* 62: 667-681. doi:10.4202/app.00391.2017

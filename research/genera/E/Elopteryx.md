@@ -2,7 +2,7 @@
 
 ## Which characters set *Elopteryx* apart?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** The four details of the upper femur by which Csiki-Sava and colleagues (2016) refer another femur to *E. nopcsai*. None of the papers read prints a formal diagnosis, so they stand as one combination. Governs `diagnostic_features` on [*Elopteryx*](../../../genera/E/Elopteryx.yml).
 
@@ -14,8 +14,9 @@
 **Ruled out.**
 - *The features in Andrews (1913).* The paper describes the femur without stating which features distinguish it. It compares them with those of the cormorant.
 - *The three characters in Csiki and Grigorescu (1998).* The paper (pp. 96-97) lists each as shared with other theropods, and uses the name only informally.
+- *The two main characters in Le Loeuff and colleagues (1992).* These are a prominent posterior trochanter and the fusion of the lesser and greater trochanters. The paper gives them in passing, compares the first with *Deinonychus*, and includes the tibiotarsi that are now *Heptasteornis* and *Bradycneme*.
 
-**Open.** Kessler and colleagues (2005), who revisit the animal, and Le Loeuff and colleagues (1992) were not read. Either may print a diagnosis.
+**Open.** Nothing. Kessler and colleagues (2005) print no diagnosis either.
 
 ## References
 

@@ -2,16 +2,18 @@
 
 ## Are both characters of *Dynamoterror* firm?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** Only the first. McDonald and colleagues (2018) call both autapomorphies, but ask that the second, the joint surface for the postorbital, be treated as provisional. Governs `diagnostic_features` on [*Dynamoterror*](../../../genera/D/Dynamoterror.yml).
 
 **Evidence.**
 - mcdonald2018b, p. 4: "The second autapomorphy should be treated as provisional, given the ontogenetic variation observed in this region".
 
-**Ruled out.** Nothing.
+**Ruled out.**
+- *Dropping both characters.* Yun (2020, pp. 260-261) finds the first in a skull then placed in *Daspletosaurus* and the second in *Teratophoneus*. That is the case for calling the name a nomen dubium, and no paper that keeps the genus rejects either.
+- *Marking the genus as disputed.* No later author has adopted the reassessment, and several papers since keep the genus in their analyses.
 
-**Open.** Yun (2020), who reassesses the validity of the genus, was not read.
+**Open.** Whether the frontal of *Teratophoneus* has the groove of the second character. McDonald and colleagues and Yun describe the same bone differently.
 
 ## References
 

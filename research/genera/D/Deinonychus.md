@@ -2,7 +2,7 @@
 
 ## Which diagnosis does *Deinonychus* carry?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** The revised diagnosis of Turner and colleagues (2012). The two characters with an asterisk are autapomorphies and the others form the combination, except the count of 15 maxillary teeth. Later scans show 13. Governs `diagnostic_features` and `described_in: turner2012a` on [*Deinonychus*](../../../genera/D/Deinonychus.yml).
 
@@ -15,7 +15,7 @@
 - *The size of the serrations as an autapomorphy.* The discussion calls it one, but the diagnosis has no asterisk there. Currie and Evans (2019) find the same range in four other dromaeosaurids.
 - *The reduced prefrontal as a character that isn't unique.* Later papers report a separate prefrontal in *Sinornithosaurus* and others, but don't describe its size.
 
-**Open.** Parsons and Parsons (2015), on changes with growth, was not read.
+**Open.** Nothing. Parsons and Parsons (2015), on a young animal, bear on none of the characters.
 
 ## Is the *Deinonychus antirrhopus* holotype YPM 5205 alone?
 

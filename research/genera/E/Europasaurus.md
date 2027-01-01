@@ -1,22 +1,25 @@
 # *Europasaurus*
 
-## Which diagnosis does *Europasaurus* carry?
+## Which characters of *Europasaurus* are unique to it?
 
-*2026-12-31*
+*2027-01-01*
 
-**Conclusion.** The emended one by Carballido and Sander (2013), with seven characters, as one combination. The text calls two of them autapomorphies, those of the cervical laminae, but both are found in other sauropods. Governs `diagnostic_features` and `described_in: carballido2013a` on [*Europasaurus*](../../../genera/E/Europasaurus.yml).
+**Conclusion.** Three of the twelve in the emended diagnosis by Carballido and colleagues (2020), one of the pubis and two of the astragalus. That diagnosis repeats the nine characters of Marpmann and colleagues (2015) and adds three. The two papers call ten of the twelve autapomorphic, but seven of those are reported in other sauropods, some of them by the same papers, so they join the combination. Governs `diagnostic_features` and `described_in: carballido2020a` on [*Europasaurus*](../../../genera/E/Europasaurus.yml).
 
 **Evidence.**
-- carballido2013a, p. 339: "diagnosed on the basis of the following characters, based on the holotype and referred specimens".
-- natarajan2026a, p. 18, on the prespinal and postspinal laminae: "this character cannot be considered an autapomorphy of *Europasaurus*".
-- wilson2009a, p. 214, on *Euhelopus*: the anterior centrodiapophyseal lamina "is generally poorly developed or absent in the cervical vertebrae".
+- carballido2020a, p. 4: "identical to that proposed by Marpmann et al. (2015) except for the addition of three autapomorphic characters".
+- carballido2020a, p. 18, on the pubis: "we interpret the presence of this plate-shaped bridge between the ischial peduncle and the pubic symphysis as an autapomorphy of Europasaurus".
+- marpmann2015a, p. 16, on the opening behind the parietals: "convergently acquired in Spinophorosaurus and, amongst neosauropods, in dicraeosaurids".
 - moore2018a, p. 54, on the rim of the orbit: "not unique to Europasaurus".
+- natarajan2026a, p. 18, on the prespinal and postspinal laminae: "this character cannot be considered an autapomorphy of *Europasaurus*".
 
 **Ruled out.**
-- *The notch in the cervical centra.* Carballido and Sander (p. 339) remove it, since *Giraffatitan* and *Euhelopus* have it too.
-- *The nasal process of the premaxilla.* Sander and colleagues (2006) give it, but the emended diagnosis leaves it out.
+- *The jugal in the lower edge of the skull as an autapomorphy.* Marpmann and colleagues (pp. 11, 35) take it as a return to the primitive form, which they report in *Shunosaurus* and in embryos of titanosaurs.
+- *The acromion as an autapomorphy.* Carballido and colleagues (p. 5) confirm it as one, and in the same paragraph find it similarly developed in *Haplocanthosaurus*, *Patagotitan* and *Ruyangosaurus*.
+- *The autapomorphies in the supplement of Sander and colleagues (2006).* They come from the phylogenetic analysis.
+- *The denticles on the replacement teeth.* Régent and colleagues (2024) call them characteristic, but give no diagnosis, and find faint ones in *Giraffatitan*.
 
-**Open.** Two later papers were not read. Marpmann and colleagues (2015), on the skull, print a diagnosis of their own, as Moore and colleagues (2018, p. 54) report. Carballido and colleagues (2020) describe the limbs.
+**Open.** Nothing.
 
 ## Does the Kitadani precedent bring Zuo and colleagues' Langenberg position into the record?
 
@@ -80,16 +83,16 @@
 
 ## References
 
-- `carballido2013a`: Carballido, J. L.; Sander, M. P. (2013). Postcranial axial skeleton of Europasaurus holgeri (Dinosauria, Sauropoda) from the Upper Jurassic of Germany: implications for sauropod ontogeny and phylogenetic relationships of basal Macronaria. *Journal of Systematic Palaeontology* 12(3): 335-387. doi:10.1080/14772019.2013.764935
-- `natarajan2026a`: Natarajan, A.; Bhosale, S.; Rakshit, N.; Dasgupta, S. (2026). A new diminutive Jurassic neosauropod from the Kaladongar Formation (Khadir Uplift) of the Kachchh Basin, western India. *Journal of Vertebrate Paleontology*: e2677749. doi:10.1080/02724634.2026.2677749
-- `wilson2009a`: Wilson, J. A.; Upchurch, P. (2009). Redescription and reassessment of the phylogenetic affinities of Euhelopus zdanskyi (Dinosauria: Sauropoda) from the Early Cretaceous of China. *Journal of Systematic Palaeontology* 7(2): 199-239. doi:10.1017/S1477201908002691
+- `carballido2020a`: Carballido, J. L.; Scheil, M.; Knötschke, N.; Sander, P. M. (2020). The appendicular skeleton of the dwarf macronarian sauropod Europasaurus holgeri from the Late Jurassic of Germany and a re-evaluation of its systematic affinities. *Journal of Systematic Palaeontology* 18(9): 739-781. doi:10.1080/14772019.2019.1683770
+- `marpmann2015a`: Marpmann, J. S.; Carballido, J. L.; Sander, P. M.; Knötschke, N. (2015). Cranial anatomy of the Late Jurassic dwarf sauropod Europasaurus holgeri (Dinosauria, Camarasauromorpha): ontogenetic changes and size dimorphism. *Journal of Systematic Palaeontology* 13(3): 221-263. doi:10.1080/14772019.2013.875074
 - `moore2018a`: Moore, A. J.; Mo, J.; Clark, J. M.; Xu, X. (2018). Cranial anatomy of Bellusaurus sui (Dinosauria: Eusauropoda) from the Middle-Late Jurassic Shishugou Formation of northwest China and a review of sauropod cranial ontogeny. *PeerJ* 6. doi:10.7717/peerj.4881
+- `natarajan2026a`: Natarajan, A.; Bhosale, S.; Rakshit, N.; Dasgupta, S. (2026). A new diminutive Jurassic neosauropod from the Kaladongar Formation (Khadir Uplift) of the Kachchh Basin, western India. *Journal of Vertebrate Paleontology*: e2677749. doi:10.1080/02724634.2026.2677749
 - `zuo2017a`: Zuo, F.; Heimhofer, U.; Huck, S.; Luppold, F. W.; Wings, O.; Erbacher, J. (2017). Sedimentology and depositional sequences of a Kimmeridgian carbonate ramp system, Lower Saxony Basin, Northern Germany. *Facies* 64(1). doi:10.1007/s10347-017-0513-0
 - `evers2020a`: Evers, S. W.; Wings, O. (2020). Late Jurassic theropod dinosaur bones from the Langenberg Quarry (Lower Saxony, Germany) provide evidence for several theropod lineages in the central European archipelago. *PeerJ* 8: e8437. doi:10.7717/peerj.8437
 - `sander2006a`: Sander, P. M.; Mateus, O.; Laven, T.; Knötschke, N. (2006). Bone histology indicates insular dwarfism in a new Late Jurassic sauropod dinosaur. *Nature* 441: 739-741. doi:10.1038/nature04633
+- `carballido2013a`: Carballido, J. L.; Sander, M. P. (2013). Postcranial axial skeleton of Europasaurus holgeri (Dinosauria, Sauropoda) from the Upper Jurassic of Germany: implications for sauropod ontogeny and phylogenetic relationships of basal Macronaria. *Journal of Systematic Palaeontology* 12(3): 335-387. doi:10.1080/14772019.2013.764935
 - `jones2026b`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Sauropods. Princeton University Press.
 
 ## Other references
 
-- `marpmann2015a`: Marpmann, J. S.; Carballido, J. L.; Sander, P. M.; Knötschke, N. (2015). Cranial anatomy of the Late Jurassic dwarf sauropod Europasaurus holgeri (Dinosauria, Camarasauromorpha): ontogenetic changes and size dimorphism. *Journal of Systematic Palaeontology* 13(3): 221-263. doi:10.1080/14772019.2013.875074
-- `carballido2020a`: Carballido, J. L.; Scheil, M.; Knötschke, N.; Sander, P. M. (2020). The appendicular skeleton of the dwarf macronarian sauropod Europasaurus holgeri from the Late Jurassic of Germany and a re-evaluation of its systematic affinities. *Journal of Systematic Palaeontology* 18(9): 739-781. doi:10.1080/14772019.2019.1683770
+- `régent2024a`: Régent, V.; Wiersma-Weyand, K.; Wings, O.; Knötschke, N.; Sander, P. M. (2024). The dentition of the Late Jurassic dwarf sauropod Europasaurus holgeri from northern Germany: ontogeny, function, and implications for a rhamphotheca-like structure in Sauropoda. *PeerJ* 12: e17764. doi:10.7717/peerj.17764

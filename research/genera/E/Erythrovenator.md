@@ -2,7 +2,7 @@
 
 ## Which characters does the diagnosis of *Erythrovenator* hold?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** Three, all on the femur. Müller (2021) gives the lack of a raised dorsolateral trochanter as a possible autapomorphy among Triassic dinosaurs. The other two each set the animal apart from a different group, so they form the combination. Governs `diagnostic_features` on [*Erythrovenator*](../../../genera/E/Erythrovenator.yml).
 
@@ -13,7 +13,7 @@
 **Ruled out.**
 - *The cleft and the plate-like inner part of the anterior trochanter.* The diagnosis doesn't list them.
 
-**Open.** Whether the missing trochanter depends on age. Müller (2022), on how such scars change with growth, was not read.
+**Open.** Whether the missing trochanter depends on age. Müller (2022, p. 2) uses a trochanter that doesn't project inward as one sign of a young animal, but doesn't mention *Erythrovenator*.
 
 ## Does *Erythrovenator* take a formation?
 

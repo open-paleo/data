@@ -2,7 +2,7 @@
 
 ## Which characters diagnose *Elaphrosaurus*?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** Those of the emended diagnosis by Rauhut and Carrano (2016), which gives six as unique among theropods, one more as a possible apomorphy and 17 as a combination. Two of the six, the narrow zygapophyses and the missing epipophyses, are reported in other animals, so they join the combination. Governs `diagnostic_features` and `described_in: rauhut2016b` on [*Elaphrosaurus*](../../../genera/E/Elaphrosaurus.yml).
 
@@ -14,8 +14,9 @@
 **Ruled out.**
 - *The teeth.* Janensch (1920) referred teeth from the same beds to the species. Rauhut and Carrano don't accept them.
 - *The ascending process of the astragalus as a firm autapomorphy.* The paper makes it depend on whether the bone is correctly identified.
+- *The laminae of the cervical centra as a character that isn't unique.* Poropat and colleagues (2020, p. 288) find ridges in the same place in three other neck vertebrae, and call those of their own specimen weak. Rauhut and Carrano call the laminae of *Elaphrosaurus* pronounced.
 
-**Open.** Whether the epipophyses are absent or very small. Poropat and colleagues (2020), who describe a similar vertebra from Australia, was not read.
+**Open.** Whether the epipophyses are absent or very small.
 
 ## References
 

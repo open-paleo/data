@@ -2,7 +2,7 @@
 
 ## Which diagnosis does *Dryptosaurus* carry?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** The one by Sancarlo and Paul (2026), with eight items. The straight femur has an asterisk and stands alone, and the others form the combination. One further character that Carr (2023) lists is added. Governs `diagnostic_features` on [*Dryptosaurus*](../../../genera/D/Dryptosaurus.yml).
 
@@ -12,8 +12,9 @@
 
 **Ruled out.**
 - *The characters of Cope (1866).* They are a long description, not a diagnosis.
+- *The six autapomorphies of Brusatte and colleagues (2011, p. 5).* The later diagnosis keeps only the short arm with the large hand, and not as unique. No paper rejects the other five by name: the widened tubercle of the ischium, the fossa of the femur, the ridge of the fibula, the lip of the astragalus and the flat upper shaft of metatarsal IV.
 
-**Open.** Brusatte and colleagues (2011), who describe the holotype again, was not read and may have a diagnosis with other characters.
+**Open.** Two papers by Brownstein (2017, 2021), on foot bones of related animals, were not read.
 
 ## Which formation is the *Dryptosaurus* holotype from?
 
@@ -43,3 +44,5 @@
 ## Other references
 
 - `brusatte2011a`: Brusatte, S. L.; Benson, R. B. J.; Norell, M. A. (2011). The anatomy of Dryptosaurus aquilunguis (Dinosauria: Theropoda) and a review of its tyrannosauroid affinities. *American Museum Novitates*: 1-53. doi:10.1206/3717.2
+- `brownstein2017b`: Brownstein, C. D. (2017). A tyrannosauroid metatarsus from the Merchantville formation of Delaware increases the diversity of non-tyrannosaurid tyrannosauroids on Appalachia. *PeerJ* 5: e4123. doi:10.7717/peerj.4123
+- `brownstein2021a`: Brownstein, C. D. (2021). Dinosaurs from the Santonian-Campanian Atlantic coastline substantiate phylogenetic signatures of vicariance in Cretaceous North America. *Royal Society Open Science* 8(8): 210127. doi:10.1098/rsos.210127

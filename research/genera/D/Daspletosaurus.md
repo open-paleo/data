@@ -1,5 +1,30 @@
 # *Daspletosaurus*
 
+## Which diagnoses do *Daspletosaurus* and its species carry?
+
+*2027-01-01*
+
+**Conclusion.** The latest at each rank. The genus, *D. torosus* and *D. wilsoni* follow Scherer (2025), and *D. horneri* follows Coppock and colleagues (2025). Scherer's characters come from the phylogenetic analysis, so none of them is taken as an autapomorphy. The exception is the second horn of the lacrimal, which the paper left out of the analysis and calls diagnostic by comparison. Two characters of *D. horneri* stand as autapomorphies, since no paper read finds the same condition in another tyrannosaurid. Governs `diagnostic_features` on the genus and all three species, and `described_in` on the species, of [*Daspletosaurus*](../../../genera/D/Daspletosaurus.yml).
+
+**Evidence.**
+- scherer2025a, p. 3, on the genus: "by the presence of the following characters as recovered by the cladistic analyses"; on the second horn: "the only known tyrannosaurine to possess this feature and so it can be considered diagnostic for the genus".
+- coppock2025a, p. 1971, on *D. horneri*: "diagnosed by the following autapomorphies identified by Carr et al."
+- warshaw2024a, p. 5: *D. wilsoni* "can be distinguished from other *Daspletosaurus* by a unique combination of plesiomorphic and derived characteristics".
+- carr2017a, supplement, pp. 14-15: nine of the eleven characters of *D. horneri* are compared with other tyrannosauroids that have them, may have them or vary. The narrow slot of the lacrimal has no other bearer, and the margin of the orbit is interrupted by a scar in the others.
+
+**Ruled out.**
+- *The characters of Russell (1970) for the genus.* They describe the animal before the other two species were named.
+- *The eleven characters that Carr and colleagues (2017) give the genus.* Coppock and colleagues (2024) repeat them as shared characters of the genus, before Scherer's diagnosis.
+- *The splenial foramen of* D. wilsoni*.* Warshaw and colleagues (2024, p. 3) withdraw it, since a specimen of *D. horneri* has the same form.
+- *The visible joint of the quadratojugal in* D. wilsoni*, and the hidden one in* D. torosus*.* Coppock and colleagues (p. 1978) find both states in one skull.
+- *The short humerus as a character of* D. torosus*.* Scherer lists it, but the holotype has no femur, and Carr and colleagues (2017) give the same proportion for *D. horneri*.
+- *The direction of the premaxillary tooth row in* D. torosus*.* Voris and colleagues (2025), in their supplement, find it nearly the same in *D. wilsoni*.
+- *The ridge along the nasal process of the frontal, for the genus.* Paulina Carabajal and colleagues (2021, p. 886) find that it follows a suture, depends on size and has a wider distribution.
+- *Scherer's diagnosis of* D. horneri*.* It is some months older than that of Coppock and colleagues, who don't mention it.
+- *Marking* D. wilsoni *as disputed.* Scherer and Voiculescu-Holvad (2024) allow that it may be a synonym of *D. torosus*, and Voris and colleagues have doubts. Warshaw and colleagues, Scherer (2025) and Coppock and colleagues keep it, and no full paper read sinks it.
+
+**Open.** Whether the genus is one branch of the tree. Scherer's analyses are divided, and Warshaw and colleagues find that it isn't.
+
 ## Which quarry and formation is the *Daspletosaurus torosus* holotype from?
 
 *2026-08-17*
@@ -33,7 +58,17 @@
 
 ## References
 
-- `russell1970a`: Russell, D. A. (1970). Tyrannosaurs from the Late Cretaceous of western Canada. *Publications in Palaeontology* 1. doi:10.5281/zenodo.1040973
+- `scherer2025a`: Scherer, C. R. (2025). Multiple lines of evidence support anagenesis in Daspletosaurus and cladogenesis in derived tyrannosaurines. *Cretaceous Research* 169: 106080. doi:10.1016/j.cretres.2025.106080
+- `coppock2025a`: Coppock, C.; Powers, M. J.; Voris, J. T.; Currie, P. J. (2025). First occurrence of Daspletosaurus horneri (Tyrannosauridae, Tyrannosaurinae) in the Dinosaur Park Formation of Dinosaur Provincial Park, Alberta (Treaty 7 Territory). *Historical Biology* 38(6): 1970-1982. doi:10.1080/08912963.2025.2532735
+- `warshaw2024a`: Warshaw, E. A.; Guevara, D. B.; Fowler, D. W. (2024). Anagenesis and the tyrant pedigree: a response to "Re-analysis of a dataset refutes claims of anagenesis within Tyrannosaurus-line tyrannosaurines (Theropoda, Tyrannosauridae)". *Cretaceous Research* 163: 105957. doi:10.1016/j.cretres.2024.105957
 - `carr2017a`: Carr, T. D.; Varricchio, D. J.; Sedlmayr, J. C.; Roberts, E. M.; Moore, J. R. (2017). A new tyrannosaur with evidence for anagenesis and crocodile-like facial sensory system. *Scientific Reports* 7: 44942. doi:10.1038/srep44942
+- `russell1970a`: Russell, D. A. (1970). Tyrannosaurs from the Late Cretaceous of western Canada. *Publications in Palaeontology* 1. doi:10.5281/zenodo.1040973
 - `warner-cowgill2025a`: Warner-Cowgill, E.; Storrs, G. W.; Rogers, R. R.; Maltese, A. E. (2025). Cranial anatomy and stratigraphy of a new specimen of the tyrannosaurine dinosaur Daspletosaurus from the Judith River Formation of Central Montana, USA. *Acta Palaeontologica Polonica* 70(1): 159-174. doi:10.4202/app.01143.2024
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.
+
+## Other references
+
+- `coppock2024a`: Coppock, C.; Powers, M. J.; Voris, J. T.; Sharpe, H. S.; Currie, P. J. (2024). Immature Daspletosaurus sp. specimens from the Dinosaur Park Formation provide insight into ontogenetically invariant tyrannosaurid cranial morphology. *Canadian Journal of Earth Sciences* 61(12): 1227-1239. doi:10.1139/cjes-2024-0083
+- `scherer2024a`: Scherer, C. R.; Voiculescu-Holvad, C. (2024). Re-analysis of a dataset refutes claims of anagenesis within Tyrannosaurus-line tyrannosaurines (Theropoda, Tyrannosauridae). *Cretaceous Research* 155: 105780. doi:10.1016/j.cretres.2023.105780
+- `paulina-carabajal2021a`: Paulina Carabajal, A.; Currie, P. J.; Dudgeon, T. W.; Larsson, H. C. E.; Miyashita, T. (2021). Two braincases of Daspletosaurus (Theropoda: Tyrannosauridae): anatomy and comparison. *Canadian Journal of Earth Sciences* 58(9): 885-910. doi:10.1139/cjes-2020-0185
+- `voris2025a`: Voris, J. T.; Zelenitsky, D. K.; Kobayashi, Y.; Modesto, S. P.; Therrien, F.; Tsutsumi, H.; Chinzorig, T.; Tsogtbaatar, K. (2025). A new Mongolian tyrannosauroid and the evolution of Eutyrannosauria. *Nature* 642(8069): 973-979. doi:10.1038/s41586-025-08964-6

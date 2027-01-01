@@ -2,7 +2,7 @@
 
 ## Which characters of *Demandasaurus* are unique to it?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** Seven of the nine that Torcida Fernández-Baldor and colleagues (2011) call autapomorphic. Later papers find the divided laminae and the cavities of the tail in other rebbachisaurids, so these two form the combination. Governs `diagnostic_features` on [*Demandasaurus*](../../../genera/D/Demandasaurus.yml).
 
@@ -15,7 +15,7 @@
 - *The crests of the teeth as a character that isn't unique.* Averianov and Sues (2021, p. 13) find such crests in *Lavocatisaurus*. The 2011 paper (p. 539) claims them together with the carinae.
 - *The crests of the tail centra as a character that isn't unique.* Mannion and colleagues (2011, p. 542) report only "a similar pattern of ridges" in "*Cetiosaurus*" *glymptonensis*.
 
-**Open.** Torcida Fernández-Baldor and colleagues (2026), who add two trunk vertebrae to the species, was not read.
+**Open.** Nothing. Torcida Fernández-Baldor and colleagues (2026) add two trunk vertebrae to the species, and no character.
 
 ## Is the *Demandasaurus darwini* holotype one catalogue number or a series?
 

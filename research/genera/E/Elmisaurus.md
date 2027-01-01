@@ -2,7 +2,7 @@
 
 ## Which characters diagnose *Elmisaurus*?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** The six that Funston and colleagues (2018) give for *E. rarus*, one of them an autapomorphy. A later paper by Funston and colleagues (2021) adds three characters of the metatarsus: the size of its ridges as probably unique, and the hollow sole with the three-part bulge as a combination. Governs `diagnostic_features` and `described_in: funston2018a` on [*Elmisaurus*](../../../genera/E/Elmisaurus.yml).
 
@@ -15,7 +15,7 @@
 - *The proportions of the hand and foot in Osmólska (1981).* The later diagnosis leaves them out.
 - *The characters of* Nomingia*.* The 2021 paper takes it as a synonym, but finds its characters in other caenagnathids too.
 
-**Open.** Whether the slot in the frontal belongs to the species. It is known only in a referred skeleton. Tsuihiji and colleagues (2016), on jaws that may belong here, was not read.
+**Open.** Whether the slot in the frontal belongs to the species. It is known only in a referred skeleton. Whether the jaws that Tsuihiji and colleagues (2016) describe belong here is open too. The paper doesn't refer them to the species.
 
 ## Which specimen is the *Elmisaurus rarus* holotype?
 

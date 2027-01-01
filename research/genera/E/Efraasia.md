@@ -2,7 +2,7 @@
 
 ## Which diagnosis does *Efraasia* carry?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** The one by Sues and Schoch (2025) for *E. minor*, the only species. Its two characters are given as a combination. Governs `diagnostic_features` and `described_in: sues2025a` on [*Efraasia*](../../../genera/E/Efraasia.yml).
 
@@ -10,10 +10,10 @@
 - sues2025a, p. 462: "Distinguished by the following combination of features".
 
 **Ruled out.**
-- *The two characters of Yates (2003).* These are a web with a tubercle between the basipterygoid processes and a very large tubercle on the pubis (p. 328). The later diagnosis leaves them out, without a reason. Apaldetti and colleagues (2014, p. 1130) find such a web in other genera. Barrett and colleagues (2026, p. 30) call the tubercle of the pubis small.
+- *The two characters of Yates (2003).* These are a web with a tubercle between the basipterygoid processes and a very large tubercle on the pubis (p. 328). The later diagnosis leaves them out, without a reason. Apaldetti and colleagues (2014, p. 1130) find such a web in other genera. Bronzati and Rauhut (2017, p. 186) find the web low in *Efraasia*. Barrett and colleagues (2026, p. 30) call the tubercle of the pubis small.
 - *The ten characters of Galton (1973).* Yates replaces them.
 
-**Open.** Bronzati and Rauhut (2017), who describe the braincase again, was not read and bears on the web.
+**Open.** Nothing.
 
 ## Which work named *Efraasia minor*?
 

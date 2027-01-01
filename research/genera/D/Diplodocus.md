@@ -1,10 +1,27 @@
 # *Diplodocus*
 
+## Can *Diplodocus longus* be diagnosed?
+
+*2027-01-01*
+
+**Conclusion.** It is disputed. Tschopp and colleagues, in papers of 2015, 2016 and 2018, find that the two good caudal vertebrae of the holotype have no character of their own, and call the species a nomen dubium. Carpenter (2017) keeps it, on a lamina between the prezygapophyses that the holotype shares with AMNH 223. The published comments on the case were split three to three, and the Commission kept *D. longus* as the type species. The lamina stands as its diagnosis, because only the papers that reject the species reject the character. Governs `status: disputed` and `diagnostic_features` on *D. longus* of [*Diplodocus*](../../../genera/D/Diplodocus.yml).
+
+**Evidence.**
+- carpenter2017a, p. 48: "AMNH 223 and YPM 1920 share a unique horizontal lamina between the prezygapophyses".
+- tschopp2018a, p. 245: the holotype "cannot be distinguished from other *Diplodocus* species based on autapomorphies".
+- tschopp2018a, p. 246: "the case receiving three positive (Lucas, 2017; Taylor, 2017; Woodruff, 2017), and three negative comments (Carpenter, 2017; Demirjian, 2017; Mortimer, 2017)".
+
+**Ruled out.**
+- *A nomen dubium.* The defense is published, and the Commission didn't accept the case for replacing the species.
+- *The erect spines of the anterior caudal vertebrae.* Hatcher (1901) used them, but Carpenter (p. 48) notes that the holotype lacks that part of the tail.
+
+**Open.** Whether the lamina varies within a species, as Tschopp and colleagues hold.
+
 ## Which characters diagnose *Diplodocus* and its species?
 
 *2026-12-31*
 
-**Conclusion.** Those of the revised diagnoses by Tschopp and colleagues (2015): seven for the genus, six for *D. carnegii* and eight for *D. hallorum*. The paper calls all of them autapomorphies, but gives for each the group in which it is unique. Those unique only within Diplodocinae, and those reported in other animals, form the combination entries. *D. longus* has no diagnosis there. Governs `diagnostic_features` on the genus and both species, and `described_in: tschopp2015a` on *D. carnegii*, on [*Diplodocus*](../../../genera/D/Diplodocus.yml).
+**Conclusion.** Those of the revised diagnoses by Tschopp and colleagues (2015): seven for the genus, six for *D. carnegii* and eight for *D. hallorum*. The paper calls all of them autapomorphies, but gives for each the group in which it is unique. Those unique only within Diplodocinae, and those reported in other animals, form the combination entries. *D. longus* has no diagnosis there, and is treated in its own entry. Governs `diagnostic_features` on the genus and both species, and `described_in: tschopp2015a` on *D. carnegii*, on [*Diplodocus*](../../../genera/D/Diplodocus.yml).
 
 **Evidence.**
 - tschopp2015a, p. 251: the lists include "additional traits found to be unique at least within the respective higher-level clade (Apatosaurinae or Diplodocinae)".
@@ -17,7 +34,7 @@
 - *Dropping the trapezoidal caudal centra.* Sánchez-Fenollosa and colleagues (2026, p. 12) find that the form varies and "should be considered with caution", but don't reject it.
 - *The long prezygapophyses of* D. hallorum *as a combination character.* Sánchez-Fenollosa and colleagues (p. 13) find them slightly beyond the centrum in several diplodocids, and "strongly anteriorly projected" only in this species.
 
-**Open.** Whether *D. longus* can be diagnosed. Tschopp and colleagues call it a nomen dubium. Carpenter (2017) and Tschopp and colleagues (2018), who argue the question, were not read.
+**Open.** Nothing.
 
 ## Which case number did Opinion 2425 decide?
 
@@ -83,6 +100,8 @@
 
 ## References
 
+- `carpenter2017a`: Carpenter, K. (2017). Comment (Case 3700) — Opposition against the proposed designation of Diplodocus carnegii Hatcher, 1901 as the type species of Diplodocus Marsh, 1878 (Dinosauria, Sauropoda). *The Bulletin of Zoological Nomenclature* 74(1): 47-49. doi:10.21805/bzn.v74.a014
+- `tschopp2018a`: Tschopp, E.; Brinkman, D.; Henderson, J.; Turner, M. A.; Mateus, O. (2018). Considerations on the replacement of a type species in the case of the sauropod dinosaur Diplodocus Marsh, 1878. *Geology of the Intermountain West* 5: 245-262. doi:10.31711/giw.v5.pp245-262
 - `tschopp2015a`: Tschopp, E.; Mateus, O.; Benson, R. B. J. (2015). A specimen-level phylogenetic analysis and taxonomic revision of Diplodocidae (Dinosauria, Sauropoda). *PeerJ* 3: e857. doi:10.7717/peerj.857
 - `tschopp2019a`: Tschopp, E.; Maidment, S. C. R.; Lamanna, M. C.; Norell, M. A. (2019). Reassessment of a historical collection of sauropod dinosaurs from the northern Morrison Formation of Wyoming, with implications for sauropod biogeography. *Bulletin of the American Museum of Natural History* 437(1): 1-79. doi:10.1206/0003-0090.437.1.1
 - `coria2019a`: Coria, R. A.; Windholz, G. J.; Ortega, F.; Currie, P. J. (2019). A new dicraeosaurid sauropod from the Lower Cretaceous (Mulichinco Formation, Valanginian, Neuquén Basin) of Argentina. *Cretaceous Research* 93: 33-48. doi:10.1016/j.cretres.2018.08.019
@@ -95,5 +114,3 @@
 ## Other references
 
 - `sánchez-fenollosa2026a`: Sánchez-Fenollosa, S.; García-Cobeña, J.; Cobos, A. (2026). Intercontinental evidence of the iconic genus Diplodocus Marsh, 1878 (Dinosauria, Sauropoda). *Journal of Vertebrate Paleontology*: e2718423. doi:10.1080/02724634.2026.2718423
-- `carpenter2017a`: Carpenter, K. (2017). Comment (Case 3700) — Opposition against the proposed designation of Diplodocus carnegii Hatcher, 1901 as the type species of Diplodocus Marsh, 1878 (Dinosauria, Sauropoda). *The Bulletin of Zoological Nomenclature* 74(1): 47-49. doi:10.21805/bzn.v74.a014
-- `tschopp2018a`: Tschopp, E.; Brinkman, D.; Henderson, J.; Turner, M. A.; Mateus, O. (2018). Considerations on the replacement of a type species in the case of the sauropod dinosaur Diplodocus Marsh, 1878. *Geology of the Intermountain West* 5: 245-262. doi:10.31711/giw.v5.pp245-262

@@ -2,7 +2,7 @@
 
 ## Which characters of *Eodromaeus* are unique to it?
 
-*2026-12-31*
+*2027-01-01*
 
 **Conclusion.** None is claimed to be in the paper that names it. Martínez and colleagues (2011) list nine characters without marking any, and later papers find most of them in other early dinosaurs, so they form one combination. Governs `diagnostic_features` on [*Eodromaeus*](../../../genera/E/Eodromaeus.yml).
 
@@ -13,7 +13,7 @@
 **Ruled out.**
 - *The large outer bone of the wrist as distal carpal 5.* The diagnosis calls it that. Barta and colleagues (2018, p. 86) find that it "may more plausibly be interpreted as a fourth distal carpal", so the entry gives no number.
 
-**Open.** Whether the supplement marks autapomorphies. The paper (p. 207) cites it for them, and it was not read.
+**Open.** Nothing. The paper (p. 207) cites its supplement for autapomorphies, but the supplement marks none.
 
 ## References
 
