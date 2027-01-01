@@ -1,5 +1,17 @@
 # Qinlingosaurus and Shanyangosaurus ages
 
+## Is the Eocene of the Hongtuling Formation still open?
+
+*2027-01-01*
+
+**Conclusion.** No. The Eocene that the lexicon of Zhang (2009) gives the Hongtuling Formation is for the rocks that hold *Qinlingosaurus*, and Xue and colleagues (1996) revise it to Late Cretaceous; the entries of 2027-01-01 in the [Hongtuling note](../stratigraphy/h/hongtuling.md) give the grounds. This supersedes the part of the **Open** line of the entry of 2026-10-01 that concerns the Hongtuling. The part on the Shanyang Formation stays open. Governs nothing.
+
+**Evidence.** None.
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## Which units do the *Qinlingosaurus* and *Shanyangosaurus* ages bear on?
 
 *2026-11-28*
