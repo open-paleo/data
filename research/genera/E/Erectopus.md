@@ -1,5 +1,21 @@
 # *Erectopus*
 
+## Which characters does the diagnosis of *Erectopus* hold?
+
+*2026-12-31*
+
+**Conclusion.** The eight that Allain (2005) gives, as one combination, since the paper marks none as unique. Governs `diagnostic_features` on [*Erectopus*](../../../genera/E/Erectopus.yml).
+
+**Evidence.**
+- allain2005b, p. 80, on the raised corner of the calcaneum: "This feature is present in *Sinraptor*".
+- allain2005b, p. 83, on the process of the astragalus: it "is known only in allosauroids such as *Allosaurus* and *Sinraptor*".
+- allain2005b, p. 81, on the length of metatarsal II: "This feature can be used to diagnose *Erectopus*; however, it is difficult to assess whether the ratio reflects phylogeny rather than ontogeny".
+
+**Ruled out.**
+- *The head of the femur set toward the rear, which older papers treat as unique.* Allain (p. 77) traces it to a bad restoration of the broken bone.
+
+**Open.** Whether the bones belong to one animal. Only the character of the maxilla rests on the lectotype. Allain knew the leg bones from casts, and inferred the process of the astragalus from the tibia.
+
 ## Is *Megalosaurus superbus* listed among the synonyms of *Erectopus superbus*?
 
 *2026-12-10*
@@ -46,7 +62,7 @@
 
 ## References
 
-- `huene1932a`: Huene, F. V. (1932). Die fossile Reptil-Ordnung Saurischia, ihre Entwicklung und Geschichte [The fossil reptile order Saurischia, their development and history]. *Monographien zur Geologie und Palaeontologie, serie 1* 4(1-2): 1-361.
 - `allain2005b`: Allain, R. (2005). The enigmatic theropod dinosaur Erectopus superbus (Sauvage 1882) from the Lower Albian of Louppy-le-Château (Argonne, France). In *The Carnivorous Dinosaurs (Carpenter, K., ed.)*, pp. 72-86. Indiana University Press, Bloomington.
+- `huene1932a`: Huene, F. V. (1932). Die fossile Reptil-Ordnung Saurischia, ihre Entwicklung und Geschichte [The fossil reptile order Saurischia, their development and history]. *Monographien zur Geologie und Palaeontologie, serie 1* 4(1-2): 1-361.
 - `huene1923a`: Huene, F. V. (1923). Carnivorous Saurischia in Europe since the Triassic. *Bulletin of the Geological Society of America* 34: 449-458. doi:10.1130/gsab-34-449
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.

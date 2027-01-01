@@ -1,5 +1,20 @@
 # *Erythrovenator*
 
+## Which characters does the diagnosis of *Erythrovenator* hold?
+
+*2026-12-31*
+
+**Conclusion.** Three, all on the femur. Müller (2021) gives the lack of a raised dorsolateral trochanter as a possible autapomorphy among Triassic dinosaurs. The other two each set the animal apart from a different group, so they form the combination. Governs `diagnostic_features` on [*Erythrovenator*](../../../genera/E/Erythrovenator.yml).
+
+**Evidence.**
+- müller2021a, p. 3: it "differs from all other known Triassic dinosaurs based on the absence of a raised dorsolateral trochanter of the femur (local autapomorphy)".
+- müller2021a, p. 3: it "differs from non-theropod dinosauriforms based on the pyramidal shape of the anterior trochanter".
+
+**Ruled out.**
+- *The cleft and the plate-like inner part of the anterior trochanter.* The diagnosis doesn't list them.
+
+**Open.** Whether the missing trochanter depends on age. Müller (2022), on how such scars change with growth, was not read.
+
 ## Does *Erythrovenator* take a formation?
 
 *2026-10-13*
@@ -37,3 +52,7 @@
 - `müller2021a`: Müller, R. T. (2021). A new theropod dinosaur from a peculiar Late Triassic assemblage of southern Brazil. *Journal of South American Earth Sciences* 107: 103026. doi:10.1016/j.jsames.2020.103026
 - `pavanatto2018a`: Pavanatto, A. E. B.; Pretto, F. A.; Kerber, L.; Müller, R. T.; Da Rosa, Á. A. S.; Dias-da-Silva, S. (2018). A new Upper Triassic cynodont-bearing fossiliferous site from southern Brazil, with taphonomic remarks and description of a new traversodontid taxon. *Journal of South American Earth Sciences* 88: 179-196. doi:10.1016/j.jsames.2018.08.016
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
+
+## Other references
+
+- `müller2022a`: Müller, R. T. (2022). On the presence and shape of anterolateral scars in the ontogenetic series of femora for two early sauropodomorph dinosaurs from the Upper Triassic of Brazil. *Paleontological Research* 26(1): 1-7. doi:10.2517/pr200001

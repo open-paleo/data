@@ -1,5 +1,22 @@
 # *Epachthosaurus*
 
+## Which characters of *Epachthosaurus* are unique to it?
+
+*2026-12-31*
+
+**Conclusion.** Three of the five that Martínez and colleagues (2004) call autapomorphies. Their diagnosis is used, since it follows a nearly complete skeleton and finds the characters of Powell (1990) ambiguous or primitive. The processes of the neural spine and the joints of the caudal vertebrae are found in other sauropods, so these two form the combination. Governs `diagnostic_features` and `described_in: martínez2004a` on [*Epachthosaurus*](../../../genera/E/Epachthosaurus.yml).
+
+**Evidence.**
+- martínez2004a, p. 108: "Medium-sized titanosaurian sauropod diagnosed by the following autapomorphies".
+- martínez2004a, p. 111: "caudal hyposphene-hypantrum articulations are not unique to *Epachthosaurus*".
+- salgado2010a, p. 1761: "The aliform processes are widespread among sauropods".
+
+**Ruled out.**
+- *The extra joint processes as a character that isn't unique.* Upchurch and colleagues (2004, p. 310) report them in *Argentinosaurus* too. Martínez and colleagues (p. 109) find the two "probably not homologous".
+- *Marking the toe count as tentative.* The discussion (p. 116) calls it possible, but the abstract and the diagnosis list it without a reservation.
+
+**Open.** Casal and Ibiricu (2010), who refer more bones to the genus, was not read.
+
 ## Which part of which formation is the *Epachthosaurus* holotype from?
 
 *2026-08-22*
@@ -33,6 +50,12 @@
 ## References
 
 - `martínez2004a`: Martínez, R. D.; Giménez, O.; Rodríguez, J.; Luna, M.; Lamanna, M. C. (2004). An articulated specimen of the basal titanosaurian (Dinosauria: Sauropoda) Epachthosaurus sciuttoi from the early Late Cretaceous Bajo Barreal Formation of Chubut Province, Argentina. *Journal of Vertebrate Paleontology* 24(1): 107-120. doi:10.1671/9.1
+- `salgado2010a`: Salgado, L.; Powell, J. E. (2010). Reassessment of the vertebral laminae in some South American titanosaurian sauropods. *Journal of Vertebrate Paleontology* 30(6): 1760-1772. doi:10.1080/02724634.2010.520783
 - `casal2015a`: Casal, G. A.; Allard, J. O.; Foix, N. (2015). Análisis estratigráfico y paleontológico del Cretácico Superior en la Cuenca del Golfo San Jorge: nueva unidad litoestratigráfica para el Grupo Chubut. *Revista de la Asociación Geológica Argentina* 72(1): 77-95.
 - `powell1990a`: Powell, J. E. (1990). Epachthosaurus sciuttoi (gen. et sp. nov.), un dinosaurio sauropodo del Cretácico de Patagonia (Provincia de Chubut, Argentina) [Epachthosaurus sciuttoi (gen. et sp. nov.), a sauropod dinosaur from the Cretaceous of Patagonia (Chubut province, Argentina)]. *Actas del V Congreso Argentino de Paleontologia y Bioestratigrafia, Tucumán, Argentina* 1: 123-128.
 - `molina-pérez2020a`: Molina-Pérez, R.; Larramendi, A. (2020). Dinosaur Facts and Figures: The Sauropods and Other Sauropodomorphs. Princeton University Press.
+
+## Other references
+
+- `upchurch2004a`: Upchurch, P.; Barrett, P. M.; Dodson, P. (2004). Sauropoda. In *The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)*, pp. 259-322. University of California Press, Berkeley.
+- `casal2010a`: Casal, G.; Ibiricu, L. (2010). Materiales asignables a Epachthosaurus Powell, 1990 (Sauropoda: Titanosauria), de la Formación Bajo Barreal, Cretácico Superior, Chubut, Argentina. *Revista Brasileira de Paleontologia* 13(3): 247-256. doi:10.4072/rbp.2010.3.08
