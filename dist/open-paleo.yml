@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2027-01-01T13:23:53.686Z
+  built_at: 2027-01-01T23:22:03.846Z
   clade_count: 187
-  commit: c4a336c17f751f31f600f8694a0b66d32d5d0cf1
+  commit: c0bab85d86620bb5358bbc23319c4dc5bae05931
   genus_count: 1438
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.12
-  version: 2027.01.01.2
+  version: 2027.01.01.3
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -63686,6 +63686,7 @@ genera:
       - Anterior dorsal vertebrae with a nearly square neural canal.
       - Middle dorsal vertebrae with a thin extra lamina, at about 75° to the horizontal, that joins the prezygodiapophyseal and paradiapophyseal laminae.
       - Humerus with four lengthwise ridges on the front of its lower end.
+      - Unique combination of anterior cervical vertebrae with a keel along the underside; front dorsal centra that are hollow behind and convex in front, with the middle and rear ones flat or hollow at both ends; front to middle dorsal vertebrae with diapophyses that point upward and outward, and with slightly divided neural spines; dorsal vertebrae with an internal hollow below the diapophysis, large, simple pneumatic fossae without partitions, and a strong inner spinopostzygapophyseal lamina; slab-like neural spines with a widened tip on the rear dorsal vertebrae; four sacral vertebrae with fully fused centra; front caudal centra that are hollow at both ends; and a scapular blade more than twice as deep at its deepest point as at its narrowest.
     identifiers:
       - source: pbdb
         id: "171376"
@@ -63746,7 +63747,7 @@ genera:
             min: 3.7
             max: 3.7
         erected_in: peng2005a
-        described_in: ren2023a
+        described_in: ren2022a
         authors: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S.
         described: 2005
     references:
@@ -63772,6 +63773,17 @@ genera:
         pages: "111318"
         doi: 10.1016/j.palaeo.2022.111318
         notes: Gives three revised autapomorphies.
+      - id: ren2022a
+        authors: Ren, X. X.; Jiang, S.; Wang, X. R.; Peng, G. Z.; Ye, Y.; King, L.; You, H. L.
+        year: 2022
+        title: "Osteology of Dashanpusaurus dongi (Sauropoda: Macronaria) and new evolutionary evidence from Middle Jurassic Chinese sauropods"
+        journal: Journal of Systematic Palaeontology
+        volume: "20"
+        issue: "1"
+        pages: 1-72
+        publisher: Informa UK Limited
+        doi: 10.1080/14772019.2022.2132886
+        notes: Describes the skeleton in full and emends the diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -63795,7 +63807,7 @@ genera:
       - Macronaria
     authors: Peng, G.; Ye, Y.; Gao, Y.; Shu, C.; Jiang, S.
     described: 2005
-    description: 'Dashanpusaurus (meaning "Dashanpu lizard") is a genus of macronarian sauropod dinosaur named by Peng and colleagues in 2005. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. Its only species is Dashanpusaurus dongi. It was described from an incomplete skeleton: six cervical, twelve dorsal, four sacral, and 33 caudal vertebrae, the left ulna, pelvic girdle, and hind limbs. Ren and colleagues redescribed it in 2023. Dashanpusaurus was a quadrupedal herbivore estimated at about 13.8 meters long.'
+    description: 'Dashanpusaurus (meaning "Dashanpu lizard") is a genus of macronarian sauropod dinosaur named by Peng and colleagues in 2005. It lived during the Bajocian to Oxfordian stages of the Middle Jurassic and the Late Jurassic in what is now China, in the Shaximiao Formation. Its only species is Dashanpusaurus dongi. It was described from an incomplete skeleton: six cervical, twelve dorsal, four sacral, and 33 caudal vertebrae, the left ulna, pelvic girdle, and hind limbs. Ren and colleagues redescribed it in 2022. Dashanpusaurus was a quadrupedal herbivore estimated at about 13.8 meters long.'
   Dasosaurus:
     genus: Dasosaurus
     parent: Somphospondyli
@@ -63915,12 +63927,8 @@ genera:
       - fluvial
       - coastal
     diagnostic_features:
-      - Premaxilla does not contact nasal below external naris.
-      - Lacrimal 'horn' triangular in lateral aspect, with apex centered above antorbital ramus of bone; exceeds postorbital 'horn' in development.
-      - Neural spine of fourth cervical vertebra much larger than that of fifth; spine of fifth distally pointed.
-      - In adults humerus length estimated equal to 38 per cent of femur length; forelimb powerfully developed.
-      - Anterodistal condyle of metacarpal I reduced, causing first digit to diverge distally from second.
-      - In adults circumference of femur equals 38 to 41 per cent of femur length.
+      - Lacrimal with a second, smaller horn behind the main one, which projects to the side.
+      - Unique combination of a maxilla with a very coarse outer surface, cut by deep grooves in front of the antorbital fossa; a laterosphenoid with a ridge across its upper outer side; a symphysis of the dentary with ridges and rough, bony projections that fit against the opposite side; and a rough knob behind and below the Meckelian foramen of the lower jaw.
     appearance:
       features:
         - cranial bosses
@@ -63944,6 +63952,8 @@ genera:
           phonetic: taw-ROH-sus
         status: valid
         type_species: true
+        diagnostic_features:
+          - Unique combination of an orbit less than twice as tall as it is long (narrower in D. horneri and D. wilsoni); a tall lacrimal horn, more than 60% as high as the antorbital fenestra below it (lower in D. horneri and D. wilsoni); a front ramus of the lacrimal whose upper plate has a lower edge that isn't swollen, and is nearly parallel to that of the ramus (swollen in D. horneri and D. wilsoni); and a quadrate foramen close to the lower end of the quadrate.
         period:
           name:
             - Late Cretaceous
@@ -63988,6 +63998,7 @@ genera:
             min: 1
             max: 1
         erected_in: russell1970a
+        described_in: scherer2025a
         authors: Russell, D. A.
         described: 1970
       - name: Daspletosaurus horneri
@@ -64026,13 +64037,11 @@ genera:
           institution: Museum of the Rockies
           material: Complete skull, partial pectoral limb, and nearly complete hindlimb.
         diagnostic_features:
-          - Skull taller than in D. torosus, with a shorter rostral ramus of the lacrimal relative to the ventral ramus (rostral ramus longer in D. torosus).
-          - Antorbital fossa of the lacrimal confluent with the ventral ramus of the bone (separated by a deep concavity in D. torosus).
-          - Coronoid region of the surangular facing more laterally than dorsally (facing equally dorsally and laterally in D. torosus).
-          - Primary lacrimal cornual process lower and less prominent, about 53% the height of the rostral ramus (about 69% in D. torosus).
-          - Pneumatic foramen penetrating the lateral surface of the quadratojugal.
-          - Humerus about 34% the length of the femur.
+          - Lacrimal with a concave upper front margin of the orbit.
+          - Lacrimal whose inner pneumatic opening is a tall, narrow slot.
+          - Unique combination of a snout with a wide front part of the tooth row; a promaxillary sinus that reaches back to the plate between the third and fourth teeth; an internal nostril whose front end lies above the seventh tooth; a lacrimal horn whose inflated top doesn't reach the inner edge of the bone; a squamosal whose pneumatic opening is undercut all the way around; a wavy front edge of the supratemporal fossa on the frontal; a joint between the squamosal and parietal that covers the base of the rear outer process of the parietal; a tympanic ridge that extends onto the prootic; and a dentary that bows outward.
         erected_in: carr2017a
+        described_in: coppock2025a
         authors: Carr, T. D.; Varricchio, D. J.; Sedlmayr, J. C.; Roberts, E. M.; Moore, J. R.
         described: 2017
       - name: Daspletosaurus wilsoni
@@ -64070,13 +64079,9 @@ genera:
           institution: Badlands Dinosaur Museum
           material: "Partial skull and postcranium: premaxillae, maxilla, jugal, lacrimal, quadrate, quadratojugal, dentary, splenial, postorbital, squamosal, cervical/sacral/caudal vertebrae, rib, chevron, metatarsal."
         diagnostic_features:
-          - Mylohyoid foramen of the splenial elongate and dorsoventrally shallow (much deeper in D. torosus and D. horneri).
-          - Cornual process of the lacrimal short (5.2 cm), intermediate in height between the tall process of D. torosus and the low one of D. horneri.
-          - Prefrontal oriented rostrocaudally (rostromedially to mediolaterally in D. horneri).
-          - Cornual process of the postorbital subdivided into a supraorbital shelf and a caudodorsal tuberosity (undivided in D. horneri).
-          - Dorsal quadrate contact of the quadratojugal broadly visible in lateral view (concealed in D. torosus).
-          - Premaxillary tooth row oriented entirely mediolaterally, concealing all but the distalmost tooth in lateral view (rostromedial, several teeth visible in D. torosus).
+          - Unique combination of a lacrimal horn with a distinct peak, lower than in D. torosus but higher than in D. horneri; a squamosal whose pneumatic opening isn't undercut at its inner front edge (undercut all the way around in D. horneri); a prefrontal set at less than 20° to the midline; a tall, narrow orbit (rounder in D. torosus); a lacrimal with a swollen, bar-shaped strut that joins its front and lower rami obliquely (not swollen in D. torosus); and a frontal with a shallow but distinct joint surface for the postorbital.
         erected_in: warshaw2022a
+        described_in: scherer2025a
         authors: Warshaw, E. A.; Fowler, D. W.
         described: 2022
     notable_specimens:
@@ -64202,6 +64207,37 @@ genera:
         pages: e14461
         doi: 10.7717/peerj.14461
         notes: Erects Daspletosaurus wilsoni on BDM 107 from the Judith River Formation of Montana, interpreted as morphologically transitional.
+      - id: scherer2025a
+        authors: Scherer, C. R.
+        year: 2025
+        title: Multiple lines of evidence support anagenesis in Daspletosaurus and cladogenesis in derived tyrannosaurines
+        journal: Cretaceous Research
+        volume: "169"
+        pages: "106080"
+        publisher: Elsevier BV
+        doi: 10.1016/j.cretres.2025.106080
+        notes: Diagnoses the genus again and revises the diagnoses of all three species.
+      - id: coppock2025a
+        authors: Coppock, C.; Powers, M. J.; Voris, J. T.; Currie, P. J.
+        year: 2025
+        title: First occurrence of Daspletosaurus horneri (Tyrannosauridae, Tyrannosaurinae) in the Dinosaur Park Formation of Dinosaur Provincial Park, Alberta (Treaty 7 Territory)
+        journal: Historical Biology
+        volume: "38"
+        issue: "6"
+        pages: 1970-1982
+        publisher: Informa UK Limited
+        doi: 10.1080/08912963.2025.2532735
+        notes: Emends the diagnosis of D. horneri, and refers CMN 350 to it.
+      - id: warshaw2024a
+        authors: Warshaw, E. A.; Guevara, D. B.; Fowler, D. W.
+        year: 2024
+        title: 'Anagenesis and the tyrant pedigree: a response to "Re-analysis of a dataset refutes claims of anagenesis within Tyrannosaurus-line tyrannosaurines (Theropoda, Tyrannosauridae)"'
+        journal: Cretaceous Research
+        volume: "163"
+        pages: "105957"
+        publisher: Elsevier BV
+        doi: 10.1016/j.cretres.2024.105957
+        notes: Revises the diagnosis of D. wilsoni.
     taxonomy:
       - Life
       - Animalia
@@ -64225,7 +64261,7 @@ genera:
       - Tyrannosaurinae
     authors: Russell, D. A.
     described: 1970
-    description: Daspletosaurus (meaning "frightful lizard") is a genus of tyrannosaurine theropod dinosaur named by Russell in 1970. It lived during the Campanian stage of the Late Cretaceous in what is now Canada and the United States, in the Oldman, Two Medicine and Judith River formations. It contains 3 species, of which Daspletosaurus torosus is the type species. It was described from a skull and skeleton lacking hind limbs. Daspletosaurus was a bipedal carnivore estimated at 8.5 to 11 meters long. Well-known specimens include "Pete III" and "Gorgeous George".
+    description: Daspletosaurus (meaning "frightful lizard") is a genus of tyrannosaurine theropod dinosaur named by Russell in 1970. It lived during the Campanian stage of the Late Cretaceous in what is now Canada and the United States, in the Oldman, Two Medicine and Judith River formations. It contains 3 species, of which Daspletosaurus torosus is the type species. It was described from a skull and skeleton lacking hind limbs. Scherer redescribed it in 2025. Daspletosaurus was a bipedal carnivore estimated at 8.5 to 11 meters long. Well-known specimens include "Pete III" and "Gorgeous George".
   Datai:
     genus: Datai
     parent: Ankylosaurinae
@@ -65045,6 +65081,10 @@ genera:
       - Third to fifth sacral vertebrae with an extra lamina in front of the spinodiapophyseal lamina that meets it at the diapophysis, so that the two form a V in lateral view.
       - Femoral head with a prominent hook at its inner rear corner and a dome-like tubercle on its front edge.
       - Claws of the foot that are bluntly cut off at the tip instead of tapering.
+      - Nostrils that face upward.
+      - Palatal shelf of the maxilla that slopes down toward the midline.
+      - Blades of the ilium that stay well apart above the sacrum.
+      - Unique combination of a snout seven times as long as the orbit, with a front end that is spatula-shaped and wider than the skull roof, and a wide groove from the nostril to the edge of the premaxilla; a sharp ridge below the antorbital fossa; a front bar of the orbit that slopes strongly forward and down; a deep flange of the jugal and quadratojugal below a small infratemporal fenestra; a large opening in the quadrate, about 30% of its height; a supratemporal fenestra that faces back and outward; a long front process on the palatine; a deep lower jaw; front dorsal vertebrae with strong hypapophyses and no keel; pneumatic openings in all dorsal vertebrae; rear dorsal vertebrae with parapophyses that project forward and outward, and with tall, pneumatic neural spines, up to 8.5 times as tall as the centrum, that lean forward and have widened tips and webbed bases; a tall plate of fused neural spines above the second to sixth sacral vertebrae; keeled rear sacral centra; a pygostyle; a U-shaped furcula with a hypocleidium; a four-sided coracoid with a deep blade; a thumb claw larger than the other claws of the hand, with a flexor tubercle a third taller than the joint; a front blade of the ilium that is taller but shorter than the rear one, with a steep upper front edge, a rounded flange for the iliotibialis muscle, a rear blade that points up and back with a concave upper edge, and a brevis shelf that slopes down and forward; a pubis with a closed obturator foramen and a long, triangular boot; a femur that is longer than the tibia in adults, with a head turned forward; a tibia with a fibular crest that reaches mid-shaft; a fibula whose upper end is wider behind than in front; and an astragalus fused to the calcaneum and tibia in adults, with a slightly offset ascending process.
     appearance:
       features:
         - elongate forelimbs
@@ -67002,7 +67042,7 @@ genera:
             model_plate_id: 701
             approximate: true
         diagnostic_features:
-          - Unique combination of more delicately built vertebrae with a more extensive neural arch; dorsal neural spines that are much taller for the size of the centrum; and a more slender pubis and femur.
+          - Unique combination of more delicately built vertebrae with a more extensive neural arch; dorsal neural spines that are much taller for the size of the centrum; a more slender pubis and femur; and a humerus that is shorter for the length of the femur, with a deltopectoral crest that lies farther down.
         erected_in: janensch1914a
         described_in: janensch1929a
         authors: Janensch, W.
@@ -67058,6 +67098,17 @@ genera:
         pages: 215-275
         doi: 10.1046/j.1096-3642.2002.00029.x
         notes: Lists autapomorphies of the genus.
+      - id: schwarz-wings2014a
+        authors: Schwarz-Wings, D.; Böhm, N.
+        year: 2014
+        title: A morphometric approach to the specific separation of the humeri and femora of Dicraeosaurus from the Late Jurassic of Tendaguru, Tanzania
+        journal: Acta Palaeontologica Polonica
+        volume: "59"
+        issue: "1"
+        pages: 81-98
+        publisher: Institute of Paleobiology, Polish Academy of Sciences
+        doi: 10.4202/app.2011.0095
+        notes: Compares the humerus and femur of the two species.
     taxonomy:
       - Life
       - Animalia
@@ -67616,6 +67667,7 @@ genera:
           material: "Disarticulated, associated partial skeleton: rostromedial right premaxilla, left maxilla fragment, tooth, left lacrimal process, left nasal fragment, right jugal, right basipterygoid, occipital condyle, vertebral elements (caudals 1 and mid-series, fused distal caudals), ribs, right humerus, right ulna, right metacarpal III, right manual ungual II, right femur, right metatarsals I-III, left astragalus, right pedal ungual III"
           completeness: partial
         erected_in: jasinski2020a
+        described_in: jasinski2023a
         authors: Jasinski, S. E.; Sullivan, R. M.; Dodson, P.
         described: 2020
     references:
@@ -67640,6 +67692,17 @@ genera:
         title: "The Princeton Encyclopedia of Dinosaurs: Theropods"
         publisher: Princeton University Press
         isbn: 978-0-691-25021-2
+      - id: jasinski2023a
+        authors: Jasinski, S. E.; Sullivan, R. M.; Carter, A. M.; Johnson, E. H.; Dalman, S. G.; Zariwala, J.; Currie, P. J.
+        year: 2023
+        title: "Osteology and reassessment of Dineobellator notohesperus, a southern eudromaeosaur (Theropoda: Dromaeosauridae: Eudromaeosauria) from the latest Cretaceous of New Mexico"
+        journal: The Anatomical Record
+        volume: "306"
+        issue: "7"
+        pages: 1712-1756
+        publisher: Wiley
+        doi: 10.1002/ar.25103
+        notes: Describes the skeleton in full and repeats the diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -67666,7 +67729,7 @@ genera:
       - Velociraptorinae
     authors: Jasinski, S. E.; Sullivan, R. M.; Dodson, P.
     described: 2020
-    description: Dineobellator (meaning "the People") is a genus of velociraptorine theropod dinosaur named by Jasinski and colleagues in 2020. It lived during the Maastrichtian stage of the Late Cretaceous in what is now the United States, in the Ojo Alamo Formation. Its only species is Dineobellator notohesperus. Dineobellator was a bipedal carnivore. Aspects of its classification are disputed.
+    description: Dineobellator (meaning "the People") is a genus of velociraptorine theropod dinosaur named by Jasinski and colleagues in 2020. It lived during the Maastrichtian stage of the Late Cretaceous in what is now the United States, in the Ojo Alamo Formation. Its only species is Dineobellator notohesperus. Jasinski and colleagues redescribed it in 2023. Dineobellator was a bipedal carnivore. Aspects of its classification are disputed.
   Dinevenator:
     genus: Dinevenator
     parent: Troodontinae
@@ -68168,8 +68231,10 @@ genera:
         etymology: From Latin 'longus' (long), referring to the long tail of the holotype.
         pronunciation:
           phonetic: LONG-us
-        status: valid
+        status: disputed
         type_species: true
+        diagnostic_features:
+          - Middle caudal vertebrae with a horizontal lamina that joins the two prezygapophyses.
         period:
           name:
             - Late Jurassic
@@ -68486,6 +68551,26 @@ genera:
         issue: "1"
         pages: 17-24
         doi: 10.21805/bzn.v73i1.a22
+      - id: tschopp2018a
+        authors: Tschopp, E.; Brinkman, D.; Henderson, J.; Turner, M. A.; Mateus, O.
+        year: 2018
+        title: Considerations on the replacement of a type species in the case of the sauropod dinosaur Diplodocus Marsh, 1878
+        journal: Geology of the Intermountain West
+        volume: "5"
+        pages: 245-262
+        publisher: Utah Geological Association
+        doi: 10.31711/giw.v5.pp245-262
+        notes: Describes the holotype of D. longus again, and finds that it cannot be diagnosed.
+      - id: carpenter2017a
+        authors: Carpenter, K.
+        year: 2017
+        title: Comment (Case 3700) — Opposition against the proposed designation of Diplodocus carnegii Hatcher, 1901 as the type species of Diplodocus Marsh, 1878 (Dinosauria, Sauropoda)
+        journal: The Bulletin of Zoological Nomenclature
+        volume: "74"
+        issue: "1"
+        pages: 47-49
+        doi: 10.21805/bzn.v74.a014
+        notes: Defends D. longus, with a character shared by the holotype and AMNH 223.
     taxonomy:
       - Life
       - Animalia
@@ -69662,7 +69747,15 @@ genera:
       - deltaic
       - fluvial
     diagnostic_features:
-      - Unique combination of armor on the trunk that consists of very small, separate, flat scutes; small, paired, round plates near the midline, with a raised center and rim; very long plates toward the front and side; narrow, overlapping plates higher on the side that don't project; and overlapping, flattened plates along the side that project outward, each with an S-curved inner surface and a rounded outer edge.
+      - Cutting edge of the maxilla that bends inward where it meets the premaxilla, and so separates the cheek recess from the front of the palate.
+      - Rows of maxillary teeth that are strongly concave, and much closer together in front than behind.
+      - Cervical and trunk vertebrae with the transverse processes set far forward, at the edge of the front joint face.
+      - Two bundles of three ossified tendons, one on each side of the upper back.
+      - Femur with deep hollows between the trochanters and between the lower condyles.
+      - Femur whose inner lower condyle is twice as large as the outer one.
+      - Three bands of neck armor, each of fused osteoderms that form quarter rings.
+      - Trunk armor in rows, each with four nearly round ossicles beside the midline, then keeled scutes, then plates along the side with the keel on top.
+      - Two pairs of half-round, keeled ossicles with thick rims on the midline, where the neck meets the back.
     appearance:
       features:
         - osteoderms
@@ -69731,7 +69824,7 @@ genera:
             min: 300
             max: 300
         erected_in: galton1980b
-        described_in: galton1983c
+        described_in: russo2023a
         authors: Galton, P. M.
         described: 1980
     references:
@@ -69769,6 +69862,15 @@ genera:
         volume: "182"
         pages: 1-25
         notes: Describes the holotype in full and revises the diagnosis.
+      - id: russo2023a
+        authors: Russo, J.; Mateus, O.
+        year: 2023
+        title: Review of Dracopelta zbyszewskii, an ankylosaur from the Upper Jurassic of Portugal
+        journal: The Anatomical Record
+        volume: "306"
+        issue: Supplement 1
+        pages: 221-223
+        notes: A conference abstract. Gives a new diagnosis from the holotype and a second, more complete skeleton.
     taxonomy:
       - Life
       - Animalia
@@ -69786,7 +69888,7 @@ genera:
       - Nodosauridae
     authors: Galton, P. M.
     described: 1980
-    description: Dracopelta is a genus of nodosaurid ankylosaur dinosaur named by Galton in 1980. It lived during the Tithonian stage of the Late Jurassic in what is now Portugal, in the Lourinhã Formation. Its only species is Dracopelta zbyszewskii. Galton redescribed it in 1983. Dracopelta was a quadrupedal herbivore estimated at about 3 meters long.
+    description: Dracopelta is a genus of nodosaurid ankylosaur dinosaur named by Galton in 1980. It lived during the Tithonian stage of the Late Jurassic in what is now Portugal, in the Lourinhã Formation. Its only species is Dracopelta zbyszewskii. Russo and Mateus redescribed it in 2023. Dracopelta was a quadrupedal herbivore estimated at about 3 meters long.
   Dracoraptor:
     genus: Dracoraptor
     parent: Coelophysoidea
@@ -70491,7 +70593,7 @@ genera:
       - fluvial
       - coastal
     diagnostic_features:
-      - Unique combination of a neck and back that together are shorter than the femur, the tibia with the astragalus, and metatarsal III together; the first 15 caudal centra less than half as wide behind as they are long; a change in form along the tail between the 12th and 13th caudal vertebrae; a humerus shorter than the scapula; a forearm about 70% as long as the femur; and a front blade of the ilium, a tibia, a metatarsus and a third toe that are long for the length of the femur.
+      - Unique combination of a neck and back that together are shorter than the femur, the tibia with the astragalus, and metatarsal III together; the first 15 caudal centra less than half as wide behind as they are long; a change in form along the tail between the 12th and 13th caudal vertebrae; a humerus shorter than the scapula; a forearm about 70% as long as the femur; and a front blade of the ilium, a tibia and a third toe that are long for the length of the femur.
     appearance:
       integument: feathered
       evidence: inferred
@@ -70576,6 +70678,17 @@ genera:
         title: The Princeton Field Guide to Dinosaurs (3rd ed.)
         publisher: Princeton University Press
         notes: Source of the body length estimate.
+      - id: macdonald2019a
+        authors: Macdonald, I.; Currie, P. J.
+        year: 2019
+        title: "Description of a partial Dromiceiomimus (Dinosauria: Theropoda) skeleton with comments on the validity of the genus"
+        journal: Canadian Journal of Earth Sciences
+        volume: "56"
+        issue: "2"
+        pages: 129-157
+        publisher: Canadian Science Publishing
+        doi: 10.1139/cjes-2018-0162
+        notes: Tests the proportions of the limbs, and keeps the genus.
     taxonomy:
       - Life
       - Animalia
@@ -72033,6 +72146,8 @@ genera:
     locomotion: bipedal
     paleoenvironment:
       - coastal
+    diagnostic_features:
+      - Unique combination of a premaxilla that meets the prefrontal along a wide joint; a maxilla whose joint surface for the palatine is rounded, with a few large ridges; a small, short palpebral; a postorbital with a straight front edge; a short front process on the squamosal; a circular opening for the trigeminal nerve, with a gently rounded edge; a humerus with a deep groove between the lower condyles; an ulna with a strong olecranon process; and a radius and ulna whose lower ends are angular in outline.
     appearance:
       features:
         - keratinous beak
@@ -72093,6 +72208,7 @@ genera:
           completeness: fragmentary
           notes: No holotype was designated; the genus was established on the cervical vertebrae described by Virchow (1919).
         erected_in: virchow1919a
+        described_in: galton1983a
         authors: Virchow, H.
         described: 1919
     notable_specimens:
@@ -72173,6 +72289,14 @@ genera:
         pages: 141-174
         doi: 10.5194/fr-12-141-2009
         notes: Renames the Saurian Beds as formal members of the Tendaguru Formation, listing this taxon from the Middle Dinosaur Member.
+      - id: galton1983a
+        authors: Galton, P. M.
+        year: 1983
+        title: The cranial anatomy of Dryosaurus, a hypsilophodontid dinosaur from the Upper Jurassic of North America and East Africa, with a review of hypsilophodontids from the Upper Jurassic of North America
+        journal: Geologica et Palaeontologica
+        volume: "17"
+        pages: 207-243
+        notes: Designates the neotype, and lists the differences from Dryosaurus altus.
     taxonomy:
       - Life
       - Animalia
@@ -72193,7 +72317,7 @@ genera:
       - Dryosauridae
     authors: Virchow, H.
     described: 1919
-    description: Dysalotosaurus is a genus of dryosaurid ornithopod dinosaur named by Virchow in 1919. It lived during the Kimmeridgian stage of the Late Jurassic in what is now Tanzania, in the Tendaguru Formation. Its only species is Dysalotosaurus lettowvorbecki. It was described from an axis and an associated third cervical vertebra. Dysalotosaurus was a bipedal herbivore estimated at about 2.5 meters long.
+    description: Dysalotosaurus is a genus of dryosaurid ornithopod dinosaur named by Virchow in 1919. It lived during the Kimmeridgian stage of the Late Jurassic in what is now Tanzania, in the Tendaguru Formation. Its only species is Dysalotosaurus lettowvorbecki. It was described from an axis and an associated third cervical vertebra. Galton redescribed it in 1983. Dysalotosaurus was a bipedal herbivore estimated at about 2.5 meters long.
   Dysganus:
     genus: Dysganus
     parent: Ceratopsia
@@ -73084,7 +73208,6 @@ genera:
     parent: Nodosauridae
     pronunciation:
       phonetic: ed-mon-TOHN-ee-uh
-    etymology: Named after the Edmonton Formation (now the Horseshoe Canyon Formation) in Alberta, Canada, where it was first found; Edmonton itself is named after Edmonton in London, England
     diet: herbivore
     locomotion: quadrupedal
     paleoenvironment:
@@ -73114,7 +73237,7 @@ genera:
         reason: Erected by Bakker (1988) as a subgenus of Edmontonia; later workers rejected that split, and Vickaryous and colleagues (2004) list Chassternbergia among the synonyms of Edmontonia.
     species:
       - name: Edmontonia longiceps
-        etymology: From Latin 'longus' meaning 'long' and 'caput' (genitive 'capitis', contracted as '-ceps') meaning 'head', referring to the elongated skull of the type specimen.
+        etymology: Refers to the great length of the skull in proportion to those of other Late Cretaceous armored dinosaurs.
         pronunciation:
           phonetic: LONG-i-seps
         status: valid
@@ -73144,14 +73267,16 @@ genera:
             approximate: true
         size:
           weight_kg:
-            min: 350
-            max: 350
+            min: 3500
+            max: 3500
           hip_height_m:
             min: 1.5
             max: 1.5
           length_m:
-            min: 6.6
-            max: 6.6
+            min: 6
+            max: 6
+        diagnostic_features:
+          - Unique combination of a narrow palate, moderately divergent tooth rows, a robust synsacrum and small lateral spines.
         type_specimen:
           specimen_id:
             - NMC 8531
@@ -73163,6 +73288,65 @@ genera:
         described_in: livius2026a
         authors: Sternberg, C. M.
         described: 1928
+      - name: Edmontonia rugosidens
+        etymology: Refers to the roughened lower part of the tooth crowns.
+        pronunciation:
+          phonetic: roo-GOH-si-denz
+        status: valid
+        type_species: false
+        period:
+          name:
+            - Late Cretaceous
+          stage:
+            - Campanian
+          from_ma: 83.6
+          to_ma: 72.2
+        location:
+          country: US
+          locality: Sec. 16, T. 37 N., R. 8 W., north side of Milk River, Blackfeet Indian Reservation, Glacier County
+          region: Montana
+          formation: Two Medicine
+          coordinates:
+            - 48.96459
+            - -112.66441
+          region_code: US-MT
+          paleocoordinates:
+            latitude: 59.3967
+            longitude: -68.3969
+            latitude_present: 48.96459
+            longitude_present: -112.66441
+            age_ma: 77.9
+            model: GOLONKA
+            model_plate_id: 101
+            approximate: false
+        size:
+          weight_kg:
+            min: 3700
+            max: 3700
+          length_m:
+            min: 6
+            max: 6
+        diagnostic_features:
+          - Unique combination of a wide palate, no pterygoid foramen, a gracile synsacrum and large lateral spines.
+        type_specimen:
+          specimen_id:
+            - USNM 11868
+          specimen_type: holotype
+          institution: National Museum of Natural History, Smithsonian Institution
+          material: Complete skull, right lower jaw, fused atlas and axis, three other neck vertebrae, ten back vertebrae, the synsacrum, eleven tail vertebrae, seventeen ribs, chevrons, part of the right ilium, both ischia, the right pubis and fifty osteoderms
+          completeness: partial
+        synonyms:
+          - name: Panoplosaurus rugosidens
+            type: reassigned
+            reason: Combination used by Coombs (1978), who sank Edmontonia into Panoplosaurus.
+          - name: Chassternbergia rugosidens
+            type: reassigned
+            reason: Bakker (1988) made the species the type of the subgenus Chassternbergia, and Olshevsky (1991) raised it to a genus as Chassternbergia rugosidens. Carpenter (1990) rejects the subgenus.
+        erected_as: Palaeoscincus rugosidens
+        erected_in: gilmore1930a
+        described_in: livius2026a
+        authors: Gilmore, C. W.
+        described: 1930
     references:
       - id: sternberg1928a
         authors: Sternberg, C. M.
@@ -73176,7 +73360,7 @@ genera:
         year: 2024
         title: The Princeton Field Guide to Dinosaurs (3rd ed.)
         publisher: Princeton University Press
-        notes: Source of the mass estimate.
+        notes: Source of the length and mass estimates of both species.
       - id: jones2026a
         authors: Jones, B.
         year: 2026
@@ -73207,7 +73391,7 @@ genera:
         title: "Redescription of the Panoplosaurus mirus (Ankylosauria: Nodosauridae) holotype skull using computed tomography, and a new comparative scheme for panoplosaurin cranial ornamentation"
         journal: Journal of Vertebrate Paleontology
         doi: 10.1080/02724634.2026.2636589
-        notes: Gives the holotype's provenance as 11 km northwest of Morrin, distinct from the South Dakota specimen later referred to this species.
+        notes: Places the E. longiceps holotype 11 km northwest of Morrin, apart from the South Dakota specimen later referred to it. Diagnoses E. rugosidens and examines its holotype skull by CT.
       - id: vickaryous2004a
         authors: Vickaryous, M. K.; Maryańska, T.; Weishampel, D. B.
         year: 2004
@@ -73215,6 +73399,42 @@ genera:
         book: The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)
         publisher: University of California Press, Berkeley
         pages: 363-392
+      - id: gilmore1930a
+        authors: Gilmore, C. W.
+        year: 1930
+        title: On dinosaurian reptiles from the Two Medicine Formation of Montana
+        journal: Proceedings of the United States National Museum
+        volume: "77"
+        issue: "2839"
+        pages: 1-39
+        doi: 10.5479/si.00963801.77-2839.1
+        notes: Original description as Palaeoscincus rugosidens on USNM 11868, from the Two Medicine Formation of Montana.
+      - id: carpenter1990a
+        authors: Carpenter, K.
+        year: 1990
+        title: "Ankylosaur systematics: example using Panoplosaurus and Edmontonia (Ankylosauria: Nodosauridae)"
+        book: "Dinosaur Systematics: Approaches and Perspectives (Carpenter, K.; Currie, P. J., eds.)"
+        pages: 281-298
+        publisher: Cambridge University Press
+        doi: 10.1017/CBO9780511608377.024
+        notes: Keeps E. rugosidens as a species of Edmontonia, separates it from E. longiceps by the palate, synsacrum and lateral spines, and rejects the subgenus Chassternbergia.
+      - id: burns2015b
+        authors: Burns, M. E.
+        year: 2015
+        title: "Intraspecific variation in the armoured dinosaurs (Dinosauria: Ankylosauria)"
+        thesis: doctoral
+        school: University of Alberta
+        doi: 10.7939/R39K46485
+        notes: Prints the estimated UTM position of the holotype site, the source of its coordinates.
+      - id: coombs1978a
+        authors: Coombs, W. P. Jr.
+        year: 1978
+        title: The families of the ornithischian dinosaur order Ankylosauria
+        journal: Palaeontology
+        volume: "21"
+        issue: "1"
+        pages: 143-170
+        notes: Lists the species as Panoplosaurus rugosidens.
     taxonomy:
       - Life
       - Animalia
@@ -73232,7 +73452,7 @@ genera:
       - Nodosauridae
     authors: Sternberg, C. M.
     described: 1928
-    description: Edmontonia is a genus of nodosaurid ankylosaur dinosaur named by Sternberg in 1928. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Canada, in the Horseshoe Canyon Formation. Its only species is Edmontonia longiceps. Livius and colleagues redescribed it in 2026. Edmontonia was a quadrupedal herbivore estimated at about 6.6 meters long.
+    description: Edmontonia is a genus of nodosaurid ankylosaur dinosaur named by Sternberg in 1928. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Canada and the United States, in the Horseshoe Canyon and Two Medicine formations. It contains 2 species, of which Edmontonia longiceps is the type species. Livius and colleagues redescribed it in 2026. Edmontonia was a quadrupedal herbivore estimated at about 6 meters long.
   Edmontosaurus:
     genus: Edmontosaurus
     parent: Saurolophinae
@@ -73246,10 +73466,8 @@ genera:
       - fluvial
       - coastal
     diagnostic_features:
-      - Postorbital that widens strongly to the side, with a broad, bulging process for the jugal and a large, deep pocket on its inner side, behind the rim of the orbit.
-      - Prefrontal with a deep fossa on the outer half of its rear underside.
-      - Laterosphenoid with a short dorsolateral process, about half as long as the paired sphenooccipital tubercles are wide.
-      - Unique combination of a premaxilla with a lip-like front edge that curls up and back, and a deep, oval hollow at its inner front corner; two distinct foramina in the premaxilla, in the part of the circumnarial fossa in front of the nostril; a deeply hollow circumnarial fossa, set off at the rear by a thick, arched ridge on the nasal; paired frontals with a deeply hollow upper surface; a sagittal crest on the parietal that is almost straight or slightly convex downward; seven teeth to each socket in the middle of the dentary; a humerus with a moderately expanded deltopectoral crest; and a pubis with a round front blade that widens much more downward than upward.
+      - Prefrontal with a deep fossa along the margin of the orbit.
+      - Unique combination of a premaxilla with a well-developed outer edge that curls up and back; a deeply hollow fossa along the rear lower edge of the nostril; no bony crest formed by the nasals; long frontals that form a large part of the margin of the orbit, without a joint for the nasals on their upper side; and a postorbital with a large pocket along the margin of the orbit.
     appearance:
       features:
         - keratinous beak
@@ -73285,10 +73503,8 @@ genera:
         status: valid
         type_species: true
         diagnostic_features:
-          - Nasal whose front end is nearly rectangular, with a tapering expansion on its lower side.
-          - Jugal whose front process has a sharp projection on its upper half that points back and outward into the orbit.
-          - Jugal with a wide, nearly horizontal shelf at the base of its joint with the postorbital.
-          - Unique combination of a short, tall skull; a part of the snout in front of the nostrils that is no more than 25% as long as the skull; a strongly swollen, lip-like front edge of the premaxilla; a narrow bulge between the two foramina of the premaxilla; an arched rear edge of the circumnarial fossa that reaches the top of the snout; nasals that reach only slightly between the frontals, with a crenulated suture that runs straight across; a large pocket on the postorbital; and narrow tooth crowns in the middle of the dentary, more than 2.9 times as tall as wide.
+          - In skulls more than 1 m long, a nasal whose front end is expanded downward.
+          - Unique combination of a lacrimal with a long inner wall to its duct; a jugal with a nearly horizontal shelf at its joint with the postorbital; a postorbital with a tall rear process; an ischium whose secondary obturator foramen isn't closed by fused bone; and, in skulls more than 1 m long, a very wide, swollen front edge of the premaxilla, a short snout in front of the nostrils, a fossa around the nostril whose rear upper corner rises above the top of the skull, and a larger pocket on the postorbital than in E. annectens.
         period:
           name:
             - Late Cretaceous
@@ -73331,7 +73547,7 @@ genera:
             min: 4000
             max: 15900
         erected_in: lambe1917a
-        described_in: xing2017a
+        described_in: sharpe2023a
         authors: Lambe, L. M.
         described: 1917
       - name: Edmontosaurus annectens
@@ -73609,6 +73825,16 @@ genera:
         publisher: Public Library of Science
         doi: 10.1371/journal.pone.0175253
         notes: Describes the type skulls of E. regalis again and revises the diagnosis of the species.
+      - id: sharpe2023a
+        authors: Sharpe, H. S.; Powers, M. J.; Dyer, A. D.; Rhodes, M. M.; McIntosh, A. P.; Garros, C. W.; Currie, P. J.; Funston, G. F.
+        year: 2023
+        title: Craniomandibular anatomy of a juvenile specimen of Edmontosaurus regalis Lambe, 1917 clarifies issues in ontogeny and biogeography
+        journal: Journal of Vertebrate Paleontology
+        volume: "43"
+        issue: "5"
+        pages: e2326644
+        doi: 10.1080/02724634.2024.2326644
+        notes: Describes a young E. regalis, and revises the diagnoses of the genus and the species.
     taxonomy:
       - Life
       - Animalia
@@ -73635,7 +73861,7 @@ genera:
       - Saurolophinae
     authors: Lambe, L. M.
     described: 1917
-    description: Edmontosaurus is a genus of saurolophine ornithopod dinosaur named by Lambe in 1917. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Canada and the United States, in the Horseshoe Canyon and Lance formations. It contains 2 species, of which Edmontosaurus regalis is the type species. Xing and colleagues redescribed it in 2017. Edmontosaurus was a facultatively bipedal herbivore estimated at 7 to 15 meters long. Well-known specimens include "AMNH mummy", "Senckenberg mummy" and "Dakota".
+    description: Edmontosaurus is a genus of saurolophine ornithopod dinosaur named by Lambe in 1917. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now Canada and the United States, in the Horseshoe Canyon and Lance formations. It contains 2 species, of which Edmontosaurus regalis is the type species. Sharpe and colleagues redescribed it in 2023. Edmontosaurus was a facultatively bipedal herbivore estimated at 7 to 15 meters long. Well-known specimens include "AMNH mummy", "Senckenberg mummy" and "Dakota".
   Efraasia:
     genus: Efraasia
     parent: Sauropodomorpha
@@ -75753,7 +75979,6 @@ genera:
       - fluvial
       - arid
     diagnostic_features:
-      - Basisphenoid with an extra fossa on the side, behind the canal for the internal carotid artery.
       - Humerus whose lower end is only half as wide as its upper end.
       - Pubis with a large, nearly circular obturator foramen, twice as tall as the upper part of the shaft is thick.
     appearance:
@@ -75814,6 +76039,7 @@ genera:
           material: Disarticulated partial skeleton including parietal, supraoccipital, basisphenoid, parasphenoid, right dentary, surangular and angular, isolated cheek tooth, fragmentary cervical, dorsal, sacral and caudal vertebrae, scapulae, humeri, radius, six manual phalanges, ilia, ischia, pubes, femora, tibiae, fibulae, right metatarsals II and III and three pedal phalanges.
           completeness: partial
         erected_in: butler2007a
+        described_in: butler2010b
         authors: Butler, R. J.; Smith, R. M.; Norman, D. B.
         described: 2007
     references:
@@ -75883,6 +76109,17 @@ genera:
         pages: "103120"
         doi: 10.1016/j.earscirev.2020.103120
         notes: Records Eocursor's reassignment from the lower to the upper Elliot Formation.
+      - id: butler2010b
+        authors: Butler, R. J.
+        year: 2010
+        title: The anatomy of the basal ornithischian dinosaur Eocursor parvus from the lower Elliot Formation (Late Triassic) of South Africa
+        journal: Zoological Journal of the Linnean Society
+        volume: "160"
+        issue: "4"
+        pages: 648-684
+        publisher: Oxford University Press
+        doi: 10.1111/j.1096-3642.2009.00631.x
+        notes: Describes the skeleton in full and revises the diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -75896,7 +76133,7 @@ genera:
       - Ornithischia
     authors: Butler, R. J.; Smith, R. M.; Norman, D. B.
     described: 2007
-    description: Eocursor is a genus of ornithischian dinosaur of uncertain placement named by Butler and colleagues in 2007. It lived during the Hettangian to Sinemurian stages of the Early Jurassic in what is now South Africa, in the Elliot Formation. Its only species is Eocursor parvus. Eocursor was a bipedal herbivore estimated at about 1 meter long. Aspects of its classification are disputed.
+    description: Eocursor is a genus of ornithischian dinosaur of uncertain placement named by Butler and colleagues in 2007. It lived during the Hettangian to Sinemurian stages of the Early Jurassic in what is now South Africa, in the Elliot Formation. Its only species is Eocursor parvus. Butler redescribed it in 2010. Eocursor was a bipedal herbivore estimated at about 1 meter long. Aspects of its classification are disputed.
   Eodromaeus:
     genus: Eodromaeus
     parent: Theropoda
@@ -77382,9 +77619,11 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Middle and rear dorsal vertebrae with extra joint processes that extend downward and outward from the hyposphene.
+      - Dorsal vertebrae with extra joint processes that extend downward and outward from the hyposphene.
       - Dorsal vertebrae with a strong lamina between the prezygapophyses.
       - Hind foot with two, two, three, two and no phalanges in digits I to V.
+      - Dorsal vertebrae with a deep pleurocoel that fills almost the whole side of the centrum (putative autapomorphy).
+      - Front and middle dorsal vertebrae with a thin extra lamina from the prespinal to the spinodiapophyseal lamina, which borders a long fossa (putative autapomorphy).
       - Unique combination of dorsal vertebrae with flat, three-sided processes that project outward from the top of the spinodiapophyseal laminae; and hyposphene-hypantrum joints in the first 14 caudal vertebrae.
     appearance:
       integument: scaled
@@ -77448,7 +77687,7 @@ genera:
             min: 2.3
             max: 2.3
         erected_in: powell1990a
-        described_in: martínez2004a
+        described_in: casal2010a
         authors: Powell, J. E.
         described: 1990
     notable_specimens:
@@ -77485,6 +77724,17 @@ genera:
         pages: 107-120
         doi: 10.1671/9.1
         notes: Revises the holotype's horizon to the lower part of the Bajo Barreal Formation.
+      - id: casal2010a
+        authors: Casal, G.; Ibiricu, L.
+        year: 2010
+        title: "Materiales asignables a Epachthosaurus Powell, 1990 (Sauropoda: Titanosauria), de la Formación Bajo Barreal, Cretácico Superior, Chubut, Argentina"
+        journal: Revista Brasileira de Paleontologia
+        volume: "13"
+        issue: "3"
+        pages: 247-256
+        publisher: Sociedade Brasileira de Paleontologia
+        doi: 10.4072/rbp.2010.3.08
+        notes: Refers two more specimens to the genus and extends the diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -77513,7 +77763,7 @@ genera:
       - Lithostrotia
     authors: Powell, J. E.
     described: 1990
-    description: Epachthosaurus is a genus of lithostrotian sauropod dinosaur named by Powell in 1990. It lived during the Cenomanian to Turonian stages of the Late Cretaceous in what is now Argentina, in the Bajo Barreal Formation. Its only species is Epachthosaurus sciuttoi. It was described from an incomplete posterior dorsal vertebra. Martínez and colleagues redescribed it in 2004. Epachthosaurus was a quadrupedal herbivore estimated at about 13 meters long.
+    description: Epachthosaurus is a genus of lithostrotian sauropod dinosaur named by Powell in 1990. It lived during the Cenomanian to Turonian stages of the Late Cretaceous in what is now Argentina, in the Bajo Barreal Formation. Its only species is Epachthosaurus sciuttoi. It was described from an incomplete posterior dorsal vertebra. Casal and Ibiricu redescribed it in 2010. Epachthosaurus was a quadrupedal herbivore estimated at about 13 meters long.
   Epichirostenotes:
     genus: Epichirostenotes
     parent: Caenagnathidae
@@ -79621,7 +79871,10 @@ genera:
     paleoenvironment:
       - coastal
     diagnostic_features:
-      - Unique combination of a frontal with a very deep notch for the orbit, which leaves only short contacts with the prefrontal and nasal; a jugal that forms much of the lower edge of the skull, so that the quadratojugal and maxilla don't touch; an opening behind the parietals; front cervical vertebrae without an anterior centrodiapophyseal lamina; cervical vertebrae with strong prespinal and postspinal laminae; an acromion of the scapula that projects strongly backward; and an astragalus twice as wide as it is high and as it is long.
+      - Pubis whose joint for the ischium is separated from the symphysis by a bridge of bone without a joint surface.
+      - Astragalus twice as wide as it is high and as it is long.
+      - Astragalus with a divided ascending process.
+      - Unique combination of a long, narrow frontal with a very deep notch for the orbit, which leaves only short contacts with the prefrontal and nasal; a jugal that forms much of the lower edge of the skull, so that the quadratojugal and maxilla don't touch, and part of the lower margin of the orbit; an opening behind the parietals; a single opening for the optic nerves; front cervical vertebrae without an anterior centrodiapophyseal lamina; cervical vertebrae with strong prespinal and postspinal laminae; an acromion of the scapula that projects strongly backward; and a tibia whose cnemial crest points forward and outward.
     appearance:
       integument: scaled
       evidence: inferred
@@ -79676,7 +79929,7 @@ genera:
           material: Partial skeleton including vertebrae, limb bones
           completeness: partial
         erected_in: sander2006a
-        described_in: carballido2013a
+        described_in: carballido2020a
         authors: Sander, P. M.; Mateus, O.; Laven, T.; Knötschke, N.
         described: 2006
     notable_specimens:
@@ -79773,6 +80026,28 @@ genera:
         volume: "5"
         pages: e3217
         doi: 10.7717/peerj.3217
+      - id: carballido2020a
+        authors: Carballido, J. L.; Scheil, M.; Knötschke, N.; Sander, P. M.
+        year: 2020
+        title: The appendicular skeleton of the dwarf macronarian sauropod Europasaurus holgeri from the Late Jurassic of Germany and a re-evaluation of its systematic affinities
+        journal: Journal of Systematic Palaeontology
+        volume: "18"
+        issue: "9"
+        pages: 739-781
+        publisher: Informa UK Limited
+        doi: 10.1080/14772019.2019.1683770
+        notes: Describes the limbs and emends the diagnosis.
+      - id: marpmann2015a
+        authors: Marpmann, J. S.; Carballido, J. L.; Sander, P. M.; Knötschke, N.
+        year: 2015
+        title: "Cranial anatomy of the Late Jurassic dwarf sauropod Europasaurus holgeri (Dinosauria, Camarasauromorpha): ontogenetic changes and size dimorphism"
+        journal: Journal of Systematic Palaeontology
+        volume: "13"
+        issue: "3"
+        pages: 221-263
+        publisher: Informa UK Limited
+        doi: 10.1080/14772019.2013.875074
+        notes: Describes the skull and emends the diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -79797,7 +80072,7 @@ genera:
       - Camarasauromorpha
     authors: Sander, P. M.; Mateus, O.; Laven, T.; Knötschke, N.
     described: 2006
-    description: Europasaurus is a genus of camarasauromorph sauropod dinosaur named by Sander and colleagues in 2006. It lived during the Kimmeridgian stage of the Late Jurassic in what is now Germany, in the Süntel Formation. Its only species is Europasaurus holgeri. It was described from a partial skeleton including vertebrae, limb bones. Carballido and Sander redescribed it in 2013. Europasaurus was a quadrupedal herbivore estimated at 5.7 to 6.2 meters long. Aspects of its classification are disputed.
+    description: Europasaurus is a genus of camarasauromorph sauropod dinosaur named by Sander and colleagues in 2006. It lived during the Kimmeridgian stage of the Late Jurassic in what is now Germany, in the Süntel Formation. Its only species is Europasaurus holgeri. It was described from a partial skeleton including vertebrae, limb bones. Carballido and colleagues redescribed it in 2020. Europasaurus was a quadrupedal herbivore estimated at 5.7 to 6.2 meters long. Aspects of its classification are disputed.
   Europatitan:
     genus: Europatitan
     parent: Somphospondyli
@@ -80592,12 +80867,10 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Expansive, open pneumatic cavities in basioccipital and basisphenoid with basisphenoidal recess directed ventrally
-      - Extensive subcondylar pneumatic recesses lateral to the occipital condyle
-      - One enlarged tooth at anteriormost end of dentary (first alveolus hypertrophied, housing tooth with twice cross-sectional area of posterior teeth)
-      - Laterally deflected and biconcave apex of the deltopectoral crest
-      - Posterior tuberosity on distal end of humerus opposite the radial condyle
-      - Flexor tubercle of phalanx I-II with well-defined collateral pits on distal aspect
+      - Jugal whose front process, toward the maxilla, has a deeply concave lower edge (putative autapomorphy).
+      - Frontal with a long joint surface for the postorbital that faces up and outward, in front of the postorbital process (putative autapomorphy).
+      - Parietals with a pair of deep pits beside the midline, at the suture with the frontals (putative autapomorphy).
+      - Unique combination of a thin, ridge-like sagittal crest on the parietal; a squamosal whose upper lip partly wraps around the process of the postorbital at their joint; wide, deep, highly pneumatic hollows below the occipital condyle and the ear region, each with several smaller pits; an inflated, pneumatic basisphenoid with a greatly enlarged recess; a dentary without a shelf along its outer side; cone-shaped teeth without denticles in the first five positions of the dentary; cervical vertebrae with a ridge along the middle of the groove on the underside; front dorsal vertebrae with an infraprezygapophyseal fossa divided into three, and an extra posterior centrodiapophyseal lamina; rear caudal centra more than four times as long as wide; chevrons in the middle of the tail with distinct tubercles at the front; a strong pubic tubercle that points back and outward, at the front edge of the hip socket; a humerus with a greatly enlarged, oblique entepicondyle, with a concave rear edge and a groove that runs up the shaft; and a second bone of the thumb with deep ligament pits set far toward its tip.
     appearance:
       features:
         - elongate neck
@@ -80663,6 +80936,7 @@ genera:
             min: 100
             max: 100
         erected_in: kirkland2005a
+        described_in: freimuth2026a
         authors: Kirkland, J. I.; Zanno, L. E.; Sampson, S. D.; Clark, J. M.; DeBlieux, D. D.
         described: 2005
     references:
@@ -80714,7 +80988,7 @@ genera:
       - Therizinosauria
     authors: Kirkland, J. I.; Zanno, L. E.; Sampson, S. D.; Clark, J. M.; DeBlieux, D. D.
     described: 2005
-    description: Falcarius is a genus of therizinosaurian theropod dinosaur named by Kirkland and colleagues in 2005. It lived during the Barremian stage of the Early Cretaceous in what is now the United States, in the Cedar Mountain Formation. Its only species is Falcarius utahensis. It was described from a partial braincase. Falcarius was a bipedal omnivore estimated at 4 to 5 meters long.
+    description: Falcarius is a genus of therizinosaurian theropod dinosaur named by Kirkland and colleagues in 2005. It lived during the Barremian stage of the Early Cretaceous in what is now the United States, in the Cedar Mountain Formation. Its only species is Falcarius utahensis. It was described from a partial braincase. Freimuth and colleagues redescribed it in 2026. Falcarius was a bipedal omnivore estimated at 4 to 5 meters long.
   Ferenceratops:
     genus: Ferenceratops
     parent: Cerapoda
@@ -80728,10 +81002,7 @@ genera:
     diet: herbivore
     locomotion: bipedal
     diagnostic_features:
-      - Scapula with a narrow, strap-like scapular blade bearing a distal expansion.
-      - Well-developed, upwardly concave acromial process of the scapula.
-      - Coracoid with an extremely elongate and slender sternal process that projects well below the ventral margin of the glenoid.
-      - Gently curved ischium that lacks an obturator process.
+      - Unique combination of a scapula with a narrow, strap-like blade that widens at its far end, and a large acromial process that curves upward; a coracoid with a very long, slender sternal process that projects well below the glenoid; and a gently curved ischium without an obturator process.
     paleoenvironment:
       - fluvial
     appearance:
@@ -80779,6 +81050,7 @@ genera:
           completeness: partial
         erected_as: Zalmoxes shqiperorum
         erected_in: weishampel2003a
+        described_in: maidment2026a
         authors: Weishampel, D. B.; Jianu, C.; Csiki, Z.; Norman, D. B.
         described: 2003
     notable_specimens:
@@ -80849,7 +81121,7 @@ genera:
       - Cerapoda
     authors: Maidment, S. C. R.; Butler, R. J.; Brusatte, S. L.; Meade, L. E.; Augustin, F. J.; Csiki-Sava, Z.; Ősi, A.
     described: 2026
-    description: Ferenceratops is a genus of cerapod ornithischian dinosaur of uncertain placement within Cerapoda named by Maidment and colleagues in 2026. It lived during the Maastrichtian stage of the Late Cretaceous in what is now Romania, in the Sânpetru Formation. Its only species is Ferenceratops shqiperorum, first named Zalmoxes shqiperorum. Ferenceratops was a bipedal herbivore. Aspects of its classification are disputed.
+    description: Ferenceratops is a genus of cerapod ornithischian dinosaur of uncertain placement within Cerapoda named by Maidment and colleagues in 2026. It lived during the Maastrichtian stage of the Late Cretaceous in what is now Romania, in the Sânpetru Formation. Its only species is Ferenceratops shqiperorum, first named Zalmoxes shqiperorum. Maidment and colleagues redescribed it in 2026. Ferenceratops was a bipedal herbivore. Aspects of its classification are disputed.
   Ferganasaurus:
     genus: Ferganasaurus
     parent: Eusauropoda
@@ -80861,12 +81133,7 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Femur shaft with sigmoid curve (primitive retention unique among neosauropods)
-      - Fourth trochanter of femur blade-like with acuminate apex (primitive retention)
-      - Single midline lamina supporting hyposphene from below on dorsal neural arches
-      - Ischiadic peduncle of ilium greatly reduced
-      - Proximal and distal portions of pubis located in the same plane
-      - Cnemial crest of tibia laterally projecting
+      - Unique combination of rear dorsal vertebrae with pleurocoels and centra that are slightly convex in front and hollow behind; dorsal vertebrae with a centroparapophyseal lamina, and with a single midline lamina that supports the hyposphene from below; five fused sacral vertebrae, with fused neural spines; front caudal vertebrae with centra that are slightly hollow in front and convex behind, and with fan-like ribs; an ilium with a greatly reduced ischial peduncle; a femur with a shaft that is slightly S-curved, and a blade-like, pointed fourth trochanter on its inner rear edge; a tibia with a nearly round upper end; and an astragalus that narrows inward and has a convex underside.
     appearance:
       integument: scaled
       evidence: inferred
@@ -81105,10 +81372,7 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Penultimate pedal phalanges in digits III and IV equal or subequal in proximodistal length to the preceding phalanx, rather than shorter as in all other leptoceratopsids with preserved material
-      - Astragalus and tibia coossified, a condition otherwise reported in only one Montanoceratops specimen among leptoceratopsids
-      - Distal end of ulna proportionally broader relative to radius length than in Leptoceratops
-      - Distal end of ulna medially bowed, unlike the straight distal ulna of penecontemporaneous Maastrichtian leptoceratopsids Leptoceratops and Montanoceratops
+      - Unique combination of a second-to-last bone in the third and fourth toes that is about as long as the one before it, or longer; an astragalus fused to the tibia; and an ulna whose lower end is broad for the length of the radius and bends inward.
     appearance:
       features:
         - keratinous beak
@@ -81214,11 +81478,12 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Rostral maxillary fossa located caudal to the first tooth position
-      - Otoccipital bears a dorsoventrally elongate fossa on the medial surface of the occipital condyle located directly caudal to the medial opening of CN XII
-      - Rostrocaudally oriented ventral canal on the prootic
-      - Dorsal margin of the axis neural spine is parallel with the dorsal suture of the centrum, forming an angle of essentially 0
-      - Ischial shaft has bulbous thickening along the dorsal margin directly distal to the obturator process
+      - Maxilla with a fossa at the front that lies behind the first tooth position (putative autapomorphy).
+      - Otoccipital with a tall fossa on the inner side of the occipital condyle, just behind the inner opening for the hypoglossal nerve.
+      - Prootic with a canal along its underside that runs from front to back.
+      - Axis with a neural spine whose upper edge runs parallel to the centrum.
+      - Ischium with a bulbous swelling on the upper edge of the shaft, just beyond the obturator process.
+      - Unique combination of a prepubic process with a strong swelling on the outer side of its base; a jugal whose lower rear prong fits into a groove along the lower edge of the quadratojugal; dentary teeth whose outer wear surfaces end abruptly near the base of the crown and form a slanting shelf; and a scapula with a low, round tuberosity on the inner side, opposite the ridge of the glenoid.
     appearance:
       integument: scaled
       evidence: inferred
@@ -81322,9 +81587,9 @@ genera:
       - fluvial
       - coastal
     diagnostic_features:
-      - Tall, smooth squamosal bar with a single row of six nodes in the primary node row.
-      - Single small corner node just ventral to the primary node row on the squamosal.
-      - Dorsal surface of frontoparietal and associated peripheral elements covered with small dorsoventrally orientated foramina resulting in a distinct pitted surface texture.
+      - Squamosal with a tall, smooth bar below the row of nodes, of the same height throughout its length.
+      - Dome and the bones around it covered with many small openings, which give the surface a pitted texture.
+      - Unique combination of a single row of six main nodes on the squamosal, with one small corner node just below it; a parietal whose rear extension on the midline turns downward; supratemporal fenestrae that close very early in life; deep grooves on the frontal between the supraorbital lobe and the frontonasal boss; and a slit-like roof of the temporal chamber on the parietal.
     appearance:
       features:
         - cranial dome
@@ -81450,12 +81715,18 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Two procumbent premaxillary teeth with crowns extending beyond the external border of the premaxillae
-      - Anteriormost dentary tooth filiform
-      - In dorsoventral view, anteromedian incision of the frontals at the contact with the nasals
-      - Angular step above the distomedial condyle of quadrate; distomedial condyle more distally expanded than distolateral condyle
-      - Insertion of muscle adductor mandibulae externus superficialis (mAMES) on the lateral surface of the coronoid process of dentary with unique ventrolateral extension
-      - Quadratomandibular cotylus located well above the occlusal plane; dorsoventrally expanded angular with ventral margin strongly raised posterodorsally
+      - Two premaxillary teeth that point forward, with crowns that reach beyond the outer edge of the bone.
+      - Frontals with a notch at the front of the midline, where they meet the nasals.
+      - Frontals with a lengthwise groove along the lower inner edge.
+      - Olfactory lobes of the brain that reach back to the front edge of the postorbital process of the laterosphenoid.
+      - Postorbital with almost no process for the jugal, only a smooth, low bump.
+      - Quadrate with an angular step above the inner condyle at its lower end.
+      - Quadrate whose inner lower condyle extends farther down than the outer one.
+      - Dentary teeth of adults with a main ridge that folds toward the front, so that it looks like a wave from above.
+      - First dentary tooth that is thin and thread-like.
+      - Dentary with the attachment of the outer jaw-closing muscle on the outer side of the coronoid process.
+      - Angular that is tall, with a lower edge that rises steeply toward the rear.
+      - Unique combination of a jaw joint that lies well above the level of the teeth; a femur with a fourth trochanter that twists inward toward the top, and a lesser trochanter that is long from front to back, in grown animals; and a fifth metatarsal that is strongly reduced and set behind and between metatarsals III and IV.
     appearance:
       integument: scaled
       evidence: inferred
@@ -81586,11 +81857,7 @@ genera:
       - fluvial
       - lacustrine
     diagnostic_features:
-      - Tibia condyles are round, with medial condyle larger than lateral condyle.
-      - Intercondylar notch is deep and 'V'-shaped.
-      - Lateral condyle is strongly removed from the posterior end of the main body of the proximal tibia.
-      - Fibula shaft with uniform anteroposterior width throughout most of its length.
-      - Distal end of fibula anteroposterior width is 90% of the width of the proximal fibular head.
+      - Unique combination of a tibia with rounded upper condyles, the inner one larger than the outer, a deep, V-shaped notch between them, and an outer condyle set well apart from the rear of the bone; and a fibula with a shaft that keeps an even width for most of its length, and a lower end 90% as wide as the head.
     appearance:
       integument: scaled
       evidence: inferred
@@ -81705,12 +81972,13 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Dorsal profile of combined frontals forming a stepped triangle, the base of the triangle corresponding to the frontal-parietal suture.
-      - Short, dorsally directed protuberance on anterolateral corner of frontal at posterior edge of prefrontal contact.
-      - Large foramen on ventromedial surface of quadratojugal wing of quadrate bordered medially by strong ridge.
-      - Humerus with medial ridge extending entire preserved length of the element.
-      - Humerus with ridge extending mediodistally from distal edge of deltopectoral crest onto anterior surface of humerus.
-      - Anterior dorsal vertebra procoelous.
+      - Frontals that together form a stepped triangle from above, with its base at the suture with the parietals.
+      - Frontal with a short knob that points upward at its front outer corner, at the rear edge of the joint for the prefrontal.
+      - Quadrate with a large opening on the lower inner side of the quadratojugal wing, bordered by a strong ridge on its inner side.
+      - Humerus with a ridge along the whole inner side.
+      - Humerus with a ridge that runs from the lower end of the deltopectoral crest down and inward across the front of the bone.
+      - Front dorsal vertebra with a centrum that is hollow in front.
+      - Scapula with a tall, spike-like acromial process, as tall as the blade is at its narrowest (not unique).
     appearance:
       features:
         - keratinous beak
@@ -81854,12 +82122,8 @@ genera:
       - fluvial
       - lacustrine
     diagnostic_features:
-      - Premaxillary crowns small and subequal in size, expanded labiolingually and mesiodistally above the root (autapomorphic within Heterodontosauridae).
-      - Denticles extend over half of the maxillary/dentary crowns, not restricted to apical third (autapomorphic within Heterodontosauridae).
-      - Dentary caniniform present but apicobasal height does not exceed that of the largest dentary cheek tooth crown (autapomorphic within Ornithischia).
-      - Small, unserrated, peg-like and procumbent tooth present anterior to the dentary caniniform (autapomorphic within Ornithischia).
-      - Distal end of tibia with anteromedial flange (autapomorphic within Ornithischia).
-      - Apex of ascending process of astragalus formed by a separate ossification; two large foramina pierce anterior surface of ascending process (autapomorphic within Ornithischia).
+      - Tibia with a strong flange at the front inner corner of its lower end (putative autapomorphy).
+      - Dentary with an unusually small tooth right behind the canine-like one (not unique).
     appearance:
       integument: scaled
       evidence: inferred
@@ -81919,6 +82183,7 @@ genera:
             min: 1
             max: 1
         erected_in: butler2010a
+        described_in: sereno2012a
         authors: Butler, R. J.; Galton, P. M.; Porro, L. B.; Chiappe, L. M.; Henderson, D. M.; Erickson, G. M.
         described: 2010
     references:
@@ -81951,6 +82216,16 @@ genera:
         pages: e7803
         doi: 10.7717/peerj.7803
         notes: Gives a recalibrated 152.77 Ma for the base of the Brushy Basin Member.
+      - id: sereno2012a
+        authors: Sereno, P. C.
+        year: 2012
+        title: Taxonomy, morphology, masticatory function and phylogeny of heterodontosaurid dinosaurs
+        journal: ZooKeys
+        publisher: Pensoft Publishers
+        volume: "226"
+        pages: 1-225
+        doi: 10.3897/zookeys.226.2840
+        notes: Revises the diagnosis, and reviews the characters of the earlier ones.
     taxonomy:
       - Life
       - Animalia
@@ -81965,7 +82240,7 @@ genera:
       - Heterodontosauridae
     authors: Butler, R. J.; Galton, P. M.; Porro, L. B.; Chiappe, L. M.; Henderson, D. M.; Erickson, G. M.
     described: 2010
-    description: Fruitadens is a genus of heterodontosaurid ornithischian dinosaur named by Butler and colleagues in 2010. It lived during the Kimmeridgian stage of the Late Jurassic in what is now the United States, in the Morrison Formation. Its only species is Fruitadens haagarorum. Fruitadens was a bipedal herbivore estimated at 0.65 to 0.75 meters long.
+    description: Fruitadens is a genus of heterodontosaurid ornithischian dinosaur named by Butler and colleagues in 2010. It lived during the Kimmeridgian stage of the Late Jurassic in what is now the United States, in the Morrison Formation. Its only species is Fruitadens haagarorum. Sereno redescribed it in 2012. Fruitadens was a bipedal herbivore estimated at 0.65 to 0.75 meters long.
   Fujianvenator:
     genus: Fujianvenator
     parent: Anchiornithidae
@@ -81977,12 +82252,9 @@ genera:
     paleoenvironment:
       - wetland
     diagnostic_features:
-      - Metacarpals I and II with asymmetric ginglymoid distal articulations bearing hypertrophied medial condyles projecting medially well beyond the medial margin of the shaft (autapomorphy)
-      - Tibia twice as long as the femur, markedly exceeding the ratio in all other known Mesozoic theropods (autapomorphy)
-      - Short ischium with obturator process distally located and constricted at its base, and posterior process distally located (autapomorphy)
-      - Chevrons posterior to the fourth caudal vertebra twice longer anteroposteriorly than dorsoventrally
-      - Scapula less than half the length of the humerus
-      - Pubic apron mediolaterally broad and imperforated
+      - Short ischium with both the obturator process and the rear process set far down the shaft (putative autapomorphy).
+      - Tibia twice as long as the femur (putative autapomorphy).
+      - Unique combination of chevrons behind the fourth caudal vertebra that are twice as long as they are tall; a scapula less than half as long as the humerus; a sternum of bone; a humerus longer than the femur; metacarpals I and II whose lower joint has a greatly enlarged inner condyle; a thumb claw much larger than the other claws of the hand; a first bone of the second finger that is longer than the second; a wide pubic apron without an opening; and a metatarsal II that is wider than the others.
     appearance:
       features:
         - feathered wings
@@ -82104,12 +82376,8 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Fused interdental plates in both maxilla and dentary (convergent with dromaeosaurids)
-      - Narrow, mediolaterally compressed dentary
-      - Narrow blade-like teeth with oblique blood grooves (convergent with tyrannosaurids)
-      - Ulna-to-humerus ratio of 0.92, significantly higher than all other carnosaurs except Xuanhanosaurus
-      - Relatively larger hands with better-developed unguals than Allosaurus
-      - Pubic peduncle lateromedially wider than anteroposteriorly long; ascending process of astragalus taller than in all other known carnosaurs
+      - Forearm long for the upper arm, with an ulna 0.92 times as long as the humerus (putative autapomorphy).
+      - Ilium with a pubic peduncle that is wider from side to side than it is long from front to back (not unique).
     appearance:
       integument: scaled
       evidence: inferred
@@ -82126,9 +82394,6 @@ genera:
       - name: Kitadanisaurus
         type: nomen nudum
         reason: Informal name used for material now considered referable to Fukuiraptor.
-      - name: Katsuyamasaurus
-        type: nomen nudum
-        reason: Informal name; never met ICZN requirements for formal publication and is treated as referable to Fukuiraptor. Per Olshevsky's Dinosaur Genera List.
     species:
       - name: Fukuiraptor kitadaniensis
         etymology: Named for the Kitadani Formation, the geological unit in Fukui Prefecture, Japan, where the holotype was discovered.
@@ -82181,6 +82446,7 @@ genera:
             min: 175
             max: 590
         erected_in: azuma2000a
+        described_in: carrano2012a
         authors: Azuma, Y.; Currie, P. J.
         described: 2000
     references:
@@ -82261,7 +82527,7 @@ genera:
       - Megaraptora
     authors: Azuma, Y.; Currie, P. J.
     described: 2000
-    description: Fukuiraptor is a genus of megaraptoran theropod dinosaur of uncertain placement within Megaraptora named by Azuma and Currie in 2000. It lived during the Aptian stage of the Early Cretaceous in what is now Japan, in the Kitadani Formation. Its only species is Fukuiraptor kitadaniensis. Fukuiraptor was a bipedal carnivore estimated at about 4.2 meters long. Aspects of its classification are disputed.
+    description: Fukuiraptor is a genus of megaraptoran theropod dinosaur of uncertain placement within Megaraptora named by Azuma and Currie in 2000. It lived during the Aptian stage of the Early Cretaceous in what is now Japan, in the Kitadani Formation. Its only species is Fukuiraptor kitadaniensis. Carrano and colleagues redescribed it in 2012. Fukuiraptor was a bipedal carnivore estimated at about 4.2 meters long. Aspects of its classification are disputed.
   Fukuisaurus:
     genus: Fukuisaurus
     parent: Styracosterna
@@ -82274,11 +82540,7 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Robust, interdigitated maxilla-vomer articular surface with horizontally running ridges and grooves, indicating uniquely derived absence of pleurokinesis
-      - Large oval-shaped foramen on ventral surface of premaxilla midway between anterior tip and primary palate, connected to anterodorsal and anterior-edge foramina
-      - Lacrimal process of maxilla elevated with antorbital fenestra displaced medially to posterodorsal surface, lacking laterally exposed antorbital fenestra margin or fossa
-      - Jugal process of maxilla lacking long posterolateral projection; jugal process short and without posterolateral extension
-      - Notch on jugal wing of quadrate circular in outline, with smooth surface indicating a paraquadratic foramen
+      - Unique combination of a narrow snout with a primary palate that lies far back; a low maxilla with 20 tooth positions, and with ridges and grooves on the front of its inner side that lock it to the vomer; a jugal with an opening on the outer side of its front process, and with a rear process that has a straight rear edge and a square lower corner; a deep dentary with 19 tooth positions and a short coronoid process; a surangular with a process that points forward and down from the front edge of the jaw joint; and a sternal plate with a straight outer edge.
     appearance:
       features:
         - keratinous beak
@@ -82482,11 +82744,7 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Elongated asymmetric tooth crown with a weak or absent labial groove and without lingual concavity
-      - Epipophysis of the cervical vertebra well-developed and stalk-like
-      - Transverse width of the proximal end of the humerus approximately 32% of humerus length
-      - Metacarpal length approximately 48% of radius length
-      - Distal end of the ischia slightly expanded
+      - Unique combination of long, asymmetrical tooth crowns with a weak or missing groove on the outer side, and without a hollow on the inner side; a cervical vertebra with a well-developed, stalk-like epipophysis; a humerus whose upper end is about 32% as wide as the bone is long; metacarpals about 48% as long as the radius; and ischia with slightly widened lower ends.
     appearance:
       features:
         - elongate neck
@@ -82629,12 +82887,17 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Unusually large external naris slightly smaller than antorbital fenestra in dorsoventral height; large premaxillary fenestra subequal in size to maxillary fenestra.
-      - "Highly heterodont dentition with robust unserrated teeth: small spatulate anterior teeth, large posteriorly curved middle teeth, and small nearly symmetrical posterior teeth."
-      - Anterior and middle cervical vertebrae with transversely bifid neural spines, a feature unknown in any other theropod.
-      - Dorsoventrally bifurcated sacral ribs, a feature previously unreported in any other theropod.
-      - Middle caudal vertebrae with distally bifid prezygapophyses, not reported in any dinosaur previously.
-      - Caudal zygapophyseal facets expanded to be substantially wider than the zygapophyseal processes.
+      - Maxilla with a large maxillary fenestra that extends far above the suprantral strut.
+      - Jugal whose front branch has a thick, rounded upper edge that passes smoothly into the outer side.
+      - Ectopterygoid with a forked rear end for the pterygoid.
+      - Strong, unserrated teeth of three forms, which are small and spatula-shaped in front, large and curved backward in the middle, and small and nearly symmetrical at the rear.
+      - Middle to rear cervical vertebrae with many laminae around the neural canal, which enclose deep, wide grooves and extra deep sockets.
+      - Front cervical vertebrae with laminae that join between the zygapophyses to form a wide platform.
+      - Dorsal, sacral and front caudal vertebrae with a strongly curved hyposphene and laminae that form a socket for the prezygapophysis of the next vertebra.
+      - Sacral ribs that are forked into an upper and a lower branch.
+      - Caudal vertebrae whose zygapophyseal joint surfaces are much wider than the processes that bear them.
+      - Middle caudal vertebrae with prezygapophyses that are forked at the tip.
+      - Unique combination of a large, oval opening in the lacrimal, on the inner wall of the antorbital fossa; and middle and rear cervical vertebrae with neural spines that are split from side to side.
     appearance:
       features:
         - elongate neck
@@ -82701,6 +82964,7 @@ genera:
             min: 25
             max: 25
         erected_in: azuma2016a
+        described_in: hattori2021a
         authors: Azuma, Y.; Xu, X.; Shibata, M.; Kawabe, S.; Miyata, K.; Imai, T.
         described: 2016
     references:
@@ -82768,7 +83032,7 @@ genera:
       - Maniraptora
     authors: Azuma, Y.; Xu, X.; Shibata, M.; Kawabe, S.; Miyata, K.; Imai, T.
     described: 2016
-    description: Fukuivenator is a genus of maniraptoran theropod dinosaur of uncertain placement within Maniraptora named by Azuma and colleagues in 2016. It lived during the Aptian stage of the Early Cretaceous in what is now Japan, in the Kitadani Formation. Its only species is Fukuivenator paradoxus. Fukuivenator was a bipedal carnivore estimated at about 2.5 meters long. Aspects of its classification are disputed.
+    description: Fukuivenator is a genus of maniraptoran theropod dinosaur of uncertain placement within Maniraptora named by Azuma and colleagues in 2016. It lived during the Aptian stage of the Early Cretaceous in what is now Japan, in the Kitadani Formation. Its only species is Fukuivenator paradoxus. Hattori and colleagues redescribed it in 2021. Fukuivenator was a bipedal carnivore estimated at about 2.5 meters long. Aspects of its classification are disputed.
   Fulengia:
     genus: Fulengia
     parent: Massospondylidae
@@ -83067,11 +83331,10 @@ genera:
       - fluvial
       - coastal
     diagnostic_features:
-      - Supraorbital horncores project significantly anteriorly with slight medial curvature and oval cross section (thicker dorsoventrally than transversely)
-      - Anteroventral process of the nasal is broad and elongate, dorsolaterally overlying the posteroventral process of the premaxilla
-      - Epiparietals relatively small compared to episquamosals and epiparietosquamosals
-      - Pubic process of the ischium narrow (narrower than the shaft)
-      - Prefrontal contributes to the orbital margin (excludes palpebral from fully enclosing orbit)
+      - Epiparietals that are small compared with the other ossifications on the edge of the frill (putative autapomorphy).
+      - Ischium with a pubic process that is narrower than the shaft (putative autapomorphy).
+      - Prefrontal that forms part of the margin of the orbit (putative autapomorphy).
+      - Unique combination of brow horns that point forward and slightly inward, and are taller than wide in cross-section; and a nasal with a process that points forward and down and overlaps the premaxilla.
     appearance:
       integument: scaled
       evidence: inferred
@@ -83171,11 +83434,7 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Angle between the virtually extensional line through the most lateral bulge edge of the proximal femur and the dorsally extensional line of the femoral head is approximately 127°
-      - Fourth trochanter well developed and mound-shaped in lateral view
-      - Fourth trochanter positioned proximally above midpoint of femoral shaft, close to the medial side
-      - Intercondyloid fossa deep and U-shaped
-      - Combined joint surfaces of the distal condyles are perpendicular (nearly orthogonal) to the long axis of the femoral shaft
+      - Unique combination of a femur whose upper outer bulge and head meet at an angle of about 127°; a strong, mound-shaped fourth trochanter above the middle of the shaft, near its inner side; a U-shaped groove between the lower condyles; and a lower joint surface nearly at right angles to the shaft.
     appearance:
       integument: scaled
       evidence: inferred
@@ -83290,11 +83549,7 @@ genera:
       - fluvial
       - lacustrine
     diagnostic_features:
-      - Anterior dorsal ribs non-pneumatic
-      - Presence of a prominent, pointed anteroventral process of the ilium
-      - Preacetabular blade of the ilium strongly expanded dorsoventrally
-      - Posterior margin of the ilium notched
-      - Transverse process of the anterior caudal vertebrae dorsoventrally flattened
+      - Unique combination of a humerus about 8.5 times as long as its average width, with a deltopectoral crest that widens outward near mid-shaft; front dorsal ribs without pneumatic openings; an ilium with a large, pointed process at its lower front corner and a front blade that is very deep; and front caudal vertebrae with transverse processes that are flattened from top to bottom.
     appearance:
       integument: scaled
       evidence: inferred
@@ -83350,6 +83605,7 @@ genera:
           material: Left ilium, left pubis, 3 incomplete articulated anterior caudals, dorsal ribs, and distal end of left femur
           completeness: fragmentary
         erected_in: mo2006a
+        described_in: mo2020a
         authors: Mo, J.; Wang, W.; Huang, Z.; Huang, X.; Xu, X.
         described: 2006
     references:
@@ -83379,6 +83635,15 @@ genera:
         publisher: Princeton University Press
         isbn: 978-0-691-25023-6
         notes: Source of the hip height estimate.
+      - id: mo2020a
+        authors: Mo, J.; Li, J.; Ling, Y.; Buffetaut, E.; Suteethorn, S.; Suteethorn, V.; Tong, H.; Cuny, G.; Amiot, R.; Xu, X.
+        year: 2020
+        title: "New fossil remains of Fusuisaurus zhaoi (Sauropoda: Titanosauriformes) from the Lower Cretaceous of Guangxi, southern China"
+        journal: Cretaceous Research
+        volume: "109"
+        article_number: "104379"
+        doi: 10.1016/j.cretres.2020.104379
+        notes: Refers a humerus to the species and emends the diagnosis.
     taxonomy:
       - Life
       - Animalia
@@ -83404,7 +83669,7 @@ genera:
       - Titanosauriformes
     authors: Mo, J.; Wang, W.; Huang, Z.; Huang, X.; Xu, X.
     described: 2006
-    description: Fusuisaurus is a genus of titanosauriform sauropod dinosaur named by Mo and colleagues in 2006. It lived during the Aptian stage of the Early Cretaceous in what is now China, in the Xinlong Formation. Its only species is Fusuisaurus zhaoi. It was described from a left ilium, left pubis, 3 incomplete articulated anterior caudals, dorsal ribs, and distal end of left femur. Fusuisaurus was a quadrupedal herbivore estimated at about 22 meters long.
+    description: Fusuisaurus is a genus of titanosauriform sauropod dinosaur named by Mo and colleagues in 2006. It lived during the Aptian stage of the Early Cretaceous in what is now China, in the Xinlong Formation. Its only species is Fusuisaurus zhaoi. It was described from a left ilium, left pubis, 3 incomplete articulated anterior caudals, dorsal ribs, and distal end of left femur. Mo and colleagues redescribed it in 2020. Fusuisaurus was a quadrupedal herbivore estimated at about 22 meters long.
   Futalognkosaurus:
     genus: Futalognkosaurus
     parent: Lognkosauria
@@ -83417,12 +83682,7 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Neurapophysis of the atlas laminar and rectangular, and posteriorly directed
-      - Neural spine of the axis high and triangular
-      - Posterior border of the neural spine on middle cervical elements concave; ventral depression between parapophyses on middle cervical centra
-      - First caudal vertebra with prespinal lamina bifurcated at its base forming two small infraprespinal laminae; supraspinal cavity bordered by prespinal and lateral laminae
-      - 2Nd and 3rd sacral ribs fused
-      - Wide and well developed iliac peduncle on ischia
+      - Unique combination of an atlas with a thin, rectangular neurapophysis that points backward; an axis with a tall, triangular neural spine; middle cervical vertebrae with a concave rear edge on the neural spine, and with a hollow on the underside between the parapophyses; front dorsal vertebrae with horizontal, wing-like diapophyses and horizontal zygapophyses; fused second and third sacral ribs; a first caudal vertebra with a prespinal lamina that forks at its base, and with a cavity between the prespinal and lateral laminae of the neural spine; and ischia with a wide, strong peduncle for the ilium.
     appearance:
       features:
         - elongate neck
@@ -83555,10 +83815,7 @@ genera:
     paleoenvironment:
       - fluvial
     diagnostic_features:
-      - Dorsal region of the coronoid process at least as wide anteroposteriorly as 30% of dental battery length.
-      - Coronoid process inclined anteriorly less than 80° relative to the alveolar margin of the dentary.
-      - Steeply inclined and flat occlusal surface of the dental battery.
-      - Dentary tooth crowns 2.8-3.3 times taller than wide, without marginal denticles and with a pair of major long ridges on the enameled lingual surface.
+      - Unique combination of a dentary with a coronoid process whose top is at least 30% as long as the tooth row, without a ridge on its rear inner side, and leaning forward at less than 80° to the tooth row; a steep, flat chewing surface; and tooth crowns 2.8 to 3.3 times as tall as wide, without denticles on the edges and with two long main ridges.
     appearance:
       integument: scaled
       evidence: inferred
@@ -149934,7 +150191,7 @@ genera:
       - Ankylosauria
     authors: Leidy, J.
     described: 1856
-    description: Palaeoscincus (meaning "ancient lizard") is a genus of ankylosaur dinosaur of uncertain placement, now considered a nomen dubium, named by Leidy in 1856. It lived during the Campanian stage of the Late Cretaceous in what is now the United States, in the Judith River Formation. Its only species is Palaeoscincus costatus. Palaeoscincus africanus, first named in Palaeoscincus, is now Paranthodon africanus. Palaeoscincus was a quadrupedal herbivore.
+    description: Palaeoscincus (meaning "ancient lizard") is a genus of ankylosaur dinosaur of uncertain placement, now considered a nomen dubium, named by Leidy in 1856. It lived during the Campanian stage of the Late Cretaceous in what is now the United States, in the Judith River Formation. Its only species is Palaeoscincus costatus. Species first named in Palaeoscincus that now belong to other genera include Edmontonia rugosidens and Paranthodon africanus. Palaeoscincus was a quadrupedal herbivore.
   Paludititan:
     genus: Paludititan
     parent: Lithostrotia
@@ -237249,15 +237506,40 @@ stratigraphy:
           Lists the formation among the Middle Jurassic units of China that yield mamenchisaurids.
   Hongtuling:
     rank: formation
-    lithology: brownish-red sandy mudstone
-    description: The Hongtuling Formation is a formation in Shaanxi, China, dated to the Late Cretaceous. It consists mainly of brownish-red sandy mudstone. The dinosaur Qinlingosaurus is known from it.
+    lithology: red conglomerate, sandstone and sandy mudstone, with interbedded red mudstone and grayish-white conglomerate in the upper part
+    description: |
+      The Hongtuling Formation is a formation in Shaanxi, China, dated to the Late Cretaceous. It consists mainly of red conglomerate, sandstone and sandy mudstone, with interbedded red mudstone and grayish-white conglomerate in the upper part. The dinosaur Qinlingosaurus is known from it.
+
+      The formation was set up in 1974 by a petroleum survey team for the red beds at Hongtuling, at the western end of the Luonan Basin in Shaanxi. The Bureau of Geology and Mineral Resources of Shaanxi Province (1989) recorded no fossils in it and gave it an Eocene age because its rocks resemble those of the Honghe Formation of the Weihe area. Xue and colleagues (1996) found the bones of the sauropod Qinlingosaurus in the lower part of the section and a reptile tail vertebra higher up, revised the age to Late Cretaceous, and added the overlying "red and white interbeds", until then the Oligocene Putaoling Formation, as an upper member. They give the formation no stage. Zhao and colleagues (2008) list it as Early Cretaceous without a source. Ma (1998), a revision of the formation names of Shaanxi, does not use the name and lists a Hongtuling among the outcrops of the Shanyang Formation.
     period:
       name:
         - Late Cretaceous
-    dispute:
-      summary: |
-        Xue and colleagues (1996) give the Qinlingosaurus horizon as the "Upper Cretaceous Hongtuling Formation". Zhang (2009), the national lexicon of formation names, defines a Hongtuling Formation of brownish red sandy mudstone at the same type locality, Hongtuling in Luonan County, as Eocene, first named in a 1977 survey manuscript and published in 1989.
     references:
+      - id: xue1996a
+        authors: Xue, X.; Zhang, Y.; Bi, Y.; Yue, L.; Chen, D.
+        year: 1996
+        title: The development and environmental changes of the intermontane basins in the eastern part of Qinling Mountains
+        publisher: Geological Publishing House, Beijing
+        isbn: 978-7-116-02125-9
+        notes: |
+          Place the Qinlingosaurus bones in the lower member and date both members Late Cretaceous, from the fossils and from comparison with the Shanyang and Lijiacun formations, revising the Eocene and Oligocene of earlier work. They add the former Putaoling Formation as the upper member. Source of the lithology.
+      - id: shaanxi1989a
+        authors: Bureau of Geology and Mineral Resources of Shaanxi Province
+        year: 1989
+        title: 陕西省区域地质志 [Regional Geology of Shaanxi Province]
+        publisher: Geological Publishing House, Beijing
+        also_cited_as:
+          - author: Shaanxi Bureau of Geology and Mineral Resources
+        notes: |
+          Dates the formation Eocene from its resemblance to the Honghe Formation, recording no fossils in it, and the overlying Putaoling Formation Oligocene; Xue and colleagues (1996) revise both ages. Credits the formation to a petroleum survey team in 1974.
+      - id: shaanxi1974a
+        authors: Detachment 303, Comprehensive Research Team, Petroleum Survey Team, Shaanxi Geological Bureau
+        year: 1974
+        title: 商洛盆地石油普查地质报告 [Petroleum survey geological report on the Shangluo Basin]
+        also_cited_as:
+          - author: Detachment 303
+        notes: |
+          Not read. The report in which the survey team set up the formation, as the Bureau of Geology and Mineral Resources of Shaanxi Province (1989) and Xue and colleagues (1996) describe it.
       - id: zhao2008a
         authors: Zhao, Q.; Xu, X.; Jia, C.; Dong, Z.
         year: 2008
@@ -237266,23 +237548,19 @@ stratigraphy:
         publisher: Science Press, Beijing
         pages: 279-335
         notes: |
-          Lists the Qinlingosaurus locality, "Hongtuling range, Luonan, Shaanxi", in the Hongtuling Formation and dates it Early Cretaceous.
-      - id: xue1996a
-        authors: Xue, X.; Zhang, Y.; Bi, Y.; Yue, L.; Chen, D.
-        year: 1996
-        title: The development and environmental changes of the intermontane basins in the eastern part of Qinling Mountains
-        publisher: Geological Publishing House, Beijing
-        isbn: 978-7-116-02125-9
+          Lists the Qinlingosaurus locality in the Hongtuling Formation as Early Cretaceous, with no source; a compilation, so the age is not counted.
+      - id: ma1998a
+        authors: Ma, R. H. (ed.)
+        year: 1998
+        title: 陕西省岩石地层 [Stratigraphy (Lithostratic) of Shaanxi Province]
+        series: 全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]
+        volume: "61"
+        publisher: China University of Geosciences Press, Wuhan
+        isbn: 7-5625-1270-1
+        also_cited_as:
+          - author: Shaanxi Bureau of Geology and Mineral Resources
         notes: |
-          Gives the Qinlingosaurus horizon as "Hongtuling, Luonan, Shaanxi; Upper Cretaceous Hongtuling Formation". Gives only the series, not a stage.
-      - id: zhang2009b
-        authors: Zhang, S. (ed.)
-        year: 2009
-        title: Geological Formation Names of China (1866–2000)
-        publisher: Higher Education Press, Beijing; Springer, Berlin
-        doi: 10.1007/978-3-540-93824-8
-        notes: |
-          Defines the unit: "Type locality: Hongtuling in Luonan County, Shaanxi Province", "Definition: For brownish red sandy mudstone" and "Age: Eocene.", first appearing "in a 1977 manuscript by No.3 Petroleum Geological Survey Team" and published by the Shaanxi Bureau of Geology in 1989. Source of the lithology.
+          Has no Hongtuling Formation among the names it adopts or sets aside, and lists a Hongtuling in Shangzhou among the outcrops of the Shanyang Formation, which it dates Late Cretaceous to Paleocene. Whether that place is the one in Luonan is not established.
   Hongtuya:
     rank: formation
     parent: Wangshi
@@ -260956,7 +261234,7 @@ stratigraphy:
   Two Medicine:
     rank: formation
     lithology: mudstone, siltstone and fine-grained lenticular sandstone, with bentonite beds
-    description: The Two Medicine Formation is a formation in Montana, United States, dated to the Campanian stage of the Late Cretaceous. It consists mainly of mudstone, siltstone and fine-grained lenticular sandstone, with bentonite beds. It includes the Flag Butte Member, the Hagans Crossing Member, the Rock City Member and the Shields Crossing Member. Dinosaurs known from it include Daspletosaurus, Brontotholus, Cerasinops, Bambiraptor and 12 other genera.
+    description: The Two Medicine Formation is a formation in Montana, United States, dated to the Campanian stage of the Late Cretaceous. It consists mainly of mudstone, siltstone and fine-grained lenticular sandstone, with bentonite beds. It includes the Flag Butte Member, the Hagans Crossing Member, the Rock City Member and the Shields Crossing Member. Dinosaurs known from it include Daspletosaurus, Brontotholus, Cerasinops, Bambiraptor and 13 other genera.
     period:
       name:
         - Late Cretaceous
