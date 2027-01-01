@@ -1,5 +1,21 @@
 # *Fostoria*
 
+## Which characters of *Fostoria* are unique to it?
+
+*2027-01-01*
+
+**Conclusion.** The six that Bell and colleagues (2019) call autapomorphies. A seventh, the acromion, is also found in *Trinisaura*, as the diagnosis states, so it is marked as not unique. Governs `diagnostic_features` on [*Fostoria*](../../../genera/F/Fostoria.yml).
+
+**Evidence.**
+- bell2019a, p. 3: "diagnosed by the following autapomorphies".
+- bell2019a, p. 3, on the acromion: "present also in *Trinisaura santamartaensis*".
+
+**Ruled out.**
+- *The opening of the quadrate as tentative or shared.* The description (p. 4) calls it a potential autapomorphy, but the diagnosis lists it without a reservation. *Zalmoxes robustus* has a smaller one without the ridge.
+- *The knob of the frontal as a character that isn't unique.* Some hadrosaurids have a similar one, but it supports the crest of the nasals.
+
+**Open.** Devereaux and colleagues (2024), on the braincase, was not read. By its abstract, a gap in the supraoccipital may be one more autapomorphy.
+
 ## Which stage does the *Fostoria dhimbangunmal* holotype take?
 
 *2026-11-27*
@@ -12,6 +28,11 @@
 
 **Open.** Nothing.
 
+## References
+
+- `bell2019a`: Bell, P. R.; Brougham, T.; Herne, M. C.; Frauenfelder, T.; Smith, E. T. (2019). Fostoria dhimbangunmal, gen. et sp. nov., a new iguanodontian (Dinosauria, Ornithopoda) from the mid-Cretaceous of Lightning Ridge, New South Wales, Australia. *Journal of Vertebrate Paleontology* 39(1): e1564757. doi:10.1080/02724634.2019.1564757
+
 ## Other references
 
 - `bell2019b`: Bell, P. R.; Fanti, F.; Hart, L. J.; Milan, L. A.; Craven, S. J.; Birch, S. A.; Smith, E. T. (2019). Revised geology, age, and vertebrate diversity of the dinosaur-bearing Griman Creek Formation (Cenomanian), Lightning Ridge, New South Wales, Australia. *Palaeogeography, Palaeoclimatology, Palaeoecology* 514: 655-671. doi:10.1016/j.palaeo.2018.11.020
+- `devereaux2024a`: Devereaux, O.; Herne, M. C.; Campione, N. E.; Bell, P. R. (2024). Paleoneurology of the iguanodontian Fostoria dhimbangunmal from the mid-Cretaceous of Australia. *Journal of Paleontology* 98(6): 1098-1106. doi:10.1017/jpa.2024.38

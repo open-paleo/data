@@ -1,5 +1,20 @@
 # *Ferenceratops*
 
+## Which diagnosis does *Ferenceratops* carry?
+
+*2027-01-01*
+
+**Conclusion.** The revised one by Maidment and colleagues (2026), who name the genus. It gives four characters as a combination. Governs `diagnostic_features` and `described_in: maidment2026a` on [*Ferenceratops*](../../../genera/F/Ferenceratops.yml).
+
+**Evidence.**
+- maidment2026a, p. 400: "differs from other ornithischians based on the following combination of characters".
+
+**Ruled out.**
+- *The characters of the skull and humerus in Godefroit and colleagues (2009).* They rest on bones from Nălaţ-Vad, which Maidment and colleagues no longer refer to the species.
+- *The boot at the end of the ischium.* Magyar and colleagues (2024) propose to remove it, since the bone is broken there in *Zalmoxes robustus*, and the later diagnosis leaves it out.
+
+**Open.** Nothing.
+
 ## Where does *Ferenceratops* sit?
 
 *2026-10-23*
@@ -38,3 +53,8 @@
 - `dieudonné2026a`: Dieudonné, P.; Becerra, M. G.; Zanesco, T.; Tortosa, T.; Cruzado-Caballero, P.; Stein, K.; Torcida Fernández-Baldor, F. (2026). Foskeia pelendonum, a new rhabdodontomorph from the Lower Cretaceous of Salas de los Infantes (Burgos Province, Spain), and a new phylogeny of ornithischian dinosaurs. *Papers in Palaeontology* 12(1). doi:10.1002/spp2.70057
 - `augustin2023a`: Augustin, F. J.; Ősi, A.; Csiki-Sava, Z. (2023). The Rhabdodontidae (Dinosauria, Ornithischia), an enigmatic dinosaur group endemic to the Late Cretaceous European Archipelago. *Fossil Record* 26(2): 171-189. doi:10.3897/fr.26.108967
 - `weishampel2003a`: Weishampel, D. B.; Jianu, C.; Csiki, Z.; Norman, D. B. (2003). Osteology and phylogeny of Zalmoxes (n. g.), an unusual euornithopod dinosaur from the latest Cretaceous of Romania. *Journal of Systematic Palaeontology* 1(2): 65-123. doi:10.1017/s1477201903001032
+
+## Other references
+
+- `godefroit2009a`: Godefroit, P.; Codrea, V.; Weishampel, D. B. (2009). Osteology of Zalmoxes shqiperorum (Dinosauria, Ornithopoda), based on new specimens from the Upper Cretaceous of Nălaţ-Vad (Romania). *Geodiversitas* 31(3): 525-553. doi:10.5252/g2009n3a3
+- `magyar2024a`: Magyar, J.; Csiki-Sava, Z.; Ősi, A.; Augustin, F. J.; Botfalvai, G. (2024). Rhabdodontid (Dinosauria, Ornithopoda) diversity suggested by the first documented occurrence of associated cranial and postcranial material at Vălioara (uppermost Cretaceous Densuș-Ciula Formation, Hațeg Basin, Romania). *Cretaceous Research* 156: 105810. doi:10.1016/j.cretres.2023.105810

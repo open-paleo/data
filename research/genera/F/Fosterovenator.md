@@ -1,5 +1,20 @@
 # *Fosterovenator*
 
+## Which diagnosis does *Fosterovenator* carry?
+
+*2027-01-01*
+
+**Conclusion.** The one by Dalman (2014), the only one. It lists five characters without marking any as unique, so they form one combination. Governs `diagnostic_features` on [*Fosterovenator*](../../../genera/F/Fosterovenator.yml).
+
+**Evidence.**
+- dalman2014a, p. 188: "Tibia condyles are round, whereas the medial is larger than the lateral".
+- dalman2014a, p. 188, on the outer condyle: it "is strongly removed from the posterior and of the main body of proximal tibia", where "and" seems to stand for "end".
+
+**Ruled out.**
+- *The C-shaped incisura of the tibia.* The paper uses it to separate the animal from others of the Morrison Formation, but leaves it out of the diagnosis and finds it in many theropods.
+
+**Open.** Whether the fibula belongs to the same species. It comes from a larger animal than the tibia.
+
 ## Where does *Fosterovenator* sit?
 
 *2026-10-15*

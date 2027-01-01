@@ -1,5 +1,21 @@
 # *Foskeia*
 
+## Which characters of *Foskeia* are unique to it?
+
+*2027-01-01*
+
+**Conclusion.** Eleven of the twelve that Dieudonné and colleagues (2026) call autapomorphies. The paper itself reports the raised jaw joint in two other small ornithischians, so it joins the three characters of the combination. Governs `diagnostic_features` on [*Foskeia*](../../../genera/F/Foskeia.yml).
+
+**Evidence.**
+- dieudonné2026a, p. 4: "Species diagnosed by the following autapomorphies".
+- dieudonné2026a, p. 28, on the jaw joint: "this condition tends to occur in some of the smallest ornithischian species (e.g. in *Tianyulong confuciusi*".
+
+**Ruled out.**
+- *The short process of the postorbital as a character that isn't unique.* The paper (p. 37) finds it short in *Mochlodon* and *Zalmoxes* too, but not as short.
+- *The inner condyle of the quadrate as tentative.* The description (p. 21) limits its uniqueness to rhabdodontomorphs, but the diagnosis makes no exception, and no other animal is reported to have it.
+
+**Open.** Nothing.
+
 ## Is the placement of *Foskeia* in dispute?
 
 *2026-10-15*

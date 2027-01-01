@@ -1,5 +1,22 @@
 # *Falcarius*
 
+## Which diagnosis does *Falcarius* carry?
+
+*2027-01-01*
+
+**Conclusion.** The emended diagnosis of the genus by Freimuth and colleagues (2026). Three of its 18 characters are marked as putative autapomorphies, and the others form the combination. The paper moves *Geminiraptor suarezarum* into *Falcarius*, but the two genera have separate records here, so the one character known only in that species is left out. Governs `diagnostic_features` and `described_in: freimuth2026a` on [*Falcarius*](../../../genera/F/Falcarius.yml).
+
+**Evidence.**
+- freimuth2026a, p. 8: "a mid-sized primitive therizinosaurian characterized by the following combination of characters"; "asterisks denote putative autapomorphies".
+- freimuth2026b, p. 2011, on the pits of the parietals: "no other theropod possesses these".
+
+**Ruled out.**
+- *The extra pneumatic hollow in the antorbital fossa.* It is seen only in the maxilla of *Geminiraptor suarezarum*.
+- *The eight characters of* F. utahensis*.* They separate it from *F. suarezarum* only.
+- *The enlarged first dentary tooth, the tubercle on the back of the humerus and the turned deltopectoral crest of Kirkland and colleagues (2005).* Zanno (2010) rejects all three: the tooth is an artifact, and the other two occur in other coelurosaurs.
+
+**Open.** Whether *Geminiraptor* belongs in *Falcarius*. No later paper read judges the move.
+
 ## Is the *Falcarius* type horizon Barremian or Berriasian–Valanginian?
 
 *2026-08-05*
@@ -18,6 +35,12 @@
 
 ## References
 
+- `freimuth2026a`: Freimuth, W. J.; Lively, J. R.; Zanno, L. E. (2026). Reassessment of the Early Cretaceous North American "troodontid" Geminiraptor suarezarum as a therizinosaurian and mosaic evolution of coelurosaurian maxillae. *PLOS ONE* 21(9): e0356471. doi:10.1371/journal.pone.0356471
+- `freimuth2026b`: Freimuth, W. J.; Zanno, L. E. (2026). New craniodental materials of Falcarius utahensis (Theropoda: Therizinosauria) reveal patterns of intraspecific variation and cranial evolution in early coelurosaurians. *The Anatomical Record* 309(8): 1995-2048. doi:10.1002/ar.70080
 - `kirkland2005a`: Kirkland, J. I.; Zanno, L. E.; Sampson, S. D.; Clark, J. M.; DeBlieux, D. D. (2005). A primitive therizinosauroid dinosaur from the Early Cretaceous of Utah. *Nature* 435(7038): 84-87. doi:10.1038/nature03468
 - `joeckel2019a`: Joeckel, R. M.; Ludvigson, G. A.; Möller, A.; Hotton, C. L.; Suarez, M. B.; Suarez, C. A.; Sames, B.; Kirkland, J. I.; Hendrix, B. (2019). Chronostratigraphy and terrestrial palaeoclimatology of Berriasian–Hauterivian strata of the Cedar Mountain Formation, Utah, USA. *Geological Society, London, Special Publications* 498(1): 75-100. doi:10.1144/SP498-2018-133
 - `jones2026c`: Jones, B. (2026). The Princeton Encyclopedia of Dinosaurs: Theropods. Princeton University Press.
+
+## Other references
+
+- `zanno2010b`: Zanno, L. E. (2010). Osteology of Falcarius utahensis (Dinosauria: Theropoda): characterizing the anatomy of basal therizinosaurs. *Zoological Journal of the Linnean Society* 158(1): 196-230. doi:10.1111/j.1096-3642.2009.00464.x

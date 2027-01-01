@@ -1,5 +1,21 @@
 # *Ferrisaurus*
 
+## Which diagnosis does *Ferrisaurus* carry?
+
+*2027-01-01*
+
+**Conclusion.** The one by Arbour and Evans (2019), with four characters as a combination. Governs `diagnostic_features` on [*Ferrisaurus*](../../../genera/F/Ferrisaurus.yml).
+
+**Evidence.**
+- arbour2019a, p. 3: "can be differentiated from other known leptoceratopsids based on the following unique combination of characters".
+- arbour2019a, p. 14, on the toes: the form "appears to be unique to *Ferrisaurus* within leptoceratopsids with two possible exceptions".
+
+**Ruled out.**
+- *The bones of the toes as an autapomorphy.* The paper allows two exceptions, and Son and colleagues (2022) find the same proportions in *Koreaceratops* and *Protoceratops*.
+- *The curved lower end of the tibia.* The paper (p. 9) finds it in no other leptoceratopsid, but leaves it out of the diagnosis.
+
+**Open.** Nothing.
+
 ## Was the *Ferrisaurus* holotype found in the Tatlatui Member of the Tango Creek Formation?
 
 *2026-08-23*
@@ -21,3 +37,7 @@
 
 - `arbour2019a`: Arbour, V. M.; Evans, D. C. (2019). A new leptoceratopsid dinosaur from Maastrichtian-aged deposits of the Sustut Basin, northern British Columbia, Canada. *PeerJ* 7: e7926. doi:10.7717/peerj.7926
 - `arbour2020a`: Arbour, V. M.; Evans, D. C.; Simon, D. J.; Cullen, T. M.; Braman, D. (2020). Cretaceous flora and fauna of the Sustut Group near the Sustut River, northern British Columbia, Canada. *Canadian Journal of Earth Sciences* 57(6): 671-680. doi:10.1139/cjes-2019-0031
+
+## Other references
+
+- `son2022a`: Son, M.; Lee, Y. N.; Zorigt, B.; Kobayashi, Y.; Park, J. Y.; Lee, S.; Kim, S. H.; Lee, K. Y. (2022). A new juvenile Yamaceratops (Dinosauria, Ceratopsia) from the Javkhlant Formation (Upper Cretaceous) of Mongolia. *PeerJ* 10: e13176. doi:10.7717/peerj.13176
