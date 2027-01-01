@@ -11,17 +11,21 @@ paleoenvironment:
   - fluvial
   - coastal
 diagnostic_features:
-  - Large pocket-like recess developed within the postfrontal, leading from the
-    orbit, restricting the lateral temporal fossa in its upper half-length
-  - Skull high and broad posteriorly, flat in the frontal region, laterally
-    compressed behind a low, greatly expanded snout; posterior height greater
-    than half-length
-  - Ectopterygoid external to the maxillary and pterygoid, connecting the two
-  - Palatine and pterygoid rising at a high angle inward
-  - Teeth with rounded apical outline in lateral aspect, keeled,
-    smooth-bordered; 48-49 vertical rows in dentary, 51-53 in maxillary
-  - Sacrum composed of eight vertebrae; cervical and dorsal vertebrae
-    opisthocoeolous, markedly so in cervicals
+  - Postorbital that widens strongly to the side, with a broad, bulging process
+    for the jugal and a large, deep pocket on its inner side, behind the rim of
+    the orbit.
+  - Prefrontal with a deep fossa on the outer half of its rear underside.
+  - Laterosphenoid with a short dorsolateral process, about half as long as the
+    paired sphenooccipital tubercles are wide.
+  - Unique combination of a premaxilla with a lip-like front edge that curls up
+    and back, and a deep, oval hollow at its inner front corner; two distinct
+    foramina in the premaxilla, in the part of the circumnarial fossa in front
+    of the nostril; a deeply hollow circumnarial fossa, set off at the rear by a
+    thick, arched ridge on the nasal; paired frontals with a deeply hollow upper
+    surface; a sagittal crest on the parietal that is almost straight or
+    slightly convex downward; seven teeth to each socket in the middle of the
+    dentary; a humerus with a moderately expanded deltopectoral crest; and a
+    pubis with a round front blade that widens much more downward than upward.
 appearance:
   features:
     - keratinous beak
@@ -59,6 +63,22 @@ species:
       phonetic: ri-GAY-lis
     status: valid
     type_species: true
+    diagnostic_features:
+      - Nasal whose front end is nearly rectangular, with a tapering expansion
+        on its lower side.
+      - Jugal whose front process has a sharp projection on its upper half that
+        points back and outward into the orbit.
+      - Jugal with a wide, nearly horizontal shelf at the base of its joint with
+        the postorbital.
+      - Unique combination of a short, tall skull; a part of the snout in front
+        of the nostrils that is no more than 25% as long as the skull; a
+        strongly swollen, lip-like front edge of the premaxilla; a narrow bulge
+        between the two foramina of the premaxilla; an arched rear edge of the
+        circumnarial fossa that reaches the top of the snout; nasals that reach
+        only slightly between the frontals, with a crenulated suture that runs
+        straight across; a large pocket on the postorbital; and narrow tooth
+        crowns in the middle of the dentary, more than 2.9 times as tall as
+        wide.
     period:
       name:
         - Late Cretaceous
@@ -91,6 +111,7 @@ species:
         min: 4000
         max: 15900
     erected_in: lambe1917a
+    described_in: xing2017a
   - name: Edmontosaurus annectens
     pronunciation:
       phonetic: uh-NEK-tenz
@@ -115,14 +136,13 @@ species:
       notes: Marsh (1892) gives no number; Gilmore (1917) is the earliest paper
         read to give the type as No. 2414, U.S.N.M.
     diagnostic_features:
-      - Ischial shaft markedly elongate and straight.
-      - Pubis with a large, expanded prepubic process and only a small remnant of
-        the postpubic process.
-      - Prenarial region of the skull greatly elongated, especially at large size
-        (skull length exceeding 1 m).
-      - Caudodorsal corner of the narial vestibule only weakly excavated.
-      - Postorbital fossa weakly developed, leaving the dorsal process of the
-        jugal straight.
+      - Unique combination of a long, low skull; a part of the snout in front of
+        the nostrils that is about 30% as long as the skull; a less swollen
+        front edge of the premaxilla; a nasal whose front end is evenly
+        rectangular, without an expansion on its lower side; nasals that reach
+        far back between the frontals; a shallow pocket on the postorbital, with
+        a moderately bulging process for the jugal; and a jugal with a narrow,
+        steep base to its joint with the postorbital.
     synonyms:
       - name: Anatotitan copei
         type: junior subjective
@@ -140,7 +160,7 @@ species:
           synonymy of E. annectens.
     erected_as: Claosaurus annectens
     erected_in: marsh1892a
-    described_in: campione2011a
+    described_in: xing2014b
 notable_specimens:
   - nickname: AMNH mummy
     specimen_id:
@@ -256,3 +276,5 @@ references:
   - id: drumheller2022a
     notes: Traces bite marks and decay on the Dakota mummy as a route to its
       soft-tissue preservation, measuring them against its segmented tail frill.
+  - id: xing2017a
+    notes: Describes the type skulls of E. regalis again and revises the diagnosis of the species.
