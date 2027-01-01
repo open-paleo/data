@@ -1,5 +1,23 @@
 # *Eosinopteryx*
 
+## Does any diagnostic character of *Eosinopteryx* stand?
+
+*2026-12-31*
+
+**Conclusion.** No, so the genus carries no diagnosis. Godefroit and colleagues (2013) give six characters of the skeleton and two of the plumage. Pei and colleagues (2017) keep the genus but reject all of them except the short tail. Hu and colleagues (2018), who also keep it, find that the end of the tail is missing. Two studies now sink the genus into *Anchiornis*, those of Agnolín and colleagues (2019) and Li and colleagues (2026), and others keep it, so it stays disputed. This supersedes the entry on the synonymy by Li and colleagues where that entry keeps the diagnostic features and calls their synonymy the first. Governs the absence of `diagnostic_features`, and the dispute summary, on [*Eosinopteryx*](../../../genera/E/Eosinopteryx.yml).
+
+**Evidence.**
+- pei2017b, p. 59: "In this study we find not all these features are diagnostic."
+- pei2017b, p. 59: "We regard *Eosinopteryx* as a valid taxon, but firsthand examination of the specimen is necessary to further confirm this conclusion."
+- hu2018a, p. 2: the last preserved vertebrae "are not the terminal caudals in that taxon".
+- agnolín2019a, p. 9: "Thus, we uphold the view that *Eosinopteryx brevipenna* is a junior synonym of *Anchiornis huxleyi*."
+
+**Ruled out.**
+- *Keeping the short tail as the only character.* It is the one that Pei and colleagues accept, but it depends on a complete tail.
+- *Keeping the lack of tail feathers and foot feathers.* Pei and colleagues write that it may come from the way the fossil was preserved.
+
+**Open.** Whether a new study finds a character that sets the genus apart.
+
 ## What did Foth and colleagues (2025) do with *Eosinopteryx*?
 
 *2026-10-30*
@@ -47,6 +65,9 @@
 
 ## References
 
+- `pei2017b`: Pei, R.; Li, Q.; Meng, Q.; Norell, M. A.; Gao, K. Q. (2017). New specimens of Anchiornis huxleyi (Theropoda: Paraves) from the Late Jurassic of northeastern China. *Bulletin of the American Museum of Natural History*: 1-67. doi:10.1206/0003-0090-411.1.1
+- `hu2018a`: Hu, D.; Clarke, J. A.; Eliason, C. M.; Qiu, R.; Li, Q.; Shawkey, M. D.; Zhao, C.; D'Alba, L.; Jiang, J.; Xu, X. (2018). A bony-crested Jurassic dinosaur with evidence of iridescent plumage highlights complexity in early paravian evolution. *Nature Communications* 9(1). doi:10.1038/s41467-017-02515-y
+- `agnolín2019a`: Agnolín, F. L.; Motta, M. J.; Brissón Egli, F.; Lo Coco, G.; Novas, F. E. (2019). Paravian Phylogeny and the Dinosaur-Bird Transition: An Overview. *Frontiers in Earth Science* 6: 252. doi:10.3389/feart.2018.00252
 - `foth2025a`: Foth, C.; van de Kamp, T.; Tischlinger, H.; Kantelis, T.; Carney, R. M.; Zuber, M.; Hamann, E.; Wallaard, J. J. W.; Lenz, N.; Rauhut, O. W. M.; Frey, E. (2025). A new Archaeopteryx from the lower Tithonian Mörnsheim Formation at Mühlheim (Late Jurassic). *Fossil Record* 28(1): 17-43. doi:10.3897/fr.28.131671
 - `li2026a`: Li, F. F.; Hu, D. Y.; Zhao, C. L.; Li, Z. H.; Zhou, Z. H. (2026). Redescription and taxonomic reassessment of the holotype of anchiornithine Eosinopteryx brevipenna. *Palaeoworld* 35(6): 201180. doi:10.1016/j.palwor.2026.201180
 - `godefroit2013a`: Godefroit, P.; Demuynck, H.; Dyke, G.; Hu, D.; Escuillié, F.; Claeys, P. (2013). Reduced plumage and flight ability of a new Jurassic paravian theropod from China. *Nature Communications* 4(1): 1394. doi:10.1038/ncomms2389

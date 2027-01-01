@@ -1,5 +1,21 @@
 # *Eolambia*
 
+## Which diagnosis does *Eolambia* carry?
+
+*2026-12-31*
+
+**Conclusion.** The one by McDonald and colleagues (2017), with seven characters as a unique combination. Governs `diagnostic_features` and `described_in: mcdonald2017a` on [*Eolambia*](../../../genera/E/Eolambia.yml).
+
+**Evidence.**
+- mcdonald2017a, p. 4: "diagnosed by the following unique combination of characters".
+- mcdonald2017a, p. 4, on the asterisk: "Character based solely upon skeletally immature specimens". It stands at the coronoid process.
+
+**Ruled out.**
+- *Dropping the smaller ridge of the dentary teeth.* Lockwood and colleagues (2024, p. 24) write that there are none. McDonald and colleagues find the ridge in the holotype.
+- *Dropping the straight ischium.* The paper (p. 17) finds curved shafts in at least three young animals and a straight one in the largest skeleton, and keeps the character.
+
+**Open.** Whether adults have the coronoid process of the young animals. It is incomplete in the holotype.
+
 ## Is the *Eolambia* holotype from the lower or the upper Mussentuchit Member?
 
 *2026-10-09*
@@ -21,8 +37,13 @@
 
 ## References
 
+- `mcdonald2017a`: McDonald, A. T.; Gates, T. A.; Zanno, L. E.; Makovicky, P. J. (2017). Anatomy, taphonomy, and phylogenetic implications of a new specimen of Eolambia caroljonesa (Dinosauria: Ornithopoda) from the Cedar Mountain Formation, Utah, USA. *PLOS ONE* 12(5). doi:10.1371/journal.pone.0176896
 - `kirkland1998a`: Kirkland, J. I. (1998). A new hadrosaurid from the upper Cedar Mountain Formation (Albian-Cenomanian: Cretaceous) of eastern Utah - the oldest known hadrosaurid (lambeosaurine?). In *Lower and Middle Cretaceous Terrestrial Ecosystems (Lucas, S. G.; Kirkland, J. I.; Estep, J. W., eds.)*, pp. 283-295. *New Mexico Museum of Natural History and Science Bulletin* 14.
 - `carpenter1999a`: Carpenter, K.; Kirkland, J. I.; Burge, D.; Bird, J. (1999). Ankylosaurs (Dinosauria: Ornithischia) of the Cedar Mountain Formation, Utah, and their stratigraphic distribution. In *Vertebrate Paleontology in Utah (Gillette, D. D., ed.)*, pp. 243-251. *Utah Geological Survey Miscellaneous Publication* 99-1.
 - `mori2009a`: Mori, H. (2009). Dinosaurian faunas of the Cedar Mountain Formation and LA-ICP-MS detrital zircon ages for three stratigraphic sections. Masters thesis, Brigham Young University.
 - `kirkland2007a`: Kirkland, J. I.; Madsen, S. K. (2007). The Lower Cretaceous Cedar Mountain Formation, eastern Utah: the view up an always interesting learning curve. In *Field Guide to Geological Excursions in Southern Utah (Geological Society of America Rocky Mountain Section 2007 Annual Meeting)*, pp. 1-108. *Utah Geological Association Publication* 35.
 - `mcdonald2012c`: McDonald, A. T.; Bird, J.; Kirkland, J. I.; Dodson, P. (2012). Osteology of the basal hadrosauroid Eolambia caroljonesa (Dinosauria: Ornithopoda) from the Cedar Mountain Formation of Utah. *PLoS ONE* 7(10): e45712. doi:10.1371/journal.pone.0045712
+
+## Other references
+
+- `lockwood2024a`: Lockwood, J. A. F.; Martill, D. M.; Maidment, S. C. R. (2024). Comptonatus chasei, a new iguanodontian dinosaur from the Lower Cretaceous Wessex Formation of the Isle of Wight, southern England. *Journal of Systematic Palaeontology* 22(1): 2346573. doi:10.1080/14772019.2024.2346573
