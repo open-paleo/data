@@ -1,5 +1,22 @@
 # *Edmontonia*
 
+## Which diagnosis does *E. longiceps* carry?
+
+*2027-01-01*
+
+**Conclusion.** The one by Livius and colleagues (2026): a unique combination of four characters, modified from Carpenter (1990), given beside their amended diagnosis of the genus and their diagnosis of *E. rugosidens*. The genus keeps its own diagnosis, and none of the four characters is in it. Governs `diagnostic_features` on [*E. longiceps*](../../../genera/E/Edmontonia.yml).
+
+**Evidence.**
+- livius2026a, p. 23: "palate narrow; tooth rows moderately divergent; synsacrum robust: lateral spines small."
+- carpenter1990a, p. 286: "Synsacrum robust compared to E. rugosidens."
+
+**Ruled out.**
+- *No postorbital prominence.* Carpenter (1990) lists it first in his diagnosis, and adds that "additional specimens of the latter are needed to verify this". Livius and colleagues (2026) modify that diagnosis and leave it out.
+- *The revised diagnosis of Burns (2015).* Shoulder spines whose tips point forward and outward, a prevomer foramen, a narrow band of bone along the back of the skull, and a front rim of the lateral temporal fenestra hidden from the side. Livius and colleagues (2026) publish a later diagnosis that takes none of the four.
+- *Osteoderms wider than long.* Burns (2015) measures those of the holotype and finds them, on average, no different from those of other specimens. Burns suggests that their presence over the hips "may be diagnostic", or that such osteoderms are only not preserved in other specimens. Livius and colleagues (2026) don't use them.
+
+**Open.** Earlier papers question two of the four differences, and Livius and colleagues (2026) keep both. Burns (2015) writes that the difference in the synsacrum "has not been tested quantitatively", and Carpenter (1990) suggests that the spines of *E. rugosidens* may differ between the sexes.
+
 ## What do the naming papers print about the names in *Edmontonia*?
 
 *2027-01-01*
@@ -72,10 +89,10 @@
 
 ## References
 
-- `sternberg1928a`: Sternberg, C. M. (1928). A new armored dinosaur from the Edmonton Formation of Alberta. *Transactions of the Royal Society of Canada, series 3* 22: 93-106.
-- `gilmore1930a`: Gilmore, C. W. (1930). On dinosaurian reptiles from the Two Medicine Formation of Montana. *Proceedings of the United States National Museum* 77(2839): 1-39. doi:10.5479/si.00963801.77-2839.1
 - `livius2026a`: Livius, M. C. H.; Witmer, L. M.; Ryan, M. J.; Maddin, H. C.; Mallon, J. C. (2026). Redescription of the Panoplosaurus mirus (Ankylosauria: Nodosauridae) holotype skull using computed tomography, and a new comparative scheme for panoplosaurin cranial ornamentation. *Journal of Vertebrate Paleontology*. doi:10.1080/02724634.2026.2636589
 - `carpenter1990a`: Carpenter, K. (1990). Ankylosaur systematics: example using Panoplosaurus and Edmontonia (Ankylosauria: Nodosauridae). In *Dinosaur Systematics: Approaches and Perspectives (Carpenter, K.; Currie, P. J., eds.)*, pp. 281-298. Cambridge University Press. doi:10.1017/CBO9780511608377.024
+- `sternberg1928a`: Sternberg, C. M. (1928). A new armored dinosaur from the Edmonton Formation of Alberta. *Transactions of the Royal Society of Canada, series 3* 22: 93-106.
+- `gilmore1930a`: Gilmore, C. W. (1930). On dinosaurian reptiles from the Two Medicine Formation of Montana. *Proceedings of the United States National Museum* 77(2839): 1-39. doi:10.5479/si.00963801.77-2839.1
 - `burns2015b`: Burns, M. E. (2015). Intraspecific variation in the armoured dinosaurs (Dinosauria: Ankylosauria). Doctoral thesis, University of Alberta. doi:10.7939/R39K46485
 
 ## Other references
