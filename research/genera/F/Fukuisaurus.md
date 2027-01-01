@@ -1,5 +1,21 @@
 # *Fukuisaurus*
 
+## Which diagnosis does *Fukuisaurus* carry?
+
+*2027-01-01*
+
+**Conclusion.** The one by Kobayashi and Azuma (2003), the only one. It gives its characters as a combination. Governs `diagnostic_features` on [*Fukuisaurus*](../../../genera/F/Fukuisaurus.yml).
+
+**Evidence.**
+- kobayashi2003a, p. 166: "Non-hadrosaurid iguanodontian differing in having the following combination of characters".
+- mcdonald2012c, p. 24, on the sternal plate of *Eolambia*: its edge is straight "as in *Fukuisaurus*, *Iguanodon bernissartensis*, *Ouranosaurus*, and *Jinzhousaurus*".
+
+**Ruled out.**
+- *The joint with the vomer as an autapomorphy.* The paper takes the immobile skull that follows from it as unique, but gives the joint itself in the combination.
+- *Dropping the dentary.* Shibata and Azuma (2015, p. 428) doubt that it belongs to the species, but leave the question open until an articulated skull is found.
+
+**Open.** Whether the dentary belongs to the species.
+
 ## Is *Fukuisaurus* a hadrosauriform?
 
 *2026-10-19*
@@ -24,6 +40,7 @@
 ## References
 
 - `kobayashi2003a`: Kobayashi, Y.; Azuma, Y. (2003). A new iguanodontian (Dinosauria: Ornithopoda) from the Lower Cretaceous Kitadani Formation of Fukui Prefecture, Japan. *Journal of Vertebrate Paleontology* 23(1): 166-175. doi:10.1671/0272-4634(2003)23[166:anidof]2.0.co;2
+- `mcdonald2012c`: McDonald, A. T.; Bird, J.; Kirkland, J. I.; Dodson, P. (2012). Osteology of the basal hadrosauroid Eolambia caroljonesa (Dinosauria: Ornithopoda) from the Cedar Mountain Formation of Utah. *PLoS ONE* 7(10): e45712. doi:10.1371/journal.pone.0045712
 - `shibata2015b`: Shibata, M.; Azuma, Y. (2015). New basal hadrosauroid (Dinosauria: Ornithopoda) from the Lower Cretaceous Kitadani Formation, Fukui, central Japan. *Zootaxa* 3914(4). doi:10.11646/zootaxa.3914.4.3
 - `párraga2019a`: Párraga, J.; Prieto-Márquez, A. (2019). Pareisactus evrostos, a new basal iguanodontian (Dinosauria: Ornithopoda) from the Upper Cretaceous of southwestern Europe. *Zootaxa* 4555(2). doi:10.11646/zootaxa.4555.2.5
 - `poole2022a`: Poole, K. E. (2022). Phylogeny of iguanodontian dinosaurs and the evolution of quadrupedality. *Palaeontologia Electronica* 25(3): a30. doi:10.26879/702

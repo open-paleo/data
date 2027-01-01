@@ -16,16 +16,10 @@ locomotion: bipedal
 paleoenvironment:
   - fluvial
 diagnostic_features:
-  - Fused interdental plates in both maxilla and dentary (convergent with
-    dromaeosaurids)
-  - Narrow, mediolaterally compressed dentary
-  - Narrow blade-like teeth with oblique blood grooves (convergent with
-    tyrannosaurids)
-  - Ulna-to-humerus ratio of 0.92, significantly higher than all other
-    carnosaurs except Xuanhanosaurus
-  - Relatively larger hands with better-developed unguals than Allosaurus
-  - Pubic peduncle lateromedially wider than anteroposteriorly long; ascending
-    process of astragalus taller than in all other known carnosaurs
+  - Forearm long for the upper arm, with an ulna 0.92 times as long as the
+    humerus (putative autapomorphy).
+  - Ilium with a pubic peduncle that is wider from side to side than it is long
+    from front to back (not unique).
 appearance:
   integument: scaled
   evidence: inferred
@@ -42,9 +36,6 @@ synonyms:
   - name: Kitadanisaurus
     type: nomen nudum
     reason: Informal name used for material now considered referable to Fukuiraptor.
-  - name: Katsuyamasaurus
-    type: nomen nudum
-    reason: Informal name; never met ICZN requirements for formal publication and is treated as referable to Fukuiraptor. Per Olshevsky's Dinosaur Genera List.
 species:
   - name: Fukuiraptor kitadaniensis
     etymology: "Named for the Kitadani Formation, the geological unit in Fukui Prefecture, Japan, where the holotype was discovered."
@@ -90,6 +81,7 @@ species:
         min: 175
         max: 590
     erected_in: azuma2000a
+    described_in: carrano2012a
 references:
   - id: azuma2000a
   - id: jones2026c
