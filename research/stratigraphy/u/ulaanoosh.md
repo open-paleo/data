@@ -1,5 +1,18 @@
 # Ulaanoosh
 
+## Does Sukhanov (2000) give an age to Algui Ulaan Tsav?
+
+*2027-01-01*
+
+**Conclusion.** No age was found. Grellet-Tinner and colleagues (2011) call Algui Ulaan Tsav "an Aptian–Albian locality" and cite Sukhanov (2000) for it. Two whole readings of Sukhanov's chapter, made with the spellings of the formation's localities that the other papers print, found no statement that gives an age to the Ulaanoosh Formation, to Algui Ulaan Tsav or to any of the other localities. The age in Grellet-Tinner and colleagues therefore stays a relayed age that the cited work does not bear out, and it adds nothing. This supersedes the last sentence of the **Open** line of the entry of 2026-12-31 on which rocks are the formation's. Governs nothing on [Ulaanoosh](../../../stratigraphy/u/ulaanoosh.yml); `stages` and `period` are unchanged.
+
+**Evidence.**
+- grellet-tinner2011a, p. 627: "NSM60104403-20554450 was discovered in Algui Ulaan Tsav, an Aptian–Albian locality (Sukhanov, 2000), thus supporting an earlier presence of lithostrotian titanosaurs in Mongolia."
+
+**Ruled out.** Nothing.
+
+**Open.** Whether the chapter names the locality under a spelling that is not among those the other papers print.
+
 ## How old is the Ulaanoosh Formation?
 
 *2026-12-31*
@@ -115,6 +128,7 @@ The name is printed "Ulaanoosh Formation" by Yu and colleagues (2020) and "Ulaan
 
 ## References
 
+- `grellet-tinner2011a`: Grellet-Tinner, G.; Sim, C. M.; Kim, D. H.; Trimby, P.; Higa, A.; An, S. L.; Oh, H. S.; Kim, T.; Kardjilov, N. (2011). Description of the first lithostrotian titanosaur embryo in ovo with neutron characterization and implications for lithostrotian Aptian migration and dispersion. *Gondwana Research* 20: 621-629.
 - `yu2020a`: Yu, C.; Prieto-Márquez, A.; Chinzorig, T.; Badamkhatan, Z.; Norell, M. (2020). A neoceratopsian dinosaur from the Early Cretaceous of Mongolia and the early evolution of Ceratopsia. *Communications Biology* 3: 499:1-8. doi:10.1038/s42003-020-01222-7
 - `martinson1975a`: Martinson, G. G. (1975). K voprosu o printsipakh stratigrafii i korrelyatsii mezozoiskikh kontinental'nykh obrazovanii Mongolii [On the principles of stratigraphy and correlation of the Mesozoic continental formations of Mongolia]. *Trudy Sovmestnoi Sovetsko-Mongol'skoi Nauchno-Issledovatel'skoi Geologicheskoi Ekspeditsii* 13: 7-24.
 - `martinson1982a`: Martinson, G. G. (1982). Molluscs from the Upper Cretaceous of Mongolia: taxonomy, stratigraphy and taphonomy. *Trudy Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya* 17: 5-25.
@@ -131,7 +145,6 @@ The name is printed "Ulaanoosh Formation" by Yu and colleagues (2020) and "Ulaan
 - `tanaka2024a`: Tanaka, T.; Chiba, K.; Ikeda, T.; Ryan, M. J. (2024). A new neoceratopsian (Ornithischia, Ceratopsia) from the Lower Cretaceous Ohyamashimo Formation (Albian), southwestern Japan. *Papers in Palaeontology* 10(5). doi:10.1002/spp2.1587
 - `mikhailov1994a`: Mikhailov, K.; Sabath, K.; Kurzanov, S. (1994). Eggs and nests from the Cretaceous of Mongolia. In *Dinosaur Eggs and Babies*, pp. 88-115. Cambridge University Press, Cambridge.
 - `mikhailov2000a`: Mikhailov, K. E. (2000). Eggs and eggshells of dinosaurs and birds from the Cretaceous of Mongolia. In *The Age of Dinosaurs in Russia and Mongolia (Benton, M. J.; Shishkin, M. A.; Unwin, D. M.; Kurochkin, E. N., eds.)*, pp. 560-572. Cambridge University Press, Cambridge.
-- `grellet-tinner2011a`: Grellet-Tinner, G.; Sim, C. M.; Kim, D. H.; Trimby, P.; Higa, A.; An, S. L.; Oh, H. S.; Kim, T.; Kardjilov, N. (2011). Description of the first lithostrotian titanosaur embryo in ovo with neutron characterization and implications for lithostrotian Aptian migration and dispersion. *Gondwana Research* 20: 621-629.
 - `d'emic2012b`: D'Emic, M. D. (2012). The early evolution of titanosauriform sauropod dinosaurs. *Zoological Journal of the Linnean Society* 166: 624-671. doi:10.1111/j.1096-3642.2012.00853.x
 - `maleev1954b`: Maleev, E. A. (1954). Pantsyrnye dinozavry verkhnego mela Mongolii [Armored dinosaurs of the Upper Cretaceous of Mongolia]. *Trudy Paleontologicheskogo Instituta Akademii Nauk SSSR* 48: 142-170.
 - `nessov1995a`: Nessov, L. A. (1995). Dinozavri severnoi Yevrazii: Novye dannye o sostave kompleksov, ekologii i paleobiogeografii [Dinosaurs of northern Eurasia: new data about assemblages, ecology, and paleobiogeography]. *Institute for Scientific Research on the Earth's Crust, St. Petersburg State University, St. Petersburg*: 1-156.
