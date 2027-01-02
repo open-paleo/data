@@ -29,7 +29,7 @@ in place of `.yml`:
 |---|---|
 | `genera/A/Aardonyx.yml` | `research/genera/A/Aardonyx.md` |
 | `clades/Abelisauridae.yml` | `research/clades/Abelisauridae.md` |
-| `stratigraphy/a/argiles-et-grès-à-reptiles.yml` | `research/stratigraphy/a/argiles-et-grès-à-reptiles.md` |
+| `stratigraphy/g/grès-à-reptiles.yml` | `research/stratigraphy/g/grès-à-reptiles.md` |
 | `references/m/matheron1869b.yml` | `research/references/m/matheron1869b.md` |
 
 Stratigraphy filenames follow the registry's rule: lowercase, diacritics kept,
