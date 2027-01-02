@@ -63,6 +63,16 @@
 
 **Exceptions.** None.
 
+## The registry also lists a unit that another entry can't be understood without
+
+*2027-01-01*
+
+**Rule.** Supersedes the sentence "The one addition is a unit needed to settle a dispute, or one that adopting a reading would make a record or parent name" in the 2026-10-04 entry "The registry lists only units a record or another unit names"; the rest of that entry stands. The additions are a unit needed to settle a dispute, one that adopting a reading would make a record or parent name, and one that another entry can't be understood without, such as the other of two formations that share a name. Decides which entries exist in `stratigraphy/`.
+
+**Why.** The [Upper Argiles Rutilantes](../stratigraphy/u/upper-argiles-rutilantes.yml) has no species, but the [Lower Argiles Rutilantes](../stratigraphy/l/lower-argiles-rutilantes.yml) is named against it, and the older name Argiles et grès à Reptiles was used for both (see [Grès à Reptiles](topics/grès-à-reptiles.md)). With only the lower entry, the registry would not show what the upper strata are called or where a fossil from above the limestone belongs.
+
+**Exceptions.** None.
+
 ## The registry lists only units a record or another unit names
 
 *2026-10-04*
@@ -230,6 +240,16 @@
 **Rule.** Check that someone erected the value as a lithostratigraphic unit, at formation rank, and that the unit's outcrop reaches the type locality. An age term with a lithology, a sequence, an informal local name or a numbered subdivision nobody erects empties the field, with what the source does say in the notes. Decides `location.formation`.
 
 **Why.** [*Embasaurus*](../genera/E/Embasaurus.yml)'s "Neocomian Sands" is an age term and a lithology. [*Stenopelix*](../genera/S/Stenopelix.yml)'s "Obernkirchen Sandstein" is real rock under its real name two ranks below a formation, so the question that catches it is "at what rank". [*Chilantaisaurus*](../genera/C/Chilantaisaurus.yml)'s Ulansuhai was a real formation that does not reach its locality (see [Maortu and Dashuigou](topics/maortu-and-dashuigou-miaogou.md)): an age that disagrees with itself across one unit is the sign of two rock bodies under one name.
+
+**Exceptions.** None.
+
+## Lower, middle and upper stay in a name where the divisions are separate units
+
+*2027-01-01*
+
+**Rule.** Supersedes the sentence "Lower, middle and upper are never part of a formal name however many papers print the combined form, so "Lower Shaximiao Formation" is `formation: Shaximiao`, `part: lower`" and the Exceptions line of the 2026-09-01 entry "A member takes a formal name; a position goes in `part`"; the rest of that entry stands. Lower, middle and upper are position words unless the divisions are units in their own right, so "Lower Shaximiao Formation" is `formation: Shaximiao`, `part: lower`. The word stays in the name where the divisions are separate units and not parts of one: where papers treat each as a unit of its own rank, or where another unit lies between them. Decides `location.formation`, `location.part`, and `name` on registry entries.
+
+**Why.** Consistent printing is not formality: three papers writing "Lower Shaximiao Formation" are three papers using an informal convention for part of one formation. The [International Stratigraphic Guide](https://stratigraphy.org/guide/litho) advises that lower, middle and upper not be used for formal subdivisions of a unit; it does not cover units that are separate. The Lower and Upper Argiles Rutilantes are two formations with the Calcaire de Rognac Formation between them (see [Grès à Reptiles](topics/grès-à-reptiles.md)).
 
 **Exceptions.** None.
 
