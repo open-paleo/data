@@ -1,8 +1,8 @@
 _metadata:
   attribution: Open Paleo contributors
-  built_at: 2027-01-02T05:01:22.265Z
+  built_at: 2027-01-02T11:57:07.248Z
   clade_count: 187
-  commit: d48761e2920ff5e39c2dfc883f475d514750e3ff
+  commit: e2cdb3d1a3de23b41384e65a551a4d2db2e674d5
   genus_count: 1438
   license: CC-BY-4.0
   paleogeography:
@@ -10,7 +10,7 @@ _metadata:
     citation: "Wright, N.; Zahirovic, S.; Müller, R. D.; Seton, M. (2013). Towards community-driven paleogeographic reconstructions: integrating open-access paleogeographic and paleobiology data with plate tectonics. Biogeosciences 10(3): 1529-1541. doi:10.5194/bg-10-1529-2013"
     license: CC-BY-3.0-AU
   schema_version: 0.4.12
-  version: 2027.01.02
+  version: 2027.01.02.2
 timescale:
   chart: ICS International Chronostratigraphic Chart v2024/12
   stages:
@@ -34065,7 +34065,7 @@ genera:
           country: FR
           locality: La Bastide Neuve, Velaux
           region: Bouches-du-Rhône
-          formation: Argiles et Grès à Reptiles
+          formation: Lower Argiles Rutilantes
           region_code: FR-13
           paleocoordinates:
             latitude: 32.3599
@@ -34153,7 +34153,7 @@ genera:
       - Lirainosaurinae
     authors: Garcia, G.; Amico, S.; Fournier, F.; Thouand, E.; Valentin, X.
     described: 2010
-    description: Atsinganosaurus is a genus of lirainosaurine sauropod dinosaur named by Garcia and colleagues in 2010. It lived during the Campanian stage of the Late Cretaceous in what is now France, in the Argiles et Grès à Reptiles Formation. Its only species is Atsinganosaurus velauciensis. It was described from four articulated posterior dorsal vertebrae. Díez Díaz and colleagues redescribed it in 2018. Atsinganosaurus was a quadrupedal herbivore estimated at 5.38 to 14 meters long.
+    description: Atsinganosaurus is a genus of lirainosaurine sauropod dinosaur named by Garcia and colleagues in 2010. It lived during the Campanian stage of the Late Cretaceous in what is now France, in the Lower Argiles Rutilantes Formation. Its only species is Atsinganosaurus velauciensis. It was described from four articulated posterior dorsal vertebrae. Díez Díaz and colleagues redescribed it in 2018. Atsinganosaurus was a quadrupedal herbivore estimated at 5.38 to 14 meters long.
   Aublysodon:
     genus: Aublysodon
     parent: Tyrannosauridae
@@ -63962,10 +63962,10 @@ genera:
           to_ma: 72.2
         location:
           country: CA
-          locality: Quarry 88
+          locality: Quarry Q072, Dinosaur Provincial Park
           region: Alberta
           formation: Oldman
-          notes: Russell (1970) gives the type as from "quarry 88 of Sternberg 1905", under a pre-1993 Oldman Formation. Powers and colleagues (2026) list CMN 8506 at their quarry Q072, which they call the type locality, 3.867 m below the nearest Oldman-Dinosaur Park Formation contact.
+          notes: Russell (1970) calls this site quarry 88, its number on Sternberg's 1950 map. Later papers number it Q072. It lies about 4 m below the nearest measured Oldman-Dinosaur Park Formation contact (Powers and colleagues, 2026).
           region_code: CA-AB
           paleocoordinates:
             latitude: 65.4719
@@ -64135,6 +64135,24 @@ genera:
         publisher: National Museum of Natural Sciences, Ottawa
         volume: "1"
         doi: 10.5281/zenodo.1040973
+      - id: dodson1971a
+        authors: Dodson, P.
+        year: 1971
+        title: Sedimentology and taphonomy of the Oldman Formation (Campanian), Dinosaur Provincial Park, Alberta (Canada)
+        journal: Palaeogeography, Palaeoclimatology, Palaeoecology
+        volume: "10"
+        issue: "1"
+        pages: 21-74
+        doi: 10.1016/0031-0182(71)90044-7
+        notes: Identifies quarry 88 as the source of the type.
+      - id: currie2005b
+        authors: Currie, P. J.
+        year: 2005
+        title: Theropods, including birds
+        book: "Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed"
+        publisher: Indiana University Press, Bloomington
+        pages: 367-397
+        notes: Places the holotype in the Oldman Formation at quarry Q072.
       - id: powers2026a
         authors: Powers, M. J.; Napoli, J. G.; Coppock, C. C.; Sharpe, H. S.; Garros, C. W.; Demers-Potvin, A. V.; Raun, G. S.; Stock, J. C.; Miyashita, T.; Currie, P. J.
         year: 2026
@@ -85176,7 +85194,7 @@ genera:
           country: FR
           locality: Velaux-La Bastide Neuve
           region: Bouches-du-Rhône
-          formation: Argiles et Grès à Reptiles
+          formation: Lower Argiles Rutilantes
           notes: Díez Díaz and colleagues (2021) place the holotype in level B3 of the Velaux-La Bastide Neuve section, an informal level rather than a named bed, and date the horizon by the Begudian local stage.
           region_code: FR-13
           paleocoordinates:
@@ -85264,7 +85282,7 @@ genera:
       - Lirainosaurinae
     authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
     described: 2021
-    description: Garrigatitan is a genus of lirainosaurine sauropod dinosaur named by Díez Díaz and colleagues in 2021. It lived during the Campanian stage of the Late Cretaceous in what is now France, in the Argiles et Grès à Reptiles Formation. Its only species is Garrigatitan meridionalis. It was described from a sacrum with part of the left ilium. Garrigatitan was a quadrupedal herbivore estimated at 4 to 16 meters long.
+    description: Garrigatitan is a genus of lirainosaurine sauropod dinosaur named by Díez Díaz and colleagues in 2021. It lived during the Campanian stage of the Late Cretaceous in what is now France, in the Lower Argiles Rutilantes Formation. Its only species is Garrigatitan meridionalis. It was described from a sacrum with part of the left ilium. Garrigatitan was a quadrupedal herbivore estimated at 4 to 16 meters long.
   Garudimimus:
     genus: Garudimimus
     parent: Deinocheiridae
@@ -129475,7 +129493,7 @@ genera:
           country: FR
           locality: Velaux-La Bastide Neuve
           region: Bouches-du-Rhône
-          formation: Argiles et Grès à Reptiles
+          formation: Lower Argiles Rutilantes
           region_code: FR-13
           paleocoordinates:
             latitude: 32.3599
@@ -129539,7 +129557,7 @@ genera:
       - Rhabdodontidae
     authors: Godefroit, P.; Garcia, G.; Gomez, B.; Stein, K.; Cincotta, A.; Lefèvre, U.; Valentin, X.
     described: 2017
-    description: Matheronodon is a genus of rhabdodontid ornithopod dinosaur named by Godefroit and colleagues in 2017. It lived during the Campanian stage of the Late Cretaceous in what is now France, in the Argiles et Grès à Reptiles Formation. Its only species is Matheronodon provincialis. It was described from a right maxilla with extreme tooth enlargement and reduced tooth count. Matheronodon was a bipedal herbivore estimated at about 5 meters long.
+    description: Matheronodon is a genus of rhabdodontid ornithopod dinosaur named by Godefroit and colleagues in 2017. It lived during the Campanian stage of the Late Cretaceous in what is now France, in the Lower Argiles Rutilantes Formation. Its only species is Matheronodon provincialis. It was described from a right maxilla with extreme tooth enlargement and reduced tooth count. Matheronodon was a bipedal herbivore estimated at about 5 meters long.
   Maxakalisaurus:
     genus: Maxakalisaurus
     parent: Aeolosaurini
@@ -164728,8 +164746,7 @@ genera:
           locality: La Boucharde
           region: Bouches-du-Rhône
           notes: |
-            Allain and Taquet (2000) give the horizon as "Fluvio-lacustrine sandstones, Begudian (Upper Campanian to Lower Maastrichtian)" and name no formation. The site lies in the Arc Basin near Trets, where the boundary between the Begudian and the Argiles et Grès à Reptiles is imprecise, so the sandstones may lie below the formation; the stages are those Allain and Taquet give the horizon.
-          formation: Argiles et Grès à Reptiles
+            Allain and Taquet (2000) give the horizon as "Fluvio-lacustrine sandstones, Begudian (Upper Campanian to Lower Maastrichtian)" and name no formation. Tortosa and colleagues (2014) place the site in the Begudian local stage, at a horizon older than that of Arcovenator in the Lower Argiles Rutilantes Formation, so the sandstones lie below that formation; the stages are those Allain and Taquet give the horizon.
           region_code: FR-13
           paleocoordinates:
             latitude: 31.9686
@@ -164803,7 +164820,18 @@ genera:
         issue: "1"
         pages: 27-44
         doi: 10.1016/S1631-0683(03)00002-2
-        notes: Places La Boucharde in the Aix-en-Provence Basin, the step that carries the formation, since the describing paper names none.
+        notes: Places La Boucharde in the Aix-en-Provence Basin.
+      - id: tortosa2014a
+        authors: Tortosa, T.; Buffetaut, E.; Vialle, N.; Dutour, Y.; Turini, E.; Cheylan, G.
+        year: 2014
+        title: "A new abelisaurid dinosaur from the Late Cretaceous of southern France: Palaeobiogeographical implications"
+        journal: Annales de Paléontologie
+        publisher: Elsevier BV
+        volume: "100"
+        issue: "1"
+        pages: 63-86
+        doi: 10.1016/j.annpal.2013.10.003
+        notes: Place the La Boucharde horizon in the Begudian local stage, older than that of Arcovenator.
       - id: díezdíaz2018a
         authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
         year: 2018
@@ -164819,7 +164847,7 @@ genera:
         title: "The Princeton Encyclopedia of Dinosaurs: Theropods"
         publisher: Princeton University Press
         isbn: 978-0-691-25021-2
-        notes: Ties this genus to that formation by name.
+        notes: Ties this genus to the Argiles et Grès à Reptiles Formation by name.
     taxonomy:
       - Life
       - Animalia
@@ -164844,7 +164872,7 @@ genera:
       - Dromaeosauridae
     authors: Allain, R.; Taquet, P.
     described: 2000
-    description: Pyroraptor (meaning "fire thief") is a genus of dromaeosaurid theropod dinosaur of uncertain placement within Dromaeosauridae named by Allain and Taquet in 2000. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now France, in the Argiles et Grès à Reptiles Formation. Its only species is Pyroraptor olympius. Pyroraptor was a bipedal carnivore estimated at about 1.3 meters long. Aspects of its classification are disputed.
+    description: Pyroraptor (meaning "fire thief") is a genus of dromaeosaurid theropod dinosaur of uncertain placement within Dromaeosauridae named by Allain and Taquet in 2000. It lived during the Campanian to Maastrichtian stages of the Late Cretaceous in what is now France. Its only species is Pyroraptor olympius. Pyroraptor was a bipedal carnivore estimated at about 1.3 meters long. Aspects of its classification are disputed.
   Qantassaurus:
     genus: Qantassaurus
     parent: Elasmaria
@@ -224120,107 +224148,6 @@ stratigraphy:
         doi: 10.1139/e10-081
         notes: |
           Uses the rank word in place of the lithic term, placing the Blasi 1 locality of Arén, Huesca, in "the upper part of the Arén Formation, late Maastrichtian in age", and in the type horizon narrows that level to "Late Cretaceous, latest Maastrichtian (upper part of chron 30n)". Arén is also a town and the name of a Tremp-syncline sector, which the lithic form disambiguates.
-  Argiles et Grès à Reptiles:
-    rank: formation
-    description: The Argiles et Grès à Reptiles Formation is a formation in Bouches-du-Rhône, France, dated to the Campanian stage of the Late Cretaceous. Dinosaurs known from it include Atsinganosaurus, Garrigatitan, Matheronodon and Pyroraptor.
-    period:
-      name:
-        - Late Cretaceous
-      stage:
-        - Campanian
-      from_ma: 83.6
-      to_ma: 72.2
-    dispute:
-      summary: |
-        Tabuce and colleagues (2013) place the Aix-en-Provence Basin localities in "an argillite formation ... (historically named Lower 'Argiles et Grès à Reptiles' Formation or Lower 'Argiles Rutilantes' Formation) dated from the Lower Rognacian", and the Aix-en-Provence geological map notice (Catzigras and colleagues, 1969) divides this unit at the Calcaire de Rognac into lower and upper parts, the lower forming "the base of the Rognacian series". Díez Díaz and colleagues (2018) place the Velaux-La Bastide Neuve locality in the formation, while the papers describing its taxa (Garcia and colleagues, 2010; Godefroit and colleagues, 2017; Díez Díaz and colleagues, 2021) give it only the "'Begudian' (local stage)", the stage below the Rognacian; the notice makes the Bégudian-Rognacian boundary "imprecise" in "the eastern part of the Arc basin from Trets".
-    references:
-      - id: díezdíaz2018a
-        authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
-        year: 2018
-        title: "The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France: New material, phylogenetic affinities, and palaeobiogeographical implications"
-        journal: Cretaceous Research
-        volume: "91"
-        pages: 429-456
-        doi: 10.1016/j.cretres.2018.06.015
-        notes: |
-          Places the Velaux-La Bastide Neuve locality in the formation: it "is considered to be upper Campanian (Argiles et Grès à Reptiles Formation, Aix-en-Provence Basin)".
-      - id: tabuce2013a
-        authors: Tabuce, R.; Tortosa, T.; Vianey-Liaud, M.; Garcia, G.; Lebrun, R.; Godefroit, P.; Dutour, Y.; Berton, S.; Valentin, X.; Cheylan, G.
-        year: 2013
-        title: New eutherian mammals from the Late Cretaceous of Aix-en-Provence Basin, south-eastern France
-        journal: Zoological Journal of the Linnean Society
-        publisher: Oxford University Press (OUP)
-        volume: "169"
-        issue: "3"
-        pages: 653-672
-        doi: 10.1111/zoj.12074
-        notes: |
-          Pairs the lower part of this name with the Lower Argiles Rutilantes as historical names for one formation, dated by the Lower Rognacian.
-      - id: poropat2021a
-        authors: Poropat, S. F.; Kundrát, M.; Mannion, P. D.; Upchurch, P.; Tischler, T. R.; Elliott, D. A.
-        year: 2021
-        title: Second specimen of the Late Cretaceous Australian sauropod dinosaur Diamantinasaurus matildae provides new anatomical information on the skull and neck of early titanosaurs
-        journal: Zoological Journal of the Linnean Society
-        volume: "192"
-        pages: 610-674
-        doi: 10.1093/zoolinnean/zlaa173
-        notes: |
-          Tabulates the Atsinganosaurus velauciensis specimens MMS/VBN.09.41 and MMS/VBN.09.167 under the formation with an age spanning the Campanian and Maastrichtian, citing Díez Díaz and colleagues (2018), who give the locality "upper Campanian".
-      - id: garcia2010a
-        authors: Garcia, G.; Amico, S.; Fournier, F.; Thouand, E.; Valentin, X.
-        year: 2010
-        title: A new Titanosaur genus (Dinosauria, Sauropoda) from the Late Cretaceous of southern France and its paleobiogeographic implications
-        journal: Bulletin de la Société Géologique de France
-        publisher: EDP Sciences
-        volume: "181"
-        issue: "3"
-        pages: 269-277
-        doi: 10.2113/gssgfbull.181.3.269
-        notes: |
-          Names no formation, reaching the unit only through the locality. The Atsinganosaurus velauciensis type locality is "La Bastide Neuve, Velaux; Aix-en-Provence Basin, Bouches-du-Rhone, France", and the type horizon "Glauconitic grainstone limestone, Upper Campanian (Begudian continental local stage) based on charophytes ... and dinosaur eggshells according the local biostratigraphical context".
-      - id: díezdíaz2021a
-        authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
-        year: 2021
-        title: "A new titanosaur (Dinosauria: Sauropoda) from the Upper Cretaceous of Velaux-La-Bastide Neuve (southern France)"
-        journal: Historical Biology
-        publisher: Informa UK Limited
-        volume: "33"
-        issue: "11"
-        pages: 2998-3017
-        doi: 10.1080/08912963.2020.1841184
-        notes: |
-          Names no formation either. The Garrigatitan meridionalis type locality is "La Bastide Neuve, Velaux; Aix-en-Provence Basin, Bouches-du-Rhone, France" and the type horizon "'Begudian' (local stage) sandstones, upper Campanian, Upper Cretaceous", the holotype and paratype from "level B3 of sequence 2, and the referred material from level B2 of the same sequence".
-      - id: godefroit2017a
-        authors: Godefroit, P.; Garcia, G.; Gomez, B.; Stein, K.; Cincotta, A.; Lefèvre, U.; Valentin, X.
-        year: 2017
-        title: Extreme tooth enlargement in a new Late Cretaceous rhabdodontid dinosaur from Southern France
-        journal: Scientific Reports
-        publisher: Springer Science and Business Media LLC
-        volume: "7"
-        issue: "1"
-        doi: 10.1038/s41598-017-13160-2
-        notes: |
-          The third describing paper to give a local stage and no formation. The Matheronodon provincialis horizon and locality are "'Begudian' (local stage) sandstones, late Campanian, Late Cretaceous. Velaux-La Bastide Neuve, Aix-en-Provence Basin, Bouches-du-Rhône, southern France".
-      - id: allain2000a
-        authors: Allain, R.; Taquet, P.
-        year: 2000
-        title: A new genus of Dromaeosauridae (Dinosauria, Theropoda) from the Upper Cretaceous of France
-        journal: Journal of Vertebrate Paleontology
-        publisher: Informa UK Limited
-        volume: "20"
-        issue: "2"
-        pages: 404-407
-        doi: 10.1671/0272-4634(2000)020[0404:angodd]2.0.co;2
-        notes: |
-          Places the Pyroraptor olympius material at La Boucharde, south-east of Trets in the Arc Basin, in "Fluvio-lacustrine sandstones, Begudian (Upper Campanian to Lower Maastrichtian)"; names no formation.
-      - id: catzigras1969a
-        authors: Catzigras, F.; Colomb, E.; Durand, J. P.; et al.
-        year: 1969
-        title: Carte géologique de la France à 1/50 000, feuille Aix-en-Provence (XXXII-44, n° 1021), notice explicative [Geological map of France at 1:50,000, Aix-en-Provence sheet, explanatory notice]
-        publisher: Bureau de Recherches Géologiques et Minières (BRGM)
-        isbn: 978-2-7159-3806-9
-        notes: |
-          Maps the unit as Lower and Upper Clays and Sandstones with Reptiles either side of the Rognac Limestones, the lower forming "the base of the Rognacian series" north of Fuveau. It heads them "Rognacian (= Danian)" under its Mesozoic ("Secondary") series, so its Danian is a Cretaceous stage, not the Paleocene one.
   Arlington:
     rank: member
     parent: Lewisville
@@ -244776,42 +244703,24 @@ stratigraphy:
           Source of the lithology.
   Lower Argiles Rutilantes:
     rank: formation
-    description: The Lower Argiles Rutilantes Formation is a formation in Var, France, dated to the Campanian stage of the Late Cretaceous. The dinosaur Arcovenator is known from it.
+    variants:
+      - Argiles et Grès à Reptiles
+      - Lower Argiles et Grès à Reptiles
+      - Argiles et grès inférieurs à Reptiles
+    lithology: claystone with river-laid sandstone and lake deposits
+    description: |
+      The Lower Argiles Rutilantes Formation is a formation in Bouches-du-Rhône and Var, France, dated to the Campanian to Maastrichtian stages of the Late Cretaceous. It consists mainly of claystone with river-laid sandstone and lake deposits. It is also known as the Argiles et Grès à Reptiles, Lower Argiles et Grès à Reptiles or Argiles et grès inférieurs à Reptiles. Dinosaurs known from it include Arcovenator, Atsinganosaurus, Garrigatitan and Matheronodon.
+
+      The Lower Argiles Rutilantes Formation is the red and mottled clay, with sandstone lenses, that lies beneath the Rognac Limestone in the Aix-en-Provence Basin. Most of the basin's dinosaur bones come from it. Collot (1890) called these strata the Grès à Reptiles. The explanatory notes to the geological maps of the area call them the Argiles et grès à Reptiles, and Cojan and Moreau (2006) named them the Lower Argiles Rutilantes Formation. Tabuce and colleagues (2013) treat the last two as names of one formation. The older name has been used more widely as well. The notes to the Aix-en-Provence map, by Catzigras and colleagues (1969), apply it in two divisions to the strata below and above the limestone, with the limestone as a unit of its own, and Buffetaut and colleagues (1988) use it for upper Rognacian sandstone at Pourcieux. Most of the papers read use it only for the strata below the limestone. Westphal and Durand (1990) found the magnetic polarity of chrons 33 and 32 in the formation and placed the whole Rognacian, the local stage it belongs to, in the Maastrichtian. Garcia and Vianey-Liaud (2001) kept the chrons but used a time scale that starts the Maastrichtian later, which moved the lower Rognacian into the late Campanian. From the succession of dinosaur eggshell types they also found that the limestone above is younger in the west of the basin than in the east. Near Rousset the strata beneath it are late Campanian. Near Vitrolles, Valentin and colleagues (2012) and Tabuce and colleagues (2013) date them to the late Maastrichtian. Where the formation begins is less clear. Collot (1890) and Babinot and Durand (1980) include the limestone layers of the Rognac railway station in it. The notes to the Martigues map place those layers beneath the formation instead, and Martin and colleagues (2016) put the site at Velaux 15 m below them.
     period:
       name:
         - Late Cretaceous
       stage:
         - Campanian
+        - Maastrichtian
       from_ma: 83.6
-      to_ma: 72.2
-    dispute:
-      summary: |
-        Tabuce and colleagues (2013) describe the Aix-en-Provence Basin localities as sitting in "an argillite formation characterized by fluviatile deposits and lacustrine beds (historically named Lower 'Argiles et Grès à Reptiles' Formation or Lower 'Argiles Rutilantes' Formation) dated from the Lower Rognacian, a local continental stage", and add that the Rognacian "has been equivocally proposed to be equivalent to the late Campanian-Maastrichtian period". The Aix-en-Provence geological map notice (Catzigras and colleagues, 1969) divides the Argiles et Grès à Reptiles at the Calcaire de Rognac into lower and upper parts, the same division Cojan and Moreau (2006) draw between this formation and the Upper Argiles Rutilantes.
+      to_ma: 66
     references:
-      - id: tortosa2014a
-        authors: Tortosa, T.; Buffetaut, E.; Vialle, N.; Dutour, Y.; Turini, E.; Cheylan, G.
-        year: 2014
-        title: "A new abelisaurid dinosaur from the Late Cretaceous of southern France: Palaeobiogeographical implications"
-        journal: Annales de Paléontologie
-        publisher: Elsevier BV
-        volume: "100"
-        issue: "1"
-        pages: 63-86
-        doi: 10.1016/j.annpal.2013.10.003
-        notes: |
-          "Lower Argiles Rutilantes Formation, upper part of the Lower Rognacian, Late Campanian" for the Jas Neuf Sud locality near Pourrières, Var.
-      - id: tabuce2013a
-        authors: Tabuce, R.; Tortosa, T.; Vianey-Liaud, M.; Garcia, G.; Lebrun, R.; Godefroit, P.; Dutour, Y.; Berton, S.; Valentin, X.; Cheylan, G.
-        year: 2013
-        title: New eutherian mammals from the Late Cretaceous of Aix-en-Provence Basin, south-eastern France
-        journal: Zoological Journal of the Linnean Society
-        publisher: Oxford University Press (OUP)
-        volume: "169"
-        issue: "3"
-        pages: 653-672
-        doi: 10.1111/zoj.12074
-        notes: |
-          Treats the name as one of two historical names for the same argillite formation, and dates it by the Lower Rognacian local stage rather than by an international one.
       - id: cojan2006a
         authors: Cojan, I.; Moreau, M. G.
         year: 2006
@@ -244823,7 +244732,61 @@ stratigraphy:
         pages: 589-604
         doi: 10.2110/jsr.2006.045
         notes: |
-          Places this formation in the Campanian beneath the Calcaire de Rognac (Fig. 2), and separates it from the younger Upper Argiles Rutilantes Formation, which overlies the Calcaire de Rognac.
+          Draw the Lower Argiles Rutilantes Formation in the Campanian beneath the Calcaire de Rognac Formation, and the Upper Argiles Rutilantes Formation above it (Fig. 2).
+      - id: tabuce2013a
+        authors: Tabuce, R.; Tortosa, T.; Vianey-Liaud, M.; Garcia, G.; Lebrun, R.; Godefroit, P.; Dutour, Y.; Berton, S.; Valentin, X.; Cheylan, G.
+        year: 2013
+        title: New eutherian mammals from the Late Cretaceous of Aix-en-Provence Basin, south-eastern France
+        journal: Zoological Journal of the Linnean Society
+        publisher: Oxford University Press (OUP)
+        volume: "169"
+        issue: "3"
+        pages: 653-672
+        doi: 10.1111/zoj.12074
+        notes: |
+          Give Lower Argiles et Grès à Reptiles and Lower Argiles Rutilantes as names of one formation. They date La Cairanne-Highway late Campanian and Vitrolles-La Plaine late Maastrichtian. Source of the lithology.
+      - id: garcia2001a
+        authors: Garcia, G.; Vianey-Liaud, M.
+        year: 2001
+        title: Dinosaur eggshells as biochronological markers in Upper Cretaceous continental deposits
+        journal: Palaeogeography, Palaeoclimatology, Palaeoecology
+        volume: "169"
+        pages: 153-164
+        notes: |
+          Date the lower Rognacian late Campanian from eggshell types and published polarity. They find the Rognac Limestone younger in the west, with Maastrichtian strata beneath it at Vitrolles.
+      - id: valentin2012a
+        authors: Valentin, X.; Godefroit, P.; Tabuce, R.; Vianey-Liaud, M.; Wu, W.; Garcia, G.
+        year: 2012
+        title: First Late Maastrichtian (Latest Cretaceous) Vertebrate Assemblage from Provence (Vitrolles-la-Plaine, Southern France)
+        book: Bernissart Dinosaurs and Early Cretaceous Terrestrial Ecosystems (Godefroit, P., ed.)
+        publisher: Indiana University Press, Bloomington
+        isbn: 978-0-253-00570-0
+        pages: 583-597
+        notes: |
+          Date Vitrolles-La Plaine, just below the Rognac Limestone, late Maastrichtian from gastropods and dinosaur eggs.
+      - id: westphal1990a
+        authors: Westphal, M.; Durand, J. P.
+        year: 1990
+        title: Magnétostratigraphie des séries continentales fluvio-lacustres du Crétacé supérieur dans le synclinal de l'Arc (région d'Aix-en-Provence, France) [Magnetostratigraphy of the Upper Cretaceous continental deposits of the basin of Aix-en-Provence (France)]
+        journal: Bulletin de la Société Géologique de France
+        volume: "6"
+        issue: "4"
+        pages: 609-620
+        doi: 10.2113/gssgfbull.VI.4.609
+        notes: |
+          Date the Rognacian Maastrichtian from magnetic polarity, with the base of its lower part in chrons 33 and 32. Garcia and Vianey-Liaud (2001) moved the lower part to the Campanian on a later time scale.
+      - id: tortosa2014a
+        authors: Tortosa, T.; Buffetaut, E.; Vialle, N.; Dutour, Y.; Turini, E.; Cheylan, G.
+        year: 2014
+        title: "A new abelisaurid dinosaur from the Late Cretaceous of southern France: Palaeobiogeographical implications"
+        journal: Annales de Paléontologie
+        publisher: Elsevier BV
+        volume: "100"
+        issue: "1"
+        pages: 63-86
+        doi: 10.1016/j.annpal.2013.10.003
+        notes: |
+          Place Jas Neuf Sud in the upper part of the Lower Rognacian, Late Campanian, after Cojan and Moreau (2006).
       - id: catzigras1969a
         authors: Catzigras, F.; Colomb, E.; Durand, J. P.; et al.
         year: 1969
@@ -244831,7 +244794,119 @@ stratigraphy:
         publisher: Bureau de Recherches Géologiques et Minières (BRGM)
         isbn: 978-2-7159-3806-9
         notes: |
-          Divides the Argiles et Grès à Reptiles at the Calcaire de Rognac into a lower unit, 250 to 300 m, forming "the base of the Rognacian series", and an upper unit of 100 m, the division that parallels this formation's separation from the Upper Argiles Rutilantes.
+          Map the strata as lower and upper clays and sandstones with reptiles on either side of the Rognac Limestone. The lower, 250 to 300 m, forms the base of the Rognacian series.
+      - id: babinot1980a
+        authors: Babinot, J. F.; Durand, J. P.
+        year: 1980
+        title: Rognacien, Vitrollien [Rognacian, Vitrollian]
+        book: Les étages français et leurs stratotypes
+        series: Mémoires du Bureau de Recherches Géologiques et Minières
+        volume: "109"
+        pages: 184-192
+        notes: |
+          Describe the basal clay and sandstone formation at Rognac, about 200 m with the station limestone layers inside it, as the argiles et grès à Reptiles of earlier authors.
+      - id: collot1890a
+        authors: Collot, L.
+        year: 1890
+        title: "Description du terrain crétacé dans une partie de la Basse-Provence. 2e partie: couches d'eau douce et généralités [Description of the Cretaceous terrain in part of Lower Provence. Part 2: freshwater layers and general remarks]"
+        journal: Bulletin de la Société Géologique de France
+        volume: "19"
+        pages: 39-92
+        notes: |
+          Gives the name Grès à Reptiles to the variegated sandstones and red marls beneath the Rognac limestone.
+      - id: anglada1977a
+        authors: Anglada, R.; Arlhac, P.; Catzigras, F.; et al.
+        year: 1977
+        title: Carte géologique de la France à 1/50 000, feuille Martigues-Marseille (n° 1020-1043), notice explicative [Geological map of France at 1:50,000, Martigues-Marseille sheet, explanatory notice]
+        publisher: Bureau de Recherches Géologiques et Minières (BRGM)
+        notes: |
+          List the Argiles et grès, dits à Reptiles, about 100 m, between the Rognac station limestone and the Calcaire de Rognac.
+      - id: buffetaut1991d
+        authors: Buffetaut, E.; Le Loeuff, J.
+        year: 1991
+        title: "Late Cretaceous dinosaur faunas of Europe: some correlation problems"
+        journal: Cretaceous Research
+        volume: "12"
+        issue: "2"
+        pages: 159-176
+        doi: 10.1016/S0195-6671(05)80022-9
+        notes: |
+          Use Argiles et grès à reptiles for the lower part of the Rognacian.
+      - id: buffetaut1988b
+        authors: Buffetaut, E.; Mechin, P.; Mechin-Salessy, A.
+        year: 1988
+        title: Un dinosaure théropode d'affinités gondwaniennes dans le Crétacé supérieur de Provence [A theropod dinosaur with Gondwanan affinities in the Upper Cretaceous of Provence]
+        journal: Comptes Rendus de l'Académie des Sciences, Série II
+        volume: "306"
+        pages: 153-158
+        notes: |
+          Use "grès et argiles à reptiles" for sandstone at Pourcieux that they refer to the upper Rognacian.
+      - id: díezdíaz2018a
+        authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
+        year: 2018
+        title: "The titanosaurian dinosaur Atsinganosaurus velauciensis (Sauropoda) from the Upper Cretaceous of southern France: New material, phylogenetic affinities, and palaeobiogeographical implications"
+        journal: Cretaceous Research
+        volume: "91"
+        pages: 429-456
+        doi: 10.1016/j.cretres.2018.06.015
+        notes: |
+          Place the Velaux-La Bastide Neuve section in the Argiles et Grès à Reptiles Formation, upper Campanian.
+      - id: cincotta2015a
+        authors: Cincotta, A.; Yans, J.; Godefroit, P.; Garcia, G.; Dejax, J.; Benammi, M.; Amico, S.; Valentin, X.
+        year: 2015
+        title: Integrated Paleoenvironmental Reconstruction and Taphonomy of a Unique Upper Cretaceous Vertebrate-Bearing Locality (Velaux, Southeastern France)
+        journal: PLOS ONE
+        volume: "10"
+        article_number: e0134231
+        doi: 10.1371/journal.pone.0134231
+        notes: |
+          Date the Velaux-La Bastide Neuve section late Campanian, in a normal chron of chron 32, and place it in the Begudian local stage.
+      - id: martin2016b
+        authors: Martin, J. E.; Delfino, M.; Garcia, G.; Godefroit, P.; Berton, S.; Valentin, X.
+        year: 2016
+        title: "New specimens of Allodaposuchus precedens from France: intraspecific variability and the diversity of European Late Cretaceous eusuchians"
+        journal: Zoological Journal of the Linnean Society
+        volume: "176"
+        issue: "3"
+        pages: 607-631
+        doi: 10.1111/zoj.12331
+        notes: |
+          Place the Velaux section 15 m below the Rognac station limestone and date it late Campanian.
+      - id: garcia2010a
+        authors: Garcia, G.; Amico, S.; Fournier, F.; Thouand, E.; Valentin, X.
+        year: 2010
+        title: A new Titanosaur genus (Dinosauria, Sauropoda) from the Late Cretaceous of southern France and its paleobiogeographic implications
+        journal: Bulletin de la Société Géologique de France
+        publisher: EDP Sciences
+        volume: "181"
+        issue: "3"
+        pages: 269-277
+        doi: 10.2113/gssgfbull.181.3.269
+        notes: |
+          Gives the Velaux horizon as Begudian, upper Campanian, and names no formation.
+      - id: godefroit2017a
+        authors: Godefroit, P.; Garcia, G.; Gomez, B.; Stein, K.; Cincotta, A.; Lefèvre, U.; Valentin, X.
+        year: 2017
+        title: Extreme tooth enlargement in a new Late Cretaceous rhabdodontid dinosaur from Southern France
+        journal: Scientific Reports
+        publisher: Springer Science and Business Media LLC
+        volume: "7"
+        issue: "1"
+        doi: 10.1038/s41598-017-13160-2
+        notes: |
+          Gives the Velaux horizon as Begudian, late Campanian, and names no formation.
+      - id: díezdíaz2021a
+        authors: Díez Díaz, V.; Garcia, G.; Pereda-Suberbiola, X.; Jentgen-Ceschino, B.; Stein, K.; Godefroit, P.; Valentin, X.
+        year: 2021
+        title: "A new titanosaur (Dinosauria: Sauropoda) from the Upper Cretaceous of Velaux-La-Bastide Neuve (southern France)"
+        journal: Historical Biology
+        publisher: Informa UK Limited
+        volume: "33"
+        issue: "11"
+        pages: 2998-3017
+        doi: 10.1080/08912963.2020.1841184
+        notes: |
+          Gives the Velaux horizon as Begudian, upper Campanian, and names no formation.
   Lower Greensand:
     rank: group
     lithology: unconsolidated sand and sandstone, interbedded with siltstone, mudstone, ironstone and limestone
@@ -261806,6 +261881,102 @@ stratigraphy:
         school: China University of Geosciences, Beijing
         notes: |
           A master's thesis on the dinosaurs and beds of Bayan Mandahu, which it places in this formation. Reports that the 1991 Regional Geology of Nei Mongol made that assignment, and gives no grounds for it.
+  Upper Argiles Rutilantes:
+    rank: formation
+    variants:
+      - Argiles et grès supérieurs à Reptiles
+    lithology: red siltstone
+    description: |
+      The Upper Argiles Rutilantes Formation is a formation, dated to the Maastrichtian stage of the Late Cretaceous. It consists mainly of red siltstone. It is also known as the Argiles et grès supérieurs à Reptiles.
+
+      The Upper Argiles Rutilantes Formation is the red siltstone, with sandstone and conglomerate lenses, that lies above the Rognac Limestone in the Aix-en-Provence Basin. Cojan and Moreau (2006) gave it this name and set its top at the end of the Cretaceous, which Cojan and colleagues (2000) had located from carbon isotopes and magnetic polarity about 5 m below the Vitrolles Limestone. The explanatory notes to the geological map of Aix-en-Provence, by Catzigras and colleagues (1969), call the same strata the Argiles et grès supérieurs à Reptiles. They report that the strata were once thought to be Eocene and that dinosaur eggs found in them show them to be Cretaceous. The older name, Argiles et grès à Reptiles, is used in most of the papers read only for the formation below the limestone. Buffetaut and colleagues (1988) are an exception: they use it for sandstone at Pourcieux that they refer to the upper Rognacian. Westphal and Durand (1990) placed the top of the upper Rognacian in magnetic chrons 30 and 29, and thought that the end of the Cretaceous lay a few meters below the Galante conglomerate, lower than Cojan and colleagues later placed it. Garcia and Vianey-Liaud (2001) found in the red strata above the limestone near Rousset the last of their three eggshell assemblages, which they date to the Maastrichtian. Cojan and colleagues (2003) assign the formation to the upper Maastrichtian. Galbrun (1997) found the last dinosaur eggshells of the Bréguières section at the top of chron 30n, before the end of the Cretaceous.
+    period:
+      name:
+        - Late Cretaceous
+      stage:
+        - Maastrichtian
+      from_ma: 72.2
+      to_ma: 66
+    references:
+      - id: cojan2006a
+        authors: Cojan, I.; Moreau, M. G.
+        year: 2006
+        title: Correlation of terrestrial climatic fluctuations with global signals during the Upper Cretaceous-Danian in a compressive setting (Provence, France)
+        journal: Journal of Sedimentary Research
+        publisher: SEPM Society for Sedimentary Geology
+        volume: "76"
+        issue: "3"
+        pages: 589-604
+        doi: 10.2110/jsr.2006.045
+        notes: |
+          Name the formation, above the Calcaire de Rognac Formation, and write that it "extends up to the Cretaceous–Tertiary boundary". They date its lower part Early Maastrichtian from magnetic polarity.
+      - id: cojan2003a
+        authors: Cojan, I.; Renard, M.; Emmanuel, L.
+        year: 2003
+        title: Palaeoenvironmental reconstruction of dinosaur nesting sites based on a geochemical approach to eggshells and associated palaeosols (Maastrichtian, Provence Basin, France)
+        journal: Palaeogeography, Palaeoclimatology, Palaeoecology
+        volume: "191"
+        pages: 111-138
+        doi: 10.1016/S0031-0182(02)00655-7
+        notes: |
+          Describe the upper Rognacian red siltstones above the Calcaire de Rognac Formation and assign them to the upper Maastrichtian. Source of the lithology.
+      - id: garcia2001a
+        authors: Garcia, G.; Vianey-Liaud, M.
+        year: 2001
+        title: Dinosaur eggshells as biochronological markers in Upper Cretaceous continental deposits
+        journal: Palaeogeography, Palaeoclimatology, Palaeoecology
+        volume: "169"
+        pages: 153-164
+        notes: |
+          Find their third eggshell assemblage in the red strata above the limestone near Rousset and date the late Rognacian to the Maastrichtian.
+      - id: cojan2000a
+        authors: Cojan, I.; Moreau, M. G.; Stott, L. E.
+        year: 2000
+        title: Stable carbon isotope stratigraphy of the Paleogene pedogenic series of southern France as a basis for continental-marine correlation
+        journal: Geology
+        volume: "28"
+        pages: 259-262
+        doi: 10.1130/0091-7613(2000)28<259:SCISOT>2.0.CO;2
+        notes: |
+          Locate the end of the Cretaceous about 5 m below the Calcaire de Vitrolles Formation, from carbon isotopes and magnetic polarity.
+      - id: westphal1990a
+        authors: Westphal, M.; Durand, J. P.
+        year: 1990
+        title: Magnétostratigraphie des séries continentales fluvio-lacustres du Crétacé supérieur dans le synclinal de l'Arc (région d'Aix-en-Provence, France) [Magnetostratigraphy of the Upper Cretaceous continental deposits of the basin of Aix-en-Provence (France)]
+        journal: Bulletin de la Société Géologique de France
+        volume: "6"
+        issue: "4"
+        pages: 609-620
+        doi: 10.2113/gssgfbull.VI.4.609
+        notes: |
+          Place the top of the upper Rognacian in chrons 30 and 29, and the end of the Cretaceous, tentatively, a few meters below the Galante conglomerate.
+      - id: galbrun1997a
+        authors: Galbrun, B.
+        year: 1997
+        title: Did the European dinosaurs disappear before the K–T event? Magnetostratigraphic evidence
+        journal: Earth and Planetary Science Letters
+        volume: "148"
+        pages: 569-579
+        doi: 10.1016/S0012-821X(97)00050-2
+        notes: |
+          Finds the last dinosaur eggshells of the Bréguières section at the top of chron 30n, and chron 29r in 18 m of claystone above.
+      - id: catzigras1969a
+        authors: Catzigras, F.; Colomb, E.; Durand, J. P.; et al.
+        year: 1969
+        title: Carte géologique de la France à 1/50 000, feuille Aix-en-Provence (XXXII-44, n° 1021), notice explicative [Geological map of France at 1:50,000, Aix-en-Provence sheet, explanatory notice]
+        publisher: Bureau de Recherches Géologiques et Minières (BRGM)
+        isbn: 978-2-7159-3806-9
+        notes: |
+          Map the strata as the Argiles et grès supérieurs à Reptiles, above the Rognac Limestone, and report that they were formerly considered Eocene.
+      - id: buffetaut1988b
+        authors: Buffetaut, E.; Mechin, P.; Mechin-Salessy, A.
+        year: 1988
+        title: Un dinosaure théropode d'affinités gondwaniennes dans le Crétacé supérieur de Provence [A theropod dinosaur with Gondwanan affinities in the Upper Cretaceous of Provence]
+        journal: Comptes Rendus de l'Académie des Sciences, Série II
+        volume: "306"
+        pages: 153-158
+        notes: |
+          Use "grès et argiles à reptiles" for sandstone at Pourcieux that they refer to the upper Rognacian.
   Upper Dinosaur:
     rank: member
     parent: Tendaguru
