@@ -1,5 +1,17 @@
 # Hongtuling
 
+## Do pages 82–153 of Xue and colleagues (1996) give the Hongtuling Formation an age?
+
+*2027-01-01*
+
+**Conclusion.** No age was found there. Three whole readings of the book, made once those pages were available, returned no statement from them about the Hongtuling Formation or the red beds of the Luonan Basin. Every statement the readings returned for the formation is on pages read before, and none gives a stage. This supersedes the last sentence of the **Open** line of the entry of 2027-01-01 on the formation's age. Governs nothing on [Hongtuling](../../../stratigraphy/h/hongtuling.yml); `period` is unchanged.
+
+**Evidence.** None.
+
+**Ruled out.** Nothing.
+
+**Open.** Nothing.
+
 ## How old is the Hongtuling Formation?
 
 *2027-01-01*
