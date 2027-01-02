@@ -25,6 +25,30 @@
 
 **Open.** Whether the genus is one branch of the tree. Scherer's analyses are divided, and Warshaw and colleagues find that it isn't.
 
+## Are quarry 88 and quarry 72 the same site?
+
+*2027-01-01*
+
+Supersedes the 2026-08-17 entry on the quarry number: 72 is a number for the holotype's quarry, in a later numbering. The formation stays Oldman.
+
+**Conclusion.** Yes. The holotype's quarry is 88 on Sternberg's 1950 map and Q072 in the numbering that Currie and Russell (2005) and later papers use. No paper read equates the two numbers. The match is inferred from the specimen: Dodson (1971), working from Sternberg's map, identifies quarry 88 as the source of the *Daspletosaurus* type, and Currie and Russell list the same type, CMN 8506, at Q072. The later number is adopted, as it is for [*Caenagnathus collinsi*](../../../genera/C/Caenagnathus.yml) and [*Tromerosaurus solumons*](../../../genera/T/Tromerosaurus.yml). Governs `location.locality` and `location.notes` on [*Daspletosaurus torosus*](../../../genera/D/Daspletosaurus.yml).
+
+**Evidence.**
+- russell1970a, p. 14: "NMC 8506 skull and skeleton, lacking hind limbs (quarry 88 of Sternberg 1905)".
+- dodson1971a, p. 25, on Sternberg's map: it "marks the position of each stake and identifies each quarry"; p. 45, Table II: quarry 88, "*Gorgosaurus* (= *Daspletosaurus* type)", collected by C. M. Sternberg in 1921, at 2152 ft (655.9 m).
+- currie2005a, p. 546, Table 28.1: "*Daspletosaurus torosus* (type)", Q072, CMN 8506, at 659.388 m.
+- currie2005b, p. 387: the holotype is "one of the few articulated dinosaurs that has been recovered from the Oldman Formation in the Park (Q072)".
+- paulina-carabajal2021a, p. 886: "the locality for CMN 8506 (Quarry 72) clearly sits below the Oldman – Dinosaur Park boundary".
+- macdonald2005a, p. 483, on altitudes read by GPS and by Sternberg's barometer at 101 quarries: "the average absolute difference in the readings was 2.7 m".
+- CMNH 9461 also has a number in each system: "map no. 86" on Sternberg's map (mcintosh1981a, p. 33) and Q011 in Table 28.1 (currie2005a, p. 546).
+
+**Ruled out.**
+- *Two different sites for the holotype.* Each number is given for the same type specimen, and the two elevations are 3.5 m apart, which is ordinary for old and new readings at one quarry in the Park.
+- *Quarry 72 of Sternberg's map.* Dodson's quarry 72 (p. 43, Table II) held a *Corythosaurus excavatus* collected in 1919, at 2278 ft (694.3 m), about 35 m higher than Q072.
+- *A misprint in either number.* Dodson also gives 88, citing Sternberg's 1921 field notes, and Currie's two 2005 chapters both give Q072.
+
+**Open.** When and why the quarries were renumbered. Sternberg's map has not been read.
+
 ## Which quarry and formation is the *Daspletosaurus torosus* holotype from?
 
 *2026-08-17*
@@ -63,12 +87,18 @@
 - `warshaw2024a`: Warshaw, E. A.; Guevara, D. B.; Fowler, D. W. (2024). Anagenesis and the tyrant pedigree: a response to "Re-analysis of a dataset refutes claims of anagenesis within Tyrannosaurus-line tyrannosaurines (Theropoda, Tyrannosauridae)". *Cretaceous Research* 163: 105957. doi:10.1016/j.cretres.2024.105957
 - `carr2017a`: Carr, T. D.; Varricchio, D. J.; Sedlmayr, J. C.; Roberts, E. M.; Moore, J. R. (2017). A new tyrannosaur with evidence for anagenesis and crocodile-like facial sensory system. *Scientific Reports* 7: 44942. doi:10.1038/srep44942
 - `russell1970a`: Russell, D. A. (1970). Tyrannosaurs from the Late Cretaceous of western Canada. *Publications in Palaeontology* 1. doi:10.5281/zenodo.1040973
+- `dodson1971a`: Dodson, P. (1971). Sedimentology and taphonomy of the Oldman Formation (Campanian), Dinosaur Provincial Park, Alberta (Canada). *Palaeogeography, Palaeoclimatology, Palaeoecology* 10(1): 21-74. doi:10.1016/0031-0182(71)90044-7
+- `currie2005a`: Currie, P. J.; Russell, D. A. (2005). The geographic and stratigraphic distribution of articulated and associated dinosaur remains. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 537-569. Indiana University Press, Bloomington.
+- `currie2005b`: Currie, P. J. (2005). Theropods, including birds. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 367-397. Indiana University Press, Bloomington.
+- `paulina-carabajal2021a`: Paulina Carabajal, A.; Currie, P. J.; Dudgeon, T. W.; Larsson, H. C. E.; Miyashita, T. (2021). Two braincases of Daspletosaurus (Theropoda: Tyrannosauridae): anatomy and comparison. *Canadian Journal of Earth Sciences* 58(9): 885-910. doi:10.1139/cjes-2020-0185
+- `macdonald2005a`: MacDonald, M.; Currie, P. J.; Spencer, W. A. (2005). Precise mapping of fossil sites in the Park using survey grade GPS technology. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 478-485. Indiana University Press, Bloomington.
+- `mcintosh1981a`: McIntosh, J. S. (1981). Annotated catalogue of the dinosaurs (Reptilia, Archosauria) in the collections of Carnegie Museum of Natural History. *Bulletin of Carnegie Museum of Natural History* 18: 1-67. doi:10.5962/p.228597
 - `warner-cowgill2025a`: Warner-Cowgill, E.; Storrs, G. W.; Rogers, R. R.; Maltese, A. E. (2025). Cranial anatomy and stratigraphy of a new specimen of the tyrannosaurine dinosaur Daspletosaurus from the Judith River Formation of Central Montana, USA. *Acta Palaeontologica Polonica* 70(1): 159-174. doi:10.4202/app.01143.2024
 - `molina-pérez2019a`: Molina-Pérez, R.; Larramendi, A. (2019). Dinosaur Facts and Figures: The Theropods and Other Dinosauriformes. Princeton University Press.
 
 ## Other references
 
+- `sternberg1950b`: Sternberg, C. M. (1950). Steveville—West of the Fourth Meridian, Alberta. *Geological Survey of Canada Topographic Map* 969A.
 - `coppock2024a`: Coppock, C.; Powers, M. J.; Voris, J. T.; Sharpe, H. S.; Currie, P. J. (2024). Immature Daspletosaurus sp. specimens from the Dinosaur Park Formation provide insight into ontogenetically invariant tyrannosaurid cranial morphology. *Canadian Journal of Earth Sciences* 61(12): 1227-1239. doi:10.1139/cjes-2024-0083
 - `scherer2024a`: Scherer, C. R.; Voiculescu-Holvad, C. (2024). Re-analysis of a dataset refutes claims of anagenesis within Tyrannosaurus-line tyrannosaurines (Theropoda, Tyrannosauridae). *Cretaceous Research* 155: 105780. doi:10.1016/j.cretres.2023.105780
-- `paulina-carabajal2021a`: Paulina Carabajal, A.; Currie, P. J.; Dudgeon, T. W.; Larsson, H. C. E.; Miyashita, T. (2021). Two braincases of Daspletosaurus (Theropoda: Tyrannosauridae): anatomy and comparison. *Canadian Journal of Earth Sciences* 58(9): 885-910. doi:10.1139/cjes-2020-0185
 - `voris2025a`: Voris, J. T.; Zelenitsky, D. K.; Kobayashi, Y.; Modesto, S. P.; Therrien, F.; Tsutsumi, H.; Chinzorig, T.; Tsogtbaatar, K. (2025). A new Mongolian tyrannosauroid and the evolution of Eutyrannosauria. *Nature* 642(8069): 973-979. doi:10.1038/s41586-025-08964-6

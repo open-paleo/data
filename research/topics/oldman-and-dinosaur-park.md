@@ -1,5 +1,23 @@
 # Oldman and Dinosaur Park
 
+## Is Powers and colleagues' quarry Q072 Sternberg's quarry 88?
+
+*2027-01-01*
+
+Supersedes the open question of the 2026-10-10 entry on the three Oldman holotypes. Its conclusion stands.
+
+**Conclusion.** Yes. They are one site in two numberings, as set out in [*Daspletosaurus*](../genera/D/Daspletosaurus.md). The distance to the contact is not a new measurement: Powers and colleagues (2026) calculate it from earlier elevations, and it is given in the record as about 4 m. Governs `location.notes` on [*Daspletosaurus torosus*](../../genera/D/Daspletosaurus.yml).
+
+**Evidence.**
+- powers2026a, p. 30, Table 2: for CMN 8506 at Q072, a "Previously measured elevation (Currie and Russell, 2005)" of 657.857 m, a contact at 661.767 m from MacDonald and colleagues (2005), and a difference of -3.867 m. The columns for the authors' own measurements are empty.
+- currie2005a, p. 546, Table 28.1: Q072 at 659.388 m.
+- paulina-carabajal2021a, p. 887: "The quarry is overlain by the type section of the Dinosaur Park Formation."
+
+**Ruled out.**
+- *3.867 m as an exact distance.* The two elevations in the table differ by 3.910 m, and the elevation Currie and Russell print would make it 2.379 m. All three figures put the quarry below the contact.
+
+**Open.** Which elevation for Q072 is right; a new measurement at the quarry would settle it.
+
 ## Are the three Oldman holotypes in Dinosaur Provincial Park placed below the contact?
 
 *2026-10-10*
@@ -55,6 +73,8 @@
 ## References
 
 - `powers2026a`: Powers, M. J.; Napoli, J. G.; Coppock, C. C.; Sharpe, H. S.; Garros, C. W.; Demers-Potvin, A. V.; Raun, G. S.; Stock, J. C.; Miyashita, T.; Currie, P. J. (2026). A new albertosaurine from the Oldman Formation, Alberta, Canada, illuminates ambiguity between albertosaurine and tyrannosaurine characteristics. *Journal of Vertebrate Paleontology*: e2728669. doi:10.1080/02724634.2026.2728669
+- `currie2005a`: Currie, P. J.; Russell, D. A. (2005). The geographic and stratigraphic distribution of articulated and associated dinosaur remains. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 537-569. Indiana University Press, Bloomington.
+- `paulina-carabajal2021a`: Paulina Carabajal, A.; Currie, P. J.; Dudgeon, T. W.; Larsson, H. C. E.; Miyashita, T. (2021). Two braincases of Daspletosaurus (Theropoda: Tyrannosauridae): anatomy and comparison. *Canadian Journal of Earth Sciences* 58(9): 885-910. doi:10.1139/cjes-2020-0185
 - `cuthbertson2010a`: Cuthbertson, R. S.; Holmes, R. B. (2010). The first complete description of the holotype of Brachylophosaurus canadensis Sternberg, 1953 (Dinosauria: Hadrosauridae) with comments on intraspecific variation. *Zoological Journal of the Linnean Society* 159(2): 373-397. doi:10.1111/j.1096-3642.2009.00612.x
 - `russell1970a`: Russell, D. A. (1970). Tyrannosaurs from the Late Cretaceous of western Canada. *Publications in Palaeontology* 1. doi:10.5281/zenodo.1040973
 - `claessens2016a`: Claessens, L. P. A. M.; Loewen, M. A. (2016). A redescription of Ornithomimus velox Marsh, 1890 (Dinosauria, Theropoda). *Journal of Vertebrate Paleontology* 36(1): e1034593. doi:10.1080/02724634.2015.1034593
@@ -67,3 +87,7 @@
 - `vanderreest2017a`: van der Reest, A. J.; Currie, P. J. (2017). Troodontids (Theropoda) from the Dinosaur Park Formation, Alberta, with a description of a unique new taxon: implications for deinonychosaur diversity in North America. *Canadian Journal of Earth Sciences* 54(9): 919-935. doi:10.1139/cjes-2017-0031
 - `farke2011a`: Farke, A. A.; Ryan, M. J.; Barrett, P. M.; Tanke, D. H.; Braman, D. R.; Loewen, M. A.; Graham, M. R. (2011). A New Centrosaurine from the Late Cretaceous of Alberta, Canada, and the Evolution of Parietal Ornamentation in Horned Dinosaurs. *Acta Palaeontologica Polonica* 56(4): 691-702. doi:10.4202/app.2010.0121
 - `mcfeeters2016a`: McFeeters, B.; Ryan, M. J.; Schröder-Adams, C.; Cullen, T. M. (2016). A new ornithomimid theropod from the Dinosaur Park Formation of Alberta, Canada. *Journal of Vertebrate Paleontology* 36(6): e1221415. doi:10.1080/02724634.2016.1221415
+
+## Other references
+
+- `macdonald2005a`: MacDonald, M.; Currie, P. J.; Spencer, W. A. (2005). Precise mapping of fossil sites in the Park using survey grade GPS technology. In *Dinosaur Provincial Park: A Spectacular Ancient Ecosystem Revealed*, pp. 478-485. Indiana University Press, Bloomington.
