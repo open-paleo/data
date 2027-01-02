@@ -1,9 +1,9 @@
 {
   "_metadata": {
     "attribution": "Open Paleo contributors",
-    "built_at": "2027-01-01T23:22:03.846Z",
+    "built_at": "2027-01-02T05:01:22.265Z",
     "clade_count": 187,
-    "commit": "c0bab85d86620bb5358bbc23319c4dc5bae05931",
+    "commit": "d48761e2920ff5e39c2dfc883f475d514750e3ff",
     "genus_count": 1438,
     "license": "CC-BY-4.0",
     "paleogeography": {
@@ -12,7 +12,7 @@
       "license": "CC-BY-3.0-AU"
     },
     "schema_version": "0.4.12",
-    "version": "2027.01.01.3"
+    "version": "2027.01.02"
   },
   "timescale": {
     "chart": "ICS International Chronostratigraphic Chart v2024/12",
@@ -32774,7 +32774,6 @@
             "stage": [
               "Coniacian"
             ],
-            "resolution": "horizon",
             "from_ma": 89.8,
             "to_ma": 85.7
           },
@@ -32784,7 +32783,7 @@
             "locality": "Tadi",
             "formation": "Itombe",
             "bed": "Tadi",
-            "notes": "Mateus and colleagues (2011) give the horizon as the late Turonian Tadi Beds of the Itombe Formation; Mateus and colleagues (2019) date the Iembe locality Coniacian on an ammonite, naming neither the bed nor the formation, so the Coniacian falls outside the beds' own dating.",
+            "notes": "Mateus and colleagues (2011) give the horizon as the late Turonian Tadi Beds of the Itombe Formation. Mateus and colleagues (2019) revise the age to Coniacian, after the ammonite Protexanites was found at Iembe.",
             "region_code": "AO-BGO",
             "paleocoordinates": {
               "latitude": -21.4009,
@@ -32856,7 +32855,7 @@
           "publisher": "Springer International Publishing",
           "pages": "53-76",
           "doi": "10.1007/978-3-030-03083-4_4",
-          "notes": "Reports the Iembe locality as Coniacian after the discovery of the ammonite Protexanites there."
+          "notes": "Revises the age of Angolatitan from Turonian to Coniacian, after the ammonite Protexanites was found at Iembe."
         }
       ],
       "taxonomy": [
@@ -103138,7 +103137,7 @@
         "phonetic": "fur-GAN-no-SEF-uh-lee"
       },
       "dispute": {
-        "summary": "Ferganocephale was originally described as the oldest pachycephalosaur on the basis of isolated teeth (Averianov and colleagues, 2005), but this was soon disputed (Sullivan, 2006) and it is now treated as an ornithischian of uncertain placement (Butler and Sullivan, 2009; Jones, 2026).\n"
+        "summary": "Ferganocephale is known only from isolated teeth, and both its validity and its placement are contested. Averianov and colleagues (2005) described it as the oldest pachycephalosaur. Sullivan (2006) called it a nomen dubium, and Butler and Sullivan (2009) found no evidence that it is a pachycephalosaur and suggested that it may be a nomen dubium. Alifanov (2012) kept the genus with a diagnosis, but allowed that the teeth may belong to hypsilophodontids. It is placed at Ornithischia incertae sedis.\n"
       },
       "diet": "herbivore",
       "locomotion": "bipedal",
@@ -103181,7 +103180,7 @@
           "pronunciation": {
             "phonetic": "ay-den-TIK-yoo-LAY-tum"
           },
-          "status": "valid",
+          "status": "disputed",
           "type_species": true,
           "period": {
             "name": [
@@ -103241,16 +103240,17 @@
           "doi": "10.1111/j.1475-4983.2004.00437.x"
         },
         {
-          "id": "butler2009b",
-          "authors": "Butler, R. J.; Zhao, Q.",
+          "id": "butler2009c",
+          "authors": "Butler, R. J.; Sullivan, R. M.",
           "year": 2009,
-          "title": "The small-bodied ornithischian dinosaurs Micropachycephalosaurus hongtuyanensis and Wannanosaurus yansiensis from the Late Cretaceous of China",
-          "journal": "Cretaceous Research",
-          "volume": "30",
+          "title": "The phylogenetic position of the ornithischian dinosaur Stenopelix valdensis from the Lower Cretaceous of Germany and the early fossil record of Pachycephalosauria",
+          "journal": "Acta Palaeontologica Polonica",
+          "volume": "54",
           "issue": "1",
-          "pages": "63-77",
-          "doi": "10.1016/j.cretres.2008.03.002",
-          "notes": "Disputed Ferganocephale being the oldest pachycephalosaur based on isolated teeth."
+          "pages": "21-34",
+          "publisher": "Institute of Paleobiology, Polish Academy of Sciences",
+          "doi": "10.4202/app.2009.0104",
+          "notes": "Finds no evidence that Ferganocephale is a pachycephalosaur, and suggests that it may be a nomen dubium."
         },
         {
           "id": "sullivan2006a",
@@ -103271,6 +103271,16 @@
           "publisher": "Princeton University Press",
           "isbn": "978-0-691-25025-0",
           "notes": "Treats Ferganocephale as a nomen dubium, an ornithischian of uncertain placement."
+        },
+        {
+          "id": "alifanov2012a",
+          "authors": "Alifanov, V. R.",
+          "year": 2012,
+          "title": "Superorder Dinosauria",
+          "book": "Fossil Vertebrates of Russia and Adjacent Countries. Fossil Reptiles and Birds. Part 2 (Kurochkin, E. N.; Lopatin, A. V., eds.)",
+          "pages": "153-309",
+          "publisher": "GEOS, Moscow",
+          "notes": "Keeps the genus with a diagnosis of its own, but doubts that it is a pachycephalosaur."
         }
       ],
       "taxonomy": [
@@ -103444,6 +103454,7 @@
         "Prootic with a canal along its underside that runs from front to back.",
         "Axis with a neural spine whose upper edge runs parallel to the centrum.",
         "Ischium with a bulbous swelling on the upper edge of the shaft, just beyond the obturator process.",
+        "Supraoccipital with two small extra openings beside the anterior semicircular canal (putative autapomorphy).",
         "Unique combination of a prepubic process with a strong swelling on the outer side of its base; a jugal whose lower rear prong fits into a groove along the lower edge of the quadratojugal; dentary teeth whose outer wear surfaces end abruptly near the base of the crown and form a slanting shelf; and a scapula with a low, round tuberosity on the inner side, opposite the ridge of the glenoid."
       ],
       "appearance": {
@@ -103541,6 +103552,19 @@
           "publisher": "Princeton University Press",
           "isbn": "978-0-691-25025-0",
           "notes": "Source of the body length and hip height estimates."
+        },
+        {
+          "id": "avrahami2026a",
+          "authors": "Avrahami, H. M.; Zanno, L. E.",
+          "year": 2026,
+          "title": "Cranial Osteology of Fona herzogae (Dinosauria: Thescelosaurinae) from the Mussentuchit Member of the Cedar Mountain Formation",
+          "journal": "PLOS One",
+          "volume": "21",
+          "issue": "8",
+          "pages": "e0353169",
+          "publisher": "Public Library of Science",
+          "doi": "10.1371/journal.pone.0353169",
+          "notes": "Describes the skull in full, and adds a possible autapomorphy."
         }
       ],
       "taxonomy": [
@@ -104072,6 +104096,7 @@
         "Humerus with a ridge along the whole inner side.",
         "Humerus with a ridge that runs from the lower end of the deltopectoral crest down and inward across the front of the bone.",
         "Front dorsal vertebra with a centrum that is hollow in front.",
+        "Supraoccipital with a large, enclosed cavity that is T-shaped from behind (putative autapomorphy).",
         "Scapula with a tall, spike-like acromial process, as tall as the blade is at its narrowest (not unique)."
       ],
       "appearance": {
@@ -104218,6 +104243,19 @@
           "issue": "1",
           "doi": "10.1038/s41598-025-98083-z",
           "notes": "Recovered Fostoria outside Rhabdodontomorpha, within the elasmarian lineage."
+        },
+        {
+          "id": "devereaux2024a",
+          "authors": "Devereaux, O.; Herne, M. C.; Campione, N. E.; Bell, P. R.",
+          "year": 2024,
+          "title": "Paleoneurology of the iguanodontian Fostoria dhimbangunmal from the mid-Cretaceous of Australia",
+          "journal": "Journal of Paleontology",
+          "volume": "98",
+          "issue": "6",
+          "pages": "1098-1106",
+          "publisher": "Cambridge University Press",
+          "doi": "10.1017/jpa.2024.38",
+          "notes": "Describes the inside of the braincase, and adds a possible autapomorphy."
         }
       ],
       "taxonomy": [
@@ -225006,7 +225044,12 @@
           "period": {
             "name": [
               "Late Cretaceous"
-            ]
+            ],
+            "stage": [
+              "Maastrichtian"
+            ],
+            "from_ma": 72.2,
+            "to_ma": 66
           },
           "location": {
             "country": "CN",
@@ -225014,15 +225057,15 @@
             "region": "Shaanxi",
             "formation": "Shanyang",
             "part": "upper",
-            "notes": "Xue and colleagues (1996) give the holotype's locality and horizon as \"Niupanggou, Shanyang, Shaanxi; upper part of the Upper Cretaceous Shanyang Formation\", with no stage. The Maastrichtian appears only in reference works, Holtz and colleagues (2004) placing the genus \"from the Maastrichtian\", and not in the naming paper.\n",
+            "notes": "Xue and colleagues (1996) give the holotype's locality and horizon as Niupanggou, Shanyang, Shaanxi, in the upper member of the Upper Cretaceous Shanyang Formation, and date both members of that formation to the middle and late Maastrichtian. The upper member lies below the Paleocene beds once separated as the Juanling Formation and now placed in the Shanyang Formation.\n",
             "region_code": "CN-SN",
             "part_of": "formation",
             "paleocoordinates": {
-              "latitude": 31.9731,
-              "longitude": 108.4673,
+              "latitude": 29.6283,
+              "longitude": 103.6317,
               "latitude_present": 35.1822,
               "longitude_present": 108.8638,
-              "age_ma": 83.25,
+              "age_ma": 69.1,
               "model": "GOLONKA",
               "model_plate_id": 604,
               "approximate": true
@@ -225108,7 +225151,7 @@
       ],
       "authors": "Xue, X.; Zhang, Y.; Bi, Y.; Yue, L.; Chen, D.",
       "described": 1996,
-      "description": "Shanyangosaurus is a genus of avetheropod dinosaur of uncertain placement within Avetheropoda named by Xue and colleagues in 1996. It lived during the Late Cretaceous in what is now China, in the Shanyang Formation. Its only species is Shanyangosaurus niupanggouensis. Shanyangosaurus was a bipedal carnivore estimated at about 1.6 meters long. Aspects of its classification are disputed."
+      "description": "Shanyangosaurus is a genus of avetheropod dinosaur of uncertain placement within Avetheropoda named by Xue and colleagues in 1996. It lived during the Maastrichtian stage of the Late Cretaceous in what is now China, in the Shanyang Formation. Its only species is Shanyangosaurus niupanggouensis. Shanyangosaurus was a bipedal carnivore estimated at about 1.6 meters long. Aspects of its classification are disputed."
     },
     "Shaochilong": {
       "genus": "Shaochilong",
@@ -288625,7 +288668,7 @@
     },
     "Calcaires de Clerval": {
       "rank": "formation",
-      "description": "The Calcaires de Clerval Formation is a formation in Jura, France, dated to the Oxfordian stage of the Late Jurassic. The dinosaur Vouivria is known from it.",
+      "description": "The Calcaires de Clerval Formation is a formation in Jura, France, dated to the Oxfordian stage of the Late Jurassic. The dinosaur Vouivria is known from it.\n\nEnay, Contini and Boullier (1988) defined the formation for the fine-grained limestones that earlier authors in Franche-Comté had called the lower Sequanian, and divided it into the Calcaires de l'Isle-sur-le-Doubs below and the Tidalites de Mouchard above. They placed it at the top of the middle Oxfordian: ammonites from the lower member at Besançon belong to the top of the Transversarium zone, and the upper member, which has yielded no ammonites, closes the same depositional sequence. The dinosaurs of the Damparis quarry come from a marl lens in these limestones, and their age was argued over in print. Buffetaut (1988) gave the upper Oxfordian and de Broin and colleagues (1991) the lower Kimmeridgian; in 1992 de Broin and colleagues called both ages errors and adopted the middle Oxfordian of Enay and colleagues. Allain and Pereda Suberbiola (2003) gave the late Oxfordian Bimammatum zone. Mannion and colleagues (2017) restudied the quarry, assigned its fossil-bearing limestones to the formation, and dated the formation from the Rotoides to the Stenocycloides subzones, late middle to early late Oxfordian, with the fossils possibly in the upper member.\n",
       "period": {
         "name": [
           "Late Jurassic"
@@ -288638,6 +288681,18 @@
       },
       "references": [
         {
+          "id": "enay1988a",
+          "authors": "Enay, R.; Contini, D.; Boullier, A.",
+          "year": 1988,
+          "title": "Le Séquanien-type de Franche-Comté (Oxfordien supérieur): datations et corrélations nouvelles, conséquences sur la paléogéographie et l'évolution du Jura et régions voisines [The type Sequanian of Franche-Comté (upper Oxfordian): new datings and correlations, consequences for the palaeogeography and evolution of the Jura and neighboring regions]",
+          "journal": "Eclogae Geologicae Helvetiae",
+          "volume": "81",
+          "issue": "2",
+          "pages": "295-363",
+          "doi": "10.5169/seals-166182",
+          "notes": "Define the formation and its two members and place it at the top of the middle Oxfordian, from ammonites of the lower member at Besançon and from its position at the end of their first Oxfordian sequence. They put the Damparis dinosaur lens at the base of the lower member.\n"
+        },
+        {
           "id": "mannion2017a",
           "authors": "Mannion, P. D.; Allain, R.; Moine, O.",
           "year": 2017,
@@ -288647,25 +288702,7 @@
           "volume": "5",
           "pages": "e3217",
           "doi": "10.7717/peerj.3217",
-          "notes": "Assigns the Damparis fossil bed to the formation and dates it by ammonites to the Rotoides to Stenocycloides subzones, \"late middle Oxfordian to early late Oxfordian\".\n"
-        },
-        {
-          "id": "buffetaut1988a",
-          "authors": "Buffetaut, E.",
-          "year": 1988,
-          "title": "Les restes de dinosaures de l'Oxfordien supérieur de Damparis (Jura): preuves d'émersion sur place [The dinosaur remains from the upper Oxfordian of Damparis (Jura): evidence of emergence in place]",
-          "journal": "Revue de Paléobiologie",
-          "volume": "7",
-          "pages": "301-306"
-        },
-        {
-          "id": "debroin1991a",
-          "authors": "de Broin, F.; Barta-Calmus, S.; Beauvais, L.; Camoin, G.; Dejax, J.; Gayet, M.; Michard, J. G.; Olivaux, T.; Roman, J.; Sigogneau-Russell, D.; Taquet, P.; Wenz, S.",
-          "year": 1991,
-          "title": "Paléobiogéographie de la Téthys: apports de la paléontologie à la localisation des rivages, des aires émergées et des plates-formes au Jurassique et au Crétacé [Palaeobiogeography of the Tethys: contributions of palaeontology to locating shorelines, emergent areas and platforms in the Jurassic and Cretaceous]",
-          "journal": "Bulletin de la Société Géologique de France",
-          "volume": "162",
-          "pages": "13-26"
+          "notes": "Assign the fossil-bearing calcaires fins of the Damparis quarry to the formation and date it from the Rotoides to the Stenocycloides subzones, late middle to early late Oxfordian. They put the fossils about 2 m above the base of those limestones, possibly in the upper member.\n"
         },
         {
           "id": "debroin1992a",
@@ -288674,7 +288711,51 @@
           "title": "Réponse des auteurs [Reply by the authors]",
           "journal": "Bulletin de la Société Géologique de France",
           "volume": "163",
-          "pages": "523"
+          "pages": "523",
+          "notes": "Withdraw the lower Kimmeridgian of their 1991 paper and call the upper Oxfordian of Buffetaut (1988) an equivalent error, adopting the middle Oxfordian, top of the Transversarium zone, of Enay and colleagues (1988) for the Damparis bed.\n"
+        },
+        {
+          "id": "buffetaut1988a",
+          "authors": "Buffetaut, E.",
+          "year": 1988,
+          "title": "Les restes de dinosaures de l'Oxfordien supérieur de Damparis (Jura): preuves d'émersion sur place [The dinosaur remains from the upper Oxfordian of Damparis (Jura): evidence of emergence in place]",
+          "journal": "Revue de Paléobiologie",
+          "volume": "7",
+          "pages": "301-306",
+          "notes": "Gives the Damparis bed as upper Oxfordian, relaying a 1975 study of the Dole region that was not read. De Broin and colleagues (1992) call this age an error.\n"
+        },
+        {
+          "id": "buffetaut1992a",
+          "authors": "Buffetaut, E.",
+          "year": 1992,
+          "title": "Remarques sur les dinosaures oxfordiens de Damparis (Jura) et leur signification paléogéographique [Remarks on the Oxfordian dinosaurs of Damparis (Jura) and their palaeogeographic significance]",
+          "journal": "Bulletin de la Société Géologique de France",
+          "volume": "163",
+          "pages": "521-522",
+          "notes": "Places the Damparis bed in the Oxfordian against the Kimmeridgian of de Broin and colleagues (1991), reporting the position at the base of the lower member from Enay and colleagues (1988).\n"
+        },
+        {
+          "id": "debroin1991a",
+          "authors": "de Broin, F.; Barta-Calmus, S.; Beauvais, L.; Camoin, G.; Dejax, J.; Gayet, M.; Michard, J. G.; Olivaux, T.; Roman, J.; Sigogneau-Russell, D.; Taquet, P.; Wenz, S.",
+          "year": 1991,
+          "title": "Paléobiogéographie de la Téthys: apports de la paléontologie à la localisation des rivages, des aires émergées et des plates-formes au Jurassique et au Crétacé [Palaeobiogeography of the Tethys: contributions of palaeontology to locating shorelines, emergent areas and platforms in the Jurassic and Cretaceous]",
+          "journal": "Bulletin de la Société Géologique de France",
+          "volume": "162",
+          "pages": "13-26",
+          "notes": "Gives the Damparis level as lower Kimmeridgian; the same authors withdrew that age in 1992.\n"
+        },
+        {
+          "id": "allain2003a",
+          "authors": "Allain, R.; Pereda-Suberbiola, X.",
+          "year": 2003,
+          "title": "Dinosaurs of France",
+          "journal": "Comptes Rendus Palevol",
+          "publisher": "Elsevier BV",
+          "volume": "2",
+          "issue": "1",
+          "pages": "27-44",
+          "doi": "10.1016/S1631-0683(03)00002-2",
+          "notes": "Give the Damparis sauropod as late Oxfordian, Bimammatum zone (printed \"Bimmamatum\"), citing an unpublished 1999 report that was not read.\n"
         }
       ]
     },
@@ -301977,16 +302058,17 @@
     },
     "Itombe": {
       "rank": "formation",
-      "description": "The Itombe Formation is a formation in Bengo, Angola, dated to the Turonian stage of the Late Cretaceous. It includes the Tadi Bed. The dinosaur Angolatitan is known from it.",
+      "description": "The Itombe Formation is a formation in Bengo, Angola, dated to the Turonian to Coniacian stages of the Late Cretaceous. It includes the Tadi Bed. The dinosaur Angolatitan is known from it.\n\nThe Tadi Beds crop out in sea cliffs near the village of Iembe, north of Luanda, where about 150 m of section have been measured. They have yielded the mosasaurs Angolasaurus and Tylosaurus iembeensis, the turtle Angolachelys and the sauropod Angolatitan. Antunes (1961) reported a Senonian age accepted for the beds at Iembe from ammonites and sea urchins low in the cliffs. Later papers credit Antunes (1964) and Antunes and Cappetta (2002) with a late Turonian age drawn from the sharks and other fishes, and with placing the beds in the Itombe Formation. Jacobs and colleagues (2006) accepted that age while finding its precision hard to defend, and thought the placement unwarranted, because the upper part of the formation had been given a Campanian age. Jacobs and colleagues (2016) found Angolasaurus, from the lower third to half of the section, consistent with the late Turonian, and suggested that the top may reach the Coniacian or the lower Santonian. After the ammonite Protexanites was found at Iembe, Mateus and colleagues (2019) gave the locality and its reptiles as Coniacian, about 88 million years old.\n",
       "period": {
         "name": [
           "Late Cretaceous"
         ],
         "stage": [
-          "Turonian"
+          "Turonian",
+          "Coniacian"
         ],
         "from_ma": 93.9,
-        "to_ma": 89.8
+        "to_ma": 85.7
       },
       "references": [
         {
@@ -302000,18 +302082,29 @@
           "issue": "1",
           "pages": "221-233",
           "doi": "10.1590/s0001-37652011000100012",
-          "notes": "Records how the Tadi Beds came to be placed in it: Antunes and Cappetta (2002) \"reconfirm the late Turonian age of these beds, and place them in the 'Itombe Formation'\", against an original reading that made them the base of the 'Senonian'.\n"
+          "notes": "Give the type horizon of Angolatitan as \"Tadi Beds, Itombe Formation, Late Turonian (around 90 M.a.)\", taking the age from Antunes and Cappetta (2002). They report that the name Tadi Beds comes from an unpublished 1960 study.\n"
         },
         {
-          "id": "antunes2002a",
-          "authors": "Antunes, M. T.; Cappetta, H.",
-          "year": 2002,
-          "title": "Sélaciens du Crétacé (Albien-Maastrichtien) d'Angola [Cretaceous (Albian-Maastrichtian) selachians of Angola]",
-          "journal": "Palaeontographica Abteilung A",
-          "volume": "264",
-          "issue": "5-6",
-          "pages": "85-146",
-          "doi": "10.1127/pala/264/2002/85"
+          "id": "jacobs2006a",
+          "authors": "Jacobs, L. L.; Mateus, O.; Polcyn, M. J.; Schulp, A. S.; Antunes, M. T.; Morais, M. L.; Tavares, T. S.",
+          "year": 2006,
+          "title": "The occurrence and geological setting of Cretaceous dinosaurs, mosasaurs, plesiosaurs, and turtles from Angola",
+          "journal": "Journal of the Paleontological Society of Korea",
+          "volume": "22",
+          "issue": "1",
+          "pages": "91-110",
+          "notes": "Accept a late Turonian age for Iembe from its sharks and find a Turonian age supported by its other fish. They consider it \"unwarranted\" to treat the Tadi Beds as part of the formation.\n"
+        },
+        {
+          "id": "jacobs2016a",
+          "authors": "Jacobs, L. L.; Polcyn, M. J.; Mateus, O.; Schulp, A. S.; Gonçalves, A. O.; Morais, M. L.",
+          "year": 2016,
+          "title": "Post-Gondwana Africa and the vertebrate history of the Angolan Atlantic Coast",
+          "journal": "Memoirs of Museum Victoria",
+          "volume": "74",
+          "pages": "343-362",
+          "doi": "10.24199/j.mmv.2016.74.24",
+          "notes": "Measure about 150 m of section at Iembe. Angolasaurus, in the lower third to half, is \"consistent with a late Turonian age\", and the top \"may extend into the Coniacian or possibly lower Santonian\".\n"
         },
         {
           "id": "mateus2019a",
@@ -302022,7 +302115,46 @@
           "publisher": "Springer International Publishing",
           "pages": "53-76",
           "doi": "10.1007/978-3-030-03083-4_4",
-          "notes": "Reports that the Angolatitan locality at Iembe, which Mateus and colleagues (2011) place in the Tadi Beds of this formation, is \"now considered Coniacian\" after \"the discovery of the ammonite Protexanites sp. at Iembe\", having been \"originally considered Turonian in age\".\n"
+          "notes": "Give Iembe and its reptiles as Coniacian, about 88 Ma, after the ammonite Protexanites was found there, against the Turonian first given for Angolatitan. They name no unit for the locality.\n"
+        },
+        {
+          "id": "mateus2012a",
+          "authors": "Mateus, O.; Polcyn, M. J.; Jacobs, L. L.; Araújo, R.; Schulp, A. S.; Marinheiro, J.; Pereira, B.; Vineyard, D.",
+          "year": 2012,
+          "title": "Cretaceous amniotes from Angola: dinosaurs, pterosaurs, mosasaurs, plesiosaurs, and turtles",
+          "book": "Actas de V Jornadas Internacionales sobre Paleontología de Dinosaurios y su Entorno, Salas de los Infantes, Burgos",
+          "pages": "71-105",
+          "notes": "Date Iembe late Turonian and one small mosasaur from there \"?Santonian\", and name the Itombe as the most productive formation of the area.\n"
+        },
+        {
+          "id": "antunes1961a",
+          "authors": "Antunes, M. T.",
+          "year": 1961,
+          "title": "Sur la faune de Vertébrés du Crétacé de Iembe (Angola) [On the Cretaceous vertebrate fauna of Iembe (Angola)]",
+          "journal": "Comptes Rendus Hebdomadaires des Séances de l'Académie des Sciences",
+          "volume": "253",
+          "pages": "513-514",
+          "notes": "Reports a Senonian age accepted for the beds in the cliffs at Iembe, from ammonites and sea urchins in their lowest layers. Names neither the Tadi Beds nor the formation.\n"
+        },
+        {
+          "id": "antunes1964a",
+          "authors": "Antunes, M. T.",
+          "year": 1964,
+          "title": "O Neocretácico e o Cenozóico do litoral de Angola [The Upper Cretaceous and the Cenozoic of the Angolan coast]",
+          "publisher": "Junta de Investigações do Ultramar",
+          "notes": "Not read. Credited with the late Turonian age of the Tadi Beds, from fish.\n"
+        },
+        {
+          "id": "antunes2002a",
+          "authors": "Antunes, M. T.; Cappetta, H.",
+          "year": 2002,
+          "title": "Sélaciens du Crétacé (Albien-Maastrichtien) d'Angola [Cretaceous (Albian-Maastrichtian) selachians of Angola]",
+          "journal": "Palaeontographica Abteilung A",
+          "volume": "264",
+          "issue": "5-6",
+          "pages": "85-146",
+          "doi": "10.1127/pala/264/2002/85",
+          "notes": "Not read. Credited with the late Turonian age of the Tadi Beds, from fish, and with placing them in the formation.\n"
         }
       ]
     },
@@ -322033,15 +322165,57 @@
     },
     "Shanyang": {
       "rank": "formation",
-      "lithology": "red sandy mudstone and rudite beds",
-      "description": "The Shanyang Formation is a formation in Shaanxi, China, dated to the Late Cretaceous and the Paleocene. It consists mainly of red sandy mudstone and rudite beds. The dinosaur Shanyangosaurus is known from it.",
+      "lithology": "brownish-red to brick-red sandy mudstone interbedded with conglomerate and sandy conglomerate",
+      "description": "The Shanyang Formation is a formation in Shaanxi, China, dated to the Maastrichtian to Danian stages of the Late Cretaceous and the Paleocene. It consists mainly of brownish-red to brick-red sandy mudstone interbedded with conglomerate and sandy conglomerate. The dinosaur Shanyangosaurus is known from it.\n\nThe formation was named in 1987 by Xue, Zhang and Wang for red beds of the Shanyang Basin in southern Shaanxi that earlier maps had placed in the Lower Tertiary. Xue and colleagues (1996) describe a lower member of thick conglomerate and an upper member of siltstone and sandy conglomerate, together 700 to more than 1,000 m thick, resting on Devonian rocks. They report dinosaur bones, among them the type of Shanyangosaurus from the upper member, six kinds of dinosaur eggs, ostracods and gastropods. From these fossils and from the magnetic polarity of a measured section they date the two members to the middle and late Maastrichtian, about 70 to 65 million years ago on the time scale they used. They place the end of the Cretaceous in a thick conglomerate just above, at the base of beds with Paleocene mammals that they separate as the Juanling Formation. Ma (1998), revising the formation names of Shaanxi, found no clear boundary between the two and dropped the name Juanling, so that the Shanyang Formation runs from the Late Cretaceous into the Paleocene. Holtz and colleagues (2004) follow the Maastrichtian age. Horner and colleagues (2004) list the formation with the Wangshi Group of Shandong under a single Campanian age, and Zhao and colleagues (2008) list it as Early Cretaceous; neither gives a source.\n",
       "period": {
         "name": [
           "Late Cretaceous",
           "Paleocene"
-        ]
+        ],
+        "stage": [
+          "Maastrichtian",
+          "Danian"
+        ],
+        "from_ma": 72.2,
+        "to_ma": 61.66
       },
       "references": [
+        {
+          "id": "xue1996a",
+          "authors": "Xue, X.; Zhang, Y.; Bi, Y.; Yue, L.; Chen, D.",
+          "year": 1996,
+          "title": "The development and environmental changes of the intermontane basins in the eastern part of Qinling Mountains",
+          "publisher": "Geological Publishing House, Beijing",
+          "isbn": "978-7-116-02125-9",
+          "notes": "Date the two members, below the beds they separate as the Juanling Formation, to the middle and late Maastrichtian, from the magnetic polarity of a measured section and from dinosaurs, eggs, ostracods and gastropods. They place the end of the Cretaceous in the conglomerate above.\n"
+        },
+        {
+          "id": "ma1998a",
+          "authors": "Ma, R. H. (ed.)",
+          "year": 1998,
+          "title": "陕西省岩石地层 [Stratigraphy (Lithostratic) of Shaanxi Province]",
+          "series": "全国地层多重划分对比研究 [Multiple Classification and Correlation of the Stratigraphy of China]",
+          "volume": "61",
+          "publisher": "China University of Geosciences Press, Wuhan",
+          "isbn": "7-5625-1270-1",
+          "also_cited_as": [
+            {
+              "author": "Shaanxi Bureau of Geology and Mineral Resources"
+            }
+          ],
+          "notes": "Finds no clear boundary between the formation and the overlying Juanling Formation, drops the name Juanling and dates the merged formation Late Cretaceous to Paleocene. Source of the lithology.\n"
+        },
+        {
+          "id": "xue1987a",
+          "authors": "Xue, X.; Zhang, Y.; Wang, H.",
+          "year": 1987,
+          "title": "陕西山阳盆地红色地层的划分与对比 [Division and correlation of the red beds of the Shanyang Basin, Shaanxi]",
+          "journal": "西北大学学报（自然科学版）",
+          "volume": "17",
+          "issue": "3",
+          "pages": "58-63",
+          "notes": "Not read. Credited by Xue and colleagues (1996) and Ma (1998) with naming the formation.\n"
+        },
         {
           "id": "holtz2004a",
           "authors": "Holtz, T. R.; Molnar, R. E.; Currie, P. J.",
@@ -322050,26 +322224,7 @@
           "book": "The Dinosauria, Second Edition (Weishampel, D. B.; Dodson, P.; Osmólska, H., eds.)",
           "publisher": "University of California Press, Berkeley",
           "pages": "71-110",
-          "notes": "Tabulates the Shanyangosaurus type material against \"Shanyang Formation (Shaanxi), People's Republic of China\" and \"Late Cretaceous\" in separate cells, and in running text calls it \"the mid- to late Maastrichtian Shanyang Formation of Shaanxi, China\", attributing the occurrence to Xue and colleagues (1996), who give only the series.\n"
-        },
-        {
-          "id": "zhao2008a",
-          "authors": "Zhao, Q.; Xu, X.; Jia, C.; Dong, Z.",
-          "year": 2008,
-          "title": "Order Saurischia",
-          "book": "The Chinese Fossil Reptiles and Their Kin (Li, J.; Wu, X.; Zhang, F., eds.)",
-          "publisher": "Science Press, Beijing",
-          "pages": "279-335",
-          "notes": "Gives the Shanyangosaurus locality as \"Niupanggou, Shanyang, Shanxi\" in the Shanyang Formation, and dates the formation Early Cretaceous.\n"
-        },
-        {
-          "id": "xue1996a",
-          "authors": "Xue, X.; Zhang, Y.; Bi, Y.; Yue, L.; Chen, D.",
-          "year": 1996,
-          "title": "The development and environmental changes of the intermontane basins in the eastern part of Qinling Mountains",
-          "publisher": "Geological Publishing House, Beijing",
-          "isbn": "978-7-116-02125-9",
-          "notes": "Gives a tyrannosaurid tooth from \"Wujiagou, Shanyang, Shaanxi; Upper Cretaceous Shanyang Formation\". Gives only the series.\n"
+          "notes": "Give the formation as mid- to late Maastrichtian after Xue and colleagues (1996), and as Late Cretaceous in their table.\n"
         },
         {
           "id": "horner2004a",
@@ -322080,16 +322235,17 @@
           "publisher": "University of California Press, Berkeley",
           "isbn": "0-520-24209-2",
           "pages": "438-463",
-          "notes": "Tabulates Shantungosaurus giganteus as Campanian in a row whose occurrence cell names both the Wangshi Group of Shandong and this formation in Shaanxi, so the age is given across two units rather than for this one.\n"
+          "notes": "Tabulate Shantungosaurus giganteus as Campanian in one row for the Wangshi Group of Shandong and this formation, so the age dates neither alone.\n"
         },
         {
-          "id": "zhang2009b",
-          "authors": "Zhang, S. (ed.)",
-          "year": 2009,
-          "title": "Geological Formation Names of China (1866–2000)",
-          "publisher": "Higher Education Press, Beijing; Springer, Berlin",
-          "doi": "10.1007/978-3-540-93824-8",
-          "notes": "Credits the unit to \"Xue Xiangxi, 1987, Bulletin of Northwest University (Nature Sciences), 17(3)\", with \"Type locality: Shanyang County, Shaanxi Province\" and \"Age: Cretaceous-Paleocene\". Source of the lithology.\n"
+          "id": "zhao2008a",
+          "authors": "Zhao, Q.; Xu, X.; Jia, C.; Dong, Z.",
+          "year": 2008,
+          "title": "Order Saurischia",
+          "book": "The Chinese Fossil Reptiles and Their Kin (Li, J.; Wu, X.; Zhang, F., eds.)",
+          "publisher": "Science Press, Beijing",
+          "pages": "279-335",
+          "notes": "Lists the Shanyangosaurus locality in the formation as Early Cretaceous, with no source; a synopsis, so the age is not counted.\n"
         }
       ]
     },
@@ -324261,16 +324417,20 @@
     "Tadi": {
       "rank": "bed",
       "parent": "Itombe",
-      "description": "The Tadi Bed is a bed of the Itombe Formation in Bengo, Angola, dated to the Turonian stage of the Late Cretaceous. The dinosaur Angolatitan is known from it.",
+      "description": "The Tadi Bed is a bed of the Itombe Formation in Bengo, Angola, dated to the Turonian to Coniacian stages of the Late Cretaceous. The dinosaur Angolatitan is known from it.",
       "period": {
         "name": [
           "Late Cretaceous"
         ],
         "stage": [
-          "Turonian"
+          "Turonian",
+          "Coniacian"
         ],
         "from_ma": 93.9,
-        "to_ma": 89.8
+        "to_ma": 85.7
+      },
+      "dispute": {
+        "summary": "The older, Turonian, limit is disputed. Jacobs and colleagues (2006) accept a late Turonian age for Iembe, drawn from its sharks, and find a Turonian age supported by its other fish. Jacobs and colleagues (2016) find the mosasaur Angolasaurus, from the lower third to half of the section there, consistent with that age. Mateus and colleagues (2019) give Iembe and its reptiles, Angolasaurus among them, as Coniacian, about 88 million years old, after the ammonite Protexanites was found there. They mention the older age only for the sauropod Angolatitan.\n"
       },
       "references": [
         {
@@ -324284,18 +324444,29 @@
           "issue": "1",
           "pages": "221-233",
           "doi": "10.1590/s0001-37652011000100012",
-          "notes": "Gives the Angolatitan horizon as \"Tadi Beds, Itombe Formation, Late Turonian (around 90 M.a.), Late Cretaceous\", the beds being \"about 50 m thick\" and dated late Turonian on their fish fauna, after an original reading that made them the base of the 'Senonian' (= Coniacian). Antunes and Cappetta (2002) place them in the Itombe Formation.\n"
+          "notes": "Give the type horizon of Angolatitan as \"Tadi Beds, Itombe Formation, Late Turonian (around 90 M.a.)\", an age they take from earlier work on the fish.\n"
         },
         {
-          "id": "antunes2002a",
-          "authors": "Antunes, M. T.; Cappetta, H.",
-          "year": 2002,
-          "title": "Sélaciens du Crétacé (Albien-Maastrichtien) d'Angola [Cretaceous (Albian-Maastrichtian) selachians of Angola]",
-          "journal": "Palaeontographica Abteilung A",
-          "volume": "264",
-          "issue": "5-6",
-          "pages": "85-146",
-          "doi": "10.1127/pala/264/2002/85"
+          "id": "jacobs2006a",
+          "authors": "Jacobs, L. L.; Mateus, O.; Polcyn, M. J.; Schulp, A. S.; Antunes, M. T.; Morais, M. L.; Tavares, T. S.",
+          "year": 2006,
+          "title": "The occurrence and geological setting of Cretaceous dinosaurs, mosasaurs, plesiosaurs, and turtles from Angola",
+          "journal": "Journal of the Paleontological Society of Korea",
+          "volume": "22",
+          "issue": "1",
+          "pages": "91-110",
+          "notes": "Accept a late Turonian age for Iembe from its sharks and find a Turonian age supported by its other fish.\n"
+        },
+        {
+          "id": "jacobs2016a",
+          "authors": "Jacobs, L. L.; Polcyn, M. J.; Mateus, O.; Schulp, A. S.; Gonçalves, A. O.; Morais, M. L.",
+          "year": 2016,
+          "title": "Post-Gondwana Africa and the vertebrate history of the Angolan Atlantic Coast",
+          "journal": "Memoirs of Museum Victoria",
+          "volume": "74",
+          "pages": "343-362",
+          "doi": "10.24199/j.mmv.2016.74.24",
+          "notes": "Find Angolasaurus, in the lower third to half of about 150 m of section, \"consistent with a late Turonian age\", and suggest that the top \"may extend into the Coniacian or possibly lower Santonian\".\n"
         },
         {
           "id": "mateus2019a",
@@ -324306,7 +324477,7 @@
           "publisher": "Springer International Publishing",
           "pages": "53-76",
           "doi": "10.1007/978-3-030-03083-4_4",
-          "notes": "Reports that Angolatitan, from Iembe, was \"originally considered Turonian in age but following the discovery of the ammonite Protexanites sp. at Iembe, it is now considered Coniacian\", and gives the Iembe fauna as \"of Coniacian age (~88 Ma)\". Names neither the bed nor the formation, so the Coniacian dates the Iembe locality, not the beds.\n"
+          "notes": "Give Iembe and its reptiles as Coniacian, about 88 Ma, after the ammonite Protexanites was found there.\n"
         }
       ]
     },
